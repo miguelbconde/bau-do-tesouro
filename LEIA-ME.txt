@@ -1,0 +1,13 @@
+BAÚ DO TESOURO — Enciclopédia ilustrada (PWA)
+
+15.691 verbetes em 17 volumes, traduzidos da Wikipédia em inglês (CC BY-SA 4.0).
+Imagens e sons são carregados do Wikimedia Commons quando o app está online.
+
+COMO PÔR NO AR (Cloudflare Pages, upload direto)
+1. dash.cloudflare.com → Workers & Pages → Create → Pages → "Upload assets".
+2. Dê um nome ao projeto (ex.: bau-do-tesouro-mbc) e arraste ESTA PASTA (www) inteira.
+3. Deploy. O endereço fica https://<nome>.pages.dev
+4. No celular/tablet: abra o endereço e use "Adicionar à tela inicial" / "Instalar app".
+
+Para testar no computador: nesta pasta, rode  python -m http.server 8000  e abra http://localhost:8000
+(abrir o index.html direto pelo Explorer não funciona: o app precisa de um servidor).

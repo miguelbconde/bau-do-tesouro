@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Baú do Tesouro — Enciclopédia Ilustrada</title>
+<meta name="description" content="Enciclopédia ilustrada em português para ler com calma: aves, plantas, cinema, literatura, história, países, minérios, economia, arqueologia e o baú da memória.">
+<meta name="theme-color" content="#fbf6ea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Baú do Tesouro">
+<link rel="preload" href="fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<script>try{var t=JSON.parse(localStorage.getItem('bau:theme'));var f=JSON.parse(localStorage.getItem('bau:fs'));if(t==='dark')document.documentElement.dataset.theme='dark';if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#/" aria-label="Baú do Tesouro, página inicial"><svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9b5a2a"/><stop offset="1" stop-color="#5d3214"/></linearGradient></defs><path d="M8 28c0-11 10-18 24-18s24 7 24 18v4H8z" fill="url(#g1)" stroke="#3a1f0c" stroke-width="2"/><rect x="8" y="30" width="48" height="24" rx="3" fill="url(#g1)" stroke="#3a1f0c" stroke-width="2"/><path d="M8 32h48" stroke="#d8b45a" stroke-width="4"/><path d="M20 12v42M44 12v42" stroke="#d8b45a" stroke-width="3"/><rect x="27" y="30" width="10" height="12" rx="2" fill="#e8c878" stroke="#3a1f0c" stroke-width="1.6"/><circle cx="32" cy="35" r="1.8" fill="#3a1f0c"/></svg><span><b>Baú do Tesouro</b><small>Enciclopédia ilustrada</small></span></a>
+  <button class="tb" id="bk" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span>Voltar</span></button>
+  <a class="tb" href="#/" aria-label="Início"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>Início</span></a>
+  <a class="tb" href="#/busca" aria-label="Procurar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Procurar</span></a>
+  <button class="tb" id="cfg" aria-label="Letra, cores e voz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19l5-14 5 14M5 14h6"/><path d="M14 19l3.5-9 3.5 9M15.2 16h4.6"/></svg><span>Letra</span></button>
+</div></header>
+<main id="view" tabindex="-1"><p class="loading">Abrindo o baú…</p></main>
+<script src="app.js"></script>
+</body>
+</html>
