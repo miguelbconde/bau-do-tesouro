@@ -167,7 +167,7 @@ h3{font-size:1.15rem}
 .art h1{margin:.1rem 0 .4rem}
 .orig{color:var(--muted);font-size:.95rem}
 .orig i{font-family:var(--read)}
-.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin:1.1rem 0 1.4rem}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:28rem;gap:.55rem;margin:1.1rem 0 1.4rem}
 .actions .btn{min-height:66px;flex-direction:column;gap:.2rem;font-size:.86rem;border-radius:18px;padding:.4rem}
 .actions .btn svg{width:1.65rem;height:1.65rem}
 .facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));gap:.55rem;margin:0 0 1.6rem;padding:0}
@@ -291,3 +291,6 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .hero::after{z-index:1}.hero .tx{z-index:2}
 .badge{z-index:1}
 .ph{background:var(--surface2)}
+.edtag{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.85rem;color:#7d1f3a;background:#fbe9ee;border-radius:999px;padding:.35rem .9rem;margin:0 0 1rem}
+:root[data-theme=dark] .edtag{background:#3b1a24;color:#f6c6d3}
+.body.ed>p:first-child{font-size:1.12em}

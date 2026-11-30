@@ -139,6 +139,7 @@ const COLS={
   obras:{t:'Obras-primas da arte',sub:'Pinturas, esculturas e gravuras, dos clássicos aos modernos',f:m=>has(m,'obra')&&m.img},
   artistas:{t:'Artistas plásticos',sub:'Pintores, escultores e fotógrafos',f:m=>m.s==='plasticas'&&(m.fl&1)},
   cantos:{t:'Para ouvir: cantos de aves',sub:'Toque no botão redondo dentro de cada verbete',f:m=>m.s==='aves'&&(m.fl&2)&&m.img},
+  leituras:{t:'Leituras do Sabichão',sub:'Verbetes reescritos com calma, como reportagem',f:m=>m.fl&16},
   arias:{t:'Árias para ouvir',sub:'As árias mais famosas, muitas com gravações históricas',f:m=>m.s==='opera'&&(m.fl&2)},
   cantores:{t:'Grandes vozes da ópera',sub:'Sopranos, tenores, barítonos e baixos lendários',f:m=>has(m,'cantor')},
   operas:{t:'As grandes óperas',sub:'De Monteverdi a Puccini, de Mozart a Carlos Gomes',f:m=>has(m,'operaobra')},
@@ -202,6 +203,7 @@ async function home(){
   <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
   <div class="sechead"><h2>Temas</h2><a class="more" href="#/temas">Todos ${I('next')}</a></div>
   <div class="themes">${SECS.map(themeTile).join('')}</div>
+  ${rail('leituras',COLS.leituras.t,S('leituras'),'#/colecao/leituras',COLS.leituras.sub)}
   ${rail('fofocas',COLS.fofocas.t,S('fofocas'),'#/colecao/fofocas',COLS.fofocas.sub)}
   ${rail('arias',COLS.arias.t,S('arias'),'#/colecao/arias',COLS.arias.sub)}
   ${rail('obras',COLS.obras.t,S('obras'),'#/colecao/obras',COLS.obras.sub)}
@@ -289,7 +291,7 @@ async function article(id){
   const imgs=e.im||[], au=e.au||[], hero=imgs[0];
   const fields=Object.entries(e.f||{}).filter(([k])=>k!=='Nome científico');
   const paras=[...(e.l||[]).map(p=>({p})),...(e.x||[]).flatMap(x=>[{h:x.h,lvl:x.lvl},...x.p.map(p=>({p}))])];
-  const body=paras.map(o=>o.h?`<h${o.lvl>2?3:2}>${esc(o.h)}</h${o.lvl>2?3:2}>`:`<p>${linkify(esc(o.p),e.see,id)}</p>`).join('');
+  const body=paras.map(o=>o.h?`<h${o.lvl>2?3:2}>${esc(o.h)}</h${o.lvl>2?3:2}>`:`<p>${linkify(esc(o.p),e.see,id).replace(/\*([^*<>]+)\*/g,'<em>$1</em>')}</p>`).join('');
   const seeL=(e.see||[]).map(x=>BYID.get(x)).filter(Boolean).slice(0,16);
   const sci=e.f&&e.f['Nome científico'];
   const en='https://en.wikipedia.org/wiki/'+encodeURIComponent(e.en.replace(/ /g,'_'));
@@ -301,7 +303,6 @@ async function article(id){
     <h1>${esc(e.t)}</h1>
     <div class="orig">${e.o?`Em inglês: <i>${esc(e.o)}</i>`:''}${sci?`${e.o?' · ':''}<i>${esc(sci)}</i>`:''}</div>
     <div class="actions">
-      <button class="btn pri" id="ler">${I('speak')} Ouvir</button>
       <button class="btn" id="fav">${favs.has(id)?I('heartf')+' Guardado':I('heart')+' Guardar'}</button>
       <a class="btn" href="#/acaso">${I('dice')} Outro</a>
     </div>
@@ -309,12 +310,12 @@ async function article(id){
     ${!au.length&&(e.sci||e.s==='opera')?`<div class="sound" id="findsong"><button class="play" aria-label="Procurar e tocar uma gravação">${I('search')}</button><span><b>${e.sci?'Procurar o canto desta ave':'Procurar uma gravação'}</b><small>Busca uma gravação no acervo livre do Wikimedia Commons</small></span></div>`:''}
     ${fields.length?`<dl class="facts">${fields.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
     <div id="countrybox"></div>
-    <div class="body" id="body">${body}</div>
+    ${e.ed?`<p class="edtag">${I('literatura')} Texto do Sabichão, escrito a partir da Wikipédia</p>`:''}<div class="body${e.ed?' ed':''}" id="body">${body}</div>
     ${e.go&&e.go.length?`<section class="gossip"><h2>${I('chat')} Bastidores e fofocas</h2>${e.go.map(p=>`<p>${linkify(esc(p),e.see,id)}</p>`).join('')}</section>`:''}
     ${imgs.length>1?`<div class="sechead"><h2>${e.s==='plasticas'&&(e.fl&1)?'Obras':'Imagens'} <small class="muted" style="font-size:.9rem">(${imgs.length-1})</small></h2></div><div class="gal${imgs.length>7?' gm':''}">${imgs.slice(1).map((g,k)=>`<button data-g="${k+1}"><img loading="lazy" src="${imgURL(g[0],500)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}">${g[1]?`<span>${esc(g[1])}</span>`:''}</button>`).join('')}</div>`:''}
     ${seeL.length?rail('see','Leia também',seeL,null,''):''}
     <nav class="pager"><a href="#/e/${encodeURIComponent(prev.id)}"><small>‹ Anterior</small><b>${esc(prev.t)}</b></a><a class="nx" href="#/e/${encodeURIComponent(next.id)}"><small>Próximo ›</small><b>${esc(next.t)}</b></a></nav>
-    <p class="src">Texto traduzido automaticamente do verbete <a href="${en}" target="_blank" rel="noopener">“${esc(e.en)}”</a> da Wikipédia em inglês (licença CC BY-SA 4.0). Imagens e sons: Wikimedia Commons; amplie uma imagem para ver os créditos. · <a href="https://pt.wikipedia.org/w/index.php?search=${encodeURIComponent(e.t)}" target="_blank" rel="noopener">Procurar na Wikipédia em português</a></p>
+    <p class="src">${e.ed?'Texto do Sabichão, com base no':'Texto traduzido automaticamente do'} verbete <a href="${en}" target="_blank" rel="noopener">“${esc(e.en)}”</a> da Wikipédia em inglês (licença CC BY-SA 4.0). Imagens e sons: Wikimedia Commons; amplie uma imagem para ver os créditos. · <a href="https://pt.wikipedia.org/w/index.php?search=${encodeURIComponent(e.t)}" target="_blank" rel="noopener">Procurar na Wikipédia em português</a></p>
   </article>`;
   bindRails();
   if(e.s==='paises') loadAlm().then(()=>{const P=ALM.paises,p=P.find(x=>x.id===id);if(!p||!$('#countrybox'))return;
@@ -323,7 +324,6 @@ async function article(id){
     $('#countrybox').innerHTML=`<dl class="facts">${[['Capital',esc(p.cap)],['Moeda',esc(p.moe)],['Área',`${n0(p.area)} km² · ${rk('area')}º do mundo`],['População',`${big(p.pop)} · ${rk('pop')}º do mundo`],p.pib?['PIB',`US$ ${big(p.pib)} · ${rk('pib')}º do mundo`]:null,p.pibpc?['PIB por pessoa',`US$ ${n0(p.pibpc)}`]:null,p.idh?['IDH',`${n1(p.idh,3)} · ${rk('idh')}º`]:null,p.ddi?['Código de telefone',esc(p.ddi)]:null].filter(Boolean).map(([k,v])=>`<div class="fact"><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
     <p><a class="btn" href="#/almanaque?v=comparar">${I('globe')} Comparar com outro país</a></p>`}).catch(()=>{});
   $('#fav').onclick=()=>{toggleFav(id);$('#fav').innerHTML=favs.has(id)?I('heartf')+' Guardado':I('heart')+' Guardar';toast(favs.has(id)?'Guardado':'Retirado dos guardados')};
-  $('#ler').onclick=()=>readAloud(e);
   $$('[data-g]').forEach(b=>b.onclick=()=>lightbox(imgs,+b.dataset.g));
   let player=null;
   $$('.play[data-a]').forEach(b=>b.onclick=()=>{
@@ -431,14 +431,12 @@ function settings(){
   view().innerHTML=`<div class="art"><h1>Ajustes</h1><p class="lede">Deixe o Baú do jeito mais confortável para ler.</p>
   <section class="panel" style="margin-top:1.2rem"><h2>Tamanho da letra</h2><div class="row"><button class="btn" data-fs="-2" aria-label="Diminuir letra">A−</button><b id="fsv" style="min-width:5rem;text-align:center"></b><button class="btn" data-fs="2" aria-label="Aumentar letra">A+</button></div><p class="preview">Assim fica o texto dos verbetes: o joão-de-barro constrói sua casa de barro em forma de forno.</p></section>
   <section class="panel"><h2>Cores</h2><div class="row"><button class="btn" data-th="light">Fundo claro</button><button class="btn" data-th="dark">Fundo escuro</button></div></section>
-  <section class="panel"><h2>Velocidade da voz</h2><div class="row">${[[0.75,'Bem devagar'],[0.9,'Calma'],[1.05,'Normal']].map(([v,l])=>`<button class="btn" data-r="${v}">${l}</button>`).join('')}</div><div class="row" style="margin-top:.7rem"><button class="btn pri" id="testv">${I('speak')} Ouvir um teste</button></div></section>
   <section class="panel"><h2>Instalar no celular ou tablet</h2><p><b>Android:</b> no Chrome, toque nos três pontinhos ⋮ e escolha “Instalar app”.</p><p><b>iPhone e iPad:</b> no Safari, toque em Compartilhar e escolha “Adicionar à Tela de Início”.</p></section>
   <section class="panel"><h2>Sobre o Baú</h2><p>${fmt(IDX.length)} verbetes em ${SECS.length} temas. Os textos foram traduzidos automaticamente da Wikipédia em inglês (licença CC BY-SA 4.0); nomes de aves, plantas, bichos, filmes e obras de arte foram revisados à mão. Imagens e sons vêm do Wikimedia Commons e precisam de internet.</p></section></div>`;
   const r=()=>{$('#fsv').textContent=Math.round(prefs.fs/20*100)+'%';$$('[data-th]').forEach(b=>b.classList.toggle('on',b.dataset.th===prefs.theme));$$('[data-r]').forEach(b=>b.classList.toggle('on',+b.dataset.r===prefs.rate))};
   $$('[data-fs]').forEach(b=>b.onclick=()=>{prefs.fs=Math.min(34,Math.max(16,prefs.fs+(+b.dataset.fs)));store.set('fs',prefs.fs);applyPrefs();r()});
   $$('[data-th]').forEach(b=>b.onclick=()=>{prefs.theme=b.dataset.th;store.set('theme',prefs.theme);applyPrefs();r()});
   $$('[data-r]').forEach(b=>b.onclick=()=>{prefs.rate=+b.dataset.r;store.set('rate',prefs.rate);r()});
-  $('#testv').onclick=()=>{if(!('speechSynthesis' in window))return toast('Este aparelho não lê em voz alta');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Bom dia! Esta é a voz que vai ler os verbetes para você.');u.lang='pt-BR';const v=ptVoice();if(v)u.voice=v;u.rate=prefs.rate;speechSynthesis.speak(u)};
   r();
 }
 
@@ -676,7 +674,6 @@ async function start(){
   $$('.tabs a,.appbar .tb').forEach(a=>a.innerHTML=I(a.dataset.i)+a.innerHTML);
   try{await loadIndex()}catch(e){view().innerHTML='<p class="empty">Não consegui abrir o acervo. Recarregue a página.</p>';return}
   addEventListener('hashchange',route);route();
-  if('speechSynthesis' in window) speechSynthesis.getVoices();
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) {navigator.serviceWorker.register('sw.js').then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{});let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl)return;rl=true;location.reload()})}
 }
 start();
