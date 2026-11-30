@@ -63,8 +63,9 @@ async function loadIndex(){
   IDX=j.e.map((e,i)=>{const o={id:e[0],t:e[1],o:e[2],s:e[3],img:e[4],y:e[5],fl:e[6],bd:e[7],sd:e[8],ch:e[9],k:e[10]||''};BYID.set(o.id,o);(BYSEC[o.s]||(BYSEC[o.s]=[])).push(o);NORM[i]=norm(o.t)+' | '+norm(o.o);return o});
   for(const k in BYSEC) BYSEC[k].sort((a,b)=>a.t.localeCompare(b.t,'pt'));
 }
-const chunk=n=>{if(!CH.has(n))CH.set(n,fetch(`data/c/${n}.json?v=${DV}`).then(r=>r.json()));return CH.get(n)};
-async function entry(id){const m=BYID.get(id);if(!m)return null;const c=await chunk(m.ch);return c[id]?{...m,...c[id]}:null}
+const chunk=n=>{if(!CH.has(n))CH.set(n,fetch(`data/c/${n}.json?v=${DV}`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}));return CH.get(n)};
+async function entry(id){const m=BYID.get(id);if(!m)return null;let c=await chunk(m.ch).catch(()=>({}));if(c[id])return {...m,...c[id]};
+  CH.clear();const n=Math.max(...IDX.map(x=>x.ch))+1;for(let k=0;k<n;k++){c=await chunk(k).catch(()=>({}));if(c[id])return {...m,...c[id]}}return null}
 const sec=id=>SECS.find(s=>s.id===id)||{id,name:id,c:'#555'};
 
 /* ---------- imagens e sons (Wikimedia Commons) ---------- */
@@ -676,7 +677,7 @@ async function start(){
   try{await loadIndex()}catch(e){view().innerHTML='<p class="empty">Não consegui abrir o acervo. Recarregue a página.</p>';return}
   addEventListener('hashchange',route);route();
   if('speechSynthesis' in window) speechSynthesis.getVoices();
-  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) {navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl)return;rl=true;location.reload()})}
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) {navigator.serviceWorker.register('sw.js').then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{});let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl)return;rl=true;location.reload()})}
 }
 start();
 }
