@@ -44,6 +44,7 @@ const P={
  bau:'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8l10-5M8 14h3M16 14h.01"/><circle cx="16" cy="14" r="2"/>',
  ciencias:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 001.8 3h10.4a2 2 0 001.8-3l-5-9V3"/><path d="M7.5 14h9"/>',
  ideias:'<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/>',
+ opera:'<path d="M4 4h16v6a8 8 0 01-16 0z"/><path d="M8.5 9.5h.01M15.5 9.5h.01M9 13.5c1.8 1.4 4.2 1.4 6 0"/>',
  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
  puzzle:'<path d="M10 4a2 2 0 114 0v2h4v4h-2a2 2 0 100 4h2v4h-4v-2a2 2 0 10-4 0v2H6v-4h2a2 2 0 100-4H6V6h4z"/>',
  chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
@@ -137,6 +138,9 @@ const COLS={
   obras:{t:'Obras-primas da arte',sub:'Pinturas, esculturas e gravuras, dos clássicos aos modernos',f:m=>has(m,'obra')&&m.img},
   artistas:{t:'Artistas plásticos',sub:'Pintores, escultores e fotógrafos',f:m=>m.s==='plasticas'&&(m.fl&1)},
   cantos:{t:'Para ouvir: cantos de aves',sub:'Toque no botão redondo dentro de cada verbete',f:m=>m.s==='aves'&&(m.fl&2)&&m.img},
+  arias:{t:'Árias para ouvir',sub:'As árias mais famosas, muitas com gravações históricas',f:m=>m.s==='opera'&&(m.fl&2)},
+  cantores:{t:'Grandes vozes da ópera',sub:'Sopranos, tenores, barítonos e baixos lendários',f:m=>has(m,'cantor')},
+  operas:{t:'As grandes óperas',sub:'De Monteverdi a Puccini, de Mozart a Carlos Gomes',f:m=>has(m,'operaobra')},
   fofocas:{t:'Fofocas de Hollywood',sub:'Casamentos, brigas, escândalos e bastidores das estrelas',f:m=>has(m,'fofoca')},
   antigos:{t:'Grécia e Roma',sub:'Deuses, heróis, filósofos e imperadores',f:m=>m.s==='antiguidade'&&m.img},
   memoria:{t:'Baú da memória',sub:'Rádio, TV, quadrinhos, marcas e música de antigamente',f:m=>m.s==='bau'&&m.img}
@@ -178,7 +182,7 @@ function factCard(){
   return `<div class="fact-card" id="fact"><span class="q">?</span><div><span class="lbl">VOCÊ SABIA?</span><p>${f}</p><div class="row"><button class="btn" id="morefact">${I('dice')} Outra curiosidade</button></div></div></div>`;
 }
 function bindFact(){const b=$('#morefact');if(b)b.onclick=()=>{const f=randomFact();if(f)$('#fact p').innerHTML=f}}
-const OPENING=['aves','plantas','ecologia','animais','plasticas','cinema','literatura','artes','bau','antiguidade','arqueologia','cotidiano'];
+const OPENING=['opera','aves','plantas','ecologia','animais','plasticas','cinema','literatura','artes','bau','antiguidade','arqueologia','cotidiano'];
 async function home(){
   setTitle('');
   const d=new Date(),h=d.getHours(), saud=h<5?'Boa noite':h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
@@ -198,6 +202,7 @@ async function home(){
   <div class="sechead"><h2>Temas</h2><a class="more" href="#/temas">Todos ${I('next')}</a></div>
   <div class="themes">${SECS.map(themeTile).join('')}</div>
   ${rail('fofocas',COLS.fofocas.t,S('fofocas'),'#/colecao/fofocas',COLS.fofocas.sub)}
+  ${rail('arias',COLS.arias.t,S('arias'),'#/colecao/arias',COLS.arias.sub)}
   ${rail('obras',COLS.obras.t,S('obras'),'#/colecao/obras',COLS.obras.sub)}
   ${rail('antigos',COLS.antigos.t,S('antigos'),'#/colecao/antigos',COLS.antigos.sub)}
   ${rail('estrelas',COLS.estrelas.t,S('estrelas'),'#/colecao/estrelas',COLS.estrelas.sub)}
@@ -298,8 +303,8 @@ async function article(id){
       <button class="btn" id="fav">${favs.has(id)?I('heartf')+' Guardado':I('heart')+' Guardar'}</button>
       <a class="btn" href="#/acaso">${I('dice')} Outro</a>
     </div>
-    ${au.slice(0,3).map((a,k)=>`<div class="sound"><button class="play" data-a="${k}" aria-label="Tocar">${I('play')}</button><span><b>${esc(a[1]||(e.s==='aves'?'Canto e chamados':'Ouça uma gravação'))}</b><small>Toque para ouvir · Wikimedia Commons</small></span></div>`).join('')}
-    ${!au.length&&e.sci?`<div class="sound" id="findsong"><button class="play" aria-label="Procurar e tocar o canto">${I('search')}</button><span><b>Procurar o canto desta ave</b><small>Busca uma gravação no acervo livre do Wikimedia Commons</small></span></div>`:''}
+    ${au.slice(0,3).map((a,k)=>`<div class="sound"><button class="play" data-a="${k}" aria-label="Tocar">${I('play')}</button><span><b>${esc(a[1]||(e.s==='aves'?'Canto e chamados':e.s==='opera'?nomeAudio(a[0]):'Ouça uma gravação'))}</b><small>Toque para ouvir · Wikimedia Commons</small></span></div>`).join('')}
+    ${!au.length&&(e.sci||e.s==='opera')?`<div class="sound" id="findsong"><button class="play" aria-label="Procurar e tocar uma gravação">${I('search')}</button><span><b>${e.sci?'Procurar o canto desta ave':'Procurar uma gravação'}</b><small>Busca uma gravação no acervo livre do Wikimedia Commons</small></span></div>`:''}
     ${fields.length?`<dl class="facts">${fields.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
     <div id="countrybox"></div>
     <div class="body" id="body">${body}</div>
@@ -334,18 +339,19 @@ async function article(id){
     if(fs._a){if(fs._a.paused){fs._a.play();b.innerHTML=I('pause')}else{fs._a.pause();b.innerHTML=I('play')}return}
     lab.textContent='Procurando…';
     try{
-      const q=`"${e.sci.replace(/"/g,'')}" filemime:audio`;
+      const q=`"${(e.sci||e.o||e.t).replace(/\s*\(.*\)$/,'').replace(/"/g,'')}" filemime:audio`;
       const r=await fetch(`https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=8&gsrsearch=${encodeURIComponent(q)}&prop=imageinfo&iiprop=url|mime`).then(r=>r.json());
       const pg=Object.values(r.query?.pages||{}).filter(p=>p.imageinfo&&/audio|ogg/.test(p.imageinfo[0].mime)).sort((a,b)=>(a.index||0)-(b.index||0));
-      if(!pg.length){lab.textContent='Nenhuma gravação encontrada';sm.textContent='O acervo ainda não tem o canto desta ave.';return}
+      if(!pg.length){lab.textContent='Nenhuma gravação encontrada';sm.textContent=e.sci?'O acervo ainda não tem o canto desta ave.':'O acervo livre ainda não tem uma gravação disso.';return}
       const p=pg[0],url=p.imageinfo[0].url,name=url.split('/').pop(),mp3=url.replace('/wikipedia/commons/','/wikipedia/commons/transcoded/')+'/'+name+'.mp3';
       const a=new Audio();a.src=(/\.(ogg|oga|opus)$/i.test(name)&&!a.canPlayType('audio/ogg; codecs="vorbis"'))?mp3:url;a.onerror=()=>{if(a.src!==mp3){a.src=mp3;a.play().catch(()=>{})}};a.onended=()=>b.innerHTML=I('play');
-      fs._a=a;await a.play();b.innerHTML=I('pause');lab.textContent='Canto encontrado';
+      fs._a=a;await a.play();b.innerHTML=I('pause');lab.textContent=e.sci?'Canto encontrado':'Gravação encontrada';
       sm.innerHTML=`${esc(p.title.replace(/^File:/,''))} · <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(p.title)}" target="_blank" rel="noopener">créditos</a>`;
     }catch(err){lab.textContent='Sem conexão para procurar agora'}
   };
   window.scrollTo(0,0);
 }
+function nomeAudio(f){return decodeURIComponent(f.split('|')[1]||'').replace(/\.(ogg|oga|mp3|wav|flac|opus)$/i,'').replace(/_/g,' ')}
 function lightbox(imgs,k){
   stopReading();
   const box=document.createElement('div');box.className='lb';box.setAttribute('role','dialog');box.setAttribute('aria-label','Imagem ampliada');
@@ -439,7 +445,7 @@ function timeTravel(dec){
   setTitle('Viagem no tempo');dec=+dec||1950;
   const decs=[1900,1910,1920,1930,1940,1950,1960,1970,1980];
   const ev=IDX.filter(m=>m.y>=dec&&m.y<dec+10&&!(m.fl&1)), born=IDX.filter(m=>(m.fl&1)&&m.y>=dec&&m.y<dec+10);
-  const order=['cinema','bau','literatura','plasticas','antiguidade','artes','historia','ciencias','economia','minerio','arqueologia','ecologia','paises','cotidiano','ideias','vidas','aves','plantas','animais'];
+  const order=['cinema','opera','bau','literatura','plasticas','antiguidade','artes','historia','ciencias','economia','minerio','arqueologia','ecologia','paises','cotidiano','ideias','vidas','aves','plantas','animais'];
   const g={};for(const m of ev)(g[m.s]||(g[m.s]=[])).push(m);
   view().innerHTML=`<h1>Viagem no tempo</h1><p class="lede">Escolha uma década e veja os filmes, livros, obras, invenções e acontecimentos daqueles anos.</p>
   <div class="chips">${decs.map(x=>`<a class="chip ${x===dec?'on':''}" href="#/tempo/${x}">Anos ${x}</a>`).join('')}</div>
@@ -604,7 +610,8 @@ async function wordsearch(){
     'Rios':()=>ALM.rios.map(r=>r.n.replace(/^(Rio|rio)\s+/,'')),
     'Grécia e Roma':()=>IDX.filter(m=>m.s==='antiguidade'&&(m.fl&1)).map(m=>m.t),
     'Estrelas de Hollywood':()=>IDX.filter(m=>has(m,'estrela')).map(m=>m.t.split(' ').slice(-1)[0]),
-    'Países':()=>ALM.paises.map(p=>p.n)};
+    'Países':()=>ALM.paises.map(p=>p.n),
+    'Ópera':()=>IDX.filter(m=>m.s==='opera'&&(m.fl&1)).map(m=>m.t.split(' ').slice(-1)[0])};
   const tn=R(Object.keys(themesWS));
   const clean=w=>w.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'');
   const cand=[...new Set(themesWS[tn]().filter(w=>w&&!/\s/.test(w.trim())).map(clean).filter(w=>w.length>=4&&w.length<=10))];
