@@ -54,16 +54,16 @@ const P={
 const I=(n,c='i')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${P[n]||P.grid}</svg>`;
 
 /* ---------- dados ---------- */
-let IDX=[], SECS=[], BYID=new Map(), BYSEC={}, NORM=[];
+let DV='', IDX=[], SECS=[], BYID=new Map(), BYSEC={}, NORM=[];
 const CH=new Map();
 async function loadIndex(){
-  const j=await (await fetch('data/index.json')).json();
+  const j=await (await fetch('data/index.json',{cache:'no-cache'})).json(); DV=j.v||'';
   SECS=j.secs;
   for(const s of SECS) BYSEC[s.id]=[];
   IDX=j.e.map((e,i)=>{const o={id:e[0],t:e[1],o:e[2],s:e[3],img:e[4],y:e[5],fl:e[6],bd:e[7],sd:e[8],ch:e[9],k:e[10]||''};BYID.set(o.id,o);(BYSEC[o.s]||(BYSEC[o.s]=[])).push(o);NORM[i]=norm(o.t)+' | '+norm(o.o);return o});
   for(const k in BYSEC) BYSEC[k].sort((a,b)=>a.t.localeCompare(b.t,'pt'));
 }
-const chunk=n=>{if(!CH.has(n))CH.set(n,fetch(`data/c/${n}.json`).then(r=>r.json()));return CH.get(n)};
+const chunk=n=>{if(!CH.has(n))CH.set(n,fetch(`data/c/${n}.json?v=${DV}`).then(r=>r.json()));return CH.get(n)};
 async function entry(id){const m=BYID.get(id);if(!m)return null;const c=await chunk(m.ch);return c[id]?{...m,...c[id]}:null}
 const sec=id=>SECS.find(s=>s.id===id)||{id,name:id,c:'#555'};
 
@@ -79,7 +79,7 @@ function imgURL(f,w){
 const audURL=f=>{const [h,name]=f.split('|');const n=encodeURIComponent(name);return{orig:`https://upload.wikimedia.org/wikipedia/commons/${h[0]}/${h}/${n}`,mp3:`https://upload.wikimedia.org/wikipedia/commons/transcoded/${h[0]}/${h}/${n}/${n}.mp3`}};
 const bg=(f,w)=>f?`background-image:url('${imgURL(f,w).replace(/'/g,'%27')}');`:'';
 function imgFail(el){ if(el.dataset.f&&!el.dataset.tried){el.dataset.tried=1;el.src=imgURL(el.dataset.f,0)} else {const p=el.closest('.cover,.gal button');if(p)p.style.display='none'} }
-document.addEventListener('error',ev=>{if(ev.target.tagName==='IMG'&&ev.target.dataset.f!==undefined)imgFail(ev.target)},true);
+document.addEventListener('error',ev=>{const t=ev.target;if(t.tagName!=='IMG')return;if(t.classList.contains('bgimg')){t.remove();return}if(t.dataset.f!==undefined)imgFail(t)},true);
 
 /* ---------- preferências ---------- */
 const prefs={fs:store.get('fs',20),theme:store.get('theme','light'),rate:store.get('rate',0.9)};
@@ -100,11 +100,11 @@ const initial=t=>(t.replace(/^(o|a|os|as|the)\s+/i,'').match(/[A-Za-zÀ-ÿ0-9]/)
 function card(m){
   const s=sec(m.s); const ini=esc(initial(m.t));
   if(!m.img) return `<a class="card tcard" href="#/e/${encodeURIComponent(m.id)}" style="--c:${hue(m.t)}"><div class="ph name"><span class="ini">${ini}</span><span class="nm"><b>${esc(m.t)}</b><small>${esc(m.sd&&!m.t.includes(m.sd)?m.sd:s.name)}</small></span></div></a>`;
-  return `<a class="card" href="#/e/${encodeURIComponent(m.id)}"><div class="ph" style="${bg(m.img,500)}">${m.fl&2?`<span class="badge">${I('note')} som</span>`:''}</div><div class="tx"><b>${esc(m.t)}</b><small>${esc(m.sd||s.name)}</small></div></a>`;
+  return `<a class="card" href="#/e/${encodeURIComponent(m.id)}"><div class="ph"><img class="bgimg" loading="lazy" decoding="async" src="${imgURL(m.img,330)}" alt="">${m.fl&2?`<span class="badge">${I('note')} som</span>`:''}</div><div class="tx"><b>${esc(m.t)}</b><small>${esc(m.sd||s.name)}</small></div></a>`;
 }
 function row(m,showSec){
   const s=sec(m.s);
-  return `<li><a href="#/e/${encodeURIComponent(m.id)}"><span class="th" style="${m.img?bg(m.img,330):'background:'+hue(m.t)}">${m.img?'':esc(initial(m.t))}</span><span><b>${esc(m.t)}</b><small>${showSec?esc(s.name)+(m.sd?' · ':''):''}${esc(m.sd||'')}</small></span></a></li>`;
+  return `<li><a href="#/e/${encodeURIComponent(m.id)}"><span class="th" style="${m.img?'':'background:'+hue(m.t)}">${m.img?`<img class="bgimg" loading="lazy" decoding="async" src="${imgURL(m.img,250)}" alt="">`:esc(initial(m.t))}</span><span><b>${esc(m.t)}</b><small>${showSec?esc(s.name)+(m.sd?' · ':''):''}${esc(m.sd||'')}</small></span></a></li>`;
 }
 function rail(id,title,items,more,sub){
   if(!items.length) return '';
@@ -149,8 +149,8 @@ const COLS={
 /* ---------- páginas ---------- */
 /* ---------- almanaque: dados e curiosidades ---------- */
 let ALM=null, GEO=null;
-const loadAlm=async()=>ALM||(ALM=await (await fetch('data/almanaque.json')).json());
-const loadGeo=async()=>GEO||(GEO=await (await fetch('data/geo.json')).json());
+const loadAlm=async()=>ALM||(ALM=await (await fetch('data/almanaque.json?v='+DV)).json());
+const loadGeo=async()=>GEO||(GEO=await (await fetch('data/geo.json?v='+DV)).json());
 const n0=x=>x==null?'—':Math.round(x).toLocaleString('pt-BR');
 const n1=(x,d=1)=>x==null?'—':x.toLocaleString('pt-BR',{maximumFractionDigits:d});
 const big=x=>{if(x==null)return'—';if(x>=1e12)return n1(x/1e12)+' trilhões';if(x>=1e9)return n1(x/1e9)+' bilhões';if(x>=1e6)return n1(x/1e6)+' milhões';return n0(x)};
@@ -195,7 +195,7 @@ async function home(){
   const first=e&&e.l&&e.l[0]?e.l[0].split(/(?<=[.!?])\s+/).slice(0,2).join(' '):'';
   view().innerHTML=`
   <div class="hi"><div class="date">${saud}! ${DIAS[d.getDay()]}, ${d.getDate()} de ${MESES[d.getMonth()]}</div></div>
-  <a class="hero" href="#/e/${encodeURIComponent(day.id)}" style="${bg(day.img,1280)}"><div class="tx"><span class="tag">${esc(sec(day.s).name)}</span><b>${esc(day.t)}</b><span class="sub">${esc(first)}</span></div></a>
+  <a class="hero" href="#/e/${encodeURIComponent(day.id)}"><img class="bgimg" fetchpriority="high" decoding="async" src="${imgURL(day.img,960)}" alt=""><div class="tx"><span class="tag">${esc(sec(day.s).name)}</span><b>${esc(day.t)}</b><span class="sub">${esc(first)}</span></div></a>
   <div class="row" style="margin-top:1rem"><a class="btn pri" href="#/e/${encodeURIComponent(day.id)}">Ler este verbete ${I('next')}</a><button class="btn" id="another">${I('dice')} Outro ao acaso</button></div>
   ${factCard()}
   <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
@@ -215,7 +215,7 @@ async function home(){
 }
 function themeTile(s){
   const im=themeImage(s);
-  return `<a class="theme" href="#/t/${s.id}" style="--c:${s.c};${bg(im,500)}"><div class="tx"><span class="ic">${I(s.id)}</span><span><b>${esc(s.name)}</b><small>${fmt((BYSEC[s.id]||[]).length)} verbetes</small></span></div></a>`;
+  return `<a class="theme" href="#/t/${s.id}" style="--c:${s.c}">${im?`<img class="bgimg" loading="lazy" decoding="async" src="${imgURL(im,330)}" alt="">`:''}<div class="tx"><span class="ic">${I(s.id)}</span><span><b>${esc(s.name)}</b><small>${fmt((BYSEC[s.id]||[]).length)} verbetes</small></span></div></a>`;
 }
 function themes(){
   setTitle('Temas');
@@ -233,7 +233,7 @@ function theme(id,params){
   const feat=all.filter(m=>m.img&&(m.fl&8));
   const cols=Object.entries(COLS).filter(([k,c])=>all.some(m=>c.f(m)&&m.s===id)&&all.filter(c.f).length>=6);
   view().innerHTML=`
-  <header class="banner" style="--c:${s.c};${bg(themeImage(s),1280)}"><div class="tx"><small>${fmt(all.length)} verbetes</small><h1>${esc(s.name)}</h1><p>${esc(s.desc)}</p></div></header>
+  <header class="banner" style="--c:${s.c}">${(()=>{const im=themeImage(s);return im?`<img class="bgimg" decoding="async" src="${imgURL(im,960)}" alt="">`:''})()}<div class="tx"><small>${fmt(all.length)} verbetes</small><h1>${esc(s.name)}</h1><p>${esc(s.desc)}</p></div></header>
   ${cols.map(([k,c])=>rail(k,c.t,pick(all.filter(c.f),14),'#/colecao/'+k,c.sub)).join('')}
   ${feat.length?rail('dest','Destaques',pick(feat,14),null,'Uma seleção que muda a cada visita'):''}
   <div class="sechead"><h2>Todos os verbetes</h2></div>
@@ -280,7 +280,8 @@ function linkify(html,see,self){
 async function article(id){
   view().innerHTML='<p class="loading">Abrindo…</p>';
   const e=await entry(id);
-  if(!e){view().innerHTML='<p class="empty">Verbete não encontrado.</p>';return}
+  if(!e){ if(!sessionStorage.getItem('reidx')){sessionStorage.setItem('reidx','1');location.reload();return} view().innerHTML='<p class="empty">Verbete não encontrado.</p>';return}
+  sessionStorage.removeItem('reidx');
   setTitle(e.t); pushHist(id);
   const s=sec(e.s), list=BYSEC[e.s], pos=list.findIndex(x=>x.id===id);
   const prev=list[(pos-1+list.length)%list.length], next=list[(pos+1)%list.length];
@@ -473,7 +474,7 @@ const loadLeaflet=()=>LL||(LL=new Promise((ok,ko)=>{const l=document.createEleme
 async function mapPage(params){
   setTitle('Mapa-múndi');const f=params.get('s')||'';
   view().innerHTML=`<h1>Mapa-múndi</h1><p class="lede">Aproxime com dois dedos ou com os botões + e −. Toque num ponto para abrir o verbete.</p><div class="chips" id="mf"></div><div id="map"></div>`;
-  const [geo]=await Promise.all([fetch('data/geo.json').then(r=>r.json()),loadLeaflet()]);
+  const [geo]=await Promise.all([fetch('data/geo.json?v='+DV).then(r=>r.json()),loadLeaflet()]);
   const ss=SECS.filter(s=>geo.some(g=>BYID.get(g[0])?.s===s.id));
   $('#mf').innerHTML=`<a class="chip ${f?'':'on'}" href="#/mapa">Todos</a>`+ss.map(s=>`<a class="chip ${s.id===f?'on':''}" href="#/mapa?s=${s.id}"><span class="dot" style="background:${s.c}"></span>${esc(s.name)}</a>`).join('');
   const map=L.map('map',{worldCopyJump:true}).setView([0,-30],2);
@@ -675,7 +676,7 @@ async function start(){
   try{await loadIndex()}catch(e){view().innerHTML='<p class="empty">Não consegui abrir o acervo. Recarregue a página.</p>';return}
   addEventListener('hashchange',route);route();
   if('speechSynthesis' in window) speechSynthesis.getVoices();
-  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) navigator.serviceWorker.register('sw.js').catch(()=>{});
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) {navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl)return;rl=true;location.reload()})}
 }
 start();
 }

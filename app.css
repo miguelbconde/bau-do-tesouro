@@ -283,3 +283,11 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 @media(max-width:600px){.gal.gm{grid-template-columns:1fr 1fr}}
 .muted{color:var(--muted)}
 @media(max-width:1199px){body.sub .logo span{display:none}}
+
+/* imagens como <img> preguiçosas (carregam só quando aparecem) */
+.ph,.th,.hero,.theme,.banner{position:relative;overflow:hidden}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.theme::before,.banner::before{z-index:1}.theme .tx,.banner .tx{z-index:2}
+.hero::after{z-index:1}.hero .tx{z-index:2}
+.badge{z-index:1}
+.ph{background:var(--surface2)}
