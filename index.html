@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Baú do Tesouro — Enciclopédia ilustrada</title>
+<title>Sabichão — Enciclopédia ilustrada</title>
 <meta name="description" content="Enciclopédia ilustrada em português para ler com calma: aves, plantas, cinema, artes, literatura, história, países e o baú da memória.">
 <meta name="theme-color" content="#f4f4f2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Baú do Tesouro">
+<meta name="apple-mobile-web-app-title" content="Sabichão">
 <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app.css">
 <script>try{var t=JSON.parse(localStorage.getItem('bau:theme'));var f=JSON.parse(localStorage.getItem('bau:fs'));if(t==='dark')document.documentElement.dataset.theme='dark';if(f)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
@@ -18,14 +18,16 @@
 <body>
 <header class="appbar"><div class="in">
   <button class="back" id="bk" aria-label="Voltar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Voltar</button>
-  <a class="logo" href="#/" aria-label="Baú do Tesouro, início"><span class="mk"></span><span>Baú do Tesouro</span></a>
+  <a class="logo" href="#/" aria-label="Sabichão, início"><span class="mk">S</span><span>Sabichão</span></a>
   <nav class="tabs" aria-label="Navegação principal">
     <a href="#/" data-t="inicio" data-i="home">Início</a>
     <a href="#/temas" data-t="temas" data-i="grid">Temas</a>
+    <a href="#/almanaque" data-t="almanaque" data-i="globe">Almanaque</a>
+    <a href="#/jogos" data-t="jogos" data-i="puzzle">Jogos</a>
     <a href="#/busca" data-t="busca" data-i="search">Procurar</a>
-    <a href="#/guardados" data-t="guardados" data-i="heart">Guardados</a>
-    <a href="#/ajustes" data-t="ajustes" data-i="gear">Ajustes</a>
   </nav>
+  <a class="tb" href="#/guardados" data-i="heart" aria-label="Guardados"><span>Guardados</span></a>
+  <a class="tb" href="#/ajustes" data-i="gear" aria-label="Ajustes"><span>Ajustes</span></a>
 </div></header>
 <main id="view" tabindex="-1"><p class="loading">Abrindo o Baú…</p></main>
 <script src="app.js"></script>

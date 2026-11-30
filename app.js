@@ -1,4 +1,4 @@
-/* Baú do Tesouro — enciclopédia ilustrada (PWA) */
+/* Sabichão — enciclopédia ilustrada (PWA) */
 'use strict';
 {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -44,6 +44,10 @@ const P={
  bau:'<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M7 8l10-5M8 14h3M16 14h.01"/><circle cx="16" cy="14" r="2"/>',
  ciencias:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 001.8 3h10.4a2 2 0 001.8-3l-5-9V3"/><path d="M7.5 14h9"/>',
  ideias:'<path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+ puzzle:'<path d="M10 4a2 2 0 114 0v2h4v4h-2a2 2 0 100 4h2v4h-4v-2a2 2 0 10-4 0v2H6v-4h2a2 2 0 100-4H6V6h4z"/>',
+ chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ antiguidade:'<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M3 10l9-6 9 6z"/>',
  cotidiano:'<path d="M4 11h16a8 8 0 01-16 0zM12 3v2M8 4v2M16 4v2"/><path d="M8 21h8"/>'
 };
 const I=(n,c='i')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${P[n]||P.grid}</svg>`;
@@ -115,7 +119,7 @@ function pick(arr,n,seed){
 }
 const todayKey=()=>{const d=new Date();return `${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const daySeed=()=>{const d=new Date();return d.getFullYear()*1000+d.getMonth()*40+d.getDate()};
-const setTitle=t=>document.title=t?`${t} · Baú do Tesouro`:'Baú do Tesouro — Enciclopédia ilustrada';
+const setTitle=t=>document.title=t?`${t} · Sabichão`:'Sabichão — Enciclopédia ilustrada';
 const view=()=>$('#view');
 const photo=m=>m.img&&!/\.(svg|png|gif)$|map|mapa|locator|location|flag|diagram|chart|graph|logo|plot|scheme|structure/i.test(m.img);
 function themeImage(s){ // imagem representativa de cada tema, estável no dia
@@ -133,35 +137,76 @@ const COLS={
   obras:{t:'Obras-primas da arte',sub:'Pinturas, esculturas e gravuras, dos clássicos aos modernos',f:m=>has(m,'obra')&&m.img},
   artistas:{t:'Artistas plásticos',sub:'Pintores, escultores e fotógrafos',f:m=>m.s==='plasticas'&&(m.fl&1)},
   cantos:{t:'Para ouvir: cantos de aves',sub:'Toque no botão redondo dentro de cada verbete',f:m=>m.s==='aves'&&(m.fl&2)&&m.img},
+  fofocas:{t:'Fofocas de Hollywood',sub:'Casamentos, brigas, escândalos e bastidores das estrelas',f:m=>has(m,'fofoca')},
+  antigos:{t:'Grécia e Roma',sub:'Deuses, heróis, filósofos e imperadores',f:m=>m.s==='antiguidade'&&m.img},
   memoria:{t:'Baú da memória',sub:'Rádio, TV, quadrinhos, marcas e música de antigamente',f:m=>m.s==='bau'&&m.img}
 };
 
 /* ---------- páginas ---------- */
-function home(){
+/* ---------- almanaque: dados e curiosidades ---------- */
+let ALM=null, GEO=null;
+const loadAlm=async()=>ALM||(ALM=await (await fetch('data/almanaque.json')).json());
+const loadGeo=async()=>GEO||(GEO=await (await fetch('data/geo.json')).json());
+const n0=x=>x==null?'—':Math.round(x).toLocaleString('pt-BR');
+const n1=(x,d=1)=>x==null?'—':x.toLocaleString('pt-BR',{maximumFractionDigits:d});
+const big=x=>{if(x==null)return'—';if(x>=1e12)return n1(x/1e12)+' trilhões';if(x>=1e9)return n1(x/1e9)+' bilhões';if(x>=1e6)return n1(x/1e6)+' milhões';return n0(x)};
+const lnk=(id,t)=>id&&BYID.get(id)?`<a href="#/e/${encodeURIComponent(id)}">${esc(t)}</a>`:esc(t);
+const R=a=>a[Math.random()*a.length|0];
+function haversine(a,b,c,d){const r=x=>x*Math.PI/180,R6=6371;const dl=r(c-a),dn=r(d-b);const h=Math.sin(dl/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dn/2)**2;return 2*R6*Math.asin(Math.sqrt(h))}
+const rankOf=(arr,key,id)=>{const s=arr.filter(x=>x[key]).sort((a,b)=>b[key]-a[key]);return s.findIndex(x=>x.id===id)+1};
+function randomFact(){
+  if(!ALM) return null;
+  const P=ALM.paises.filter(p=>p.area&&p.pop);
+  const kinds=[
+    ()=>{const p=R(P);return `A moeda de ${lnk(p.id,p.n)} se chama <b>${esc(p.moe)}</b>, e a capital é <b>${esc(p.cap)}</b>.`},
+    ()=>{const [a,b]=[R(P),R(P)].sort((x,y)=>y.area-x.area);const r=a.area/b.area;if(r<1.5)return null;return `${lnk(a.id,a.n)} é <b>${n1(r)} vezes</b> maior que ${lnk(b.id,b.n)}: ${n0(a.area)} km² contra ${n0(b.area)} km².`},
+    ()=>{const p=R(P);const k=rankOf(P,'pop',p.id);return `${lnk(p.id,p.n)} tem cerca de <b>${big(p.pop)} de habitantes</b> — é o ${k}º país mais populoso desta lista.`},
+    ()=>{const p=R(P);const k=rankOf(P,'area',p.id);return `Com ${n0(p.area)} km², ${lnk(p.id,p.n)} é o <b>${k}º maior país</b> em território.`},
+    ()=>{const r=R(ALM.rios.slice(0,40));return `O ${lnk(r.id,r.n)} tem <b>${n0(r.km)} km</b> de comprimento e deságua em ${esc(r.foz)}.${r.af&&r.af.length>2?` Entre seus afluentes estão o ${esc(r.af[0])}, o ${esc(r.af[1])} e o ${esc(r.af[2])}.`:''}`},
+    ()=>{const m=R(ALM.montanhas.slice(0,30));return `O ${lnk(m.id,m.n)} tem <b>${n0(m.v)} metros</b> de altura — mais de ${Math.floor(m.v/396)} Pães de Açúcar empilhados.`},
+    ()=>{const x=R(ALM.inventos);return `Em <b>${x.y}</b>: ${esc(x.t)}`},
+    ()=>{const l=R(ALM.lagos.slice(0,25));return `O ${lnk(l.id,l.n)} cobre <b>${n0(l.v)} km²</b> de água.`},
+    ()=>{const i=R(ALM.ilhas.slice(0,25));return `A ilha ${lnk(i.id,i.n)} tem <b>${n0(i.v)} km²</b> — ${i.v>8.5e6/50?`a área do Brasil caberia nela ${n1(i.v/8510346,2)} vezes`:`cabem ${n0(8510346/i.v)} dela dentro do Brasil`}.`},
+    ()=>{if(!GEO)return null;const c=GEO.filter(g=>BYID.get(g[0])?.s==='paises');const a=R(c),b=R(c);if(a===b)return null;return `De ${lnk(a[0],BYID.get(a[0]).t)} a ${lnk(b[0],BYID.get(b[0]).t)} são <b>${n0(haversine(a[1],a[2],b[1],b[2]))} km</b> em linha reta.`},
+    ()=>{const [a,b]=[R(P),R(P)];if(!a.pib||!b.pib||a===b)return null;const [x,y]=a.pib>b.pib?[a,b]:[b,a];return `A economia de ${lnk(x.id,x.n)} (PIB de US$ ${big(x.pib)}) é <b>${n1(x.pib/y.pib)} vezes</b> a de ${lnk(y.id,y.n)}.`}
+  ];
+  for(let i=0;i<20;i++){const f=R(kinds)();if(f)return f}
+  return null;
+}
+function factCard(){
+  const f=randomFact(); if(!f) return '';
+  return `<div class="fact-card" id="fact"><span class="q">?</span><div><span class="lbl">VOCÊ SABIA?</span><p>${f}</p><div class="row"><button class="btn" id="morefact">${I('dice')} Outra curiosidade</button></div></div></div>`;
+}
+function bindFact(){const b=$('#morefact');if(b)b.onclick=()=>{const f=randomFact();if(f)$('#fact p').innerHTML=f}}
+const OPENING=['aves','plantas','ecologia','animais','plasticas','cinema','literatura','artes','bau','antiguidade','arqueologia','cotidiano'];
+async function home(){
   setTitle('');
   const d=new Date(),h=d.getHours(), saud=h<5?'Boa noite':h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
-  const pool=IDX.filter(m=>photo(m)&&(m.fl&8));
-  const day=pick(pool,1,daySeed())[0]||IDX[0];
+  const pool=IDX.filter(m=>OPENING.includes(m.s)&&photo(m));
+  const day=R(pool.length?pool:IDX);
+  await Promise.all([loadAlm().catch(()=>null),loadGeo().catch(()=>null)]);
+  const e=await entry(day.id).catch(()=>null);
   const born=IDX.filter(m=>m.bd===todayKey());
   const S=k=>{const c=COLS[k];const L=IDX.filter(c.f);const P=L.filter(photo);return pick(P.length>=8?P:L,14)};
+  const first=e&&e.l&&e.l[0]?e.l[0].split(/(?<=[.!?])\s+/).slice(0,2).join(' '):'';
   view().innerHTML=`
-  <section class="hi">
-    <div><div class="date">${DIAS[d.getDay()]}, ${d.getDate()} de ${MESES[d.getMonth()]}</div><h1>${saud}! O que vamos descobrir hoje?</h1></div>
-    <a class="searchbig" href="#/busca">${I('search')} Procure um nome, um bicho, um filme…</a>
-  </section>
-  <a class="hero" href="#/e/${encodeURIComponent(day.id)}" style="${bg(day.img,1280)}"><div class="tx"><span class="tag">Destaque do dia</span><b>${esc(day.t)}</b><span class="sub">${esc(sec(day.s).name)}${day.sd?' · '+esc(day.sd):''}</span></div></a>
-  <div class="row" style="margin-top:1rem"><a class="btn pri" href="#/acaso">${I('dice')} Me surpreenda</a><a class="btn" href="#/tempo">${I('clock')} Viagem no tempo</a></div>
+  <div class="hi"><div class="date">${saud}! ${DIAS[d.getDay()]}, ${d.getDate()} de ${MESES[d.getMonth()]}</div></div>
+  <a class="hero" href="#/e/${encodeURIComponent(day.id)}" style="${bg(day.img,1280)}"><div class="tx"><span class="tag">${esc(sec(day.s).name)}</span><b>${esc(day.t)}</b><span class="sub">${esc(first)}</span></div></a>
+  <div class="row" style="margin-top:1rem"><a class="btn pri" href="#/e/${encodeURIComponent(day.id)}">Ler este verbete ${I('next')}</a><button class="btn" id="another">${I('dice')} Outro ao acaso</button></div>
+  ${factCard()}
+  <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
   <div class="sechead"><h2>Temas</h2><a class="more" href="#/temas">Todos ${I('next')}</a></div>
   <div class="themes">${SECS.map(themeTile).join('')}</div>
-  ${rail('estrelas',COLS.estrelas.t,S('estrelas'),'#/colecao/estrelas',COLS.estrelas.sub)}
+  ${rail('fofocas',COLS.fofocas.t,S('fofocas'),'#/colecao/fofocas',COLS.fofocas.sub)}
   ${rail('obras',COLS.obras.t,S('obras'),'#/colecao/obras',COLS.obras.sub)}
-  ${rail('ladob',COLS.ladob.t,S('ladob'),'#/colecao/ladob',COLS.ladob.sub)}
+  ${rail('antigos',COLS.antigos.t,S('antigos'),'#/colecao/antigos',COLS.antigos.sub)}
+  ${rail('estrelas',COLS.estrelas.t,S('estrelas'),'#/colecao/estrelas',COLS.estrelas.sub)}
   ${rail('cantos',COLS.cantos.t,S('cantos'),'#/colecao/cantos',COLS.cantos.sub)}
   ${born.length?rail('hoje','Nasceram num dia como hoje',born.sort((a,b)=>a.y-b.y).slice(0,20),'#/hoje',`${d.getDate()} de ${MESES[d.getMonth()]}`):''}
+  ${rail('ladob',COLS.ladob.t,S('ladob'),'#/colecao/ladob',COLS.ladob.sub)}
   ${rail('memoria',COLS.memoria.t,S('memoria'),'#/colecao/memoria',COLS.memoria.sub)}
-  ${rail('acaso','Ao acaso',pick(IDX.filter(m=>m.img),14),'#/galeria','Uma gaveta aberta de surpresa')}
   <p class="foot">${fmt(IDX.length)} verbetes · textos traduzidos da Wikipédia (CC BY-SA 4.0) · imagens e sons do Wikimedia Commons</p>`;
-  bindRails();
+  bindRails(); bindFact(); $('#another').onclick=()=>home();
 }
 function themeTile(s){
   const im=themeImage(s);
@@ -256,13 +301,20 @@ async function article(id){
     ${au.slice(0,3).map((a,k)=>`<div class="sound"><button class="play" data-a="${k}" aria-label="Tocar">${I('play')}</button><span><b>${esc(a[1]||(e.s==='aves'?'Canto e chamados':'Ouça uma gravação'))}</b><small>Toque para ouvir · Wikimedia Commons</small></span></div>`).join('')}
     ${!au.length&&e.sci?`<div class="sound" id="findsong"><button class="play" aria-label="Procurar e tocar o canto">${I('search')}</button><span><b>Procurar o canto desta ave</b><small>Busca uma gravação no acervo livre do Wikimedia Commons</small></span></div>`:''}
     ${fields.length?`<dl class="facts">${fields.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
+    <div id="countrybox"></div>
     <div class="body" id="body">${body}</div>
-    ${imgs.length>1?`<div class="sechead"><h2>Imagens</h2></div><div class="gal">${imgs.slice(1).map((g,k)=>`<button data-g="${k+1}"><img loading="lazy" src="${imgURL(g[0],500)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}">${g[1]?`<span>${esc(g[1])}</span>`:''}</button>`).join('')}</div>`:''}
+    ${e.go&&e.go.length?`<section class="gossip"><h2>${I('chat')} Bastidores e fofocas</h2>${e.go.map(p=>`<p>${linkify(esc(p),e.see,id)}</p>`).join('')}</section>`:''}
+    ${imgs.length>1?`<div class="sechead"><h2>${e.s==='plasticas'&&(e.fl&1)?'Obras':'Imagens'} <small class="muted" style="font-size:.9rem">(${imgs.length-1})</small></h2></div><div class="gal${imgs.length>7?' gm':''}">${imgs.slice(1).map((g,k)=>`<button data-g="${k+1}"><img loading="lazy" src="${imgURL(g[0],500)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}">${g[1]?`<span>${esc(g[1])}</span>`:''}</button>`).join('')}</div>`:''}
     ${seeL.length?rail('see','Leia também',seeL,null,''):''}
     <nav class="pager"><a href="#/e/${encodeURIComponent(prev.id)}"><small>‹ Anterior</small><b>${esc(prev.t)}</b></a><a class="nx" href="#/e/${encodeURIComponent(next.id)}"><small>Próximo ›</small><b>${esc(next.t)}</b></a></nav>
     <p class="src">Texto traduzido automaticamente do verbete <a href="${en}" target="_blank" rel="noopener">“${esc(e.en)}”</a> da Wikipédia em inglês (licença CC BY-SA 4.0). Imagens e sons: Wikimedia Commons; amplie uma imagem para ver os créditos. · <a href="https://pt.wikipedia.org/w/index.php?search=${encodeURIComponent(e.t)}" target="_blank" rel="noopener">Procurar na Wikipédia em português</a></p>
   </article>`;
   bindRails();
+  if(e.s==='paises') loadAlm().then(()=>{const P=ALM.paises,p=P.find(x=>x.id===id);if(!p||!$('#countrybox'))return;
+    const rk=k=>rankOf(P,k,id);
+    $$('.art > dl.facts').forEach(x=>x.remove());
+    $('#countrybox').innerHTML=`<dl class="facts">${[['Capital',esc(p.cap)],['Moeda',esc(p.moe)],['Área',`${n0(p.area)} km² · ${rk('area')}º do mundo`],['População',`${big(p.pop)} · ${rk('pop')}º do mundo`],p.pib?['PIB',`US$ ${big(p.pib)} · ${rk('pib')}º do mundo`]:null,p.pibpc?['PIB por pessoa',`US$ ${n0(p.pibpc)}`]:null,p.idh?['IDH',`${n1(p.idh,3)} · ${rk('idh')}º`]:null,p.ddi?['Código de telefone',esc(p.ddi)]:null].filter(Boolean).map(([k,v])=>`<div class="fact"><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+    <p><a class="btn" href="#/almanaque?v=comparar">${I('globe')} Comparar com outro país</a></p>`}).catch(()=>{});
   $('#fav').onclick=()=>{toggleFav(id);$('#fav').innerHTML=favs.has(id)?I('heartf')+' Guardado':I('heart')+' Guardar';toast(favs.has(id)?'Guardado':'Retirado dos guardados')};
   $('#ler').onclick=()=>readAloud(e);
   $$('[data-g]').forEach(b=>b.onclick=()=>lightbox(imgs,+b.dataset.g));
@@ -387,7 +439,7 @@ function timeTravel(dec){
   setTitle('Viagem no tempo');dec=+dec||1950;
   const decs=[1900,1910,1920,1930,1940,1950,1960,1970,1980];
   const ev=IDX.filter(m=>m.y>=dec&&m.y<dec+10&&!(m.fl&1)), born=IDX.filter(m=>(m.fl&1)&&m.y>=dec&&m.y<dec+10);
-  const order=['cinema','bau','literatura','plasticas','artes','historia','ciencias','economia','minerio','arqueologia','ecologia','paises','cotidiano','ideias','vidas','aves','plantas','animais'];
+  const order=['cinema','bau','literatura','plasticas','antiguidade','artes','historia','ciencias','economia','minerio','arqueologia','ecologia','paises','cotidiano','ideias','vidas','aves','plantas','animais'];
   const g={};for(const m of ev)(g[m.s]||(g[m.s]=[])).push(m);
   view().innerHTML=`<h1>Viagem no tempo</h1><p class="lede">Escolha uma década e veja os filmes, livros, obras, invenções e acontecimentos daqueles anos.</p>
   <div class="chips">${decs.map(x=>`<a class="chip ${x===dec?'on':''}" href="#/tempo/${x}">Anos ${x}</a>`).join('')}</div>
@@ -424,15 +476,171 @@ async function mapPage(params){
   for(const [id,la,lo] of geo){const m=BYID.get(id);if(!m||(f&&m.s!==f))continue;L.marker([la,lo],{icon:ic(sec(m.s).c),title:m.t}).addTo(map).bindPopup(`<a href="#/e/${encodeURIComponent(id)}"><b>${esc(m.t)}</b></a><br>${esc(sec(m.s).name)}`)}
 }
 
+/* ---------- almanaque ---------- */
+async function almanac(params){
+  setTitle('Almanaque'); await Promise.all([loadAlm(),loadGeo()]);
+  const v=params.get('v')||'paises';
+  const tabs=[['paises','Países'],['moedas','Capitais e moedas'],['rios','Rios'],['montanhas','Montanhas'],['agua','Lagos, ilhas e desertos'],['inventos','Invenções e descobertas'],['distancias','Distâncias'],['comparar','Comparar países'],['comercio','Comércio']];
+  let body='';
+  if(v==='paises'){
+    const k=params.get('k')||'area', P=ALM.paises.filter(p=>p[k]).sort((a,b)=>b[k]-a[k]);
+    const lab={area:'Área (km²)',pop:'População',pib:'PIB (US$)',pibpc:'PIB por pessoa (US$)',idh:'IDH'};
+    const fmtv=x=>k==='idh'?n1(x,3):k==='pib'?big(x):n0(x);
+    body=`<p class="lede">Os países do mundo em ordem, como nos velhos atlas escolares. Escolha o critério:</p>
+    <div class="chips">${Object.entries(lab).map(([x,l])=>`<a class="chip ${x===k?'on':''}" href="#/almanaque?v=paises&k=${x}">${l}</a>`).join('')}</div>
+    <div class="tablewrap"><table class="alm"><thead><tr><th>#</th><th>País</th><th style="text-align:right">${lab[k]}</th><th>Capital</th></tr></thead><tbody>
+    ${P.map((p,i)=>`<tr><td class="rk">${i+1}º</td><td>${lnk(p.id,p.n)}</td><td class="n">${fmtv(p[k])}</td><td>${esc(p.cap)}</td></tr>`).join('')}</tbody></table></div>`;
+  } else if(v==='moedas'){
+    const P=ALM.paises.slice().sort((a,b)=>a.n.localeCompare(b.n,'pt'));
+    body=`<p class="lede">A capital, a moeda e o código de telefone de cada país.</p><div class="tablewrap"><table class="alm"><thead><tr><th>País</th><th>Capital</th><th>Moeda</th><th>DDI</th></tr></thead><tbody>
+    ${P.map(p=>`<tr><td>${lnk(p.id,p.n)}</td><td>${esc(p.cap)}</td><td>${esc(p.moe)}</td><td>${esc(p.ddi)}</td></tr>`).join('')}</tbody></table></div>`;
+  } else if(v==='rios'){
+    body=`<p class="lede">Os rios mais longos do mundo, com a foz, os países que atravessam e os principais afluentes.</p><div class="tablewrap"><table class="alm"><thead><tr><th>#</th><th>Rio</th><th style="text-align:right">Comprimento</th><th style="text-align:right">Bacia (km²)</th><th>Deságua em</th></tr></thead><tbody>
+    ${ALM.rios.map((r,i)=>`<tr><td class="rk">${i+1}º</td><td>${lnk(r.id,r.n)}<br><small class="muted">${esc(r.paises)}</small>${r.af&&r.af.length?`<details class="af"><summary>${r.af.length} afluentes</summary>${esc(r.af.join(', '))}</details>`:''}</td><td class="n">${n0(r.km)} km</td><td class="n">${n0(r.bacia)}</td><td>${esc(r.foz)}</td></tr>`).join('')}</tbody></table></div>`;
+  } else if(v==='montanhas'){
+    body=`<p class="lede">As montanhas mais altas da Terra. Para comparar: o Pão de Açúcar tem 396 metros.</p><div class="tablewrap"><table class="alm"><thead><tr><th>#</th><th>Montanha</th><th style="text-align:right">Altura</th><th style="text-align:right">Pães de Açúcar</th></tr></thead><tbody>
+    ${ALM.montanhas.map((m,i)=>`<tr><td class="rk">${i+1}º</td><td>${lnk(m.id,m.n)}</td><td class="n">${n0(m.v)} m</td><td class="n">${n1(m.v/396)}</td></tr>`).join('')}</tbody></table></div>`;
+  } else if(v==='agua'){
+    const t=(L,ti,u)=>`<h2 style="margin:1.4rem 0 .7rem">${ti}</h2><div class="tablewrap"><table class="alm"><thead><tr><th>#</th><th>Nome</th><th style="text-align:right">Área (km²)</th><th style="text-align:right">Comparado ao Brasil</th></tr></thead><tbody>${L.map((x,i)=>`<tr><td class="rk">${i+1}º</td><td>${lnk(x.id,x.n)}</td><td class="n">${n0(x.v)}</td><td class="n">${x.v>=8510346?n1(x.v/8510346)+' Brasis':n1(x.v/8510346*100)+'% do Brasil'}</td></tr>`).join('')}</tbody></table></div>`;
+    body=t(ALM.lagos,'Maiores lagos')+t(ALM.ilhas,'Maiores ilhas')+t(ALM.desertos,'Maiores desertos');
+  } else if(v==='inventos'){
+    const L=ALM.inventos.slice().sort((a,b)=>a.y-b.y);
+    body=`<p class="lede">Quando foi inventado, quando foi descoberto: ${fmt(L.length)} datas, de Gutenberg aos nossos dias.</p><div class="tablewrap"><table class="alm"><tbody>${L.map(x=>`<tr><td class="rk" style="width:4rem">${x.y}</td><td>${esc(x.t)}</td><td><small class="muted">${x.k==='inv'?'invenção':'descoberta'}</small></td></tr>`).join('')}</tbody></table></div>`;
+  } else if(v==='distancias'){
+    const C=GEO.filter(g=>BYID.get(g[0])?.s==='paises').map(g=>({id:g[0],t:BYID.get(g[0]).t,la:g[1],lo:g[2]})).sort((a,b)=>a.t.localeCompare(b.t,'pt'));
+    const opt=C.map(c=>`<option value="${esc(c.id)}">${esc(c.t)}</option>`).join('');
+    body=`<p class="lede">Escolha dois lugares e veja a distância em linha reta, como um avião voaria.</p>
+    <div class="panel"><div class="calc"><div><label for="da">De</label><select id="da">${opt}</select></div><div><label for="db">Até</label><select id="db">${opt}</select></div></div><div id="dres"></div></div>`;
+    view().innerHTML=almShell(tabs,v,body);
+    const A=$('#da'),B=$('#db'); const rio=C.find(c=>c.t==='Rio de Janeiro'),par=C.find(c=>c.t==='Paris');if(rio)A.value=rio.id;if(par)B.value=par.id;
+    const calc=()=>{const a=C.find(c=>c.id===A.value),b=C.find(c=>c.id===B.value);const d=haversine(a.la,a.lo,b.la,b.lo);
+      const sp=C.find(c=>c.t==='São Paulo'),rj=C.find(c=>c.t==='Rio de Janeiro');const rs=sp&&rj?haversine(rj.la,rj.lo,sp.la,sp.lo):null;
+      $('#dres').innerHTML=`<div class="big-answer">${n0(d)} km</div><p>De ${esc(a.t)} a ${esc(b.t)}, em linha reta. Num avião a 800 km/h, seriam umas <b>${n1(d/800)} horas</b> de voo.${rs?` É ${n1(d/rs)} vezes a distância entre o Rio e São Paulo.`:''} A volta ao mundo pelo Equador tem 40.075 km: esta distância é ${n1(d/40075*100)}% dela.</p>`};
+    A.onchange=B.onchange=calc;calc();return;
+  } else if(v==='comparar'){
+    const P=ALM.paises.slice().sort((a,b)=>a.n.localeCompare(b.n,'pt'));const opt=P.map(p=>`<option value="${esc(p.id)}">${esc(p.n)}</option>`).join('');
+    body=`<p class="lede">Quantas vezes um país cabe no outro? Quem tem mais gente, quem é mais rico?</p><div class="panel"><div class="calc"><div><label for="ca">País</label><select id="ca">${opt}</select></div><div><label for="cb">Comparado com</label><select id="cb">${opt}</select></div></div><div id="cres"></div></div>`;
+    view().innerHTML=almShell(tabs,v,body);
+    const A=$('#ca'),B=$('#cb');const br=P.find(p=>p.n==='Brasil'),pt=P.find(p=>p.n==='Portugal');if(br)A.value=br.id;if(pt)B.value=pt.id;
+    const ln=(l,x,y,f,a,b)=>x&&y?`<tr><td>${l}</td><td class="n">${f(x)}</td><td class="n">${f(y)}</td><td class="n"><b>${x>=y?esc(a.n):esc(b.n)}: ${n1(Math.max(x,y)/Math.min(x,y))}×</b></td></tr>`:'';
+    const calc=()=>{const a=P.find(p=>p.id===A.value),b=P.find(p=>p.id===B.value);
+      const [G,S]=a.area>=b.area?[a,b]:[b,a];
+      $('#cres').innerHTML=`<div class="big-answer">${esc(S.n)} cabe ${n1(G.area/S.area)} vezes em ${esc(G.n)}</div><div class="tablewrap"><table class="alm"><thead><tr><th></th><th style="text-align:right">${esc(a.n)}</th><th style="text-align:right">${esc(b.n)}</th><th style="text-align:right">Quem tem mais</th></tr></thead><tbody>
+      ${ln('Área (km²)',a.area,b.area,n0,a,b)}${ln('População',a.pop,b.pop,big,a,b)}${ln('PIB (US$)',a.pib,b.pib,big,a,b)}${ln('PIB por pessoa (US$)',a.pibpc,b.pibpc,n0,a,b)}${ln('Habitantes por km²',a.pop/a.area,b.pop/b.area,x=>n1(x),a,b)}</tbody></table></div>`};
+    A.onchange=B.onchange=calc;calc();return;
+  } else if(v==='comercio'){
+    const t=(L,ti,u)=>L.length?`<h2 style="margin:1.4rem 0 .7rem">${ti}</h2><div class="tablewrap"><table class="alm"><tbody>${L.map((x,i)=>`<tr><td class="rk">${i+1}º</td><td>${esc(x.n)}</td><td class="n">${u(x.v)}</td></tr>`).join('')}</tbody></table></div>`:'';
+    body=t(ALM.exportacoes,'Maiores exportadores do mundo',x=>'US$ '+big(x*1e6))+t(ALM.soja,'Maiores produtores de soja',x=>big(x)+' de toneladas');
+  }
+  view().innerHTML=almShell(tabs,v,body);
+}
+function almShell(tabs,v,body){return `<h1>Almanaque</h1><div class="chips">${tabs.map(([k,l])=>`<a class="chip ${k===v?'on':''}" href="#/almanaque?v=${k}">${l}</a>`).join('')}</div>${body}<p class="src">Dados das listas e fichas da Wikipédia em inglês, convertidos para o português.</p>`}
+
+/* ---------- jogos ---------- */
+function games(){
+  setTitle('Jogos');
+  view().innerHTML=`<h1>Jogos do Sabichão</h1><p class="lede">Passatempos de conhecimentos gerais — e de conhecimentos inúteis também. Sem pressa e sem relógio.</p>
+  <div class="themes" style="margin-top:1.2rem">
+  ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Invenções, descobertas e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
+   .map(([k,t,d,c,ic])=>`<a class="theme" href="#/jogo/${k}" style="--c:${c}"><div class="tx"><span class="ic">${I(ic)}</span><span><b>${t}</b><small>${d}</small></span></div></a>`).join('')}
+  </div>`;
+}
+const shuffle=a=>pick(a,a.length);
+async function makeQ(kind){
+  await loadAlm(); const P=ALM.paises.filter(p=>p.cap&&p.moe&&p.pop);
+  const four=(right,pool,key)=>shuffle([right,...pick(pool.filter(x=>x[key]!==right[key]),3)]);
+  if(kind==='capitais'){
+    const p=R(P);
+    if(Math.random()<.55){const o=four(p,P,'cap');return {q:`Qual é a capital de ${p.n}?`,o:o.map(x=>x.cap),a:o.indexOf(p),why:`A capital de ${p.n} é ${p.cap}.`,id:p.id}}
+    const o=four(p,P.filter(x=>x.moe!==p.moe),'moe');return {q:`Qual é a moeda de ${p.n}?`,o:o.map(x=>x.moe),a:o.indexOf(p),why:`Em ${p.n} se usa ${p.moe}.`,id:p.id};
+  }
+  if(kind==='maior'){
+    const t=R(['area','pop','rio','monte']);
+    if(t==='rio'){const [a,b]=pick(ALM.rios.slice(0,60),2);return {vs:1,q:'Qual destes rios é mais comprido?',o:[a.n,b.n],sub:[esc(a.paises),esc(b.paises)],a:a.km>b.km?0:1,why:`${a.n}: ${n0(a.km)} km · ${b.n}: ${n0(b.km)} km.`}}
+    if(t==='monte'){const [a,b]=pick(ALM.montanhas,2);return {vs:1,q:'Qual destas montanhas é mais alta?',o:[a.n,b.n],a:a.v>b.v?0:1,why:`${a.n}: ${n0(a.v)} m · ${b.n}: ${n0(b.v)} m.`}}
+    const [a,b]=pick(P,2);const k=t;const lab=k==='area'?'maior território':'mais habitantes';
+    return {vs:1,q:`Qual destes países tem ${lab}?`,o:[a.n,b.n],a:a[k]>b[k]?0:1,why:k==='area'?`${a.n}: ${n0(a.area)} km² · ${b.n}: ${n0(b.area)} km².`:`${a.n}: ${big(a.pop)} · ${b.n}: ${big(b.pop)} de habitantes.`};
+  }
+  if(kind==='ano'){
+    if(Math.random()<.5){const L=ALM.inventos;const x=R(L);const ys=new Set([x.y]);while(ys.size<4){ys.add(x.y+R([-60,-40,-25,-15,-10,10,15,25,40,60]))}const o=shuffle([...ys]);
+      return {q:`Em que ano aconteceu isto?`,clue:x.t.replace(String(x.y),'____'),o:o.map(String),a:o.indexOf(x.y),why:`Foi em ${x.y}.`}}
+    const F=IDX.filter(m=>has(m,'filme')&&m.y&&m.y<1975);const f=R(F);const ys=new Set([f.y]);while(ys.size<4)ys.add(f.y+R([-12,-8,-5,-3,3,5,8,12]));const o=shuffle([...ys]);
+    return {q:`Em que ano foi lançado o filme “${f.t.replace(/\s*\(\d{4}\)$/,'')}”?`,o:o.map(String),a:o.indexOf(f.y),why:`Lançado em ${f.y}.`,id:f.id};
+  }
+  if(kind==='quem'){
+    const pool=IDX.filter(m=>(m.fl&8)&&[...OPENING,'vidas','paises','historia'].includes(m.s)&&!/\(/.test(m.t)&&m.t.length>3);const m=R(pool);const e=await entry(m.id);
+    let clue=(e.l&&e.l[0]||'').split(/(?<=[.!?])\s+/).slice(0,2).join(' ');
+    const words=m.t.split(/\s+/).filter(w=>w.length>2);for(const w of words)clue=clue.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'▢▢▢');
+    const same=IDX.filter(x=>x.s===m.s&&x.id!==m.id&&!/\(/.test(x.t)&&((x.fl&1)===(m.fl&1)));const o=shuffle([m,...pick(same,3)]);
+    return {q:'Quem ou o que é?',clue,o:o.map(x=>x.t),a:o.indexOf(m),why:`É ${m.t}.`,id:m.id};
+  }
+  return makeQ(R(['capitais','maior','ano','quem']));
+}
+async function quiz(kind){
+  setTitle('Jogos');const N=10;let i=0,pts=0;
+  const titles={quiz:'Quiz do Sabichão',quem:'Quem sou eu?',maior:'Qual é maior?',ano:'Em que ano?',capitais:'Capitais e moedas'};
+  const next=async()=>{
+    if(i>=N){view().innerHTML=`<div class="game"><div class="qcard" style="text-align:center"><h1>${pts} de ${N}</h1><p class="lede" style="margin:.8rem auto">${pts>=9?'Sabichão de verdade!':pts>=6?'Muito bem!':pts>=3?'Nada mal — dá pra jogar de novo.':'O importante é aprender alguma coisa.'}</p><div class="row" style="justify-content:center;margin-top:1rem"><a class="btn pri" href="#/jogo/${kind}?r=${Date.now()}">Jogar de novo</a><a class="btn" href="#/jogos">Outros jogos</a></div></div></div>`;return}
+    view().innerHTML='<p class="loading">Preparando a pergunta…</p>';
+    let q=null;for(let t=0;t<5&&!q;t++){try{q=await makeQ(kind==='quiz'?'mix':kind)}catch(e){}}
+    if(!q){view().innerHTML='<p class="empty">Não consegui montar a pergunta.</p>';return}
+    view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ponto${pts===1?'':'s'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
+      ${q.vs?`<div class="vs">${q.o.map((o,k)=>`<button data-k="${k}">${esc(o)}${q.sub?`<small>${q.sub[k]}</small>`:''}</button>`).join('')}</div>`:`<div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
+      <div class="feedback" id="fb"></div></div></div>`;
+    const bs=$$('[data-k]');bs.forEach(b=>b.onclick=()=>{
+      if(bs[0].disabled)return;bs.forEach(x=>x.disabled=true);const k=+b.dataset.k;const ok=k===q.a;if(ok)pts++;
+      b.classList.add(ok?'ok':'no');bs[q.a].classList.add('ok');
+      $('#fb').innerHTML=`<p><b>${ok?'Acertou!':'Não foi dessa vez.'}</b> ${esc(q.why)} ${q.id?`<a href="#/e/${encodeURIComponent(q.id)}" target="_self">Ler o verbete</a>`:''}</p><button class="btn pri" id="nx">${i+1<N?'Próxima pergunta':'Ver resultado'} ${I('next')}</button>`;
+      $('#nx').onclick=()=>{i++;next()};$('#nx').focus();
+    });
+  };
+  next();
+}
+async function wordsearch(){
+  setTitle('Caça-palavras');await loadAlm();
+  const themesWS={
+    'Capitais do mundo':()=>ALM.paises.map(p=>p.cap),
+    'Aves':()=>IDX.filter(m=>m.s==='aves').map(m=>m.t),
+    'Rios':()=>ALM.rios.map(r=>r.n.replace(/^(Rio|rio)\s+/,'')),
+    'Grécia e Roma':()=>IDX.filter(m=>m.s==='antiguidade'&&(m.fl&1)).map(m=>m.t),
+    'Estrelas de Hollywood':()=>IDX.filter(m=>has(m,'estrela')).map(m=>m.t.split(' ').slice(-1)[0]),
+    'Países':()=>ALM.paises.map(p=>p.n)};
+  const tn=R(Object.keys(themesWS));
+  const clean=w=>w.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase().replace(/[^A-Z]/g,'');
+  const cand=[...new Set(themesWS[tn]().filter(w=>w&&!/\s/.test(w.trim())).map(clean).filter(w=>w.length>=4&&w.length<=10))];
+  const N=11,G=Array.from({length:N},()=>Array(N).fill('')),words=[];
+  const dirs=[[0,1],[1,0],[1,1],[-1,1]];
+  for(const w of shuffle(cand)){
+    if(words.length>=8)break;
+    for(let t=0;t<60;t++){const [dr,dc]=R(dirs);const r0=Math.random()*N|0,c0=Math.random()*N|0;const r1=r0+dr*(w.length-1),c1=c0+dc*(w.length-1);
+      if(r1<0||r1>=N||c1>=N)continue;let ok=true;for(let k=0;k<w.length;k++){const x=G[r0+dr*k][c0+dc*k];if(x&&x!==w[k]){ok=false;break}}
+      if(!ok)continue;for(let k=0;k<w.length;k++)G[r0+dr*k][c0+dc*k]=w[k];words.push({w,cells:[...Array(w.length)].map((_,k)=>(r0+dr*k)*N+c0+dc*k)});break}
+  }
+  const AZ='ABCDEFGHIJLMNOPRSTUV';for(const row of G)for(let c=0;c<N;c++)if(!row[c])row[c]=AZ[Math.random()*AZ.length|0];
+  view().innerHTML=`<div class="game"><h1>Caça-palavras</h1><p class="lede">Tema: <b>${tn}</b>. Toque na primeira letra e depois na última letra de cada palavra.</p>
+   <div class="wswords" id="ww">${words.map(x=>`<span data-w="${x.w}">${x.w}</span>`).join('')}</div>
+   <div class="wsgrid" style="grid-template-columns:repeat(${N},1fr)">${G.flat().map((ch,k)=>`<button data-c="${k}" aria-label="${ch}">${ch}</button>`).join('')}</div>
+   <div class="row" style="justify-content:center"><a class="btn" href="#/jogo/caca?r=${Date.now()}">${I('dice')} Outro caça-palavras</a></div></div>`;
+  let a=null;const cells=$$('.wsgrid button');let found=0;
+  cells.forEach(b=>b.onclick=()=>{const k=+b.dataset.c;
+    if(a===null){a=k;b.classList.add('sel');return}
+    const r0=a/N|0,c0=a%N,r1=k/N|0,c1=k%N;cells[a].classList.remove('sel');
+    const dr=Math.sign(r1-r0),dc=Math.sign(c1-c0),len=Math.max(Math.abs(r1-r0),Math.abs(c1-c0))+1;
+    const path=[...Array(len)].map((_,i)=>(r0+dr*i)*N+c0+dc*i);a=null;
+    const hit=words.find(x=>!x.done&&(x.cells.join()===path.join()||x.cells.join()===[...path].reverse().join()));
+    if(hit){hit.done=1;found++;hit.cells.forEach(c=>cells[c].classList.add('found'));$(`[data-w="${hit.w}"]`).classList.add('done');toast(found===words.length?'Parabéns! Achou todas!':'Achou: '+hit.w)}
+  });
+}
+
 /* ---------- roteador ---------- */
 async function route(){
   stopReading();
   const h=location.hash.slice(1)||'/',[path,qs]=h.split('?'),params=new URLSearchParams(qs||''),p=path.split('/').filter(Boolean).map(decodeURIComponent);
   const top=p[0]||'';
-  document.body.classList.toggle('sub',!!top&&!['temas','busca','guardados','ajustes'].includes(top));
-  $$('.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===(['temas','t'].includes(top)?'temas':top==='busca'?'busca':top==='guardados'?'guardados':top==='ajustes'?'ajustes':top===''?'inicio':'')));
+  document.body.classList.toggle('sub',!!top&&!['temas','busca','guardados','ajustes','almanaque','jogos'].includes(top));
+  const tt=['temas','t','colecao'].includes(top)?'temas':['jogos','jogo'].includes(top)?'jogos':top===''?'inicio':top;$$('.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===tt));$$('.appbar .tb').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+top));
   try{
-    if(!top) home();
+    if(!top) await home();
     else if(top==='temas') themes();
     else if(top==='t') theme(p[1],params);
     else if(top==='e') await article(p[1]);
@@ -441,6 +649,9 @@ async function route(){
     else if(top==='guardados') saved(params);
     else if(top==='ajustes') settings();
     else if(top==='colecao') collection(p[1]);
+    else if(top==='almanaque') await almanac(params);
+    else if(top==='jogos') games();
+    else if(top==='jogo'){ if(p[1]==='caca') await wordsearch(); else await quiz(p[1]||'quiz'); }
     else if(top==='tempo') timeTravel(p[1]);
     else if(top==='hoje') bornToday();
     else if(top==='sons') sounds(params);
@@ -453,8 +664,7 @@ async function route(){
 async function start(){
   applyPrefs();
   $('#bk').onclick=()=>history.length>1?history.back():(location.hash='#/');
-  $$('.tabs a').forEach(a=>a.innerHTML=I(a.dataset.i)+a.innerHTML);
-  $('.logo .mk').innerHTML=I('bau');
+  $$('.tabs a,.appbar .tb').forEach(a=>a.innerHTML=I(a.dataset.i)+a.innerHTML);
   try{await loadIndex()}catch(e){view().innerHTML='<p class="empty">Não consegui abrir o acervo. Recarregue a página.</p>';return}
   addEventListener('hashchange',route);route();
   if('speechSynthesis' in window) speechSynthesis.getVoices();
