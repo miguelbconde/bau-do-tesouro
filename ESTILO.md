@@ -10,6 +10,8 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80 ano
 - Abra com um gancho factual: um paradoxo, uma cena, uma frase célebre, um detalhe surpreendente. Não abra com "Fulano foi um...". A definição vem logo depois, no primeiro ou no segundo parágrafo.
 - Frases de tamanho médio, vocabulário comum e culto, sem jargão. Termo técnico, só explicado.
 - Português do Brasil. Títulos de obras entre *asteriscos* (viram itálico). Use o título brasileiro consagrado quando tiver certeza dele; senão, o original.
+- Séculos em algarismos arábicos: "século 19", "séculos 17 e 18".
+- Explicar um termo técnico com uma definição geral e curta (o que é uma mezzo-soprano, o que é um afresco) é permitido e desejável; o que não pode é acrescentar, de memória, fatos sobre o assunto do verbete.
 - Datas por extenso ("6 de março de 1853"). Números com ponto de milhar. Medidas no sistema métrico.
 
 ## A forma
