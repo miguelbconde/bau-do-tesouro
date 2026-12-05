@@ -18,6 +18,7 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80 ano
 - Dois parágrafos de abertura sem título, depois de 2 a 4 seções com `## Título curto e sugestivo`. Os títulos são informativos, não piadas.
 - Parágrafos separados por uma linha em branco. Nada de listas, tabelas, links ou notas.
 - Não repita a ficha técnica (datas, locais, cônjuges) como lista: ela já aparece no app. Use esses dados no texto quando servirem à narrativa.
+- O fecho tem de ser amarrado. O último parágrafo conclui: retoma o gancho da abertura, dá o desfecho da história ou aponta o legado — sempre com fatos da fonte. Nunca termine num dado solto, numa curiosidade técnica ou num assunto que a fonte deixou pela metade. Se a fonte acaba de repente, reorganize a ordem dos fatos em vez de copiar o corte.
 - Não use "Wikipédia", "segundo a fonte" nem "neste verbete" (exceção: mencionar gravações históricas do verbete de ópera, se houver).
 
 ## Precisão: regras inegociáveis
