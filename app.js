@@ -71,6 +71,7 @@ const sec=id=>SECS.find(s=>s.id===id)||{id,name:id,c:'#555'};
 /* ---------- imagens e sons (Wikimedia Commons) ---------- */
 function imgURL(f,w){
   if(!f) return '';
+  if(/^https:\/\//.test(f)) return f.replace('{w}',(w&&w<=843?w:843)+',');
   const [h,name]=f.split('|'); const n=encodeURIComponent(name).replace(/%2C/g,',').replace(/%28/g,'(').replace(/%29/g,')');
   const b='https://upload.wikimedia.org/wikipedia/commons/';
   if(!w) return b+`${h[0]}/${h}/${n}`;
@@ -298,7 +299,7 @@ async function article(id){
   view().innerHTML=`
   <article class="art">
     <a class="kick" href="#/t/${e.s}"><span class="dot" style="background:${s.c}"></span>${esc(s.name)}</a>
-    ${hero?`<figure class="cover"><button data-g="0" aria-label="Ampliar a imagem"><img src="${imgURL(hero[0],960)}" data-f="${esc(hero[0])}" alt="${esc(hero[1]||e.t)}"></button>${hero[1]?`<figcaption>${esc(hero[1])}</figcaption>`:''}</figure>`
+    ${hero?`<figure class="cover"><button data-g="0" aria-label="Ampliar a imagem"><img src="${imgURL(hero[0],960)}" data-f="${esc(hero[0])}" alt="${esc(hero[1]||e.t)}"></button>${hero[1]||hero[2]?`<figcaption>${esc(hero[1]||'')}${hero[2]?`<small class="cred">${hero[1]?' · ':''}${esc(hero[2])}</small>`:''}</figcaption>`:''}</figure>`
       :`<div class="cover name" style="--c:${hue(e.t)}"><span class="ini">${esc(initial(e.t))}</span><span>${esc(e.sd||s.name)}</span></div>`}
     <h1>${esc(e.t)}</h1>
     <div class="orig">${e.o?`Em inglês: <i>${esc(e.o)}</i>`:''}${sci?`${e.o?' · ':''}<i>${esc(sci)}</i>`:''}</div>
@@ -310,12 +311,13 @@ async function article(id){
     ${!au.length&&(e.sci||e.s==='opera')?`<div class="sound" id="findsong"><button class="play" aria-label="Procurar e tocar uma gravação">${I('search')}</button><span><b>${e.sci?'Procurar o canto desta ave':'Procurar uma gravação'}</b><small>Busca uma gravação no acervo livre do Wikimedia Commons</small></span></div>`:''}
     ${fields.length?`<dl class="facts">${fields.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
     <div id="countrybox"></div>
-    ${e.ed?`<p class="edtag">${I('literatura')} Texto do Sabichão, escrito a partir da Wikipédia</p>`:''}<div class="body${e.ed?' ed':''}" id="body">${body}</div>
+    ${e.ed?`<p class="edtag">${I('literatura')} Texto do Sabichão, escrito a partir ${e.fo&&e.fo.length?'de várias fontes':'da Wikipédia'}</p>`:''}<div class="body${e.ed?' ed':''}" id="body">${body}</div>
+    ${e.fo&&e.fo.length?`<p class="fontes"><b>Fontes:</b> ${e.fo.map(esc).join('; ')}.</p>`:''}
     ${e.go&&e.go.length?`<section class="gossip"><h2>${I('chat')} Bastidores e fofocas</h2>${e.go.map(p=>`<p>${linkify(esc(p),e.see,id)}</p>`).join('')}</section>`:''}
     ${imgs.length>1?`<div class="sechead"><h2>${e.s==='plasticas'&&(e.fl&1)?'Obras':'Imagens'} <small class="muted" style="font-size:.9rem">(${imgs.length-1})</small></h2></div><div class="gal${imgs.length>7?' gm':''}">${imgs.slice(1).map((g,k)=>`<button data-g="${k+1}"><img loading="lazy" src="${imgURL(g[0],500)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}">${g[1]?`<span>${esc(g[1])}</span>`:''}</button>`).join('')}</div>`:''}
     ${seeL.length?rail('see','Leia também',seeL,null,''):''}
     <nav class="pager"><a href="#/e/${encodeURIComponent(prev.id)}"><small>‹ Anterior</small><b>${esc(prev.t)}</b></a><a class="nx" href="#/e/${encodeURIComponent(next.id)}"><small>Próximo ›</small><b>${esc(next.t)}</b></a></nav>
-    <p class="src">${e.ed?'Texto do Sabichão, com base no':'Texto traduzido automaticamente do'} verbete <a href="${en}" target="_blank" rel="noopener">“${esc(e.en)}”</a> da Wikipédia em inglês (licença CC BY-SA 4.0). Imagens e sons: Wikimedia Commons; amplie uma imagem para ver os créditos. · <a href="https://pt.wikipedia.org/w/index.php?search=${encodeURIComponent(e.t)}" target="_blank" rel="noopener">Procurar na Wikipédia em português</a></p>
+    <p class="src">${e.ed?'Texto do Sabichão, com base no':'Texto traduzido automaticamente do'} verbete <a href="${en}" target="_blank" rel="noopener">“${esc(e.en)}”</a> da Wikipédia em inglês (licença CC BY-SA 4.0)${e.fo&&e.fo.length?' e nas fontes listadas acima':''}. Imagens e sons: Wikimedia Commons${imgs.some(g=>/^https:/.test(g[0]))?' e acervos abertos de museus':''}; amplie uma imagem para ver os créditos. · <a href="https://pt.wikipedia.org/w/index.php?search=${encodeURIComponent(e.t)}" target="_blank" rel="noopener">Procurar na Wikipédia em português</a></p>
   </article>`;
   bindRails();
   if(e.s==='paises') loadAlm().then(()=>{const P=ALM.paises,p=P.find(x=>x.id===id);if(!p||!$('#countrybox'))return;
@@ -357,9 +359,10 @@ function nomeAudio(f){return decodeURIComponent(f.split('|')[1]||'').replace(/\.
 function lightbox(imgs,k){
   stopReading();
   const box=document.createElement('div');box.className='lb';box.setAttribute('role','dialog');box.setAttribute('aria-label','Imagem ampliada');
-  const show=()=>{const g=imgs[k],name=g[0].split('|')[1];
-    box.innerHTML=`<img src="${imgURL(g[0],1280)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}"><p>${esc(g[1]||'')}</p>
-    <div class="row" style="justify-content:center">${imgs.length>1?`<button class="btn" data-m="-1">${I('back')} Anterior</button>`:''}<button class="btn" data-x>Fechar</button>${imgs.length>1?`<button class="btn" data-m="1">Próxima ${I('next')}</button>`:''}<a class="btn" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}">Créditos</a></div>`;
+  const show=()=>{const g=imgs[k],ext=/^https:/.test(g[0]),name=ext?'':g[0].split('|')[1];
+    const credURL=ext?(g[3]||g[0]):`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}`;
+    box.innerHTML=`<img src="${imgURL(g[0],1280)}" data-f="${esc(g[0])}" alt="${esc(g[1]||'')}"><p>${esc(g[1]||'')}${g[2]?`<br><small>${esc(g[2])}</small>`:''}</p>
+    <div class="row" style="justify-content:center">${imgs.length>1?`<button class="btn" data-m="-1">${I('back')} Anterior</button>`:''}<button class="btn" data-x>Fechar</button>${imgs.length>1?`<button class="btn" data-m="1">Próxima ${I('next')}</button>`:''}<a class="btn" target="_blank" rel="noopener" href="${esc(credURL)}">Créditos</a></div>`;
     $$('[data-m]',box).forEach(b=>b.onclick=()=>{k=(k+(+b.dataset.m)+imgs.length)%imgs.length;show()});$('[data-x]',box).onclick=close;$('[data-x]',box).focus()};
   const close=()=>{box.remove();document.removeEventListener('keydown',key)};
   const key=ev=>{if(ev.key==='Escape')close();if(ev.key==='ArrowRight'){k=(k+1)%imgs.length;show()}if(ev.key==='ArrowLeft'){k=(k-1+imgs.length)%imgs.length;show()}};

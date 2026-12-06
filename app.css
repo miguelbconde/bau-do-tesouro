@@ -294,3 +294,7 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .edtag{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.85rem;color:#7d1f3a;background:#fbe9ee;border-radius:999px;padding:.35rem .9rem;margin:0 0 1rem}
 :root[data-theme=dark] .edtag{background:#3b1a24;color:#f6c6d3}
 .body.ed>p:first-child{font-size:1.12em}
+
+.cover figcaption .cred{font-size:.8rem;opacity:.85}
+.fontes{color:var(--muted);font-size:.86rem;line-height:1.55;border-top:1px solid color-mix(in srgb,currentColor 15%,transparent);padding-top:.8rem;margin-top:1.4rem}
+.fontes b{color:inherit}
