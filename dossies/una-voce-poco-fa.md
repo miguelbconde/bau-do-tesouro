@@ -81,3 +81,16 @@ Licenças conferidas pela API do Commons em 5/12/2026: Righetti-Giorgi (Public d
 ## Fontes consultadas
 
 Libreto de *Il barbiere di Siviglia*, Florença, Teatro della Pergola, 1816 (Commons/Internet Archive); Gustav Kobbé, *The Complete Opera Book* (1919, Projeto Gutenberg); Henry Krehbiel, *A Book of Operas* (1909, Projeto Gutenberg); libreto anotado por Stefano Piana no programa do Teatro La Fenice (2008); Discography of American Historical Recordings (UCSB); Nick Limansky, "The Many Voices of Rosina" (Classical Singer); Wikimedia Commons. O assistente de leitura da web se recusou a transcrever versos; os versos vieram do PDF de 1816, extraído diretamente.
+
+## Rodada 2
+
+Notas próprias, sem transcrição. Fontes B lidas como pesquisa.
+
+1. **Brasil, 1821.** O ensaio de Irineu Franco Perpetuo no libreto bilíngue do Theatro Municipal de São Paulo (temporada de fevereiro de 2019) registra que a ópera de Rossini foi ouvida no Brasil pela primeira vez em 1821, cinco anos depois da estreia romana. Não diz cidade, teatro nem elenco. A mesma montagem de 2019 abriu a primeira temporada lírica do ano no Municipal paulistano, com regência de Roberto Minczuk; Rosina listada como mezzo-soprano. — https://theatromunicipal.org.br/wp-content/uploads/2020/06/Publicac%b8a~o_BDS_baixa.pdf
+2. **Bidu Sayão estreou como Rosina.** A soprano brasileira (Niterói, 11 de maio de 1902 – 1999) fez a estreia nos palcos de ópera em 1926 no Theatro Municipal do Rio de Janeiro no papel de Rosina; voltou a cantá-lo em Roma (Teatro Costanzi, 1928) e no Scala (1930). — Encyclopædia Universalis, verbete Bidu Sayão: https://www.universalis.fr/encyclopedie/bidu-sayao/
+3. **Bidu Sayão como Rosina em São Francisco.** Récita de 22 de outubro de 1941, War Memorial Opera House, com Lawrence Tibbett (Figaro), Salvatore Baccaloni (Bartolo), Ezio Pinza (Basilio), regência de Gaetano Merola. — arquivo de récitas da San Francisco Opera: https://archive.sfopera.com/il-barbiere-di-siviglia/1941
+4. **Variações do próprio Rossini.** O compositor escreveu versões ornamentadas da cavatina; uma delas, de 1852, é dedicada a Matilde Juva Branca; há outras guardadas em Bruxelas e Munique. Confirma o que Limansky (rodada 1) dizia. Massimo Zicari, cap. 2 ("The Rossinian Repertoire"), Open Book Publishers, 2022. — https://books.openbookpublishers.com/10.11647/obp.0277/ch2.xhtml
+5. **Contralto cantada por sopranos.** No mesmo capítulo, Zicari cita uma lembrança de Saint-Saëns: a ária foi escrita para contralto, e as sopranos a cantavam assim mesmo. Cantoras do século 19 trocavam os enfeites de Rossini pelos seus e às vezes mexiam na melodia; Bosio e Viardot foram criticadas por isso. Versões em fá maior ficaram associadas a Jenny Lind e Josefa Gassier. — mesma URL.
+6. **Opinião de Osborne (base).** A frase de Richard Osborne citada no texto da rodada 1 vem do New Grove Dictionary of Opera (fonte B): reescrita sem aspas, com palavras próprias.
+
+Bloqueados ou sem resultado: Grove Music Online (pedido de acesso não respondido); guia educativo do Met sobre *Barbiere* (só traz a récita de 2014, sem a ária); archives.metopera.org não foi alcançado.

@@ -66,3 +66,26 @@ Licenças: "Public domain" na API do Commons. No manuscrito de Galland, a data d
 - Wikipédia em português, "As Mil e Uma Noites" (ponte).
 - Wikimedia Commons (API imageinfo).
 - Não acessível: repositório UFSC (exige VPN); Galland no Gutenberg (404).
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B; nada transcrito).
+
+### Machado de Assis e a primeira coletânea brasileira
+- Em 1882 saiu no Brasil *Contos seletos das mil e uma noites*, de Carlos Jansen, feita a partir da versão alemã de Franz Hoffmann, com prefácio de Machado de Assis. — Revista Pesquisa FAPESP, "Conta outra": https://revistapesquisa.fapesp.br/conta-outra/
+- Segunda fonte para o prefácio de Machado: base de paratextos da UFSC (com referência à Biblioteca Nacional e à Brasiliana Guita e José Mindlin): https://ltab.ufsc.br/paratextos/?id=2257
+
+### D. Pedro II
+- O diário do imperador registra, em 12 de julho de 1887, que seguia traduzindo as *Mil e Uma Noites* do original; em 1890, no exílio, leu sua tradução de um conto ao médico Mota Maia e à mulher dele, que acompanhavam num texto francês. O orientalista Seibold (grafia do artigo) aparece como colaborador no árabe. Os manuscritos estão no Arquivo Histórico do Museu Imperial. — Sergio Romanelli, anais PUCRS: https://editora.pucrs.br/anais/apcg/edicao10/Sergio.Romanelli.pdf
+
+### A tradução de Jarouche
+- FAPESP (2005): o primeiro volume da Globo reúne as 170 primeiras noites, a partir de um manuscrito em três tomos da Biblioteca Nacional da França, cotejado com as edições de Breslau, Bulaq, Calcutá e Leiden. Em 2000, num pós-doutorado no Cairo, Jarouche achou um manuscrito de 1808 com 1.007 noites. Até então o livro nunca tinha sido traduzido do árabe no Brasil; as versões adultas vinham do francês: a da Saraiva, dos anos 1960, a partir de Mardrus, com ilustrações de Aldemir Martins; a do Clube do Livro, nos anos 1950; a da Brasiliense (1990), a partir de René Khawam, em oito volumes. Versões infantis tiveram textos de Ferreira Gullar e Carlos Heitor Cony. — https://revistapesquisa.fapesp.br/conta-outra/
+- FAPESP (reportagem posterior): convite da Globo em 2001; volume 1 em 2005 (ramo sírio, manuscritos do século 15); volume 5 em 2021 (ramo egípcio, Biblioteca Azul), com 12 manuscritos consultados. A edição da Saraiva (1961) teve organização de Jamil Almansur Haddad. A obra persa da época sassânida *Hazar afsan* (Mil fábulas) se perdeu. Galland cortou poemas, descrições longas e erotismo. — https://revistapesquisa.fapesp.br/controversias-na-historia-do-livro-das-mil-e-uma-noites
+- Com isso, a afirmação da Wikipédia pt (Jarouche como primeira tradução direta publicada no Brasil, 2005-2021) passa a ter segunda fonte.
+
+### Hanna Diyab
+- Nasceu por volta de 1688 em Alepo, numa família cristã maronita; chegou a Paris em 1708 como intérprete do viajante Paul Lucas; tinha uns 20 anos quando contou histórias a Galland, em 1709 (Aladim em 5 de maio). Concluiu suas memórias em 1764, aos 75 anos; o manuscrito acabou na Biblioteca Vaticana, sem as primeiras folhas, foi identificado em 1993 e publicado em francês em 2015. — AramcoWorld: https://www.aramcoworld.com/articles/2021/the-1001-tales-of-hanna-diyab
+- Diário de Notícias (Lisboa): Galland recebeu Diyab em casa em 17 de março de 1709; ele narrou 16 contos; o diário de Galland, publicado no século 19, resume essas histórias sem creditá-lo como autor. — https://www.dn.pt/sociedade/galland-encontra-se-com-hanna-uma-historia-das-mil-e-uma-noites-com-300-anos-15259396.html
+
+### Bloqueados ou sem resultado
+- Site do Museu Imperial: só anuários em PDF nas buscas, sem página sobre os cadernos.

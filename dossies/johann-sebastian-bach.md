@@ -49,3 +49,14 @@ Licenças conferidas pela API do Commons em 5/12/2026: Haussmann 1748 (Public do
 ## Fontes consultadas
 
 Johann Nikolaus Forkel, *Johann Sebastian Bach: His Life, Art, and Work*, trad. e notas de Charles Sanford Terry (1920, Projeto Gutenberg); Bach-Archiv Leipzig (história "The Life and Legacy of Johann Sebastian Bach" e ficha do retrato de Haussmann, no Google Arts & Culture); Wikimedia Commons; Deutsche Fotothek.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Paixão de São Mateus, primeira récita.** Britannica: a primeira apresentação comprovada foi na Sexta-Feira Santa, 11 de abril de 1727, na Igreja de São Tomás, em Leipzig; duas partes, menos de três horas. — https://www.britannica.com/topic/St-Matthew-Passion-BWV-244
+2. **Mendelssohn, 1829.** Britannica: 11 de março de 1829, na Sing-Akademie de Berlim, regida por Felix Mendelssohn, com 20 anos, quase oitenta anos depois da morte de Bach; coro de cerca de 400 vozes. BBC Music Magazine (Terry Blain, classical-music.com): ele ganhara da avó uma cópia da partitura em 1824, aos 15 anos; casa cheia, com o rei da Prússia, Heine e Hegel na plateia; cortou dez árias e seis corais. — https://classical-music.com/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life
+3. **Bach no Brasil: Villa-Lobos.** Britannica (*Bachianas brasileiras*): nove obras compostas entre 1930 e 1945 que aplicam o contraponto de Bach a temas e ritmos brasileiros. — https://www.britannica.com/topic/Bachianas-brasileiras . Davi Buczynski da Silva, "Bach in Brazil", *Musical Offerings* 16, n.º 2 (2025): Villa-Lobos, órfão de pai aos 12 anos, foi morar com a tia Zizinha, pianista amadora que tocava *O Cravo Bem Temperado*, o que teria moldado sua imagem de Bach; ele via Bach como uma fonte folclórica de todos os povos. — https://cedarville.tind.io/record/32891/files/Bach%20in%20Brazil_MO_16_2.pdf
+4. Universalis confirma que a *Bachiana* n.º 5 foi escrita para Bidu Sayão (não usado no verbete de Bach).
+
+Bloqueados: Grove; Bach-Archiv e Bach Digital não foram reabertos nesta rodada (usados na rodada 1).

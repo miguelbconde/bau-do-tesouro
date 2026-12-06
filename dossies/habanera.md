@@ -50,3 +50,15 @@ Licenças conferidas pela API do Commons em 5/12/2026: cartaz (CC0, BnF, Bibliot
 ## Fontes consultadas
 
 Catálogo das obras de Bizet (talus.artsci.wustl.edu, Washington University in St. Louis); IMSLP; Gustav Kobbé, *The Complete Opera Book* (1919, Projeto Gutenberg); Discography of American Historical Recordings (UCSB); Wikimedia Commons / Bibliothèque nationale de France.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Carmen no Theatro Municipal de São Paulo.** A ópera chegou ao Municipal paulistano em setembro de 1915, no repertório da companhia lírica do Teatro Colón de Buenos Aires, que tinha o barítono Titta Ruffo no elenco. Entre 1915 e 2014, o teatro fez 25 montagens; em 2002, a de Carla Camurati (regência de Jamil Maluf) restaurou os diálogos falados originais. — libreto/programa de *Carmen* do Theatro Municipal de São Paulo (2024): https://teste.theatromunicipal.org.br/wp-content/uploads/2024/04/libreto_carmen_digital_AF_2904.pdf
+2. **Carmen no Rio, 1915.** Na coletânea de críticas de Oscar Guanabarino (Universidade Federal de Pelotas, vol. 4), há crítica de *Carmen* no Theatro Municipal do Rio em 18 de setembro de 1915. — https://wp.ufpel.edu.br/criticamusical/files/2019/09/Oscar-Guanabarino-volume-4.pdf
+3. **Galli-Marié quase coautora.** O programa paulistano diz que a cantora trabalhou com Bizet em cerca de treze rascunhos da ária e chega a ser tida como quase coautora; a letra foi refeita para caber na melodia estrófica. (Confirma e detalha o "reescreveu várias vezes" da base.) — URL do item 1.
+4. **Recepção da estreia.** Mesmo programa: público morno, mais que hostil; 45 récitas naquele ano; imprensa muito negativa; Bizet, abalado, morreu três meses depois, aos 36 anos; uma montagem em Viena no fim de 1875, com recitativos de Ernest Guiraud no lugar dos diálogos, abriu caminho para o sucesso duradouro. — URL do item 1.
+5. **Iradier e Cuba.** O programa afirma que a canção de Iradier partia de melodia popular colhida numa viagem a Cuba e que Bizet talvez a tenha ouvido num cabaré. Só uma fonte, sem confirmação: não usado.
+
+Bloqueados: Britannica, verbete *Carmen* (pedido de acesso não respondido); Grove. Não encontrei no arquivo do Met uma página legível com o número de récitas.

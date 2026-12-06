@@ -36,3 +36,20 @@ Notas: a página do Met traz "Public Domain" (sanguínea com toques de giz branc
 ## Fontes consultadas
 
 Museus Vaticanos (guia oficial "Cappella Sistina 20 anni dopo", 2014), Metropolitan Museum of Art, Wikidata, Wikimedia Commons.
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B: lidas, nada transcrito).
+
+1. Contrato: Michelangelo o assinou em 8 de maio de 1508; previa os doze apóstolos nos pendentes e motivos ornamentais. Ele achou o projeto pobre ("cosa povera", palavras dele) e pediu um mais amplo; o papa lhe entregou a concepção inteira do programa. É provável que tenha contado com teólogos da corte papal. — https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/cappella-sistina/volta.html. A National Geographic também registra a recusa do plano inicial em maio de 1508 com a mesma expressão de Michelangelo (https://www.nationalgeographic.com/history/history-magazine/article/michelangelo-renaissance-art-sistine-chapel, Laura Fedi, 2018).
+2. A rachadura de maio de 1504: problemas de estabilidade provavelmente causados por escavações para a Torre Borgia e para a nova São Pedro; Bramante pôs correntes de ferro no cômodo acima da capela. — Museus Vaticanos, mesma URL.
+3. Estrutura: nove histórias do Gênesis numa arquitetura pintada; ignudi (nus masculinos) segurando medalhões com cenas do Livro dos Reis; doze videntes em tronos, sete profetas e cinco sibilas; antepassados de Cristo nas velas e lunetas; nos quatro pendentes dos cantos, episódios da salvação do povo de Israel. — Museus Vaticanos (volta.html e https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/storia-cappella-sistina.html). Smarthistory explica que as sibilas são profetisas pagãs que, na tradição católica, anunciaram a vinda de Cristo (https://smarthistory.org/?p=4710).
+4. Em agosto de 1510, a primeira metade estava pronta, da parede de entrada até a *Criação de Eva*. — Museus Vaticanos (volta.html).
+5. Michelangelo trouxe de Florença artistas de confiança para ajudar; a receita florentina de reboco não funcionou no clima de Roma e criou mofo, obrigando a refazer partes. — National Geographic.
+6. Episódios contados pelo biógrafo Ascanio Condivi: o papa teria ameaçado jogar Michelangelo do andaime e certa vez o golpeou com um bastão. Condivi e Vasari afirmaram que Bramante indicou Michelangelo para o teto justamente para expor sua inexperiência. — National Geographic.
+7. Andaime: plataformas de madeira presas às paredes por suportes; Michelangelo pintou em pé, não deitado de costas, imagem talvez difundida pelo filme *Agonia e Êxtase* (1965). — https://www.history.com/articles/7-things-you-may-not-know-about-the-sistine-chapel (Jennie Cohen). (Título brasileiro do filme não conferido; não usado.)
+8. Em 1509, Michelangelo escreveu ao amigo Giovanni da Pistoia um poema meio de brincadeira sobre o suplício do trabalho: diz que já lhe cresceu um papo (bócio) de tanto esforço e termina dizendo que não é pintor; ilustrou o poema com uma caricatura de si mesmo esticado para cima. — History.com e https://news.artnet.com/art-world/art-bites-michelangelo-sistine-chapel-poem-2435098. O poema é de domínio público (citação permitida, traduzida).
+9. Em 1797, a explosão de um depósito de pólvora estilhaçou um pedaço de céu no painel do *Dilúvio*. — History.com.
+10. A limpeza da restauração revelou cores vivas (roxos, dourados, laranjas, azuis, verdes) num artista até então estudado sobretudo pelo desenho e pelo volume escultórico. Enquanto Michelangelo pintava o teto, Rafael pintava afrescos a poucos passos dali, no Palácio Apostólico. — Smarthistory (Beth Harris e Steven Zucker, 2015).
+
+Bloqueado: https://www.britannica.com/topic/Sistine-Chapel.

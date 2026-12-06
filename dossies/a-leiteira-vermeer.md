@@ -33,3 +33,16 @@ Notas: a gravura de Lucas van Leyden é citada na base. A NGA traz "This object'
 ## Fontes consultadas
 
 Rijksmuseum (acervo e comunicados de imprensa), Metropolitan Museum of Art (ensaio de Walter Liedtke, página da exposição de 2009, acervo), National Gallery of Art (Washington), Wikidata, Wikipédia em português (título), Wikimedia Commons.
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B: lidas, nada transcrito).
+
+1. As duas peças descobertas em 2022 (o suporte de jarras e o cesto de fogo) aparecem num inventário dos bens da casa de Vermeer feito logo depois da morte dele. O cesto, trançado de vime, servia para guardar brasas, provavelmente para aquecer bebês e secar fraldas. — https://www.theartnewspaper.com/2022/09/08/investigation-of-vermeer-painting-reveals-startling-discoveries-about-his-technique (Martin Bailey, 8 de setembro de 2022)
+2. A pesquisa de 2022 achou também uma pintura de base feita depressa, em tons de claro e escuro (há uma linha grossa de tinta preta sob o braço esquerdo da criada), o que contraria a imagem de um Vermeer lento e minucioso: ele primeiro distribuiu luz e sombra e só depois trabalhou os detalhes. Equipe do Rijksmuseum com colegas do Mauritshuis; técnicas macro-XRF, RIS e infravermelho de onda curta (as mesmas da Operação Ronda Noturna). — https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid e Art Newspaper (mesma URL acima).
+3. Na parede há furos de pregos arrancados e um prego ainda visível acima da criada; a sombra do prego não bate com a luz da janela, o que sugere uma fonte de luz mais alta. Um objeto retangular, talvez um mapa, foi retirado da parede, o que amplia a sensação de espaço. — https://artsandculture.google.com/story/the-milkmaid-rijksmuseum/eQVhb89R45GfJg?hl=en (conteúdo fornecido pelo Rijksmuseum). Obs.: essa página ainda fala em "cesto de roupa" no lugar do aquecedor; vale a correção do próprio museu em 2022 (cesto de fogo).
+4. É uma das primeiras obras de Vermeer com uma só figura num interior; o ponto de vista ligeiramente baixo dá à criada uma presença monumental; uma fina linha branca contorna o lado direito do corpo dela e a destaca da parede. — mesma URL do Google Arts & Culture; a linha branca também é notada por Arthur K. Wheelock Jr. (*Vermeer and the Art of Painting*, 1995), resumido em https://www.essentialvermeer.com/cat_about/milkmaid.html
+5. Wheelock: os brilhos da natureza-morta sobre a mesa (pães, cestos, jarras) não têm equivalente real na pintura holandesa; o infravermelho e os raios X mostram que Vermeer mudou a manga e o punho durante o trabalho. Lawrence Gowing (*Vermeer*, 1950) notou arrependimentos em volta do braço direito, coisa rara em Vermeer. — https://www.essentialvermeer.com/cat_about/milkmaid.html
+6. Gowing aproximou o quadro de *A Governanta Atenta* (1747), de Chardin. — mesma URL. (Não usado.)
+
+Não foi possível confirmar em fonte desta rodada informações sobre pigmentos (ultramar) da *Leiteira*; ficaram fora.

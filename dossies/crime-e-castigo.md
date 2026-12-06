@@ -54,3 +54,26 @@ Os desenhos de Boklevski são da mesma série do "Raskólnikov" que já está pu
 - University of Toronto Libraries, exposição *Crime and Punishment at 150*, vitrine "Translations".
 - Wikipédia em português, "Crime e Castigo" (ponte).
 - Wikimedia Commons (API imageinfo).
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B; nada transcrito, salvo trechos em domínio público).
+
+### Wiesbaden, 1865
+- Léxico da cidade de Wiesbaden: Dostoiévski chegou em 2 de agosto de 1865 e ficou cerca de dois meses no Hotel Viktoria, depois de perder na roleta todo o dinheiro da viagem; acabou vivendo de chá, e o hotel deixou de servi-lo. Amigos como Turguêniev mandaram dinheiro; ele partiu no fim de setembro com um empréstimo do padre ortodoxo Ivan Ianychev, que pagou meses depois. Foi ali, à espera de dinheiro, que começou o romance; numa carta de 1868 disse que a ideia lhe veio depois de uma perda no jogo. A penúria de Raskólnikov, que não paga o aluguel, ecoa essa experiência. *O Jogador* foi escrito em 26 dias, ditado a Anna Snitkina, com quem se casou em fevereiro de 1867. — https://www.wiesbaden.de/en/stadtlexikon/stadtlexikon-a-z/dostojewski-fjodor-michailowitsch
+- A base já fala em uma "edição de Wiesbaden" entre os rascunhos do romance (fontes/crime-e-castigo.txt, parágrafo da composição).
+
+### A execução simulada (domínio público)
+- Prefácio de Constance Garnett: carta de Dostoiévski ao irmão Mikhail sobre a manhã no pátio Semiónovski: "Being the third in the row, I concluded I had only a few minutes of life before me." Logo depois os tambores soaram, os presos foram desamarrados e informados de que o tsar lhes poupara a vida. Um dos presos, Grigóriev, enlouqueceu na hora. — Gutenberg #2554, Translator's Preface.
+
+### Leituras e recepção
+- Britannica: primeira obra-prima do autor, escrita ao mesmo tempo que *O Jogador*. Raskólnikov mata a velha agiota e a irmã dela; é um romance policial sem mistério, porque o leitor sabe desde o início quem matou e por quê. Na prisão, ele conclui que a felicidade não vem de um plano racional e precisa ser conquistada pelo sofrimento. Vybarr Cregan-Reid vê no livro um dos grandes estudos da psicologia da culpa. — https://www.britannica.com/topic/Crime-and-Punishment-novel
+- AFP (via Dawn, 2016): o livro foi aclamado já na publicação. Nos 150 anos, o Museu Dostoiévski de São Petersburgo montou numa casa onde o escritor morou uma exposição com o texto inteiro nas paredes e uma reconstituição do quarto da agiota. — https://www.dawn.com/news/1237393
+- Cambridge University Library: edição em volume em 1867 (confirma a base); Dostoiévski escreveu o romance em 1865 morando perto da casa que atribuiu a Raskólnikov. — https://exhibitions.lib.cam.ac.uk/crimeandpunishment/?p=8 e ?p=32
+
+### No Brasil
+- PublishNews (2004): a tradução de Paulo Bezerra para a Editora 34 vendeu 18 mil exemplares, e o sucesso levou a editora a lançar outros seis títulos de Dostoiévski. — https://www.publishnews.com.br/materias/2004/07/18/35696-a-nova-invasao-russa/
+
+### Bloqueados ou sem resultado
+- Artigo completo de Vólkova Américo e Barbosa (revistas.usp.br/clt): pedido de permissão não respondido.
+- Site do Museu Dostoiévski: não localizado nas buscas.

@@ -35,3 +35,17 @@ Notas: a página do Met traz "Public Domain" (óleo sobre tela, ca. 1825–30, 3
 ## Fontes consultadas
 
 Hamburger Kunsthalle (comunicado de 2024 e site), Metropolitan Museum of Art (comunicado de 2025 e acervo), Encyclopaedia Britannica, Wikidata, Wikipédia em português (título), Wikimedia Commons.
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B: lidas, nada transcrito).
+
+1. Biografia útil: Friedrich nasceu em Greifswald em 1774 e morreu em Dresden em 1840; estudou na academia de arte de Copenhague e se fixou em Dresden em 1798. — https://hamburger-kunsthalle.de/en/caspar-david-friedrich
+2. A Britannica conta que, aos 13 anos, Friedrich patinava num lago gelado com o irmão mais novo quando o gelo se partiu; o irmão morreu afogado, segundo alguns relatos ao tentar salvá-lo. A enciclopédia sugere que essa história pessoal ajude a explicar a mistura de beleza e terror na natureza que ele pintava. Friedrich só começou a pintar a óleo depois dos 30 anos. No fim da vida, sua obra já tinha saído de moda. A frase sobre pintar o que se vê dentro de si aparece também na Britannica (segunda fonte, além da base). — https://www.britannica.com/topic/Wanderer-Above-the-Sea-of-Fog (Ana Finel Honigman)
+3. Um ensaio do projeto *German History in Documents and Images* (Instituto Histórico Alemão de Washington) diz que poucas obras estamparam tantas capas de livros sobre a modernidade, o que a põe ao lado de *A Liberdade Guiando o Povo*, de Delacroix; lê o viajante como o sujeito da filosofia de Kant, que dá sentido a um mundo que continua escondido na névoa, e o aproxima do andarilho das canções de Schubert e dos viajantes da poesia romântica inglesa. A figura de costas serve de porta de entrada ao espectador e, ao mesmo tempo, guarda para si o que vê. — https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/caspar-david-friedrich-wanderer-above-a-sea-of-fog-c-1818
+4. No guia de áudio da exposição do Met (2025), a historiadora Andrea Wulf, especialista no Romantismo, observa que o quadro foi pintado quando as máquinas a vapor começavam a mudar a produção, e o lê como um contraponto ao materialismo: a natureza celebrada pela contemplação pessoal; nada feito pelo homem aparece, a não ser a roupa do viajante. — https://www.metmuseum.org/de/audio-guide/378
+5. A exposição de Hamburgo (2023–2024) reuniu mais de 60 pinturas e cerca de 100 desenhos, abriu um festival dedicado ao pintor com a Alte Nationalgalerie de Berlim e as Coleções Estatais de Dresden (os três museus têm as maiores coleções de Friedrich do mundo), sob o patrocínio do presidente alemão Frank-Walter Steinmeier, e incluiu uma seção de artistas contemporâneos, entre eles Kehinde Wiley, com adaptações de Friedrich que questionam o cânone ocidental. — https://www.hamburger-kunsthalle.de/en/press/exhibitions/caspar-david-friedrich-0
+6. Em Hamburgo há um mural gigante do *Viajante*, pintado por Fintan Magee no bairro português (Portugiesenviertel). — https://hamburger-kunsthalle.de/en/caspar-david-friedrich (citação do link; detalhes não conferidos, não usado).
+7. A frase sobre a névoa (base) só aparece numa fonte; no texto ficou sem aspas, em paráfrase.
+
+Bloqueados: ficha do acervo online da Kunsthalle (https://online-sammlung.hamburger-kunsthalle.de/en/objekt/HK-5161) e artigo acadêmico sobre a proveniência na revista *transfer* da Universidade de Heidelberg (https://journals.ub.uni-heidelberg.de/index.php/transfer/article/view/108892/105405). O ano de 1970 segue só na base.

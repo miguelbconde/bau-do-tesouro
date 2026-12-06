@@ -68,3 +68,23 @@ Vrubel: conferido visualmente (Anna abraça o filho). A procedência na página 
 - Encyclopaedia Britannica: "Anna Karenina" (topic) e "Leo Tolstoy", seção *Anna Karenina* (fonte B: só fatos).
 - PublishNews, 2004 (descartado).
 - Wikimedia Commons (API imageinfo).
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B; nada transcrito).
+
+### Gênese e protótipos
+- Tolstói começou o romance em 29 de março de 1873, depois de folhear um livro de Púchkin e topar com uma frase sobre convidados chegando a uma casa de campo; comentou com a mulher que era assim que se devia começar. — The Moscow Times, coluna "Today in History": https://www.themoscowtimes.com/2013/03/28/today-in-history-march-29-a22789
+- Grande Enciclopédia Russa (verbete sobre os protótipos do romance): Tolstói dizia não copiar retratos. A aparência de Anna, o andar e o porte, vem de Maria Hartung, filha mais velha de Púchkin, que ele conheceu no fim da década de 1860; segundo a cunhada Tatiana Kuzminskaia, só a aparência. O suicídio vem de Anna Pirogova, companheira de um vizinho, A. N. Bibikov, que depois de uma briga se atirou sob os vagões na estação de Iássenki, perto de Tula; o caso aparece numa carta de Sofia Tolstaia de 18 de janeiro de 1872, e o filho do escritor disse que só o suicídio foi aproveitado. Levin tira o sobrenome do nome Liev e muitos traços da vida do autor (crise espiritual, pensamentos de suicídio, fé do povo), que reaparecem em *Confissão*. — https://bigenc.ru/c/prototipy-personazhei-romana-l-n-tolstogo-anna-karenina-2fa30a
+
+### Leituras
+- Britannica (biografia de Tolstói): Dolly como centro moral do livro; a ética depende da atenção às pessoas e situações concretas, não de regras fixas; o amor romântico aparece como incompatível com o amor das boas famílias. Depois do romance, a crise descrita em *Confissão* (1884) e a ruptura com a Igreja Ortodoxa, que o excomungou em 1901. — https://www.britannica.com/biography/Leo-Tolstoy/Anna-Karenina
+- Britannica (verbete do romance): a epígrafe funciona como fio condutor; Anna seria castigada menos por romper a moral do que por se recusar a respeitar as conveniências de uma alta sociedade hipócrita. — https://www.britannica.com/topic/Anna-Karenina-novel
+
+### No Brasil
+- Por muito tempo os leitores brasileiros conheceram o livro por traduções feitas do francês. Rubens Figueiredo o traduziu direto do russo para a Cosac Naify (cerca de 2005) e mudou a grafia do título para *Anna Kariênina*; em 2021 a Editora 34 lançou nova tradução de Irineu Franco Perpetuo, com prefácio de Thomas Mann. — Jornal Opção, 2021: https://www.jornalopcao.com.br/colunas-e-blogs/imprensa/leitor-ganha-traducao-de-anna-karienina-por-irineu-franco-perpetuo-325903/
+- Segunda fonte para Figueiredo: em julho de 2004, o PublishNews noticiava que ele traduzia o romance para a Cosac Naify, num movimento de traduções diretas do russo que substituíam as versões intermediadas pelo francês ou inglês. — https://www.publishnews.com.br/materias/2004/07/18/35696-a-nova-invasao-russa/
+- A página da Companhia das Letras (edição de 2017, 808 páginas) dá 1877 para o livro; a base dá 1878. Divergência: o texto evita o ano da edição em livro.
+
+### Bloqueados ou sem resultado
+- Museu de Iásnaia Poliana (ypmuseum.ru): não aberto; nenhuma informação específica do romance nas buscas.

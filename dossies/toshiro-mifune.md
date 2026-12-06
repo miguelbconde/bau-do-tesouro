@@ -54,3 +54,24 @@ Descartadas: `Toshiro_Mifune_1954_Scan10003_160913.jpg`, que é a imagem princip
 ## Fontes consultadas
 
 Encyclopaedia Britannica; The Japan Times (obituário, 24/12/1997); *Variety* (obituário, 5/1/1998, cópia em oook.info); Television Academy (lista de indicados ao Emmy de 1981); Wikipédia em português (títulos); Wikidata; Wikimedia Commons.
+
+## Rodada 2
+
+Pesquisa de dezembro de 2026. Notas em palavras próprias; nada transcrito.
+
+1. *Rashomon* recebeu o Leão de Ouro na Mostra de Veneza de 1951; a história oficial da Bienal apresenta o prêmio como o momento em que o Ocidente descobriu o cinema japonês. — https://www.labiennale.org/en/history/post-war-period-and-60s
+2. *Os Sete Samurais*: o projeto começou com seis samurais, e Mifune estava escalado para o espadachim calado Kyuzo. Kurosawa e os roteiristas acharam o grupo sério demais, criaram o falastrão Kikuchiyo e deram o papel a Mifune; o diretor deixou-o improvisar gestos em cena. — https://www.tcm.com/articles/021647/toshiro-mifune (Rebecca Kumar, TCM, 29/7/2022). A Criterion também descreve Kikuchiyo como o intruso ridicularizado ao tentar provar que é samurai — https://www.criterion.com/current/posts/6879-whos-that-man-mifune-at-100
+3. *O Barba-Ruiva*: Mifune deixou crescer a barba de verdade durante cerca de dois anos de filmagem e não pôde aceitar outros papéis; a produtora dele se endividou, o que criou atrito com Kurosawa. O filme fez sucesso no Japão e na Europa. — TCM (mesma URL)
+4. Depois da separação profissional, os dois só voltaram a se falar em 1993, no enterro do diretor Ishiro Honda, onde se abraçaram. — TCM (fonte única). O filho de Kurosawa, Hisao, negou que tivesse havido briga, segundo a nippon.com — https://www.nippon.com/es/column/g00317/ (Matsuda Michiko, 20/11/2015). Usar com cautela, como relato.
+5. Frase do próprio Mifune sobre Kurosawa (nunca fizera como ator nada de que se orgulhasse, a não ser com ele): aparece com a mesma redação em inglês na TCM e num artigo reproduzido pelo Deccan Herald — https://www.deccanherald.com/entertainment/mifune-s-transcendent-films-with-and-without-kurosawa-1080957.html . Duas fontes: pode ir entre aspas, traduzida.
+6. *Ánimas Trujano* (México, 1961): o diretor Ismael Rodríguez quis Mifune depois de vê-lo em *Rickshaw Man*; sem falar espanhol, ele decorou as falas foneticamente e acabou dublado por Narciso Busquets. O filme foi indicado ao Oscar de filme estrangeiro. — https://moreliafilmfest.com/en/toshiro-mifune-japanese-actor-who-conquered-mexico (Festival de Morelia, 2023)
+7. Mifune Productions: em 1979, o principal colaborador saiu para fundar empresa rival e levou a maior parte do elenco contratado; a produtora encerrou as atividades em 1984, depois de 21 anos e 13 filmes. — https://www.nippon.com/es/column/g00317/ (fonte única)
+8. Avaliação crítica: a Criterion lembra que a crítica americana recorria a imagens de bichos para descrevê-lo (Pauline Kael elogiou o que ele fazia com o corpo; Stanley Kauffmann viu no bandido de *Rashomon* uma das atuações mais selvagens do cinema). — Criterion (mesma URL acima)
+9. Kurosawa morreu em setembro de 1998, menos de um ano depois de Mifune. — TCM; nippon.com (nove meses depois)
+10. Britannica (releitura): cita *Rebellion* (1967) e o único filme que dirigiu (*Gojuman-nin no isan*, 1963), sem novidade relevante.
+
+Divergências: a nippon.com diz que ele ganhou um "Leão de Ouro de melhor ator" por *O Barba-Ruiva* (é a Copa Volpi) e atribui ao documentário de Okazaki um Oscar que não houve; esses pontos foram descartados.
+
+Brasil: nenhuma visita, lançamento comentado ou recepção da imprensa brasileira encontrada nas buscas (português e inglês).
+
+Bloqueados ou não encontrados: Kawakita/Japan Foundation (nenhuma página biográfica achada); obituário do New York Times não localizado; AFI Catalog não testado para Mifune.

@@ -71,3 +71,29 @@ Licenças conferidas pela API do Commons (extmetadata: "Public domain"). Nenhuma
 - Wikipédia em português, "Dom Quixote" (só como ponte; dados de Jansen/Lobato não confirmados).
 - Wikimedia Commons (API imageinfo).
 - Não acessível: purl.pt/920 (Biblioteca Nacional de Portugal), bloqueado pela ferramenta.
+
+## Rodada 2
+
+Notas de pesquisa (fontes B lidas e resumidas com palavras próprias; nada transcrito, salvo trechos da obra em domínio público).
+
+### Gênese
+- No prólogo de 1605, o próprio Cervantes diz que seu livro é filho seco e caprichoso, "bien como quien se engendró en una cárcel" (como quem foi gerado numa cadeia). — Gutenberg #2000, linhas ~604-607 (domínio público).
+- A biografia do portal Miguel de Cervantes da Biblioteca Virtual Miguel de Cervantes considera a cadeia real de Sevilha o lugar mais provável dessa concepção. Cervantes foi preso ali porque, encarregado de cobrar atrasados na Andaluzia, depositara o dinheiro com um comerciante que faliu; o rei mandou soltá-lo. A primeira ideia do livro teria surgido ali, uns oito anos antes da publicação. (A página dá agosto de 1594 para a prisão; não usar o ano, que não pude conferir.) Em 1604 ele morava em Valladolid, onde conheceu o editor Francisco de Robles e obteve o privilégio real em 26 de setembro de 1604. — https://www.cervantesvirtual.com/portales/miguel_de_cervantes/autor_biografia_2/
+
+### Sucesso imediato
+- Primeira edição com cerca de 400 exemplares, muitos mandados para a América; semanas depois saíram edições piratas em Lisboa; uma segunda edição autorizada foi feita às pressas em Madri; entre 1605 e 1615 houve edições em Madri, Valência e Bruxelas. — Cambridge University Library, exposição *Fighting Windmills*: https://exhibitions.lib.cam.ac.uk/fightingwindmills/?p=68
+- Segunda fonte: a biografia da Biblioteca Virtual Cervantes também registra as edições piratas de Lisboa, a segunda de Madri antes do verão de 1605 e o embarque de exemplares de Sevilha para as Índias. Acrescenta que Dom Quixote e Sancho já apareciam em festas públicas, como uma em Valladolid, em junho de 1605, em honra do embaixador inglês. (Número de edições de Lisboa diverge: três em Cambridge, duas na BVMC; não citar número.)
+- Cervantes ganhou pouco com as vendas. — Britannica, https://www.britannica.com/biography/Miguel-de-Cervantes/Don-Quixote-and-critical-traditions
+
+### Recepção e leituras
+- Britannica (verbete do romance): concebido como paródia dos romances de cavalaria; primeira tradução inglesa em 1612; sucesso imediato e traduzido logo. Wikipédia pt confirma que essa tradução de 1612 é de Thomas Shelton. — https://www.britannica.com/topic/Don-Quixote-novel
+- Britannica (Cervantes, tradições críticas): nos primeiros tempos, lido como livro cômico ou sátira de costumes; os românticos alemães passaram a ver no fidalgo um herói trágico, e isso deu a Cervantes estatura mundial; abriu-se então o debate entre o idealista inalcançável e o louco sem sentido. O teórico húngaro György Lukács o considerou o primeiro grande romance da literatura mundial; Carlos Fuentes viu em Cervantes o pai fundador da literatura latino-americana. Defoe, Sterne e Smollett estão entre os romancistas que mais beberam nele.
+- Adaptações listadas pela Britannica: balé clássico de 1869; o musical *Man of La Mancha*, de 1965; filme de 1972 com Peter O'Toole e Sophia Loren; *O Homem que Matou Dom Quixote*, de Terry Gilliam (2018), depois de quase três décadas de tentativas frustradas.
+
+### No Brasil
+- Silvia Cobelo, dissertação na USP (2009), estudou as edições do Quixote publicadas no Brasil de 1942 a 2008, com destaque para quatro traduções brasileiras; entrevistou os tradutores Eugênio Amado, Sérgio Molina e Carlos Nougué. — https://teses.usp.br/teses/disponiveis/8/8145/tde-02022010-140637/en.php
+- Tradução de Sérgio Molina: primeira edição em 2003, prêmio Jabuti de tradução em 2004, com apresentação de Maria Augusta da Costa Vieira; tradução de Eugênio Amado de 1984. — Patrícia Nunes Viana, dissertação UFPel: https://wp.ufpel.edu.br/ppgl/files/2018/10/Dom-Quixote-em-português-Dois-momentos-duas-versões-Patrícia-Nunes-Viana.pdf
+- Tradução de Ernani Ssó, Penguin-Companhia, 2012, com introdução de John Rutherford e posfácios de Ricardo Piglia e Jorge Luis Borges, 1.328 páginas. — https://www.companhiadasletras.com.br/livro/9788563560551/caixa-dom-quixote
+
+### Bloqueados ou sem resultado
+- Britannica, seção "Publication of Don Quixote" da biografia de Cervantes; artigo de Cobelo na *Tradterm* (revistas.usp.br): pedido de permissão não respondido.

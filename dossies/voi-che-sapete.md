@@ -86,3 +86,14 @@ Licenças conferidas pela API do Commons em 5/12/2026: Bussani (Public domain; L
 ## Fontes consultadas
 
 Libreto de *Le nozze di Figaro*, Scala, Milão, 1815 (Commons/Internet Archive); Beaumarchais, *La Folle Journée ou le Mariage de Figaro* (Projeto Gutenberg); Digitale Mozart-Edition e Köchel-Verzeichnis online (Stiftung Mozarteum Salzburg); Encyclopaedia Britannica; Baker's Biographical Dictionary of Musicians (via Encyclopedia.com); Gustav Kobbé, *The Complete Opera Book* (1919, Projeto Gutenberg); Henry Krehbiel, *A Book of Operas* (1909, Projeto Gutenberg); Discography of American Historical Recordings (UCSB); The Figaro Files (Mount Holyoke College); Liber Liber (texto de Da Ponte, ed. Garzanti); Wikimedia Commons.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Forma e harmonia.** Guia educativo do Metropolitan Opera (página "Teenage Dream" e guia em PDF de *Le nozze di Figaro*): a canção tem forma A–B–A; a parte do meio dura cerca do dobro de cada parte externa. As partes externas ficam em si bemol maior; o meio passa por fá menor e chega a lá bemol maior (com dó maior como acorde de passagem), espelhando a confusão do rapaz. — https://www.metopera.org/discover/education/educator-guides/le-nozze-di-figaro/teenage-dream ; https://www.metopera.org/globalassets/discover/education/educator-guides/figaro/figaro.pdf
+2. **O que a orquestra conta.** Mesmo guia: cordas em pizzicato imitam o violão (música que existe dentro da cena); oboé e flauta respondem às frases com notinhas destacadas (staccato), sinal de nervosismo; na passagem em lá bemol, as madeiras seguram notas longas enquanto o acompanhamento para, como uma suspensão; no fim do meio, figuras rápidas e entrecortadas contrastam com o canto calmo; trinados de flauta e oboé no fim sugerem coração disparado.
+3. **Extensão vocal.** Guia de árias do Schmopera: vai de um dó grave a um fá agudo; é peça-padrão das mezzo-sopranos em papel de calça. — https://www.schmopera.com/aria-guides-voi-che-sapete/
+4. **Papel de mezzo.** O guia do Met lista Cherubino como mezzo-soprano (confirma a base).
+
+Sem resultado: estreia brasileira de *As Bodas* e cantoras brasileiras no papel (busca nos programas do Theatro Municipal de São Paulo não trouxe dado datado). Grove e Britannica (página da ária) não foram acessados nesta rodada.

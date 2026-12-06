@@ -40,3 +40,22 @@ Notas: a NGA marca a página de *Ginevra* como "This object's media is free and 
 ## Fontes consultadas
 
 Museu do Louvre (ficha do acervo, dossiê pedagógico, espaço de imprensa, site), Presidência da República Francesa (Élysée), Ministério da Cultura da França, National Gallery of Art (Washington), Metropolitan Museum of Art, Wikidata, Wikimedia Commons.
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B: lidas, nada transcrito).
+
+1. O furto de 1911, passo a passo. Peruggia, imigrante italiano que tinha trabalhado no Louvre pouco antes, entrou no museu na noite de domingo, 20 de agosto de 1911, passou a noite escondido num depósito e, por volta das 7h15 da manhã seguinte, vestido com o avental branco dos funcionários, tirou o quadro da parede, levou-o para uma escada de serviço e separou o painel da moldura de vidro. Uma porta trancada quase o deteve: um encanador do museu, achando que fosse um colega, abriu-a para ele. O sumiço só foi notado na terça, quando um artista visitante perguntou pelo quadro. — https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous (Evan Andrews, 2016)
+2. Peruggia tinha trabalhado instalando vidros protetores nos quadros do Louvre, inclusive na *Mona Lisa*. Não conseguiu vender a obra por causa do barulho da imprensa e a guardou no fundo falso de um baú. A notícia do furto saiu em 22 de agosto de 1911; multidões foram ao Louvre ver a parede vazia, e o diretor de pinturas do museu deixou o cargo. — https://www.britannica.com/story/why-is-the-mona-lisa-so-famous
+3. Suspeitos: o poeta Guillaume Apollinaire foi preso em setembro de 1911 por causa de outro furto no Louvre (estatuetas) e envolveu Pablo Picasso; os dois foram liberados por falta de provas. (A Britannica diz que Picasso foi preso; a History fala em prisão de Apollinaire e interrogatório de ambos. No texto: "tratados como suspeitos e inocentados".) — mesmas URLs.
+4. Recuperação: em dezembro de 1913, Peruggia ofereceu o quadro ao marchand florentino Alfredo Geri, que fingiu interesse; com Giovanni Poggi, diretor da Galeria Uffizi, levou a obra para autenticação, e Peruggia foi preso em 11 de dezembro de 1913. Condenado a um ano e quinze dias, cumpriu sete meses. O quadro foi exibido na Itália e voltou ao Louvre em janeiro de 1914. — History.com (datas, nomes, pena) e Britannica (exibição na Itália, marchand de Florença).
+5. Inovações do retrato: meio corpo (com as mãos), quando os retratos italianos anteriores costumavam ser bustos, muitas vezes de perfil estrito, como o *Retrato de Battista Sforza*, de Piero della Francesca. Os pintores do Norte, como Hans Memling, já usavam poses parecidas. — https://smarthistory.org/heni-mona-lisa (Beth Harris e Steven Zucker, 2015)
+6. A pose de três quartos virou padrão do retrato da época; o jovem Rafael desenhou o quadro ainda em execução e usou o mesmo esquema no *Retrato de Maddalena Doni* (c. 1506). — https://www.britannica.com/topic/Mona-Lisa-painting/The-Mona-Lisa-and-its-influence
+7. Cópia do Prado: na restauração do começo dos anos 2010, descobriu-se que uma cópia do Museu do Prado, em Madri, foi pintada por um assistente ao lado de Leonardo, acompanhando as mudanças do original; limpa do fundo preto, mostrou paisagem e cores vivas, dando ideia de como o original seria sem o verniz amarelado. — Britannica (influência) e Smarthistory.
+8. Vestes: véu transparente, roupa escura, nenhuma joia. — Britannica (story).
+9. O sorriso só passou a ser visto como misterioso no século 19, com escritores como Théophile Gautier e Walter Pater. — Britannica (story); Smarthistory também cita Pater.
+10. Antes de chegar ao Louvre, o quadro passou pelas coleções reais, foi declarado propriedade do povo na Revolução e ficou um tempo no quarto de Napoleão. — Britannica (story).
+11. Paródias: Marcel Duchamp desenhou bigode e cavanhaque num cartão-postal da obra em 1919 (*L.H.O.O.Q.*); Andy Warhol usou a imagem em serigrafias, como *Thirty Are Better than One* (1963). — Britannica (influência e story).
+12. Na viagem aos Estados Unidos de 1963, cerca de 40 mil pessoas por dia viram o quadro. — Britannica (story).
+
+Bloqueados: https://www.britannica.com/topic/Mona-Lisa-painting (página principal; foram lidas a seção de influência e o artigo "story"), https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/ (erro do site).

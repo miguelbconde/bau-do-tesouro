@@ -47,3 +47,16 @@ Licenças conferidas pela API do Commons em 5/12/2026: Delacroix (Public domain,
 ## Fontes consultadas
 
 Instituto Fryderyk Chopin (greatcomposers.nifc.pl e acervo no Google Arts & Culture); Sociedade Fryderyk Chopin (chopin.pl); Frederick Niecks, *Frederick Chopin as a Man and Musician* (1888, Projeto Gutenberg); Teresa Dalila Turło, cronologia das obras de Chopin (Polish Music Journal, USC); Wikimedia Commons.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Nohant e a separação.** Sociedade Fryderyk Chopin (chopin.pl): depois de Maiorca, na primavera de 1839, Chopin passou a viver os verões na casa de campo de George Sand em Nohant, até 1846 (exceto 1840), voltando a Paris no inverno; o rompimento definitivo foi em julho de 1847. Instituto Fryderyk Chopin: seis verões em Nohant, a época mais feliz desde que deixara a Polônia. — https://chopin.pl/biography_chopin.en.html ; https://greatcomposers.nifc.pl/en/chopin/composer
+2. **Grã-Bretanha, 1848.** Em abril de 1848, a aluna escocesa Jane Stirling o convenceu a viajar à Inglaterra e à Escócia; concertos e estadas em castelos pioraram sua saúde. Último concerto: 16 de novembro de 1848, no Guildhall de Londres, para emigrados poloneses, já doente e febril. — ambas as URLs acima.
+3. **O coração.** Foi a irmã mais velha, Ludwika, quem levou o coração a Varsóvia, cumprindo a vontade dele; ela também cuidou dele nos últimos meses. — ambas as URLs.
+4. **Noturnos e baladas.** Mary Dullea, Royal Holloway (Universidade de Londres): Chopin publicou 18 noturnos em vida; o gênero vem do irlandês John Field, cuja maneira de tocar e cujos noturnos o influenciaram; as quatro baladas são de 1831 a 1842 e são das suas formas mais amplas. — https://www.royalholloway.ac.uk/research-and-education/subjects/music/about-us/teacherhubmusic/frederic-chopin-genre-style-and-performance-ballades-and-nocturnes
+5. **Brasil no Concurso Chopin.** Site oficial do Concurso Internacional de Piano Chopin, 7.ª edição (1965): 1.º lugar Martha Argerich (Argentina), 2.º Arthur Moreira Lima (Brasil). — https://www.chopincompetition.pl/en/edition/418
+6. **Guiomar Novaes.** Biblioteka Narodowa (Polônia), página de intérpretes históricos de Chopin: a pianista brasileira (São João da Boa Vista, 1896 – São Paulo, 1979) tocava os concertos de Chopin e era comparada a Paderewski e Hofmann. — https://bn.org.pl/chopin/index.php/en/pianists/bio/35 (não usado: pouco específico).
+
+Bloqueados: Britannica (só a introdução acessível); Grove.

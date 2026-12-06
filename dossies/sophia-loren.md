@@ -58,3 +58,15 @@ Descartadas: `Sophia_Loren_1962.jpg`, `Sophia_Loren_(1957).jpg`, `Sophia_Loren_-
 ## Fontes consultadas
 
 Encyclopaedia Britannica; Academia de Artes e Ciências Cinematográficas (oscars.org); Euronews; Accounting Today; CNN (ficha "Fast Facts", via KRDO); Praemium Imperiale (Associação de Arte do Japão); Open (jornal italiano); Wikipédia em português (títulos); Wikidata; Wikimedia Commons.
+
+## Rodada 2
+
+Pesquisa de dezembro de 2026. Notas em palavras próprias; nada transcrito.
+
+1. **Cannes (página oficial)**: prêmio de melhor atriz em 1961 por *La ciociara* (*Duas Mulheres*); presidente do júri de longas em 1966; filmes dela na seleção desde 1955 (*L'oro di Napoli* e *Il segno di Venere*), passando por *Desire Under the Elms* (1958) e *Um Dia Muito Especial* (1977); em 2026, *La ciociara* voltou ao festival na seção Cannes Classics. — https://www.festival-cannes.com/en/p/sophia-loren/ . Com o Praemium Imperiale (rodada 1), o prêmio de Cannes de 1961 passa a ter duas fontes.
+2. **Copa Volpi de 1958 por *The Black Orchid***: confirmada pela ficha do FilmTV (Itália), além do Praemium Imperiale. — https://www.filmtv.it/persona/633/sophia-loren/
+3. **Brasil**: em 27 de novembro de 2012, aos 78 anos, foi a convidada de honra do lançamento do calendário Pirelli 2013, fotografado por Steve McCurry no Rio, numa festa no Píer Mauá; não estava entre as retratadas. — https://www.purepeople.com.br/noticia/sophia-loren-brilha-em-festa-de-lancamento-de-calendario-no-rio_a419/1 (28/11/2012); https://lady.mail.ru/article/474447-78-letnyaya-sofi-loren-blistala-na-prezentatsii-ka/ (29/11/2012). Data e local do evento confirmados pela assessoria da Pirelli, que não cita Loren — https://press.pirelli.com/pirelli-2013-calendar-by-steve-mc-curry-presented-in-rio/
+4. Matérias da Folha Vitória sobre uma estada dela no Brasil e uma retrospectiva no MIS não abriram (erro do site); nada entrou.
+5. Mastroianni: a Treccani (via Italpress) e a Universalis confirmam onze filmes com ela, a partir de *Peccato che sia una canaglia* (1954), de Alessandro Blasetti, o que resolve a divergência com os 14 do Praemium.
+
+Bloqueados ou não encontrados: Treccani (página não abriu); Cineteca di Bologna (não pesquisada a fundo); La Biennale (sem página de premiados por ano localizada); Folha Vitória (erro ao abrir).

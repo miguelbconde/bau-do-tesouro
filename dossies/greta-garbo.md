@@ -58,3 +58,18 @@ Descartada: `Garbo_in_Inspiration.jpg`, que é a imagem principal no Wikidata (P
 ## Fontes consultadas
 
 Encyclopaedia Britannica; TCM (Turner Classic Movies); revista *Time* (obituário, 1990); Deseret News (1990); *The Irish Times* (1999); Svenskt kvinnobiografiskt lexikon (Dicionário Biográfico das Mulheres Suecas); Sveriges Riksbank (Banco Central da Suécia); Biblioteca do Congresso dos EUA (National Film Registry); Wikipédia em português (títulos); Wikidata; Wikimedia Commons.
+
+## Rodada 2
+
+Pesquisa de dezembro de 2026. Notas em palavras próprias; nada transcrito.
+
+1. **"Sozinha" ou "em paz"**: anos depois de *Grande Hotel*, Garbo garantiu que nunca pedira para ficar sozinha, e sim para ser deixada em paz, e que a diferença importava. A ideia aparece em duas fontes, mas com redações diferentes em inglês, por isso entra no texto sem aspas, como discurso indireto. — https://www.tcm.com/articles/featured-actors/1477446/tcm-25th-anniversary-tribute-to-greta-garbo (Roger Fristoe, TCM, 19/3/2019); https://www.inkl.com/news/from-the-archive-looking-back-at-greta-garbo-s-private-world-1979 (*The Guardian*, série "From the archive", sobre a serialização de *The Divine Garbo*, de Frederick Sands e Sven Broman, no *Observer* de 16/9/1979)
+2. **Vida em Nova York** (Guardian): a campainha do apartamento trazia só a letra G; ela preferia alugar casas e hotéis a ter um lar fixo e via os bens como estorvo, salvo os Renoirs. — mesma URL do Guardian
+3. **Stiller e a MGM**: quando Louis B. Mayer ofereceu contrato a Stiller, ele exigiu que Garbo fosse junto. Stiller não se adaptou ao sistema do estúdio, foi substituído em *The Temptress* (1926) e morreu em 1928, aos 45 anos. O contrato inicial de três anos virou uma ligação de 15 anos com a MGM. *Anna Christie* teve uma versão alemã, rodada em seguida, que a própria Garbo preferia. *Ninotchka* foi anunciado com o slogan "Garbo ri!", eco do "Garbo fala!" de *Anna Christie*. — TCM (mesma URL)
+4. O *Christian Science Monitor* (20/4/1990) contesta a lenda de que ela parou no auge: *Ninotchka* foi uma virada para a comédia para corrigir uma fase fraca de bilheteria, e *Duas Vezes Meu!* deu prejuízo. Também confirma os slogans "Garbo fala" e "Garbo ri". — https://csmonitor.com/1990/0420/lgarb.html
+5. **Den Store Danske** (enciclopédia dinamarquesa): Stiller a promoveu primeiro na Alemanha, em *Die freudlose Gasse* (1925); a MGM a lançou como "a esfinge sueca"; virou cidadã americana em 1951; em meados dos anos 1950 mudou-se para um apartamento de sete cômodos em Nova York, onde viveu até morrer; não dava entrevistas nem autógrafos. — https://lex.dk/Greta_Garbo . Com o Svenskt kvinnobiografiskt lexikon, a cidadania de 1951 passa a ter duas fontes.
+6. Títulos brasileiros de *Camille* e *Flesh and the Devil*: não confirmados (busca sem resultado; Cinemateca Brasileira não localizada). Manter os originais.
+7. Brasil: há estudos acadêmicos sobre a recepção das estrelas de Hollywood na revista *Cinearte*, mas nenhum foi lido a ponto de render fato específico sobre Garbo. Nada entrou.
+8. Base: as falas de Garbo citadas no texto (carta ao namorado, "caretas", "à deriva", entrevista a Broman) e a frase de Frederick Sands só aparecem na base; foram passadas para discurso indireto.
+
+Bloqueados ou não encontrados: AFI Catalog (página de *Camille* deu erro); Svenska Filminstitutet (nenhuma página biográfica localizada); obituário do *New York Times* não localizado.

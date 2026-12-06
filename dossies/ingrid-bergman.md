@@ -64,3 +64,17 @@ Descartadas: `Ingrid_Bergman_studio_portrait_photo.jpg`, `Bergman_Harcourt_1957.
 ## Fontes consultadas
 
 Encyclopaedia Britannica; TCM (Turner Classic Movies); Academia de Artes e Ciências Cinematográficas (oscars.org); History.com; Biblioteca do Congresso dos EUA (National Film Registry); Wikipédia em português (títulos); Wikidata; Wikimedia Commons.
+
+## Rodada 2
+
+Pesquisa de dezembro de 2026. Notas em palavras próprias; nada transcrito.
+
+1. **A carta a Rossellini**: depois de ver *Roma, Cidade Aberta* e *Paisà*, Bergman escreveu ao diretor (provavelmente em 1947) oferecendo-se para fazer um filme com ele; a carta foi enviada à produtora Minerva, em Roma, e só chegou às mãos dele em 8 de maio de 1948, dia do aniversário dele. Rossellini respondeu primeiro com um telegrama e, em novembro, com a proposta. A ideia de *Stromboli* nasceu de um campo de mulheres estrangeiras deslocadas pela guerra que ele viu perto de Roma. — https://www.criterion.com/current/posts/2922-ti-amo-an-exchange-of-letters . O Svenskt kvinnobiografiskt lexikon também registra que ela escreveu a ele depois de *Paisà* — https://skbl.se/en/article/IngridBergman (Tytti Soila, 2018).
+2. **Reavaliação dos filmes com Rossellini**: fizeram cinco longas em cinco anos; na época, foram mal recebidos e custaram ao diretor boa parte do prestígio, salvo entre jovens críticos franceses. Jacques Rivette os defendeu na *Cahiers du cinéma* em 1955, e Jean-Luc Godard disse que *Viagem à Itália* o convenceu de que podia fazer filmes. — https://www.criterion.com/current/posts/2907-living-in-cinema-rossellini-and-bergman-in-italy
+3. **Cannes**: presidiu o júri de longas-metragens em 1973. *À Meia-Luz* e *Interlúdio* estiveram na competição de 1946. — https://www.festival-cannes.com/en/p/ingrid-bergman/ . Em 2015, ano do centenário, o cartaz do festival trouxe o rosto dela, a partir de uma foto de David Seymour, da agência Magnum; o cartaz de 2014 tinha sido dedicado a Mastroianni. Isabella Rossellini falou em nome da família. — https://www.festival-cannes.com/en/retrospective/2015/poster
+4. **Suécia**: fez onze filmes no país, dois deles já com contrato em Hollywood; Gustaf Molander dirigiu *Intermezzo* (1936) e *En kvinnas ansikte* (1938), sucessos internacionais refilmados nos EUA. Em 1979 recebeu a medalha sueca Illis quorum. Está sepultada no cemitério Norra, em Estocolmo. — https://skbl.se/en/article/IngridBergman . O BFI (Pamela Hutchinson, *Sight and Sound*, 2016) confirma Molander em *Intermezzo* e em *En kvinnas ansikte*, refilmado pela MGM com Joan Crawford — https://www.bfi.org.uk/sight-and-sound/features/ingrid-bergmans-early-years
+5. Divergência: o léxico sueco diz que ela morreu aos 66 anos; a base e as demais fontes dizem que morreu no dia em que fazia 67. Mantida a base.
+6. Brasil: nenhuma visita ou recepção documentada encontrada. A Exame (EFE, 29/8/2015) noticiou o centenário sem menção ao Brasil.
+7. Base: as falas dela citadas no texto ("criança mais fotografada", "viver com uma dor", "quero ser atriz") e os comentários dos críticos e da escola só aparecem na base; foram passados para discurso indireto.
+
+Bloqueados ou não encontrados: Hollywood Reporter (erro ao abrir); Svenska Filminstitutet (nenhuma página biográfica localizada; usado o léxico sueco); obituários de NYT/Guardian não localizados.

@@ -32,3 +32,18 @@ Notas: a página do Rijksmuseum declara "Public domain" (Creative Commons Public
 ## Fontes consultadas
 
 Mauritshuis (acervo, tour, publicação "The Mauritshuis in 1822"), Metropolitan Museum of Art (ensaio de Walter Liedtke), Rijksmuseum (acervo e comunicados), Encyclopaedia Britannica, Wikidata, Wikipédia em português (título), Wikimedia Commons.
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B: lidas, nada transcrito).
+
+1. Hora e estação: é de manhã, porque o sol vem do leste; as árvores estão cheias de folhas, então é fim de primavera ou verão. — https://www.mauritshuis.nl/pt/descobrir-a-colecao/descobrir-a-colecao/92-vista-de-delft. O Essential Vermeer acrescenta que o relógio da porta de Schiedam marca por volta das sete, e que historiadores chegaram a algo como sete e meia (https://www.essentialvermeer.com/catalogue/view_of_delft.html). No texto, só "de manhã cedo".
+2. Nuvens e luz: a nuvem mais próxima, bem escura, projeta sombra sobre o cais, a água e os prédios da margem de lá, enquanto o resto da cidade fica ao sol; o contraste conduz o olhar da sombra para o fundo iluminado. — Mauritshuis (mesma URL).
+3. Técnica: grãos grossos de branco de chumbo na camada de baixo do telhado amarelo, à direita, dão aspereza à superfície; na torre da Igreja Nova, tinta amarela espessa (amarelo de chumbo e estanho) quase modelada; pontinhos de tinta no casco do barco junto à porta de Roterdã fazem a água cintilar de longe. — Mauritshuis. O Essential Vermeer registra ainda grãos de areia misturados à tinta das fachadas e do frontão.
+4. Mudanças de percurso, vistas em raios X e infravermelho: os reflexos na água eram mais nítidos e foram depois borrados e alongados; a porta de Roterdã recebia mais luz; havia outras figuras junto às mulheres do cais, depois cobertas. — Essential Vermeer.
+5. Proust viu o quadro no Mauritshuis em outubro de 1902 (o Essential Vermeer dá 18 de outubro) e voltou a vê-lo em maio de 1921, numa exposição de pintura holandesa no Jeu de Paume, em Paris. — Mauritshuis. Ali, acompanhado do amigo Jean-Louis Vaudoyer, teve uma forte tontura, episódio ligado à cena da morte de Bergotte. — Essential Vermeer (https://www.essentialvermeer.com/proust/proust.html).
+6. Proust disse ter visto ali o "quadro mais bonito do mundo" (palavras do próprio Proust, registradas pelo Mauritshuis em https://www.mauritshuis.nl/en/what-s-on/exhibitions/exhibitions-from-the-past/alone-with-vermeer e pelo Essential Vermeer). A base diz que, em carta de 1º de maio de 1921 a Vaudoyer, que acabara de publicar artigo sobre Vermeer, Proust contou o que sentiu ao ver o quadro pela primeira vez.
+7. Os especialistas não concordam sobre qual trecho do quadro seria o "pequeno trecho de muro amarelo": há quem aponte um muro à esquerda da porta de Roterdã, outros um trecho no extremo direito, e há quem ache que Proust descreveu uma impressão de conjunto. — Essential Vermeer (Proust).
+8. O Mauritshuis criou uma exposição, *Alone with Vermeer*, só com este quadro, vista em silêncio por grupos pequenos com hora marcada. Datas não confirmadas; não usado.
+
+Bloqueado/sem acesso: Britannica principal (já usada na rodada 1).

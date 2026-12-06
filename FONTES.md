@@ -7,8 +7,12 @@ Este mapa complementa o ESTILO.md. Até agora, o texto de cada verbete vinha de 
 **A. Livres: delas se pode tirar fatos, trechos e imagens, sempre com crédito.**
 Imagens em domínio público (CC0) ou com licença livre, textos em domínio público e dados abertos. Delas o Sabichão pode reproduzir imagens e citar trechos, sempre creditando na linha "Fontes".
 
-**B. De conferência: delas só se tiram fatos.**
-São obras de referência protegidas por direitos autorais. Servem para conferir e completar fatos: datas, nomes, títulos, números, atribuições. Nunca se copia uma frase delas, nem se segue a estrutura do texto delas. O texto final é sempre escrito do zero, no estilo do Sabichão, e a fonte é citada na linha "Fontes".
+**B. De pesquisa: lidas e estudadas, nunca transcritas.**
+São obras de referência protegidas por direitos autorais: enciclopédias, dicionários especializados, catálogos, sites de museus, teatros e cinematecas, ensaios críticos, obituários. Decisão editorial de dezembro de 2026: todas podem e devem ser usadas como material de pesquisa, isto é, lidas e consultadas para estudar o assunto e aprimorar o verbete. Delas se aproveita tudo o que for informação: fatos, datas, contexto, interpretações correntes (atribuídas, como "para a crítica…"), relações entre obras, episódios documentados.
+
+O limite é não transcrever. Nenhuma frase copiada, nenhum trecho entre aspas tirado delas, nenhuma paráfrase colada ao original, sem seguir a ordem nem a estrutura do texto delas. Nos dossiês, as notas de pesquisa ficam em português e com palavras próprias, com a URL de origem. O texto final é sempre escrito do zero, no estilo do Sabichão, e a fonte é citada na linha "Fontes".
+
+Aspas continuam permitidas para frases de época ditas ou escritas pelas próprias pessoas do verbete, como cartas, falas célebres, versos e libretos, desde que confirmadas, e para trechos de obras em domínio público.
 
 **C. Para achar o resto: as pontes.**
 Bases que ligam um verbete a todas as outras fontes.
@@ -43,7 +47,7 @@ Bases que ligam um verbete a todas as outras fontes.
 ## Regras de uso (somam-se às do ESTILO.md)
 
 1. Fato novo só entra se aparecer numa fonte A ou B identificada. O ideal é ter duas fontes. Se uma fonte de conferência contradiz a base, vale a mais autorizada, e o caso é anotado no dossiê.
-2. Citação entre aspas só com trecho de fonte A, ou com frase célebre atribuída de modo idêntico em duas fontes.
+2. Citação entre aspas só com trecho de fonte A (domínio público) ou com frase célebre dita pela própria pessoa, atribuída de modo idêntico em duas fontes. Nunca citar o texto de uma fonte B.
 3. Imagem nova só de acervo com licença livre declarada na página da obra, com legenda em português e crédito: "Metropolitan Museum of Art, Nova York · domínio público".
 4. A linha "Fontes" lista, em ordem, a base (Wikipédia) e as fontes efetivamente usadas, pelo nome, sem links.
 5. Títulos de obras: o título brasileiro só entra se for confirmado numa fonte brasileira (Wikipédia em português, Cinemateca, Itaú Cultural ou edição brasileira).

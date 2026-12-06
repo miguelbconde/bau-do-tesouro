@@ -54,3 +54,13 @@ Licenças conferidas pela API do Commons em 5/12/2026: Stieler (Public domain, 1
 ## Fontes consultadas
 
 Beethoven-Haus Bonn (cronologias "Beethoven in Bonn" e "Beethoven in Wien"); *Beethoven's Letters 1790-1826*, trad. Lady Grace Wallace (Projeto Gutenberg); Wikisource alemão (Testamento de Heiligenstadt, segundo a edição Henle de 1996); Deutsche Digitale Bibliothek (registro do manuscrito na SUB Hamburg); Wikimedia Commons; Wien Museum.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Estreia da Nona.** Britannica (Symphony No. 9): Viena, 7 de maio de 1824; quem regia de fato era o mestre de capela Michael Umlauf, que seguia as indicações de andamento de Beethoven, anunciado como diretor geral; segundo um dos relatos, ao fim, um dos cantores virou Beethoven para a plateia para que ele visse os aplausos (outros relatos situam o aplauso no fim do segundo movimento). O poema de Schiller, "An die Freude", é de 1785; a "Ode à Alegria" virou hino oficial da União Europeia em 1985. — https://www.britannica.com/print/article/578114
+2. **O mesmo episódio.** Blog da Oxford University Press: Beethoven, surdo, marcava o andamento de frente para a orquestra, não ouviu os aplausos, e um músico o virou para a plateia. — https://blog.oup.com/2012/05/beethovens-ninth-symphony-premieres/
+3. **Fidelio, 1814.** Beethoven-Haus: a versão revista de *Fidelio* subiu à cena em 1814 e atraiu a aristocracia internacional reunida para o Congresso de Viena. — https://www.beethoven.de/en/g/zeittafel-beethoven-in-wien
+
+Sem resultado: presença de Beethoven no Brasil (estreia brasileira da Nona) — não achei fonte datada confiável. Grove: bloqueado.

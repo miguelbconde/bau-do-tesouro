@@ -64,3 +64,26 @@ Licenças conferidas na API do Commons. O Delacroix tem também a ficha do Met (
 - Wikipédia em português, "Hamlet" (ponte).
 - Wikimedia Commons (API imageinfo).
 - Não acessíveis (bloqueados): API do Met, artigo de M. Rauen (Unicamp).
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B; nada transcrito).
+
+### Fontes da peça
+- Shakespeare se apoiou nos livros III e IV da *Gesta Danorum*, crônica do século 12 de Saxo Grammaticus, e no quinto volume (1570) das *Histoires tragiques* de François de Belleforest, versão livre de Saxo. Antes dele houve um *Hamlet* perdido, o chamado *Ur-Hamlet*, atribuído por conjectura a Thomas Kyd. O Primeiro Quarto saiu de um texto não autorizado; o do Fólio vem de um Segundo Quarto de 1604 baseado nos papéis do próprio autor. — https://britannica.com/topic/Hamlet-by-Shakespeare
+
+### Os três textos
+- Folger: o Primeiro Quarto é um livrinho de bolso com pouco mais da metade da extensão dos outros, ordem de cenas diferente e nomes diferentes (Polônio se chama Corambis); costuma ser chamado de "quarto ruim". Alguns exemplares do Segundo Quarto trazem 1604, outros 1605. O Fólio tem umas 85 linhas ausentes do Segundo Quarto e omite cerca de 200 que estão nele; diferem ainda em centenas de palavras. A maioria das edições modernas mistura os dois. — https://www.folger.edu/explore/shakespeares-works/hamlet/an-introduction-to-this-text/
+- Folger, introdução dos editores Barbara Mowat e Paul Werstine: a peça é a mais popular de Shakespeare e uma das mais enigmáticas; o fantasma pode ser lido como o pai vindo do purgatório, como um demônio tentador ou como mensageiro; a loucura pode ser real ou fingida; a demora de Hamlet em agir é uma das perguntas em aberto. — https://www.folger.edu/explore/shakespeares-works/hamlet/about-shakespeares-hamlet/
+
+### Nos palcos
+- RSC: escrita para o Globe, com o papel principal pensado para Richard Burbage; meninos faziam Ofélia e Gertrudes. Em 1607, foi encenada a bordo do navio *Dragon*, da Companhia das Índias Orientais, ao largo de Serra Leoa; o capitão anotou que o teatro mantinha a tripulação longe da ociosidade. Houve récitas na corte em 1619 e 1637. Thomas Betterton fez o papel a partir de 1661 por cerca de 50 anos. Sarah Siddons e Sarah Bernhardt também interpretaram Hamlet. A trama política de Fortimbrás costumava ser cortada do século 17 ao fim do 19. No cinema: Laurence Olivier (1948), Grigori Kozintsev (1964, com Innokenti Smoktunovski), Franco Zeffirelli (1990, com Mel Gibson), Kenneth Branagh (1996, texto integral). — https://rsc.org.uk/hamlet/about-the-play/stage-history
+
+### No Brasil
+- Lista de traduções brasileiras publicadas (projeto de Marcia A. P. Martins, PUC-Rio): Tristão da Cunha (1933, Schmidt) — confirma a data da rodada 1; Oliveira Ribeiro Neto (1948); Carlos Alberto Nunes (Melhoramentos, a partir de 1950); Péricles Eugênio da Silva Ramos (1955, José Olympio); Anna Amélia Carneiro de Mendonça (1968, Agir); Millôr Fernandes (1988, L&PM); José Roberto O'Shea (2010, Hedra, tradução do Primeiro Quarto); Lawrence Flores Pereira (2015, Penguin-Companhia), entre outras, 13 no total. — https://www.dbd.puc-rio.br/shakespeare/pdfs/traducoes_publicadas_por_peca15.pdf
+
+### Correção de estilo
+- O texto atual punha entre aspas uma frase do editor Philip Edwards (livro protegido, citado pela base). Reescrever sem aspas.
+
+### Bloqueados ou sem resultado
+- British Library, Discovering Literature: a busca não devolveu a página de Hamlet.

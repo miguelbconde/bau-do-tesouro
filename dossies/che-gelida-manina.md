@@ -54,3 +54,14 @@ Licenças conferidas pela API do Commons em 5/12/2026: cartaz (Public domain, Ad
 ## Fontes consultadas
 
 Libreto em inglês de W. Grist e P. Pinkerton (Projeto Gutenberg); Gustav Kobbé, *The Complete Opera Book* (1919, Projeto Gutenberg); Discography of American Historical Recordings (UCSB); historicaltenors.net (verbete Evan Gorga); Wikimedia Commons / Bibliothèque nationale de France.
+
+## Rodada 2
+
+Notas próprias, sem transcrição.
+
+1. **Recepção da estreia.** Britannica (verbete *La Bohème*): Toscanini, jovem, regeu a estreia de 1º de fevereiro de 1896 no Teatro Regio de Turim; parte da crítica, que esperava algo mais sombrio depois de *Manon Lescaut*, torceu o nariz para a doçura da história, mas o público gostou muito, e a ópera logo passou *Manon Lescaut* em popularidade. — https://www.britannica.com/topic/La-Boheme-opera-by-Puccini
+2. **No Rio, 1910.** Crítica de Oscar Guanabarino em *O Paiz* de 25 de maio de 1910 sobre a récita de abertura da companhia no Theatro Lyrico do Rio de Janeiro: elogiou o tenor Krismer em "Che gelida manina", pela elegância e pelo belo timbre; Mimì foi Allegri, regência de Jorge Polacco. Não é a estreia brasileira. Outras *Bohèmes* criticadas: Theatro Municipal, 16 de julho de 1911 e 29 de julho de 1914. — https://wp.ufpel.edu.br/criticamusical/files/2019/09/Oscar-Guanabarino-volume-4.pdf
+3. **Bidu Sayão e Richard Tucker, 1947.** Gravação completa feita no Metropolitan Opera House em 7, 14 e 21 de dezembro de 1947, com coro e orquestra do Met, regência de Giuseppe Antonicelli; Bidu Sayão (Mimì) e Richard Tucker (Rodolfo); saiu em 78 rotações e depois em LP (1949). O resenhista elogia o dó agudo de Tucker na ária. — MusicWeb International (reedição Sony 19075810742): https://musicweb-international.com/classrev/2018/Apr/Puccini_boheme_19075810742.htm . Bidu Sayão cantou Mimì no Met (Encyclopædia Universalis, https://www.universalis.fr/encyclopedie/bidu-sayao/ ; Wikipédia em inglês).
+4. **Detalhes da escrita.** Artigo de Joseph Smith (Classical Singer): o começo é feito de notas repetidas, quase sem desenho melódico, marcado dolcissimo e pianissimo; um acorde em pizzicato antecede a palavra "Vivo"; é das poucas árias transpostas com frequência, em geral meio tom abaixo. — https://csmusic.net/content/articles/a-close-look-at-rodolfos-aria-che-gelida-manina-from-puccinis-la-boheme
+
+Bloqueados: Grove. Arquivo do Met não consultado diretamente.

@@ -69,3 +69,28 @@ Conferi visualmente o Tenniel 02 (Coelho Branco com relógio) e a f45v (página 
 - UFRGS (Lume), Tribuna PR.
 - Wikipédia em português (ponte).
 - Wikimedia Commons (API imageinfo).
+
+## Rodada 2
+
+Notas de pesquisa em palavras próprias (fontes B; nada transcrito).
+
+### A tarde de 4 de julho de 1862
+- O passeio está registrado no diário de Dodgson de 1862, um dos nove volumes de diários guardados na British Library. Alice ficou com o manuscrito até 1928, quando o vendeu para pagar impostos de herança após a morte do marido. Os benfeitores que o compraram em 1946-1948 o doaram ao povo britânico em agradecimento pela resistência do país a Hitler na guerra. (O blog dá 15.000 libras como preço; o catálogo da BL, usado na rodada 1, dá 15.400; manter o catálogo.) — https://britishlibrary.typepad.co.uk/english-and-drama/2015/07/remembering-the-4th-of-july.html
+- Descrição do diário (British Library, via página de exposição): depois do passeio houve chá em Godstow; Carroll pensou em outros títulos, como "Alice's Hour in Elfland?" (9 de junho de 1864) antes de "Alice's Adventures in Wonderland?". — https://www.themorgan.org/exhibitions/online/alice/7
+- History Today: Duckworth remava no posto de voga, Dodgson na proa, e Alice ia ao leme; a história continuou debaixo de um monte de feno em Godstow; Lorina aparece como o Papagaio (Lory) e Edith como a Aguieta no lago de lágrimas. Alice teria recebido o primeiro exemplar de presente do livro impresso em 4 de julho de 1865, três anos exatos depois do passeio (só esta fonte). — https://www.historytoday.com/archive/dodgson-wonderland
+
+### A tiragem recolhida
+- Lady Margaret Hall (Oxford): Tenniel reteve a primeira impressão por insatisfação; as folhas foram vendidas à editora americana Appleton, que as publicou em 1866 só com nova folha de rosto. A edição londrina comum saiu em dezembro de 1865 com data de 1866. — https://www.lmh.ox.ac.uk/node/1216
+
+### Recepção
+- Britannica: os críticos de início ficaram perplexos, porque os livros infantis da época deviam ensinar lições morais; as crianças, ao contrário, adoraram o absurdo. Poemas como "How doth the little crocodile" e "You are old, Father William" parodiam poemas didáticos conhecidos. A continuação, *Through the Looking-Glass*, traz a data de 1872 mas saiu em dezembro de 1871. No fim do século 19, os dois livros juntos eram o livro infantil mais popular da Inglaterra. — https://www.britannica.com/print/article/15373
+
+### No Brasil
+- Cynthia Beatrice Costa (PUC-SP, 2008) estudou as versões brasileiras de Monteiro Lobato, Sebastião Uchoa Leite, Ana Maria Machado e Ruy Castro. — https://oasisbr.ibict.br/vufind/Record/PUC_SP-1_9c524672641bbd9f04091c8b067e6052
+- Artigo na revista *Em Tese* (UFMG) compara as retraduções de Lobato (1931), Ana Maria Machado (1996), Rosaura Eichenberg (1998) e Maria Luiza Borges (2002). — https://periodicos.ufmg.br/index.php/emt/article/view/65210
+
+### Correção de estilo
+- O texto atual tinha entre aspas expressões que vinham de fontes secundárias (o tempo "fresco e um tanto chuvoso"; o objetivo de "encantar ou entreter"). Reescrever sem aspas.
+
+### Bloqueados ou sem resultado
+- Lewis Carroll Society: a busca não trouxe página do site da sociedade.
