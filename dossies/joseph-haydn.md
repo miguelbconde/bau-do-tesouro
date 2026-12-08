@@ -10,18 +10,18 @@ Entrada(s): Haydn (família); (1) (Franz) Joseph Haydn
 - Pais: Mathias Haydn (1699–1763), mestre carpinteiro de rodas, e Anna Maria Koller (1707–54), ex-cozinheira; casa musical.
 - Os três filhos criados pelo casal viraram músicos profissionais; o caçula, Johann Evangelist Haydn (1743–1805), tenor, trabalhou ao lado de Joseph na corte dos Esterházy.
 - Nascimento em Rohrau, na Baixa Áustria.
-- Juízo de Griffiths: até a chegada de Mozart, não tinha rival; músico por excelência de uma época racional, encarnou clareza, lógica, otimismo e espírito (valores do Iluminismo).
-- Juízo de Griffiths: liderou o desenvolvimento da forma-sonata e de gêneros novos, sobretudo sinfonia, quarteto de cordas e sonata para teclado.
+- Avaliação de Griffiths: só Mozart chegou a lhe fazer sombra; Haydn é visto como a expressão musical do Iluminismo, com seus ideais de clareza, lógica, otimismo e graça.
+- Avaliação de Griffiths: esteve à frente da criação da forma-sonata e de gêneros então novos, como a sinfonia, o quarteto de cordas e a sonata para teclado.
 - Sua música, publicada, espalhou-se entre as classes médias da Europa e da América do Norte.
-- Juízo de Griffiths: os quartetos nunca foram ofuscados e fixaram o caráter de conversa do gênero; as sinfonias tardias nunca saíram do repertório.
-- Juízo de Griffiths: só as óperas resistiram às tentativas de recolocá-las em cartaz com regularidade.
+- Avaliação de Griffiths (2004): o prestígio dos quartetos nunca diminuiu, e foram eles que deram ao gênero o feitio de diálogo entre quatro vozes; as últimas sinfonias se mantêm nos concertos desde que foram escritas.
+- Avaliação de Griffiths (2004): as óperas são a exceção, continuam fora do repertório habitual.
 - Aos cinco ou seis anos foi morar com um primo do pai, Johann Mathias Franck, diretor de escola na cidade vizinha (o livro grafa "Hamburg", evidente erro por Hainburg, que é o que diz a base).
 - Ficou no coro de Santo Estêvão cerca de uma década (c.1739–49), cantando na catedral e na corte.
 - O quanto aprendeu formalmente de composição e de instrumento é incerto e cercado de lendas.
 - Depois do coro, viveu alguns anos como professor, instrumentista e compositor independente, já com acesso aos círculos artísticos mais altos.
-- Morou três anos na casa do poeta da corte Metastasio, e por esse caminho tornou-se assistente e aluno de Nicola Porpora, compositor napolitano de escola antiga.
+- Viveu três anos em casa de Metastasio, o poeta da corte; foi por meio dele que chegou ao napolitano Nicola Porpora, compositor de formação tradicional, de quem foi ajudante e aluno.
 - Com Porpora escreveu música sacra; talvez tenha feito executar parte dela numa visita ao santuário de Mariazell.
-- Juízo de Griffiths: começou devagar; a produção de juventude é pequena mesmo descontando perdas.
+- Avaliação de Griffiths: amadureceu tarde; mesmo contando as obras perdidas, a produção da juventude é modesta.
 - Primeira sinfonia talvez em 1757 (data sugerida pelo catálogo do próprio Haydn); na mesma época, os primeiros quartetos, para o barão Carl Joseph Fürnberg.
 - Fürnberg recomendou-o ao conde Karl Joseph Franz Morzin, seu primeiro empregador fixo, por volta de 1759; o conde logo ficou sem dinheiro.
 - Casamento: segundo a história corrente, amava Therese Keller, filha de um fabricante de perucas, que a família pôs num convento; casou-se então com a irmã mais velha, Maria Anna Aloysia Apollonia Keller (1729–1800). Casamento infeliz, sem filhos, com casos extraconjugais dos dois lados.

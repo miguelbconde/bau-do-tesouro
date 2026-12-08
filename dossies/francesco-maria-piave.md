@@ -9,10 +9,10 @@ Entrada(s): Piave, Francesco Maria
 ### Fatos novos
 - Nasceu em Murano em 18 de maio de 1810 e morreu em Milão em 5 de março de 1876 (coincide com a base).
 - Era filho de um fabricante de vidro.
-- Em Roma, conheceu o libretista Jacopo Ferretti.
+- Fez amizade em Roma com Jacopo Ferretti, também libretista.
 - Escreveu seu primeiro libreto em 1842.
 - A parceria com Verdi começou dois anos depois, em 1844, e rendeu dez óperas, entre elas *Rigoletto* e *La traviata*.
-- Graças à ligação com Verdi, foi poeta e diretor de cena do Scala de Milão de 1859 a 1867.
+- De 1859 a 1867 ocupou no Scala de Milão o posto de poeta e diretor de cena, obtido por intermédio de Verdi.
 - Em 1867 sofreu um derrame que o deixou incapacitado.
 
 ### Conferência

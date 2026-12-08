@@ -10,13 +10,13 @@ Entrada(s): zarzuela
 - Definição do livro: tipo de ópera espanhola com diálogo falado.
 - Origem em diversões da corte nos anos 1650, no Palacio Real de la Zarzuela, pavilhão de caça perto de Madri; o nome quer dizer algo como "pequena moita de sarça" (a base diz o mesmo, com cautela sobre a etimologia).
 - No começo do século 18 a zarzuela passou dos palácios para os teatros públicos.
-- Nos anos 1770 foi desbancada por formas mais curtas e mais cômicas, sobretudo a tonadilla.
-- O renascimento costuma ser datado de *Colegiales y soldados* (1849), de Rafael Hernando, seguido de uma onda de obras novas.
+- Perdeu o público nos anos 1770 para espetáculos breves e cômicos, com destaque para a tonadilla.
+- Marco usual da volta do gênero: *Colegiales y soldados* (1849), de Rafael Hernando; vieram depois muitos títulos novos.
 - O Teatro de la Zarzuela abriu em Madri em 1856 e montou obras de Joaquín Gaztambide, Francisco Asenjo Barbieri, Pascual Emilio Arrieta e outros.
 - Nos anos 1860 começou a pesar a influência da opereta francesa; no início do século 20, a da opereta vienense.
 - Nesse contexto surgiu o género chico, de um ato só.
 - Compositores da primeira metade do século 20: Amadeo Vives, Pablo Sorozábal, Federico Moreno Torroba.
-- *María Manuela* (1957), de Moreno Torroba, é para Griffiths um brilho do crepúsculo do gênero.
+- Griffiths destaca *María Manuela* (1957), de Moreno Torroba, como obra notável da fase final do gênero.
 
 ### Conferência
 - Data do Teatro de la Zarzuela: a base diz "anos 1850"; o livro dá 1856. O texto adota 1856.

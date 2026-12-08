@@ -8,9 +8,9 @@ Entrada(s): conductor
 
 ### Fatos novos
 - Nomes em outras línguas: em francês, chef d'orchestre; em alemão, Dirigent; em italiano, direttore d'orchestra.
-- Em meados do século 19, Berlioz e Wagner, ambos compositores, transformaram o regente numa espécie de segundo criador: além de manter a execução coesa, cabia a ele transmitir uma interpretação à orquestra e, por meio dela, ao público.
+- Berlioz e Wagner, compositores, mudaram o papel do regente em meados do século 19: ele passou a ser visto como coautor, que forma uma leitura própria da obra e a faz chegar à plateia por meio dos músicos, e não só como quem mantém o conjunto unido.
 - Muitos regentes posteriores também foram compositores.
-- No começo do século 20, o prestígio do regente subiu de novo, porque a gravação passou a dar vida duradoura às interpretações.
+- O disco, no começo do século 20, aumentou outra vez o prestígio do regente, porque as interpretações passaram a ficar registradas.
 - Obra de referência indicada: *The Great Conductors*, de Harold C. Schonberg (1968).
 
 ### Conferência

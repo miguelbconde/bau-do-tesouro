@@ -12,7 +12,7 @@ Entrada(s): Serafin, Tullio
 - Estreou como regente em Ferrara, em 1898.
 - Regente principal do Scala de 1909 a 1918, com interrupção durante a guerra.
 - No Metropolitan de 1924 a 1934; em Roma de 1934 a 1943; depois, carreira internacional até passar dos 80 anos.
-- Juízo de Griffiths: era venerado pelo senso de estilo e influiu decisivamente, uma depois da outra, nas carreiras de Rosa Ponselle, Maria Callas e Joan Sutherland.
+- Avaliação de Griffiths: o estilo de sua regência era muito respeitado, e ele pesou na trajetória de três sopranos de gerações sucessivas, Rosa Ponselle, Maria Callas e Joan Sutherland.
 
 ### Conferência
 - Scala: a base dá 1909–1914 e 1917–1918, além de 1946–1947; o livro dá 1909–18 com pausa na guerra. Compatíveis; o texto usa as datas da base para o primeiro período e fala da pausa.

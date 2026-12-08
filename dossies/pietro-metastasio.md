@@ -8,14 +8,14 @@ Entrada(s): Metastasio, Pietro; menção na entrada Haydn, (1) (Franz) Joseph
 
 ### Fatos novos
 - Datas e lugares: nasceu em Roma, 3 de janeiro de 1698; morreu em Viena, 12 de abril de 1782 (coincidem com a ficha da base).
-- Juízo de Griffiths: o dom para imagens simples e certeiras em formas elegantes fez de seus textos a principal base da ópera séria por quase um século.
+- Avaliação de Griffiths: a clareza das imagens e a elegância da forma explicam por que seus libretos dominaram a ópera séria durante quase cem anos.
 - *Didone abbandonata* foi seu primeiro libreto de ópera independente e um dos maiores sucessos; primeira música de Domenico Sarro, estreia em 1724.
 - *Didone abbandonata* foi reescrita em música por Albinoni, Porpora, Galuppi, Hasse, Jommelli, Traetta, Sarti, Piccinni, Sacchini, Paisiello, Paer e, já em 1823, Mercadante.
 - Nome de batismo no livro: Antonio Domenico Bonaventura Trapasi (ver Conferência).
 - A morte do protetor o deixou com a vida garantida aos 20 anos.
 - Começou a escrever para música em Nápoles; a partir de 1724, trabalhou em Roma e em Veneza.
 - Mudou-se para Viena em 1730 como poeta da corte, sucedendo, segundo o livro, Apostolo Zeno (ver Conferência).
-- Temas típicos: reis da Antiguidade, históricos, míticos ou inventados, divididos entre a paixão amorosa e a conduta nobre e racional; a razão vence e o fim é feliz, depois de muitas cenas de amor, ciúme, vingança, lamento e sacrifício, ótimas para a música.
+- Enredos: no centro, um soberano antigo (histórico, lendário ou inventado) em conflito entre o amor e a honra; o juízo prevalece e o desfecho é feliz; no caminho, cenas de paixão, ciúme, vingança, lamento e renúncia, que rendem boas oportunidades musicais.
 - Escreveu também textos para oratórios e serenatas.
 - Datas de estreia dos libretos: *Siroe re di Persia* (1726), *Catone in Utica* (1728), *Ezio* (1728), *Semiramide* (1729), *Alessandro nell'Indie* (1729), *Artaserse* (1730), *Demetrio* (1731), *Adriano in Siria* (1732), *L'Olimpiade* (1733), *Demofoonte* (1733), *La clemenza di Tito* (1734), *Antigono* (1743), *Il re pastore* (1751), *La Nitteti* (1756).
 - Da entrada sobre Haydn: o jovem Joseph Haydn morou três anos na casa de Metastasio em Viena e, por meio dele, virou assistente e aluno de Porpora.

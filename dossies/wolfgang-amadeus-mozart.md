@@ -8,8 +8,8 @@ Entrada(s): Mozart (família de músicos alemã e austríaca) — (3) (Johann Ch
 
 ### Fatos novos
 - Nascimento em Salzburgo, 27 de janeiro de 1756; morte em Viena, 5 de dezembro de 1791 (confere com a base).
-- Juízo de Griffiths: o primeiro assombro da obra é a naturalidade, com melodias que correm sem esforço e movimentos longos (finais de ópera de mais de 20 minutos) que terminam com sensação de unidade completa; o segundo é que uma música aparentemente simples carregue tanta ambiguidade, ternura, inquietação e malícia.
-- Juízo de Griffiths: essa naturalidade é um desafio para o intérprete e inesgotável para o ouvinte.
+- Avaliação de Griffiths: destaca a fluência da música, que sustenta sem esforço aparente até finais de ópera de mais de 20 minutos, e a capacidade de pôr, sob uma superfície que parece simples, muita ambiguidade e nuance de sentimento.
+- Avaliação de Griffiths: essa facilidade aparente exige muito de quem toca e nunca se esgota para quem ouve.
 - Dos 7 aos 17 anos passou a maior parte do tempo viajando com a família pelos grandes centros musicais (Viena, Munique, Paris, Londres, Milão, Veneza), absorvendo o estilo sinfônico austríaco e do sul da Alemanha, a ópera do norte da Itália e a música instrumental francesa.
 - Aos cinco anos fez a primeira aparição pública, num espetáculo teatral em Salzburgo.
 - Perto do sexto aniversário tocou cravo para o eleitor da Baviera, em Munique; o minueto em sol que abre o catálogo de Köchel (K.1) é dessa época.
@@ -20,7 +20,7 @@ Entrada(s): Mozart (família de músicos alemã e austríaca) — (3) (Johann Ch
 - Em Salzburgo (1767) estreou no teatro musical com *Apollo et Hyacinthus*.
 - Estadia em Viena de setembro de 1767 a janeiro de 1769: o plano de encenar a ópera *La finta semplice* fracassou, mas ele regeu na corte sua primeira missa grande, a *Waisenhausmesse*.
 - De volta a Salzburgo, recebeu cargo não remunerado na corte do príncipe-arcebispo.
-- No século 18 a ópera era o gênero mais rentável, e a Itália era sua pátria; pai e filho partiram para lá um mês antes de ele completar 14 anos (dezembro de 1769).
+- A ópera era então a melhor fonte de ganho e de fama, e o italiano era sua língua; a viagem de pai e filho à Itália começou em dezembro de 1769, um mês antes do aniversário de 14 anos.
 - Em Milão conseguiram promessa de encomenda; em Roma transcreveu o *Miserere* de Allegri, a oito vozes, depois de ouvi-lo uma única vez; passaram por Nápoles e Pompeia e pelo verão perto de Bolonha.
 - *Mitridate* foi escrita e estreada com sucesso em Milão (1770); voltaram a Salzburgo em março de 1771.
 - Agosto de 1771, Milão de novo: serenata *Ascanio in Alba*, para o casamento do arquiduque Ferdinando, filho de Maria Teresa.
@@ -38,7 +38,7 @@ Entrada(s): Mozart (família de músicos alemã e austríaca) — (3) (Johann Ch
 - Encomenda de Munique no verão de 1780: *Idomeneo*, estreada dois dias depois de ele completar 25 anos (29 de janeiro de 1781); viajou sozinho.
 - *Idomeneo* insere-se no esforço da época de tornar a ópera séria mais dramática e natural, na linha francesa de Lully, Rameau, Gluck e Piccinni.
 - Março de 1781: chamado a Viena pelo arcebispo Colloredo, que celebrava a ascensão de José 2º.
-- Colloredo o tratava como criado: à mesa, acima dos cozinheiros e abaixo dos camareiros; quando Mozart pediu dispensa, o mordomo do arcebispo o despediu com um pontapé no traseiro.
+- Colloredo o punha à mesa entre os empregados, acima dos cozinheiros e abaixo dos camareiros; Mozart pediu para sair do serviço e levou um chute no traseiro do mordomo do arcebispo.
 - Menos de três meses no séquito bastaram para ele decidir viver por conta própria em Viena.
 - Hospedou-se com os Weber; Aloysia já estava casada, e ele se apaixonou pela irmã mais nova, Constanze, o que o levou a mudar de casa.
 - Vivia de aulas e concertos (tocava violino e viola em música de câmara, mas preferia o piano em público).
@@ -47,7 +47,7 @@ Entrada(s): Mozart (família de músicos alemã e austríaca) — (3) (Johann Ch
 - Primeira publicação vienense: seis sonatas para violino, op. 2 (1781).
 - Casou-se com Constanze em 4 de agosto de 1782, na catedral de Santo Estêvão.
 - A Missa em dó menor, começada como agradecimento pelo casamento, ficou inacabada.
-- O casamento era apaixonado e afetuoso; os problemas vinham da inabilidade comum do casal com dinheiro.
+- Casal unido por paixão e carinho; o ponto fraco era a falta de controle de ambos com o dinheiro.
 - Verão de 1783 em Salzburgo com Leopold; na volta, escreveu às pressas uma sinfonia para um concerto em Linz (*Linz*, nº 36).
 - Primeiro filho morreu com dois meses; o segundo, Carl Thomas, sobreviveu.
 - 1782-85: auge como intérprete (uma dúzia de concertos para piano nesse período); editores de Viena e Paris publicavam sonatas, concertos e os quartetos dedicados a Haydn.
@@ -83,7 +83,7 @@ Entrada(s): Mozart (família de músicos alemã e austríaca) — (3) (Johann Ch
 - Constanze, com dois filhos pequenos, promoveu concertos com o *Réquiem* e *Tito*, publicou *Idomeneo* e vendeu obras a um editor.
 - Primeira biografia: Franz Xaver Niemetschek, 1798.
 - No teatro da corte de Viena, Mozart fez menos sucesso que Cimarosa e Martín y Soler; depois da morte, sua música conquistou o novo público burguês.
-- Juízo de Griffiths: os concertos para piano fazem o instrumento cantar como numa ária de ópera.
+- Avaliação de Griffiths: nos concertos para piano, sobretudo nos primeiros e segundos movimentos, há muito da forma e do espírito da ária de ópera.
 - Catálogo: o número K vem do catálogo de Köchel.
 - Outras obras com ano: *Bastien und Bastienne* (Viena, 1768); *Der Schauspieldirektor* (1786); *Ave verum corpus* (1791); *Exsultate, jubilate* (1773); Missa da *Coroação* (1779); Concerto para piano nº 27 (1791); Concerto para clarinete (1791).
 

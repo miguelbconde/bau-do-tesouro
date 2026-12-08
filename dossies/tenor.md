@@ -7,19 +7,19 @@ Base: fontes/tenor.txt
 Entrada(s): tenor
 
 ### Fatos novos
-- O termo latino significa algo como "quem segura", "o que sustenta".
-- Sozinha, a palavra designa a voz masculina aguda cantada sem falsete, ou o cantor que a tem.
-- A extensão normal do tenor equivale à da soprano, uma oitava abaixo.
-- As partes de tenor costumam ser escritas na clave de sol e lidas uma oitava abaixo, por isso no papel parecem partes de soprano.
-- Como adjetivo, indica instrumentos ou claves de registro parecido (por exemplo, saxofone tenor).
-- Na polifonia medieval e do começo do Renascimento, o tenor era a voz fundamental e a mais grave, muitas vezes com o cantochão ou a melodia profana sobre a qual as outras vozes eram construídas.
-- Já no século 15 a palavra também se aplicava a uma voz masculina aguda, do tipo que certamente se ouvia nas igrejas havia séculos, cantando os cantos mais ornamentados.
-- Boa parte das canções do século 16 pressupõe a voz de tenor, e os compositores do início do Barroco continuaram a valorizá-la.
-- No fim do século 17 o tenor foi desbancado pelo castrato e, na França, pela haute-contre (tenor muito agudo).
-- Nas óperas de Mozart, os tenores são personagens secundários, com exceção do papel-título de *Idomeneo*.
-- O tenor heroico nasceu no século 19, nas óperas de Rossini e nas vozes de cantores como Duprez.
+- Origem latina: a palavra remete à ideia de segurar, sustentar.
+- Uso principal: nome da voz masculina aguda emitida sem falsete, e também de quem canta com ela.
+- Extensão: a mesma da soprano, deslocada uma oitava para baixo.
+- Notação: por convenção, a parte vai na clave de sol e soa uma oitava abaixo do escrito, o que a faz parecer, no papel, uma parte de soprano.
+- Como adjetivo, qualifica instrumentos ou claves de registro semelhante (saxofone tenor, por exemplo).
+- Polifonia medieval e do início do Renascimento: era a voz de base e a mais grave, muitas vezes com o cantochão ou uma melodia profana que servia de alicerce às demais.
+- Desde o século 15 o nome também se aplica a uma voz aguda de homem, ligada nas igrejas aos cantos ornamentados, prática bem mais antiga.
+- Século 16: muitas canções contam com essa voz; os primeiros compositores barrocos continuaram a prestigiá-la.
+- Fim do século 17: perdeu espaço para o castrato e, na França, para a haute-contre (tenor muito agudo).
+- Mozart: tenores em papéis de coadjuvante, salvo o protagonista de *Idomeneo*.
+- Século 19: surge o tenor heroico, ligado às óperas de Rossini e a cantores como Duprez.
 - Categorias comuns: tenor lírico, spinto, tenor ligeiro (tenore di grazia), tenor dramático (tenore robusto, tenore di forza), Heldentenor e tenor característico.
-- Juízo de Griffiths: as vozes são pessoais e imprecisas demais para caber com facilidade em classificações.
+- Avaliação de Griffiths: cada voz tem traços pessoais e contornos vagos, o que dificulta encaixá-la numa categoria.
 
 ### Conferência
 - A base diz que só no século 18 a palavra passou a designar a voz masculina que cantava essas partes; o livro registra esse uso já no século 15. O texto adota o livro.

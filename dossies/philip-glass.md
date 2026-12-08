@@ -7,7 +7,7 @@ Base: fontes/philip-glass.txt
 Entrada(s): Glass, Philip
 
 ### Fatos novos
-- Juízo de Griffiths: compositor prolífico de obras de grande porte, todas movidas pela repetição típica do minimalismo.
+- Avaliação de Griffiths: escreveu muito, sobretudo obras longas, sempre apoiadas na repetição minimalista.
 - O pai, além de vender discos, consertava rádios.
 - Juízo de Griffiths: demorou a encontrar o próprio caminho.
 - Universidade de Chicago de 1952 a 1956; Juilliard de 1957 a 1961, com Vincent Persichetti e William Bergsma.
@@ -15,12 +15,12 @@ Entrada(s): Glass, Philip
 - Em Paris, trabalhou para uma produtora de cinema transcrevendo a música de Ravi Shankar.
 - Esse trabalho o levou a viajar pelo norte da África, pela Índia e pelo Himalaia antes de voltar a Nova York no começo de 1967.
 - Teve aulas com Alla Rakha, o tocador de tabla de Ravi Shankar.
-- Conheceu Steve Reich logo depois da volta; nos três anos seguintes, um tocou no conjunto do outro; os dois trabalhavam com ostinatos pulsados e processos rítmicos evidentes.
+- Pouco depois da volta conheceu Steve Reich; por três anos cada um tocou no grupo do outro; ambos se interessavam por ostinatos com pulso regular e por processos rítmicos audíveis.
 - Primeiros concertos do Philip Glass Ensemble na primavera de 1968 (no hemisfério norte).
-- Durante alguns anos trabalhou quase só com esse grupo de teclados e sopros, de pulsação constante, material diatônico elementar e amplificação forte, parente das bandas de rock.
+- Nos anos seguintes escreveu quase só para esse grupo (teclados e sopros amplificados, pulso regular, harmonia diatônica simples), próximo do rock.
 - Percurso das primeiras obras: do uníssono (*Two Pages*, 1968) a *Music in Fifths* (1969) e a *Music in 12 Parts* (1971–74), com mais de três horas e 12 seções.
-- *Einstein on the Beach* (1975–76), feita com Robert Wilson, levou-o à ópera e a formações mais convencionais.
-- Juízo de Griffiths: a partir daí, gestos às vezes francamente expressivos, mas sem mudança essencial na maquinaria da música.
+- Depois de *Einstein on the Beach* (1975–76), com Robert Wilson, passou a compor óperas e a escrever para conjuntos mais tradicionais.
+- Avaliação de Griffiths: depois disso surgem às vezes momentos de expressão mais aberta, mas o método de base não muda.
 - Óperas e estreias: *Satyagraha* (libreto de Glass e Constance DeJong), Roterdã, 1980; *Akhnaten*, Stuttgart, 1984; *The Fall of the House of Usher* (Arthur Yorinks, a partir de Poe), Cambridge (Massachusetts), 1988; *The Voyage*, Nova York, 1992; *Orphée* (Cocteau), Cambridge, 1993; *La Belle et la bête* (Cocteau), Gibellina, 1994; *Les Enfants terribles* (Cocteau), Zug, 1996; *Monsters of Grace* (a partir de Rumi), Los Angeles, 1998; *Galileo Galilei*, Chicago, 2002.
 - Trilogia de filmes: *Koyaanisqatsi* (1982), *Powaqqatsi* (1987), *Naqoyqatsi* (2002).
 - Sinfonias: nº 1 *Low* (1992), nº 2 (1994), nº 3 para cordas (1994), nº 4 *Heroes* (1996), nº 5 *Choral* (1999). Concerto para violino (1987); Concerto Fantasia para dois tímpanos e orquestra (2000).
