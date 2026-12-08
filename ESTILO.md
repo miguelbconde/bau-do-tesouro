@@ -25,7 +25,7 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80 ano
 
 ## Precisão: regras inegociáveis
 
-1. Só escreva fatos que estão no arquivo `fontes/<id>.txt`. Não acrescente nada de memória: nenhuma data, número, citação, prêmio ou título traduzido de que você não tenha certeza absoluta. Na dúvida, corte.
+1. Só escreva fatos que estão no arquivo `fontes/<id>.txt` ou, quando existir, no dossiê `dossies/<id>.md` (notas de pesquisa já conferidas, em palavras próprias; os verbetes de música e ópera têm notas tiradas de *The Penguin Companion to Classical Music*, de Paul Griffiths). Nada do dossiê vai entre aspas se vier de fonte protegida, e nenhuma frase do dossiê é copiada: reescreva com suas palavras. Não acrescente nada de memória: nenhuma data, número, citação, prêmio ou título traduzido de que você não tenha certeza absoluta. Na dúvida, corte.
 2. Citações entre aspas só se estiverem na fonte, traduzidas com fidelidade.
 3. Fofocas (seção "Fofocas registradas" ou casos narrados na fonte) podem e devem aparecer, contadas como relato, com os verbos certos ("teria", "segundo biógrafos") quando a fonte for cautelosa.
 4. Temas sensíveis (doença, morte, política, violência, religião) com sobriedade e equilíbrio. Nada de juízo pessoal; lados da polêmica, se houver, apresentados com justiça.

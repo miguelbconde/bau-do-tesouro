@@ -42,6 +42,7 @@ Bases que ligam um verbete a todas as outras fontes.
 ### Música clássica e ópera
 - A: **IMSLP.** Partituras e primeiras edições em domínio público. As capas e frontispícios antigos servem de imagem; os dados de estreia e de dedicatória servem de fato.
 - A: **Imagens do Commons.** Retratos, cartazes de estreia e fotos de cantores históricos.
+- B: **The Penguin Companion to Classical Music** (Paul Griffiths, Penguin, 2004). Lido por inteiro em dezembro de 2026; as notas, em português e com palavras próprias, estão nos dossiês dos verbetes de música e ópera, na seção "The Penguin Companion to Classical Music". O livro não fica no repositório.
 - B: **Grove Music Online** (Oxford), **Britannica**, sites dos teatros (Metropolitan Opera, Scala, Theatro Municipal), **Opera Online** e libretos publicados.
 
 ## Regras de uso (somam-se às do ESTILO.md)
