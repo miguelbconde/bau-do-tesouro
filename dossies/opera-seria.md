@@ -13,9 +13,9 @@ Entrada(s): opera seria
 - Não pegou na França por causa da tradição nacional e do ceticismo do público local.
 - Atrativos do gênero: os cantores-estrela (sobretudo mulheres e castrati), os personagens heroicos, as histórias em que a virtude é recompensada, o soberano mostra clemência e os mal-entendidos se desfazem, a boa poesia dos libretos e o trabalho dos compositores.
 - Os libretos de Metastasio foram os preferidos a partir dos anos 1730 e eram musicados repetidas vezes por compositores diferentes.
-- Cada ária exprimia um estado emocional extremo, e o personagem normalmente saía de cena ao final dela; o compositor tinha de lidar com estrutura muito compartimentada e uma montanha-russa de tipos expressivos.
+- Cada ária exprimia um estado emocional extremo, e o personagem normalmente saía de cena ao final dela; o compositor tinha de lidar com uma forma dividida em blocos e com mudanças bruscas de afeto de uma ária para outra.
 - Árias com acompanhamento de orquestra; recitativos só com o contínuo (confirma a base).
-- Juízo de Griffiths: apesar das amarras, nasceram muitas obras-primas, que fizeram da formalidade um espetáculo de orgulho.
+- Juízo de Griffiths: apesar das regras rígidas, o gênero produziu muitas obras-primas.
 - A partir dos anos 1760 cresceu a pressão por uma ópera mais "natural", o que levou à ópera de reforma (Gluck, na base, aparece entre os compositores da segunda metade do século) e ao declínio do gênero.
 - Lista de compositores do livro coincide com a da base (Alessandro Scarlatti, Händel, Vinci, Leo, Porpora, Pergolesi, Hasse, Jommelli, Galuppi, Traetta, Piccinni, Sarti, Sacchini, Salieri, Haydn, Paisiello, Cimarosa, Mozart).
 

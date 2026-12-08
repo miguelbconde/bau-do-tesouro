@@ -11,7 +11,7 @@ Entrada(s): Sutherland, Joan
 - Os primeiros estudos de canto foram com a mãe; depois estudou em Sydney e no Royal College of Music, em Londres, em 1951–52.
 - Casou-se com Richard Bonynge em Londres; ele se tornou o regente preferido dela.
 - Depois da Lucia de 1959 em Covent Garden, levou o papel e outros de Donizetti, Bellini (Norma), Händel e Massenet a palcos do mundo inteiro.
-- Juízo de Griffiths: canto brilhante e seguro, mas com prejuízo da comunicação das palavras.
+- Avaliação de Griffiths: técnica vocal admirável, com a ressalva de que o texto cantado nem sempre chegava ao ouvinte.
 - Aposentou-se em 1990.
 
 ### Conferência

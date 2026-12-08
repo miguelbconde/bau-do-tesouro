@@ -8,7 +8,7 @@ Entrada(s): aria
 
 ### Fatos novos
 - O plural italiano é *arie*.
-- A ária é o momento em que um personagem principal avalia a situação, se explica a outro personagem ou, na maioria das vezes, desabafa emoções; é também a hora de exibição, tanto do compositor quanto do cantor.
+- Funções da ária na trama: sobretudo expressar sentimentos de um personagem principal, mas também pesar a situação ou dar explicações a outro personagem; serve ainda de vitrine para cantor e compositor.
 - Existe a "ária de concerto", peça avulsa em estilo de ópera.
 - Em italiano, a palavra tem o sentido geral de melodia desde o fim do século 15.
 - O sentido mais estrito da palavra entrou no inglês com a moda da ópera italiana no tempo de Händel, quando a ária já se distinguia claramente do recitativo.
@@ -16,7 +16,7 @@ Entrada(s): aria
 - Variante: a ária *dal segno*, em que o cantor volta não ao começo, mas a um sinal no meio da primeira seção.
 - Esses tipos dominaram até o fim do século 18; então a repetição passou a ser variada e surgiram outros tipos: o rondó, a ária estrófica (já conhecida nos séculos 16 e 17) e a canção de fala rápida (*patter song*).
 - O modelo lento-rápido do rondó virou norma na ópera italiana do século 19: um *cantabile* lento ou moderado e uma *cabaletta* rápida, muitas vezes separados por um *tempo di mezzo*, trecho em que algo da trama justifica a mudança de ânimo.
-- A ária nasceu na música italiana, e o termo sugere canto em italiano, com paixão e senso de forma italianos.
+- Origem italiana: o termo costuma evocar canto em italiano, com o temperamento e o equilíbrio formal dessa tradição.
 - Formas de ária aparecem às vezes em Wagner (a canção da forja de Siegfried, a imolação de Brünnhilde), Strauss e Berg, e em ópera russa e francesa; não em *Pelléas*, de Debussy.
 - Juízo de Griffiths: as árias de Puccini tendem a ser curtas, talvez por influência do novo meio de gravação.
 - Desde meados do século 19, muitos compositores buscaram um canto lírico sem as simetrias e padrões da ária tradicional.

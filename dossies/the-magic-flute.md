@@ -8,14 +8,14 @@ Entrada(s): Magic Flute, The (remissão); Zauberflöte, Die
 
 ### Fatos novos
 - Vozes dos papéis principais: Tamino, tenor; Papageno, barítono; Pamina, soprano; Sarastro, baixo; Rainha da Noite, soprano de coloratura (soprano especializada em passagens rápidas e ornamentadas no agudo).
-- O livro define Papageno como plebeu e a vitória de Tamino como conquista pela virtude: ele vence as provas, conquista Pamina e garante o triunfo da luz (o reino de Sarastro) sobre as trevas, representadas pela sedutora Rainha da Noite.
-- Juízo de Griffiths: a partitura reúne estilos muito diferentes convivendo lado a lado.
-- Árias da Rainha da Noite, de brilho vocal assustador: "O zitt're nicht" e "Der Hölle Rache".
-- Árias de Papageno, quase canções folclóricas: "Der Vogelfänger bin ich, ja" e "Ein Mädchen oder Weibchen".
-- Sentimento caloroso: "Dies Bildnis ist bezaubernd schön", de Tamino diante do retrato de Pamina, e "Ach, ich fühl's", de Pamina, em sol menor.
-- Gravidade de hino nas árias de Sarastro: "O Isis und Osiris" e "In diesen heil'gen Hallen".
-- A orquestra também tem personalidade própria, na abertura e na Marcha dos Sacerdotes.
-- Juízo de Griffiths: a ópera atrai ao mesmo tempo crianças, que veem um conto de fadas animado, e adultos mais velhos, que voltam à música e à humanidade da obra; as duas coisas se encontram no dueto de Pamina e Papageno "Bei Männern, welche Liebe fühlen".
+- Papageno é de origem humilde; Tamino passa pelas provas, conquista Pamina e assegura a vitória de Sarastro sobre a Rainha da Noite.
+- Juízo de Griffiths: a partitura combina estilos bem diferentes.
+- Rainha da Noite, coloratura virtuosística: "O zitt're nicht" e "Der Hölle Rache".
+- Papageno, melodias de feitio popular: "Der Vogelfänger bin ich, ja" e "Ein Mädchen oder Weibchen".
+- Árias líricas: "Dies Bildnis ist bezaubernd schön" (Tamino, diante do retrato de Pamina) e "Ach, ich fühl's" (Pamina, sol menor).
+- Sarastro, tom solene: "O Isis und Osiris" e "In diesen heil'gen Hallen".
+- Abertura e Marcha dos Sacerdotes: trechos orquestrais de caráter marcado.
+- Juízo de Griffiths: público amplo, de crianças a ouvintes veteranos; destaca o dueto de Pamina e Papageno "Bei Männern, welche Liebe fühlen".
 - Estreia: Viena, 30 de setembro de 1791 (confere com a base).
 
 ### Conferência

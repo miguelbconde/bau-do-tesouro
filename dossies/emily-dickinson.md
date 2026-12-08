@@ -8,7 +8,7 @@ Entrada(s): Dickinson, Emily
 
 ### Fatos novos
 - Nasceu e morreu em Amherst, Massachusetts (o livro confirma o local da morte, que a base só dá na ficha).
-- As imagens rápidas e os versos irregulares fizeram dela uma das poetas preferidas dos compositores do século 20 (juízo de Griffiths).
+- Para Griffiths, a concisão das imagens e a métrica livre explicam por que tantos compositores do século 20 musicaram seus poemas.
 - Compositores que musicaram poemas dela, segundo o livro: Farwell, Bacon, Carter, Copland, Barber, Perle, Castiglioni e Adams (só sobrenomes no livro).
 
 ### Conferência

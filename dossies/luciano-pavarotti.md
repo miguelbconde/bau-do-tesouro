@@ -10,7 +10,7 @@ Entrada(s): Pavarotti, Luciano
 - Ao lado de Plácido Domingo, um dos tenores de maior sucesso da segunda metade do século 20.
 - Estreia como Rodolfo de *La Bohème* em Reggio Emilia, em 1961; logo passou a ser disputado no mundo inteiro.
 - Estreou no mesmo papel, Rodolfo, no Covent Garden (1963), no Scala de Milão (1964) e no Metropolitan de Nova York (1968).
-- Juízo de Griffiths: voz gloriosa, ao mesmo tempo radiosa e sedutora.
+- Juízo de Griffiths: elogia a beleza e o brilho da voz.
 - Fez o papel de superastro em recitais ao ar livre, com amplificação, para multidões enormes, sozinho e como um dos Três Tenores, sem perder a qualidade artística na maior parte da longa carreira (juízo de Griffiths).
 - Biografia citada: Jürgen Kesting, *Luciano Pavarotti* (1996).
 

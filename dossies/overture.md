@@ -17,7 +17,7 @@ Entrada(s): overture
 - As aberturas *Leonore* de Beethoven viraram peças de concerto sem que isso tivesse sido planejado.
 - Beethoven, Schubert e Weber escreveram aberturas de concerto por volta de 1810; Mendelssohn e Berlioz vieram depois.
 - Com Liszt, obras concebidas como aberturas (*Tasso*, *Prometheus*, *Orpheus*, entre 1847 e 1855) ficaram longas a ponto de merecer outro nome: poema sinfônico.
-- Brahms continuou escrevendo aberturas de concerto até a década de 1880; Griffiths vê nisso um sinal do conservadorismo do compositor, que ele qualifica de sublime (juízo de Griffiths).
+- Brahms continuou escrevendo aberturas de concerto até a década de 1880; Griffiths vê nisso um sinal do apego do compositor à tradição, que ele elogia (juízo de Griffiths).
 
 ### Conferência
 - Base: a abertura *Sonho de uma noite de verão* (1826), de Mendelssohn, é em geral considerada a primeira abertura de concerto; cita também duas aberturas de concerto de Weber (1811 e 1818). Livro: Beethoven, Schubert e Weber já escreviam aberturas de concerto por volta de 1810. O texto registra as de Weber e dos outros como precursoras e diz que a de Mendelssohn costuma ser tida como a primeira.

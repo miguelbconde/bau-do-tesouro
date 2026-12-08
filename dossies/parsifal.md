@@ -8,10 +8,10 @@ Entrada(s): Parsifal
 
 ### Fatos novos
 - Personagens e vozes: Gurnemanz (baixo), Parsifal (tenor), o mago Klingsor (baixo), Kundry (mezzo-soprano), criatura a serviço de Klingsor, e Amfortas (barítono), rei do Graal.
-- Enredo em resumo: a ação é preparada pelas narrações de Gurnemanz; Parsifal, apesar das manobras de Klingsor e de Kundry, devolve a lança sagrada à capela dos cavaleiros do Graal, repara o erro do rei Amfortas e toma o lugar dele.
+- Enredo em resumo: os relatos de Gurnemanz situam a história; Parsifal vence os obstáculos criados por Klingsor e Kundry, leva a lança sagrada de volta à capela do Graal, corrige a falta de Amfortas e o sucede como rei.
 - Wagner chamou a obra de *Bühnenweihfestspiel*, termo que o livro traduz como festival cênico de consagração (a base traz só a tradução inglesa).
-- Depois da morte de Wagner, a viúva, Cosima, proibiu montagens fora de Bayreuth; a proibição foi respeitada quase em toda parte por três décadas.
-- O prelúdio e a música da Sexta-Feira Santa (do terceiro ato) são muito tocados como peças de concerto. Juízo de Griffiths: a música da Sexta-Feira Santa é delicada e grave ao mesmo tempo e representa a terra que floresce e sofre.
+- Depois da morte de Wagner, a viúva, Cosima, proibiu montagens fora de Bayreuth; segundo o livro, quase nenhum teatro a desrespeitou durante cerca de trinta anos.
+- O prelúdio e a música da Sexta-Feira Santa (do terceiro ato) são muito tocados como peças de concerto. O livro comenta também o caráter da música da Sexta-Feira Santa (comentário não usado no texto).
 - Estreia em Bayreuth, 26 de julho de 1882 (confirma a base).
 
 ### Conferência

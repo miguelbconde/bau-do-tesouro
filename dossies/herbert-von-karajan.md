@@ -7,7 +7,7 @@ Base: fontes/herbert-von-karajan.txt
 Entrada(s): Karajan, Herbert von
 
 ### Fatos novos
-- Juízo de Griffiths: autoridade imponente e domínio do acabamento perfeito, somados aos postos de comando que ocupou, fizeram dele uma figura dominante da vida musical.
+- Juízo de Griffiths: a autoridade e o refinamento técnico, junto com os postos de comando que acumulou, explicam o peso que teve na vida musical.
 - Postos: Filarmônica de Berlim (desde 1955), Festival de Salzburgo (desde 1956) e a gravadora Deutsche Grammophon.
 - Estudou regência com Franz Schalk na Academia de Viena.
 - Início de carreira em Ulm (1929–34) e Aachen (1934–42).

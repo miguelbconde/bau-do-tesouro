@@ -20,7 +20,7 @@ Entrada(s): Bernstein, Leonard
 - Acolhia músicos de quem discordava profundamente, como Gould e Cage (só sobrenomes no livro).
 - Levava a sério o papel de figura cívica e de embaixador do país.
 - O cargo o afastou da composição; mais tarde voltou a compor, mas continuou ligado ao pódio, com interpretações de grande força expressiva de *Tristan und Isolde* e das sinfonias de Mahler.
-- Juízo de Griffiths: a música de Bernstein é parente da sua regência, eclética, cheia de sentimento e convicta da força moral da arte; ele achava que cabiam juntos Beethoven e jazz, a energia de Stravinsky e a emoção de Mahler.
+- Juízo de Griffiths: compositor e regente têm o mesmo temperamento (ecletismo, sentimento à flor da pele, fé no papel moral da arte); Bernstein admitia misturar Beethoven e jazz, Stravinsky e Mahler.
 - Juízo de Griffiths: ironicamente, a obra mais duradoura é *West Side Story*, que vive inteira dentro dos limites do gênero musical.
 - Livro de Bernstein: *The Unanswered Question* (1976).
 - Obras e estreias: *Facsimile* (balé, 1946); *Trouble in Tahiti* (ópera em um ato, libreto do próprio Bernstein, estreia em Waltham, Massachusetts, 1952), ampliada como *A Quiet Place* (Houston, 1983); *Wonderful Town* (estreia em New Haven, 1953); trilha de *On the Waterfront* (1954); *Candide* (opereta, Boston, 1956); *West Side Story* (estreia em Washington, 1957); *Mass* (Washington, 1971); *Dybbuk* (balé, 1974); *1600 Pennsylvania Avenue* (musical, Filadélfia, 1976).

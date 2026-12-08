@@ -8,10 +8,10 @@ Entrada(s): Bohème, La
 
 ### Fatos novos
 - Os quatro jovens artistas que dividem uma mansarda em Paris e suas vozes: Rodolfo (tenor), Marcello (barítono), Schaunard (barítono) e Colline (baixo). Mimì é soprano; Musetta também.
-- A vida deles muda quando a vizinha Mimì bate à porta e encontra Rodolfo sozinho. Os dois se apresentam um ao outro em árias, ele com "Che gelida manina", ela com "Mi chiamano Mimì", e terminam num dueto de amor arrebatado.
-- O segundo ato, agitado, se passa num café de calçada e contrapõe a intimidade de Rodolfo e Mimì ao caso cheio de exibicionismo entre Marcello e Musetta, que tem uma canção em ritmo de valsa, "Quando m'en vo'".
-- O ciúme de Rodolfo leva à separação do casal; no fim, Mimì morre cercada por todos os amigos.
-- Juízo de Griffiths: a obra é construída com brilho e funciona em cada momento; correu o mundo rapidamente e nunca mais saiu do repertório.
+- Enredo: Mimì, vizinha, aparece quando Rodolfo está só; árias de apresentação ("Che gelida manina", dele; "Mi chiamano Mimì", dela) e dueto de amor.
+- Segundo ato num café de rua; o par Rodolfo-Mimì ao lado do par Marcello-Musetta, mais ruidoso; valsa de Musetta, "Quando m'en vo'".
+- Ciúmes de Rodolfo separam o casal; Mimì morre no fim, com os amigos presentes.
+- Griffiths elogia a construção da ópera e sua eficácia cênica; difusão internacional rápida e permanência no repertório.
 - A versão de Leoncavallo sobre o mesmo tema apareceu no ano seguinte ao da estreia de Puccini (1897).
 - O título pode ser traduzido como "Vida boêmia".
 

@@ -10,10 +10,10 @@ Entrada(s): contralto
 - Em alemão, a voz se chama *Alt*.
 - A extensão do contralto fica cerca de uma quinta abaixo da do soprano.
 - O termo designa tanto a voz quanto a cantora solista que a tem; para as integrantes de um coro, o termo usual é "alto".
-- Nas missas do período clássico, o contralto tinha lugar no quarteto de solistas, mas pouca chance de brilhar sozinho. Exemplo do livro: todas as personagens femininas de Mozart são sopranos ou mezzo-sopranos.
-- Rossini escreveu papéis importantes para contralto. Na época dele, a voz passou a substituir os castrados, que estavam desaparecendo; ficou com esse repertório até o fim do século 20, quando os contratenores o assumiram.
-- Como no caso do baixo, a voz grave serviu muitas vezes de metáfora para as trevas (Ulrica, de *Un ballo in maschera*, de Verdi) ou para a autoridade majestosa (Erda, no *Anel* de Wagner).
-- O timbre maternal do contralto também fez dele uma voz de consolo, por exemplo em Brahms, Mahler e Elgar.
+- Missas do período clássico: uma parte no quarteto solista, raramente com destaque individual. Mozart não escreveu personagens femininas para contralto (só sopranos e mezzos).
+- Rossini: papéis importantes para contralto. Com o declínio dos castrados, a contralto herdou seus papéis; a partir do fim do século 20, os contratenores passaram a cantá-los.
+- Papéis de contralto ligados ao sombrio (Ulrica, de *Un ballo in maschera*, de Verdi) ou ao poder solene (Erda, no *Anel* de Wagner), associação que vale também para o baixo.
+- Em Brahms, Mahler e Elgar, a voz aparece associada ao conforto.
 - Em 2004, muitas cantoras desse repertório preferiam se apresentar como mezzos.
 
 ### Conferência

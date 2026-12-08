@@ -9,7 +9,7 @@ Entrada(s): Wagner (família); (1) (Wilhelm) Richard Wagner
 ### Fatos novos
 - A família Wagner, como dinastia musical, nasce de Richard e da mulher, Cosima (1837–1930), filha de Liszt; o controle do festival de Bayreuth passou ao filho Siegfried e depois aos netos Wieland (1917–66) e Wolfgang (nascido em 1919).
 - Nietzsche passou da adoração à repulsa por Wagner e o tratou como "um caso"; a música de Wagner sempre provocou reações extremas, de êxtase ou desconfiança.
-- Juízo de Griffiths: um gênio que teve de superar a própria baixeza; um homem de espetáculo com as mais altas ambições artísticas.
+- Juízo de Griffiths: genialidade que se sobrepôs às falhas de caráter; gosto pelo espetáculo unido a ambição artística máxima.
 - Wagner escreveu quase só óperas.
 - A paternidade nunca foi esclarecida: Ludwig Geyer, ator da corte e pintor em Dresden, que casou com a mãe nove meses depois da morte do marido, pode ter sido o pai biológico.
 - A mãe levou a família de volta a Leipzig em 1828.

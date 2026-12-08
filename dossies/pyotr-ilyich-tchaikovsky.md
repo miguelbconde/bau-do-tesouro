@@ -7,9 +7,9 @@ Base: fontes/pyotr-ilyich-tchaikovsky.txt
 Entrada(s): Tchaikovsky [Chaykovsky], Petr (Ilyich)
 
 ### Fatos novos
-- Juízo de Griffiths: talvez seja, entre os grandes compositores, o que desperta mais afeto do público, em parte porque se mostra frágil e exposto, e não como herói romântico; ao mesmo tempo, muitas obras criam mundos idealizados (o Mediterrâneo, o século 18, o palco do balé) com técnica impecável.
+- Avaliação de Griffiths: o afeto especial do público viria em parte de ele expor a própria fragilidade em vez de posar de herói romântico; ele destaca também obras que constroem mundos idealizados com grande domínio técnico. (Formulação do livro: não reproduzir.)
 - Foi o segundo de seis filhos de um engenheiro que dirigia minas; infância confortável, aprendendo piano e francês.
-- Entrou no internato da Escola de Jurisprudência de São Petersburgo em setembro de 1850; sentiu a ida como o fim de um encanto.
+- Entrou no internato da Escola de Jurisprudência de São Petersburgo em setembro de 1850; a ida para o internato foi vivida como uma ruptura dolorosa.
 - Formou-se em maio de 1859 e foi para o serviço público ainda como amador talentoso, com algumas aulas de piano e canto fora da escola.
 - Em 1861 começou a estudar com Nikolai Zaremba; com o incentivo de Anton Rubinstein, matriculou-se em tempo integral no novo Conservatório de São Petersburgo em 1863.
 - Primeira obra importante: a abertura *A Tempestade* (*The Storm*, 1864).
@@ -34,7 +34,7 @@ Entrada(s): Tchaikovsky [Chaykovsky], Petr (Ilyich)
 - Concerto para Violino (1878), sugerido pelo jovem violinista Iosif Kotek na Suíça; Leopold Auer recusou; Adolf Brodsky fez a estreia no exterior.
 - Em Kamenka, *Liturgia de São João Crisóstomo* (1878); demitiu-se do conservatório em outubro de 1878. Rotina de anos: verões na Rússia, invernos e primaveras no Ocidente; reputação mais cosmopolita que a dos contemporâneos russos.
 - Óperas negligenciadas: *A Donzela de Orléans* (1878–79) e *Mazeppa* (1881–83).
-- 1880: Serenata para cordas, *Abertura 1812* (resistência russa a Napoleão, com hinos que se chocam e efeitos militares), *Capriccio italien*.
+- 1880: Serenata para cordas, *Abertura 1812* (retrata a resistência russa a Napoleão, com hinos nacionais e efeitos militares), *Capriccio italien*.
 - Trio para piano em lá menor (1881–82), em memória de Nikolai Rubinstein; talvez sua melhor obra de câmara (juízo de Griffiths).
 - 1882: Balakirev reaparece e propõe a sinfonia *Manfred* (1885), sobre Byron.
 - Regeu a estreia de *A Feiticeira* no Mariinski em 1º de novembro de 1887; passou a reger concertos no exterior.

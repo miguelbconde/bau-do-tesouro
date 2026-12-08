@@ -8,8 +8,8 @@ Entrada(s): Britten, (Edward) Benjamin
 
 ### Fatos novos
 - Polêmico na juventude, bem aceito na maturidade; tornou-se artista oficial, com encomendas de governos e da realeza.
-- Juízo de Griffiths: as óperas, muito diferentes entre si em tema e tamanho, giram muitas vezes em torno da inocência, iluminada ou, mais frequentemente, corrompida por uma sensualidade que assombra; a música mistura simplicidade e complexidade; fontes em Stravinsky, Schubert, Purcell e Mahler, mas com voz própria desde muito cedo.
-- Morando e trabalhando no litoral de Suffolk, criou o próprio público, e as obras feitas ali correram o mundo.
+- Juízo de Griffiths: óperas variadas em tema e porte, com frequência centradas na perda da inocência e no desejo; música que alterna simplicidade e complexidade; influências de Stravinsky, Schubert, Purcell e Mahler, com estilo pessoal desde jovem.
+- Instalado no litoral de Suffolk, formou ali um público próprio; as obras tiveram circulação internacional.
 - Começou as aulas com Frank Bridge aos 13 anos.
 - Entrou no Royal College of Music em 1930: piano com Harold Samuel e Arthur Benjamin, composição com John Ireland.
 - Aos 18 anos, Opus 1: a *Sinfonietta* (1932), para orquestra de câmara.
@@ -18,8 +18,8 @@ Entrada(s): Britten, (Edward) Benjamin
 - 1939: partiu para os Estados Unidos com o tenor Peter Pears, companheiro de toda a vida e intérprete de muitas canções e papéis principais.
 - *7 Sonnets of Michelangelo* (1940), o primeiro ciclo para Pears, marcou nova segurança.
 - Voltou com Pears em 1942 para a casa que tinha perto de Aldeburgh, região onde se passa *Peter Grimes*.
-- *Peter Grimes*, montada logo depois da guerra, foi saudada de imediato como um recomeço para a ópera britânica; prosódia herdeira de Purcell, muita atmosfera, envolvimento pessoal com o protagonista.
-- Juízo de Griffiths: esse envolvimento dá às óperas uma intimidade de confissão rara no gênero.
+- *Peter Grimes*, estreada logo após a guerra, foi tida de saída como marco da ópera britânica; tratamento do texto na linha de Purcell, forte ambientação, identificação pessoal do compositor com o protagonista.
+- Juízo de Griffiths: essa identificação, repetida em outras óperas, lhes dá um tom pessoal pouco comum no gênero.
 - Só mais duas óperas de grande porte: *Billy Budd* (1951) e *Gloriana* (1953); as demais para a formação reduzida do English Opera Group.
 - Encomendas: catedral nova de Coventry (*War Requiem*, 1961) e Nações Unidas (*Voices for Today*, 1965).
 - Todo mês de junho, ele e Pears dirigiam o festival de Aldeburgh, onde muitas de suas obras estrearam a partir de 1948; trabalhava ali com amigos como Rostropovich, mas também com coros locais e crianças; regia regularmente no festival.

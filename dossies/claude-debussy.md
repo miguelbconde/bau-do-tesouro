@@ -20,12 +20,12 @@ Entrada(s): Debussy, (Achille) Claude
 - Viveu vida boêmia em Paris com a companheira Gabrielle Dupont; foi amigo ou admirador de Chausson, Satie, Mallarmé e Verlaine.
 - Primeiras obras importantes: os poemas de Baudelaire, canções sobre Verlaine (*Ariettes oubliées*, *Fêtes galantes*), a cantata *La Damoiselle élue* (sobre Dante Gabriel Rossetti, 1887–8), *Printemps* e peças para piano.
 - Primeira ópera, *Rodrigue et Chimène* (libreto de Catulle Mendès, 1890–3), ficou inacabada.
-- Começou o *Prélude à l'après-midi d'un faune* em 1892, inspirado no poema de Mallarmé sobre o devaneio de um fauno numa tarde quente (o catálogo do livro dá 1891–4 como período de composição). Estreia em 1894.
+- Começou o *Prélude à l'après-midi d'un faune* em 1892, inspirado num poema de Mallarmé (o catálogo do livro dá 1891–4 como período de composição). Estreia em 1894.
 - Em 1893 descobriu a peça *Pelléas et Mélisande*, de Maeterlinck, e logo começou a musicá-la. No mesmo ano estrearam *La Damoiselle élue* e o Quarteto de cordas em sol menor.
 - Terminou o primeiro rascunho de *Pelléas* em 1895 e entrou num impasse criativo; em 1896 só orquestrou duas *Gymnopédies* de Satie.
 - Em 1897 ficou abalado com a tentativa de suicídio de Gabrielle Dupont (tema sensível: tratar com sobriedade).
 - Satie comentou, depois da estreia de *Pelléas*, que agora era preciso procurar outro caminho (discurso indireto).
-- Juízo de Griffiths: *Pelléas* é obra sem precedente e irrepetível, em que os personagens agem com discrição e a orquestra faz ao mesmo tempo de cenário e de voz do que eles não dizem.
+- Juízo de Griffiths: *Pelléas* é obra sem precedente, que não comportava sequência; o livro comenta também o papel da orquestra (comentário não usado no texto).
 - Projeto de ópera dupla sobre contos de Poe, *O Diabo no campanário* e *A Queda da Casa de Usher*; em mais de 20 anos, só *La Chute de la Maison Usher* (1908–17) avançou, e ficou inacabada.
 - 1897–8: *Nocturnes* para orquestra e *Chansons de Bilitis*, canções sobre poemas eróticos do amigo Pierre Louÿs.
 - 1899: casou-se com Lily Texier.
@@ -40,12 +40,12 @@ Entrada(s): Debussy, (Achille) Claude
 - Nunca quis lecionar.
 - O câncer foi diagnosticado em 1909, ano em que começou o primeiro livro de *Prelúdios* (1909–10); segundo livro 1911–13.
 - *Children's Corner* (1906–8); *Clair de lune* faz parte da *Suite bergamasque* (c. 1890, revista em 1905).
-- *Jeux* (1912–13), balé para os Ballets Russes: uma partida de tênis que é também uma série de encontros amorosos entre um rapaz (Nijinsky) e duas moças. Juízo de Griffiths: o ponto alto da fase.
+- *Jeux* (1912–13), balé para os Ballets Russes: enredo que combina uma partida de tênis e o flerte de um rapaz (Nijinsky) com duas moças. Juízo de Griffiths: o ponto alto da fase.
 - Os Ballets Russes já tinham encenado o *Prélude à l'après-midi d'un faune* com Nijinsky, com escândalo e sucesso em Paris. Debussy acompanhava a companhia e o jovem Stravinsky desde a chegada deles.
 - Depois da guerra de agosto de 1914: *Études* para piano (1915), *En blanc et noir* para dois pianos (1915) e três das seis sonatas planejadas: violoncelo (1915), flauta, viola e harpa (1915), violino (1916–17).
 - As três sonatas não escritas seriam para oboé, trompa e cravo; para clarinete, trompete, fagote e piano; e para conjunto maior de piano, cravo, sexteto de sopros e trio de cordas. O projeto das seis sonatas imitava publicações do século 18.
 - Os *Études* são homenagem a Chopin; foram sua última coleção completa. O final responde ao *Petrushka* de Stravinsky.
-- Linguagem: modos antigos e escala de tons inteiros minando o sistema maior-menor; evocação de paisagens, nuvens, mar.
+- Linguagem: uso de modos antigos e da escala de tons inteiros, fora das regras do sistema maior-menor; gosto por sugerir imagens da natureza.
 - *Trois ballades de Villon* (1910); *Trois poèmes de Mallarmé* (1913); *Syrinx* para flauta (1913); *Proses lyriques* com texto do próprio Debussy (1892–3).
 - *Rodrigue et Chimène* foi completada por Denisov; *Usher* por Allende-Blin.
 

@@ -8,11 +8,11 @@ Entrada(s): Carmen; carmen (só a nota sobre o sentido da palavra latina; o rest
 
 ### Fatos novos
 - Vozes: Carmen é mezzo-soprano; Don José, tenor; Micaëla, soprano; Escamillo, barítono.
-- A partitura é carregada de cor local sevilhana.
+- A música usa bastante cor local sevilhana.
 - Carmen é uma jovem operária da fábrica (de cigarros, segundo a base), descrita como perigosa; Micaëla é a moça meiga que José abandona.
-- José confunde desejo com amor; enlouquece quando ela o troca pelo toureiro, confronta-a e a mata a facadas.
+- José toma atração física por amor; quando ela o deixa pelo toureiro, ele perde a cabeça e a mata a facadas.
 - Em latim, *carmen* quer dizer canção (plural *carmina*).
-- Juízo de Griffiths: a personagem, cujo nome significa canção, encarna não só a paixão física mas o próprio espírito da música, e parece aceitar o sacrifício ao preferir o brilho à sinceridade emocional, numa ópera que tem as duas coisas de sobra.
+- Avaliação de Griffiths: Carmen representa ao mesmo tempo o desejo e a própria música (daí o peso do nome); ele também lê o desfecho como uma espécie de sacrifício aceito pela personagem. (Interpretação do livro: usar só resumida e atribuída.)
 - Números célebres além dos citados na base: a ária das cartas de Carmen, a ária de Micaëla "Je dis que rien", a ária da flor de José.
 - Os recitativos de Guiraud às vezes substituem o diálogo falado; outras alterações fazem parte de uma tradição de execução complicada.
 

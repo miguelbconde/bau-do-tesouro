@@ -8,14 +8,14 @@ Entrada(s): Schumann (família: Robert e Clara) — (1) Robert (Alexander) Schum
 
 ### Fatos novos
 - Nome completo: Robert Alexander Schumann; morreu em Endenich, perto de Bonn.
-- Juízo de Griffiths: Schumann é o romântico por natureza, de música urgente e franca, concentrada em formas líricas curtas que ele levou à perfeição no piano; partilhava com os escritores românticos alemães o gosto pelo romance histórico, pela fantasia e pelo disfarce; depois dos 30 anos aplicou o impulso romântico às grandes formas clássicas, sinfonia e oratório.
+- Juízo de Griffiths: romântico de temperamento, mestre das peças líricas curtas para piano; leitor dos escritores românticos alemães, com quem dividia o interesse por história, fantasia e máscaras; na casa dos 30 anos passou a enfrentar também a sinfonia e o oratório.
 - O estoque da livraria e editora do pai completava a educação que recebia no Liceu de Zwickau (1820–1828).
 - Tinha só nove anos quando ouviu Moscheles tocar em Karlsbad; por volta da mesma época assistiu a *A Flauta Mágica*.
 - Na escola, compunha música e versos na mesma medida.
 - Estudou direito em Leipzig (1828–1829) e Heidelberg (1829–1830), por vontade da mãe e do tutor, e largou as aulas em favor da composição, da literatura e do estudo de piano.
 - Além de Schubert e Jean Paul, Hummel e Moscheles foram referências importantes para ele.
 - Temores pela própria sanidade desde a juventude: o pai morrera aos 45 anos depois de anos de nervos fracos; a irmã Emilie, com deficiências físicas e mentais, morrera aos 19.
-- A mãe permitiu, por insistência de Wieck, seis meses de dedicação exclusiva à música; mudou-se para a casa dos Wieck em outubro de 1830, e o período de teste nunca terminou.
+- A mãe permitiu, por insistência de Wieck, seis meses de dedicação exclusiva à música; mudou-se para a casa dos Wieck em outubro de 1830 e não voltou mais ao direito.
 - Wieck viajava em turnês com a filha Clara (inverno de 1830–1831 e sete meses a partir de setembro de 1831); Schumann saiu da casa.
 - Teve aulas breves de teoria com o regente de teatro Heinrich Dorn.
 - Primeiras obras impressas: Variações *Abegg* (1829–1831, sobre o nome de uma namorada) e *Papillons*.

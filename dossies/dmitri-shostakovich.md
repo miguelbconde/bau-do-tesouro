@@ -25,7 +25,7 @@ Entrada(s): Shostakovich, Dmitry (Dmitriyevich)
 - Em 1948 ele e os principais colegas sofreram ataque oficial. Guardou na gaveta o Primeiro Concerto para violino (1947–48) e o ciclo *Da Poesia Popular Judaica* (1948); em público, dedicou-se a temas aprovados, como o oratório *O Canto das Florestas* (1949), que celebra o reflorestamento da estepe promovido por Stálin; no privado, quartetos, canções e os 24 Prelúdios e Fugas para piano (1950–51).
 - Em 1953, morto Stálin, retomou a vida criativa com a Décima Sinfonia (estreia em 17 de dezembro de 1953), já lida como retrato do ditador. As obras guardadas puderam ser ouvidas.
 - Casou-se em 1932 com Nina; ela morreu em 1954. Casamento aberto; ele teve relação íntima com uma aluna que se tornou compositora, Galina Ustvolskaya. Filhos: Galina (nascida em 1936) e Maxim (nascido em 1938). Casou-se de novo em 1956.
-- Sinfonias 11 ("O Ano de 1905", 1957) e 12 ("O Ano de 1917", 1961) são peças de programa, para Griffiths trilhas de cinema sem filme.
+- Sinfonias 11 ("O Ano de 1905", 1957) e 12 ("O Ano de 1917", 1961) são peças de programa, próximas, para Griffiths, da linguagem das trilhas de cinema.
 - Oitavo Quarteto (1960): cita outras obras suas e usa o monograma musical D-S-C-H (em notação alemã, ré, mi bemol, dó, si).
 - No degelo de Khrushchev, a *Lady Macbeth* voltou ao palco com novo título, *Katerina Izmailova* (revisão de 1954–63), e ele tratou do antissemitismo na Sinfonia n.º 13, "Babi Yar", sobre poemas de Ievtushenko (estreia em Moscou, 18 de dezembro de 1962, regência de Kondrashin).
 - Trilhas de cinema: mais de trinta, incluindo *Hamlet* (1963–64) e *Rei Lear* (1970), ambos de Grigori Kozintsev, velho amigo e colaborador; também *A Nova Babilônia* (1928), com Kozintsev e Leonid Trauberg.

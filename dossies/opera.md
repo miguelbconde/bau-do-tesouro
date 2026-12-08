@@ -22,8 +22,8 @@ Entrada(s): opera; Opéra (remissão para Paris Opera, não aproveitada aqui)
 - Entre as décadas de 1640 e 1660 a ópera se espalhou para Milão, Nápoles, Paris, Innsbruck, Viena e Dresden, quase sempre levada por cantores e compositores italianos (Luigi Rossi, Cavalli, Cesti).
 - Tentativas isoladas em outras línguas: alemão (*Dafne* de Schütz, perdida, 1627), inglês (*The Siege of Rhodes*, 1656) e espanhol. Tradições duradouras fora da Itália só nos anos 1670: Paris (Lully), Londres (semiópera) e Hamburgo (Theile).
 - Hipótese do livro: o italiano pareceu a língua natural da ópera pelas rimas fáceis e pela musicalidade.
-- No fim do século 17 a ópera foi "podada": saíram os números curtos, a mistura de solos e coros e os episódios cômicos; nasceu a ópera séria, e a comédia ficou com a ópera bufa. A ópera do século 17 ficou impraticável até o fim do século 20.
-- Muitas partituras do século 17 sobreviveram graças às cópias de obras de sucesso e ao desleixo dos teatros em limpar os arquivos.
+- No fim do século 17 a ópera passou por uma reforma: saíram os números curtos, a mistura de solos e coros e os episódios cômicos; nasceu a ópera séria, e a comédia ficou com a ópera bufa. A ópera do século 17 ficou impraticável até o fim do século 20.
+- Muitas partituras do século 17 chegaram até nós porque as obras de sucesso eram copiadas várias vezes e porque os teatros raramente descartavam papéis velhos.
 - No século 18 a ópera séria, com libretos de Metastasio, foi de Lisboa a São Petersburgo, mas não a Paris, onde Rameau desenvolveu a tradição francesa.
 - A ópera séria dependia de cantores-estrela caríssimos, sustentados por cortes ou consórcios de assinantes ricos (Londres): daí a ópera como artigo de luxo.
 - Gêneros novos para o público burguês: ópera bufa (Itália), ballad opera (Grã-Bretanha), opéra comique (França), singspiel (Alemanha), zarzuela (Espanha), com personagens mais naturais: tenores jovens em vez dos castrati.
@@ -36,7 +36,7 @@ Entrada(s): opera; Opéra (remissão para Paris Opera, não aproveitada aqui)
 - Novas tradições nacionais nos anos 1860–70: Rússia (Serov, Tchaikovsky, Mussorgsky, Rimsky-Korsakov, Rubinstein) e Praga (Smetana, Dvořák). No fim do período o repertório era internacional, de Nova York a Nápoles, de Berlim a Buenos Aires.
 - O público, de alta classe média, era parecido em toda parte, o que explica a padronização.
 - A ópera bufa praticamente sumiu depois de *Don Pasquale* (1843), de Donizetti; a opereta surgiu na década seguinte.
-- O final feliz obrigatório (lieto fine) caiu com o *Otello* de Rossini (1816). O palco virou janela para outro mundo, e as histórias podiam ser cruéis, como em *Rigoletto* (1851).
+- O final feliz obrigatório (lieto fine) caiu com o *Otello* de Rossini (1816). A partir daí as histórias podiam ser cruéis, como em *Rigoletto* (1851).
 - Muitas óperas do século 19 se baseavam em Scott, Schiller, Hugo, Pushkin (na Rússia), Shakespeare ou episódios históricos.
 - Na ópera séria, heróis podiam ser cantados por castrati ou mulheres; em *La clemenza di Tito* (1791), de Mozart, os dois jovens protagonistas masculinos são sopranos. A partir de Rossini, homens passaram a ter vozes masculinas e os castrati desapareceram; o Romeu mezzo de Bellini (1830) foi exceção tardia.
 - Com Donizetti (anos 1830–40), tipos de voz associados a tipos de personagem: soprano e tenor apaixonados; vozes femininas graves como mães, amigas, sibilas, bruxas; barítonos e baixos como pais, confidentes, rivais, sacerdotes.

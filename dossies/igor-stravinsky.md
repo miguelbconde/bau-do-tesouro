@@ -16,11 +16,11 @@ Entrada(s): Stravinsky [Strawinsky], Igor (Fyodorovich)
 - *O Pássaro de Fogo* estreou em Paris em junho de 1910; depois disso a família ficou na Europa ocidental e se fixou na Suíça.
 - *O Pássaro de Fogo* deve suas cores a Rimsky-Korsakov; *Petrushka* (1910-1911) já é original: gente que age como máquina numa feira e um boneco, Petrushka, que sente como pessoa. Nijinsky dançou o papel-título.
 - Nijinsky fez a coreografia de *A Sagração da Primavera*, que estreou em Paris em 29 de maio de 1913, com tumulto na plateia; a partir dali o compositor ficou famoso no mundo todo.
-- Juízo de Griffiths: com *A Sagração* a música ocidental mudou; orquestra grande, mas com sopros e percussão em primeiro plano e o ritmo de pulsação insistente como elemento central, de acordo com o tema de ritual selvagem.
-- Juízo de Griffiths: desde *Petrushka* ele trabalhou com cortes bruscos e descontinuidade, em vez da fluência contínua buscada desde o Renascimento; a palavra "mecânico" deixou de ser insulto.
-- Juízo de Griffiths: preferia o século 18 e o jazz a Beethoven; arranjava, citava ou imitava músicas de Gesualdo a Webern, tornando tudo seu; mudou de rumo várias vezes em mais de 60 anos de carreira.
+- Avaliação de Griffiths: *A Sagração* é um marco de virada na música ocidental; destaca o peso dos sopros e da percussão e o papel central do ritmo repetitivo, ligado ao tema do ritual.
+- Avaliação de Griffiths: a partir de *Petrushka*, a forma das obras passa a se apoiar em rupturas e blocos contrastantes, contra a tradição de continuidade.
+- Avaliação de Griffiths: interessava-se mais pelo século 18 e pelo jazz do que por Beethoven; reaproveitava com liberdade músicas de outros autores, de Gesualdo a Webern; mudou de rumo várias vezes numa carreira de mais de 60 anos.
 - A Primeira Guerra (1914) impediu as visitas à Rússia, e a Revolução de Outubro de 1917 o separou do país; só voltou em 1962, para comemorar os 80 anos.
-- No exílio criou uma Rússia rural imaginária, em peças baseadas no folclore russo.
+- No exílio compôs canções, peças instrumentais e obras de teatro baseadas no folclore russo.
 - A penúria da guerra o levou a formações pequenas: *Renard* (1916), balé de quintal para quatro cantores e pequena orquestra; *Histoire du soldat* (1918), para quatro atores/bailarinos e sete instrumentistas.
 - *Les Noces* (1914-1923), balé sobre um casamento camponês, para solistas, coro, quatro pianos e percussão.
 - *Sinfonias para instrumentos de sopro* (1920).
@@ -38,7 +38,7 @@ Entrada(s): Stravinsky [Strawinsky], Igor (Fyodorovich)
 - Por necessidade de dinheiro, peças variadas: *Circus Polka*, dança para elefantes; *Scènes de ballet*, para uma revista teatral; *Ebony Concerto* e *Scherzo à la russe*, para banda de jazz.
 - Após a guerra passou a viver bem como compositor e regente das próprias obras, em concertos e gravações; para Griffiths, era um regente de recursos limitados.
 - Em 1947 começou sua maior obra, a ópera *The Rake's Progress*, com libreto de W. H. Auden e Chester Kallman, tendo as óperas de Mozart como modelo (com recitativo acompanhado por cravo); terminada em 1951 e estreada nesse ano em Veneza, na primeira volta dele à Europa desde 1939.
-- Veneza virou seu lar espiritual e palco de várias estreias.
+- Manteve laço estreito com Veneza, onde estrearam várias obras suas.
 - Por volta de 1949 o jovem regente Robert Craft o visitou, logo foi morar na casa e virou seu parceiro musical e intelectual.
 - Com Craft passou a se interessar por Schoenberg e Webern e pelo serialismo; tinha ouvido o *Pierrot lunaire* de Schoenberg em Berlim em 1912.
 - Primeiras obras seriais: *Três canções de Shakespeare* (1953) e *In memoriam Dylan Thomas* (1954). Ele próprio observou que sempre gostara de trabalhar com pequenos grupos de intervalos.
@@ -46,7 +46,7 @@ Entrada(s): Stravinsky [Strawinsky], Igor (Fyodorovich)
 - Em 1962: jantar na Casa Branca com os Kennedy, a parábola bíblica para televisão *The Flood* e viagens à África do Sul, a Israel, à Europa ocidental, à América do Sul e à Rússia.
 - *Requiem Canticles* (1965-1966) foi executado em seu funeral, em Veneza.
 - Influenciou Debussy (obras iniciais), e, como líder da escola de Paris nos anos 1920 e 1930, Messiaen, Honegger, Poulenc, Prokofiev, Milhaud, Szymanowski, Copland, Carter, Hindemith e Weill.
-- Juízo de Griffiths: ao morrer era tido como o maior compositor vivo; foi o compositor dominante do século 20, mas fora *O Pássaro de Fogo*, *Petrushka* e *A Sagração* suas obras são pouco tocadas, e ele segue sendo o menos conhecido dos grandes compositores.
+- Avaliação de Griffiths (2004): ao morrer era tido como o maior compositor vivo; apesar da importância, fora *O Pássaro de Fogo*, *Petrushka* e *A Sagração* suas obras eram pouco tocadas, e ele o considerava o menos conhecido dos grandes compositores. (Situação descrita em 2004: não apresentar como atual.)
 - Óperas: *O Rouxinol* (*The Nightingale*, 1908-1914), *Mavra* (1921-1922), *Oedipus Rex* (1926-1927), *The Rake's Progress* (1948-1951).
 - Outras: Concerto para violino (1931), *Perséphone* (1933-1934, com texto de Gide), Concerto *Dumbarton Oaks* (1937-1938), Missa (1944-1948), *Movements* para piano e orquestra (1958-1959).
 

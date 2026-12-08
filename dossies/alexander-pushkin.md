@@ -8,7 +8,7 @@ Entrada(s): Pushkin, Aleksandr (Sergeyevich)
 
 ### Fatos novos
 - Datas no calendário juliano, então usado na Rússia: nascido em Moscou em 26 de maio de 1799; morto em São Petersburgo em 29 de janeiro de 1837.
-- Juízo de Griffiths: poeta de produção enorme, brilhante e variada; na literatura russa, ocupa um lugar comparável ao de Byron (pelo romantismo, na obra e na vida) somado ao de Shakespeare (como fundador venerado) na literatura inglesa.
+- Avaliação de Griffiths: autor prolífico e versátil, que na literatura russa acumula dois papéis, o de grande nome romântico e o de fundador reverenciado; para explicar isso, ele recorre a uma comparação com Byron e Shakespeare. (Comparação do livro: não usar no texto.)
 - Muitos compositores russos musicaram seus poemas como canções.
 - Seus contos e dramas estão na base de boa parte do repertório de ópera russo:
 - Glinka, *Ruslan and Lyudmila*;

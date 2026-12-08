@@ -13,7 +13,7 @@ Entrada(s): mezzo-soprano [mezzo]
 - O tipo vocal se desenvolveu ao longo do século 19, em especial com Verdi (Eboli, em *Don Carlos*; Amneris, em *Aida*) e Wagner (Brangäne, em *Tristão e Isolda*; Fricka, no *Anel*).
 - A nomenclatura das vozes femininas continua mais imprecisa que a das masculinas.
 - Muitas sopranos cantaram papéis de mezzo.
-- As mezzos de hoje (2004) absorveram o território do contralto, voz quase extinta.
+- Segundo o livro (2004), as mezzos passaram a cantar o repertório do contralto, voz que se tornara raríssima.
 
 ### Conferência
 - Sem divergências. A base também observa que contraltos verdadeiras são raríssimas e que cantoras de tessitura muito grave costumam ser classificadas como mezzos, o que combina com o livro. O livro acrescenta a origem do termo, o papel de Mozart e exemplos de Verdi e Wagner.

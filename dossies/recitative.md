@@ -22,7 +22,7 @@ Entrada(s): recitative; Recitative (apelido do Quarteto op. 17 n.º 5 de Haydn)
 - Era comum onde quer que se cantasse em italiano, de Lisboa a São Petersburgo; também adaptado ao alemão e, depois de Händel, ao inglês.
 - O francês, de acentos mais regulares, criou estilos próprios de recitativo, mais variados no ritmo e mais flexíveis no compasso, de Lully a Rameau.
 - O *secco* desapareceu pouco depois de *Il barbiere di Siviglia* (1816); óperas e oratórios passaram a ter acompanhamento de orquestra do começo ao fim, e a fronteira entre recitativo e números (árias, coros, conjuntos) se apagou.
-- Wagner rejeitou o recitativo por princípio: o que fora libertação da palavra no tempo de Monteverdi virara prisão (juízo atribuído a Wagner no livro).
+- Wagner rejeitou o recitativo por princípio: a convenção, que no tempo de Monteverdi servira à palavra, tinha deixado de servi-la (razão atribuída a Wagner no livro).
 - Ainda assim, há passagens de tipo recitativo em Wagner e na maioria das óperas posteriores; Stravinsky retomou a convenção explicitamente em *The Rake's Progress*.
 - Recitativo instrumental: Sinfonia n.º 7 de Haydn; duas sonatas de Beethoven (op. 31 n.º 2 e op. 110); finale da Nona Sinfonia, em que violoncelos e contrabaixos devem tocar à maneira de recitativo, mas no andamento; *Variações sobre um recitativo*, de Schoenberg; Concerto de Jean Barraqué.
 - O Quarteto op. 17 n.º 5 de Haydn é apelidado de "Recitativo".

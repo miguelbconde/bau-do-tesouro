@@ -15,7 +15,7 @@ Entrada(s): Prokofiev, Sergey (Sergeyevich) [Prokofieff, Serge]
 - Em 1908 tocou peças suas numa das noites de música contemporânea de São Petersburgo.
 - Estreia em Moscou em 1910, com a Primeira Sonata para piano, publicada no ano seguinte.
 - Chamou a atenção geral com as estreias dos dois primeiros concertos para piano (1912 e 1913).
-- Em 1914 visitou Londres e conheceu Diaghilev, que lhe encomendou um balé; a primeira tentativa não vingou (a música virou a *Suíte Cita*, *Scythian Suite*), e a segunda, *Chout*, foi adiada pela guerra.
+- Em 1914 visitou Londres e conheceu Diaghilev, que lhe encomendou um balé; a primeira tentativa não vingou (a música virou a *Scythian Suite*), e a segunda, *Chout*, foi adiada pela guerra.
 - De volta a Petrogrado, escreveu *O Jogador*, a Sinfonia "Clássica" (primeiro exercício neoclássico, uma tentativa de imaginar Haydn no século 20) e o lírico Primeiro Concerto para violino.
 - Partiu para os Estados Unidos em maio de 1918; ali escreveu depressa *O Amor das Três Laranjas* para a ópera de Chicago e começou *The Fiery Angel*.
 - Em Paris (1920–21) revisou *Chout* para Diaghilev e compôs o Terceiro Concerto para piano, extrovertido e virtuosístico, escrito para ele mesmo tocar.

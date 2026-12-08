@@ -7,12 +7,12 @@ Base: fontes/dietrich-fischer-dieskau.txt
 Entrada(s): Fischer-Dieskau, Dietrich
 
 ### Fatos novos
-- Juízo de Griffiths: o principal cantor masculino de lied para toda uma geração que se formou ouvindo seus muitos LPs.
+- Juízo de Griffiths: foi a referência masculina do lied para os ouvintes que cresceram com seus discos de vinil.
 - Depois da guerra e do cativeiro na Itália, retomou os estudos antes de estrear.
 - Três estreias distintas: como solista de oratório (*Ein deutsches Requiem*, de Brahms, 1947), como cantor de ópera (Posa em *Don Carlos*, Berlim, 1948) e como recitalista de lied (Leipzig).
 - No começo dos anos 1950 a carreira já era internacional.
 - Até meados dos anos 1970 tinha gravado mais de mil canções, além de papéis de ópera de Mozart ao século 20.
-- Juízo de Griffiths: timbre redondo, fraseado liso e amor pelas palavras, que às vezes contavam mais que o personagem.
+- Juízo de Griffiths sobre a voz e o estilo (timbre, fraseado e atenção ao texto), não usado literalmente no texto, que segue a descrição da base.
 - Buscava repertório fora do comum: canções de Liszt e de Schoenberg, papéis em óperas de Busoni e de Hindemith.
 - Estimulou compositores como Henze, Britten e Reimann a escrever para ele.
 - Aposentou-se do canto no fim de 1992 e passou a ensinar, escrever e reger.

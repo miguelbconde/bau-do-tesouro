@@ -21,10 +21,10 @@ Entrada(s): Puccini, Giacomo (Antonio Domenico Michele Secondo Maria)
 - Durante o trabalho em *Edgar* começou a relação com Elvira Gemignani, casada; o filho Tonio nasceu em 1886; casaram-se depois que o marido dela morreu, em 1904.
 - Em 1891 a família se mudou para uma casa à beira do lago em Torre del Lago, onde ficou até 1921.
 - *Manon Lescaut* (composta de 1890 a 1892) foi um triunfo na estreia, em 1893, e tornou o nome dele conhecido no mundo todo.
-- Juízo de Griffiths: o enredo de *Manon Lescaut* é incoerente (cinco libretistas, além de Ricordi e do próprio compositor), mas os papéis centrais brilham e há ousadias de orquestra e harmonia comparáveis às de Strauss e Mahler.
+- Juízo de Griffiths: o enredo de *Manon Lescaut* é incoerente (cinco libretistas, além de Ricordi e do próprio compositor), mas os papéis principais são fortes e há ousadias de orquestra e harmonia comparáveis às de Strauss e Mahler.
 - Em menos de dez anos vieram *La Bohème* (1894-1895), *Tosca* (1898-1899) e *Madama Butterfly* (1901-1903, revista em 1904-1906), todas com os libretistas Illica e Giacosa; *Butterfly* não fez sucesso imediato.
 - Os cenários: a Paris de artistas jovens de meados do século 19, a Roma napoleônica de personagens mais velhos e cínicos, o Japão dos primeiros contatos com o Ocidente; a música reflete cada ambiente.
-- Juízo de Griffiths: nas três, os protagonistas cantam melodias diretas e vigorosas, com a franqueza da canção popular da época.
+- Avaliação de Griffiths: nas três, as personagens centrais expressam emoções em melodias de efeito imediato, próximas da canção popular do período.
 - Depois disso a produção ficou mais lenta: ele buscava desafios novos e tinha dificuldade em achá-los.
 - Em janeiro de 1909 uma criada, Doria Manfredi, se matou depois de Elvira acusá-la de ter um caso com ele.
 - *La fanciulla del West* (1908-1910) e *La rondine* (1914-1916, escrita para Viena, com toques de opereta de valsa) não repetiram o sucesso; tampouco as duas primeiras partes do *Il trittico* (1913-1918), três óperas curtas numa só noite.
@@ -34,7 +34,7 @@ Entrada(s): Puccini, Giacomo (Antonio Domenico Michele Secondo Maria)
 - Juízo de Griffiths: crueldade e sentimentalismo sempre foram essenciais ao tom de Puccini; em *Turandot* a crueldade se intensifica.
 - Viajou a Bruxelas para tratamento com raios X de um câncer na garganta e morreu lá, com *Turandot* inacabada.
 - Outras obras: *Preludio sinfonico* (1876), Missa (*Messa di Gloria*, 1880), *Capriccio sinfonico* (1883), *Crisantemi* para quarteto de cordas (publicado em 1890).
-- Juízo de Griffiths: um dos últimos e mais bem-sucedidos autores do repertório central de ópera, mestre da continuidade dramática e das melodias inesquecíveis.
+- Avaliação de Griffiths: está entre os últimos compositores a entrar com êxito no núcleo do repertório de ópera; destaca a fluência dramática e a força das melodias.
 
 ### Conferência
 - Idade na morte do pai: a base diz 6 anos; o livro diz 5. Pela data (pai morto em 1864, filho nascido em dezembro de 1858) o texto adota o livro.

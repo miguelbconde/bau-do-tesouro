@@ -24,14 +24,14 @@ Entrada(s): Ravel, (Joseph) Maurice
 - Na Primeira Guerra, patriotismo musical: *Le Tombeau de Couperin* (piano 1914–17; orquestra 1919) e *Trois chansons* para coro (1914–15); serviu como motorista.
 - Em 1917 morreu sua mãe, provavelmente a pessoa que ele mais amou; a perda desorganizou sua vida e a produção diminuiu.
 - *La Valse* (1919–20), para Diaghilev, que não a usou.
-- Em 1921 comprou uma casa em Montfort-l'Amaury, fora de Paris, que encheu de pequenos tesouros.
+- Em 1921 comprou uma casa em Montfort-l'Amaury, fora de Paris, e a decorou com objetos de estimação.
 - Lá escreveu *L'Enfant et les sortilèges* (1920–25), ópera de fantasia infantil, e orquestrou os *Quadros de uma exposição* de Mussorgsky (1922), que logo entrou no repertório.
 - Viagem aos Estados Unidos em 1928.
-- Depois, dois concertos para piano: em sol (1929–31), luminoso, e para a mão esquerda (1929–30), sombrio.
+- Depois, dois concertos para piano de caráter contrastante: em sol (1929–31), claro, e para a mão esquerda (1929–30), escuro.
 - Última obra nova: *Don Quichotte à Dulcinée* (Paul Morand, 1932–3), canções para um filme, escritas quando começava a doença que o incapacitaria aos poucos.
 - Perto do fim, pediu a um amigo que lhe garantisse que nem tudo o que escrevera era sem valor (discurso indireto).
 - Outras obras: *Miroirs* (1904–5, com *Alborada del gracioso*, orquestrada em 1918), *Sonatine* (1903–5), *Introduction et allegro* para harpa (1905), *Histoires naturelles* (Jules Renard, 1906), Trio (1914), *Tzigane* (1924), *Chansons madécasses* (1925–6), Sonata para violino e piano (1923–7).
-- Juízo de Griffiths: música sensual, brilhante e ameaçadora ao mesmo tempo, de artesanato minucioso; gosto por contos de fadas, lugares distantes, fantasias góticas, ritmos de dança, formas antigas; versões para piano e orquestra igualmente boas.
+- Juízo de Griffiths sobre o caráter da música e os temas preferidos (não usado no texto); o livro registra também que muitas obras têm versões para piano e para orquestra de igual valor.
 
 ### Conferência
 - Pai: a base diz que nasceu em Versoix, perto da fronteira franco-suíça; o livro diz que era de origem suíça. Compatíveis; o texto usa "de origem suíça".

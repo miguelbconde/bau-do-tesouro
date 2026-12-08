@@ -8,7 +8,7 @@ Entrada(s): Porgy and Bess; menção na entrada "opera"
 
 ### Fatos novos
 - Vozes dos papéis principais: Porgy é baixo-barítono; Bess, soprano; Crown, barítono; Sportin' Life, tenor.
-- Porgy é retratado como homem nobre e generoso, sacudido pela inconstância de Bess, pelo orgulho masculino de Crown e pelas artimanhas de Sportin' Life.
+- Porgy é retratado como homem nobre e generoso, que sofre com a volubilidade de Bess, com a vaidade de macho de Crown e com os truques de Sportin' Life.
 - A história se passa entre os negros pobres de Charleston, na Carolina do Sul.
 - A segregação racial faz parte do enredo e também do destino da obra.
 - Juízo de Griffiths: a obra fica entre a ópera e o espetáculo da Broadway, porque é toda musicada do começo ao fim (sem diálogo falado) e ao mesmo tempo tem uma série de canções de sucesso.

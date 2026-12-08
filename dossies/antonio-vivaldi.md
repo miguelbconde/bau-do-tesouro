@@ -7,12 +7,12 @@ Base: fontes/antonio-vivaldi.txt
 Entrada(s): Vivaldi, Antonio (Lucio)
 
 ### Fatos novos
-- Juízo de Griffiths: ninguém deu ao concerto barroco tanto brilho e vivacidade; sua música tem a leveza, o espírito brincalhão e a clareza arquitetônica de Veneza.
+- Avaliação de Griffiths: caso à parte no concerto barroco, pela energia e pelo brilho; ele associa o caráter da música à cidade de Veneza. (Imagem do livro: não usar no texto.)
 - Contemporâneos como Bach, Telemann e Tartini conheciam sua música, que circulava por toda a Europa, embora ele tenha vivido quase sempre em Veneza.
 - O pai, Giovanni Battista (c. 1655 – c. 1729), era violinista na Basílica de São Marcos e quase certamente o primeiro professor do filho.
 - Ordenado padre em março de 1703; logo deixou de exercer o sacerdócio, alegando doença crônica (talvez asma ou angina).
 - Nomeado professor de violino da Pietà em setembro de 1703; a instituição abrigava meninas órfãs e abandonadas, treinadas para cerimônias suntuosas a que nobres e visitantes ilustres iam ouvir sonatas, concertos e música litúrgica.
-- Ficou ligado à Pietà, com breves interrupções, a vida toda; a instituição dependia dele para seu prestígio musical, e ele continuou mandando música mesmo quando estava fora.
+- Ficou ligado à Pietà, com breves interrupções, a vida toda; a fama musical da instituição estava ligada a ele, que continuou mandando música mesmo quando estava fora.
 - Opus 1 e Opus 2 eram sonatas; em 1711 saiu *L'estro armonico* (Opus 3), primeira coleção de concertos, muitíssimo admirada.
 - A partir de 1713 escrevia óperas, às vezes duas ou três por ano, muitas para o Teatro San Angelo, onde também atuava como empresário.
 - Carreira de ópera o levou a Mântua (1718–20) e Roma (1723 até por volta de 1725).
@@ -26,7 +26,7 @@ Entrada(s): Vivaldi, Antonio (Lucio)
 - Um dos primeiros compositores a explorar o comércio de música nascente: dedicava volumes a príncipes, promovia as próprias óperas e espalhava os concertos.
 - Por volta de 1730 parou de publicar concertos, porque ganhava mais vendendo cópias manuscritas.
 - Gabava-se de compor um concerto mais depressa do que um copista conseguia copiá-lo.
-- Esquecido duas ou três décadas após a morte; tornou-se onipresente depois da Segunda Guerra Mundial. Juízo de Griffiths: a música feita para o consumo imediato foi descartada depressa, mas essa mesma imediatez ajudou na redescoberta.
+- Esquecido duas ou três décadas após a morte; tornou-se onipresente depois da Segunda Guerra Mundial. Avaliação de Griffiths: o apelo direto da música explicaria tanto o esquecimento rápido quanto a redescoberta.
 
 ### Conferência
 - Início na Pietà: a base diz que ele começou aos 24 anos; o livro dá setembro de 1703 (aos 25). O texto adota 1703.

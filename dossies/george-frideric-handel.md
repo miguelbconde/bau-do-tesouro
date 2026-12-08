@@ -10,7 +10,7 @@ Entrada(s): Handel, George Frideric [Händel, Georg Friedrich]
 - Nascido em Halle em 23 de fevereiro de 1685 (data do livro), pouco antes de Bach, na mesma região do centro-leste da Alemanha; morreu em Londres em 14 de abril de 1759.
 - Juízo de Griffiths: em muitos aspectos o oposto de Bach; brilhou no drama musical, tanto nos oratórios ingleses quanto nas óperas italianas, graças ao faro para o modo como os personagens se apresentam.
 - Passou a maior parte da vida longe da terra natal; nunca se casou e não teve filhos.
-- Por cerca de dois séculos, era lembrado sobretudo pelo *Messiah* e por poucas obras mais, em execuções com coros e orquestras enormes, o que lhe deu imagem de compositor de grandiosidade robusta.
+- Por cerca de dois séculos, era lembrado sobretudo pelo *Messiah* e por poucas obras mais, em execuções com coros e orquestras enormes, o que lhe deu a imagem de um compositor apenas monumental.
 - As óperas voltaram aos palcos na década de 1920, primeiro como curiosidade histórica; só nas décadas de 1970 e 1980, com a influência do movimento de música antiga, sua vitalidade e ironia foram reconhecidas.
 - O pai, barbeiro-cirurgião da corte, tinha 62 anos quando ele nasceu; Handel era filho da segunda mulher; perdeu o pai antes dos 12 anos.
 - Primeiro emprego aos 17 anos: organista da catedral de Halle.
@@ -48,7 +48,7 @@ Entrada(s): Handel, George Frideric [Händel, Georg Friedrich]
 - Gluck fez ópera italiana em Londres em 1745–46.
 - No total, cerca de três dúzias de óperas originais e uma dúzia de adaptações, todas do gênero ópera séria.
 - Convenção da ópera séria: personagens cantam sozinhos, sobretudo em árias da capo; o conjunto costuma ser só o coro final dos protagonistas.
-- Juízo de Griffiths: a música de Handel explora o fingimento, o conluio e o autoengano dos personagens; o público da época, porém, parecia ouvir só o brilho dos castrati e a rivalidade das sopranos.
+- Juízo de Griffiths: a força das óperas de Handel está em mostrar como os personagens se disfarçam e se enganam, inclusive a si mesmos; já a plateia da época parecia mais interessada nos castrati e nas rivalidades entre cantoras.
 - Temporadas de 1739–41 (King's Theatre e Lincoln's Inn Fields): nove oratórios ou odes, entre eles *Saul* e *Israel in Egypt* (1738), com texto de Charles Jennens (o segundo, possivelmente).
 - *Messiah*: escrito com Jennens no verão de 1741 para uma temporada de concertos em Dublin (1741–42); estreia em Dublin em 1742. Deixou *Samson* quase pronto antes da viagem.
 - Daí em diante, padrão: compor no verão ou início do outono oratórios para a temporada da Quaresma em Covent Garden.
