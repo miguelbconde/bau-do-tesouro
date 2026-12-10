@@ -1,0 +1,27 @@
+Em 1958, quem visitava o Laboratório Nacional de Brookhaven podia jogar uma partida de tênis numa tela de osciloscópio, um aparelho de laboratório feito para mostrar sinais elétricos. O jogo, *Tennis for Two*, foi criado por William Higinbotham só para distrair o público. É considerado um dos primeiros videogames com imagens reconhecíveis e interativas — e um marco da área que hoje produz quase tudo o que vemos numa tela.
+
+Computação gráfica é o ramo da informática que gera imagens e arte com a ajuda de computadores. Está por trás da fotografia digital, do cinema, dos videogames, da arte digital, das telas de celulares e de computadores. No cinema, costuma aparecer pela sigla em inglês CGI, de imagens geradas por computador. Já houve quem a definisse como "quase tudo no computador que não é texto nem som". A expressão em inglês, *computer graphics*, surgiu em 1960 na Boeing: é creditada ao designer gráfico William Fetter, que por sua vez a atribuía ao colega Verne Hudson.
+
+## Antes do computador, a tela
+
+A história começa antes dos computadores. Desde 1895, os irmãos Lumière já usavam máscaras para criar efeitos especiais nos primeiros filmes, mas eram imagens limitadas e sem interação. Em 1897 foi inventado o primeiro tubo de raios catódicos, o tubo de Braun, que abriria caminho para o osciloscópio e os painéis de controle militares. Esses foram os antepassados mais diretos da computação gráfica: as primeiras telas eletrônicas em duas dimensões que respondiam a comandos de um programa ou de uma pessoa.
+
+A disciplina só ganhou corpo nos anos 1950, depois da Segunda Guerra Mundial. Juntaram-se a pesquisa nas universidades e laboratórios e o interesse das Forças Armadas americanas em aperfeiçoar tecnologias da guerra, como o radar, a aviação e os foguetes. Esses projetos geravam uma enxurrada de informações, e era preciso inventar novas formas de exibi-las.
+
+Projetos como o Whirlwind e o SAGE mostraram que o tubo de imagem servia como tela de trabalho e introduziram a caneta óptica para apontar na tela. Um dos pesquisadores, Douglas T. Ross, fez uma experiência pessoal: escreveu um pequeno programa que acompanhava o movimento de seu dedo e desenhava o traço na tela — no caso, o próprio nome. Em 1959, trabalhando no MIT, ele fez aparecer na tela um personagem de desenho animado da Disney.
+
+## A caneta de luz de Sutherland
+
+No mesmo ano, o Laboratório Lincoln, do MIT, desenvolveu o computador TX-2, cheio de novas formas de comunicação entre homem e máquina. Com ele, Ivan Sutherland criou o Sketchpad, um programa revolucionário. Com uma caneta de luz, dava para desenhar formas simples na tela, guardá-las e recuperá-las depois.
+
+O truque era engenhoso. A ponta da caneta tinha uma pequena célula fotoelétrica, que emitia um pulso elétrico sempre que o feixe que desenhava a imagem na tela passava exatamente por ela. Comparando o momento do pulso com a posição do feixe, o computador sabia onde a caneta estava e desenhava ali um cursor.
+
+Muitos padrões usados até hoje nasceram no Sketchpad. Para fazer um quadrado, ninguém precisava traçar as quatro linhas perfeitas: bastava pedir um quadrado e indicar o lugar e o tamanho, e o programa o construía sem defeito. Além disso, o programa trabalhava com modelos de objetos, não apenas com desenhos deles. Num modelo de carro, era possível mudar o tamanho dos pneus sem mexer no resto, ou esticar a carroceria sem deformar as rodas.
+
+Na mesma época, outra transformação começava. A Hewlett-Packard, que abriu o capital em 1957, criou laços fortes com a Universidade Stanford, onde seus fundadores haviam estudado. Foi o início da longa mudança que transformaria o sul da baía de São Francisco no maior polo de tecnologia do mundo, o Vale do Silício.
+
+## Da tela do laboratório ao cotidiano
+
+Hoje, a computação gráfica está em toda parte: na televisão, nos jornais, na previsão do tempo, em exames médicos e até em cirurgias. Um bom gráfico apresenta estatísticas complicadas de um jeito mais fácil de entender. As imagens podem ser em duas dimensões, em três dimensões ou animadas; as em 3D se tornaram mais comuns com o avanço da tecnologia, mas as em 2D continuam muito usadas. Surgiram ainda campos especializados, como a visualização científica, que procura mostrar de forma realista fenômenos da arquitetura, da meteorologia, da medicina e da biologia.
+
+A computação gráfica revolucionou a animação, o cinema, a publicidade e os videogames. Tudo isso descende, de certo modo, de uma partida de tênis improvisada num osciloscópio para entreter visitantes de um laboratório.
