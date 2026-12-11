@@ -173,9 +173,9 @@ function randomFact(){
     ()=>{const m=R(ALM.montanhas.slice(0,30));return `O ${lnk(m.id,m.n)} tem <b>${n0(m.v)} metros</b> de altura — mais de ${Math.floor(m.v/396)} Pães de Açúcar empilhados.`},
     ()=>{const x=R(ALM.inventos);return `Em <b>${x.y}</b>: ${esc(x.t)}`},
     ()=>{const l=R(ALM.lagos.slice(0,25));return `O ${lnk(l.id,l.n)} cobre <b>${n0(l.v)} km²</b> de água.`},
-    ()=>{const i=R(ALM.ilhas.slice(0,25));return `A ilha ${lnk(i.id,i.n)} tem <b>${n0(i.v)} km²</b> — ${i.v>8.5e6/50?`a área do Brasil caberia nela ${n1(i.v/8510346,2)} vezes`:`cabem ${n0(8510346/i.v)} dela dentro do Brasil`}.`},
+    ()=>{const i=R(ALM.ilhas.slice(0,25));const r=8510346/i.v;if(r<1.5)return null;return `A ilha ${lnk(i.id,i.n)} tem <b>${n0(i.v)} km²</b> — dentro do Brasil caberiam <b>${r<10?n1(r):n0(r)}</b> ilhas desse tamanho.`},
     ()=>{if(!GEO)return null;const c=GEO.filter(g=>BYID.get(g[0])?.s==='paises');const a=R(c),b=R(c);if(a===b)return null;return `De ${lnk(a[0],BYID.get(a[0]).t)} a ${lnk(b[0],BYID.get(b[0]).t)} são <b>${n0(haversine(a[1],a[2],b[1],b[2]))} km</b> em linha reta.`},
-    ()=>{const [a,b]=[R(P),R(P)];if(!a.pib||!b.pib||a===b)return null;const [x,y]=a.pib>b.pib?[a,b]:[b,a];return `A economia de ${lnk(x.id,x.n)} (PIB de US$ ${big(x.pib)}) é <b>${n1(x.pib/y.pib)} vezes</b> a de ${lnk(y.id,y.n)}.`}
+    ()=>{const [a,b]=[R(P),R(P)];if(!a.pib||!b.pib||a===b)return null;const [x,y]=a.pib>b.pib?[a,b]:[b,a];if(x.pib/y.pib<1.5)return null;return `A economia de ${lnk(x.id,x.n)} (PIB de US$ ${big(x.pib)}) é <b>${n1(x.pib/y.pib)} vezes</b> a de ${lnk(y.id,y.n)}.`}
   ];
   for(let i=0;i<20;i++){const f=R(kinds)();if(f)return f}
   return null;
