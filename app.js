@@ -551,7 +551,7 @@ function games(){
   view().innerHTML=`<h1>Jogos do Sabichão</h1><p class="lede">Passatempos de conhecimentos gerais — e de conhecimentos inúteis também. Sem pressa e sem relógio.</p>
   <div class="themes" style="margin-top:1.2rem">
   ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['cultura','Cultura geral','Livros, quadros, óperas, filmes e frases','#7d1f3a','ideias'],['frases','Quem disse?','Frases célebres e quem as disse','#4b2a5c','chat'],['livros','Livros e escritores','Quem escreveu o quê','#5b1a1a','literatura'],['quadros','Quadros e esculturas','De quem é esta obra?','#a33a2b','plasticas'],['operas','Ópera e compositores','Quem compôs esta ópera?','#6a2340','opera'],['filmes','Cinema clássico','Quem dirigiu este filme?','#2a2a48','cinema'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Invenções, descobertas e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
-   .map(([k,t,d,c,ic])=>`<a class="theme" href="#/jogo/${k}" style="--c:${c}"><div class="tx"><span class="ic">${I(ic)}</span><span><b>${t}</b><small>${d}</small></span></div></a>`).join('')}
+   .map(([k,t,d,c,ic])=>{const r=store.get('rec:'+k,null);return `<a class="theme" href="#/jogo/${k}" style="--c:${c}"><div class="tx"><span class="ic">${I(ic)}</span><span><b>${t}</b><small>${d}${r!=null?`<br>Recorde: ${esc(nivel(r)[1])} (${r}/10)`:''}</small></span></div></a>`}).join('')}
   </div>`;
 }
 const shuffle=a=>pick(a,a.length);
@@ -611,15 +611,21 @@ async function makeQ(kind){
   }
   return makeQ(R(['capitais','maior','ano','quem','cultura','cultura']));
 }
+const NIVEIS=[[0,'Sabe-Nada','Todo mundo começa de algum lugar. A boa notícia: daqui, só dá para subir.',0],[1,'Palpiteiro','Uns chutes certeiros. Já é um começo.',2],[3,'Curioso','A curiosidade é o primeiro degrau de todo sábio.',4],[5,'Bem-Informado','Metade ou mais: assunto para muita conversa.',6],[7,'Sabido','Conhece bem o assunto. Pouca coisa escapa.',8],[9,'Sabichão','Quase tudo certo. Fez jus ao nome da casa.',9],[10,'Doutor Sabe-Tudo','Dez em dez. O título máximo é seu!',10]];
+const nivel=n=>NIVEIS.filter(x=>n>=x[0]).pop();
 async function quiz(kind){
   setTitle('Jogos');const N=10;let i=0,pts=0;
   const titles={quiz:'Quiz do Sabichão',quem:'Quem sou eu?',maior:'Qual é maior?',ano:'Em que ano?',capitais:'Capitais e moedas',cultura:'Cultura geral',frases:'Quem disse?',livros:'Livros e escritores',quadros:'Quadros e esculturas',operas:'Ópera e compositores',filmes:'Cinema clássico'};
   const next=async()=>{
-    if(i>=N){view().innerHTML=`<div class="game"><div class="qcard" style="text-align:center"><h1>${pts} de ${N}</h1><p class="lede" style="margin:.8rem auto">${pts>=9?'Sabichão de verdade!':pts>=6?'Muito bem!':pts>=3?'Nada mal — dá pra jogar de novo.':'O importante é aprender alguma coisa.'}</p><div class="row" style="justify-content:center;margin-top:1rem"><a class="btn pri" href="#/jogo/${kind}?r=${Date.now()}">Jogar de novo</a><a class="btn" href="#/jogos">Outros jogos</a></div></div></div>`;return}
+    if(i>=N){const lv=nivel(pts),rec=store.get('rec:'+kind,null),novo=rec==null||pts>rec;if(novo)store.set('rec:'+kind,pts);
+      view().innerHTML=`<div class="game"><div class="qcard res"><p class="num">${esc(titles[kind])}</p><p class="acertos"><b>${pts}</b> ${pts===1?'acerto':'acertos'} em ${N}</p><p class="nvl">Você é <b>${esc(lv[1])}</b></p><p class="lede">${esc(lv[2])}</p>
+      <p class="rec">${novo&&rec!=null?'Novo recorde neste jogo!':rec==null?'Primeira partida neste jogo.':`Seu recorde neste jogo: ${rec} de ${N} — ${esc(nivel(rec)[1])}.`}</p>
+      <ol class="escada" aria-label="Os níveis do Sabichão">${NIVEIS.slice().reverse().map(x=>`<li class="${x===lv?'on':''}"><span>${esc(x[1])}</span><small>${x[0]===x[3]?x[0]:x[0]+' a '+x[3]} ${x[3]===1?'acerto':'acertos'}</small></li>`).join('')}</ol>
+      <div class="row" style="justify-content:center;margin-top:1.2rem"><a class="btn pri" href="#/jogo/${kind}?r=${Date.now()}">Jogar de novo</a><a class="btn" href="#/jogos">Outros jogos</a></div></div></div>`;return}
     view().innerHTML='<p class="loading">Preparando a pergunta…</p>';
     let q=null;for(let t=0;t<5&&!q;t++){try{q=await makeQ(kind==='quiz'?'mix':kind)}catch(e){}}
     if(!q){view().innerHTML='<p class="empty">Não consegui montar a pergunta.</p>';return}
-    view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ponto${pts===1?'':'s'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.img?`<img class="qimg" src="${q.img}" alt="" onerror="this.remove()">`:''}${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
+    view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ${pts===1?'acerto':'acertos'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.img?`<img class="qimg" src="${q.img}" alt="" onerror="this.remove()">`:''}${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
       ${q.vs?`<div class="vs">${q.o.map((o,k)=>`<button data-k="${k}">${esc(o)}${q.sub?`<small>${q.sub[k]}</small>`:''}</button>`).join('')}</div>`:`<div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
       <div class="feedback" id="fb"></div></div></div>`;
     const bs=$$('[data-k]');bs.forEach(b=>b.onclick=()=>{

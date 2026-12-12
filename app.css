@@ -300,3 +300,11 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .fontes b{color:inherit}
 
 .qcard .qimg{display:block;max-width:100%;max-height:22rem;margin:0 auto 1rem;border-radius:12px;object-fit:contain;background:var(--surface2)}
+.qcard.res{text-align:center}
+.res .acertos{font-size:1.25rem;margin:.3rem 0}.res .acertos b{font-size:2.6rem;display:block;line-height:1.1}
+.res .nvl{font-size:1.5rem;margin:.6rem 0 .2rem}.res .nvl b{color:var(--accent)}
+.res .lede{margin:.4rem auto .6rem}.res .rec{color:var(--muted);font-weight:700;font-size:.95rem}
+.escada{list-style:none;padding:0;margin:1rem auto 0;max-width:22rem;text-align:left;display:grid;gap:.35rem}
+.escada li{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;padding:.55rem .9rem;border-radius:12px;background:var(--surface2)}
+.escada li small{color:var(--muted);white-space:nowrap}
+.escada li.on{background:var(--accent);color:var(--accent-ink);font-weight:700}.escada li.on small{color:var(--accent-ink)}
