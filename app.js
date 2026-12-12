@@ -550,14 +550,40 @@ function games(){
   setTitle('Jogos');
   view().innerHTML=`<h1>Jogos do Sabichão</h1><p class="lede">Passatempos de conhecimentos gerais — e de conhecimentos inúteis também. Sem pressa e sem relógio.</p>
   <div class="themes" style="margin-top:1.2rem">
-  ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Invenções, descobertas e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
+  ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['cultura','Cultura geral','Livros, quadros, óperas, filmes e frases','#7d1f3a','ideias'],['frases','Quem disse?','Frases célebres e quem as disse','#4b2a5c','chat'],['livros','Livros e escritores','Quem escreveu o quê','#5b1a1a','literatura'],['quadros','Quadros e esculturas','De quem é esta obra?','#a33a2b','plasticas'],['operas','Ópera e compositores','Quem compôs esta ópera?','#6a2340','opera'],['filmes','Cinema clássico','Quem dirigiu este filme?','#2a2a48','cinema'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Invenções, descobertas e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
    .map(([k,t,d,c,ic])=>`<a class="theme" href="#/jogo/${k}" style="--c:${c}"><div class="tx"><span class="ic">${I(ic)}</span><span><b>${t}</b><small>${d}</small></span></div></a>`).join('')}
   </div>`;
 }
 const shuffle=a=>pick(a,a.length);
+let QZ=null;const loadQZ=async()=>QZ||(QZ=await (await fetch('data/quiz.json?v='+DV)).json());
+const QKINDS=['frases','livros','quadros','operas','filmes'];
+function others(right,pool,n){const seen=new Set([right]);const out=[];for(const x of shuffle(pool)){if(!seen.has(x)){seen.add(x);out.push(x);if(out.length>=n)break}}return out}
+async function makeCQ(kind){
+  const Z=await loadQZ();
+  if(kind==='frases'){
+    if(Math.random()<.2){const [q,a,g,id]=R(Z.inv);const pool=[...Z.frases.filter(f=>f[3]===g).map(f=>f[0]),...Z.inv.filter(x=>x[2]===g).map(x=>x[1]),...(Z.extra[g]||[])];const o=shuffle([a,...others(a,pool,3)]);return {q,o,a:o.indexOf(a),why:`Foi ${a}.`,id}}
+    const [a,txt,ctx,g,id]=R(Z.frases);const pool=[...Z.frases.filter(f=>f[3]===g).map(f=>f[0]),...Z.inv.filter(x=>x[2]===g).map(x=>x[1]),...(Z.extra[g]||[])];const o=shuffle([a,...others(a,pool,3)]);
+    return {q:'Quem disse esta frase?',clue:(ctx?ctx+': ':'')+'“'+txt+'”',o,a:o.indexOf(a),why:`A frase é de ${a}.`,id};
+  }
+  const L=Z[kind];if(!L||!L.length)return null;
+  const it=R(L);const [id,t,au,extra]=it;
+  const W={livros:['Quem escreveu','o livro','Qual destes livros é de','livro'],quadros:['Quem é o autor de','','Qual destas obras é de','obra'],operas:['Quem compôs','a ópera','Qual destas óperas é de','ópera'],filmes:['Quem dirigiu','o filme','Qual destes filmes foi dirigido por','filme']}[kind];
+  const authors=[...new Set(L.map(x=>x[2]))];
+  if(Math.random()<.3&&kind!=='filmes'){
+    const ts=[];for(const x of shuffle(L)){if(x[2]!==au&&!ts.some(y=>y[1]===x[1])&&x[1]!==t)ts.push(x);if(ts.length>=3)break}
+    const o=shuffle([it,...ts]);return {q:`${W[2]} ${au}?`,o:o.map(x=>x[1]),a:o.indexOf(it),why:`${t} é de ${au}.`,id};
+  }
+  let pool=authors;if(kind==='filmes'){const near=[...new Set(L.filter(x=>Math.abs(x[3]-extra)<=15).map(x=>x[2]))];if(near.length>=6)pool=near}
+  const o=shuffle([au,...others(au,pool,3)]);
+  const label=t;
+  const img=kind==='quadros'&&extra?imgURL(extra,600):'';
+  return {q:`${W[0]} ${W[1]?W[1]+' ':''}“${label}”${kind==='filmes'?`, de ${extra}`:''}?`,img,o,a:o.indexOf(au),why:kind==='filmes'?`${t} foi dirigido por ${au}.`:kind==='operas'?`${t} é uma ópera de ${au}.`:`${t} é de ${au}.`,id};
+}
 async function makeQ(kind){
+  if(QKINDS.includes(kind))return makeCQ(kind);
+  if(kind==='cultura')return makeCQ(R(QKINDS));
   await loadAlm(); const P=ALM.paises.filter(p=>p.cap&&p.moe&&p.pop);
-  const four=(right,pool,key)=>shuffle([right,...pick(pool.filter(x=>x[key]!==right[key]),3)]);
+  const four=(right,pool,key)=>{const seen=new Set([right[key]]),d=[];for(const x of shuffle(pool)){if(!seen.has(x[key])){seen.add(x[key]);d.push(x);if(d.length===3)break}}return shuffle([right,...d])};
   if(kind==='capitais'){
     const p=R(P);
     if(Math.random()<.55){const o=four(p,P,'cap');return {q:`Qual é a capital de ${p.n}?`,o:o.map(x=>x.cap),a:o.indexOf(p),why:`A capital de ${p.n} é ${p.cap}.`,id:p.id}}
@@ -583,17 +609,17 @@ async function makeQ(kind){
     const same=IDX.filter(x=>x.s===m.s&&x.id!==m.id&&!/\(/.test(x.t)&&((x.fl&1)===(m.fl&1)));const o=shuffle([m,...pick(same,3)]);
     return {q:'Quem ou o que é?',clue,o:o.map(x=>x.t),a:o.indexOf(m),why:`É ${m.t}.`,id:m.id};
   }
-  return makeQ(R(['capitais','maior','ano','quem']));
+  return makeQ(R(['capitais','maior','ano','quem','cultura','cultura']));
 }
 async function quiz(kind){
   setTitle('Jogos');const N=10;let i=0,pts=0;
-  const titles={quiz:'Quiz do Sabichão',quem:'Quem sou eu?',maior:'Qual é maior?',ano:'Em que ano?',capitais:'Capitais e moedas'};
+  const titles={quiz:'Quiz do Sabichão',quem:'Quem sou eu?',maior:'Qual é maior?',ano:'Em que ano?',capitais:'Capitais e moedas',cultura:'Cultura geral',frases:'Quem disse?',livros:'Livros e escritores',quadros:'Quadros e esculturas',operas:'Ópera e compositores',filmes:'Cinema clássico'};
   const next=async()=>{
     if(i>=N){view().innerHTML=`<div class="game"><div class="qcard" style="text-align:center"><h1>${pts} de ${N}</h1><p class="lede" style="margin:.8rem auto">${pts>=9?'Sabichão de verdade!':pts>=6?'Muito bem!':pts>=3?'Nada mal — dá pra jogar de novo.':'O importante é aprender alguma coisa.'}</p><div class="row" style="justify-content:center;margin-top:1rem"><a class="btn pri" href="#/jogo/${kind}?r=${Date.now()}">Jogar de novo</a><a class="btn" href="#/jogos">Outros jogos</a></div></div></div>`;return}
     view().innerHTML='<p class="loading">Preparando a pergunta…</p>';
     let q=null;for(let t=0;t<5&&!q;t++){try{q=await makeQ(kind==='quiz'?'mix':kind)}catch(e){}}
     if(!q){view().innerHTML='<p class="empty">Não consegui montar a pergunta.</p>';return}
-    view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ponto${pts===1?'':'s'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
+    view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ponto${pts===1?'':'s'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.img?`<img class="qimg" src="${q.img}" alt="" onerror="this.remove()">`:''}${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
       ${q.vs?`<div class="vs">${q.o.map((o,k)=>`<button data-k="${k}">${esc(o)}${q.sub?`<small>${q.sub[k]}</small>`:''}</button>`).join('')}</div>`:`<div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
       <div class="feedback" id="fb"></div></div></div>`;
     const bs=$$('[data-k]');bs.forEach(b=>b.onclick=()=>{
