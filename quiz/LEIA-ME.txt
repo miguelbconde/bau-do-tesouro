@@ -1,0 +1,3 @@
+Gerador do arquivo data/quiz.json da main (jogos de cultura geral).
+Uso: python3 quiz/gerar_quiz.py <pasta da main> <pasta da oficina> <pasta da main>/data/quiz.json quiz/frases.json quiz/frases_inv.json
+frases.json: [autor, frase (com [contexto] opcional), grupo, id do verbete opcional]. Só frases conferidas nos textos das Leituras.
