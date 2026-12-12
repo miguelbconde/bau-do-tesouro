@@ -434,9 +434,11 @@ function settings(){
   view().innerHTML=`<div class="art"><h1>Ajustes</h1><p class="lede">Deixe o Baú do jeito mais confortável para ler.</p>
   <section class="panel" style="margin-top:1.2rem"><h2>Tamanho da letra</h2><div class="row"><button class="btn" data-fs="-2" aria-label="Diminuir letra">A−</button><b id="fsv" style="min-width:5rem;text-align:center"></b><button class="btn" data-fs="2" aria-label="Aumentar letra">A+</button></div><p class="preview">Assim fica o texto dos verbetes: o joão-de-barro constrói sua casa de barro em forma de forno.</p></section>
   <section class="panel"><h2>Cores</h2><div class="row"><button class="btn" data-th="light">Fundo claro</button><button class="btn" data-th="dark">Fundo escuro</button></div></section>
+  <section class="panel"><h2>Sons dos jogos</h2><div class="row"><button class="btn" data-som="1">Com som</button><button class="btn" data-som="0">Sem som</button></div><p class="muted" style="margin-top:.6rem">Efeitos curtos ao acertar, errar e terminar uma partida.</p></section>
   <section class="panel"><h2>Instalar no celular ou tablet</h2><p><b>Android:</b> no Chrome, toque nos três pontinhos ⋮ e escolha “Instalar app”.</p><p><b>iPhone e iPad:</b> no Safari, toque em Compartilhar e escolha “Adicionar à Tela de Início”.</p></section>
   <section class="panel"><h2>Sobre o Baú</h2><p>${fmt(IDX.length)} verbetes em ${SECS.length} temas. Os textos foram traduzidos automaticamente da Wikipédia em inglês (licença CC BY-SA 4.0); nomes de aves, plantas, bichos, filmes e obras de arte foram revisados à mão. Imagens e sons vêm do Wikimedia Commons e precisam de internet.</p></section></div>`;
-  const r=()=>{$('#fsv').textContent=Math.round(prefs.fs/20*100)+'%';$$('[data-th]').forEach(b=>b.classList.toggle('on',b.dataset.th===prefs.theme));$$('[data-r]').forEach(b=>b.classList.toggle('on',+b.dataset.r===prefs.rate))};
+  const r=()=>{$('#fsv').textContent=Math.round(prefs.fs/20*100)+'%';$$('[data-th]').forEach(b=>b.classList.toggle('on',b.dataset.th===prefs.theme));$$('[data-r]').forEach(b=>b.classList.toggle('on',+b.dataset.r===prefs.rate));$$('[data-som]').forEach(b=>b.classList.toggle('on',(b.dataset.som==='1')===store.get('sons',true)))};
+  $$('[data-som]').forEach(b=>b.onclick=()=>{store.set('sons',b.dataset.som==='1');r();SOM.tocar('certo')});
   $$('[data-fs]').forEach(b=>b.onclick=()=>{prefs.fs=Math.min(34,Math.max(16,prefs.fs+(+b.dataset.fs)));store.set('fs',prefs.fs);applyPrefs();r()});
   $$('[data-th]').forEach(b=>b.onclick=()=>{prefs.theme=b.dataset.th;store.set('theme',prefs.theme);applyPrefs();r()});
   $$('[data-r]').forEach(b=>b.onclick=()=>{prefs.rate=+b.dataset.r;store.set('rate',prefs.rate);r()});
@@ -550,7 +552,7 @@ function games(){
   setTitle('Jogos');
   view().innerHTML=`<h1>Jogos do Sabichão</h1><p class="lede">Passatempos de conhecimentos gerais — e de conhecimentos inúteis também. Sem pressa e sem relógio.</p>
   <div class="themes" style="margin-top:1.2rem">
-  ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['cultura','Cultura geral','Livros, quadros, óperas, filmes e frases','#7d1f3a','ideias'],['frases','Quem disse?','Frases célebres e quem as disse','#4b2a5c','chat'],['livros','Livros e escritores','Quem escreveu o quê','#5b1a1a','literatura'],['quadros','Quadros e esculturas','De quem é esta obra?','#a33a2b','plasticas'],['operas','Ópera e compositores','Quem compôs esta ópera?','#6a2340','opera'],['filmes','Cinema clássico','Quem dirigiu este filme?','#2a2a48','cinema'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Invenções, descobertas e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
+  ${[['quiz','Quiz do Sabichão','10 perguntas de tudo um pouco','#1f4fd1','puzzle'],['cultura','Cultura geral','Livros, quadros, óperas, filmes e frases','#7d1f3a','ideias'],['frases','Quem disse?','Frases célebres e quem as disse','#4b2a5c','chat'],['livros','Livros e escritores','Quem escreveu o quê','#5b1a1a','literatura'],['quadros','Quadros e esculturas','De quem é esta obra?','#a33a2b','plasticas'],['operas','Ópera e compositores','Quem compôs esta ópera?','#6a2340','opera'],['filmes','Cinema clássico','Quem dirigiu este filme?','#2a2a48','cinema'],['quem','Quem sou eu?','Adivinhe o verbete pela descrição','#86365c','vidas'],['maior','Qual é maior?','Países, rios e montanhas lado a lado','#1f6f6a','globe'],['ano','Em que ano?','Nascimentos famosos e filmes','#8f5418','clock'],['capitais','Capitais e moedas','A volta ao mundo em perguntas','#2f4b7c','paises'],['caca','Caça-palavras','Ache as palavras escondidas','#5b3a8c','search']]
    .map(([k,t,d,c,ic])=>{const r=store.get('rec:'+k,null);return `<a class="theme" href="#/jogo/${k}" style="--c:${c}"><div class="tx"><span class="ic">${I(ic)}</span><span><b>${t}</b><small>${d}${r!=null?`<br>Recorde: ${esc(nivel(r)[1])} (${r}/10)`:''}</small></span></div></a>`}).join('')}
   </div>`;
 }
@@ -585,39 +587,54 @@ async function makeQ(kind){
   await loadAlm(); const P=ALM.paises.filter(p=>p.cap&&p.moe&&p.pop);
   const four=(right,pool,key)=>{const seen=new Set([right[key]]),d=[];for(const x of shuffle(pool)){if(!seen.has(x[key])){seen.add(x[key]);d.push(x);if(d.length===3)break}}return shuffle([right,...d])};
   if(kind==='capitais'){
-    const p=R(P);
-    if(Math.random()<.55){const o=four(p,P,'cap');return {q:`Qual é a capital de ${p.n}?`,o:o.map(x=>x.cap),a:o.indexOf(p),why:`A capital de ${p.n} é ${p.cap}.`,id:p.id}}
-    const o=four(p,P.filter(x=>x.moe!==p.moe),'moe');return {q:`Qual é a moeda de ${p.n}?`,o:o.map(x=>x.moe),a:o.indexOf(p),why:`Em ${p.n} se usa ${p.moe}.`,id:p.id};
+    const Z=await loadQZ();const PZ=Z.paises;const DE=new Set(['Angola','Moçambique','Cabo Verde','Malta','Cuba','Portugal','Honduras','Madagascar','Barbados','Trinidad e Tobago','Fiji','Samoa','Tonga','Vanuatu','Omã','Burkina Faso','Gana','Uganda','Camarões','Belarus','Israel','Ruanda']),DAS=new Set(['Filipinas','Bahamas']),DOS=new Set(['Emirados Árabes Unidos','Países Baixos','Estados Unidos']);
+    const de=n=>DE.has(n)?'de '+n:DAS.has(n)?'das '+n:DOS.has(n)?'dos '+n:/a$/.test(n)&&!/^(Botsuana|Guatemala|Quênia|Camboja)$/.test(n)||/^(República|Costa|Serra|Nova|Coreia|Arábia|Bósnia|África|Papua|Guiné|Croácia|Suíça|Turquia)/.test(n)?'da '+n:n==='Guatemala'?'da '+n:'do '+n;
+    if(Math.random()<.55){const L=PZ.filter(x=>x[1]);const p=R(L);const same=L.filter(x=>x[3]===p[3]&&x[1]!==p[1]).map(x=>x[1]);
+      const o=shuffle([p[1],...others(p[1],same.length>=3?same:L.map(x=>x[1]),3)]);return {q:`Qual é a capital ${de(p[0])}?`,o,a:o.indexOf(p[1]),why:`A capital ${de(p[0])} é ${p[1]}.`}}
+    const L=PZ.filter(x=>x[2]);const p=R(L);const near=[...new Set(L.filter(x=>x[3]===p[3]).map(x=>x[2]))].filter(x=>x!==p[2]);const all=[...new Set(L.map(x=>x[2]))];
+    const d=others(p[2],near,2);for(const x of others(p[2],all,6)){if(d.length>=3)break;if(!d.includes(x))d.push(x)}
+    const o=shuffle([p[2],...d]);const art=/^(Libra|Rupia|Coroa|Lira|Dobra|Kina|Grívnia)$/.test(p[2])?'a':'o';return {q:`Qual é a moeda ${de(p[0])}?`,o,a:o.indexOf(p[2]),why:`A moeda ${de(p[0])} é ${art} ${p[2]==='Renminbi'?p[2]:p[2].toLowerCase()}.`};
   }
   if(kind==='maior'){
     const t=R(['area','pop','rio','monte']);
-    if(t==='rio'){const [a,b]=pick(ALM.rios.slice(0,60),2);return {vs:1,q:'Qual destes rios é mais comprido?',o:[a.n,b.n],sub:[esc(a.paises),esc(b.paises)],a:a.km>b.km?0:1,why:`${a.n}: ${n0(a.km)} km · ${b.n}: ${n0(b.km)} km.`}}
-    if(t==='monte'){const [a,b]=pick(ALM.montanhas,2);return {vs:1,q:'Qual destas montanhas é mais alta?',o:[a.n,b.n],a:a.v>b.v?0:1,why:`${a.n}: ${n0(a.v)} m · ${b.n}: ${n0(b.v)} m.`}}
+    if(t==='rio'){let a,b;do{[a,b]=pick(ALM.rios.slice(0,60),2)}while(a.n===b.n||a.km===b.km);return {vs:1,q:'Qual destes rios é mais comprido?',o:[a.n,b.n],sub:[esc(a.paises),esc(b.paises)],a:a.km>b.km?0:1,why:`${a.n}: ${n0(a.km)} km · ${b.n}: ${n0(b.km)} km.`}}
+    if(t==='monte'){let a,b;do{[a,b]=pick(ALM.montanhas,2)}while(a.n===b.n||a.v===b.v);return {vs:1,q:'Qual destas montanhas é mais alta?',o:[a.n,b.n],a:a.v>b.v?0:1,why:`${a.n}: ${n0(a.v)} m · ${b.n}: ${n0(b.v)} m.`}}
     const [a,b]=pick(P,2);const k=t;const lab=k==='area'?'maior território':'mais habitantes';
     return {vs:1,q:`Qual destes países tem ${lab}?`,o:[a.n,b.n],a:a[k]>b[k]?0:1,why:k==='area'?`${a.n}: ${n0(a.area)} km² · ${b.n}: ${n0(b.area)} km².`:`${a.n}: ${big(a.pop)} · ${b.n}: ${big(b.pop)} de habitantes.`};
   }
   if(kind==='ano'){
-    if(Math.random()<.5){const L=ALM.inventos;const x=R(L);const ys=new Set([x.y]);while(ys.size<4){ys.add(x.y+R([-60,-40,-25,-15,-10,10,15,25,40,60]))}const o=shuffle([...ys]);
-      return {q:`Em que ano aconteceu isto?`,clue:x.t.replace(String(x.y),'____'),o:o.map(String),a:o.indexOf(x.y),why:`Foi em ${x.y}.`}}
-    const F=IDX.filter(m=>has(m,'filme')&&m.y&&m.y<1975);const f=R(F);const ys=new Set([f.y]);while(ys.size<4)ys.add(f.y+R([-12,-8,-5,-3,3,5,8,12]));const o=shuffle([...ys]);
-    return {q:`Em que ano foi lançado o filme “${f.t.replace(/\s*\(\d{4}\)$/,'')}”?`,o:o.map(String),a:o.indexOf(f.y),why:`Lançado em ${f.y}.`,id:f.id};
+    const Z=await loadQZ();const lim=new Date().getFullYear()-1;
+    const opts=(y,offs)=>{const ys=new Set([y]);for(const d of shuffle(offs)){const v=y+d;if(v>0&&v<=lim)ys.add(v);if(ys.size>=4)break}return shuffle([...ys])};
+    if(Math.random()<.5){const [id,t,y]=R(Z.nasc);const o=opts(y,[-30,-20,-12,-7,7,12,20,30]);return {q:`Em que ano nasceu ${t}?`,o:o.map(String),a:o.indexOf(y),why:`${t} nasceu em ${y}.`,id}}
+    const [id,t,dir,y]=R(Z.filmes);const o=opts(y,[-15,-10,-6,6,10,15]);
+    return {q:`Em que ano foi lançado o filme “${t}”, de ${dir}?`,o:o.map(String),a:o.indexOf(y),why:`${t} é de ${y}.`,id};
   }
   if(kind==='quem'){
-    const pool=IDX.filter(m=>(m.fl&8)&&[...OPENING,'vidas','paises','historia'].includes(m.s)&&!/\(/.test(m.t)&&m.t.length>3);const m=R(pool);const e=await entry(m.id);
+    const pool=IDX.filter(m=>(m.fl&16)&&[...OPENING,'vidas','paises','historia'].includes(m.s)&&!/\(/.test(m.t)&&m.t.length>3);const m=R(pool);const e=await entry(m.id);
     let clue=(e.l&&e.l[0]||'').split(/(?<=[.!?])\s+/).slice(0,2).join(' ');
-    const words=m.t.split(/\s+/).filter(w=>w.length>2);for(const w of words)clue=clue.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'▢▢▢');
-    const same=IDX.filter(x=>x.s===m.s&&x.id!==m.id&&!/\(/.test(x.t)&&((x.fl&1)===(m.fl&1)));const o=shuffle([m,...pick(same,3)]);
+    const words=[...new Set((m.t+' '+(m.o||'')).split(/[\s'’,.-]+/).filter(w=>w.length>2&&!/^(the|and|dos|das|del|von|van|der|les|los|las)$/i.test(w)))];
+    for(const w of words)clue=clue.replace(new RegExp('(^|[^\\p{L}])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![\\p{L}])','giu'),'$1_____');
+    if(clue.length<40)return null;
+    const same=IDX.filter(x=>x.s===m.s&&x.id!==m.id&&(x.fl&16)&&!/\(/.test(x.t)&&((x.fl&1)===(m.fl&1)));const o=shuffle([m,...pick(same,3)]);
     return {q:'Quem ou o que é?',clue,o:o.map(x=>x.t),a:o.indexOf(m),why:`É ${m.t}.`,id:m.id};
   }
   return makeQ(R(['capitais','maior','ano','quem','cultura','cultura']));
 }
+const SOM={u:{},
+  wav(notes,wave){const sr=22050,seg=notes.map(([f,d,v=.35])=>[f,Math.round(d*sr),v]);const n=seg.reduce((a,x)=>a+x[1],0);const b=new ArrayBuffer(44+n*2),dv=new DataView(b);const W=(o,t)=>[...t].forEach((c,i)=>dv.setUint8(o+i,c.charCodeAt(0)));
+    W(0,'RIFF');dv.setUint32(4,36+n*2,true);W(8,'WAVEfmt ');dv.setUint32(16,16,true);dv.setUint16(20,1,true);dv.setUint16(22,1,true);dv.setUint32(24,sr,true);dv.setUint32(28,sr*2,true);dv.setUint16(32,2,true);dv.setUint16(34,16,true);W(36,'data');dv.setUint32(40,n*2,true);
+    let k=44;for(const [f,len,v] of seg){for(let i=0;i<len;i++){const t=i/sr,env=Math.min(1,i/(sr*.008))*Math.min(1,(len-i)/(sr*.06));let x=f?Math.sin(2*Math.PI*f*t):0;if(wave==='tri'&&f)x=2/Math.PI*Math.asin(Math.sin(2*Math.PI*f*t));if(f)x=x*.8+.2*Math.sin(4*Math.PI*f*t);dv.setInt16(k,Math.max(-1,Math.min(1,x*v*env))*32767,true);k+=2}}
+    return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))},
+  defs:{clique:[[[880,.045,.18]]],certo:[[[659,.11],[0,.02],[988,.22]]],errado:[[[311,.16,.3],[0,.03],[233,.28,.3]],'tri'],
+    fimAlto:[[[523,.12],[659,.12],[784,.12],[1047,.38]]],fimMeio:[[[523,.14],[659,.14],[784,.3]]],fimBaixo:[[[440,.16],[392,.16],[440,.3]],'tri']},
+  tocar(k){if(!store.get('sons',true))return;try{const d=this.defs[k];if(!d)return;const url=this.u[k]||(this.u[k]=this.wav(d[0],d[1]));const a=new Audio(url);a.volume=.8;a.play().catch(()=>{})}catch(e){}}};
 const NIVEIS=[[0,'Sabe-Nada','Todo mundo começa de algum lugar. A boa notícia: daqui, só dá para subir.',0],[1,'Palpiteiro','Uns chutes certeiros. Já é um começo.',2],[3,'Curioso','A curiosidade é o primeiro degrau de todo sábio.',4],[5,'Bem-Informado','Metade ou mais: assunto para muita conversa.',6],[7,'Sabido','Conhece bem o assunto. Pouca coisa escapa.',8],[9,'Sabichão','Quase tudo certo. Fez jus ao nome da casa.',9],[10,'Doutor Sabe-Tudo','Dez em dez. O título máximo é seu!',10]];
 const nivel=n=>NIVEIS.filter(x=>n>=x[0]).pop();
 async function quiz(kind){
   setTitle('Jogos');const N=10;let i=0,pts=0;
   const titles={quiz:'Quiz do Sabichão',quem:'Quem sou eu?',maior:'Qual é maior?',ano:'Em que ano?',capitais:'Capitais e moedas',cultura:'Cultura geral',frases:'Quem disse?',livros:'Livros e escritores',quadros:'Quadros e esculturas',operas:'Ópera e compositores',filmes:'Cinema clássico'};
   const next=async()=>{
-    if(i>=N){const lv=nivel(pts),rec=store.get('rec:'+kind,null),novo=rec==null||pts>rec;if(novo)store.set('rec:'+kind,pts);
+    if(i>=N){SOM.tocar(pts>=9?'fimAlto':pts>=5?'fimMeio':'fimBaixo');const lv=nivel(pts),rec=store.get('rec:'+kind,null),novo=rec==null||pts>rec;if(novo)store.set('rec:'+kind,pts);
       view().innerHTML=`<div class="game"><div class="qcard res"><p class="num">${esc(titles[kind])}</p><p class="acertos"><b>${pts}</b> ${pts===1?'acerto':'acertos'} em ${N}</p><p class="nvl">Você é <b>${esc(lv[1])}</b></p><p class="lede">${esc(lv[2])}</p>
       <p class="rec">${novo&&rec!=null?'Novo recorde neste jogo!':rec==null?'Primeira partida neste jogo.':`Seu recorde neste jogo: ${rec} de ${N} — ${esc(nivel(rec)[1])}.`}</p>
       <ol class="escada" aria-label="Os níveis do Sabichão">${NIVEIS.slice().reverse().map(x=>`<li class="${x===lv?'on':''}"><span>${esc(x[1])}</span><small>${x[0]===x[3]?x[0]:x[0]+' a '+x[3]} ${x[3]===1?'acerto':'acertos'}</small></li>`).join('')}</ol>
@@ -629,10 +646,10 @@ async function quiz(kind){
       ${q.vs?`<div class="vs">${q.o.map((o,k)=>`<button data-k="${k}">${esc(o)}${q.sub?`<small>${q.sub[k]}</small>`:''}</button>`).join('')}</div>`:`<div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
       <div class="feedback" id="fb"></div></div></div>`;
     const bs=$$('[data-k]');bs.forEach(b=>b.onclick=()=>{
-      if(bs[0].disabled)return;bs.forEach(x=>x.disabled=true);const k=+b.dataset.k;const ok=k===q.a;if(ok)pts++;
+      if(bs[0].disabled)return;bs.forEach(x=>x.disabled=true);const k=+b.dataset.k;const ok=k===q.a;if(ok)pts++;SOM.tocar(ok?'certo':'errado');
       b.classList.add(ok?'ok':'no');bs[q.a].classList.add('ok');
       $('#fb').innerHTML=`<p><b>${ok?'Acertou!':'Não foi dessa vez.'}</b> ${esc(q.why)} ${q.id?`<a href="#/e/${encodeURIComponent(q.id)}" target="_self">Ler o verbete</a>`:''}</p><button class="btn pri" id="nx">${i+1<N?'Próxima pergunta':'Ver resultado'} ${I('next')}</button>`;
-      $('#nx').onclick=()=>{i++;next()};$('#nx').focus();
+      $('#nx').onclick=()=>{SOM.tocar('clique');i++;next()};$('#nx').focus();
     });
   };
   next();
