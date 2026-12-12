@@ -88,4 +88,10 @@ for g,secs in G.items():
 names_br=['Chacrinha','Gilberto Gil','Tom Jobim','Oscar Niemeyer','Oswald de Andrade','Tomie Ohtake','Machado de Assis','Silvio Santos','Adoniran Barbosa','Carmen Miranda','Vinicius de Moraes','Carlos Drummond de Andrade','Candido Portinari','Tarsila do Amaral','Heitor Villa-Lobos','Chico Buarque','Jorge Amado','Clarice Lispector','Pixinguinha','Noel Rosa','Dorival Caymmi','Elis Regina','Ary Barroso','Hebe Camargo']
 extra['brasil']=[n for n in names_br if any(m['t']==n for m in M.values())]
 print({g:len(v) for g,v in extra.items()},extra['brasil'])
-json.dump({'livros':Q['livros'],'quadros':Q['quadros'],'operas':Q['operas'],'filmes':Q['filmes'],'frases':fr,'inv':inv,'extra':extra},open(out,'w'),ensure_ascii=False,separators=(',',':'))
+exec(open('/tmp/claude-0/q/paises.py').read()) if False else None
+import importlib.util,os
+spec=importlib.util.spec_from_file_location('pz',os.path.join(os.path.dirname(os.path.abspath(sys.argv[4])),'paises.py'));pz=importlib.util.module_from_spec(spec);spec.loader.exec_module(pz)
+filaL=[x['id'] for x in json.load(open(ofi+'/fila.json'))]
+nasc=[[i,DISP.get(M[i]['t'],M[i]['t']),M[i]['y']] for i in filaL if i in M and M[i]['fl']&1 and M[i]['y'] and 1000<M[i]['y']<2005]
+print('paises',len(pz.P),'nasc',len(nasc))
+json.dump({'paises':pz.P,'nasc':nasc,'livros':Q['livros'],'quadros':Q['quadros'],'operas':Q['operas'],'filmes':Q['filmes'],'frases':fr,'inv':inv,'extra':extra},open(out,'w'),ensure_ascii=False,separators=(',',':'))
