@@ -44,8 +44,8 @@ svg.i{width:1.5em;height:1.5em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .back{display:none;align-items:center;gap:.35rem;min-height:50px;padding:0 1rem 0 .55rem;border-radius:999px;border:0;background:var(--surface);box-shadow:var(--shadow);font-weight:700;cursor:pointer}
 body.sub .back{display:inline-flex}
 @media(max-width:899px){body.sub .logo span{display:none}}
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:50;height:calc(var(--tabh) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--surface);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr)}
-.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-decoration:none;color:var(--muted);font-weight:700;font-size:.72rem}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:50;height:calc(var(--tabh) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--surface);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-decoration:none;color:var(--muted);font-weight:700;font-size:min(.72rem,3.3vw);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tabs a svg{width:1.75rem;height:1.75rem}
 .tabs a.on{color:var(--accent)}
 .tabs a.on svg{stroke-width:2.4}
@@ -317,3 +317,5 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .desafio .dc{font-family:var(--read);margin:0 0 .7rem;line-height:1.5}
 .desafio .dopts{display:grid;gap:.5rem;margin-bottom:.5rem}
 .desafio small{color:var(--muted)}
+html{overflow-x:clip}
+.sechead h2{min-width:0;overflow-wrap:anywhere}.sechead .more{flex:none}
