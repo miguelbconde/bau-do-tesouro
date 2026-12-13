@@ -12,7 +12,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] proalcool — Proálcool (economia)
 
 ## Verbetes que já existem no app, sem texto novo (reescrever do zero com dossiê)
-- [ ] mina-de-carajas — Mina de Carajás
+- [x] mina-de-carajas — Mina de Carajás
 - [ ] estrada-de-ferro-carajas — Estrada de Ferro Carajás
 - [ ] serra-dos-carajas — Serra dos Carajás (se ficar repetitivo com a mina, foque na geologia, na floresta e na Flona de Carajás)
 - [ ] nuclear-power — Energia nuclear (mundo + Brasil)
