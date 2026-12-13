@@ -319,3 +319,13 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .desafio small{color:var(--muted)}
 html{overflow-x:clip}
 .sechead h2{min-width:0;overflow-wrap:anywhere}.sechead .more{flex:none}
+
+.frase-card{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 1.3rem;border-radius:var(--r);background:#efe6f6;color:#2a1838;box-shadow:var(--shadow);margin-top:1rem}
+:root[data-theme=dark] .frase-card{background:#2e2238;color:#f1e6fa}
+.frase-card .q{flex:none;width:3rem;height:3rem;border-radius:50%;background:#7a4fa0;color:#fff;display:grid;place-items:center;font-family:Literata,Georgia,serif;font-weight:700;font-size:2rem;line-height:1;padding-top:.5rem}
+.frase-card .lbl{display:block;font-weight:700;font-size:.8rem;letter-spacing:.02em;margin-bottom:.3rem}
+.frase-card blockquote{margin:0;font-family:Literata,Georgia,serif;font-size:1.2rem;line-height:1.45}
+.frase-card .au{margin:.5rem 0 0;font-weight:700}
+.frase-card .au a{color:inherit}
+.frase-card .au small{display:block;font-weight:400;opacity:.8;font-size:.9rem;margin-top:.1rem}
+.frase-card .row{margin-top:.7rem}

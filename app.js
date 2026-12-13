@@ -186,6 +186,17 @@ function factCard(){
   const f=randomFact(); if(!f) return '';
   return `<div class="fact-card" id="fact"><span class="q">?</span><div><span class="lbl">VOCÊ SABIA?</span><p>${f}</p><div class="row"><button class="btn" id="morefact">${I('dice')} Outra curiosidade</button></div></div></div>`;
 }
+let FR=null;const loadFR=async()=>FR||(FR=await (await fetch('data/frases.json?v='+DV)).json());
+function fraseHTML(f){return `<blockquote>${esc(f[0])}</blockquote><p class="au">— ${f[3]&&BYID.get(f[3])?`<a href="#/e/${encodeURIComponent(f[3])}">${esc(f[1])}</a>`:esc(f[1])}${f[2]?`<small>${esc(f[2])}</small>`:''}</p>`}
+async function fraseDoDia(){
+  const sl=$('#fslot');if(!sl)return;const J=await loadFR();const L=J.f;if(!L||!L.length)return;
+  const d=new Date(),i0=J.inicio.split('-').map(Number);
+  const dn=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(i0[0],i0[1]-1,i0[2]))/864e5);
+  const f=L[((dn%L.length)+L.length)%L.length];
+  if(!$('#fslot'))return;
+  $('#fslot').outerHTML=`<div class="frase-card" id="frase"><span class="q">“</span><div><span class="lbl">FRASE DO DIA</span><div id="fbody">${fraseHTML(f)}</div><div class="row"><button class="btn" id="morefrase">${I('dice')} Outra frase</button></div></div></div>`;
+  $('#morefrase').onclick=()=>{$('#fbody').innerHTML=fraseHTML(R(L));$('#frase .lbl').textContent='FRASE AO ACASO'};
+}
 function bindFact(){const b=$('#morefact');if(b)b.onclick=()=>{const f=randomFact();if(f)$('#fact p').innerHTML=f}}
 const OPENING=['opera','aves','plantas','ecologia','animais','plasticas','cinema','literatura','artes','bau','antiguidade','arqueologia','cotidiano'];
 async function home(){
@@ -202,6 +213,7 @@ async function home(){
   <div class="hi"><div class="date">${saud}! ${DIAS[d.getDay()]}, ${d.getDate()} de ${MESES[d.getMonth()]}</div></div>
   <a class="hero" href="#/e/${encodeURIComponent(day.id)}"><img class="bgimg" fetchpriority="high" decoding="async" src="${imgURL(day.img,960)}" alt=""><div class="tx"><span class="tag">${esc(sec(day.s).name)}</span><b>${esc(day.t)}</b><span class="sub">${esc(first)}</span></div></a>
   <div class="row" style="margin-top:1rem"><a class="btn pri" href="#/e/${encodeURIComponent(day.id)}">Ler este verbete ${I('next')}</a><button class="btn" id="another">${I('dice')} Outro ao acaso</button></div>
+  <div id="fslot"></div>
   ${factCard()}
   <div id="dslot"></div>
   <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
@@ -220,6 +232,7 @@ async function home(){
   ${rail('memoria',COLS.memoria.t,S('memoria'),'#/colecao/memoria',COLS.memoria.sub)}
   <p class="foot">${fmt(IDX.length)} verbetes · textos traduzidos da Wikipédia (CC BY-SA 4.0) · imagens e sons do Wikimedia Commons</p>`;
   bindRails(); bindFact(); $('#another').onclick=()=>home();
+  fraseDoDia().catch(()=>{});
   desafio().then(ch=>{const sl=$('#dslot');if(!ch||!sl)return;sl.outerHTML=desafioCard(ch);$$('[data-dk]').forEach(b=>b.onclick=()=>{PEND={q:ch,k:+b.dataset.dk};location.hash='#/jogo/quiz?d='+Date.now()})}).catch(()=>{});
 }
 function themeTile(s){
@@ -570,7 +583,7 @@ function others(right,pool,n){const seen=new Set([right]);const out=[];for(const
 async function makeCQ(kind){
   const Z=await loadQZ();
   if(kind==='frases'){
-    if(Math.random()<.2){const [q,a,g,id]=R(Z.inv);const pool=[...Z.frases.filter(f=>f[3]===g).map(f=>f[0]),...Z.inv.filter(x=>x[2]===g).map(x=>x[1]),...(Z.extra[g]||[])];const o=shuffle([a,...others(a,pool,3)]);return {q,o,a:o.indexOf(a),why:`Foi ${a}.`,id}}
+    const IV=R(Z.inv);if(Math.random()<.2&&!(IV[4]&&Math.random()<.5)){const [q,a,g,id,opts]=IV;const pool=[...Z.frases.filter(f=>f[3]===g).map(f=>f[0]),...Z.inv.filter(x=>x[2]===g&&!x[4]).map(x=>x[1]),...(Z.extra[g]||[])];const o=shuffle([a,...others(a,opts||pool,3)]);return {q,o,a:o.indexOf(a),why:opts?`A fala é de ${a}.`:`Foi ${a}.`,id}}
     const [a,txt,ctx,g,id]=R(Z.frases);const pool=[...Z.frases.filter(f=>f[3]===g).map(f=>f[0]),...Z.inv.filter(x=>x[2]===g).map(x=>x[1]),...(Z.extra[g]||[])];const o=shuffle([a,...others(a,pool,3)]);
     return {q:'Quem disse esta frase?',clue:(ctx?ctx+': ':'')+'“'+txt+'”',o,a:o.indexOf(a),why:`A frase é de ${a}.`,id};
   }
