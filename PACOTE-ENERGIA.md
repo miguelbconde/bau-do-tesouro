@@ -5,7 +5,7 @@ Verbetes de mineração e energia com olhar para o Brasil, sem tom ativista, mas
 Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a 12/12/2026 E o id está marcado [x] abaixo. Faça na ordem.
 
 ## Verbetes novos (criar novos/<id>.json; seção entre parênteses)
-- [ ] samarco — Samarco (minerio)
+- [x] samarco — Samarco (minerio)
 - [ ] rio-doce — Rio Doce (ecologia)
 - [ ] usina-de-belo-monte — Usina de Belo Monte (ecologia)
 - [ ] central-nuclear-de-angra — Usinas nucleares de Angra (minerio)
