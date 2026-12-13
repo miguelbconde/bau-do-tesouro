@@ -69,6 +69,21 @@ for k,L in raw.items():
   print(k,len(good),len({x[2] for x in good}),'img' if k=='quadros' else '',sum(1 for x in good if x[3]) if k=='quadros' else '')
 # frases
 F=json.load(open(sys.argv[4]));I=json.load(open(sys.argv[5]))
+# citações dos livros de citações (quiz/citacoes.json): entram no "Quem disse?" e no "Em que peça?"
+import os as _os
+_cp=_os.path.join(_os.path.dirname(_os.path.abspath(sys.argv[4])),'citacoes.json')
+if _os.path.exists(_cp):
+  CIT=json.load(open(_cp))
+  for c in CIT:
+    if c.get('id') and c['id'] in M and M[c['id']]['t']!=c['autor']:DISP.setdefault(M[c['id']]['t'],c['autor'])
+  have={re.sub(r'\W','',f[1].lower())[:40] for f in F}
+  for c in CIT:
+    if c.get('quiz') and re.sub(r'\W','',c['frase'].lower())[:40] not in have:
+      F.append([c['autor'],(f"[{c['contexto']}] " if c.get('contexto') else '')+c['frase'],c['grupo'],c.get('id','')])
+  PECAS=['Hamlet','Macbeth','Rei Lear','Otelo','Romeu e Julieta','Júlio César','O Mercador de Veneza','Como Gostais','A Tempestade','Noite de Reis','Sonho de uma Noite de Verão','Muito Barulho por Nada','Henrique V','Ricardo III','Antônio e Cleópatra']
+  for c in CIT:
+    if c.get('peca') in PECAS and len(c['frase'])<=160:
+      I.append([f"Em que peça de Shakespeare está a fala “{c['frase']}”?",c['peca'],'letras','william-shakespeare',PECAS])
 fr=[];miss=[]
 for f in F:
   name=f[0];p=person(name);link=f[3] if len(f)>3 else (p['id'] if p else '')
@@ -76,7 +91,7 @@ for f in F:
   ctx='';txt=f[1];mm=re.match(r'\[(.*?)\]\s*(.*)',txt)
   if mm:ctx,txt=mm.group(1),mm.group(2)
   fr.append([disp(name),txt,ctx,f[2],link])
-inv=[[x[0],disp(x[1]),x[2],x[3]] for x in I]
+inv=[[x[0],x[1] if len(x)>4 else disp(x[1]),x[2],x[3]]+([x[4]] if len(x)>4 else []) for x in I]
 for x in inv:
   if x[3] not in M:miss.append(x)
 print('frases',len(fr),'inv',len(inv),'miss',miss)
@@ -87,6 +102,7 @@ for g,secs in G.items():
   extra[g]=sorted({DISP.get(m['t'],m['t']) for m in M.values() if (m['fl']&1) and m['id'] in fila and m['s'] in secs and len(m['t'])<28 and '(' not in m['t']})
 names_br=['Chacrinha','Gilberto Gil','Tom Jobim','Oscar Niemeyer','Oswald de Andrade','Tomie Ohtake','Machado de Assis','Silvio Santos','Adoniran Barbosa','Carmen Miranda','Vinicius de Moraes','Carlos Drummond de Andrade','Candido Portinari','Tarsila do Amaral','Heitor Villa-Lobos','Chico Buarque','Jorge Amado','Clarice Lispector','Pixinguinha','Noel Rosa','Dorival Caymmi','Elis Regina','Ary Barroso','Hebe Camargo']
 extra['brasil']=[n for n in names_br if any(m['t']==n for m in M.values())]
+extra['cinema']=[n for n in extra['cinema'] if n!='Irmãos Marx']  # evita opção ambígua com Groucho Marx
 print({g:len(v) for g,v in extra.items()},extra['brasil'])
 exec(open('/tmp/claude-0/q/paises.py').read()) if False else None
 import importlib.util,os
