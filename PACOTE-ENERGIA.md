@@ -8,7 +8,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] samarco — Samarco (minerio)
 - [x] rio-doce — Rio Doce (ecologia)
 - [x] usina-de-belo-monte — Usina de Belo Monte (ecologia)
-- [ ] central-nuclear-de-angra — Usinas nucleares de Angra (minerio)
+- [x] central-nuclear-de-angra — Usinas nucleares de Angra (minerio)
 - [ ] proalcool — Proálcool (economia)
 
 ## Verbetes que já existem no app, sem texto novo (reescrever do zero com dossiê)
