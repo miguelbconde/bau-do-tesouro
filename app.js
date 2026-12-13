@@ -132,6 +132,7 @@ function themeImage(s){ // imagem representativa de cada tema, estável no dia
 
 /* ---------- coleções ---------- */
 const has=(m,k)=>m.k&&(' '+m.k+' ').includes(' '+k+' ');
+const ARQ=[['ancient-greek-architecture','classical-order','doric-order','ionic-order','corinthian-order','ancient-greek-temple','acropolis-of-athens','parthenon','erechtheion'],['ancient-roman-architecture','vitruvius','pantheon-rome','coliseu','pont-du-gard','arch-of-constantine','basilica'],['byzantine-architecture','hagia-sophia','romanesque-architecture','leaning-tower-of-pisa','gothic-architecture','notre-dame-de-paris','catedral-de-chartres','stained-glass'],['renaissance-architecture','filippo-brunelleschi','florence-cathedral','leon-battista-alberti','donato-bramante','st-peter-s-basilica','andrea-palladio','villa-rotonda']];
 const COLS={
   estrelas:{t:'Divas e galãs de Hollywood',sub:'Estrelas da era de ouro — as lembradas e as esquecidas',f:m=>has(m,'estrela')},
   ladob:{t:'Hollywood lado B',sub:'Filmes B, seriados, faroestes de matinê e diretores de segunda linha que viraram cult',f:m=>has(m,'ladob')},
@@ -140,6 +141,7 @@ const COLS={
   obras:{t:'Obras-primas da arte',sub:'Pinturas, esculturas e gravuras, dos clássicos aos modernos',f:m=>has(m,'obra')&&m.img},
   artistas:{t:'Artistas plásticos',sub:'Pintores, escultores e fotógrafos',f:m=>m.s==='plasticas'&&(m.fl&1)},
   cantos:{t:'Para ouvir: cantos de aves',sub:'Toque no botão redondo dentro de cada verbete',f:m=>m.s==='aves'&&(m.fl&2)&&m.img},
+  arquitetura:{t:'Arquitetura do Ocidente',sub:'Um passeio da Grécia ao Renascimento: as colunas, os templos, as catedrais e as cúpulas',f:m=>ARQ.flat().includes(m.id),caps:[['Grécia antiga','As ordens de colunas e os templos'],['Roma','O arco, a abóbada, o concreto e a cúpula'],['Bizâncio e Idade Média','Das cúpulas de Constantinopla às catedrais góticas'],['Renascimento','A volta das formas antigas, de Florença a Vicenza']]},
   leituras:{t:'Leituras do Sabichão',sub:'Verbetes reescritos com calma, como reportagem',f:m=>m.fl&16},
   arias:{t:'Árias para ouvir',sub:'As árias mais famosas, muitas com gravações históricas',f:m=>m.s==='opera'&&(m.fl&2)},
   cantores:{t:'Grandes vozes da ópera',sub:'Sopranos, tenores, barítonos e baixos lendários',f:m=>has(m,'cantor')},
@@ -205,6 +207,7 @@ async function home(){
   <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
   <div class="sechead"><h2>Temas</h2><a class="more" href="#/temas">Todos ${I('next')}</a></div>
   <div class="themes">${SECS.map(themeTile).join('')}</div>
+  ${rail('arquitetura',COLS.arquitetura.t,ARQ.flat().map(i=>BYID.get(i)).filter(Boolean),'#/colecao/arquitetura',COLS.arquitetura.sub)}
   ${rail('leituras',COLS.leituras.t,S('leituras'),'#/colecao/leituras',COLS.leituras.sub)}
   ${rail('fofocas',COLS.fofocas.t,S('fofocas'),'#/colecao/fofocas',COLS.fofocas.sub)}
   ${rail('arias',COLS.arias.t,S('arias'),'#/colecao/arias',COLS.arias.sub)}
@@ -228,7 +231,7 @@ function themes(){
   view().innerHTML=`<h1>Temas</h1><p class="lede">Escolha um assunto para passear.</p><div class="themes" style="margin-top:1.2rem">${SECS.map(themeTile).join('')}</div>
   <div class="sechead"><h2>Passeios</h2></div>
   <ul class="list">
-   ${[['#/tempo','clock','Viagem no tempo','Filmes, livros e acontecimentos de cada década'],['#/hoje','cake','Nasceram num dia como hoje','Aniversariantes famosos do dia'],['#/sons','note','Sons e cantos','Verbetes com gravações para ouvir'],['#/galeria','image','Galeria','Folheie o acervo pelas imagens'],['#/mapa','pin','Mapa-múndi','Cidades, sítios e paisagens no mapa']]
+   ${[['#/colecao/arquitetura','artes','Arquitetura do Ocidente','Da Grécia ao Renascimento, em 32 verbetes'],['#/tempo','clock','Viagem no tempo','Filmes, livros e acontecimentos de cada década'],['#/hoje','cake','Nasceram num dia como hoje','Aniversariantes famosos do dia'],['#/sons','note','Sons e cantos','Verbetes com gravações para ouvir'],['#/galeria','image','Galeria','Folheie o acervo pelas imagens'],['#/mapa','pin','Mapa-múndi','Cidades, sítios e paisagens no mapa']]
      .map(([h,ic,t,s])=>`<li><a href="${h}"><span class="th" style="background:var(--accent)">${I(ic)}</span><span><b>${t}</b><small>${s}</small></span></a></li>`).join('')}
   </ul>`;
 }
@@ -268,7 +271,9 @@ function theme(id,params){
 }
 function collection(k){
   const c=COLS[k]; if(!c){home();return}
-  setTitle(c.t); const L=IDX.filter(c.f).sort((a,b)=>a.t.localeCompare(b.t,'pt'));
+  setTitle(c.t);
+  if(c.caps){view().innerHTML=`<h1>${esc(c.t)}</h1><p class="lede">${esc(c.sub)}. Leia na ordem, capítulo por capítulo.</p>${c.caps.map(([h,d],n)=>{const L=ARQ[n].map(i=>BYID.get(i)).filter(Boolean);return `<div class="sechead"><div><h2>${n+1}. ${esc(h)}</h2><p>${esc(d)}</p></div></div><div class="grid">${L.map(card).join('')}</div>`}).join('')}`;return}
+  const L=IDX.filter(c.f).sort((a,b)=>a.t.localeCompare(b.t,'pt'));
   view().innerHTML=`<h1>${esc(c.t)}</h1><p class="lede">${esc(c.sub)} · ${fmt(L.length)} verbetes</p><div class="grid" id="lst" style="margin-top:1.2rem"></div><div class="morebtn" id="lmore"></div>`;
   let shown=36; const render=()=>{$('#lst').innerHTML=L.slice(0,shown).map(card).join('');$('#lmore').innerHTML=L.length>shown?`<button class="btn">Mostrar mais (${fmt(L.length-shown)})</button>`:'';const b=$('#lmore button');if(b)b.onclick=()=>{shown+=48;render()}};render();
 }
