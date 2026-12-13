@@ -6,7 +6,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 
 ## Verbetes novos (criar novos/<id>.json; seção entre parênteses)
 - [x] samarco — Samarco (minerio)
-- [ ] rio-doce — Rio Doce (ecologia)
+- [x] rio-doce — Rio Doce (ecologia)
 - [ ] usina-de-belo-monte — Usina de Belo Monte (ecologia)
 - [ ] central-nuclear-de-angra — Usinas nucleares de Angra (minerio)
 - [ ] proalcool — Proálcool (economia)
