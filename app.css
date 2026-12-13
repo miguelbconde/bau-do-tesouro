@@ -308,3 +308,12 @@ details.af summary{cursor:pointer;color:var(--accent);font-weight:700;min-height
 .escada li{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;padding:.55rem .9rem;border-radius:12px;background:var(--surface2)}
 .escada li small{color:var(--muted);white-space:nowrap}
 .escada li.on{background:var(--accent);color:var(--accent-ink);font-weight:700}.escada li.on small{color:var(--accent-ink)}
+.desafio{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 1.3rem;border-radius:var(--r);background:var(--accent-soft);box-shadow:var(--shadow);margin-top:1rem}
+.desafio .q{flex:none;width:3rem;height:3rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center}
+.desafio .q .i{width:1.6rem;height:1.6rem}
+.desafio>div{flex:1;min-width:0}
+.desafio .lbl{display:block;font-weight:700;font-size:.8rem;letter-spacing:.02em;margin-bottom:.2rem}
+.desafio .dq{margin:0 0 .6rem;font-size:1.15rem;font-weight:700;line-height:1.35}
+.desafio .dc{font-family:var(--read);margin:0 0 .7rem;line-height:1.5}
+.desafio .dopts{display:grid;gap:.5rem;margin-bottom:.5rem}
+.desafio small{color:var(--muted)}

@@ -201,6 +201,7 @@ async function home(){
   <a class="hero" href="#/e/${encodeURIComponent(day.id)}"><img class="bgimg" fetchpriority="high" decoding="async" src="${imgURL(day.img,960)}" alt=""><div class="tx"><span class="tag">${esc(sec(day.s).name)}</span><b>${esc(day.t)}</b><span class="sub">${esc(first)}</span></div></a>
   <div class="row" style="margin-top:1rem"><a class="btn pri" href="#/e/${encodeURIComponent(day.id)}">Ler este verbete ${I('next')}</a><button class="btn" id="another">${I('dice')} Outro ao acaso</button></div>
   ${factCard()}
+  <div id="dslot"></div>
   <a class="searchbig" href="#/busca" style="margin-top:1.4rem">${I('search')} Procure um nome, um bicho, um filme…</a>
   <div class="sechead"><h2>Temas</h2><a class="more" href="#/temas">Todos ${I('next')}</a></div>
   <div class="themes">${SECS.map(themeTile).join('')}</div>
@@ -216,6 +217,7 @@ async function home(){
   ${rail('memoria',COLS.memoria.t,S('memoria'),'#/colecao/memoria',COLS.memoria.sub)}
   <p class="foot">${fmt(IDX.length)} verbetes · textos traduzidos da Wikipédia (CC BY-SA 4.0) · imagens e sons do Wikimedia Commons</p>`;
   bindRails(); bindFact(); $('#another').onclick=()=>home();
+  desafio().then(ch=>{const sl=$('#dslot');if(!ch||!sl)return;sl.outerHTML=desafioCard(ch);$$('[data-dk]').forEach(b=>b.onclick=()=>{PEND={q:ch,k:+b.dataset.dk};location.hash='#/jogo/quiz?d='+Date.now()})}).catch(()=>{});
 }
 function themeTile(s){
   const im=themeImage(s);
@@ -621,13 +623,27 @@ async function makeQ(kind){
   return makeQ(R(['capitais','maior','ano','quem','cultura','cultura']));
 }
 const SOM={u:{},
-  wav(notes,wave){const sr=22050,seg=notes.map(([f,d,v=.35])=>[f,Math.round(d*sr),v]);const n=seg.reduce((a,x)=>a+x[1],0);const b=new ArrayBuffer(44+n*2),dv=new DataView(b);const W=(o,t)=>[...t].forEach((c,i)=>dv.setUint8(o+i,c.charCodeAt(0)));
+  /* cada evento: [frequência, início (s), volume, decaimento (s), parciais [razão, peso]...] — sinos suaves com decaimento exponencial */
+  wav(ev,len){const sr=44100,n=Math.round(len*sr),buf=new Float32Array(n);
+    for(const [f,t0,v,tau,parts] of ev){const s0=Math.round(t0*sr);for(let i=0;s0+i<n;i++){const t=i/sr,env=Math.min(1,i/(sr*.004))*Math.exp(-t/tau);if(i>sr*.01&&env<.0005)break;let x=0;for(const [r,w,dr=1] of parts)x+=w*Math.sin(2*Math.PI*f*r*t)*Math.exp(-t/(tau*dr));buf[s0+i]+=x*v*Math.min(1,i/(sr*.004))}}
+    const fo=Math.round(sr*.2);for(let k=0;k<fo&&k<n;k++)buf[n-1-k]*=k/fo;
+    let pk=0;for(const x of buf)pk=Math.max(pk,Math.abs(x));const g=pk>.9?.9/pk:1;
+    const b=new ArrayBuffer(44+n*2),dv=new DataView(b);const W=(o,t)=>[...t].forEach((c,k)=>dv.setUint8(o+k,c.charCodeAt(0)));
     W(0,'RIFF');dv.setUint32(4,36+n*2,true);W(8,'WAVEfmt ');dv.setUint32(16,16,true);dv.setUint16(20,1,true);dv.setUint16(22,1,true);dv.setUint32(24,sr,true);dv.setUint32(28,sr*2,true);dv.setUint16(32,2,true);dv.setUint16(34,16,true);W(36,'data');dv.setUint32(40,n*2,true);
-    let k=44;for(const [f,len,v] of seg){for(let i=0;i<len;i++){const t=i/sr,env=Math.min(1,i/(sr*.008))*Math.min(1,(len-i)/(sr*.06));let x=f?Math.sin(2*Math.PI*f*t):0;if(wave==='tri'&&f)x=2/Math.PI*Math.asin(Math.sin(2*Math.PI*f*t));if(f)x=x*.8+.2*Math.sin(4*Math.PI*f*t);dv.setInt16(k,Math.max(-1,Math.min(1,x*v*env))*32767,true);k+=2}}
+    for(let k=0;k<n;k++)dv.setInt16(44+k*2,Math.max(-1,Math.min(1,buf[k]*g))*32767,true);
     return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))},
-  defs:{clique:[[[880,.045,.18]]],certo:[[[659,.11],[0,.02],[988,.22]]],errado:[[[311,.16,.3],[0,.03],[233,.28,.3]],'tri'],
-    fimAlto:[[[523,.12],[659,.12],[784,.12],[1047,.38]]],fimMeio:[[[523,.14],[659,.14],[784,.3]]],fimBaixo:[[[440,.16],[392,.16],[440,.3]],'tri']},
-  tocar(k){if(!store.get('sons',true))return;try{const d=this.defs[k];if(!d)return;const url=this.u[k]||(this.u[k]=this.wav(d[0],d[1]));const a=new Audio(url);a.volume=.8;a.play().catch(()=>{})}catch(e){}}};
+  sino:[[1,1],[2.01,.28,.5],[3.0,.07,.3]],
+  defs(){const S=this.sino,G=[[1,1],[2.76,.18,.35],[5.4,.05,.2]],T=[[1,1],[2,.15,.5]];return {
+    clique:[[[1400,0,.06,.025,T]],.12],
+    certo:[[[784,0,.32,.45,S],[1175,.11,.3,.6,S]],1.4],
+    errado:[[[233,0,.38,.16,T],[220,.15,.38,.22,T]],.75],
+    fimAlto:[[[523,0,.26,.5,S],[659,.13,.26,.5,S],[784,.26,.26,.6,S],[1047,.42,.3,.9,S],[262,.42,.2,1.1,G]],2.4],
+    fimMeio:[[[523,0,.28,.5,S],[659,.15,.28,.55,S],[784,.3,.3,.8,S]],1.8],
+    fimBaixo:[[[392,0,.3,.5,G],[330,.22,.3,.8,G]],1.6]}},
+  tocar(k){if(!store.get('sons',true))return;try{const d=this.defs()[k];if(!d)return;const url=this.u[k]||(this.u[k]=this.wav(d[0],d[1]));const a=new Audio(url);a.volume=.7;a.play().catch(()=>{})}catch(e){}}};
+let PEND=null;
+async function desafio(){let q=null;for(let t=0;t<6&&!q;t++){try{const x=await makeQ('mix');if(x&&!x.vs&&x.o.length===4&&(!x.clue||x.clue.length<260))q=x}catch(e){}}return q}
+function desafioCard(q){if(!q)return '';return `<div class="desafio" id="desafio"><span class="q">${I('puzzle')}</span><div><span class="lbl">SEU DESAFIO DE HOJE</span><p class="dq">${esc(q.q)}</p>${q.clue?`<p class="dc">${esc(q.clue)}</p>`:''}<div class="dopts">${q.o.map((o,k)=>`<button class="opt" data-dk="${k}">${esc(o)}</button>`).join('')}</div><small>Responda e continue no Quiz do Sabichão.</small></div></div>`}
 const NIVEIS=[[0,'Sabe-Nada','Todo mundo começa de algum lugar. A boa notícia: daqui, só dá para subir.',0],[1,'Palpiteiro','Uns chutes certeiros. Já é um começo.',2],[3,'Curioso','A curiosidade é o primeiro degrau de todo sábio.',4],[5,'Bem-Informado','Metade ou mais: assunto para muita conversa.',6],[7,'Sabido','Conhece bem o assunto. Pouca coisa escapa.',8],[9,'Sabichão','Quase tudo certo. Fez jus ao nome da casa.',9],[10,'Doutor Sabe-Tudo','Dez em dez. O título máximo é seu!',10]];
 const nivel=n=>NIVEIS.filter(x=>n>=x[0]).pop();
 async function quiz(kind){
@@ -640,7 +656,8 @@ async function quiz(kind){
       <ol class="escada" aria-label="Os níveis do Sabichão">${NIVEIS.slice().reverse().map(x=>`<li class="${x===lv?'on':''}"><span>${esc(x[1])}</span><small>${x[0]===x[3]?x[0]:x[0]+' a '+x[3]} ${x[3]===1?'acerto':'acertos'}</small></li>`).join('')}</ol>
       <div class="row" style="justify-content:center;margin-top:1.2rem"><a class="btn pri" href="#/jogo/${kind}?r=${Date.now()}">Jogar de novo</a><a class="btn" href="#/jogos">Outros jogos</a></div></div></div>`;return}
     view().innerHTML='<p class="loading">Preparando a pergunta…</p>';
-    let q=null;for(let t=0;t<5&&!q;t++){try{q=await makeQ(kind==='quiz'?'mix':kind)}catch(e){}}
+    let q=null,pre=null;if(i===0&&PEND&&kind==='quiz'){q=PEND.q;pre=PEND.k;PEND=null}
+    for(let t=0;t<5&&!q;t++){try{q=await makeQ(kind==='quiz'?'mix':kind)}catch(e){}}
     if(!q){view().innerHTML='<p class="empty">Não consegui montar a pergunta.</p>';return}
     view().innerHTML=`<div class="game"><div class="score"><span>${esc(titles[kind])}</span><span>Pergunta ${i+1} de ${N} · ${pts} ${pts===1?'acerto':'acertos'}</span></div><div class="qcard"><h2>${esc(q.q)}</h2>${q.img?`<img class="qimg" src="${q.img}" alt="" onerror="this.remove()">`:''}${q.clue?`<p class="clue">${esc(q.clue)}</p>`:''}
       ${q.vs?`<div class="vs">${q.o.map((o,k)=>`<button data-k="${k}">${esc(o)}${q.sub?`<small>${q.sub[k]}</small>`:''}</button>`).join('')}</div>`:`<div class="opts">${q.o.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
@@ -651,6 +668,7 @@ async function quiz(kind){
       $('#fb').innerHTML=`<p><b>${ok?'Acertou!':'Não foi dessa vez.'}</b> ${esc(q.why)} ${q.id?`<a href="#/e/${encodeURIComponent(q.id)}" target="_self">Ler o verbete</a>`:''}</p><button class="btn pri" id="nx">${i+1<N?'Próxima pergunta':'Ver resultado'} ${I('next')}</button>`;
       $('#nx').onclick=()=>{SOM.tocar('clique');i++;next()};$('#nx').focus();
     });
+    if(pre!=null&&bs[pre])bs[pre].click();
   };
   next();
 }
