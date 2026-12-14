@@ -14,7 +14,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 ## Verbetes que já existem no app, sem texto novo (reescrever do zero com dossiê)
 - [x] mina-de-carajas — Mina de Carajás
 - [x] estrada-de-ferro-carajas — Estrada de Ferro Carajás
-- [ ] serra-dos-carajas — Serra dos Carajás (se ficar repetitivo com a mina, foque na geologia, na floresta e na Flona de Carajás)
+- [x] serra-dos-carajas — Serra dos Carajás (se ficar repetitivo com a mina, foque na geologia, na floresta e na Flona de Carajás)
 - [ ] nuclear-power — Energia nuclear (mundo + Brasil)
 - [ ] ethanol — Etanol (química + combustível no Brasil)
 - [ ] biofuel — Biocombustível
