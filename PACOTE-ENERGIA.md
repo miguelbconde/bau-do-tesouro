@@ -18,7 +18,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] nuclear-power — Energia nuclear (mundo + Brasil)
 - [x] ethanol — Etanol (química + combustível no Brasil)
 - [x] biofuel — Biocombustível
-- [ ] carvao-vegetal — Carvão vegetal
+- [x] carvao-vegetal — Carvão vegetal
 
 ## Aprimorar (já têm texto; enriquecer com dossiê e atualizar até 2026)
 - [ ] desastre-de-mariana — acordo de 2024, Justiça inglesa, área criminal (2024 e TRF6 em 2026), saúde, Krenak, pesca liberada em 2026
