@@ -16,7 +16,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] estrada-de-ferro-carajas — Estrada de Ferro Carajás
 - [x] serra-dos-carajas — Serra dos Carajás (se ficar repetitivo com a mina, foque na geologia, na floresta e na Flona de Carajás)
 - [x] nuclear-power — Energia nuclear (mundo + Brasil)
-- [ ] ethanol — Etanol (química + combustível no Brasil)
+- [x] ethanol — Etanol (química + combustível no Brasil)
 - [ ] biofuel — Biocombustível
 - [ ] carvao-vegetal — Carvão vegetal
 
