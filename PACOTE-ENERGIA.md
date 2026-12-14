@@ -17,7 +17,7 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] serra-dos-carajas — Serra dos Carajás (se ficar repetitivo com a mina, foque na geologia, na floresta e na Flona de Carajás)
 - [x] nuclear-power — Energia nuclear (mundo + Brasil)
 - [x] ethanol — Etanol (química + combustível no Brasil)
-- [ ] biofuel — Biocombustível
+- [x] biofuel — Biocombustível
 - [ ] carvao-vegetal — Carvão vegetal
 
 ## Aprimorar (já têm texto; enriquecer com dossiê e atualizar até 2026)
