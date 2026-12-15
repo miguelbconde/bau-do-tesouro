@@ -21,6 +21,6 @@ Um item está FEITO quando existe extras/<id>.json com data igual ou posterior a
 - [x] carvao-vegetal — Carvão vegetal
 
 ## Aprimorar (já têm texto; enriquecer com dossiê e atualizar até 2026)
-- [ ] desastre-de-mariana — acordo de 2024, Justiça inglesa, área criminal (2024 e TRF6 em 2026), saúde, Krenak, pesca liberada em 2026
+- [x] desastre-de-mariana — acordo de 2024, Justiça inglesa, área criminal (2024 e TRF6 em 2026), saúde, Krenak, pesca liberada em 2026
 - [ ] desastre-de-brumadinho — fim das buscas (dez/2025), acordo de 2021, processo criminal, estudos da Fiocruz
 - [ ] garimpo — garimpo ilegal na Amazônia, mercúrio, crise Yanomami, dados recentes
