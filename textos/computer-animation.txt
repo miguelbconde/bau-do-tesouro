@@ -1,0 +1,21 @@
+Num filme de animação feito no computador, ninguém desenha os passos de um personagem um por um. O animador define algumas poses principais — o pé que sai do chão, o corpo inclinado, o pé que pousa — e a máquina calcula sozinha todas as posições intermediárias. Assim, um único artista diante de uma tela pode criar uma cena animada sem atores, sem cenários caros e sem objetos de cena.
+
+Animação por computador é o processo de gerar imagens em movimento por meios digitais. Ela é a herdeira digital de duas técnicas antigas: a animação tradicional, desenhada à mão, e o *stop motion*, em que bonecos são movidos e fotografados quadro a quadro. Em vez de um desenho ou de um boneco de verdade, o que se manipula é um equivalente virtual. A maior parte da animação por computador moderna é feita em três dimensões, o chamado 3D.
+
+## O truque dos quadros
+
+O princípio é o mesmo do cinema e da televisão. Uma imagem aparece na tela e é substituída por outra muito parecida, só um pouco adiante no tempo, numa velocidade que costuma ser de 24, 25 ou 30 quadros por segundo. Para o olho enxergar um movimento suave, é preciso pelo menos uns 12 quadros por segundo; abaixo disso, quase todo mundo percebe solavancos. Os filmes exibidos nos cinemas americanos rodam a 24 quadros por segundo.
+
+O desenho animado clássico muitas vezes se contenta com 15 quadros por segundo, para economizar desenhos — e o público aceita, por causa do estilo caricato. Já a animação por computador que busca imagens mais realistas precisa de velocidades maiores.
+
+## Esqueletos virtuais
+
+Na animação em 3D, os objetos e personagens são primeiro construídos no computador, numa etapa chamada modelagem. Depois, cada figura recebe um esqueleto virtual. O animador então move os membros, os olhos, a boca e até as roupas do personagem em alguns quadros-chave. Na animação tradicional, os desenhos entre um quadro-chave e outro eram feitos à mão; no computador, esse trabalho é automático e se chama interpolação. Por fim, a cena é "renderizada", isto é, transformada em imagens prontas, e montada no produto final.
+
+A interpolação tem outra vantagem: permite mudar um movimento sem refazer tudo o que vem no meio, e alterar a velocidade e o ritmo da cena a qualquer momento. Com poucos quadros-chave é possível criar movimentos complicados.
+
+## Regras que a física não permite
+
+Há truques possíveis só no computador. Fórmulas matemáticas podem "trapacear" a massa, a força e a gravidade. Ferramentas que geram valores aparentemente aleatórios servem para mover um enxame de abelhas, ou para animar fumaça e nuvens sem uma simulação completa. Outras permitem, por exemplo, fazer partículas dançarem no ritmo de uma música. Algumas especialidades são quase profissões à parte: só a simulação de cabelos de personagens já tem ferramentas e métodos próprios.
+
+A animação em duas dimensões feita no computador continua viva, seja por estilo, seja porque exige menos recursos e é mais rápida. Nos videogames, por exemplo, a imagem é calculada em tempo real, enquanto o jogador joga; nos filmes, o cálculo é feito antes, com calma. De um jeito ou de outro, o velho princípio continua o mesmo: imagens paradas, trocadas depressa, que o olho transforma em vida.
