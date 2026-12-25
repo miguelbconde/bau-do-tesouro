@@ -1,0 +1,1 @@
+Scripts da varredura de 25/12/2026. load.py lê data/c/*.json da branch main; scan2–scan4 geram as listas de revisao/varredura-2026-12-25/. Os caminhos apontam para a pasta de trabalho da sessão (/home/user/...): ajuste antes de rodar de novo.

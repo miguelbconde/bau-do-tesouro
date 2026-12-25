@@ -1,0 +1,51 @@
+# Revisão do Sabichão — andamento
+
+Objetivo (pedido do Miguel, 25/12/2026): corrigir informação e redação dos 24.538 verbetes, sem criar verbetes e sem mudar o visual. Nada vai ao ar sem o ok dele. Quem confere não é quem escreveu. Lotes de até 25.
+
+## Etapa 1 — varredura (25/12/2026, sem publicar)
+
+Varridos os 24.538 verbetes de `data/c/*.json` (abertura, seções e ficha), mais quiz, frases do dia e almanaque. Os scripts estão em `varredura/`; as listas completas, uma por tipo de erro, em `revisao/varredura-2026-12-25/` (id, título, seção, se já foi reescrito, trecho). Cada achado foi lido no contexto por amostragem; a coluna "confirmados" estima quantos são erro de fato.
+
+| Tipo | Verbetes achados | Confirmados (estimativa por amostra) |
+|---|---|---|
+| Gênero trocado ("foi uma barítono", "um pintor" para mulher) | 58 | cerca de 40 |
+| Palavra repetida ("lírica lírica", "bela bela bela bela") | 168 | quase todos |
+| Repetição de radical ("reivindicar uma reivindicação", "significado significativo") | 166 | cerca de metade |
+| Parênteses vazios ("Liechtenstein (; )") | 412 | todos |
+| Restos de código e lixo ("(é, ...)", "é, é, é", "Ár Ár Ár", "File:", "(aged 87)") | 657 | todos |
+| Falso cognato "eventualmente" (por "por fim", "acabou") | 659 | quase todos |
+| Falso cognato "indiano" por indígena | 46 | cerca de 30 |
+| Outros falsos cognatos ("ala" por tutelada, "audiência" por público) | 7 | 6 |
+| Inglês esquecido na ficha ("aged", "BC", "for", "Early January") | 1.217 | quase todos |
+| Inglês esquecido no texto (muitos são títulos de obras) | 818 | a conferir |
+| Grafia de Portugal (Gronelândia, Helsínquia, género) | 27 | todos |
+| Título do verbete em inglês (filmes, óperas, quadros) | 969 | conferir um a um em fonte brasileira |
+| Assunto errado (desambiguação, ária com o texto da ópera, filme com a base do livro) | 24 | 24 |
+| Duplicados (mesma base em dois verbetes) | 100 grupos + 56 pares de filmes | a decidir caso a caso |
+
+Fora dos verbetes:
+- Quiz: 97 livros com título em inglês (inclusive obras não inglesas, como *Love in the Time of Cholera*), óperas e 2 quadros idem.
+- Almanaque: 29 nomes de rios, ilhas e desertos em inglês ou grafia de Portugal; capitais "Tunis" e "Helsínquia"; frases de inventos com tradução automática ruim. Lista em `revisao/varredura-2026-12-25/quiz-e-almanaque.md`.
+- Frases do dia: todas apontam para verbetes existentes; a conferência das atribuições fica para a reescrita.
+- Legendas de imagens também têm erros ("mãe do artista" para a mãe de Sofonisba Anguissola). Ainda não foram varridas.
+
+## Lote-piloto 1 (25/12/2026) — aguardando ok
+
+Dez verbetes em tradução automática da prioridade 1: neath-the-arizona-skies, claire-windsor, gayne-whitman, vilma-banky, eugene-forde, suzanne-valadon, sofonisba-anguissola, marisol-escobar, lysimachus, catiline.
+
+- Correção: `correcoes/<id>.json` (texto, ficha) e `correcoes/<id>.md` (cada erro, antes → depois, com as fontes). Antes e depois lado a lado em `revisao/piloto-01.md`.
+- Conferência independente feita por outro agente: 8 ajustes em 7 verbetes, registrados na seção "Conferência" de cada `.md`.
+- Datas que divergiam entre fontes: Sofonisba Anguissola morreu em 16 de novembro de 1625 (Prado, pt.wikipedia, AWARE; a base dava 1629 com base num único estudo); Claire Windsor, 24 de outubro de 1972; Vilma Bánky nasceu em 9 de janeiro de 1901.
+- O que não se confirmou numa segunda fonte foi cortado; por isso alguns verbetes encolheram (Gayne Whitman, Claire Windsor).
+- Publicação: `aplicar_correcoes.py` aplica só os ids listados em `correcoes/aprovados.txt` (ainda vazio) e marca o verbete como corrigido ("rev": 1), sem confundi-lo com os reescritos ("ed": 1). Não foi rodado.
+
+## Propostas que dependem do Miguel
+
+- Tirar do ar ou refazer as 16 páginas de desambiguação (ex.: francisco-alves mostra só "pode se referir a: jogador de futsal"; alberto-da-veiga-guignard diz "Guignard é um sobrenome"). Algumas são assuntos importantes (Francisco Alves, Guignard, Correio da Manhã, Baião) e pedem verbete refeito com a base certa, não remoção.
+- Duplicados: escolher qual fica (ex.: "12 Angry Men" e "12 Homens e uma Sentença (1957)").
+
+## Próximos passos (depois do ok)
+
+1. Publicar o lote-piloto.
+2. Etapa 1 em lotes de 25: corrigir os erros listados, na ordem de prioridade.
+3. Etapa 2 (reescrita) e Etapa 3 (reconferir os reescritos sem pesquisa).

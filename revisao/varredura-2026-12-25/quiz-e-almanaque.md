@@ -1,0 +1,188 @@
+# Quiz e almanaque: itens a corrigir (varredura de 25/12/2026)
+
+## Quiz: livros com título em inglês (conferir título brasileiro em fonte brasileira)
+
+- A Christmas Carol (Charles Dickens)
+- A Connecticut Yankee in King Arthur's Court (Mark Twain)
+- A Farewell to Arms (Ernest Hemingway)
+- A Metamorfose (Franz Kafka)
+- A Modest Proposal (Jonathan Swift)
+- A Moveable Feast (Ernest Hemingway)
+- A Portrait of the Artist as a Young Man (James Joyce)
+- A Room of One's Own (Virginia Woolf)
+- A Study in Scarlet (Arthur Conan Doyle)
+- A Tale of Two Cities (Charles Dickens)
+- A Terra Desolada (T. S. Eliot)
+- A Vindication of the Rights of Woman (Mary Wollstonecraft)
+- Adventures of Huckleberry Finn (Mark Twain)
+- Around the World in Eighty Days (Júlio Verne)
+- Beyond Good and Evil (Friedrich Nietzsche)
+- Charlie and the Chocolate Factory (Roald Dahl)
+- Critique of Pure Reason (Immanuel Kant)
+- Diary of a Madman (Lu Xun)
+- Discourse on the Method (René Descartes)
+- Dream of the Red Chamber (Cao Xueqin)
+- East of Eden (John Steinbeck)
+- For Whom the Bell Tolls (Ernest Hemingway)
+- Green Eggs and Ham (Dr. Seuss)
+- Gulliver's Travels (Jonathan Swift)
+- Heart of Darkness (Joseph Conrad)
+- History of the Peloponnesian War (Tucídides)
+- Homage to Catalonia (George Orwell)
+- Journey to the Centre of the Earth (Júlio Verne)
+- Jude the Obscure (Thomas Hardy)
+- Lady Chatterley's Lover (D. H. Lawrence)
+- Leaves of Grass (Walt Whitman)
+- Light in August (William Faulkner)
+- Love in the Time of Cholera (Gabriel García Márquez)
+- Midnight's Children (Salman Rushdie)
+- Of Mice and Men (John Steinbeck)
+- Romance of the Three Kingdoms (Luo Guanzhong)
+- Sense and Sensibility (Jane Austen)
+- Song of Solomon (Toni Morrison)
+- Sonnets to Orpheus (Rainer Maria Rilke)
+- Sons and Lovers (D. H. Lawrence)
+- Tender Is the Night (F. Scott Fitzgerald)
+- Tess of the d'Urbervilles (Thomas Hardy)
+- The Adventures of Augie March (Saul Bellow)
+- The Adventures of Sherlock Holmes (Arthur Conan Doyle)
+- The Adventures of Tom Sawyer (Mark Twain)
+- The Age of Innocence (Edith Wharton)
+- The Book of Healing (Ibn Sina)
+- The Bronze Horseman (Alexander Pushkin)
+- The Canon of Medicine (Ibn Sina)
+- The Canterbury Tales (Geoffrey Chaucer)
+- The Castle (Franz Kafka)
+- The Cat in the Hat (Dr. Seuss)
+- The Catcher in the Rye (J. D. Salinger)
+- The Chronicles of Narnia (C. S. Lewis)
+- The Death of Ivan Ilyich (Liev Tolstói)
+- The Emperor's New Clothes (Hans Christian Andersen)
+- The General Theory of Employment, Interest and Money (John Maynard Keynes)
+- The Grapes of Wrath (John Steinbeck)
+- The History of the Decline and Fall of the Roman Empire (Edward Gibbon)
+- The Hobbit (J. R. R. Tolkien)
+- The House of Mirth (Edith Wharton)
+- The Hunchback of Notre-Dame (Victor Hugo)
+- The Idiot (Fiódor Dostoiévski)
+- The Left Hand of Darkness (Ursula K. Le Guin)
+- The Library of Babel (Jorge Luis Borges)
+- The Little Mermaid (Hans Christian Andersen)
+- The Lord of the Rings (J. R. R. Tolkien)
+- The Martian Chronicles (Ray Bradbury)
+- The Master and Margarita (Mikhail Bulgakov)
+- The Ones Who Walk Away from Omelas (Ursula K. Le Guin)
+- The Plague (Albert Camus)
+- The Prince (Niccolò Machiavelli)
+- The Prince and the Pauper (Mark Twain)
+- The Raven (Edgar Allan Poe)
+- The Remains of the Day (Kazuo Ishiguro)
+- The Rime of the Ancient Mariner (Samuel Taylor Coleridge)
+- The Satanic Verses (Salman Rushdie)
+- The Snow Queen (Hans Christian Andersen)
+- The Social Contract (Jean-Jacques Rousseau)
+- The Sound and the Fury (William Faulkner)
+- The Stand (Stephen King)
+- The Structure of Scientific Revolutions (Thomas S. Kuhn)
+- The Tale of Genji (Murasaki Shikibu)
+- The Tell-Tale Heart (Edgar Allan Poe)
+- The Tempest (William Shakespeare)
+- The Time Machine (H. G. Wells)
+- The True Story of Ah Q (Lu Xun)
+- The Ugly Duckling (Hans Christian Andersen)
+- The War of the Worlds (H. G. Wells)
+- The Waves (Virginia Woolf)
+- The Wind-Up Bird Chronicle (Haruki Murakami)
+- Through the Looking-Glass (Lewis Carroll)
+- To the Lighthouse (Virginia Woolf)
+- Twenty Thousand Leagues Under the Seas (Júlio Verne)
+- Uncle Tom's Cabin (Harriet Beecher Stowe)
+- Women in Love (D. H. Lawrence)
+- Works and Days (Hesíodo)
+
+## Quiz: óperas e quadros com título em inglês
+
+- A Midsummer Night's Dream
+- Dido and Aeneas
+- Einstein on the Beach
+- Hugh the Drover
+- Kashchey the Deathless
+- King and Charcoal Burner
+- Lady Macbeth of Mtsensk
+- Noye's Fludde
+- Riders to the Sea
+- The Barber of Seville
+- The Devil and Kate
+- The Enchantress
+- The Fair at Sorochyntsi
+- The Fairy-Queen
+- The Fiery Angel
+- The Gambler
+- The Golden Cockerel
+- The Jacobin
+- The Little Sweep
+- The Love for Three Oranges
+- The Magic Flute
+- The Maid of Orleans
+- The Marriage of Figaro
+- The Nightingale
+- The Nose
+- The Oprichnik
+- The Pilgrim's Progress
+- The Prodigal Son
+- The Queen of Spades
+- The Rake's Progress
+- The Rape of Lucretia
+- The Snow Maiden
+- The Tale of Tsar Saltan
+- The Tsar's Bride
+- The Turn of the Screw
+- The Voyage
+- War and Peace
+- Ivan the Terrible and His Son Ivan
+- The Art of Painting
+
+## Almanaque: nomes em inglês ou grafia de Portugal
+
+- rios: Lena River
+- rios: Murray River
+- rios: Shatt al-Arab River
+- rios: Syr Darya River
+- rios: Nelson River
+- rios: Aldan River
+- rios: Pearl River
+- rios: Brazos-Double Mountain Fork-North Fork-Blackwater Draw River
+- rios: Chenab River
+- rios: Don River
+- rios: Kama River
+- rios: Churchill River
+- rios: Beni River
+- rios: Yalong River
+- rios: Han River
+- rios: Yana-Sartang River
+- montanhas: Broad Peak
+- montanhas: Ismoil Somoni Peak
+- ilhas: Gronelândia
+- ilhas: Victoria Island
+- ilhas: Banks Island
+- ilhas: Devon Island
+- ilhas: Alexander Island
+- ilhas: Severny Island
+- ilhas: Berkner Island
+- desertos: Simpson Desert
+- desertos: Gibson Desert
+- desertos: Danakil Desert
+- desertos: Lut Desert
+- países: capital "Tunis" (Túnis), "Helsínquia" (Helsinque), nome "Botswana" (Botsuana)
+
+## Almanaque: inventos com tradução automática ruim (amostra)
+
+- 1453: Primeiro uso em larga escala da Liquação para separar prata de cobre de prata em Nuremberg, Sacro Império Romano
+- 1769: Nicolas-Joseph Cugnot inventa o primeiro veículo a vapor capaz de transportar passageiros, um carro antigo
+- 1940: Pu-239 isótopo (isótopo de plutônio) uma forma de matéria existente com a capacidade de uso como um elemento destrutivo (porque o isótopo tem um aumento exponencial de decaimento físsil espontâneo) dentro de dispositivos nucleares - Glenn Seaborg
+- 1948: O primeiro relógio atômico é desenvolvido no National Bureau of Standards
+- 1950: Bertie the Brain, o primeiro jogo de vídeo game, é exibido ao público na Exposição Nacional Canadense
+- 2001: A Food and Drug Administration aprovou o primeiro adesivo contraceptivo
+- 1778: Antoine Lavoisier (e Joseph Priestley): descoberta de oxigênio levando ao fim da teoria Phlogiston
+
+Frases do dia: as 629 frases e as 533 do quiz apontam para verbetes que existem; a conferência das atribuições fica para a etapa de reescrita.
