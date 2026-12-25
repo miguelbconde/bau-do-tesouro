@@ -54,6 +54,8 @@ Dez verbetes em tradução automática da prioridade 1: neath-the-arizona-skies,
 
 Método: `revisao/INSTRUCOES-REVISAO.md`. Fila de 857 lotes de 25 em `revisao/lotes/` (prioridade 1 primeiro). Cada lote: redator → `edicoes.json`; conferente (outro agente) → `conferido.json`; publicação com `aplicar_lotes.py`. O que o conferente achou e o redator deixou passar fica em "faltou", para uma rodada de limpeza.
 
+Lotes redigidos sem acesso ao original em inglês (cota de consultas esgotada), para segunda passada: 0038, 0042, 0043, 0045, 0046, 0051. Nos conferentes de 0022, 0025, 0028 e 0036 a cota acabou no fim; alguns ajustes foram aprovados pelo contexto.
+
 | Data | Lotes publicados | Verbetes | Edições |
 |---|---|---|---|
 | 25/12 | piloto | 10 | — |
