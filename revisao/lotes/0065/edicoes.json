@@ -1,0 +1,935 @@
+{
+ "edicoes": [
+  {
+   "id": "ancient-elis",
+   "onde": "t",
+   "antes": "Antigo Elis",
+   "depois": "Élida (Grécia Antiga)",
+   "motivo": "forma portuguesa (pt.wikipedia: Élida/Élis)"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "l/0",
+   "antes": "Elis ou Eleia (Elean:; ) foi uma antiga polis (cidade-estado) no noroeste do Peloponeso, na Grécia.",
+   "depois": "Élida, também chamada Elis ou Eleia, foi uma antiga pólis (cidade-estado) no noroeste do Peloponeso, na Grécia.",
+   "motivo": "parênteses vazios; nome em português"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "l/1",
+   "antes": "A polis incluiu o santuário em Olympia, onde os Jogos Olímpicos foram organizados por Elis por mais de 1000 anos, que foi a principal reivindicação de fama da cidade.",
+   "depois": "A pólis incluía o santuário de Olímpia, onde Elis organizou os Jogos Olímpicos por mais de mil anos; era essa a principal fonte da fama da cidade.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/0/0",
+   "antes": "A polis foi delimitada ao nordeste pela Acaia, a leste pela Arcadia, ao sul pela Messenia, e a oeste pelo Mar Jônico. Corresponde aproximadamente à moderna unidade regional de Elis.",
+   "depois": "A pólis era limitada a nordeste pela Acaia, a leste pela Arcádia, ao sul pela Messênia e a oeste pelo mar Jônico. Corresponde aproximadamente à atual unidade regional da Élida.",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/0/1",
+   "antes": "A região é uma das regiões mais agropecuárias do Peloponeso, uma planície com extensas planícies regadas pelos Peneus, Alfeu e outros rios que fluem das terras altas da Arcádia.",
+   "depois": "É uma das regiões mais agrícolas do Peloponeso, com extensas planícies regadas pelo Peneu, pelo Alfeu e por outros rios que descem das terras altas da Arcádia.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/0/2",
+   "antes": "Elis foi capaz de sustentar rebanhos de gado e a criação de cavalos mais do que muitas outras regiões. Os pântanos na costa eram o lar de uma forma única de linho usado para produzir o linho de byssos especialmente fino e tornou-se uma cultura de dinheiro substancial no período imperial.",
+   "depois": "Elis podia sustentar rebanhos de gado e criação de cavalos mais do que muitas outras regiões. Nos pântanos da costa crescia uma variedade única de linho, usada para produzir o bisso, tecido especialmente fino, que no período imperial se tornou uma importante cultura comercial.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/1/0",
+   "antes": "Extensão máxima do território Eleano (7o-4o séculos aC) Elis (4o-2o séculos aC) cedida a Arcadia",
+   "depois": "",
+   "motivo": "legenda de mapa solta, sem sentido"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/1/1",
+   "antes": "Os Eleans traçaram suas raízes até a mítica invasão Dorian.",
+   "depois": "Os habitantes de Elis atribuíam suas origens à mítica invasão dórica.",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "ancient-elis",
+   "onde": "x/2/0",
+   "antes": "No seu auge Elis consistia em quatro distritos: Elis Acroreia (ou Koilē é \"Hollow\", Coele latinizado, Elis), ou Lowland Elis Pisâtis (é \"território de Pisa\") Triphylia (é Triph lía \"País das Três Tribos\").",
+   "depois": "No seu auge, Elis tinha quatro distritos: a Elis propriamente dita, ou Baixa Elis (Koilē, \"oca\", latinizado Coele); a Acroreia; a Pisátide (\"território de Pisa\"); e a Trifília (\"país das três tribos\").",
+   "motivo": "lista embaralhada, lixo 'é'"
+  },
+  {
+   "id": "ann-doran",
+   "onde": "l/0",
+   "antes": "e como atriz em comédias curtas com The Three Stooges e Charley Chase. Ela foi membro inicial da Screen Actors Guild",
+   "depois": "e pelas comédias curtas com os Três Patetas e Charley Chase. Foi uma das primeiras integrantes do Screen Actors Guild, o sindicato dos atores,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ann-doran",
+   "onde": "x/0/0",
+   "antes": "De acordo com uma entrevista de 1979, a atriz fez sua estréia aos 11 anos. Seldom em papéis principais, Doran apareceu em mais de 500 filmes e 1.000 episódios de séries de televisão, como o drama da Guerra Civil Americana Gray Ghost.",
+   "depois": "De acordo com uma entrevista de 1979, a atriz estreou aos 11 anos. Raramente em papéis principais, Doran apareceu em mais de 500 filmes e 1.000 episódios de séries de televisão, como o drama sobre a Guerra Civil Americana The Gray Ghost.",
+   "motivo": "inglês esquecido (Seldom)"
+  },
+  {
+   "id": "ann-dvorak",
+   "onde": "l/1",
+   "antes": "Perguntada sobre como pronunciar o sobrenome adotado, ela disse ao The Literary Digest em 1936: \"Meu nome falso é corretamente pronunciado vor'shack. O D permanece em silêncio. Eu tive um bom tempo com o nome, tendo sido chamado praticamente de tudo, de Balzac a Bickelsrock.\"",
+   "depois": "Perguntada sobre como pronunciar o sobrenome adotado, ela disse à revista The Literary Digest em 1936: \"Meu nome se pronuncia, corretamente, 'vór-chak'. O D é mudo. Já passei por muita coisa com esse nome: fui chamada de quase tudo, de Balzac a Bickelsrock.\"",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ann-dvorak",
+   "onde": "x/0/0",
+   "antes": "Dvorak era filha e única filha da atriz de cinema mudo Anna Lehr e do diretor Edwin McKim. Enquanto em Nova York, ela frequentou o Convento de Santa Catarina. Depois de se mudar para a Califórnia, ela frequentou a Escola de Garotas em Hollywood.",
+   "depois": "Dvorak era a única filha da atriz do cinema mudo Anna Lehr e do diretor Edwin McKim. Em Nova York, estudou no Convento de Santa Catarina. Depois de se mudar para a Califórnia, frequentou a Hollywood School for Girls.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "ann-dvorak",
+   "onde": "x/1/0",
+   "antes": "O casamento de Dvorak com Fenton",
+   "depois": "O casamento de Dvorak com Leslie Fenton",
+   "motivo": "nome não apresentado"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/0",
+   "antes": "Ann Harding (nascida Dorothy Walton Gatley; 7 de agosto de 1902 - 1 de setembro de 1981) foi uma atriz de teatro, cinema, rádio e televisão americana. Harding era um frequentador regular da Broadway e em turnê na década de 1920. Na década de 1930, Harding foi uma das primeiras atrizes a ganhar fama no novo meio de \"fotografias falantes\", e ela foi nomeada para o Oscar de Melhor Atriz em 1931 por seu trabalho em Holiday.",
+   "depois": "Ann Harding (nascida Dorothy Walton Gatley; 7 de agosto de 1902 - 1 de setembro de 1981) foi uma atriz de teatro, cinema, rádio e televisão americana. Nos anos 1920, atuou com frequência na Broadway e em turnês. Na década de 1930, foi uma das primeiras atrizes a ganhar fama no novo cinema falado, e foi indicada ao Oscar de Melhor Atriz em 1931 por seu trabalho em Holiday.",
+   "motivo": "gênero trocado; tradução literal"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/1",
+   "antes": "ela decidiu uma carreira como atriz e se mudou pelo rio Hudson para Nova York. Devido à oposição do pai à escolha de carreira",
+   "depois": "decidiu seguir a carreira de atriz e atravessou o rio Hudson rumo a Nova York. Como o pai se opunha a essa escolha",
+   "motivo": "redação"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/2",
+   "antes": "como leitor de roteiros",
+   "depois": "como leitora de roteiros",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/3",
+   "antes": "Seu trabalho em peças tinha dado a sua notável dicção e presença de palco, e ela foi rapidamente escolhida para papéis de protagonista. No final dos anos 1930, ela estava se tornando estereotipada como a mulher bonita, inocente e abnegada, e o trabalho no cinema tornou-se mais difícil para ela obter. Depois de se casar com o maestro Werner Janssen em 1937, ela trabalhou apenas esporadicamente, com três papéis notáveis vindo em Eyes in the Night (1942), It Happened on Fifth Avenue (1947) e The Man in the Gray Flannel Suit (1956).",
+   "depois": "O trabalho no teatro lhe dera dicção e presença de palco notáveis, e ela logo passou a ser escalada como protagonista. No fim dos anos 1930, estava ficando estereotipada como a mulher bonita, inocente e abnegada, e passou a ter mais dificuldade para conseguir trabalho no cinema. Depois de se casar com o maestro Werner Janssen em 1937, trabalhou só esporadicamente, com três papéis de destaque em Eyes in the Night (1942), It Happened on Fifth Avenue (1947) e The Man in the Gray Flannel Suit (1956).",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/4",
+   "antes": "Ela trabalhou ocasionalmente na televisão entre 1955 e 1965, e ela apareceu em duas peças no início dos anos 1960, retornando ao palco após uma ausência de mais de 30 anos, incluindo a liderança em The Corn is Green em 1964 no Studio Theater em Buffalo, Nova York.",
+   "depois": "Trabalhou ocasionalmente na televisão entre 1955 e 1965 e, no início dos anos 1960, voltou ao palco depois de mais de 30 anos de ausência, em duas peças, entre elas The Corn Is Green, em que fez o papel principal em 1964, no Studio Theater de Buffalo, Nova York.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "l/5",
+   "antes": "Depois de sua aposentadoria em 1965, ela residia em Sherman Oaks, Califórnia, onde morreu em 1981. Harding foi enterrado no Forest Lawn Memorial Park em Hollywood Hills.",
+   "depois": "Depois de se aposentar, em 1965, morou em Sherman Oaks, na Califórnia, onde morreu em 1981. Foi enterrada no Forest Lawn Memorial Park, em Hollywood Hills.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "x/1/0",
+   "antes": "Em 1o de setembro de 1981, Harding morreu aos 79 anos em Sherman Oaks, Califórnia.",
+   "depois": "Em 1º de setembro de 1981, Harding morreu aos 79 anos em Sherman Oaks, na Califórnia.",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "ann-harding",
+   "onde": "x/1/1",
+   "antes": "Ela foi deixada por uma filha, chamada Jane Otto, e quatro netos.",
+   "depois": "Deixou uma filha, Jane Otto, e quatro netos.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "apollonius-of-rhodes",
+   "onde": "l/0",
+   "antes": "Apolônio de Rodes (Apolônios o Rhódios; fl. primeira metade do século III aC) foi um autor grego antigo, mais conhecido pela Argonautica, um poema épico sobre Jason e os Argonauts e sua busca pelo Velocino de Ouro. O poema é um dos poucos exemplos existentes do gênero épico e foi inovador e influente, fornecendo ao Egito ptolemaico um \"mnemônico cultural\" ou nacional \"arquiva de imagens\", e oferecendo aos poetas latinos Virgílio e Caio Valerio Flaco um modelo para seus próprios épicos. Seus outros poemas, que sobrevivem apenas em pequenos fragmentos, diziam respeito aos primórdios ou fundações de cidades, como Alexandria e Cnidus, que eram lugares de interesse para os Ptolomeus, a quem ele serviu como estudioso e bibliotecário na Biblioteca de Alexandria. Uma disputa literária com Calímaco, outro bibliotecário/poeta alexandrino, é um tópico muito discutido pelos estudiosos modernos, pois acredita-se que ele dê alguma visão de sua poesia, embora haja muito pouca evidência de que tenha havido uma disputa entre os dois homens. Na verdade, quase nada se sabe sobre Apolônio e até mesmo sua conexão com Rhodes é assunto de especulação. Uma vez considerado um mero imitador de Homero, e, portanto, um fracasso como poeta, sua reputação foi reforçada por estudos recentes, com ênfase nas características especiais dos poetas helenistas como herdeiros acadêmicos de uma longa tradição literária escrita em um momento único da história.",
+   "depois": "Apolônio de Rodes (em grego, Apollṓnios ho Rhódios; viveu na primeira metade do século 3 a.C.) foi um autor grego antigo, mais conhecido pela Argonáutica, poema épico sobre Jasão e os Argonautas e sua busca pelo Velocino de Ouro. O poema é um dos poucos exemplos do gênero épico que chegaram até nós e foi inovador e influente: deu ao Egito ptolomaico uma \"memória cultural\", um \"arquivo de imagens\" nacional, e serviu de modelo aos poetas latinos Virgílio e Valério Flaco para seus próprios épicos. Seus outros poemas, que só sobrevivem em pequenos fragmentos, tratavam das origens e fundações de cidades, como Alexandria e Cnido, lugares de interesse para os Ptolomeus, a quem ele serviu como estudioso e bibliotecário na Biblioteca de Alexandria. Uma suposta disputa literária com Calímaco, outro poeta e bibliotecário alexandrino, é tema muito discutido pelos estudiosos modernos, por lançar alguma luz sobre a poesia de ambos, embora haja pouquíssima prova de que essa disputa tenha existido. Na verdade, quase nada se sabe sobre Apolônio, e até sua ligação com Rodes é assunto de especulação. Antes considerado mero imitador de Homero, e portanto um poeta fracassado, ganhou prestígio com estudos recentes, que destacam as características próprias dos poetas helenísticos como herdeiros eruditos de uma longa tradição literária, escrevendo num momento único da história.",
+   "motivo": "nomes em inglês; tradução literal"
+  },
+  {
+   "id": "apollonius-of-rhodes",
+   "onde": "f/Nascimento",
+   "antes": "Early 3rd century BC",
+   "depois": "Início do século 3 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "apollonius-of-rhodes",
+   "onde": "f/Morte",
+   "antes": "Late 3rd century BC",
+   "depois": "Fim do século 3 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "apollonius-of-rhodes",
+   "onde": "f/Local de nascimento",
+   "antes": "Alexandria ou Naucratis",
+   "depois": "Alexandria ou Náucratis",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "apollonius-of-rhodes",
+   "onde": "f/Local da morte",
+   "antes": "Rhodes ou Alexandria",
+   "depois": "Rodes ou Alexandria",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "aqueduct-bridge",
+   "onde": "l/0",
+   "antes": "Aquedutos são pontes construídas para transportar cursos de água através de lacunas, como vales ou ravinas. O termo aqueduto também pode ser usado para se referir a todo o curso de água, bem como a ponte. Grandes aquedutos navegáveis são usados como ligações de transporte para barcos ou navios. Os aquedutos devem atravessar uma travessia no mesmo nível que os cursos de água em cada extremidade. A palavra é derivada do latim aqua (\"água\") e ducere (\"liderar\"), portanto significa \"líder de água\". Uma versão moderna de um aqueduto é uma ponte de gasoduto. Eles podem assumir a forma de túneis, redes de canais de superfície e canais, tubos de argila cobertos ou pontes monumentais.",
+   "depois": "Aquedutos são pontes construídas para levar cursos de água através de depressões, como vales ou ravinas. O termo aqueduto também pode designar todo o curso de água, além da ponte. Grandes aquedutos navegáveis servem de ligação para barcos ou navios. O aqueduto precisa vencer o vão no mesmo nível dos cursos de água em cada extremidade. A palavra vem do latim aqua (\"água\") e ducere (\"conduzir\"); significa, portanto, \"condutor de água\". Uma versão moderna do aqueduto é a ponte de tubulação. Em sentido amplo, os aquedutos podem ter a forma de túneis, redes de canais na superfície, tubos de barro cobertos ou pontes monumentais.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "aqueduct-bridge",
+   "onde": "x/0/0",
+   "antes": "por volta de 2000 a.C..",
+   "depois": "por volta de 2000 a.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "aqueduct-bridge",
+   "onde": "x/0/1",
+   "antes": "No século VII aC,",
+   "depois": "No século 7 a.C.,",
+   "motivo": "século em arábico; a.C."
+  },
+  {
+   "id": "ares",
+   "onde": "l/0",
+   "antes": "Ares é o deus grego da guerra e da coragem. Ele é um dos Doze Olimpianos, e filho de Zeus e Hera. Muitos gregos eram ambivalentes com ele. Ele incorpora o valor físico necessário para o sucesso na guerra, mas também pode personificar a brutalidade e a sede de sangue, em contraste com sua irmã Athena, cujas funções marciais incluem estratégia militar e generalização. Uma associação com Ares dota lugares, objetos e outras divindades com uma qualidade selvagem, perigosa ou militarizada.",
+   "depois": "Ares é o deus grego da guerra e da coragem. É um dos Doze Olímpicos, filho de Zeus e Hera. Muitos gregos tinham sentimentos ambíguos em relação a ele. Ares encarna a bravura física necessária para o sucesso na guerra, mas também pode personificar a brutalidade e a sede de sangue, em contraste com sua irmã Atena, cujas funções guerreiras incluem a estratégia militar e a arte do comando. A associação com Ares dá a lugares, objetos e outras divindades um caráter selvagem, perigoso ou militarizado.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ares",
+   "onde": "l/1",
+   "antes": "Embora o nome de Ares mostre suas origens como micênica, sua reputação de selvageria foi pensada por alguns para refletir suas prováveis origens como uma divindade trácio. Algumas cidades na Grécia e várias na Ásia Menor realizaram festivais anuais para atacá-lo e detê-lo como seu protetor. Em partes da Ásia Menor, ele era uma divindade oracular. Ainda mais longe da Grécia, os citas foram ditos para matar ritualmente um em cem prisioneiros de guerra como uma oferta ao seu equivalente de Ares. A crença posterior de que os antigos espartanos ofereceram sacrifício humano a Ares deve mais à mítica pré-história, mal-entendidos e reputação do que à realidade.",
+   "depois": "Embora o nome de Ares revele origem micênica, alguns estudiosos pensaram que sua fama de selvageria refletia uma provável origem como divindade trácia. Algumas cidades da Grécia e várias da Ásia Menor faziam festivais anuais para amarrá-lo e retê-lo como seu protetor. Em partes da Ásia Menor, ele era uma divindade oracular. Mais longe da Grécia, dizia-se que os citas matavam ritualmente um em cada cem prisioneiros de guerra como oferenda ao seu equivalente de Ares. A crença posterior de que os antigos espartanos ofereciam sacrifícios humanos a Ares deve mais à pré-história mítica, a mal-entendidos e à reputação do que à realidade.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ares",
+   "onde": "l/2",
+   "antes": "Na Guerra de Tróia, Afrodite, protetor de Tróia,",
+   "depois": "Na Guerra de Troia, Afrodite, protetora de Troia,",
+   "motivo": "gênero; grafia"
+  },
+  {
+   "id": "ares",
+   "onde": "l/2",
+   "antes": "Mais famosa, quando",
+   "depois": "No episódio mais famoso, quando",
+   "motivo": "redação"
+  },
+  {
+   "id": "ares",
+   "onde": "f/Cônjuge",
+   "antes": "Aphrodite",
+   "depois": "Afrodite",
+   "motivo": "nome em inglês"
+  },
+  {
+   "id": "asclepius",
+   "onde": "t",
+   "antes": "Asclepius",
+   "depois": "Asclépio",
+   "motivo": "forma portuguesa usada no próprio texto"
+  },
+  {
+   "id": "asclepius",
+   "onde": "l/0",
+   "antes": "Asclépio é um herói e deus da medicina na religião e mitologia grega antiga. Ele é filho de Apolo e Coronis, ou Arsinoe, ou de Apolo sozinho. Asclépio representa o aspecto curativo das artes médicas; suas filhas, a, são: Hygieia (\"Saúde, Saúde\"), Iaso (de é \"cura, recuperação, recuperação\", a deusa da recuperação da doença), Aceso (de é \"cura\", a deusa do processo de cura), Aegle (a deusa da boa saúde) e Panacea (a deusa do remédio universal). Ele também tem vários filhos. Ele era associado ao deus romano/etrusco Vediovis e ao egípcio Imhotep. A vara de Asclépio, uma equipe enroscada de cobras (muitas vezes confundida com o caduceu de Hermes) continua sendo um símbolo da medicina hoje. Os médicos e assistentes que serviram a este deus eram conhecidos como os Terapeutas de Asclepius.",
+   "depois": "Asclépio é um herói e deus da medicina na religião e na mitologia da Grécia antiga. É filho de Apolo e de Corônis, ou de Arsínoe, ou só de Apolo. Asclépio representa o aspecto curativo da medicina; suas filhas são Higeia (\"saúde\"), Iaso (a deusa da recuperação das doenças), Aceso (a deusa do processo de cura), Egle (a deusa da boa saúde) e Panaceia (a deusa do remédio universal). Ele também tem vários filhos. Era associado ao deus romano e etrusco Vediovis e ao egípcio Imhotep. O bastão de Asclépio, com uma serpente enrolada (muitas vezes confundido com o caduceu de Hermes), continua sendo um símbolo da medicina. Os médicos e auxiliares a serviço desse deus eram chamados de Terapeutas de Asclépio.",
+   "motivo": "lixo ('a,', 'de é'); tradução literal"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/0/0",
+   "antes": "A etimologia do nome é desconhecida. Em sua versão revisada de Griechisches etymologisches Wörterbuch (Dicionário Etimológico Grego), R. S. P. Beekes dá este resumo das diferentes tentativas:",
+   "depois": "A etimologia do nome é desconhecida. Na versão revisada do Griechisches etymologisches Wörterbuch (Dicionário Etimológico Grego), R. S. P. Beekes resume as diversas tentativas de explicá-lo.",
+   "motivo": "frase cortada (dois-pontos sem continuação)"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/0/1",
+   "antes": "Beekes sugeriu um proto-forma pré-grega (a)-syklap-.",
+   "depois": "Beekes sugeriu uma protoforma pré-grega *(a)-syklap-.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/0/2",
+   "antes": "Seu nome pode significar \"cortar\" de uma história sobre seu nascimento.",
+   "depois": "Seu nome talvez signifique \"cortar\", alusão à história de seu nascimento.",
+   "motivo": "redação"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/1/h",
+   "antes": "Epitetos",
+   "depois": "Epítetos",
+   "motivo": "acento"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/1/0",
+   "antes": "Ele compartilhou com Apolo o epíteto Paean (\"o Curador\"). Ele era chamado de Aurônio, derivado de um templo que ele tinha em Aulon, um vale na antiga Messenia.",
+   "depois": "Ele compartilhava com Apolo o epíteto Peã (\"o que cura\"). Era chamado de Aulônio, por causa de um templo que tinha em Aulon, um vale da antiga Messênia.",
+   "motivo": "nome incoerente com Aulon; grafia"
+  },
+  {
+   "id": "asclepius",
+   "onde": "x/2/0",
+   "antes": "Apolo nomeou o bebê resgatado \"Asclepius\" e o criou por um tempo, e ensinou-lhe muitas coisas sobre medicina. No entanto, como seu meio-irmão, Aristeu, Asclépio teve sua educação formal sob o centauro Chiron que o instruiu na arte da medicina.",
+   "depois": "Apolo deu ao bebê resgatado o nome de Asclépio, criou-o por algum tempo e ensinou-lhe muitas coisas sobre medicina. Mas, como seu meio-irmão Aristeu, Asclépio recebeu sua educação formal do centauro Quíron, que o instruiu na arte da medicina.",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "t",
+   "antes": "Aulus Gellius",
+   "depois": "Aulo Gélio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "l/0",
+   "antes": "Aulus Gellius (c. 125 depois de 180 d.C.) foi um autor e gramático romano, que provavelmente nasceu e certamente cresceu em Roma. Ele foi educado em Atenas, depois disso ele voltou para Roma. Ele é famoso por suas Noites Áticas, um livro comum, ou compilação de notas sobre gramática, filosofia, história, antiquarianismo e outros assuntos, preservando fragmentos das obras de muitos autores que poderiam ser desconhecidos hoje.",
+   "depois": "Aulo Gélio (c. 125 – depois de 180 d.C.) foi um autor e gramático romano que provavelmente nasceu e com certeza cresceu em Roma. Estudou em Atenas e depois voltou a Roma. É famoso por suas Noites Áticas, uma coletânea de anotações sobre gramática, filosofia, história, antiguidades e outros assuntos, que preserva fragmentos de obras de muitos autores que de outro modo seriam hoje desconhecidos.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "x/0/0",
+   "antes": "Manuscritos medievais do Noctes Atticae comumente deram o nome do autor na forma de \"Agelius\", que é usado por Prisciano; Lactantius, Servius e Santo Agostinho tinham \"A. Gellius\". Estudiosos do Renascimento em diante debateram calorosamente qual dos dois nomes transmitidos está correto (o outro sendo presumivelmente uma corrupção) antes de se decidir sobre o último dos dois nos tempos modernos.",
+   "depois": "Os manuscritos medievais das Noites Áticas costumam dar o nome do autor na forma \"Agellius\", usada por Prisciano; Lactâncio, Sérvio e Santo Agostinho tinham \"A. Gellius\". Do Renascimento em diante, os estudiosos debateram com ardor qual das duas formas transmitidas é a correta (a outra sendo, presumivelmente, uma corrupção), até se fixarem na segunda, nos tempos modernos.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "x/1/0",
+   "antes": "A única fonte para a vida de Aulus Gellius são os detalhes registrados em seus próprios escritos. Evidências internas apontam que Gellius nasceu entre 125 e 128. Ele era de boa família e conexões, e provavelmente nasceu e certamente cresceu em Roma. Ele participou dos Jogos Pítios no ano 147, e residiu por um período considerável em Atenas. Gellius estudou retórica sob Titus Castricius e Sulpicius Apolinário; filosofia sob Calvisius Taurus e Peregrinus Proteus; e também apreciou a amizade e instrução de Favorinus, Herodes Atticus e Fronto.",
+   "depois": "A única fonte sobre a vida de Aulo Gélio são os detalhes registrados em seus próprios escritos. Indícios internos apontam que ele nasceu entre 125 e 128. Era de boa família e bem relacionado, e provavelmente nasceu e com certeza cresceu em Roma. Assistiu aos Jogos Píticos no ano 147 e morou por um bom tempo em Atenas. Estudou retórica com Tito Castrício e Sulpício Apolinário, e filosofia com Calvísio Tauro e Peregrino Proteu; também desfrutou da amizade e dos ensinamentos de Favorino, Herodes Ático e Frontão.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "f/Nascimento",
+   "antes": "c. 125 AD",
+   "depois": "c. 125 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "aulus-gellius",
+   "onde": "f/Morte",
+   "antes": "c. 180 AD",
+   "depois": "c. 180 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "l/0",
+   "antes": "Babes in Toyland é um filme de Natal de Laurel e Hardy, lançado em 30 de novembro de 1934. O filme também é conhecido pelos títulos alternativos Laurel e Hardy em Toyland, Revenge Is Sweet (o título de reedição europeu de 1948) e March of the Wooden Soldiers (nos Estados Unidos), uma versão resumida de 73 minutos.",
+   "depois": "Babes in Toyland é um filme de Natal da dupla O Gordo e o Magro (Stan Laurel e Oliver Hardy), lançado em 30 de novembro de 1934. O filme também é conhecido pelos títulos alternativos Laurel and Hardy in Toyland, Revenge Is Sweet (título do relançamento europeu de 1948) e March of the Wooden Soldiers (nos Estados Unidos, numa versão reduzida de 73 minutos).",
+   "motivo": "redação; nome brasileiro da dupla"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "l/1",
+   "antes": "Baseado na popular opereta de Victor Herbert Babes em Toyland, o filme foi produzido por Hal Roach, dirigido por Gus Meins e Charles Rogers, e distribuído pela Metro-Goldwyn-Mayer. Há duas versões coloridas de computador entre The Samuel Goldwyn Company em 1991 e Legend Films em 2006.",
+   "depois": "Baseado na popular opereta Babes in Toyland, de Victor Herbert, o filme foi produzido por Hal Roach, dirigido por Gus Meins e Charles Rogers e distribuído pela Metro-Goldwyn-Mayer. Existem duas versões colorizadas por computador: uma da Samuel Goldwyn Company, de 1991, e outra da Legend Films, de 2006.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "l/2",
+   "antes": "habitada por Mother Goose (Virginia Karns)",
+   "depois": "habitada pela Mamãe Gansa (Virginia Karns)",
+   "motivo": "nome em inglês"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Direção",
+   "antes": "Gus Meins Charles Rogers",
+   "depois": "Gus Meins, Charles Rogers",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Roteiro",
+   "antes": "Frank Butler Nick Grinde",
+   "depois": "Frank Butler, Nick Grinde",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Elenco",
+   "antes": "Stan Laurel Oliver Hardy Charlotte Henry",
+   "depois": "Stan Laurel, Oliver Hardy, Charlotte Henry",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Música",
+   "antes": "Victor Herbert Glen MacDonough Harry Jackson",
+   "depois": "Victor Herbert, Glen MacDonough, Harry Jackson",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Fotografia",
+   "antes": "Francis Corby Art Lloyd",
+   "depois": "Francis Corby, Art Lloyd",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "babes-in-toyland-2",
+   "onde": "f/Estúdio",
+   "antes": "Hal Roach Studios Metro-Goldwyn-Mayer",
+   "depois": "Hal Roach Studios, Metro-Goldwyn-Mayer",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/0/0",
+   "antes": "e Barbara Rose (Peixes), que era uma primeira geração tcheca-americana.",
+   "depois": "e de Barbara Rose, americana de origem tcheca, de primeira geração.",
+   "motivo": "sobrenome traduzido ('Peixes'); redação"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/1/0",
+   "antes": "Bedford interpretou Andre em Mulher em Julgamento de Ayn Rand (mais conhecido como Noite de 16 de janeiro) quando abriu no Hollywood Playhouse em 22 de outubro de 1934.",
+   "depois": "Bedford interpretou a personagem Andre em Woman on Trial, peça de Ayn Rand (mais conhecida como Night of January 16th), quando ela estreou no Hollywood Playhouse, em 22 de outubro de 1934.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/2/0",
+   "antes": "mas se casaram em 1930",
+   "depois": "mas voltaram a se casar em 1930",
+   "motivo": "sentido"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/2/0",
+   "antes": "com seu amigo Wallace Beery",
+   "depois": "com o amigo Wallace Beery",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/2/1",
+   "antes": "O terceiro e mais longo casamento de Bedford foi com o ator Terry Spencer. Eles se casaram de 1940 até sua morte em 1954.",
+   "depois": "O terceiro e mais longo casamento de Bedford foi com o ator Terry Spencer. Ficaram casados de 1940 até a morte dele, em 1954.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/3/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "barbara-bedford",
+   "onde": "x/3/0",
+   "antes": "usando o nome Violet Spencer como ela trabalhou em vendas a retalho.",
+   "depois": "usando o nome Violet Spencer, e trabalhou no comércio varejista.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "barbara-bel-geddes",
+   "onde": "l/0",
+   "antes": "artista e autora infantil",
+   "depois": "artista e autora de livros infantis",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-bel-geddes",
+   "onde": "x/0/h",
+   "antes": "Vida precoce e pessoal.",
+   "depois": "Infância e vida pessoal",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "barbara-bel-geddes",
+   "onde": "x/0/0",
+   "antes": "filha de Helen Belle (nascida Schneider; 1891-1838) e do designer de palco e industrial Norman Bel Geddes",
+   "depois": "filha de Helen Belle (nascida Schneider) e do cenógrafo e designer industrial Norman Bel Geddes",
+   "motivo": "datas impossíveis; redação"
+  },
+  {
+   "id": "barbara-bel-geddes",
+   "onde": "x/0/0",
+   "antes": "eles criaram o sobrenome Bel Geddes combinando seu nome do meio com Geddes",
+   "depois": "os dois criaram o sobrenome Bel Geddes, combinando o nome do meio dela com Geddes",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "barbara-bel-geddes",
+   "onde": "x/0/0",
+   "antes": "(né Schreuer)",
+   "depois": "(nascido Schreuer)",
+   "motivo": "francês solto"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "t",
+   "antes": "Batalha de Issus",
+   "depois": "Batalha de Isso",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "l/0",
+   "antes": "A Batalha de Issus (também Issos) ocorreu no sul da Anatólia, em 5 de novembro de 333 a.C., entre a Liga Helênica liderada por Alexandre, o Grande e o Império Aquemênida (ou persa), liderado por Dario III. Foi a segunda grande batalha na invasão do império persa por Alexandre, e o primeiro encontro entre Dario III e Alexandre, o Grande. A batalha resultou nas tropas macedônias derrotando as forças persas. Darius foi forçado a fugir, deixando para trás sua família e tesouro que foram capturados por Alexander.",
+   "depois": "A Batalha de Isso (também Issos) ocorreu no sul da Anatólia, em 5 de novembro de 333 a.C., entre a Liga Helênica, liderada por Alexandre, o Grande, e o Império Aquemênida (ou persa), liderado por Dario III. Foi a segunda grande batalha da invasão do Império Persa por Alexandre e o primeiro confronto entre Dario III e Alexandre, o Grande. As tropas macedônias derrotaram as forças persas. Dario foi obrigado a fugir, deixando para trás a família e o tesouro, que foram capturados por Alexandre.",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "l/1",
+   "antes": "Depois que a Liga Helénica derrotou os sátrapas persas da Ásia Menor, que foram liderados pelo mercenário grego Memnon de Rodes na Batalha do Granicus, Dario assumiu o comando pessoal de seu exército. Ele reuniu reforços e começou a liderar seus homens em uma marcha surpresa atrás do avanço helênico, a fim de cortar sua linha de abastecimento. Alexander foi forçado a se contra-marcha, e o cenário estava pronto para a batalha perto da foz do rio Pinarus e da cidade de Issus.",
+   "depois": "Depois que a Liga Helênica derrotou os sátrapas persas da Ásia Menor, liderados pelo mercenário grego Mêmnon de Rodes, na Batalha do Grânico, Dario assumiu o comando pessoal de seu exército. Reuniu reforços e conduziu seus homens numa marcha de surpresa pela retaguarda do avanço helênico, para cortar sua linha de abastecimento. Alexandre foi obrigado a dar meia-volta, e armou-se o cenário para a batalha perto da foz do rio Pínaro e da cidade de Isso.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "x/0/0",
+   "antes": "Há muito debate sobre os motivos de Alexandre e Dario precedendo Issus. Uma perspectiva moderna, baseada em Curtius, é que Darius foi forçado a mover acampamento para terreno que favoreceu Alexander porque Alexander estava lutando defensivamente devido a uma recomendação de seu conselho de guerra e Parmenion. O grande exército de Darius não podia ser apoiado no campo durante o inverno e suas cidades na Fenícia já estavam em agitação com a chegada de Alexandre. Darius foi forçado a mover seu grande exército para um pequeno campo de batalha, em grande parte para a vantagem da força menor de Alexander.",
+   "depois": "Há muito debate sobre os motivos de Alexandre e Dario antes de Isso. Uma visão moderna, baseada em Cúrcio, é que Dario foi obrigado a levar o acampamento para um terreno que favorecia Alexandre, porque este, por recomendação de seu conselho de guerra e de Parmênio, estava lutando na defensiva. O grande exército de Dario não podia ser sustentado em campanha durante o inverno, e suas cidades na Fenícia já estavam agitadas com a chegada de Alexandre. Dario foi obrigado a levar seu grande exército para um campo de batalha pequeno, o que favoreceu muito a força menor de Alexandre.",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "f/Local",
+   "antes": "Issus, Anatólia",
+   "depois": "Isso, Anatólia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "battle-of-issus",
+   "onde": "f/Data",
+   "antes": "November 5, 333 BC",
+   "depois": "5 de novembro de 333 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-philippi",
+   "onde": "l/0",
+   "antes": "foi a batalha final na guerra civil dos Libertadores",
+   "depois": "foi a batalha final da Guerra Civil dos Libertadores",
+   "motivo": "redação"
+  },
+  {
+   "id": "battle-of-philippi",
+   "onde": "l/1",
+   "antes": "A batalha, envolvendo até 200 mil homens em uma das maiores guerras civis romanas, consistia em dois compromissos no oeste da antiga cidade de Filipos. A primeira ocorreu na primeira semana de outubro; Brutus enfrentou Otaviano, e as forças de Antônio lutaram contra as de Cássio. Os exércitos romanos lutaram mal, com baixa disciplina, coordenação tática inexistente, e falta de comando amador, sem nenhum dos lados capaz de explorar oportunidades como eles desenvolveram. No começo, Brutus empurrou Octavian e entrou no acampamento de suas legiões. No entanto, ao sul, Cassius foi derrotado por Antônio e morreu por suicídio depois de ouvir um relato falso de que Brutus também havia falhado. Brutus reuniu as tropas restantes de Cássio, e ambos os lados ordenaram que seu exército se retirasse para seus campos com seus despojos. A batalha foi essencialmente um empate, mas pelo suicídio de Cassius. Um segundo encontro, em 23 de outubro, terminou com as forças de Brutus depois de uma batalha difícil. Ele tirou a própria vida, deixando o triunvirato no controle da República Romana.",
+   "depois": "A batalha, que envolveu até 200 mil homens numa das maiores guerras civis romanas, consistiu em dois confrontos a oeste da antiga cidade de Filipos. O primeiro ocorreu na primeira semana de outubro: Bruto enfrentou Otaviano, e as forças de Antônio lutaram contra as de Cássio. Os exércitos romanos lutaram mal, com pouca disciplina, nenhuma coordenação tática e comandantes inexperientes, quase amadores; nenhum dos lados conseguiu aproveitar as oportunidades à medida que surgiam. No começo, Bruto repeliu Otaviano e entrou no acampamento de suas legiões. Mas, ao sul, Cássio foi derrotado por Antônio e se suicidou ao receber a falsa notícia de que Bruto também havia fracassado. Bruto reuniu as tropas restantes de Cássio, e os dois lados mandaram seus exércitos recuar para os acampamentos com os despojos. A batalha foi essencialmente um empate, não fosse o suicídio de Cássio. Um segundo confronto, em 23 de outubro, liquidou as forças de Bruto depois de uma luta dura. Bruto se matou, deixando o triunvirato no controle da República Romana.",
+   "motivo": "nomes em inglês; tradução literal"
+  },
+  {
+   "id": "battle-of-philippi",
+   "onde": "f/Data",
+   "antes": "3 and 23 October 42 BC",
+   "depois": "3 e 23 de outubro de 42 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "t",
+   "antes": "Batalha de Allia",
+   "depois": "Batalha do Ália",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "l/0",
+   "antes": "A Batalha de Allia foi travada entre os Senones - uma tribo gaulesa liderada por Brennus, que havia invadido o norte da Itália - e a República Romana.",
+   "depois": "A Batalha do Ália foi travada entre os sênones, uma tribo gaulesa liderada por Breno que havia invadido o norte da Itália, e a República Romana.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "l/1",
+   "antes": "A batalha foi travada na confluência do rio Tibre e Allia brook, 11 milhas romanas (16 km, 10 milhas) ao norte de Roma. Os romanos foram derrotados e Roma foi saqueada pelos Senones.",
+   "depois": "A batalha foi travada na confluência do rio Tibre com o riacho Ália, 11 milhas romanas (16 km) ao norte de Roma. Os romanos foram derrotados, e Roma foi saqueada pelos sênones.",
+   "motivo": "inglês solto (brook); unidade repetida"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "l/2",
+   "antes": "O dies Alliensis ('Dia do Allia') era considerado um dia mal-ordenado no calendário romano, e tratado como um dies religiosus em que a atividade pública e ritual foi evitada. Embora autores posteriores como Livy o apresentem como um tabu cívico duradouro, a tradição só é atestada a partir do século I a.C. e provavelmente reflete a reconstrução posterior, em vez da observância contínua do século IV ao século I d.C.",
+   "depois": "O dies Alliensis (\"dia do Ália\") era considerado um dia nefasto no calendário romano e tratado como dies religiosus, em que se evitavam atividades públicas e rituais. Embora autores posteriores, como Lívio, o apresentem como um tabu cívico duradouro, a tradição só é atestada a partir do século 1 a.C. e provavelmente reflete uma reconstrução posterior, e não uma observância contínua do século 4 ao século 1 a.C.",
+   "motivo": "tradução literal; 'd.C.' contradiz o contexto (batalha em 390/387 a.C.)"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "x/0/0",
+   "antes": "A data da batalha tem sido tradicionalmente dada como 390 a.C. na cronologia varrônica, com base em um relato da batalha pelo historiador romano Lívio. Plutarco observou que a batalha ocorreu \"logo após o solstício de verão, quando a lua estava perto da plena... um pouco mais de trezentos e sessenta anos desde a fundação [de Roma]\", ou pouco depois de 393 a.C.. O historiador grego Políbio usou um sistema de datação grego para derivar a batalha como tendo ocorrido em 387 a.C.. Historiadores modernos consideram que 387 a.C. é a data mais provável.",
+   "depois": "A data da batalha é tradicionalmente dada como 390 a.C., na cronologia varroniana, com base no relato do historiador romano Lívio. Plutarco observou que a batalha ocorreu \"logo após o solstício de verão, quando a lua estava quase cheia... pouco mais de trezentos e sessenta anos depois da fundação [de Roma]\", ou seja, pouco depois de 393 a.C. O historiador grego Políbio usou um sistema de datação grego e chegou a 387 a.C. Os historiadores modernos consideram 387 a.C. a data mais provável.",
+   "motivo": "pontos duplos; redação"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "f/Local",
+   "antes": "Rio Allia, perto de Roma",
+   "depois": "Rio Ália, perto de Roma",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "battle-of-the-allia",
+   "onde": "f/Data",
+   "antes": "387 BC (probable), 390 BC (traditional)",
+   "depois": "387 a.C. (provável); 390 a.C. (tradicional)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "ben-johnson",
+   "onde": "l/1",
+   "antes": "Filho de um fazendeiro de Oklahoma, Johnson chegou a Hollywood para entregar uma remessa de cavalos para um filme. Ele trabalhou como dublê e estrangulador de cavalos, antes de entrar em ação com a ajuda de John Ford. Sua maneira de ser e sua habilidade de cavalgar trouxeram autenticidade aos seus muitos papéis nos ocidentais.",
+   "depois": "Filho de um fazendeiro de Oklahoma, Johnson chegou a Hollywood para entregar uma remessa de cavalos para um filme. Trabalhou como dublê e tratador de cavalos antes de passar a atuar, com a ajuda de John Ford. Seu jeito e sua habilidade de cavaleiro deram autenticidade a seus muitos papéis em faroestes.",
+   "motivo": "'estrangulador de cavalos' (wrangler); 'ocidentais'"
+  },
+  {
+   "id": "ben-johnson",
+   "onde": "l/2",
+   "antes": "Um retrato elegíaco de um ex-proprietário de teatro de cowboy no drama de amadurecimento The Last Picture Show ganhou Johnson o Oscar de 1971, o BAFTA Award e o Globo de Ouro de Melhor Ator Coadjuvante. Além de sua carreira no cinema, ele ganhou o Campeonato Mundial de Roping da Associação de Cowboys de 1953 (RCA), e foi introduzido no Hall da Fama do ProRodeo em 1979.",
+   "depois": "Seu retrato elegíaco de um ex-caubói dono de um cinema, no drama de amadurecimento The Last Picture Show, deu a Johnson o Oscar de Melhor Ator Coadjuvante de 1971, além do BAFTA e do Globo de Ouro na mesma categoria. Fora do cinema, ele venceu em 1953 o campeonato mundial de laço da Rodeo Cowboys Association (RCA) e entrou para o Hall da Fama do ProRodeo em 1979.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "ben-johnson",
+   "onde": "x/0/0",
+   "antes": "O casamento de Johnson com Carol Elaine Jones durou até sua morte em 27 de março de 1994. Eles não tinham filhos. Ela era filha do notável escroto de cavalos de Hollywood Clarence \"Fat\" Jones. Johnson continuou a trabalhar quase firmemente até sua morte.",
+   "depois": "O casamento de Johnson com Carol Elaine Jones durou até a morte dela, em 27 de março de 1994. Eles não tiveram filhos. Ela era filha do célebre tratador de cavalos de Hollywood Clarence \"Fat\" Jones. Johnson continuou trabalhando quase sem parar até morrer.",
+   "motivo": "absurdo ('escroto de cavalos'); ambiguidade"
+  },
+  {
+   "id": "ben-johnson",
+   "onde": "f/Ocupação",
+   "antes": "Ator, dublê, cowboy de rodeio",
+   "depois": "Ator, dublê, caubói de rodeio",
+   "motivo": "grafia"
+  },
+  {
+   "id": "bert-lytell",
+   "onde": "l/0",
+   "antes": "Bertram Mortimer Lytell (24 de fevereiro de 1885 - 28 de setembro de 1954) foi um ator americano no teatro e no cinema durante a era do cinema mudo e os primeiros talkies. Ele estrelou em filmes românticos, melodrama e aventura.",
+   "depois": "Bertram Mortimer Lytell (24 de fevereiro de 1885 - 28 de setembro de 1954) foi um ator americano de teatro e cinema na era do cinema mudo e no início do cinema falado. Estrelou filmes românticos, melodramas e filmes de aventura.",
+   "motivo": "inglês solto (talkies)"
+  },
+  {
+   "id": "bert-lytell",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origens",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "bert-lytell",
+   "onde": "x/0/0",
+   "antes": "Nascido em Nova York, Lytell era filho de Blanche Mortimer e ator, autor e produtor William H. Lytell. A mãe dele era atriz antes de se casar, e o pai e o avô eram atores. Lytell deixou o Upper Canada College aos 16 anos para se tornar ator.",
+   "depois": "Nascido em Nova York, Lytell era filho de Blanche Mortimer e do ator, autor e produtor William H. Lytell. A mãe havia sido atriz antes de se casar, e o pai e o avô eram atores. Lytell deixou o Upper Canada College aos 16 anos para se tornar ator.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bert-lytell",
+   "onde": "f/Morte",
+   "antes": "28 de setembro de 1954 (aged 69)",
+   "depois": "28 de setembro de 1954 (69 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bert-lytell",
+   "onde": "f/Cônjuge",
+   "antes": "Evelyn VaughnClaire Windsor",
+   "depois": "Evelyn Vaughn, Claire Windsor",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "brian-keith",
+   "onde": "l/0",
+   "antes": "o filme da família Disney The Parent Trap",
+   "depois": "o filme familiar da Disney The Parent Trap",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "brian-keith",
+   "onde": "l/0",
+   "antes": "na qual ele retratou o presidente",
+   "depois": "na qual interpretou o presidente",
+   "motivo": "redação"
+  },
+  {
+   "id": "brian-keith",
+   "onde": "l/1",
+   "antes": "Hardcastle e McCormick",
+   "depois": "Hardcastle and McCormick",
+   "motivo": "título original"
+  },
+  {
+   "id": "brian-keith",
+   "onde": "l/1",
+   "antes": "Ele também estrelou o Brian Keith Show, que foi ao ar na NBC de 1972 a 1974, onde interpretou um pediatra que operou uma clínica gratuita em Oahu, e na série de comédia da CBS Heartland.",
+   "depois": "Também estrelou The Brian Keith Show, exibido pela NBC de 1972 a 1974, em que interpretava um pediatra que mantinha uma clínica gratuita em Oahu, e a série cômica Heartland, da CBS.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "brindisi",
+   "onde": "l/0",
+   "antes": "trabalhos químicos",
+   "depois": "indústria química",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "brindisi",
+   "onde": "x/0/0",
+   "antes": "O nome Brindisi deriva do latim Brundisium, que em si vem através da Brentesion grega (é) da Brention messapic, que significa \"cabeça de um veado\". Isso provavelmente se refere à forma do porto natural, que se assemelha à cabeça ou chifres de um veado.",
+   "depois": "O nome Brindisi deriva do latim Brundisium, que por sua vez vem do grego Brentésion e este do messápio Brention, que significa \"cabeça de veado\". Isso provavelmente se refere à forma do porto natural, que lembra a cabeça ou os chifres de um veado.",
+   "motivo": "lixo '(é)'; redação"
+  },
+  {
+   "id": "brindisi",
+   "onde": "x/0/1",
+   "antes": "A raiz está relacionada com as palavras albanesas bri, brî (plural: brini, brirë, brinë), que significa \"chifre\" ou \"anteler\", do falecido proto-albanês *brina é anterior *brena.",
+   "depois": "A raiz está ligada às palavras albanesas bri, brî (plural brini, brirë, brinë), que significam \"chifre\" ou \"galhada\", do proto-albanês tardio *brina (mais antigo *brena).",
+   "motivo": "'falecido proto-albanês'; inglês (anteler)"
+  },
+  {
+   "id": "brindisi",
+   "onde": "x/1/0",
+   "antes": "Várias tradições dizem respeito aos seus fundadores, uma afirma que foi fundada pelo lendário herói Diomedes. O geógrafo Strabo diz que foi colonizado de Knossos em Creta.",
+   "depois": "Várias tradições falam de seus fundadores; uma delas afirma que a cidade foi fundada pelo lendário herói Diomedes. O geógrafo Estrabão diz que ela foi colonizada por gente de Cnossos, em Creta.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "brindisi",
+   "onde": "x/2/0",
+   "antes": "Mais tarde, Brindisi foi conquistada pelos ostrogodos e reconquistada pelo Império Bizantino no século VI dC. Em 674, foi destruída pelos lombardos liderados por Romuald I de Benevento, mas um porto natural tão fino significava que a cidade logo foi reconstruída. No século IX, um assentamento sarraceno existia no bairro da cidade, invadido em 836 por piratas.",
+   "depois": "Mais tarde, Brindisi foi conquistada pelos ostrogodos e reconquistada pelo Império Bizantino no século 6 d.C. Em 674, foi destruída pelos lombardos liderados por Romualdo I de Benevento, mas um porto natural tão bom fez com que a cidade logo fosse reconstruída. No século 9, havia um povoamento sarraceno nas vizinhanças da cidade, que em 836 sofreu um ataque de piratas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "t",
+   "antes": "Cat on a Hot Tin Roof",
+   "depois": "Gata em Teto de Zinco Quente",
+   "motivo": "título brasileiro (pt.wikipedia [bra])"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "l/0",
+   "antes": "Cat on a Hot Tin Roof é um filme de drama americano de 1958 dirigido por Richard Brooks (que co-escreveu o roteiro com James Poe) baseado na peça de mesmo nome de 1955, ganhadora do Prêmio Pulitzer, do Tennessee Williams. O filme é estrelado por Elizabeth Taylor, Paul Newman, Burl Ives, Jack Carson e Judith Anderson.",
+   "depois": "Gata em Teto de Zinco Quente (Cat on a Hot Tin Roof) é um filme de drama americano de 1958 dirigido por Richard Brooks (que escreveu o roteiro com James Poe), baseado na peça homônima de Tennessee Williams, de 1955, ganhadora do Prêmio Pulitzer. O filme é estrelado por Elizabeth Taylor, Paul Newman, Burl Ives, Jack Carson e Judith Anderson.",
+   "motivo": "título brasileiro; 'do Tennessee'"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "l/1",
+   "antes": "Bem recebido tanto pela crítica quanto pelo público, Cat on a Hot Tin Roof foi o lançamento mais bem sucedido da MGM em 1958, e se tornou o terceiro filme de maior bilheteria daquele ano.",
+   "depois": "Bem recebido pela crítica e pelo público, Gata em Teto de Zinco Quente foi o lançamento de maior sucesso da MGM em 1958 e a terceira maior bilheteria daquele ano.",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "x/0/0",
+   "antes": "Uma noite, em um campo de atletismo, um bêbado Brick Pollitt tenta recapturar seus dias de glória no ensino médio pulando obstáculos. Ele quebra o tornozelo, deixando-o dependente de uma muleta. No dia seguinte, Brick e sua esposa Maggie visitam a plantação de sua família no Delta do Mississippi para comemorar o 65o aniversário do pai de Brick, Big Daddy.",
+   "depois": "Certa noite, num campo de atletismo, Brick Pollitt, bêbado, tenta reviver seus dias de glória no colégio saltando obstáculos. Ele quebra o tornozelo e passa a depender de uma muleta. No dia seguinte, Brick e sua esposa, Maggie, vão à fazenda da família, no Delta do Mississippi, para comemorar o 65º aniversário do pai de Brick, Big Daddy.",
+   "motivo": "ordinal; redação"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "x/1/0",
+   "antes": "A produção original de Cat on a Hot Tin Roof",
+   "depois": "A montagem original da peça Cat on a Hot Tin Roof",
+   "motivo": "redação"
+  },
+  {
+   "id": "cat-on-a-hot-tin-roof-2",
+   "onde": "f/Música",
+   "antes": "Charles Wolcott (uncredited)",
+   "depois": "Charles Wolcott (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "cecil-beaton",
+   "onde": "l/0",
+   "antes": "Sir Cecil Walter Hardy Beaton (14 de janeiro de 1904 - 18 de janeiro de 1980) foi um fotógrafo, designer e diarista britânico. Reconhecido por seu estilo elegante e muitas vezes teatral, o trabalho de Beaton apareceu em publicações importantes como Vogue e Harper's Bazaar. Ele ganhou fama internacional por seus retratos de celebridades, realeza e socialites, bem como seu trabalho em moda, teatro e cinema. Embora seja mais conhecido por seus retratos de celebridades, Beaton também foi um dos fotógrafos mais prolíficos da vida durante a Segunda Guerra Mundial, tirando mais de 7.000 fotografias entre 1940 e 1945 na Grã-Bretanha, bem como na China e na África.",
+   "depois": "Sir Cecil Walter Hardy Beaton (14 de janeiro de 1904 - 18 de janeiro de 1980) foi um fotógrafo, designer e autor de diários britânico. Reconhecido por seu estilo elegante e muitas vezes teatral, teve trabalhos publicados em revistas importantes como Vogue e Harper's Bazaar. Ganhou fama internacional com seus retratos de celebridades, membros da realeza e figuras da alta sociedade, e também com seu trabalho em moda, teatro e cinema. Embora seja mais conhecido pelos retratos de celebridades, Beaton foi também um dos fotógrafos mais prolíficos da Segunda Guerra Mundial: fez mais de 7.000 fotografias entre 1940 e 1945, na Grã-Bretanha, na China e na África.",
+   "motivo": "falso cognato ('diarista'); redação"
+  },
+  {
+   "id": "cecil-beaton",
+   "onde": "l/1",
+   "antes": "Além de sua fotografia, Beaton ganhou três prêmios da Academia, incluindo dois de Melhor Design de Traje (Gigi, 1958; Minha Dama Justa, 1964) e um de Melhor Direção de Arte (My Fair Lady, 1964), e recebeu vários prêmios Tony por seu trabalho no teatro. Ele também foi celebrado por seus diários e memórias, que documentaram a vida cultural e social de sua época. Cavaleiro em 1972, ele também foi reconhecido com inúmeras honras por suas contribuições para a fotografia, design e artes, consolidando seu legado como um dos artistas visuais mais influentes do século XX.",
+   "depois": "Além da fotografia, Beaton ganhou três Oscars: dois de Melhor Figurino (Gigi, 1958; My Fair Lady, 1964) e um de Melhor Direção de Arte (My Fair Lady, 1964), e recebeu vários prêmios Tony por seu trabalho no teatro. Foi celebrado também por seus diários e memórias, que registraram a vida cultural e social de sua época. Sagrado cavaleiro em 1972, recebeu inúmeras honrarias por suas contribuições à fotografia, ao design e às artes, o que consolidou seu legado como um dos artistas visuais mais influentes do século 20.",
+   "motivo": "título traduzido literalmente ('Minha Dama Justa'); redação"
+  },
+  {
+   "id": "cecil-beaton",
+   "onde": "x/0/0",
+   "antes": "Esther \"Etty\" Sisson (18721862)",
+   "depois": "Esther \"Etty\" Sisson",
+   "motivo": "datas grudadas e impossíveis"
+  },
+  {
+   "id": "cecil-beaton",
+   "onde": "x/0/0",
+   "antes": "e seu pai seguiu para o negócio. Ernest Beaton era um ator amador e conheceu Etty quando interpretava a protagonista de uma peça.",
+   "depois": "e o pai entrou para o negócio. Ernest Beaton era ator amador e conheceu Etty quando fazia o papel principal numa peça.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "cecil-beaton",
+   "onde": "f/Local da morte",
+   "antes": "Casa avermelhada, Chalke Broad, Wiltshire, Inglaterra",
+   "depois": "Reddish House, Broad Chalke, Wiltshire, Inglaterra",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "chalcis",
+   "onde": "t",
+   "antes": "Chalcis",
+   "depois": "Cálcis",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "chalcis",
+   "onde": "l/0",
+   "antes": "Chalcis (grego antigo e Katharevousa:), também chamado de Chalkida ou Halkida (grego moderno:), é a principal cidade da ilha de Eubeia, na Grécia, situada no Estreito de Euripus em seu ponto mais estreito. O nome é preservado desde a antiguidade e é derivado do grego é (cobre, bronze), embora não haja vestígios de minas na área. No final da Idade Média, era conhecido como Negropont (e), um nome italiano que também foi aplicado a toda a ilha de Eubeia.",
+   "depois": "Cálcis, também chamada Chalkida ou Halkida em grego moderno, é a principal cidade da ilha de Eubeia, na Grécia, situada no estreito de Euripo, em seu ponto mais estreito. O nome se mantém desde a Antiguidade e vem do grego chalkós (cobre, bronze), embora não haja vestígios de minas na região. No fim da Idade Média, era conhecida como Negroponte, nome italiano que também era aplicado a toda a ilha de Eubeia.",
+   "motivo": "parênteses vazios; lixo 'é'"
+  },
+  {
+   "id": "chalcis",
+   "onde": "x/0/0",
+   "antes": "A mais antiga menção registrada de Chalcis é na Ilíada, onde é mencionada na mesma linha que sua rival Eretria. Também está documentado que os navios que estavam prontos para a Guerra de Tróia se reuniram em Aulis, a margem sul do estreito perto da cidade. Túmulos de câmara em Trypa e Vromousa datados do período micênico foram escavados por Papavasiliou em 1910. Nos séculos VIII e VII a.C., colonos de Calcísio fundaram trinta municípios na península de Calcídia e várias cidades importantes na Magna Grécia e Sicília, como Naxos, Rhegion, Zankle e Cumae. Seus produtos minerais, metalurgia, roxo e cerâmica não só encontraram mercados entre esses assentamentos, mas foram distribuídos pelo Mediterrâneo nos navios de Corinto e Samos. O desenvolvimento da cidade levou, consequentemente, ao aumento da população e, finalmente, à colonização com o estabelecimento de muitas cidades importantes no Ocidente, mas também na área grega.",
+   "depois": "A menção mais antiga a Cálcis está na Ilíada, onde aparece no mesmo verso que sua rival Erétria. Há registro também de que os navios preparados para a Guerra de Troia se reuniram em Áulis, na margem sul do estreito, perto da cidade. Túmulos de câmara em Trypa e Vromousa, do período micênico, foram escavados por Papavasiliou em 1910. Nos séculos 8 e 7 a.C., colonos de Cálcis fundaram trinta povoados na península Calcídica e várias cidades importantes na Magna Grécia e na Sicília, como Naxos, Régio, Zancle e Cumas. Seus produtos minerais, sua metalurgia, sua púrpura e sua cerâmica não só encontraram mercado nesses povoados como foram distribuídos pelo Mediterrâneo nos navios de Corinto e de Samos. O desenvolvimento da cidade levou ao aumento da população e, por fim, à fundação de muitas cidades importantes no Ocidente e também na própria área grega.",
+   "motivo": "nomes em forma portuguesa; falso cognato ('roxo', 'finalmente')"
+  },
+  {
+   "id": "charles-vidor",
+   "onde": "l/0",
+   "antes": "27 de julho de 1899, 4 de junho de 1959",
+   "depois": "27 de julho de 1899 - 4 de junho de 1959",
+   "motivo": "pontuação da data"
+  },
+  {
+   "id": "charles-vidor",
+   "onde": "l/0",
+   "antes": "The Joker Is Wild (1957) e Farewell.",
+   "depois": "The Joker Is Wild (1957) e A Farewell to Arms (1957).",
+   "motivo": "título cortado"
+  },
+  {
+   "id": "charles-vidor",
+   "onde": "x/1/0",
+   "antes": "Vidor entrou em parceria com Frank Sinatra e Joe E. Lewis para fazer uma biografia do último, O Coringa é Selvagem (1957). Sinatra e Vidor iam se reunir em Kings Go Forth, mas então David O. Selznick contratou Vidor para fazer o problemático Adeus às Armas (1957), substituindo John Huston.",
+   "depois": "Vidor se associou a Frank Sinatra e Joe E. Lewis para fazer uma cinebiografia deste último, The Joker Is Wild (1957). Sinatra e Vidor voltariam a trabalhar juntos em Kings Go Forth, mas David O. Selznick contratou Vidor para dirigir o problemático Adeus às Armas (1957), no lugar de John Huston.",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "christopher-lee",
+   "onde": "l/0",
+   "antes": "Sir Christopher Frank Carandini Lee (27 de maio de 1922 - 7 de junho de 2015) foi um ator e cantor inglês. Em uma carreira de mais de 60 anos, ele se tornou conhecido como um ator com uma tremenda presença na tela e uma voz profunda e dominante, que muitas vezes retratava vilões em filmes de terror e franquia. Lee foi nomeado cavaleiro por serviços para drama e caridade em junho de 2009, e recebeu a BAFTA Fellowship em 2011 e a BFI Fellowship em 2013.",
+   "depois": "Sir Christopher Frank Carandini Lee (27 de maio de 1922 - 7 de junho de 2015) foi um ator e cantor inglês. Numa carreira de mais de 60 anos, ficou conhecido pela enorme presença em cena e pela voz grave e imponente, e muitas vezes interpretou vilões em filmes de terror e de grandes franquias. Foi sagrado cavaleiro por serviços à arte dramática e à caridade em junho de 2009, e recebeu o título de Fellow do BAFTA em 2011 e do BFI em 2013.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "christopher-lee",
+   "onde": "l/1",
+   "antes": "Depois de interpretar papéis menores em filmes como Corredor de Espelhos (1948), Capitão Horatio Hornblower (1951), Moulin Rouge (1952), Bitter Victory (1957) e A Tale of Two Cities (1958), Lee ganhou fama por interpretar Conde Drácula em sete filmes de terror Hammer, começando com Drácula (1958). Um elemento de filmes de Hammer, ele estrelou em Taste of Fear (1961), Rasputin, o Monge Louco (1966), O Diabo Sai (1968), Para o Diabo uma Filha (1976), e em frente a seu amigo Peter Cushing em A Maldição de Frankenstein (1957), O Cão dos Baskervilles (1959), A Múmia (1959), e O Gorgon (1964). Ele também estrelou outros filmes de terror, como A Cidade dos Mortos (1960), O Whip e o Corpo (1963), Castelo dos Mortos Vivos (1964), Casa dos Horrores do Dr. Terror (1965), Eugenie (1969), A Casa Que Secava Sangue (1971), Horror Express (1972) e Death Line (1972).",
+   "depois": "Depois de papéis menores em filmes como Corridor of Mirrors (1948), Captain Horatio Hornblower (1951), Moulin Rouge (1952), Bitter Victory (1957) e A Tale of Two Cities (1958), Lee ficou famoso como o Conde Drácula em sete filmes de terror da Hammer, a começar por Drácula (1958). Presença constante nos filmes da Hammer, estrelou Taste of Fear (1961), Rasputin, the Mad Monk (1966), The Devil Rides Out (1968) e To the Devil a Daughter (1976), e contracenou com seu amigo Peter Cushing em The Curse of Frankenstein (1957), The Hound of the Baskervilles (1959), The Mummy (1959) e The Gorgon (1964). Fez também outros filmes de terror, como The City of the Dead (1960), The Whip and the Body (1963), Castle of the Living Dead (1964), Dr. Terror's House of Horrors (1965), Eugenie (1969), The House That Dripped Blood (1971), Horror Express (1972) e Death Line (1972).",
+   "motivo": "títulos traduzidos literalmente ('O Diabo Sai', 'O Whip e o Corpo')"
+  },
+  {
+   "id": "christopher-lee",
+   "onde": "l/2",
+   "antes": "Lee recebeu elogios por suas performances como Lord Summerisle em The Wicker Man (1973) e Francisco Scaramanga no filme de James Bond The Man with the Golden Gun (1974). Ele voltou a proeminência com uma nova geração de audiências para seus papéis como Saruman em O Senhor dos Anéis trilogia de filmes (2001-2003), que ele reprisou em O Hobbit trilogia de filmes (2012-2014), e como Conde Dooku em Star Wars Episódio II - Ataque dos Clones (2002) e Star Wars Episódio III - A Vingança dos Sith (2005). Nessa época, ele se tornou um colaborador frequente de Tim Burton, aparecendo em seus filmes Sleepy Hollow (1999), Corpse Bride (2005), Charlie and the Chocolate Factory (2005), Alice no País das Maravilhas (2010) e Dark Shadows (2012). Outros créditos notáveis do filme incluem Os Três Mosqueteiros (1973), Aeroporto '77 (1977), O Último Unicórnio (1982), Gremlins 2: O Novo Lote (1990), Jinnah (1998) e Hugo (2011).",
+   "depois": "Lee foi elogiado por seus papéis como Lord Summerisle em The Wicker Man (1973) e Francisco Scaramanga no filme de James Bond The Man with the Golden Gun (1974). Voltou ao destaque, diante de uma nova geração de espectadores, como Saruman na trilogia de filmes O Senhor dos Anéis (2001–2003), papel que repetiu na trilogia O Hobbit (2012–2014), e como o Conde Dooku em Star Wars: Episódio II – Ataque dos Clones (2002) e Star Wars: Episódio III – A Vingança dos Sith (2005). Nessa época, tornou-se colaborador frequente de Tim Burton, aparecendo em seus filmes Sleepy Hollow (1999), Corpse Bride (2005), Charlie and the Chocolate Factory (2005), Alice no País das Maravilhas (2010) e Dark Shadows (2012). Outros filmes de destaque são The Three Musketeers (1973), Airport '77 (1977), The Last Unicorn (1982), Gremlins 2: The New Batch (1990), Jinnah (1998) e Hugo (2011).",
+   "motivo": "falso cognato ('audiências'); títulos inventados ('O Novo Lote')"
+  },
+  {
+   "id": "christopher-lee",
+   "onde": "l/3",
+   "antes": "Lee também era um cantor classicamente treinado com uma paixão pelo heavy metal. Ele gravou vários álbuns, incluindo os álbuns-conceito sinfônico-metal Charlemagne: By the Sword and the Cross (2010) e Charlemagne: The Omens of Death (2013), retratando o personagem-título de Charlemagne. Estes projetos apresentavam Lee fornecendo palavras faladas, canto e narração dramática.",
+   "depois": "Lee também era cantor de formação clássica, apaixonado por heavy metal. Gravou vários álbuns, entre eles os álbuns conceituais de metal sinfônico Charlemagne: By the Sword and the Cross (2010) e Charlemagne: The Omens of Death (2013), nos quais interpretava Carlos Magno. Nesses trabalhos, Lee recitava, cantava e fazia narração dramática.",
+   "motivo": "tradução literal/sem sentido"
+  },
+  {
+   "id": "christopher-walken",
+   "onde": "l/0",
+   "antes": "um Ator Award",
+   "depois": "um prêmio do Sindicato dos Atores (SAG)",
+   "motivo": "nome de prêmio truncado"
+  },
+  {
+   "id": "christopher-walken",
+   "onde": "l/2",
+   "antes": "Desde sua descoberta, Walken apareceu em filmes de vários gêneros, tanto em papéis principais quanto coadjuvantes. Estes incluem Os Cães de Guerra (1980), Brainstorm (1983), A Zona Morta (1983), Uma Vista para uma Morte (1985), Em Close Range (1986), Biloxi Blues (88), Rei de Nova York (1990), O Conforto dos Estranhos (1990), Comunhão (1989), Batman Returns (1992), True Romance (1993), Pulp Fiction (1994), A Profecia (1995), O Homem Oco (1997), Sleepy (1999) Ele também forneceu trabalho de voz para os filmes de animação Antz (1998) e The Jungle Book (2016).",
+   "depois": "Desde que se destacou, Walken atuou em filmes de vários gêneros, em papéis principais e coadjuvantes, como The Dogs of War (1980), Brainstorm (1983), The Dead Zone (1983), A View to a Kill (1985), At Close Range (1986), Biloxi Blues (1988), Communion (1989), King of New York (1990), The Comfort of Strangers (1990), Batman Returns (1992), True Romance (1993), Pulp Fiction (1994) e The Prophecy (1995). Também fez vozes para os filmes de animação Antz (1998) e The Jungle Book (2016).",
+   "motivo": "títulos inventados; lista cortada ('Sleepy (1999)')"
+  },
+  {
+   "id": "christopher-walken",
+   "onde": "l/3",
+   "antes": "Na televisão, Walken apareceu em filmes como Quem Sou Eu Desta Vez? (1982) e Sarah, Plain and Tall (1991), pelo qual recebeu uma indicação ao Emmy. Mais recentemente, ele estrelou na série de televisão The Outlaws (2021-2024), e Severance (2022-19), o último dos quais lhe rendeu um Emmy Award Primetime de Melhor Ator Coadjuvante em uma indicação à Série Dramática. Ele já hospedou o Saturday Night Live sete vezes. Seus papéis no programa incluem o produtor Bruce Dickinson no esboço \"More Cowbell\", o desonrado coronel Angus, e múltiplas aparições como um velho e malsucedido lothário no esboço Continental.",
+   "depois": "Na televisão, Walken atuou em telefilmes como Who Am I This Time? (1982) e Sarah, Plain and Tall (1991), pelo qual foi indicado ao Emmy. Mais recentemente, participou das séries The Outlaws (2021–2024) e Severance (desde 2022); esta última lhe valeu uma indicação ao Emmy de Melhor Ator Coadjuvante em Série Dramática. Apresentou o Saturday Night Live sete vezes. Entre seus papéis no programa estão o produtor Bruce Dickinson no quadro \"More Cowbell\", o desonrado coronel Angus e várias aparições como um velho conquistador fracassado no quadro \"The Continental\".",
+   "motivo": "datas erradas ('2022-19'); 'esboço'; redação"
+  },
+  {
+   "id": "christopher-walken",
+   "onde": "l/4",
+   "antes": "Como ator, Walken estrelou com Irene Worth em 1975, em um revival da Broadway de Sweet Bird of Youth. Walken tem desempenhado a liderança nas peças de Shakespeare Hamlet, Macbeth, Romeu e Julieta, e Coriolanus. Sua performance na versão original de The Dead (2000) de James Joyce, lhe rendeu um Tony Award de Melhor Ator em uma indicação musical. Ele foi indicado ao Tony Award de Melhor Ator em uma peça por seu papel em Martin McDonagh's A Behanding in Spokane (2010). Ele também escreveu e desempenhou o papel principal no 1995 tocar Ele, sobre seu ídolo Elvis Presley.",
+   "depois": "No teatro, Walken atuou com Irene Worth em 1975, numa remontagem de Sweet Bird of Youth na Broadway. Fez o papel principal nas peças de Shakespeare Hamlet, Macbeth, Romeu e Julieta e Coriolano. Sua atuação no musical James Joyce's The Dead (2000) lhe valeu uma indicação ao Tony de Melhor Ator em Musical. Foi indicado ao Tony de Melhor Ator em Peça por A Behanding in Spokane (2010), de Martin McDonagh. Também escreveu a peça Him (1995), sobre seu ídolo Elvis Presley, e fez o papel principal.",
+   "motivo": "tradução literal ('1995 tocar Ele'); redação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "ancient-elis",
+  "ann-doran",
+  "ann-dvorak",
+  "ann-harding",
+  "apollonius-of-rhodes",
+  "aqueduct-bridge",
+  "ares",
+  "asclepius",
+  "aulus-gellius",
+  "babes-in-toyland-2",
+  "barbara-bedford",
+  "barbara-bel-geddes",
+  "battle-of-issus",
+  "battle-of-philippi",
+  "battle-of-the-allia",
+  "ben-johnson",
+  "bert-lytell",
+  "brian-keith",
+  "brindisi",
+  "cat-on-a-hot-tin-roof-2",
+  "cecil-beaton",
+  "chalcis",
+  "charles-vidor",
+  "christopher-lee",
+  "christopher-walken"
+ ]
+}

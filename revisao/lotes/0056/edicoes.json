@@ -1,0 +1,1187 @@
+{
+ "edicoes": [
+  {
+   "id": "ralph-byrd",
+   "onde": "x/0/0",
+   "antes": "Ele estreou em filmes com um pouco de papel em Red-Headed Woman em 1932.",
+   "depois": "Estreou no cinema com uma pequena participação em *Red-Headed Woman*, em 1932.",
+   "motivo": "tradução literal (bit part)"
+  },
+  {
+   "id": "ralph-byrd",
+   "onde": "x/0/1",
+   "antes": "Uma vez estabelecido nos seriados Dick Tracy da Republic Pictures (começo em 1937), ele geralmente era escalado em recursos de ação (como motorista de caminhão, lenhador, cowboy, etc.).",
+   "depois": "Depois de se firmar nos seriados de Dick Tracy da Republic Pictures (a partir de 1937), passou a ser escalado sobretudo em filmes de ação, como motorista de caminhão, lenhador ou caubói.",
+   "motivo": "'recursos' (features) = filmes; redação"
+  },
+  {
+   "id": "ralph-byrd",
+   "onde": "x/1/0",
+   "antes": "O casal permaneceu juntos",
+   "depois": "O casal permaneceu junto",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ralph-byrd",
+   "onde": "x/1/1",
+   "antes": "tendo sido introduzido no serviço em San Pedro",
+   "depois": "tendo sido incorporado em San Pedro",
+   "motivo": "tradução literal (inducted)"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/0",
+   "antes": "A partir de 2026, com uma população de 167 925, é a 22a cidade mais populosa da Itália, depois de Reggio Emilia. Reggio Calabria está localizado perto do centro do Mediterrâneo e é conhecido por seu clima, e diversidade étnica e cultural.",
+   "depois": "Em 2026, com 167.925 habitantes, era a 22ª cidade mais populosa da Itália, logo depois de Reggio Emilia. Reggio Calabria fica perto do centro do Mediterrâneo e é conhecida pelo clima e pela diversidade étnica e cultural.",
+   "motivo": "'as of' mal traduzido; gênero (a cidade)"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/1",
+   "antes": "Reggio está localizado no \"dedo do pé\" da península italiana e está separado da ilha da Sicília pelo Estreito de Messina. Está situado",
+   "depois": "Reggio fica na \"ponta da bota\" da península italiana e está separada da ilha da Sicília pelo Estreito de Messina. Está situada",
+   "motivo": "tradução literal (toe); gênero"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/2",
+   "antes": "Como um grande pólo funcional na região, tem fortes laços",
+   "depois": "Grande polo funcional da região, Reggio tem fortes laços",
+   "motivo": "redação"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/2",
+   "antes": "formando uma cidade metropolitana de menos de 1 milhão de pessoas.",
+   "depois": "formando com ela uma área metropolitana de menos de 1 milhão de pessoas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/3",
+   "antes": "Reggio tem um sistema urbano moderno, criado após o catastrófico terremoto de 1908, que destruiu a maior parte da cidade. Antes desse evento sísmico, a região tinha sido sujeita a vários outros terremotos anteriores. A sismicidade é causada por Reggio estar na placa eurasiana perto da linha de falha onde encontra a placa africana que atravessa o estreito, dividindo as duas regiões europeias da Calábria e Sicília em duas regiões tectônicas diferentes.",
+   "depois": "Reggio tem um traçado urbano moderno, criado depois do catastrófico terremoto de 1908, que destruiu a maior parte da cidade. Antes dele, a região já havia sofrido vários outros terremotos. Os tremores se devem à posição de Reggio na placa eurasiana, perto da falha em que ela encontra a placa africana; essa falha atravessa o estreito e separa a Calábria e a Sicília em duas regiões tectônicas diferentes.",
+   "motivo": "redundância; frase confusa"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/4",
+   "antes": "Reggio, com Nápoles e Taranto, é o lar de um dos mais importantes museus arqueológicos, o Museu Arqueológico Nacional da Magna Græcia, dedicado à Grécia Antiga (que abriga os Bronzes de Riace, raro exemplo de escultura de bronze grega, que se tornou um dos símbolos da cidade). Reggio é a sede, desde 1907, da Superintendência Arqueológica de Bruttum e Lucania. A cidade é o lar do clube de futebol Reggina, que já jogou no primeiro voo da Itália.",
+   "depois": "Como Nápoles e Taranto, Reggio abriga um dos mais importantes museus arqueológicos dedicados à Grécia Antiga, o Museu Arqueológico Nacional da Magna Grécia, que guarda os Bronzes de Riace, raros exemplos de escultura grega em bronze e hoje um dos símbolos da cidade. Desde 1907, Reggio é a sede da Superintendência Arqueológica do Brútio e da Lucânia. A cidade é a sede do clube de futebol Reggina, que já disputou a primeira divisão italiana.",
+   "motivo": "'primeiro voo' (top flight) = primeira divisão; nomes em português"
+  },
+  {
+   "id": "reggio-calabria",
+   "onde": "l/5",
+   "antes": "O centro da cidade, composto principalmente de edifícios da Liberty, tem um desenvolvimento linear ao longo da costa com ruas paralelas, e o passeio é pontilhado com magnólias raras e palmeiras exóticas. Reggio tem vários apelidos comumente usados: \"Cidade dos Bronzes\", após os Bronzes de Riace que são testemunhos de suas origens gregas; a \"Cidade da bergamota\", que é cultivada exclusivamente na região; e a \"Cidade de Fatamorgana\", um fenômeno óptico visível na Itália apenas a partir da costa de Reggio.",
+   "depois": "O centro da cidade, formado principalmente por edifícios em estilo Liberty (o art nouveau italiano), estende-se ao longo da costa em ruas paralelas, e o calçadão à beira-mar é pontilhado de magnólias raras e palmeiras exóticas. Reggio tem vários apelidos: \"Cidade dos Bronzes\", por causa dos Bronzes de Riace, testemunhos de suas origens gregas; \"Cidade da Bergamota\", fruta cultivada exclusivamente na região; e \"Cidade da Fata Morgana\", fenômeno óptico que, na Itália, só se vê da costa de Reggio.",
+   "motivo": "'da Liberty' sem sentido; redação"
+  },
+  {
+   "id": "reginald-barker",
+   "onde": "x/0/0",
+   "antes": "Nascido em Winnipeg, Manitoba, Canadá, a família de Barker mudou-se para a Escócia quando ele era criança e depois para os Estados Unidos. Morando na Califórnia, Barker escreveu, produziu e atuou em sua primeira peça conhecida como Granna Uile aos dezesseis anos, após a qual atuou e lidou com as funções de gerente de palco com uma empresa de ações itinerante. Quando tinha dezoito anos, era o líder e jogava em muitas empresas de ações. Então ele trabalhou com Robert Hilliard na produção da peça chamada A Fool There Was. Aos 19 anos, foi para Nova York onde trabalhou como gerente de palco para Henry Miller. Barker fez sua estréia na Broadway em 1910 na produção de \"Mary Magdalene\" escrita por Maurice Maeterlinck.",
+   "depois": "Nascido em Winnipeg, Manitoba, Canadá, Barker mudou-se com a família para a Escócia ainda criança e depois para os Estados Unidos. Morando na Califórnia, escreveu, produziu e atuou aos dezesseis anos em sua primeira peça conhecida, *Granna Uile*; depois disso, atuou e trabalhou como diretor de cena numa companhia teatral itinerante. Aos dezoito anos, já fazia papéis principais em várias companhias de repertório. Em seguida, trabalhou com Robert Hilliard na montagem da peça *A Fool There Was*. Aos 19 anos, foi para Nova York, onde trabalhou como diretor de cena para Henry Miller. Estreou na Broadway em 1910, na montagem de *Mary Magdalene*, de Maurice Maeterlinck.",
+   "motivo": "'empresa de ações' (stock company) = companhia de repertório; 'jogava' (played leads); sujeito errado"
+  },
+  {
+   "id": "rene-clair",
+   "onde": "l/0",
+   "antes": "Ele passou a fazer alguns dos mais inovadores filmes de som da França",
+   "depois": "Depois fez alguns dos mais inovadores filmes sonoros da França",
+   "motivo": "termo"
+  },
+  {
+   "id": "rene-clair",
+   "onde": "l/0",
+   "antes": "é nous la liberté (1931), I Married a Witch (1942), e E então não havia nenhum (1945).",
+   "depois": "À nous la liberté (1931), I Married a Witch (1942) e And Then There Were None (1945).",
+   "motivo": "resto de código (é por À); título traduzido ao pé da letra"
+  },
+  {
+   "id": "rene-clair",
+   "onde": "x/0/0",
+   "antes": "Clair teve a oportunidade de dirigir seu primeiro filme, Paris qui dort (O Raio Louco), uma fantasia de quadrinhos. Antes de ser mostrado, no entanto, Clair foi convidado por Francis Picabia e Erik Satie para fazer um curta-metragem para ser mostrado como parte de seu balé dadaísta Relache; ele fez Entr'acte (1924), e estabeleceu Clair como um dos principais membros da vanguarda parisiense.",
+   "depois": "Clair teve a oportunidade de dirigir seu primeiro filme, *Paris qui dort*, uma fantasia cômica. Antes da estreia, porém, Francis Picabia e Erik Satie o convidaram a fazer um curta-metragem para ser exibido no balé dadaísta *Relâche*, dos dois; ele fez *Entr'acte* (1924), que o firmou como um dos principais nomes da vanguarda parisiense.",
+   "motivo": "'fantasia de quadrinhos' (comic) = cômica; redação"
+  },
+  {
+   "id": "rene-clair",
+   "onde": "f/Cônjuge",
+   "antes": "Bronia Clair (m.1926)",
+   "depois": "Bronia Clair (casados em 1926)",
+   "motivo": "abreviação em inglês"
+  },
+  {
+   "id": "rex-lease",
+   "onde": "l/0",
+   "antes": "principalmente em Poverty Row Westerns.",
+   "depois": "principalmente faroestes baratos dos pequenos estúdios de Hollywood conhecidos como Poverty Row.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "rex-lease",
+   "onde": "x/0/0",
+   "antes": "Ele encontrou partes importantes no Film Booking Office (FBO), Rayart e muito mais, e teve a oportunidade de jogar algumas pistas. Seu primeiro filme foi Uma Mulher Que Pecou (FBO, 1924).",
+   "depois": "Conseguiu bons papéis na Film Booking Offices (FBO), na Rayart e em outros estúdios, e chegou a fazer alguns papéis principais. Seu primeiro filme foi *A Woman Who Sinned* (FBO, 1924).",
+   "motivo": "'jogar algumas pistas' (play some leads) = papéis principais; título traduzido como se fosse o título"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "l/0",
+   "antes": "foi um artista francês do movimento Escola de Paris que, com sua esposa Sonia Delaunay e outros, co-fundou o movimento de arte Orfismo, conhecido por seu uso de cores fortes e formas geométricas.",
+   "depois": "foi um artista francês da Escola de Paris que, com a esposa, Sonia Delaunay, e outros, fundou o orfismo, movimento conhecido pelo uso de cores fortes e formas geométricas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "l/0",
+   "antes": "Seu trabalho inclui o uso ousado da cor, e mostra seu amor claro pela experimentação com profundidade e tom.",
+   "depois": "Sua obra se destaca pelo uso ousado da cor e pelo gosto evidente por experimentar com profundidade e tom.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "x/0/0",
+   "antes": "eram em grande parte intuitivos e às vezes podiam ser declarações aleatórias baseadas na crença de que a cor era uma coisa em si, com seus próprios poderes de expressão e forma.",
+   "depois": "eram em grande parte intuitivos e às vezes não passavam de afirmações soltas, baseadas na crença de que a cor era uma coisa em si, com poderes próprios de expressão e forma.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "x/0/1",
+   "antes": "Thomas Hart Benton, Lyonel Feininger e dezenas de outros. O poeta e crítico de arte Guillaume Apollinaire também foi influenciado pelas teorias de Delaunay sobre a cor e citado por eles para explicar o Orfismo, que ele havia nomeado.",
+   "depois": "Thomas Hart Benton, Lyonel Feininger e dezenas de outros. O poeta e crítico de arte Guillaume Apollinaire também foi influenciado pelas teorias de Delaunay sobre a cor e as citou para explicar o orfismo, nome criado por ele mesmo.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "x/0/1",
+   "antes": "Der Blaue Reiter,",
+   "depois": "o grupo Der Blaue Reiter,",
+   "motivo": "Der Blaue Reiter é um grupo, não pessoa"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "x/1/0",
+   "antes": "Enquanto criança, os pais de Delaunay se divorciaram, e ele foi criado pela irmã de sua mãe, Marie, e seu marido Charles Damour, em La Ronchère, perto de Bourges. Quando ele falhou no exame final e disse que queria se tornar pintor, seu tio em 1902, o enviou ao atelier de Ronsin para estudar Artes Decorativas no distrito de Belleville, em Paris.",
+   "depois": "Quando ele era criança, os pais se divorciaram, e ele foi criado pela tia materna, Marie, e pelo marido dela, Charles Damour, em La Ronchère, perto de Bourges. Quando foi reprovado nos exames finais e disse que queria ser pintor, o tio o mandou, em 1902, ao ateliê de Ronsin, no bairro de Belleville, em Paris, para estudar artes decorativas.",
+   "motivo": "sujeito trocado; redação"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "f/Movimento",
+   "antes": "Divisionista, Cubista, Orfista, Arte abstrata, Escola de Paris",
+   "depois": "Divisionismo, cubismo, orfismo, arte abstrata, Escola de Paris",
+   "motivo": "ficha"
+  },
+  {
+   "id": "robert-delaunay",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada (painting)"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "l/0",
+   "antes": "e que borbulhavam as distinções entre pintura e escultura",
+   "depois": "e que diluíam as fronteiras entre pintura e escultura",
+   "motivo": "tradução absurda (blurred)"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "l/1",
+   "antes": "32a Bienal",
+   "depois": "32ª Bienal",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "x/0/0",
+   "antes": "Rauschenberg incorretamente alegou",
+   "depois": "Rauschenberg afirmou, sem razão,",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "x/0/0",
+   "antes": "uma empresa de energia e luz",
+   "depois": "uma companhia de energia elétrica",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "x/1/0",
+   "antes": "teve relacionamentos românticos com outros artistas Cy Twombly e Jasper Johns, poeta John Giorno, entre outros.",
+   "depois": "teve relacionamentos amorosos com os artistas Cy Twombly e Jasper Johns e com o poeta John Giorno, entre outros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-rauschenberg",
+   "onde": "f/Área",
+   "antes": "Montagem",
+   "depois": "Assemblage",
+   "motivo": "termo (assemblage)"
+  },
+  {
+   "id": "robert-rossen",
+   "onde": "l/1",
+   "antes": "Seu filme de 1949, All the King's Men, ganhou Oscar de Melhor Filme",
+   "depois": "Seu filme de 1949, *All the King's Men*, ganhou os Oscars de Melhor Filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-rossen",
+   "onde": "l/1",
+   "antes": "Em 1961, ele dirigiu The Hustler, que",
+   "depois": "Em 1961, dirigiu *Desafio à Corrupção* (*The Hustler*), que",
+   "motivo": "título brasileiro (já usado nos verbetes Paul Newman e Desafio à Corrupção)"
+  },
+  {
+   "id": "robert-rossen",
+   "onde": "l/2",
+   "antes": "e então interrompeu sua carreira para servir até 1944 como presidente da Hollywood Writers Mobilization, um órgão para organizar escritores para o esforço na Segunda Guerra Mundial. Em 1945, ele se juntou a uma linha de piquetes contra a Warner Bros.",
+   "depois": "e então interrompeu a carreira para presidir, até 1944, a Hollywood Writers Mobilization, entidade que reunia escritores para o esforço de guerra na Segunda Guerra Mundial. Em 1945, participou de um piquete de grevistas contra a Warner Bros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-rossen",
+   "onde": "l/4",
+   "antes": "Ele exerceu seus direitos da Quinta Emenda em sua primeira aparição, recusando-se a afirmar se ele já havia sido comunista. Como resultado, ele se viu na lista negra dos estúdios de Hollywood, além de não conseguir renovar seu passaporte. Em sua segunda aparição, ele nomeou 57 pessoas como comunistas atuais ou antigos e sua lista negra terminou. Para reparar as finanças, ele produziu seu próximo filme, Mambo, na Itália em 1954. Enquanto The Hustler em 1961 foi um grande sucesso, conflitos no set de Lilith em 1964 o desiludiram tanto que foi seu último filme antes de sua morte dois anos depois.",
+   "depois": "Na primeira vez, invocou a Quinta Emenda da Constituição americana, que garante o direito de não se incriminar, e recusou-se a dizer se já havia sido comunista. Por isso, entrou na lista negra dos estúdios de Hollywood e não conseguiu renovar o passaporte. Na segunda vez, apontou 57 pessoas como comunistas ou ex-comunistas, e saiu da lista negra. Para recuperar as finanças, produziu o filme seguinte, *Mambo*, na Itália, em 1954. *Desafio à Corrupção* (1961) foi um grande sucesso, mas os conflitos nas filmagens de *Lilith* (1964) o desiludiram tanto que este foi seu último filme; ele morreu dois anos depois.",
+   "motivo": "redação; frase final confusa"
+  },
+  {
+   "id": "robert-rossen",
+   "onde": "x/0/0",
+   "antes": "Susan Siegal, o casal teve",
+   "depois": "Susan Siegal; o casal teve",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "roddy-mcdowall",
+   "onde": "l/1",
+   "antes": "ele apareceu nos filmes americanos How Green Was My Valley (1941), My Friend Flicka (1943) e Lassie Come Home (1943). McDowall ganhou um Tony Award por sua performance em Jean Anouilh's The Fighting Cock (1959-1960), interpretou Mordred no musical Camelot da Broadway (1960-1961), e foi nomeado para um Globo de Ouro por sua performance em Cleópatra (1963).",
+   "depois": "ele apareceu nos filmes americanos *Como Era Verde o Meu Vale* (1941), *My Friend Flicka* (1943) e *Lassie Come Home* (1943). McDowall ganhou um Tony Award por sua atuação na peça *The Fighting Cock*, de Jean Anouilh (1959-1960), interpretou Mordred no musical *Camelot*, na Broadway (1960-1961), e foi indicado ao Globo de Ouro por *Cleópatra* (1963).",
+   "motivo": "inglês solto (Jean Anouilh's); título brasileiro já usado no verbete John Ford"
+  },
+  {
+   "id": "roddy-mcdowall",
+   "onde": "l/2",
+   "antes": "Ele apareceu posteriormente em uma variedade de filmes e papéis na televisão, nomeadamente como Cornelius e César no Planeta dos Macacos (1968-1973) e Galen na série de televisão spin-off, bem como The Greatest Story Ever Told (1965), Bedknobs e Broomsticks (1971), The Poseidon Adventure (1972), The Legend of Hell House (1973), The Fantastic Journey (1977), Fright Night (1985), Overboard (1987)",
+   "depois": "Mais tarde, fez muitos papéis no cinema e na televisão, sobretudo Cornelius e César na série de filmes *O Planeta dos Macacos* (1968-1973) e Galen na série de televisão derivada, além de aparecer em *A Maior História de Todos os Tempos* (1965), *Bedknobs and Broomsticks* (1971), *The Poseidon Adventure* (1972), *The Legend of Hell House* (1973), *The Fantastic Journey* (1977), *Fright Night* (1985) e *Overboard* (1987).",
+   "motivo": "lista despejada e cortada; título meio traduzido; título brasileiro já usado no verbete Max von Sydow"
+  },
+  {
+   "id": "roddy-mcdowall",
+   "onde": "l/3",
+   "antes": "McDowall serviu em vários cargos no conselho de governadores da Academia",
+   "depois": "McDowall cumpriu vários mandatos no conselho diretor da Academia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rogier-van-der-weyden",
+   "onde": "l/0",
+   "antes": "(1399 ou 1408 de junho de 1464), inicialmente Roger de la Pasture, foi um pintor neerlandês primitivo cujas obras sobreviventes consistem principalmente de trípticos religiosos, retábulos e retratos de um único e diptíco. Ele foi muito bem sucedido em sua vida; suas pinturas foram exportadas para a Itália e Espanha, e ele recebeu comissões de, entre outros, Philip, o Bom, nobreza burgúndio, e aristocratas estrangeiros.",
+   "depois": "(1399 ou 1400 - 18 de junho de 1464), nascido Roger de la Pasture, foi um pintor flamengo, um dos chamados primitivos flamengos, cujas obras conservadas são principalmente trípticos religiosos, retábulos e retratos encomendados, avulsos ou em díptico. Teve muito sucesso em vida: suas pinturas foram exportadas para a Itália e a Espanha, e ele recebeu encomendas de Filipe, o Bom, da nobreza da Borgonha e de aristocratas estrangeiros, entre outros.",
+   "motivo": "data truncada (base: 1399 or 1400 – 18 June 1464); redação"
+  },
+  {
+   "id": "rogier-van-der-weyden",
+   "onde": "l/0",
+   "antes": "como o terceiro (por data de nascimento) dos três grandes artistas neerlandeses (Vlaamse Primitieven ou \"Primitivos Flamenhos\"), e amplamente como o pintor do norte mais influente do século XV.",
+   "depois": "como o terceiro (por data de nascimento) dos três grandes primitivos flamengos (em neerlandês, Vlaamse Primitieven), e é amplamente considerado o pintor do norte da Europa mais influente do século XV.",
+   "motivo": "grafia; frase incompleta"
+  },
+  {
+   "id": "rogier-van-der-weyden",
+   "onde": "l/2",
+   "antes": "No entanto, ele muitas vezes idealizava certos elementos das características faciais de seus modelos, que eram tipicamente estatuetas, especialmente em seus trípticos. Todas as suas formas são renderizadas com uma coloração rica e calorosa e uma expressão simpática, enquanto ele é conhecido por seu pathos expressivo e naturalismo. Seus retratos tendem a ter metade do comprimento e metade do perfil, e ele é tão simpático aqui quanto em seus trípticos religiosos. Van der Weyden usou uma gama incomumente ampla de cores e tons variados; em seu melhor trabalho, o mesmo tom não é repetido em nenhuma outra área da tela, então até os brancos são variados.",
+   "depois": "No entanto, muitas vezes idealizava certos traços do rosto de seus modelos, que costumavam ter um ar de estátua, sobretudo nos trípticos. Todas as suas formas são pintadas com cores ricas e calorosas e expressão compassiva, e ele é conhecido pelo pathos expressivo e pelo naturalismo. Seus retratos costumam ser de meio corpo e em meio perfil, e neles ele se mostra tão sensível quanto nos trípticos religiosos. Van der Weyden usou uma gama incomumente ampla de cores e tons; em suas melhores obras, nenhum tom se repete em outra área do quadro, e até os brancos variam.",
+   "motivo": "'estatuetas' (statuesque), 'metade do comprimento' (half length): traduções absurdas"
+  },
+  {
+   "id": "ruby-keeler",
+   "onde": "l/0",
+   "antes": "que foi emparelhada na tela com Dick Powell em uma série de musicais de sucesso na Warner Bros., particularmente 42nd Street (1933).",
+   "depois": "que formou par na tela com Dick Powell numa série de musicais de sucesso da Warner Bros., em especial *Rua 42* (1933).",
+   "motivo": "tradução literal; título brasileiro já usado nos verbetes Busby Berkeley e Rua 42"
+  },
+  {
+   "id": "ruby-keeler",
+   "onde": "l/0",
+   "antes": "mas fez um retorno amplamente divulgado na Broadway estrelando o renascimento do musical da década de 1920, No, No, Nanette, em 1971.",
+   "depois": "mas fez uma volta muito divulgada à Broadway em 1971, estrelando a remontagem do musical *No, No, Nanette*, dos anos 1920.",
+   "motivo": "'renascimento' (revival) = remontagem"
+  },
+  {
+   "id": "ruby-keeler",
+   "onde": "x/0/0",
+   "antes": "Em 1963, Keeler apareceu em The Greatest Show on Earth, série de televisão de Jack Palance baseada no filme anterior de Charlton Heston, de mesmo nome, e fez uma breve aparição no filme de 1970 The Phynx. Em 1971, Keeler foi aclamado como uma estrela novamente no sucesso da Broadway revival do musical dos anos 1920 No, No, Nanette, ao lado de Jack Gilford, Bobby Van, Helen Gallagher e Patsy Kelly. A produção foi supervisionada pelo diretor de Keeler, Busby Berkeley,",
+   "depois": "Em 1963, Keeler apareceu em *The Greatest Show on Earth*, série de televisão estrelada por Jack Palance e baseada no filme homônimo estrelado por Charlton Heston, e fez uma breve aparição no filme *The Phynx* (1970). Em 1971, voltou a ser aclamada como estrela na bem-sucedida remontagem, na Broadway, do musical *No, No, Nanette*, dos anos 1920, ao lado de Jack Gilford, Bobby Van, Helen Gallagher e Patsy Kelly. A produção foi supervisionada por Busby Berkeley, antigo diretor de Keeler,",
+   "motivo": "gênero (aclamado); inglês solto (revival)"
+  },
+  {
+   "id": "ruby-keeler",
+   "onde": "x/0/0",
+   "antes": "porta-voz da Associação Nacional de Acidente Vascular.",
+   "depois": "porta-voz da Associação Nacional de AVC dos Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "l/0",
+   "antes": "liderados por seu rei, Alaric.",
+   "depois": "liderados por seu rei, Alarico.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "l/0",
+   "antes": "depois por Ravenna em 402.",
+   "depois": "depois por Ravena em 402.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "l/0",
+   "antes": "Esta foi a primeira vez em quase 800 anos que Roma caiu para um inimigo estrangeiro, e o saco foi um grande choque para contemporâneos, amigos e inimigos do Império.",
+   "depois": "Foi a primeira vez em quase 800 anos que Roma caiu diante de um inimigo estrangeiro, e o saque chocou os contemporâneos, amigos e inimigos do Império.",
+   "motivo": "'saco' (sack) = saque"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "x/0/0",
+   "antes": "Do primeiro ao quarto séculos,",
+   "depois": "Do século 1 ao século 4,",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "x/1/0",
+   "antes": "Alaric rapidamente levou",
+   "depois": "Alarico rapidamente levou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "x/1/0",
+   "antes": "nas províncias danubias",
+   "depois": "nas províncias do Danúbio",
+   "motivo": "grafia"
+  },
+  {
+   "id": "sack-of-rome-410",
+   "onde": "f/Data",
+   "antes": "24 August 410 AD",
+   "depois": "24 de agosto de 410 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/0",
+   "antes": "A Guerra Social (do latim, \"guerra dos aliados\"), também conhecida como a Guerra Italiana ou a Guerra Marsica,",
+   "depois": "A Guerra Social (\"guerra dos aliados\", do latim socii, aliados), também conhecida como Guerra Itálica ou Guerra Mársica,",
+   "motivo": "parêntese incompleto; grafia"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/1",
+   "antes": "No ano novo, os romanos tinham reunido exércitos para se opor aos rebeldes, mas acharam difícil o avanço inicial. Até o final do ano, eles foram capazes de cortar os rebeldes italianos em dois, isolando-os em setores do norte e do sul. Os rebeldes italianos tentaram invadir Etruria e Umbria no início de 89 a.C., mas foram derrotados. No sul, eles foram derrotados por Lucius Cornelius Sulla,",
+   "depois": "No início do ano seguinte, os romanos já tinham reunido exércitos contra os rebeldes, mas de começo avançaram com dificuldade. Até o fim do ano, conseguiram dividir os rebeldes italianos em dois, isolando-os em setores ao norte e ao sul. Os rebeldes tentaram invadir a Etrúria e a Úmbria no início de 89 a.C., mas foram derrotados. No sul, foram vencidos por Lúcio Cornélio Sula,",
+   "motivo": "redação; formas portuguesas"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/1",
+   "antes": "e em 88 a.C. o conflito terminou, e a atenção romana havia sido capturada pela Primeira Guerra Mitridática. Os poucos rebeldes italianos em campo por 87 a.C. finalmente chegaram a um acordo negociado durante uma curta guerra civil naquele ano. Em vários estágios da guerra, os romanos trouxeram legislação permitindo que as cidades italianas elegissem a cidadania romana se não tivessem se revoltado ou se desarmassem, drenando o apoio dos rebeldes.",
+   "depois": "e em 88 a.C. o conflito terminou, quando a atenção romana já se voltava para a Primeira Guerra Mitridática. Os poucos rebeldes italianos ainda em armas em 87 a.C. chegaram por fim a um acordo negociado, durante uma curta guerra civil naquele ano. Em várias fases da guerra, os romanos aprovaram leis que permitiam às cidades italianas optar pela cidadania romana se não tivessem se revoltado ou se depusessem as armas, minando o apoio aos rebeldes.",
+   "motivo": "'elegissem a cidadania' (elect) = optar; redação"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/2",
+   "antes": "A principal fonte antiga para o período é o relativamente tarde Appian, que escreveu no período imperial durante o século II dC, e cuja narrativa é em grande parte baseada nas demandas dos aliados para a cidadania romana. Outros historiadores, especialmente Henrik Mouritsen, se concentraram em uma tradição alternativa percebida, que tem os aliados italianos se rebelando contra a hegemonia romana e a invasão em terras aliadas.",
+   "depois": "A principal fonte antiga para o período é Apiano, relativamente tardio, que escreveu na época imperial, no século 2 d.C., e cuja narrativa se apoia em grande parte nas reivindicações de cidadania romana feitas pelos aliados. Outros historiadores, especialmente Henrik Mouritsen, destacaram uma tradição alternativa, segundo a qual os aliados italianos se rebelaram contra a hegemonia romana e o avanço de Roma sobre terras aliadas.",
+   "motivo": "tradução literal; forma portuguesa (Apiano); século"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/3",
+   "antes": "especialmente em termos de como eles seriam alocados nas tribos que eram as unidades tradicionais dos processos democráticos romanos. Disputas sobre o direito de prisão tiveram um papel na marcha de Sulla em Roma em 88 a.C. para depor a tribuna plebeia Publius Sulpicius Rufus. Medos de Sulla reverter direitos italianos duramente conquistados contribuíram para a resistência durante a guerra civil de Sulla. O conflito também esbatia a distinção entre romanos e seus inimigos; a presença de grandes exércitos na Itália durante a guerra também oferecia oportunidades para os generais tomarem o poder extralegalmente. Por estas razões e outras, alguns historiadores acreditam que o conflito desempenhou um papel importante na criação do colapso da república.",
+   "depois": "especialmente quanto à forma de distribuir os novos cidadãos entre as tribos, unidades tradicionais das votações romanas. As disputas sobre essa questão tiveram papel na marcha de Sula sobre Roma em 88 a.C., para depor o tribuno da plebe Públio Sulpício Rufo. O medo de que Sula revogasse direitos italianos duramente conquistados alimentou a resistência na guerra civil de Sula. O conflito também apagou a distinção entre os romanos e seus inimigos, e a presença de grandes exércitos na Itália durante a guerra deu aos generais oportunidades de tomar o poder por vias ilegais. Por essas e outras razões, alguns historiadores acreditam que o conflito teve papel importante no colapso da República.",
+   "motivo": "'direito de prisão' sem sentido; gênero (o tribuno); formas portuguesas"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "f/Data",
+   "antes": "91–87 BC",
+   "depois": "91–87 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "t",
+   "antes": "Son of Frankenstein",
+   "depois": "O Filho de Frankenstein",
+   "motivo": "título brasileiro (já usado no verbete Bela Lugosi)"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/0",
+   "antes": "Son of Frankenstein é um filme de terror",
+   "depois": "*O Filho de Frankenstein* (*Son of Frankenstein*) é um filme de terror",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/0",
+   "antes": "e é o seguimento do filme de 1935, A Noiva de Frankenstein. Filho de Frankenstein estrela Rathbone como o Barão Wolf von Frankenstein que,",
+   "depois": "e dá sequência ao filme de 1935 *A Noiva de Frankenstein*. Rathbone vive o Barão Wolf von Frankenstein, que,",
+   "motivo": "redação"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/0",
+   "antes": "Entre os restos mortais do castelo, Frankenstein descobre os restos do monstro (Boris Karloff) e decide tentar salvar o nome da família ressuscitando a criatura para provar que seu pai estava correto. Ele acha, no entanto, que o Monstro só responde aos comandos de Ygor.",
+   "depois": "No castelo, Frankenstein descobre os restos do Monstro (Boris Karloff) e decide tentar limpar o nome da família ressuscitando a criatura, para provar que o pai estava certo. Descobre, porém, que o Monstro só obedece às ordens de Ygor.",
+   "motivo": "'restos mortais do castelo' sem sentido"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/1",
+   "antes": "Filho de Frankenstein foi inicialmente anunciado sob o título de \"Depois de Frankenstein\". O roteiro escrito por Willis Cooper foi inicialmente rejeitado e os primeiros rascunhos do roteiro incluíam apenas os personagens que seriam usados no filme final. O orçamento original foi de US$ 250 mil, mas Lee aumentou para US$ 300 mil e teve um cronograma de 27 dias.",
+   "depois": "De início, o filme foi anunciado com o título *After Frankenstein* (\"Depois de Frankenstein\"). O roteiro de Willis Cooper foi rejeitado a princípio. O orçamento original era de US$ 250 mil, mas Lee o aumentou para US$ 300 mil, com um cronograma de 27 dias.",
+   "motivo": "frase sem sentido cortada; título"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/1",
+   "antes": "com um custo final de US $ 420.000.",
+   "depois": "com um custo final de US$ 420 mil.",
+   "motivo": "formatação"
+  },
+  {
+   "id": "son-of-frankenstein",
+   "onde": "l/1",
+   "antes": "Variety e do Boletim Mensal de Cinema.",
+   "depois": "Variety e Monthly Film Bulletin.",
+   "motivo": "nome de publicação traduzido"
+  },
+  {
+   "id": "spellbound",
+   "onde": "t",
+   "antes": "Spellbound",
+   "depois": "Quando Fala o Coração",
+   "motivo": "título brasileiro (já usado nos verbetes Alfred Hitchcock e Gregory Peck)"
+  },
+  {
+   "id": "spellbound",
+   "onde": "l/0",
+   "antes": "Spellbound é um filme de suspense psicológico",
+   "depois": "*Quando Fala o Coração* (*Spellbound*) é um filme de suspense psicológico",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "spellbound",
+   "onde": "l/0",
+   "antes": "Segue-se um psicanalista que se apaixona pelo novo chefe do hospital de Vermont em que trabalha. Embora o filme seja baseado no romance de 1927 The House of Dr. Edwardes de Hilary Saint George Saunders e John Palmer, os enredos são dramaticamente diferentes.",
+   "depois": "Conta a história de uma psicanalista que se apaixona pelo novo diretor do hospital de Vermont em que trabalha. Embora o filme se baseie no romance *The House of Dr. Edwardes* (1927), de Hilary Saint George Saunders e John Palmer, as tramas são muito diferentes.",
+   "motivo": "gênero (a psicanalista Constance); redação"
+  },
+  {
+   "id": "spellbound",
+   "onde": "l/1",
+   "antes": "Spellbound foi lançado nos cinemas em Nova York no Halloween 1945, após o qual seu lançamento nos EUA se expandiu em 28 de dezembro de 1945. O filme recebeu críticas positivas dos críticos",
+   "depois": "O filme estreou nos cinemas de Nova York no Dia das Bruxas (31 de outubro) de 1945, e seu lançamento no resto dos EUA começou em 28 de dezembro de 1945. Recebeu críticas positivas",
+   "motivo": "redação; redundância"
+  },
+  {
+   "id": "spellbound",
+   "onde": "l/1",
+   "antes": "e ganhou Melhor Trilha Sonora Original.",
+   "depois": "e ganhou o de Melhor Trilha Sonora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "spellbound",
+   "onde": "x/0/0",
+   "antes": "acusado por um colega mal sucedido de ser gelado e sem emoção.",
+   "depois": "acusada por um colega que a cortejou sem sucesso de ser fria e sem emoção.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "spellbound",
+   "onde": "x/0/0",
+   "antes": "Não é característico, Petersen é imediatamente ferido com Edwardes, que retorna seus sentimentos.",
+   "depois": "Fugindo a seu feitio, Petersen se apaixona imediatamente por Edwardes, que corresponde aos seus sentimentos.",
+   "motivo": "frase sem sentido (smitten); gênero"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "t",
+   "antes": "Suleiman the Magnificent",
+   "depois": "Solimão, o Magnífico",
+   "motivo": "forma portuguesa usual (já usada nos verbetes Carlos V e Santa Sofia)"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/0",
+   "antes": "Suleiman I (6 de novembro de 1494 - 6 de setembro de 1566), comumente conhecido como Suleiman, o Magnífico, foi o sultão otomano de 1520 a 1566. O reinado mais longo entre os sultões otomanos, seu governo trouxe um pico notável no poder econômico, militar e político do Império Otomano, e elevou o número de súditos do império para pelo menos 25 milhões de pessoas.",
+   "depois": "Solimão I (6 de novembro de 1494 - 6 de setembro de 1566), conhecido como Solimão, o Magnífico, foi sultão otomano de 1520 a 1566. Dono do reinado mais longo entre os sultões otomanos, levou o Império Otomano a um auge notável de poder econômico, militar e político e elevou o número de súditos do império para pelo menos 25 milhões de pessoas.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/1",
+   "antes": "Suleiman começou seu reinado lançando campanhas militares contra as potências cristãs da Europa Central e Oriental e do Mediterrâneo; Belgrado caiu para ele em 1521 e Rhodes em 1522, e em Mohács em 1526, Suleiman quebrou a força do Reino da Hungria.",
+   "depois": "Solimão começou o reinado lançando campanhas militares contra as potências cristãs da Europa Central e Oriental e do Mediterrâneo: tomou Belgrado em 1521 e Rodes em 1522, e em Mohács, em 1526, destruiu o poderio do Reino da Hungria.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/1",
+   "antes": "Suleiman também lutou por anos contra o Império Safávida xiita islâmico do Irã",
+   "depois": "Solimão também lutou por anos contra o Império Safávida, xiita, do Irã",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/2",
+   "antes": "Suleiman instituiu pessoalmente grandes mudanças judiciais relativas à sociedade, educação, tributação e direito penal. Suas reformas, realizadas em conjunto com o oficial-chefe do Judiciário otomano Ebussuud Efendi, reuniram as duas formas de lei otomana: sultana (Kanun) e islâmica (Sharia). Ele também era um poeta e ourives ilustres, e um grande patrono da cultura fina, supervisionando a \"Idade de Ouro\" do Império Otomano que estava no auge de seu desenvolvimento artístico, literário e arquitetônico.",
+   "depois": "Solimão promoveu pessoalmente grandes mudanças legais relativas à sociedade, à educação, aos impostos e ao direito penal. Suas reformas, feitas em conjunto com o chefe do Judiciário otomano, Ebussuud Efendi, harmonizaram as duas formas de lei otomana: a do sultão (kanun) e a islâmica (sharia). Foi também poeta e ourives de destaque e grande patrono da cultura, e presidiu a \"Idade de Ouro\" do Império Otomano, então no auge de seu desenvolvimento artístico, literário e arquitetônico.",
+   "motivo": "forma portuguesa; 'sultana' errado; redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/3",
+   "antes": "Em 1534, Suleiman rompeu",
+   "depois": "Em 1534, Solimão rompeu",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "l/3",
+   "antes": "Após a morte de Suleiman em 1566, ele foi sucedido por seu filho Selim II e o filho de H rrem. A morte de Suleiman marca",
+   "depois": "Após a morte de Solimão, em 1566, sucedeu-o Selim II, seu filho com Hürrem. A morte de Solimão marca",
+   "motivo": "caractere perdido (H rrem); frase confusa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/0/0",
+   "antes": "Ele era conhecido como Suleiman, o Magnífico no Ocidente.",
+   "depois": "No Ocidente, era conhecido como Solimão, o Magnífico.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/0/1",
+   "antes": "como um epíteto para Suleiman. Está totalmente ausente das fontes otomanas do século XVI e XVII e pode data do início do século XVIII.",
+   "depois": "como epíteto de Solimão. Ele não aparece nas fontes otomanas dos séculos 16 e 17 e pode datar do início do século 18.",
+   "motivo": "'pode data'; séculos"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/0/2",
+   "antes": "segundo a qual Suleiman, o Magnífico, era \"Suleiman II\",",
+   "depois": "segundo a qual Solimão, o Magnífico, seria \"Solimão II\",",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/1/h",
+   "antes": "Início da vida",
+   "depois": "Juventude",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/1/0",
+   "antes": "Suleiman nasceu em Trabzon, na costa sul do Mar Negro, para Şehzade Selim (mais tarde Selim I), provavelmente em 6 de novembro de 1494, embora esta data não seja conhecida com certeza absoluta ou evidência. Sua mãe era Hafsa Sultan, uma concubina convertida ao Islã de origens desconhecidas, que morreu em 1534. Aos sete anos, Suleiman começou",
+   "depois": "Solimão nasceu em Trebizonda (Trabzon), na costa sul do Mar Negro, filho do príncipe (şehzade) Selim, mais tarde Selim I, provavelmente em 6 de novembro de 1494, embora a data não seja conhecida com certeza. Sua mãe era Hafsa Sultan, uma concubina de origem desconhecida convertida ao islã, que morreu em 1534. Aos sete anos, Solimão começou",
+   "motivo": "'para Şehzade Selim' (born to); redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/1/0",
+   "antes": "(mas que mais tarde foi executado por ordens de Suleiman). Aos dezessete anos, foi nomeado governador da primeira Kaffa (Teodósia), depois Manisa, com um breve mandato em Edirne.",
+   "depois": "e que acabou executado por ordem de Solimão. Aos dezessete anos, foi nomeado governador, primeiro de Kaffa (Teodósia), depois de Manisa, com uma breve passagem por Edirne.",
+   "motivo": "'da primeira Kaffa' (first of Kaffa)"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/2/h",
+   "antes": "Adesão",
+   "depois": "Subida ao trono",
+   "motivo": "falso cognato (accession)"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/2/0",
+   "antes": "Suleiman entrou em Constantinopla",
+   "depois": "Solimão entrou em Constantinopla",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/0",
+   "antes": "Ao suceder seu pai, Suleiman começou uma série de conquistas militares, levando a uma revolta liderada pelo governador otomano de Damasco em 1521. Suleiman logo fez os preparativos",
+   "depois": "Ao suceder o pai, Solimão iniciou uma série de campanhas militares; em 1521, enfrentou uma revolta liderada pelo governador otomano de Damasco. Logo fez os preparativos",
+   "motivo": "frase sem lógica; forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/0",
+   "antes": "por causa da forte defesa de John Hunyadi na região.",
+   "depois": "por causa da forte defesa de João Hunyadi na região.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/0",
+   "antes": "Suleiman cercou Belgrado em 28 de agosto de 1521, com 250.000 soldados turcos e mais de 100 navios. Belgrado foi feita a sede do Pashalik de Belgrado (também conhecido como o Sanjak de Smederevo), e rapidamente se tornou a segunda maior cidade otomana na Europa, com mais de 100.000 pessoas, superado apenas por Constantinopla.",
+   "depois": "Solimão cercou Belgrado em 28 de agosto de 1521, com 250.000 soldados turcos e mais de 100 navios. Conquistada, a cidade virou sede do Paxalique de Belgrado (também conhecido como Sanjaco de Smederevo) e logo se tornou a segunda maior cidade otomana da Europa, com mais de 100.000 habitantes, atrás apenas de Constantinopla.",
+   "motivo": "formas portuguesas; redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/1",
+   "antes": "mas Suleiman voltou sua atenção para a ilha de Rhodes,",
+   "depois": "mas Solimão voltou a atenção para a ilha de Rodes,",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/1",
+   "antes": "Suleiman construiu uma grande fortificação",
+   "depois": "Solimão construiu uma grande fortificação",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/1",
+   "antes": "Após um cerco de cinco meses, Rhodes capitulou e Suleiman permitiu que os Cavaleiros de Rhodes partissem. A conquista da ilha custou aos otomanos 50.000 a 60.000 mortos de batalha e doença (as reivindicações cristãs foram tão altas quanto 64.000 mortes de batalha otomanas e 50.000 mortes de doenças).",
+   "depois": "Após um cerco de cinco meses, Rodes capitulou, e Solimão permitiu que os Cavaleiros de Rodes partissem. A conquista da ilha custou aos otomanos de 50.000 a 60.000 mortos em combate e por doenças (fontes cristãs chegaram a falar em 64.000 mortos em combate e 50.000 por doenças).",
+   "motivo": "'reivindicações' (claims); formas portuguesas"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/2",
+   "antes": "é medida que as relações entre a Hungria e o Império Otomano se deterioraram, Suleiman retomou",
+   "depois": "À medida que as relações entre a Hungria e o Império Otomano se deterioravam, Solimão retomou",
+   "motivo": "resto de código (é por À)"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/2",
+   "antes": "O exército húngaro, encorajado pela nobreza a se envolver prematuramente,",
+   "depois": "O exército húngaro, levado pela nobreza a atacar prematuramente,",
+   "motivo": "redação"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/2",
+   "antes": "no fim da dinastia Jagiellonian na Hungria e Boêmia. O resultado viu a divisão da Hungria entre",
+   "depois": "no fim da dinastia jaguelônica na Hungria e na Boêmia. Em consequência, a Hungria foi dividida entre",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/2",
+   "antes": "Ao encontrar o corpo sem vida do rei Louis, Suleiman lamentava:",
+   "depois": "Ao encontrar o corpo do rei Luís, Solimão lamentou:",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/3/2",
+   "antes": "Enquanto Suleiman fazia campanha na Hungria, tribos turcomanos",
+   "depois": "Enquanto Solimão fazia campanha na Hungria, tribos turcomanas",
+   "motivo": "forma portuguesa; concordância"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/4/0",
+   "antes": "O pai de Suleiman fez da guerra com a Pérsia uma prioridade. No início, Suleiman mudou a atenção para a Europa e se contentou em conter a Pérsia, que estava preocupada com seus próprios inimigos a leste. Depois que Suleiman estabilizou",
+   "depois": "O pai de Solimão fez da guerra com a Pérsia uma prioridade. No início, Solimão voltou a atenção para a Europa e se contentou em conter a Pérsia, ocupada com os próprios inimigos a leste. Depois que Solimão estabilizou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/4/0",
+   "antes": "Primeiro, Shah Tahmasp matou",
+   "depois": "Primeiro, o xá Tahmasp matou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/4/0",
+   "antes": "Como resultado, em 1533, Suleiman ordenou Pargalı Ibrahim Pasha para liderar um exército no leste da Ásia Menor, onde ele retomou Bitlis e ocupou Tabriz sem resistência. Suleiman se juntou a Ibrahim em 1534. Eles fizeram um esforço para a Pérsia, apenas para encontrar o Shah sacrificando território em vez de enfrentar uma batalha arrasada, recorrendo ao assédio do exército otomano como ele prosseguiu ao longo do interior áspero. Em 1535, Suleiman fez uma grande entrada em Bagdá. Ele reforçou seu apoio local restaurando o túmulo de Abu Hanifa, o fundador da escola Hanafi de lei islâmica à qual os otomanos aderiram.",
+   "depois": "Por isso, em 1533, Solimão mandou Pargalı Ibrahim Paxá liderar um exército no leste da Ásia Menor, onde ele retomou Bitlis e ocupou Tabriz sem resistência. Solimão juntou-se a Ibrahim em 1534. Os dois avançaram sobre a Pérsia, mas o xá preferiu ceder território a travar uma batalha campal e passou a fustigar o exército otomano enquanto este avançava pelo interior acidentado. Em 1535, Solimão entrou triunfalmente em Bagdá. Reforçou o apoio local restaurando o túmulo de Abu Hanifa, fundador da escola hanafita de direito islâmico, seguida pelos otomanos.",
+   "motivo": "frases sem sentido (pitched battle etc.); formas portuguesas"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "f/Local de nascimento",
+   "antes": "Trabzon, Eyalet Trabzon, Império Otomano",
+   "depois": "Trebizonda (Trabzon), Império Otomano",
+   "motivo": "ficha"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "f/Cônjuge",
+   "antes": "Hürrem Sultan Mahidevran Hatun",
+   "depois": "Hürrem Sultan, Mahidevran Hatun",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "t",
+   "antes": "Sullivan's Travels",
+   "depois": "Contrastes Humanos",
+   "motivo": "título brasileiro (já usado no verbete Preston Sturges)"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "l/0",
+   "antes": "Sullivan's Travels é um filme de comédia dramática americano de 1941",
+   "depois": "*Contrastes Humanos* (*Sullivan's Travels*) é uma comédia dramática americana de 1941",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "l/0",
+   "antes": "Ao longo do caminho, ele se une a uma atriz aspirante pobre (Veronica Lake) que o acompanha. O título é uma referência às Viagens de Gulliver,",
+   "depois": "No caminho, conhece uma aspirante a atriz sem dinheiro (Veronica Lake), que passa a acompanhá-lo. O título original faz referência a *As Viagens de Gulliver*,",
+   "motivo": "redação; o título que remete a Gulliver é o original"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "l/1",
+   "antes": "Sullivan's Travels recebeu uma recepção mista dos críticos após sua libertação.",
+   "depois": "O filme teve recepção dividida da crítica ao ser lançado.",
+   "motivo": "falso cognato (release = lançamento)"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "l/1",
+   "antes": "Mas o Hollywood Reporter disse que faltava a qualidade e sinceridade que fizeram as outras três fotos de 1941 - The Great McGinty, The Lady Eve e Christmas in July - \"uma alegria de ver\".",
+   "depois": "Já o Hollywood Reporter disse que lhe faltavam a qualidade e a sinceridade que tornaram os outros três filmes de Sturges (*The Great McGinty*, *As Três Noites de Eva* e *Christmas in July*) \"uma alegria de ver\".",
+   "motivo": "'fotos' (pictures) = filmes; título brasileiro já usado no verbete Preston Sturges"
+  },
+  {
+   "id": "sullivan-s-travels",
+   "onde": "l/2",
+   "antes": "Em 1990, Sullivan's Travels foi selecionado",
+   "depois": "Em 1990, o filme foi selecionado",
+   "motivo": "título"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema, cinema e cinema americana,",
+   "depois": "foi uma atriz americana de teatro, cinema e televisão,",
+   "motivo": "repetição absurda"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "l/0",
+   "antes": "por sua atuação em Desejos de Verão, Sonhos de Inverno em 1973.",
+   "depois": "por sua atuação em *Summer Wishes, Winter Dreams* (1973).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "l/0",
+   "antes": "por seu papel como Juno, uma assistente de caso na vida após a morte, no filme Beetlejuice de Tim Burton, de 1988,",
+   "depois": "pelo papel de Juno, uma assistente social do além, no filme *Beetlejuice* (1988), de Tim Burton,",
+   "motivo": "tradução literal (caseworker)"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "x/0/0",
+   "antes": "Sidney foi casado três vezes,",
+   "depois": "Sidney foi casada três vezes,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "x/0/0",
+   "antes": "que Adler era um \"bacharelado no coração...",
+   "depois": "que Adler era um \"solteirão de coração...",
+   "motivo": "falso cognato (bachelor)"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "x/0/0",
+   "antes": "Ambos os pais receberam a custódia de Jacob, com cada um deles tendo-o por seis meses do ano.",
+   "depois": "Os dois receberam a guarda de Jacob, e cada um ficava com ele seis meses por ano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sylvia-sidney",
+   "onde": "x/0/0",
+   "antes": "em seu processo de divórcio, trazido por motivos de extrema crueldade. Renúncia a qualquer pedido de pensão alimentícia e busca apenas a restauração de seu nome de solteira, Sidney recebeu o decreto e o divórcio foi finalizado em 24 de julho de 1951.",
+   "depois": "no processo de divórcio, movido por crueldade extrema. Abrindo mão de qualquer pensão e pedindo apenas a volta ao nome de solteira, Sidney obteve a sentença, e o divórcio foi concluído em 24 de julho de 1951.",
+   "motivo": "frase sem verbo; redação"
+  },
+  {
+   "id": "tetradrachm",
+   "onde": "t",
+   "antes": "Tetradrachm",
+   "depois": "Tetradracma",
+   "motivo": "termo em português"
+  },
+  {
+   "id": "tetradrachm",
+   "onde": "l/0",
+   "antes": "O tetradrachm /ˈtetrəˌdræm/ (literalmente \"peça de quatro dracmas\") era uma grande moeda de prata que se originou na Grécia Antiga. Era nominalmente equivalente a quatro dracmas. Com o tempo, o tetradrachm tornou-se efetivamente a moeda padrão de comércio da Antiguidade Clássica, se espalhando muito além das fronteiras do mundo helênico. Foi cunhado em muitos pesos e padrões de finura, mas o padrão ático de cerca de 17,2 gramas gradualmente se tornou dominante.",
+   "depois": "A tetradracma (literalmente \"peça de quatro dracmas\") era uma grande moeda de prata surgida na Grécia Antiga. Valia nominalmente quatro dracmas. Com o tempo, tornou-se, na prática, a moeda padrão do comércio na Antiguidade Clássica, espalhando-se muito além das fronteiras do mundo grego. Foi cunhada com muitos pesos e graus de pureza, mas o padrão ático, de cerca de 17,2 gramas, acabou por predominar.",
+   "motivo": "termo inglês; pronúncia inglesa; redação"
+  },
+  {
+   "id": "tetradrachm",
+   "onde": "l/1",
+   "antes": "Aparecendo pela primeira vez no final do século VI aC, o tetradrachm teve uma das vidas mais longas de trabalho de qualquer moeda na história. A popularidade do tetradrachm sobreviveu à independência política dos gregos e permaneceu em ampla circulação no Mediterrâneo até a reforma monetária de Diocleciano em 296/7. Enquanto isso, variedades degradadas persistiram na Índia e na Ásia Central, no início da Idade Média. Contando a cunhagem corásmica, que continuou a ser cunhada até o final do século VIII até a era islâmica, a tradição contínua se estende por mais de 1300 anos desde os primeiros espécimes gregos.",
+   "depois": "Surgida no fim do século 6 a.C., a tetradracma teve uma das mais longas vidas entre todas as moedas da história. Sua popularidade sobreviveu ao fim da independência política dos gregos, e ela continuou em ampla circulação no Mediterrâneo até a reforma monetária de Diocleciano, em 296/297. Versões com menos prata persistiram ainda na Índia e na Ásia Central até o início da Idade Média. Contando a cunhagem da Corásmia, que seguiu até o fim do século 8, já na era islâmica, a tradição se estende por mais de 1.300 anos desde os primeiros exemplares gregos.",
+   "motivo": "redação; séculos; 'sobreviveu à independência' (outlived) = sobreviveu ao fim"
+  },
+  {
+   "id": "tetradrachm",
+   "onde": "l/2",
+   "antes": "Tetradrachms foram cunhados em grandes quantidades por vários governos e foram frequentemente usados para despesas do Estado, como pagamento militar. Seu tamanho grande também os tornou convenientes para atores estatais e figuras políticas se anunciarem ou entregarem mensagens políticas.",
+   "depois": "As tetradracmas foram cunhadas em grande quantidade por vários governos e muito usadas em despesas do Estado, como o pagamento de soldados. O tamanho grande também as tornava convenientes para governantes e figuras políticas se promoverem ou transmitirem mensagens políticas.",
+   "motivo": "termo inglês; 'atores estatais'"
+  },
+  {
+   "id": "tetradrachm",
+   "onde": "l/3",
+   "antes": "Tetradrachms continuam a ser coletados nos tempos modernos, e peças raras ou bem preservadas podem atingir preços consideráveis.",
+   "depois": "As tetradracmas continuam a ser colecionadas hoje, e peças raras ou bem conservadas podem alcançar preços consideráveis.",
+   "motivo": "termo inglês"
+  },
+  {
+   "id": "tex-avery",
+   "onde": "l/0",
+   "antes": "como Bugs Bunny, Daffy Duck, Porky Pig e Elmer Fudd para Warner Bros. e Droopy, Butch Dog, Screwy Squirrel, The Wolf, Red Hot Riding Hood, e George e Junior para Metro-Goldwyn.",
+   "depois": "como Pernalonga, Patolino, Gaguinho e Hortelino Troca-Letras, na Warner Bros., e Droopy, o cão Butch, Screwy Squirrel, o Lobo, a Chapeuzinho de *Red Hot Riding Hood* e George e Junior, na Metro-Goldwyn-Mayer.",
+   "motivo": "nomes brasileiros consagrados (já usados no verbete Looney Tunes)"
+  },
+  {
+   "id": "tex-avery",
+   "onde": "l/1",
+   "antes": "Ele ganhou influência por sua inovação técnica, estilo de direção e tipo de humor que apelava especialmente para adultos. A atitude de Avery em relação à animação era oposta à de Walt Disney e outros desenhos animados convencionais da família na época. Os desenhos animados de Avery eram conhecidos por seu humor negro, sarcasmo, ironia, surreal e às vezes sexual. Eles se concentraram em piadas visuais, meta-humor, piadas fisicamente impossíveis, sátira social, humor surrealista, ritmo rápido, estereótipos raciais e pastelão violento ocorrendo em torno de personagens ousados e estranhos que quebraram a quarta parede, afirmando que os desenhos animados são feitos para fazer qualquer coisa.",
+   "depois": "Tornou-se influente pela inovação técnica, pelo estilo de direção e por um humor que agradava especialmente aos adultos. Sua atitude em relação à animação era oposta à de Walt Disney e de outros desenhos animados convencionais para a família da época. Os desenhos de Avery eram conhecidos pelo humor negro, sarcástico, irônico, surreal e às vezes sexual. Apoiavam-se em piadas visuais, metalinguagem, gags fisicamente impossíveis, sátira social, humor surrealista, ritmo rápido, estereótipos raciais e pastelão violento, com personagens ousados e excêntricos que rompiam a quarta parede, partindo da ideia de que num desenho animado tudo é possível.",
+   "motivo": "frases confusas; tradução literal"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "t",
+   "antes": "The Alamo",
+   "depois": "O Álamo (1960)",
+   "motivo": "título brasileiro (já usado no verbete John Wayne); ano distingue da batalha"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "l/0",
+   "antes": "O Álamo é um filme épico de guerra ocidental americano de 1960 sobre o Cerco e Batalha do Álamo de 1836,",
+   "depois": "*O Álamo* (*The Alamo*) é um faroeste épico americano de 1960 sobre o cerco e a batalha do Álamo, em 1836,",
+   "motivo": "'ocidental' (western) = faroeste"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "l/0",
+   "antes": "O filme também co-estrela Richard Widmark como Jim Bowie e Laurence Harvey como William B. Travis, e apresenta: Frankie Avalon,",
+   "depois": "O elenco tem ainda Richard Widmark como Jim Bowie e Laurence Harvey como William B. Travis, além de Frankie Avalon,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "x/0/0",
+   "antes": "general Antonio Lopez de Santa Anna",
+   "depois": "general Antonio López de Santa Anna",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "x/0/0",
+   "antes": "No entanto, os texanos têm espírito e moral permanece geralmente alta. Tenente Coronel William Travis é encarregado de defender o Alamo,",
+   "depois": "Ainda assim, os texanos têm garra, e o moral se mantém alto. O tenente-coronel William Travis é encarregado de defender o Álamo,",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "x/0/0",
+   "antes": "com um grupo de Tennesseans.",
+   "depois": "com um grupo de homens do Tennessee.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "f/Elenco",
+   "antes": "John Wayne Richard Widmark Laurence Harvey Frankie Avalon Patrick Wayne Linda Cristal Joan O'Brien Chill Wills Joseph Calleia",
+   "depois": "John Wayne, Richard Widmark, Laurence Harvey, Frankie Avalon, Patrick Wayne, Linda Cristal, Joan O'Brien, Chill Wills, Joseph Calleia",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "f/Estúdio",
+   "antes": "The Alamo Company Batjac Productions",
+   "depois": "The Alamo Company, Batjac Productions",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-alamo",
+   "onde": "f/Duração",
+   "antes": "202 minutos (Roadshow) 161 minutos (General release)",
+   "depois": "202 minutos (versão de estreia); 161 minutos (versão comercial)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "t",
+   "antes": "The Count of Monte Cristo",
+   "depois": "O Conde de Monte Cristo (1934)",
+   "motivo": "título brasileiro (pt.wikipedia: bra); ano distingue do romance"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "l/0",
+   "antes": "O Conde de Monte Cristo é um filme de aventura",
+   "depois": "*O Conde de Monte Cristo* (*The Count of Monte Cristo*) é um filme de aventura",
+   "motivo": "título"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "x/0/0",
+   "antes": "um navio mercante francês pára na ilha de Elba. Uma carta do Napoleão exilado",
+   "depois": "um navio mercante francês para na ilha de Elba. Uma carta de Napoleão, exilado na ilha,",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "x/0/0",
+   "antes": "e tem Dantès preso após a troca.",
+   "depois": "e manda prender Dantès depois da entrega.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "x/1/0",
+   "antes": "Este foi o terceiro produtor de filmes Edward Small feito para a United Artists. Fredric March foi a escolha original para o papel principal. Eventualmente Robert Donat foi escalado sob um contrato internacional de empréstimo de estrelas negociado por Joseph Schenck da United Artists.",
+   "depois": "Este foi o terceiro filme que o produtor Edward Small fez para a United Artists. Fredric March foi a primeira escolha para o papel principal. Por fim, Robert Donat foi escalado graças a um contrato internacional de empréstimo de astros negociado por Joseph Schenck, da United Artists.",
+   "motivo": "frase sem sentido; falso cognato (eventually)"
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "onde": "f/Música",
+   "antes": "Score: Alfred Newman Songs: Johnny Green (music) Yip Harburg (lyrics)",
+   "depois": "Trilha: Alfred Newman; canções: Johnny Green (música) e Yip Harburg (letra)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-gang-s-all-here",
+   "onde": "t",
+   "antes": "The Gang's All Here",
+   "depois": "Entre a Loura e a Morena",
+   "motivo": "título brasileiro (já usado no verbete Carmen Miranda)"
+  },
+  {
+   "id": "the-gang-s-all-here",
+   "onde": "l/0",
+   "antes": "The Gang's All Here é um filme musical americano de 1943 da Twentieth Century Fox Technicolor estrelado por Alice Faye, Carmen Miranda e James Ellison. O filme, dirigido e coreografado por Busby Berkeley, é conhecido por seu uso de números musicais com chapéus de frutas.",
+   "depois": "*Entre a Loura e a Morena* (*The Gang's All Here*) é um filme musical americano de 1943, em Technicolor, da Twentieth Century Fox, estrelado por Alice Faye, Carmen Miranda e James Ellison. Dirigido e coreografado por Busby Berkeley, é conhecido pelos números musicais com chapéus de frutas.",
+   "motivo": "título brasileiro; redação"
+  },
+  {
+   "id": "the-gang-s-all-here",
+   "onde": "l/1",
+   "antes": "Destaques musicais incluem Carmen Miranda realizando uma versão insinuante e espirituosa de \"You Discover You're in New York\" que os fads, modas e escassez de tempo de guerra da época. O filme apresenta Miranda \"A Senhora no Chapéu Tutti Frutti\" que, por causa de sua insinuação sexual (dezenas de mulheres escassamente vestidas manipulando bananas muito grandes), aparentemente impediu que o filme fosse exibido no Brasil em seu lançamento inicial. Nos EUA, os censores ditaram que as garotas do coro devem segurar as bananas na cintura e não no quadril. Alice Faye canta \"Uma Jornada a uma Estrela\", \"Sem amor, sem nada\", e o final surreal \"A Polka-Dot Polka\".",
+   "depois": "Entre os destaques musicais está Carmen Miranda numa versão maliciosa e espirituosa de \"You Discover You're in New York\", que brinca com os modismos e a escassez dos tempos de guerra. O filme traz também o número de Carmen Miranda \"The Lady in the Tutti-Frutti Hat\", que, por sua insinuação sexual (dezenas de coristas de pouca roupa manuseando bananas enormes), aparentemente impediu que o filme fosse exibido no Brasil quando foi lançado. Nos EUA, os censores determinaram que as coristas segurassem as bananas junto à cintura, e não ao quadril. Alice Faye canta \"A Journey to a Star\", \"No Love, No Nothin'\" e o surreal número final, \"The Polka-Dot Polka\".",
+   "motivo": "frase sem verbo; títulos de canções traduzidos como se fossem os títulos"
+  },
+  {
+   "id": "the-gang-s-all-here",
+   "onde": "l/2",
+   "antes": "Em 2014, The Gang's All Here foi considerado",
+   "depois": "Em 2014, o filme foi considerado",
+   "motivo": "título"
+  },
+  {
+   "id": "the-gang-s-all-here",
+   "onde": "f/Música",
+   "antes": "Leo Robin Harry Warren",
+   "depois": "Leo Robin, Harry Warren",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "t",
+   "antes": "The Good Earth",
+   "depois": "Terra dos Deuses",
+   "motivo": "título brasileiro (pt.wikipedia: bra)"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "l/0",
+   "antes": "A Boa Terra é um filme de 1937 sobre agricultores chineses que lutam para sobreviver. Foi adaptado por Talbot Jennings, Tess Slesinger e Claudine West da peça de 1932 de Owen Davis e Donald Davis, que foi em si baseado no romance de 1931 de mesmo nome pela autora vencedora do Prêmio Nobel Pearl S. Buck.",
+   "depois": "*Terra dos Deuses* (*The Good Earth*) é um filme americano de 1937 sobre agricultores chineses que lutam para sobreviver. Foi adaptado por Talbot Jennings, Tess Slesinger e Claudine West da peça de 1932 de Owen Davis e Donald Davis, por sua vez baseada no romance homônimo de 1931 da escritora Pearl S. Buck, ganhadora do Prêmio Nobel.",
+   "motivo": "título brasileiro; redação"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "l/1",
+   "antes": "Por seu papel como esposa O-Lan, Luise Rainer ganhou um Oscar de Melhor Atriz. O filme também ganhou o Oscar de Melhor Fotografia por Karl Freund. Foi indicado para Melhor Diretor, Melhor Edição de Filme e Melhor Filme.",
+   "depois": "Pelo papel de O-Lan, a esposa, Luise Rainer ganhou o Oscar de Melhor Atriz. O filme também ganhou o Oscar de Melhor Fotografia, para Karl Freund, e foi indicado aos de Melhor Diretor, Melhor Montagem e Melhor Filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "x/0/0",
+   "antes": "um escravo da Grande Casa",
+   "depois": "uma escrava da Grande Casa",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Direção",
+   "antes": "Sidney Franklin Victor Fleming (uncredited) Gustav Machatý (uncredited)",
+   "depois": "Sidney Franklin; Victor Fleming e Gustav Machatý (não creditados)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Produção",
+   "antes": "Irving Thalberg Albert Lewin (associate producer)",
+   "depois": "Irving Thalberg; Albert Lewin (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Roteiro",
+   "antes": "Talbot Jennings Tess Slesinger and Claudine West",
+   "depois": "Talbot Jennings, Tess Slesinger e Claudine West",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Elenco",
+   "antes": "Paul Muni Luise Rainer",
+   "depois": "Paul Muni, Luise Rainer",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Música",
+   "antes": "Herbert Stothart Edward Ward (uncredited)",
+   "depois": "Herbert Stothart; Edward Ward (não creditado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-good-earth-2",
+   "onde": "f/Fotografia",
+   "antes": "Karl Freund, A.S.C.",
+   "depois": "Karl Freund",
+   "motivo": "sigla inglesa"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "t",
+   "antes": "The High and the Mighty",
+   "depois": "Um Fio de Esperança",
+   "motivo": "título brasileiro (já usado no verbete William A. Wellman)"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "l/0",
+   "antes": "The High and the Mighty é um filme americano de 1954,",
+   "depois": "*Um Fio de Esperança* (*The High and the Mighty*) é um filme americano de 1954,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "l/0",
+   "antes": "que também foi co-produtor do projeto.",
+   "depois": "que também foi coprodutor.",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "l/1",
+   "antes": "Wayne é o veterano primeiro oficial da companhia aérea, Dan Roman, cujo avião tem uma falha catastrófica no motor ao atravessar o Oceano Pacífico.",
+   "depois": "Wayne vive Dan Roman, veterano copiloto de uma companhia aérea, cujo avião sofre uma pane grave no motor ao atravessar o Oceano Pacífico.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "l/1",
+   "antes": "ganhou um Oscar por sua trilha sonora original, enquanto sua canção-título também foi indicada para um Oscar, não apareceu nas impressões de lançamento nos cinemas, nem em sua restauração muito posterior.",
+   "depois": "ganhou um Oscar pela trilha sonora original; a canção-título, também indicada ao Oscar, não aparecia nas cópias exibidas nos cinemas nem na restauração feita muitos anos depois.",
+   "motivo": "frase truncada; 'impressões' (prints) = cópias"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "f/Produção",
+   "antes": "Robert Fellows John Wayne",
+   "depois": "Robert Fellows, John Wayne",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-high-and-the-mighty",
+   "onde": "f/Elenco",
+   "antes": "John Wayne Claire Trevor Laraine Day Robert Stack Jan Sterling Phil Harris Robert Newton David Brian",
+   "depois": "John Wayne, Claire Trevor, Laraine Day, Robert Stack, Jan Sterling, Phil Harris, Robert Newton, David Brian",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "suleiman-the-magnificent",
+   "onde": "x/4/0",
+   "antes": "o governador de Bagdá leal a Suleiman, e instalou seu próprio homem em seu lugar.",
+   "depois": "o governador de Bagdá leal a Solimão e pôs um homem seu no lugar.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "social-war-91-87-bc",
+   "onde": "l/0",
+   "antes": "persistindo até 87 a.C..",
+   "depois": "persistindo até 87 a.C.",
+   "motivo": "ponto duplicado"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "ralph-byrd",
+  "reggio-calabria",
+  "reginald-barker",
+  "rene-clair",
+  "rex-lease",
+  "robert-delaunay",
+  "robert-rauschenberg",
+  "robert-rossen",
+  "roddy-mcdowall",
+  "rogier-van-der-weyden",
+  "ruby-keeler",
+  "sack-of-rome-410",
+  "social-war-91-87-bc",
+  "son-of-frankenstein",
+  "spellbound",
+  "suleiman-the-magnificent",
+  "sullivan-s-travels",
+  "sylvia-sidney",
+  "tetradrachm",
+  "tex-avery",
+  "the-alamo",
+  "the-count-of-monte-cristo",
+  "the-gang-s-all-here",
+  "the-good-earth-2",
+  "the-high-and-the-mighty"
+ ]
+}

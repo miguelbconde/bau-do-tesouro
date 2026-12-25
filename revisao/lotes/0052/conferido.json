@@ -1,0 +1,1047 @@
+{
+ "edicoes": [
+  {
+   "id": "dark-command",
+   "onde": "l/0",
+   "antes": "Dark Command é um filme de suspense americano de 1940, estrelado por Claire Trevor e John Wayne, com Walter Pidgeon, Roy Rogers e Marjorie Main, vagamente baseado em Caçadores de Quantrill durante a Guerra Civil Americana. Dirigido por Raoul Walsh do romance de W. R. Burnett, Dark Command é o único filme em que ícones ocidentais John Wayne e Roy Rogers aparecem juntos, e foi o único filme que Wayne e Raoul Walsh fizeram juntos desde que Walsh descobriu Wayne trabalhando como um prop movedor, renomeado para ele, e deu a ele seu primeiro papel principal no épico widescreen Western The Big Trail uma década antes.",
+   "depois": "*Dark Command* é um faroeste de suspense americano de 1940, estrelado por Claire Trevor e John Wayne, com Walter Pidgeon, Roy Rogers e Marjorie Main, vagamente baseado no bando de guerrilheiros de Quantrill durante a Guerra Civil Americana. Dirigido por Raoul Walsh a partir do romance de W. R. Burnett, é o único filme em que os ícones do faroeste John Wayne e Roy Rogers aparecem juntos. Foi também o único filme que Wayne e Walsh fizeram juntos desde que Walsh descobriu Wayne trabalhando como carregador de objetos de cena, mudou o nome dele e lhe deu seu primeiro papel principal, no épico faroeste em tela larga *The Big Trail*, uma década antes.",
+   "motivo": "tradução literal (prop mover, western icons)"
+  },
+  {
+   "id": "dark-command",
+   "onde": "l/1",
+   "antes": "como ajudante do personagem Wayne.",
+   "depois": "como o ajudante do personagem de Wayne.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dark-command",
+   "onde": "l/2",
+   "antes": "O filme foi indicado a dois Oscars de Melhor Trilha Sonora Original e Melhor Direção de Arte por John Victor Mackay.",
+   "depois": "O filme foi indicado a dois Oscars: Melhor Trilha Sonora Original e Melhor Direção de Arte (John Victor Mackay).",
+   "motivo": "redação"
+  },
+  {
+   "id": "dark-command",
+   "onde": "x/0/0",
+   "antes": "ele decide se passar como um oficial confederado",
+   "depois": "ele decide se passar por um oficial confederado",
+   "motivo": "regência"
+  },
+  {
+   "id": "david-manners",
+   "onde": "l/0",
+   "antes": "que interpretou John Harker no clássico de terror Drácula de 1931 de Tod Browning, que estrelou Bela Lugosi no papel-título. No ano seguinte, Manners retratou o arqueólogo Frank Whemple em A Múmia (1932), outro thriller pré-Código da Universal Pictures.",
+   "depois": "que interpretou John Harker no clássico do terror *Drácula* (1931), de Tod Browning, com Bela Lugosi no papel-título. No ano seguinte, Manners viveu o arqueólogo Frank Whemple em *A Múmia* (1932), outro filme de suspense da Universal Pictures da era pré-Código.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "david-manners",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal",
+   "motivo": "título de seção (sem a morte no trecho; ponto final)"
+  },
+  {
+   "id": "david-manners",
+   "onde": "x/0/0",
+   "antes": "Maners casou apenas uma vez.",
+   "depois": "Manners casou-se apenas uma vez.",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "david-manners",
+   "onde": "x/0/0",
+   "antes": "uma nativa de Springfield, Ohio.",
+   "depois": "natural de Springfield, Ohio.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "david-manners",
+   "onde": "x/0/0",
+   "antes": "em uma propriedade de aluguel de US $ 175 por mês, junto com Antonio Dumles, um filipino de 22 anos que era listado como servo do casal. O casamento de David e Suzanne provou ser breve, eles se divorciaram em 1932.",
+   "depois": "num imóvel alugado por 175 dólares por mês, com Antonio Dumles, um filipino de 22 anos registrado como empregado do casal. O casamento durou pouco: eles se divorciaram em 1932.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "de-stijl",
+   "onde": "l/0",
+   "antes": "De Stijl ('The Style') foi um movimento de arte holandês fundado em 1917 por um grupo de artistas e arquitetos baseados em Leiden",
+   "depois": "De Stijl ('O Estilo') foi um movimento de arte holandês fundado em 1917 por um grupo de artistas e arquitetos radicados em Leiden",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "de-stijl",
+   "onde": "l/1",
+   "antes": "De Stijl também era o nome de um diário publicado pelo pintor, designer, escritor, poeta e crítico holandês Theo van Doesburg que propagou as teorias do grupo.",
+   "depois": "De Stijl era também o nome da revista publicada pelo pintor, designer, escritor, poeta e crítico holandês Theo van Doesburg, que divulgava as teorias do grupo.",
+   "motivo": "falso cognato (journal)"
+  },
+  {
+   "id": "de-stijl",
+   "onde": "l/2",
+   "antes": "A teoria da arte que formou a base para o trabalho do grupo era originalmente conhecida como em holandês; mais tarde foi traduzida para neoplasticismo em inglês.",
+   "depois": "A teoria artística em que se baseava o trabalho do grupo ficou conhecida como neoplasticismo.",
+   "motivo": "frase truncada (termo holandês faltando)"
+  },
+  {
+   "id": "de-stijl",
+   "onde": "x/0/0",
+   "antes": "Ele escreveu: \"Esta nova ideia de plástico ignorará os detalhes da aparência, isto é, da forma e da cor naturais. Pelo contrário, deve encontrar sua expressão na abstração da forma e da cor, isto é, na linha reta e na cor primária claramente definida. Com essas restrições, sua arte permitia apenas cores primárias e não-cores, apenas quadrados e retângulos, apenas linhas retas e horizontais ou verticais.",
+   "depois": "Ele escreveu: \"Esta nova ideia plástica ignorará os detalhes da aparência, isto é, a forma e a cor naturais. Pelo contrário, deve encontrar sua expressão na abstração da forma e da cor, isto é, na linha reta e na cor primária claramente definida.\" Com essas restrições, sua arte admitia apenas cores primárias e não cores, apenas quadrados e retângulos, apenas linhas retas, horizontais ou verticais.",
+   "motivo": "aspas sem fechar; redação"
+  },
+  {
+   "id": "dean-stockwell",
+   "onde": "l/0",
+   "antes": "foi um ator e artista americano de colagem,",
+   "depois": "foi um ator americano e artista plástico de colagens,",
+   "motivo": "redação"
+  },
+  {
+   "id": "dean-stockwell",
+   "onde": "l/0",
+   "antes": "ele desempenhou um papel principal na peça Compulsion da Broadway de 1957 e sua versão cinematográfica de 1959;",
+   "depois": "ele fez um papel principal na peça *Compulsion*, montada na Broadway em 1957, e em sua versão para o cinema, de 1959;",
+   "motivo": "redação"
+  },
+  {
+   "id": "dean-stockwell",
+   "onde": "l/2",
+   "antes": "Seguindo seus papéis em Quantum Leap e Battlestar Galactica, ele apareceu em numerosas convenções de ficção científica. Ele se aposentaria da atuação em 2015 devido a problemas de saúde e se concentraria em escultura e outras artes visuais.",
+   "depois": "Depois de seus papéis em Quantum Leap e Battlestar Galactica, participou de numerosas convenções de ficção científica. Em 2015, deixou a carreira de ator por problemas de saúde e passou a se dedicar à escultura e a outras artes visuais.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/0/0",
+   "antes": "Charlotte Flanagan ( Ravenscroft)",
+   "depois": "Charlotte Flanagan (nascida Ravenscroft)",
+   "motivo": "parêntese incompleto"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/0/0",
+   "antes": "Quando criança, O'Keefe se juntou ao ato de seus pais e depois escreveu skits para o palco. Ele frequentou a Universidade do Sul da Califórnia, mas saiu no meio do segundo ano depois que seu pai morreu.",
+   "depois": "Quando criança, O'Keefe passou a participar do número dos pais e depois escreveu esquetes para o palco. Frequentou a Universidade do Sul da Califórnia, mas abandonou o curso no segundo ano, após a morte do pai.",
+   "motivo": "tradução literal (act, skits)"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/1/0",
+   "antes": "O'Keefe continuou o ato vaudeville de seu pai por vários anos após a morte do pai. Começou em filmes como figurante em 1931",
+   "depois": "O'Keefe manteve por vários anos o número de vaudeville do pai, após a morte dele. Começou no cinema como figurante em 1931",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/1/0",
+   "antes": "que o assinou com um contrato em 1937 e o renomeou Dennis O'Keefe.",
+   "depois": "que o contratou em 1937 e mudou seu nome para Dennis O'Keefe.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/2/1",
+   "antes": "Um fumante pesado, O'Keefe morreu",
+   "depois": "Fumante inveterado, O'Keefe morreu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/2/1",
+   "antes": "Ele foi enterrado em Wee Kirk O'the Heather no Forest Lawn Memorial Park em Glendale, Califórnia.",
+   "depois": "Foi sepultado no Forest Lawn Memorial Park, em Glendale, Califórnia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "f/Cônjuge",
+   "antes": "Louise Stanley Steffi Duna",
+   "depois": "Louise Stanley, Steffi Duna",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "domus",
+   "onde": "l/0",
+   "antes": "Na Roma antiga, o domus (domīs, genitivo: domīs ou domī) era o tipo de casa da cidade ocupada pelas classes altas e alguns libertos ricos durante as eras republicana e imperial. Foi encontrado em quase todas as grandes cidades dos territórios romanos. A palavra moderna em inglês vem do latim domesticus, que é derivado da palavra domus. Junto com um domus na cidade,",
+   "depois": "Na Roma antiga, a domus (plural: domūs; genitivo: domūs ou domī) era o tipo de casa urbana ocupada pelas classes altas e por alguns libertos ricos durante as eras republicana e imperial. Era encontrada em quase todas as grandes cidades dos territórios romanos. A palavra doméstico vem do latim domesticus, derivado de domus. Além de uma domus na cidade,",
+   "motivo": "formas latinas erradas; redação"
+  },
+  {
+   "id": "domus",
+   "onde": "l/0",
+   "antes": "Muitos escolheram viver principalmente, ou mesmo exclusivamente, em suas moradias; essas casas eram geralmente muito maiores em escala e em acres maiores de terra devido a mais espaço fora da cidade murada e fortificada.",
+   "depois": "Muitos preferiam viver principalmente, ou até exclusivamente, em suas villas, em geral muito mais grandiosas e situadas em terrenos bem maiores, graças ao espaço disponível fora da cidade murada e fortificada.",
+   "motivo": "tradução literal [conferente: ajustado]"
+  },
+  {
+   "id": "domus",
+   "onde": "l/1",
+   "antes": "As classes de elite da sociedade romana construíram suas residências com decorações elaboradas de mármore, painéis de mármore embutidos, batentes de porta e colunas, bem como pinturas e afrescos caros. Muitos romanos pobres e de classe média baixa viviam em apartamentos lotados, sujos e principalmente degradados, conhecidos como ínsulae. Esses blocos de apartamentos multi-nível foram construídos tão alto e firmemente juntos quanto possível e tinha muito menos status e conveniência do que as casas particulares dos prósperos.",
+   "depois": "A elite romana decorava suas residências com mármore trabalhado, painéis de mármore embutidos, batentes de porta e colunas, além de pinturas e afrescos caros. Muitos romanos pobres e de classe média baixa viviam em apartamentos lotados, sujos e quase sempre degradados, conhecidos como insulae. Esses prédios de vários andares eram construídos o mais alto e o mais juntos possível, e davam muito menos prestígio e conforto do que as casas particulares dos ricos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e televisão americano, produtor e editor.",
+   "depois": "foi um diretor de cinema e televisão, produtor e montador americano.",
+   "motivo": "falso cognato (editor = montador)"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "l/0",
+   "antes": "cujos planos se concentravam em solitários individualistas",
+   "depois": "cujas tramas giravam em torno de solitários individualistas",
+   "motivo": "tradução literal (plots)"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "l/1",
+   "antes": "Ele também dirigiu o último filme de John Wayne, The Western The Shooter (1976). O filme anterior de Siegel, Riot in Cell Block 11 (1954), foi notado como uma influência no desenvolvimento da teoria do autor e da Nova Onda Francesa.",
+   "depois": "Dirigiu também o último filme de John Wayne, o faroeste *The Shootist* (1976). Um filme anterior de Siegel, *Riot in Cell Block 11* (1954), é apontado como influência no desenvolvimento da teoria do autor e da Nouvelle Vague francesa.",
+   "motivo": "título errado (The Shootist); inglês solto"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "x/0/0",
+   "antes": "Siegel e a atriz Viveca Lindfors se casaram de 1948 a 1953. Eles tiveram um filho, Kristoffer Tabori. Casou-se com Doe Avedon em 1957. Adotaram quatro filhos e se divorciaram em 1975. Siegel então se casou com Carol Rydall, uma ex-secretária de Clint Eastwood.",
+   "depois": "Siegel foi casado com a atriz Viveca Lindfors de 1948 a 1953; tiveram um filho, Kristoffer Tabori. Em 1957, casou-se com Doe Avedon; adotaram quatro filhos e se divorciaram em 1975. Depois, Siegel casou-se com Carol Rydall, ex-secretária de Clint Eastwood.",
+   "motivo": "redação"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "f/Ocupação",
+   "antes": "Diretor, produtor, editor",
+   "depois": "Diretor, produtor, montador",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "don-siegel",
+   "onde": "f/Anos de atividade",
+   "antes": "1939−84",
+   "depois": "1939–1984",
+   "motivo": "forma da data"
+  },
+  {
+   "id": "dorothy-dandridge",
+   "onde": "l/1",
+   "antes": "Em 1959, Dandridge foi indicado para o Globo de Ouro e para o Laurel Award para Porgy e Bess. Ela foi o tema do filme biográfico de 1999 Apresentando Dorothy Dandridge, com Halle Berry retratando-a. Em 1983, ela foi reconhecida, postumamente, com uma estrela na Calçada da Fama de Hollywood.",
+   "depois": "Em 1959, Dandridge foi indicada ao Globo de Ouro e ao Laurel Award por *Porgy and Bess*. Sua vida foi tema do filme biográfico *Introducing Dorothy Dandridge* (1999), em que foi interpretada por Halle Berry. Em 1983, recebeu postumamente uma estrela na Calçada da Fama de Hollywood.",
+   "motivo": "gênero trocado; título traduzido ao pé da letra"
+  },
+  {
+   "id": "dorothy-dandridge",
+   "onde": "l/2",
+   "antes": "Dandridge era casada e divorciada duas vezes, primeiro para o dançarino Harold Nicholas (o pai de sua filha, Harolyn Suzanne) e depois para o dono do hotel Jack Denison.",
+   "depois": "Dandridge casou-se duas vezes, e os dois casamentos terminaram em divórcio: primeiro com o dançarino Harold Nicholas (pai de sua filha, Harolyn Suzanne) e depois com o dono de hotel Jack Denison.",
+   "motivo": "tradução literal (married to) [conferente: ajustado, regência]"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "l/0",
+   "antes": "Dr. Jekyll e Sr. Hyde é um filme de terror pré-Code americano de 1931, dirigido por Rouben Mamoulian e estrelado por Fredric March, que interpreta um médico possuído que testa sua nova fórmula que pode desencadear demônios internos das pessoas. O filme é uma adaptação do caso estranho do Dr. Jekyll e do Sr. Hyde, o conto de Robert Louis Stevenson de 1886 de um homem que toma uma poção que o transforma de um homem de ciência de temperamento brando em um maníaco homicida. O filme foi um sucesso comercial e crítico após seu lançamento. Indicado para três Oscars, March ganhou o prêmio de Melhor Ator, dividindo o prêmio com Wallace Beery pelo The Champ.",
+   "depois": "*Dr. Jekyll and Mr. Hyde* é um filme de terror americano de 1931, da era pré-Código, dirigido por Rouben Mamoulian e estrelado por Fredric March no papel de um médico que testa uma nova fórmula capaz de libertar os demônios interiores das pessoas. O filme adapta *O Médico e o Monstro*, novela de Robert Louis Stevenson de 1886 sobre um homem que toma uma poção que o transforma de um pacato homem de ciência num maníaco homicida. Ao ser lançado, foi um sucesso de público e de crítica. Indicado a três Oscars, deu a March o de Melhor Ator, que ele dividiu com Wallace Beery, premiado por *The Champ*.",
+   "motivo": "tradução literal; título do livro"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "l/1",
+   "antes": "Como um filme publicado em 1931, Dr. Jekyll e Sr. Hyde entrarão no domínio público americano em 1o de janeiro de 2027.",
+   "depois": "Por ser de 1931, o filme entra em domínio público nos Estados Unidos em 1º de janeiro de 2027.",
+   "motivo": "concordância; ordinal"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "x/0/0",
+   "antes": "Quando foi relançado em 1936, o código precisou de 8 minutos para ser removido antes que o filme pudesse ser distribuído aos cinemas. Esta filmagem foi restaurada para os lançamentos de VHS e DVD.",
+   "depois": "Quando foi relançado, em 1936, os censores do Código exigiram o corte de 8 minutos antes que o filme pudesse voltar aos cinemas. Essas cenas foram restauradas nos lançamentos em VHS e DVD.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "f/Roteiro",
+   "antes": "Samuel Hoffenstein Percy Heath",
+   "depois": "Samuel Hoffenstein, Percy Heath",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "f/Elenco",
+   "antes": "Fredric March Miriam Hopkins Rose Hobart",
+   "depois": "Fredric March, Miriam Hopkins, Rose Hobart",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2-2",
+   "onde": "f/Música",
+   "antes": "Johann Sebastian Bach (uncredited) Herman Hand (adaptor – uncredited)",
+   "depois": "Johann Sebastian Bach (sem crédito), Herman Hand (adaptação, sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "dr-no",
+   "onde": "t",
+   "antes": "Dr. No",
+   "depois": "007 contra o Satânico Dr. No",
+   "motivo": "título brasileiro (pt.wikipedia: bra)"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/0",
+   "antes": "Dr. No é um filme de espionagem de 1962",
+   "depois": "*007 contra o Satânico Dr. No* (*Dr. No*) é um filme de espionagem de 1962",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/0",
+   "antes": "Co-estrelado por Ursula Andress, Joseph Wiseman e Jack Lord, foi dirigido por Terence Young e adaptado por Richard Maibaum, Johanna Harwood e Berkely Mather do romance de 1958 de Ian Fleming.",
+   "depois": "Com Ursula Andress, Joseph Wiseman e Jack Lord, foi dirigido por Terence Young e adaptado por Richard Maibaum, Johanna Harwood e Berkely Mather a partir do romance de Ian Fleming de 1958.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/0",
+   "antes": "A trilha o leva à base subterrânea do Dr. Não, que está planejando interromper um lançamento espacial americano de Cabo Canaveral com uma arma de rádio.",
+   "depois": "A investigação o leva à base subterrânea do Dr. No, que planeja sabotar um lançamento espacial americano em Cabo Canaveral com uma arma de rádio.",
+   "motivo": "nome traduzido (Dr. Não)"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/1",
+   "antes": "Embora tenha sido o primeiro dos livros de Bond a ser transformado em filme, o Dr. No foi o sexto da série de Fleming, que começou com Casino Royale. O filme faz algumas referências a tópicos de livros anteriores, e livros posteriores da série, bem como, como a organização criminosa SPECTRE, que não foi introduzida até o romance Thunderball de 1961.",
+   "depois": "Embora tenha sido o primeiro livro de Bond levado ao cinema, *Dr. No* foi o sexto romance da série de Fleming, que começou com *Casino Royale*. O filme faz referências a elementos de livros anteriores e também de livros posteriores da série, como a organização criminosa SPECTRE, que só apareceria no romance *Thunderball*, de 1961.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/1",
+   "antes": "Enquanto o filme recebeu uma reação crítica mista após o lançamento, ganhou uma reputação ao longo do tempo como uma das melhores parcelas da série. Dr. No também lançou um gênero de filmes de agentes secretos que floresceram na década de 1960. O filme gerou uma adaptação de quadrinhos e um álbum de trilha sonora como parte de sua promoção e marketing.",
+   "depois": "Embora tenha recebido críticas mistas no lançamento, com o tempo ganhou fama de ser um dos melhores filmes da série. Também inaugurou um gênero de filmes de agentes secretos que floresceu na década de 1960. Como parte de sua divulgação, ganhou uma adaptação em quadrinhos e um álbum com a trilha sonora.",
+   "motivo": "tradução literal (installments)"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/2",
+   "antes": "Muitos aspectos de um típico filme de James Bond foram estabelecidos no Dr. No. O filme começa com uma introdução ao personagem através da visão de um cano de arma e uma sequência de título principal altamente estilizada, ambos criados por Maurice Binder. Também introduziu a música tema icônica escrita pelo compositor Monty Norman.",
+   "depois": "Muitas marcas típicas dos filmes de James Bond nasceram neste filme. Ele começa apresentando o personagem visto através do cano de uma arma, seguido de uma abertura muito estilizada, ambas criadas por Maurice Binder. Também lançou o célebre tema musical composto por Monty Norman.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-no",
+   "onde": "l/2",
+   "antes": "O Dr. No foi seguido pela Rússia com Amor em 1963.",
+   "depois": "A continuação, *From Russia with Love*, saiu em 1963.",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "dr-no",
+   "onde": "f/País",
+   "antes": "Reino Unido Estados Unidos",
+   "depois": "Reino Unido, Estados Unidos",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "druid",
+   "onde": "l/0",
+   "antes": "Um druida (do proto-celta, \"saber de bico\" ou \"sacerdote com uma forte visão\") era um membro da classe dos antigos povos celtas",
+   "depois": "Um druida (do proto-celta *druwides*, \"conhecedor do carvalho\" ou \"sacerdote de grande discernimento\") era um membro da classe erudita dos antigos povos celtas",
+   "motivo": "etimologia absurda (oak-knower); palavra faltando (learned)"
+  },
+  {
+   "id": "druid",
+   "onde": "l/0",
+   "antes": "como um padre, professor, juiz",
+   "depois": "como sacerdote, professor, juiz",
+   "motivo": "tradução"
+  },
+  {
+   "id": "druid",
+   "onde": "l/0",
+   "antes": "Porque os druidas não se comprometeram em nada com seus ensinamentos para escrever e não podem ser identificados com segurança no registro arqueológico, quase tudo que sabemos sobre eles vem de observadores externos.",
+   "depois": "Como os druidas não deixaram nada de seus ensinamentos por escrito e não podem ser identificados com segurança nos vestígios arqueológicos, quase tudo o que sabemos sobre eles vem de observadores externos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "druid",
+   "onde": "l/1",
+   "antes": "Os primeiros avisos, dos séculos IV e 3 a.C., tratam-nos como filósofos \"bárbaros\" semelhantes aos magos persas e aos gimnosofos indianos. Grande parte do material sobrevivente descende da etnografia perdida de Posidonius,",
+   "depois": "As primeiras menções, dos séculos 4 e 3 a.C., tratam-nos como filósofos \"bárbaros\", semelhantes aos magos persas e aos gimnosofistas indianos. Grande parte do material que sobreviveu provém da etnografia perdida de Posidônio,",
+   "motivo": "falso cognato (notices); nomes"
+  },
+  {
+   "id": "druid",
+   "onde": "l/1",
+   "antes": "com a oficiação de sacrifícios",
+   "depois": "com a celebração de sacrifícios",
+   "motivo": "redação"
+  },
+  {
+   "id": "druid",
+   "onde": "l/2",
+   "antes": "no século I dC",
+   "depois": "no século 1 d.C.",
+   "motivo": "século em algarismo arábico"
+  },
+  {
+   "id": "druid",
+   "onde": "l/3",
+   "antes": "A partir do século XVI, os druidas tornaram-se uma tela para sucessivas reinterpretações:",
+   "depois": "A partir do século 16, os druidas tornaram-se uma tela onde se projetaram sucessivas reinterpretações:",
+   "motivo": "século; redação"
+  },
+  {
+   "id": "druid",
+   "onde": "l/3",
+   "antes": "A erudição moderna aceita os druidas como uma verdadeira ordem sacerdotal e aprendida dos celtas da Idade do Ferro, enquanto enfatiza o pouco sobre eles pode ser estabelecido com confiança.",
+   "depois": "Os estudiosos modernos aceitam que os druidas foram uma verdadeira ordem sacerdotal e erudita dos celtas da Idade do Ferro, mas ressaltam quão pouco se pode afirmar sobre eles com segurança.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/0",
+   "antes": "Entre estes, destacava-se a cláusula do Credo Niceno, se o pão levedado ou sem fermento deveria ser usado na Eucaristia, iconoclastia,",
+   "depois": "Entre elas, destacavam-se a cláusula Filioque do Credo Niceno, a questão de se o pão levedado ou ázimo deveria ser usado na Eucaristia, a iconoclastia,",
+   "motivo": "palavra faltando (Filioque)"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/0",
+   "antes": "em relação ao pentarquia",
+   "depois": "em relação à pentarquia",
+   "motivo": "concordância"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/1",
+   "antes": "o Patriarca Miguel I Cerularius de Constantinopla ordenou o fechamento de todas as igrejas latinas em Constantinopla. Em 1054, o legado papal enviado por Leão IX viajou para Constantinopla para negar a Cerularius o título",
+   "depois": "o patriarca Miguel I Cerulário, de Constantinopla, ordenou o fechamento de todas as igrejas latinas da cidade. Em 1054, a legação papal enviada por Leão IX viajou a Constantinopla para negar a Cerulário o título",
+   "motivo": "nome em forma portuguesa; redação"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/1",
+   "antes": "Constantino IX Monomachos, em vista da conquista normanda do sul da Itália, e para responder aos ataques de Leão de Ohrid sobre o uso de outros costumes ázimos e do pão ocidental. Quando o líder da legação, o Cardeal Humbert de Silva Candida, soube que Cerularius se recusou a aceitar a demanda, ele o excomungou, e em resposta Cerularius excomungou Humbert e os outros legados.",
+   "depois": "Constantino IX Monômaco, diante da conquista normanda do sul da Itália, e para responder aos ataques de Leão de Ocrida ao uso do pão ázimo e a outros costumes ocidentais. Quando o chefe da legação, o cardeal Humberto de Silva Cândida, viu que Cerulário se recusava a aceitar a exigência, excomungou-o; em resposta, Cerulário excomungou Humberto e os outros legados.",
+   "motivo": "frase embaralhada; nomes"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/2",
+   "antes": "porque o Papa Leão morreu e a excomunhão de Cerularius só se aplicava aos legados pessoalmente.",
+   "depois": "porque o papa Leão já havia morrido, e a excomunhão decretada por Cerulário só se aplicava aos legados pessoalmente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/2",
+   "antes": "a violação fundamental nunca foi curada:",
+   "depois": "a ruptura fundamental nunca foi sanada:",
+   "motivo": "tradução literal (breach)"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/2",
+   "antes": "eventos como as Cruzadas lideradas pelo latim, embora originalmente destinados a ajudar a Igreja Oriental, só serviram para aumentar a tensão.",
+   "depois": "eventos como as Cruzadas, conduzidas pelos latinos e originalmente destinadas a ajudar a Igreja Oriental, só aumentaram a tensão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/3",
+   "antes": "não constituisse uma reunião.",
+   "depois": "não constituísse uma reunificação.",
+   "motivo": "acento; falso cognato"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/3",
+   "antes": "(assim como as igrejas ortodoxas orientais e a Igreja do Oriente)",
+   "depois": "(e também as antigas igrejas orientais não calcedonianas e a Igreja do Oriente)",
+   "motivo": "ambiguidade (Oriental Orthodox)"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/3",
+   "antes": "Todos os anos, uma delegação de cada um se junta à celebração da festa do outro, São Pedro e São Paulo (29 de junho) para Roma e Santo André (30 de novembro) para Constantinopla,",
+   "depois": "Todos os anos, uma delegação de cada lado participa da festa do outro: São Pedro e São Paulo (29 de junho), em Roma, e Santo André (30 de novembro), em Constantinopla,",
+   "motivo": "redação"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/0/0",
+   "antes": "os antagonistas no século XI exageraram inadequadamente suas diferenças teológicas, enquanto os historiadores modernos tendem a minimizá-los.",
+   "depois": "os antagonistas do século 11 exageraram indevidamente suas diferenças teológicas, enquanto os historiadores modernos tendem a minimizá-las.",
+   "motivo": "século; concordância"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/0/0",
+   "antes": "Enquanto os dois lados eram tecnicamente mais culpados de cisma do que de heresia, eles frequentemente acusavam um ao outro de blasfêmia. Pelikan descreve grande parte da disputa como lidar com \"diferenças regionais em usos e costumes\", alguns dos quais eram adiafóricos (ou seja, nem comandados nem proibidos). No entanto, ele continua dizendo que, embora fosse fácil em princípio aceitar a existência da adiaphora, era difícil na prática real distinguir costumes que eram inócuos adiapóricos daqueles que tinham implicações doutrinárias.",
+   "depois": "Embora, a rigor, os dois lados fossem culpados mais de cisma do que de heresia, muitas vezes acusavam-se mutuamente de blasfêmia. Pelikan descreve grande parte da disputa como relativa a \"diferenças regionais em usos e costumes\", alguns dos quais eram adiáforos (isto é, nem ordenados nem proibidos). Mas acrescenta que, embora fosse fácil em princípio aceitar a existência de adiáforos, era difícil na prática distinguir os costumes adiáforos e inócuos daqueles que tinham implicações doutrinárias.",
+   "motivo": "termos deformados (adiapóricos)"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/1/0",
+   "antes": "Haight caracterizou ainda mais a diferença",
+   "depois": "Haight descreveu ainda a diferença",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/1/0",
+   "antes": "criticou tanto as igrejas católicas quanto ortodoxas por \"assinar a eclesiologia universal",
+   "depois": "criticou tanto a Igreja Católica quanto a Ortodoxa por \"aderirem à eclesiologia universal",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/2/0",
+   "antes": "Outras eclesiologias são o \"hierárquico-institucional\" e o \"orgânico-místico\" e o \"congregacionalista\".",
+   "depois": "Outras são a \"hierárquico-institucional\", a \"orgânico-mística\" e a \"congregacionalista\".",
+   "motivo": "concordância"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "x/2/1",
+   "antes": "com seu bispo, presbíteros, diáconos e pessoas celebrando a eucaristia constituíam toda a igreja.",
+   "depois": "com seu bispo, presbíteros, diáconos e fiéis celebrando a eucaristia constituía a Igreja inteira.",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "f/Data",
+   "antes": "16 de julho de 1054 – presente",
+   "depois": "16 de julho de 1054 – até hoje",
+   "motivo": "redação"
+  },
+  {
+   "id": "edgar-g-ulmer",
+   "onde": "l/0",
+   "antes": "trabalhou principalmente em filmes de Hollywood B e outras produções de baixo orçamento, eventualmente ganhando o epíteto de \"O Rei da RPC\", devido à sua produção extremamente prolífica para os estúdios Poverty Row. Seus trabalhos elegantes e excêntricos vieram a ser apreciados pelos críticos de cinema que espoem a teoria do autor nos anos seguintes à sua aposentadoria.",
+   "depois": "trabalhou principalmente em filmes B de Hollywood e outras produções de baixo orçamento, o que acabou lhe valendo o apelido de \"Rei da PRC\" (a produtora Producers Releasing Corporation), por sua produção extremamente prolífica para os pequenos estúdios da chamada Poverty Row. Seus filmes elegantes e excêntricos passaram a ser apreciados pelos críticos adeptos da teoria do autor nos anos seguintes à sua aposentadoria.",
+   "motivo": "falso cognato (eventualmente); sigla invertida; palavra inexistente"
+  },
+  {
+   "id": "edgar-g-ulmer",
+   "onde": "x/0/0",
+   "antes": "Ele está enterrado no Hall of David Mausoléu no Cemitério Hollywood Forever em Hollywood, CA. Sua esposa, Shirley Ulmer, está enterrada por perto.",
+   "depois": "Está sepultado no mausoléu Hall of David, no cemitério Hollywood Forever, em Hollywood, Califórnia. Sua mulher, Shirley Ulmer, está sepultada ali perto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edgar-g-ulmer",
+   "onde": "f/Ocupação",
+   "antes": "designer de sets",
+   "depois": "cenógrafo",
+   "motivo": "inglês"
+  },
+  {
+   "id": "edgar-g-ulmer",
+   "onde": "f/Cônjuge",
+   "antes": "Shirley Ulmer (married 1935 -)",
+   "depois": "Shirley Ulmer (casados a partir de 1935)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "edgar-g-ulmer",
+   "onde": "f/Obras notáveis",
+   "antes": "O Gato Negro (1934), Detour (1945)",
+   "depois": "The Black Cat (1934), Detour (1945)",
+   "motivo": "título traduzido sem confirmação; coerência com o texto"
+  },
+  {
+   "id": "edict-of-milan",
+   "onde": "l/0",
+   "antes": "após o decreto de tolerância emitido",
+   "depois": "após o édito de tolerância emitido",
+   "motivo": "termo"
+  },
+  {
+   "id": "edict-of-milan",
+   "onde": "l/1",
+   "antes": "O documento é encontrado em De mortibus persecutorum de Lactantius e em Eusébio de Cesaréia, História da Igreja, com divergências marcantes entre os dois. Se houve ou não um \"Edito de Milão\" formal não é mais debatido entre os estudiosos, que geralmente rejeitam a história como ela veio na história da igreja. A versão encontrada em Lactantius não é na forma de um decreto. É uma carta de Licínio aos governadores das províncias do Império do Oriente que ele havia acabado de conquistar derrotando Maximino mais tarde naquele mesmo ano e emitida em Nicomédia.",
+   "depois": "O documento aparece em *De mortibus persecutorum*, de Lactâncio, e na *História Eclesiástica*, de Eusébio de Cesareia, com diferenças marcantes entre os dois. A questão de ter havido ou não um \"Édito de Milão\" formal não é mais debatida pelos estudiosos, que em geral rejeitam a versão transmitida pela história da Igreja. A versão de Lactâncio não tem a forma de um édito: é uma carta de Licínio aos governadores das províncias do Oriente, emitida em Nicomédia mais tarde naquele mesmo ano, depois que ele as conquistou ao derrotar Maximino.",
+   "motivo": "nomes; frase confusa [conferente: ajustado]"
+  },
+  {
+   "id": "edict-of-milan",
+   "onde": "l/2",
+   "antes": "mas não o tornou a igreja estatal do Império Romano, que ocorreu em 380 d.C. com o Édito de Tessalônica, quando o cristianismo de Nicéia recebeu status normativo.",
+   "depois": "mas não o tornou a religião oficial do Império Romano, o que ocorreu em 380 d.C., com o Édito de Tessalônica, quando o cristianismo niceno recebeu status normativo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edmund-lowe",
+   "onde": "l/0",
+   "antes": "Sua experiência de formação começou em vaudeville e cinema mudo.",
+   "depois": "Formou-se como artista no vaudeville e no cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edmund-lowe",
+   "onde": "x/0/0",
+   "antes": "teve a ideia de se tornar padre antes de começar sua carreira de ator. Seu colega de classe era William Gaxton.",
+   "depois": "pensou em ser padre antes de começar a carreira de ator. William Gaxton foi seu colega de classe.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edmund-lowe",
+   "onde": "x/1/0",
+   "antes": "Ele se estabeleceu como um líder popular em filmes mudos. Ele é mais lembrado por seu papel como o sargento Harry Quirt, amigo de boca inteligente do igualmente abrasivo Capitão Jimmy Flagg (Victor McLaglen) no filme de 1926 Que Glória de Preço? dirigido por Raoul Walsh.",
+   "depois": "Firmou-se como galã popular no cinema mudo. É mais lembrado pelo papel do sargento Harry Quirt, o companheiro boca-suja do igualmente brigão capitão Jimmy Flagg (Victor McLaglen), no filme *What Price Glory?* (1926), dirigido por Raoul Walsh.",
+   "motivo": "tradução literal (leading man, wisecracking); título absurdo"
+  },
+  {
+   "id": "edmund-lowe",
+   "onde": "x/2/0",
+   "antes": "Depois de seu primeiro casamento com Esther Miller terminou no início de 1925. Lowe conheceu Lilyan Tashman enquanto filmava Portos de Chamada. Lowe e Tashman se casaram em 21 de setembro de 1925, antes do lançamento do filme. Os dois tinham casas, em Beverly Hills e Malibu, Califórnia. Eles se casaram até a morte de Tashman por câncer aos 37 anos em 1934.",
+   "depois": "Depois que seu primeiro casamento, com Esther Miller, terminou no início de 1925, Lowe conheceu Lilyan Tashman durante as filmagens de *Ports of Call*. Os dois se casaram em 21 de setembro de 1925, antes do lançamento do filme, e tinham casas em Beverly Hills e em Malibu, na Califórnia. Ficaram casados até a morte de Tashman, de câncer, aos 37 anos, em 1934.",
+   "motivo": "frase cortada; título traduzido ao pé da letra"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "l/0",
+   "antes": "Edna May Oliver (Nutter, 9 de novembro",
+   "depois": "Edna May Oliver (nascida Nutter; 9 de novembro",
+   "motivo": "parêntese incompleto"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "l/0",
+   "antes": "uma das atrizes de personagens mais conhecidas nos filmes americanos, muitas vezes interpretando solteironas de língua alta.",
+   "depois": "uma das mais conhecidas atrizes de composição do cinema americano, muitas vezes no papel de solteironas de língua afiada.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "x/0/0",
+   "antes": "e foi trabalhar para sustentar sua família trabalhando como um mosqueteiro e uma costureira.",
+   "depois": "e foi trabalhar para sustentar a família.",
+   "motivo": "absurdo (mosqueteiro); corte do que não se confirma na base atual"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "x/0/0",
+   "antes": "ela mudou para uma carreira de atriz.",
+   "depois": "passou para a carreira de atriz.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "x/0/0",
+   "antes": "que supostamente era a fonte de seu nome artístico que ela adotou quando começou a seguir uma carreira no palco. Como atriz, ela se autodepreciava sobre sua aparência, dando a si mesma apelidos como",
+   "depois": "que teria dado origem ao nome artístico que ela adotou ao começar a carreira nos palcos. Como atriz, fazia piada da própria aparência e dava a si mesma apelidos como",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "x/1/0",
+   "antes": "(Esta lista é limitada a produções teatrais de Nova York/Broadway.)",
+   "depois": "",
+   "motivo": "resto de lista removida"
+  },
+  {
+   "id": "edna-may-oliver",
+   "onde": "x/1/h",
+   "antes": "Palco",
+   "depois": "",
+   "motivo": "seção vazia"
+  },
+  {
+   "id": "edward-l-cahn",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e editor americano.",
+   "depois": "foi um diretor e montador de cinema americano.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "edward-l-cahn",
+   "onde": "x/1/0",
+   "antes": "Ele é mais conhecido por dirigir comédias de 1939 a 1943, e uma longa fila de outros curtas e filmes B depois. Ele também é conhecido por dirigir o filme de 1958. O Terror do Além do Espaço, o filme que inspirou o filme Alien de 1979.",
+   "depois": "É mais conhecido por ter dirigido as comédias da série *Our Gang* de 1939 a 1943 e, depois, uma longa série de outros curtas e filmes B. Dirigiu também *It! The Terror from Beyond Space* (1958), filme que inspirou *Alien* (1979).",
+   "motivo": "frase cortada; nome da série faltando (base)"
+  },
+  {
+   "id": "edward-l-cahn",
+   "onde": "x/2/0",
+   "antes": "Seu irmão era o editor de cinema Philip Cahn, que era o pai do editor de cinema Dann Cahn que, por sua vez, era o pai do editor de cinema Daniel T. Cahn.",
+   "depois": "Seu irmão era o montador Philip Cahn, pai do montador Dann Cahn, que por sua vez era pai do montador Daniel T. Cahn.",
+   "motivo": "falso cognato; repetição"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/0",
+   "antes": "foi um diretor de efeitos especiais japonês, cineasta e diretor de fotografia.",
+   "depois": "Eiji Tsuburaya (7 de julho de 1901 – 25 de janeiro de 1970) foi um diretor de efeitos especiais, cineasta e diretor de fotografia japonês.",
+   "motivo": "sujeito faltando"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/0",
+   "antes": "Akira Kurosawa, e ganhou seis.",
+   "depois": "Akira Kurosawa, e recebeu seis Prêmios Técnicos do Japão.",
+   "motivo": "frase cortada (base)"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/1",
+   "antes": "começou sua carreira trabalhando como assistente de cinema em A Tune of Pity, de Edamasa.",
+   "depois": "começou a carreira como assistente de filmagem em *A Tune of Pity*, de Edamasa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/1",
+   "antes": "Aos 32 anos, Tsuburaya assistiu King Kong, o que o influenciou muito a trabalhar em efeitos especiais. Tsuburaya completou o primeiro guindaste de tiro de ferro em outubro de 1934, e uma adaptação do guindaste ainda está em uso em todo o mundo hoje. Depois de filmar sua estréia na direção do cruzador Asama no Oceano Pacífico, ele trabalhou na Princesa Kaguya (1935), um dos primeiros grandes filmes do Japão a incorporar efeitos especiais. Seu primeiro filme de grande sucesso em efeitos, A Filha do Samurai (1937), notavelmente apresentou a primeira projeção traseira em grande escala.",
+   "depois": "Aos 32 anos, assistiu a *King Kong*, que o levou a se dedicar aos efeitos especiais. Em outubro de 1934, concluiu a primeira grua de filmagem de ferro, e uma adaptação dela ainda é usada no mundo todo. Depois de rodar sua estreia como diretor a bordo do cruzador Asama, no oceano Pacífico, trabalhou em *Princesa Kaguya* (1935), um dos primeiros grandes filmes japoneses com efeitos especiais. Seu primeiro grande sucesso em efeitos, *A Filha do Samurai* (1937), trouxe a primeira retroprojeção em grande escala.",
+   "motivo": "tradução literal (shooting crane, rear projection); frase embaralhada"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/2",
+   "antes": "Tsuburaya foi contratado pela Toho e estabeleceu o departamento de efeitos da empresa. Tsuburaya dirigiu os efeitos de A Guerra no Mar do Havaí para Malaya em 1942,",
+   "depois": "Tsuburaya foi contratado pela Toho e criou o departamento de efeitos da empresa. Dirigiu os efeitos de *The War at Sea from Hawaii to Malaya* (1942),",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/2",
+   "antes": "e ele ganhou um prêmio por seu trabalho da Associação de Cinematógrafos de Cinema do Japão. Em 1948, no entanto, Tsuburaya foi expurgado do Toho pelo Comandante Supremo das Potências Aliadas por causa de seu envolvimento em filmes de propaganda durante a Segunda Guerra Mundial. Assim, ele fundou o Laboratório de Tecnologia Especial de Tsuburaya com seu filho mais velho Hajime e trabalhou sem crédito nos principais estúdios japoneses fora do Toho, criando efeitos para filmes como O Homem Invisível Aparece (1949), de Daiei, amplamente considerado como o primeiro filme de ficção científica japonês.",
+   "depois": "e ele recebeu da Associação dos Diretores de Fotografia do Japão um prêmio por seu trabalho. Em 1948, porém, foi afastado da Toho por ordem do Comando Supremo das Forças Aliadas, por ter participado de filmes de propaganda durante a Segunda Guerra Mundial. Fundou então o Laboratório de Tecnologia Especial Tsuburaya com o filho mais velho, Hajime, e trabalhou sem crédito para os principais estúdios japoneses além da Toho, criando efeitos para filmes como *O Homem Invisível Aparece* (1949), da Daiei, considerado por muitos o primeiro filme japonês de ficção científica.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/3",
+   "antes": "Em 1950, Tsuburaya voltou para Toho ao lado de sua equipe de efeitos do Laboratório de Tecnologia Especial de Tsuburaya. Aos 53 anos, ganhou reconhecimento internacional e ganhou seu primeiro Prêmio Técnico do Japão por Especial Habilidade por dirigir os efeitos no filme de Ishirō Honda, Godzilla (1954). Ele serviu como diretor de efeitos para a série de filmes de Toho financeiramente bem-sucedidos de tokusatsu que se seguiram, incluindo Rodan (1956), The Mysterians (1957), Os Três Tesouros (1959), Mothra, A Última Guerra (ambos 1961), e King Kong vs. Godzilla (1962).",
+   "depois": "Em 1950, Tsuburaya voltou à Toho com sua equipe do Laboratório de Tecnologia Especial Tsuburaya. Aos 53 anos, alcançou reconhecimento internacional e recebeu seu primeiro Prêmio Técnico do Japão por dirigir os efeitos de *Godzilla* (1954), de Ishirō Honda. Foi diretor de efeitos da série de lucrativos filmes de tokusatsu (efeitos especiais) da Toho que se seguiram, entre eles *Rodan* (1956), *The Mysterians* (1957), *Os Três Tesouros* (1959), *Mothra* e *A Última Guerra* (ambos de 1961) e *King Kong vs. Godzilla* (1962).",
+   "motivo": "redação; repetição"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/3",
+   "antes": "sua empresa iria produzir os programas de televisão",
+   "depois": "a empresa produziu os programas de televisão",
+   "motivo": "redação"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "l/3",
+   "antes": "Ultra Q e Ultraman foram extremamente bem sucedidos em 1966, com Ultra Q fazendo dele um nome familiar no Japão e ganhando mais atenção da mídia que o apelidou de \"Deus de Tokusatsu\". Enquanto ele passava seus últimos anos trabalhando em vários filmes da Toho e operando sua empresa, a saúde de Tsuburaya começou a declinar, e ele morreu em 1970.",
+   "depois": "Ultra Q e Ultraman fizeram enorme sucesso em 1966; Ultra Q tornou Tsuburaya conhecido em todo o Japão e lhe rendeu maior atenção da imprensa, que o apelidou de \"Deus do Tokusatsu\". Nos últimos anos, enquanto trabalhava em vários filmes da Toho e dirigia sua empresa, sua saúde começou a declinar; ele morreu em 1970.",
+   "motivo": "tradução literal (household name)"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de efeitos especiais, diretor de cinema, diretor de cinema,",
+   "depois": "Diretor de efeitos especiais, diretor de cinema, diretor de fotografia,",
+   "motivo": "repetição (cinematographer)"
+  },
+  {
+   "id": "fay-bainter",
+   "onde": "x/1/0",
+   "antes": "em Riverside, Califórnia. Comandante. Reginald Venable era um oficial da Marinha dos Estados Unidos que se formou na Academia Naval dos EUA em 1913. Ele renunciou à Marinha em 1925 como tenente-comandante para administrar os negócios de sua esposa. Ele tinha sido um operador imobiliário.",
+   "depois": "em Riverside, Califórnia. O comandante Reginald Venable era oficial da Marinha dos Estados Unidos, formado pela Academia Naval em 1913. Deixou a Marinha em 1925, como capitão de corveta, para cuidar dos negócios da mulher. Antes, tinha trabalhado no ramo imobiliário.",
+   "motivo": "abreviatura solta (Cmdr.); tradução literal"
+  },
+  {
+   "id": "fay-bainter",
+   "onde": "x/1/1",
+   "antes": "Bainter era a tia da atriz",
+   "depois": "Bainter era tia da atriz",
+   "motivo": "redação"
+  },
+  {
+   "id": "fay-bainter",
+   "onde": "f/Conhecido por",
+   "antes": "Jezebel White Banners Feira de Estado A Hora das Crianças",
+   "depois": "Jezebel, White Banners, State Fair, The Children's Hour",
+   "motivo": "títulos traduzidos ao pé da letra; pontuação"
+  },
+  {
+   "id": "flaming-youth",
+   "onde": "l/0",
+   "antes": "O filme agora é considerado parcialmente perdido. Um rolo de 11 minutos sobrevive e está alojado na Biblioteca do Congresso.",
+   "depois": "Hoje o filme é considerado parcialmente perdido: resta um rolo de 11 minutos, guardado na Biblioteca do Congresso.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "flaming-youth",
+   "onde": "x/0/0",
+   "antes": "ela tem seu confidente \"Doutor Bobs\" cuidando de sua família, especialmente de sua filha mais nova, Patricia. A família foi criada de uma maneira pouco convencional, com Mona tendo um amante muito mais jovem e o pai Ralph mantendo seu próprio amante ao lado. é medida que Patricia envelhece, ela atrai a atenção do ex-amante de sua mãe, Cary Scott, que é muito mais velho que Patricia (que no livro está em seus primeiros anos a meados da adolescência). Patricia tenta o destino com seus caminhos selvagens, quase perde sua virtude para um músico a bordo de um barco oceânico, e é salva no tempo por Cary. Percebendo que ele é o homem para ela, Patricia se estabelece em um casamento experimental.",
+   "depois": "ela deixa seu confidente, o \"Doutor Bobs\", encarregado de cuidar da família, especialmente da filha mais nova, Patricia. A família vivia de modo pouco convencional: Mona tinha um amante muito mais jovem, e o pai, Ralph, também mantinha uma amante. À medida que cresce, Patricia atrai a atenção do ex-amante da mãe, Cary Scott, muito mais velho que ela (no livro, Patricia está entre o início e a metade da adolescência). Patricia desafia o destino com seu comportamento desregrado, quase perde a virtude com um músico a bordo de um transatlântico e é salva a tempo por Cary. Percebendo que ele é o homem de sua vida, Patricia aceita um casamento experimental.",
+   "motivo": "tradução literal; grafia (é medida)"
+  },
+  {
+   "id": "flaming-youth",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "t",
+   "antes": "Footlight Parade",
+   "depois": "Belezas em Revista",
+   "motivo": "título brasileiro (pt.wikipedia: bra)"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "l/0",
+   "antes": "Footlight Parade é um filme musical americano de 1933 dirigido por Lloyd Bacon, com canções escritas por Harry Warren (música), Al Dubin (lírica), Sammy Fain (música) e Irving Kahal (lírica).",
+   "depois": "*Belezas em Revista* (*Footlight Parade*) é um filme musical americano de 1933 dirigido por Lloyd Bacon, com canções de Harry Warren (música), Al Dubin (letra), Sammy Fain (música) e Irving Kahal (letra).",
+   "motivo": "título brasileiro; termo"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "l/3",
+   "antes": "Footlight Parade foi um dos filmes mais vendidos lançados em 1933, ganhando cerca de US $ 1,6 milhão nas bilheterias.",
+   "depois": "*Belezas em Revista* foi um dos filmes de maior bilheteria de 1933, com arrecadação de cerca de 1,6 milhão de dólares.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "l/4",
+   "antes": "Em 1992, Footlight Parade foi selecionado",
+   "depois": "Em 1992, o filme foi selecionado",
+   "motivo": "título"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "x/0/h",
+   "antes": "Cenas da era do pré-código e promoção",
+   "depois": "Cenas da era pré-Código e divulgação",
+   "motivo": "redação"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "x/0/0",
+   "antes": "com múltiplas referências à prostituição e sugestões de profanação em grande parte invisível novamente em filmes de estúdio até a década de 1960, quando o Código de Produção entrou em colapso. Por exemplo, o personagem de Dick Powell está sendo \"mantido\" pela Sra. Gould até que ele se apaixone por outra garota.",
+   "depois": "com várias referências à prostituição e insinuações de palavrões, algo que praticamente não se veria de novo nos filmes dos grandes estúdios até a década de 1960, quando o Código de Produção ruiu. Por exemplo, o personagem de Dick Powell é \"sustentado\" pela Sra. Gould até se apaixonar por outra moça.",
+   "motivo": "falso cognato (profanity); frase sem sentido"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "f/Direção",
+   "antes": "Lloyd Bacon Busby Berkeley (musical numbers)",
+   "depois": "Lloyd Bacon, Busby Berkeley (números musicais)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "f/Roteiro",
+   "antes": "Manuel Seff James Seymour",
+   "depois": "Manuel Seff, James Seymour",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "f/Elenco",
+   "antes": "James Cagney Joan Blondell Ruby Keeler Dick Powell",
+   "depois": "James Cagney, Joan Blondell, Ruby Keeler, Dick Powell",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "footlight-parade",
+   "onde": "f/Música",
+   "antes": "Harry Warren (music) Al Dubin (lyrics) Sammy Fain (music) Irving Kahal (lyrics)",
+   "depois": "Harry Warren (música), Al Dubin (letra), Sammy Fain (música), Irving Kahal (letra)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "t",
+   "antes": "Foreign Correspondent",
+   "depois": "Correspondente Estrangeiro",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "l/0",
+   "antes": "Correspondente Estrangeiro é um filme de suspense americano de 1940 dirigido por Alfred Hitchcock. Conta a história de um repórter americano baseado na Grã-Bretanha que tenta expor espiões inimigos envolvidos em uma conspiração fictícia em todo o continente no prelúdio da Segunda Guerra Mundial. É estrelado por Joel McCrea e apresenta Laraine Day, Herbert Marshall, George Sanders, Albert Bassermann e Robert Benchley, junto com Edmund Gwenn.",
+   "depois": "*Correspondente Estrangeiro* é um filme de suspense americano de 1940 dirigido por Alfred Hitchcock. Conta a história de um repórter americano baseado na Grã-Bretanha que tenta desmascarar espiões inimigos envolvidos numa conspiração fictícia que se estende por todo o continente às vésperas da Segunda Guerra Mundial. É estrelado por Joel McCrea, com Laraine Day, Herbert Marshall, George Sanders, Albert Bassermann e Robert Benchley, além de Edmund Gwenn.",
+   "motivo": "redação"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "l/1",
+   "antes": "A segunda produção de Hitchcock em Hollywood, depois de deixar o Reino Unido em 1939 (a primeira foi Rebecca) e teve um número incomumente grande de escritores:",
+   "depois": "Foi a segunda produção de Hitchcock em Hollywood depois de deixar o Reino Unido, em 1939 (a primeira foi *Rebecca*), e teve um número incomumente grande de roteiristas:",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "l/1",
+   "antes": "com Bennett, Harrison, Hilton e Benchley os únicos escritores creditados no filme finalizado.",
+   "depois": "sendo Bennett, Harrison, Hilton e Benchley os únicos creditados no filme pronto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "l/2",
+   "antes": "O filme foi um dos dois filmes de Hitchcock indicados ao Oscar de Melhor Filme em 1940, sendo o outro Rebecca, que ganhou o prêmio. Correspondência Estrangeira foi indicada para seis Oscars, incluindo um para Albert Bassermann de Melhor Ator Coadjuvante, mas não ganhou nenhum.",
+   "depois": "Foi um dos dois filmes de Hitchcock indicados ao Oscar de Melhor Filme de 1940; o outro foi *Rebecca*, que ganhou o prêmio. *Correspondente Estrangeiro* foi indicado a seis Oscars, entre eles o de Melhor Ator Coadjuvante para Albert Bassermann, mas não ganhou nenhum.",
+   "motivo": "título errado (Correspondência)"
+  },
+  {
+   "id": "foreign-correspondent",
+   "onde": "f/Fotografia",
+   "antes": "Rudolph Maté, A.S.C.",
+   "depois": "Rudolph Maté",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "frank-mchugh",
+   "onde": "x/0/0",
+   "antes": "dirigiu a companhia de teatro McHugh",
+   "depois": "dirigiam a companhia de teatro McHugh",
+   "motivo": "concordância"
+  },
+  {
+   "id": "frank-mchugh",
+   "onde": "x/0/0",
+   "antes": "Seu irmão Matt e sua irmã Kitty se apresentaram em um ato com ele quando ele tinha 10 anos, mas a família saiu do palco por volta de 1930.",
+   "depois": "Aos 10 anos, ele já se apresentava num número com o irmão Matt e a irmã Kitty; a família deixou os palcos por volta de 1930.",
+   "motivo": "tradução literal (act)"
+  },
+  {
+   "id": "frank-mchugh",
+   "onde": "x/1/0",
+   "antes": "McHugh foi para Pittsburgh como líder de homem e gerente de palco no Empire Theater lá. Ele passou nove anos em companhias de ações e trupes antes de aparecer na Broadway.",
+   "depois": "McHugh foi para Pittsburgh como galã e diretor de cena do Empire Theater. Passou nove anos em companhias de repertório e grupos itinerantes antes de estrear na Broadway.",
+   "motivo": "tradução literal (leading man, stock companies)"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "l/0",
+   "antes": "Gabriel Over the White House é um filme de fantasia política pré-Code americano de 1933 estrelado por Walter Huston como um presidente dos EUA genial, mas politicamente corrupto, que tem um acidente de carro quase fatal e está sob influência divina - especificamente a do arcanjo Gabriel. Eventualmente, ele assume o controle do governo, resolve os problemas da nação, do desemprego à extorsão, e organiza a paz mundial, antes que o anjo o deixe, e ele morra.",
+   "depois": "*Gabriel Over the White House* é um filme americano de fantasia política de 1933, da era pré-Código, estrelado por Walter Huston no papel de um presidente dos EUA simpático, mas politicamente corrupto, que sofre um acidente de carro quase fatal e passa a agir sob influência divina — mais precisamente, a do arcanjo Gabriel. Por fim, ele assume o controle do governo, resolve os problemas da nação, do desemprego ao crime organizado, e promove a paz mundial, até que o anjo o deixa e ele morre.",
+   "motivo": "falso cognato (genial, eventualmente)"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "l/1",
+   "antes": "e escrito por Carey Wilson baseado no romance de 1933 Rinehard: A Melodrama of the Nineteen-Thirties por Thomas F. Tweed; Tweed não recebeu crédito de tela (os créditos de abertura do filme são lidos \"do romance anônimo, Gabriel Sobre a Casa Branca\"), mas ele é creditado nas informações de direitos autorais do filme. O elenco de apoio apresenta",
+   "depois": "com roteiro de Carey Wilson baseado no romance *Rinehard: A Melodrama of the Nineteen-Thirties* (1933), de Thomas F. Tweed. Tweed não foi creditado na tela (os créditos de abertura dizem \"do romance anônimo *Gabriel Over the White House*\"), mas consta do registro de direitos autorais do filme. O elenco coadjuvante inclui",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "x/0/0",
+   "antes": "um político amável da linha do partido, diz a sua nova secretária Harley \"Beek\" Beekman que duas pessoas podem ser admitidos em sua presença a qualquer momento: seu sobrinho Jimmy, e Pendola \"Pendie\" Molloy, amante de Hammond, que é a assistente de Beek.",
+   "depois": "um político afável e fiel à linha do partido, diz a seu novo secretário, Harley \"Beek\" Beekman, que duas pessoas podem ser recebidas por ele a qualquer momento: seu sobrinho Jimmy e Pendola \"Pendie\" Molloy, amante de Hammond e assistente de Beek.",
+   "motivo": "gênero trocado (Beekman é homem); concordância"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "f/Produção",
+   "antes": "Walter Wanger (uncredited) William Randolph Hearst (uncredited)",
+   "depois": "Walter Wanger (sem crédito), William Randolph Hearst (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "f/Roteiro",
+   "antes": "Carey Wilson Bertram Bloch (additional dialogue)",
+   "depois": "Carey Wilson, Bertram Bloch (diálogos adicionais)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gabriel-over-the-white-house",
+   "onde": "f/Elenco",
+   "antes": "Walter Huston Karen Morley Franchot Tone",
+   "depois": "Walter Huston, Karen Morley, Franchot Tone",
+   "motivo": "pontuação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "dean-stockwell",
+   "onde": "l/0",
+   "problema": "'pela qual ganhou dois prêmios de Melhor Ator no Festival de Cannes' parece truncar o sentido (os dois prêmios de Cannes foram por Compulsion e por Long Day's Journey into Night); conferir na base"
+  },
+  {
+   "id": "dean-stockwell",
+   "onde": "l/1",
+   "problema": "'sua atuação em Married to the Mob (1988), pelo qual' -> 'pela qual'"
+  },
+  {
+   "id": "eiji-tsuburaya",
+   "onde": "f/Ocupação",
+   "problema": "'editor' -> 'montador' (falso cognato)"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/3",
+   "problema": "'Igreja Católica Velha' -> 'Igreja Vétero-Católica'"
+  },
+  {
+   "id": "east-west-schism",
+   "onde": "l/0",
+   "problema": "'Igreja Ortodoxa Oriental' (Eastern Orthodox) -> 'Igreja Ortodoxa'; o mesmo em l/3, para não confundir com as ortodoxas orientais não calcedonianas"
+  },
+  {
+   "id": "dennis-o-keefe",
+   "onde": "x/2/0",
+   "problema": "'O'Keefe casou com' -> 'casou-se com'"
+  },
+  {
+   "id": "dorothy-dandridge",
+   "onde": "l/0",
+   "problema": "'uma performance que também lhe rendeu' -> 'atuação'"
+  },
+  {
+   "id": "duck-soup",
+   "onde": "l/4",
+   "problema": "verbete não revisado (proposto como duplicado): 'Sopa de Pato', 'As penas de cavalo' (Horse Feathers), 'provisionadamente', 'espiã Sylvania', '(uncredited)' na ficha; se não sair do ar, precisa de revisão completa"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "duck-soup",
+   "tipo": "duplicado",
+   "motivo": "Mesma base (Duck Soup, 1933) que o verbete o-diabo-a-quatro-1933, que já tem o título brasileiro. Sugiro tirar este do ar e manter o outro; não foi revisado aqui para não duplicar trabalho."
+  }
+ ],
+ "lidos": [
+  "dark-command",
+  "david-manners",
+  "de-stijl",
+  "dean-stockwell",
+  "dennis-o-keefe",
+  "domus",
+  "don-siegel",
+  "dorothy-dandridge",
+  "dr-jekyll-and-mr-hyde-2-2",
+  "dr-no",
+  "druid",
+  "duck-soup",
+  "east-west-schism",
+  "edgar-g-ulmer",
+  "edict-of-milan",
+  "edmund-lowe",
+  "edna-may-oliver",
+  "edward-l-cahn",
+  "eiji-tsuburaya",
+  "fay-bainter",
+  "flaming-youth",
+  "footlight-parade",
+  "foreign-correspondent",
+  "frank-mchugh",
+  "gabriel-over-the-white-house"
+ ]
+}

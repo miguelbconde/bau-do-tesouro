@@ -12,6 +12,9 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80+ an
 - Nomes com forma portuguesa usual (Filipe II, Isabel de Valois, Crasso, Salústio, Sula, Touro Sentado), grafia do Brasil (Groenlândia, Helsinque), séculos em algarismos arábicos ("século 19").
 - Frases que dizem uma coisa absurda (um prato "é um tipo de pelúcia"): descubra o que a base diz e corrija.
 
+## Limite de consultas
+A cota de leituras da web (WebFetch) é dividida entre dezenas de agentes e acaba rápido. Use no máximo 4 leituras por lote, só para frases realmente incompreensíveis ou fatos que precise mudar. Se a cota acabar ou a Wikipédia estiver bloqueada: corrija a tradução pelo próprio contexto quando o sentido for claro; não corte fato que o texto já diz com clareza; corte só o que não tem sentido nem conserto; não mude nenhum fato. Nesse caso, ponha "sem_base": true no JSON de saída.
+
 ## Regras de fidelidade
 - A base é o artigo da Wikipédia em inglês (campo "en"). Quando uma frase estiver sem sentido e você não tiver certeza do que o original diz, leia a base com WebFetch (https://en.wikipedia.org/wiki/<en com _>). Nada de memória para fatos.
 - Corrigir a tradução para dizer o que a base diz não exige segunda fonte. Mas, se a correção mudar um FATO (data, número, nome, título, lugar) em relação ao texto atual, ou se você desconfiar que a base está errada, confirme em pelo menos uma outra fonte confiável (pt.wikipedia, Britannica, museus, AFI etc.). Na dúvida, corte a frase ou o trecho.

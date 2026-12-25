@@ -1,0 +1,1334 @@
+{
+ "edicoes": [
+  {
+   "id": "jack-warden",
+   "onde": "l/0",
+   "antes": "18 de setembro de 1920 19 de julho de 2006",
+   "depois": "18 de setembro de 1920 – 19 de julho de 2006",
+   "motivo": "traço perdido"
+  },
+  {
+   "id": "jack-warden",
+   "onde": "l/0",
+   "antes": "Ele foi indicado para o Oscar de Melhor Ator Coadjuvante por",
+   "depois": "Foi indicado ao Oscar de melhor ator coadjuvante por",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-warden",
+   "onde": "l/0",
+   "antes": "Ele recebeu uma indicação ao BAFTA por Shampoo, e ganhou um Emmy Award pela sua performance em",
+   "depois": "Recebeu uma indicação ao BAFTA por Shampoo e ganhou um Emmy por sua atuação em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-warden",
+   "onde": "x/0/0",
+   "antes": "Ele era de ascendência irlandesa e da Pensilvânia holandesa (alemã).",
+   "depois": "Tinha ascendência irlandesa e de holandeses da Pensilvânia (descendentes de alemães).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-warden",
+   "onde": "x/0/0",
+   "antes": "Ele lutou como boxeador profissional sob o nome de Johnny Costello. Ele lutou em 13 lutas como meio-médio, mas ganhou pouco dinheiro.",
+   "depois": "Lutou boxe profissionalmente com o nome de Johnny Costello, em 13 lutas como meio-médio, mas ganhou pouco dinheiro.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "jack-warden",
+   "onde": "x/1/0",
+   "antes": "Warden casou com",
+   "depois": "Warden casou-se com",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema francês e crítico de cinema mais comumente associado com a New Wave francesa e a revista de cinema Cahiers du Cinéma",
+   "depois": "foi um diretor e crítico de cinema francês, associado sobretudo à Nouvelle Vague e à revista Cahiers du Cinéma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/0",
+   "antes": "Céline e Julie Go Boating (1974)",
+   "depois": "Céline et Julie vont en bateau (1974)",
+   "motivo": "título original, não tradução literal"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/0",
+   "antes": "Seu trabalho é conhecido por sua improvisação, narrativas soltas e longos tempos de execução.",
+   "depois": "Seus filmes são conhecidos pela improvisação, pelas narrativas soltas e pela longa duração.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "Inspirado por Jean Cocteau para se tornar um cineasta",
+   "depois": "Inspirado por Jean Cocteau a se tornar cineasta",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "frequentando Henri Langlois' Cinémath Éque Française e outros clubes de ciné; lá, ele conheceu",
+   "depois": "frequentando a Cinémathèque Française, de Henri Langlois, e outros cineclubes; lá, conheceu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "outros futuros membros da New Wave",
+   "depois": "outros futuros integrantes da Nouvelle Vague",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "foi contratado por André Bazin para Cahiers du Cinéma em 1953",
+   "depois": "foi contratado por André Bazin para a Cahiers du Cinéma em 1953",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "particularmente seu artigo de 1961 \"On Abjection\" e sua influente série de entrevistas com diretores de cinema co-escritos com Truffaut",
+   "depois": "particularmente seu artigo de 1961 \"De l'abjection\" e sua influente série de entrevistas com diretores de cinema, feitas em parceria com Truffaut",
+   "motivo": "título original"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/1",
+   "antes": "que é frequentemente citado como o primeiro filme da New Wave. Truffaut mais tarde creditou Rivette por desenvolver o movimento.",
+   "depois": "que é frequentemente citado como o primeiro filme da Nouvelle Vague. Mais tarde, Truffaut reconheceu o papel de Rivette no desenvolvimento do movimento.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/2",
+   "antes": "Embora tenha sido o primeiro diretor da New Wave a começar a trabalhar em um longa-metragem, Paris pertence a nós não foi lançado até 1961,",
+   "depois": "Embora tenha sido o primeiro diretor da Nouvelle Vague a começar a trabalhar num longa-metragem, Rivette só viu seu Paris nous appartient lançado em 1961,",
+   "motivo": "título original; tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/2",
+   "antes": "Rivette tornou-se editor de Cahiers du Cinéma durante o início dos anos 1960 e publicamente lutou contra a censura francesa de seu segundo filme, The Nun (1966).",
+   "depois": "Rivette tornou-se editor da Cahiers du Cinéma no início dos anos 1960 e lutou publicamente contra a censura francesa a seu segundo filme, La Religieuse (1966).",
+   "motivo": "título original"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/2",
+   "antes": "Influenciado pela turbulência política de maio de 68, teatro de improvisação e uma entrevista profunda com o cineasta Jean Renoir, Rivette começou a trabalhar com grandes grupos de atores no desenvolvimento de personagens e permitindo que os eventos se desenrolassem na câmera. Esta técnica levou ao Out 1 de treze horas que, embora raramente exibido, é considerado um Santo Graal de cinéfilos. Seus filmes dos anos 70, como Celine e Julie Go Boating, muitas vezes incorporavam fantasia e eram mais bem vistos.",
+   "depois": "Influenciado pela agitação política de maio de 1968, pelo teatro de improvisação e por uma longa entrevista com o cineasta Jean Renoir, Rivette passou a trabalhar com grandes grupos de atores, criando os personagens com eles e deixando que os acontecimentos se desenrolassem diante da câmera. Essa técnica resultou em Out 1, filme de treze horas que, embora raramente exibido, é considerado um santo graal pelos cinéfilos. Seus filmes dos anos 1970, como Céline et Julie vont en bateau, muitas vezes incorporavam a fantasia e foram mais bem recebidos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/3",
+   "antes": "No início dos anos 80, ele iniciou",
+   "depois": "No início dos anos 1980, ele iniciou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/3",
+   "antes": "Around a Small Mountain (2009)",
+   "depois": "36 vues du pic Saint-Loup (2009)",
+   "motivo": "título original"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "l/3",
+   "antes": "Muito particular sobre sua vida pessoal, Rivette foi brevemente casado com o fotógrafo e roteirista Marilù Parolini",
+   "depois": "Muito reservado quanto à vida pessoal, Rivette foi brevemente casado com a fotógrafa e roteirista Marilù Parolini",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "f/Cônjuge",
+   "antes": "Marilù Parolini (divorced) Véronique Manniez-Rivette (his death)",
+   "depois": "Marilù Parolini (divorciados), Véronique Manniez-Rivette (até a morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "f/Conhecido por",
+   "antes": "L'amour fou Out 1 Celine e Julie Go Boating Le Pont du Nord La Belle Noiseuse",
+   "depois": "L'amour fou, Out 1, Céline et Julie vont en bateau, Le Pont du Nord, La Belle Noiseuse",
+   "motivo": "lista; título original"
+  },
+  {
+   "id": "jacques-rivette",
+   "onde": "f/Movimento",
+   "antes": "Onda nova francesa",
+   "depois": "Nouvelle Vague",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-ellison",
+   "onde": "x/0/0",
+   "antes": "Ele trabalhou por um tempo em um laboratório de cinema e enquanto lá foi oferecido um teste de tela, depois de ser descoberto no Harold Lloyd's Beverly Hills Little Theatre for Professionals. Ele mesmo desenvolveu a filmagem, e depois que viu, decidiu que não era satisfatório para que ele não a mostrasse ao diretor. Mas o diretor viu de qualquer maneira e Ellison conseguiu um contrato.",
+   "depois": "Trabalhou por um tempo num laboratório de filmes e ali recebeu a oferta de um teste de câmera, depois de ser descoberto no Beverly Hills Little Theatre for Professionals, de Harold Lloyd. Ele mesmo revelou o filme e, depois de vê-lo, achou o resultado insatisfatório e não o mostrou ao diretor. Mas o diretor o viu assim mesmo, e Ellison conseguiu um contrato.",
+   "motivo": "tradução (conferido na base)"
+  },
+  {
+   "id": "james-ellison",
+   "onde": "x/1/0",
+   "antes": "depois de sofrer um pescoço quebrado como resultado de uma queda",
+   "depois": "depois de quebrar o pescoço numa queda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-ellison",
+   "onde": "f/Local de nascimento",
+   "antes": "Centro Guthrie, Iowa",
+   "depois": "Guthrie Center, Iowa",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "james-ellison",
+   "onde": "f/Cônjuge",
+   "antes": "Gertrude Durkin (1937-1970) (her death) (2 children), Lois Bretherton",
+   "depois": "Gertrude Durkin (1937–1970, até a morte dela; 2 filhos), Lois Bretherton",
+   "motivo": "inglês"
+  },
+  {
+   "id": "james-gregory",
+   "onde": "l/0",
+   "antes": "o McCarthy-como o senador John Iselin",
+   "depois": "o senador John Iselin, inspirado em McCarthy,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-gregory",
+   "onde": "x/0/0",
+   "antes": "ele fez sua estréia na Broadway",
+   "depois": "ele fez sua estreia na Broadway",
+   "motivo": "grafia"
+  },
+  {
+   "id": "james-gregory",
+   "onde": "x/0/0",
+   "antes": "Seu trabalho inicial de atuação incluiu filmes de treinamento do exército; uma dessas aparições é extraída no The Atomic Café (1982). Ele também trabalhou no rádio, incluindo um ano (1955-1956) na 21a Delegacia.",
+   "depois": "No início da carreira, atuou em filmes de treinamento do Exército; um trecho de uma dessas participações aparece em The Atomic Café (1982). Também trabalhou no rádio, incluindo um ano (1955–1956) na série 21st Precinct.",
+   "motivo": "tradução; título"
+  },
+  {
+   "id": "james-gregory",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "l/0",
+   "antes": "e produzido pelo não creditado Kenneth Macgowan e Orson Welles; Welles também estrela o filme como Edward Rochester, com Joan Fontaine interpretando o personagem titular.",
+   "depois": "e produzido, sem crédito, por Kenneth Macgowan e Orson Welles; Welles também faz o papel de Edward Rochester, e Joan Fontaine interpreta a personagem-título.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "l/1",
+   "antes": "A trilha sonora foi composta e conduzida por Bernard Herrmann, e a cinematografia foi por George Barnes.",
+   "depois": "A trilha sonora foi composta e regida por Bernard Herrmann, e a fotografia é de George Barnes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "x/0/0",
+   "antes": "Orfanato, não amado e indesejado Jane Eyre, de dez anos, vive com sua cruel, egoísta e indiferente tia materna através do casamento, a Sra. Reed, do Gateshead Hall, e seu filho mimado e intimidante. Jane está extasiada quando a Sra. Reed, ansiosa por se livrar dela, arranja para Jane ser enviada para Lowood Institution, uma escola de caridade para meninas, dirigida pelo disciplinador Sr. Brocklehurst.",
+   "depois": "Órfã, sem amor e indesejada, Jane Eyre, de dez anos, vive com a tia por casamento — a cruel, egoísta e indiferente Sra. Reed, de Gateshead Hall — e o filho dela, mimado e valentão. Jane fica radiante quando a Sra. Reed, ansiosa por se livrar dela, providencia sua ida para a Instituição Lowood, uma escola de caridade para meninas dirigida pelo severo Sr. Brocklehurst.",
+   "motivo": "frase sem sentido; gênero"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "f/Produção",
+   "antes": "No credit in film",
+   "depois": "Sem crédito no filme",
+   "motivo": "inglês"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "f/Roteiro",
+   "antes": "John Houseman Aldous Huxley Robert Stevenson",
+   "depois": "John Houseman, Aldous Huxley, Robert Stevenson",
+   "motivo": "lista"
+  },
+  {
+   "id": "jane-eyre-2",
+   "onde": "f/Elenco",
+   "antes": "Orson Welles Joan Fontaine",
+   "depois": "Orson Welles, Joan Fontaine",
+   "motivo": "lista"
+  },
+  {
+   "id": "jane-novak",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origens",
+   "motivo": "falso sentido (background)"
+  },
+  {
+   "id": "jane-novak",
+   "onde": "x/0/0",
+   "antes": "filho do imigrante boêmio",
+   "depois": "filha do imigrante boêmio",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jane-novak",
+   "onde": "x/0/0",
+   "antes": "Ela foi batizada católica no dia 14 em St. Wenceslaus. Joseph J Novak, editor do jornal Hlas, congelou a caminho da estação de Baden em 14 de dezembro de 1901, depois que o clima local atingiu -2 ° F, um recorde para aquele dia do mês. \"Jane\" tinha 5 anos, e Barbara foi deixada para criar 5 filhos.",
+   "depois": "Foi batizada na Igreja Católica no dia 14, na igreja de St. Wenceslaus. O pai, Joseph J. Novak, editor do jornal Hlas, morreu congelado a caminho da estação de Baden em 14 de dezembro de 1901, quando a temperatura local chegou a -2 °F (cerca de -19 °C), recorde para aquele dia. Jane tinha 5 anos, e Barbara ficou sozinha para criar cinco filhos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-novak",
+   "onde": "x/0/0",
+   "antes": "trabalhava como cameraman para Desilu",
+   "depois": "trabalhava como cinegrafista na Desilu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jason-robards-sr",
+   "onde": "l/0",
+   "antes": "Ele apareceu em muitos filmes, inicialmente como um líder, seguido por partes ocasionais. A maioria de seus papéis finais foi na televisão.",
+   "depois": "Apareceu em muitos filmes, primeiro como protagonista e depois em papéis ocasionais. A maior parte de seus últimos papéis foi na televisão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-woodbury",
+   "onde": "x/0/0",
+   "antes": "sua mãe nasceu Joan Meta Hadenfeldt",
+   "depois": "sua mãe, de solteira, se chamava Joan Meta Hadenfeldt",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-woodbury",
+   "onde": "x/0/0",
+   "antes": "Sua mãe tinha sido o Torneio de Rosas de Pasadena seis vezes e tinha estado em vaudeville. Quando ela tinha 5 anos, ela e sua mãe apareceram",
+   "depois": "Sua mãe tinha sido seis vezes a \"Rainha da Rosa\" do Torneio das Rosas de Pasadena e tinha trabalhado no vaudeville. Aos 5 anos, Joan e a mãe apareceram",
+   "motivo": "frase sem sentido (conferido na base)"
+  },
+  {
+   "id": "joan-woodbury",
+   "onde": "x/1/0",
+   "antes": "e Cecilia Dawn CiCi. (nomeado após Cecil B. DeMille).",
+   "depois": "e Cecilia Dawn, a CiCi (em homenagem a Cecil B. DeMille).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-woodbury",
+   "onde": "x/1/0",
+   "antes": "ela \"continuava sua carreira, mas nunca se formou a partir dos menores\", com destaque em filmes como",
+   "depois": "ela \"continuou a carreira, mas nunca passou dos filmes menores\", aparecendo em filmes como",
+   "motivo": "tradução (conferido na base)"
+  },
+  {
+   "id": "joan-woodbury",
+   "onde": "x/1/0",
+   "antes": "e eles permaneceram juntos até sua morte.",
+   "depois": "e eles permaneceram juntos até a morte dela.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-archer",
+   "onde": "x/1/0",
+   "antes": "Quando encontrar trabalho no campo da cinematografia provou difícil Archer se desviou para atuar,",
+   "depois": "Como era difícil encontrar trabalho como cinegrafista, Archer passou a atuar,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-archer",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "john-archer",
+   "onde": "x/2/0",
+   "antes": "com quem se casou de 1956 até sua morte. Archer era avô de Tommy Davis, filho de sua filha Anne, ambos membros notáveis da Igreja de Scientology.",
+   "depois": "com quem foi casado de 1956 até morrer. Archer era avô de Tommy Davis, filho de Anne; ambos são membros conhecidos da Igreja da Cientologia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-forsythe",
+   "onde": "l/0",
+   "antes": "(Freund, 29 de janeiro de 1918 1 de abril de 2010)",
+   "depois": "(nascido Freund; 29 de janeiro de 1918 – 1 de abril de 2010)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "john-forsythe",
+   "onde": "l/0",
+   "antes": "Ele também apareceu como convidado em vários talk shows e como palestrante em vários jogos.",
+   "depois": "Também foi convidado de vários talk shows e participou de vários programas de jogos.",
+   "motivo": "tradução (panelist)"
+  },
+  {
+   "id": "john-forsythe",
+   "onde": "l/1",
+   "antes": "como um jogador menor, mas ele estrelou em The Captive City (1952) e co-estrelou ao lado de Loretta Young",
+   "depois": "como ator secundário, mas estrelou The Captive City (1952) e contracenou com Loretta Young",
+   "motivo": "falso sentido (bit player)"
+  },
+  {
+   "id": "john-forsythe",
+   "onde": "l/2",
+   "antes": "Ele sediou a série World of Survival (1971-1977), e foi o anfitrião do 38o Miss Universo Pageant, transmitido pela CBS em 1989.",
+   "depois": "Apresentou a série World of Survival (1971–1977) e o 38º concurso Miss Universo, transmitido pela CBS em 1989.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "t",
+   "antes": "John Murray (publicação)",
+   "depois": "John Murray (editora)",
+   "motivo": "título"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "l/0",
+   "antes": "John Murray é um editor escocês",
+   "depois": "John Murray é uma editora escocesa",
+   "motivo": "sentido (empresa)"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "l/0",
+   "antes": "Desde 2004, é propriedade do conglomerado Lagardère, da marca Hachette UK.",
+   "depois": "Desde 2004 pertence ao conglomerado Lagardère, sob a marca Hachette UK.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "x/0/0",
+   "antes": "um oficial da Royal Marines nascido em Edimburgo, que construiu uma lista de autores, incluindo Isaac D'Israel e publicou",
+   "depois": "um oficial dos Royal Marines nascido em Edimburgo, que reuniu um catálogo de autores, entre eles Isaac D'Israeli, e publicou",
+   "motivo": "grafia do nome; tradução"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "x/0/1",
+   "antes": "John Murray, o mais velho, foi",
+   "depois": "O primeiro John Murray foi",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "x/0/2",
+   "antes": "Ele foi sucedido por seu filho John Murray II, que fez a editora importante e influente.",
+   "depois": "Foi sucedido pelo filho, John Murray II, que tornou a editora importante e influente.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "x/0/2",
+   "antes": "lançou a Revisão Trimestral em 1809",
+   "depois": "lançou a Quarterly Review em 1809",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "john-murray-publishing-house",
+   "onde": "x/0/2",
+   "antes": "A casa e o escritório de Murray na 50 Albemarle Street em Mayfair era o centro de um círculo literário, promovido pela tradição de Murray de \"amigos das quatro horas\", chá da tarde com seus escritores.",
+   "depois": "A casa e escritório de Murray, no número 50 da Albemarle Street, em Mayfair, era o centro de um círculo literário, alimentado pela tradição dos \"amigos das quatro horas\": o chá da tarde com seus escritores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joseph-beuys",
+   "onde": "l/0",
+   "antes": "foi um artista alemão, professor, artista performático e teórico da arte",
+   "depois": "foi um artista, professor, performer e teórico da arte alemão",
+   "motivo": "repetição"
+  },
+  {
+   "id": "joseph-beuys",
+   "onde": "l/0",
+   "antes": "Ele era membro de um movimento de arte dadaísta Fluxus e singularmente inspirador no desenvolvimento da Arte do Desempenho, chamada Kunst Aktionen, ao lado de Wiener Aktionismus que Allan Kaprow e Carolee Schneemann chamaram de Acontecimentos Artísticos.",
+   "depois": "Fez parte do Fluxus, movimento artístico de raiz dadaísta, e teve papel singular no desenvolvimento da arte da performance, chamada Kunst Aktionen, ao lado do Acionismo Vienense (Wiener Aktionismus) e do que Allan Kaprow e Carolee Schneemann chamaram de happenings.",
+   "motivo": "tradução literal (performance, happenings)"
+  },
+  {
+   "id": "joseph-beuys",
+   "onde": "l/2",
+   "antes": "Ele foi um membro fundador e apoiante ao longo da vida do Partido Verde Alemão.",
+   "depois": "Foi membro fundador do Partido Verde alemão e o apoiou por toda a vida.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joseph-beuys",
+   "onde": "x/0/0",
+   "antes": "é Infância e início da vida no Terceiro Reich (1921-1941) é Joseph Beuys nasceu em Krefeld, Alemanha, em 12 de maio de 1921, a Josef Jakob Beuys (1888-1958), um comerciante, e Johanna Maria Margarete Beuys née Hülsermann (1889-1974).",
+   "depois": "Joseph Beuys nasceu em Krefeld, Alemanha, em 12 de maio de 1921, filho de Josef Jakob Beuys (1888–1958), comerciante, e de Johanna Maria Margarete Beuys, nascida Hülsermann (1889–1974).",
+   "motivo": "lixo (subtítulo colado); tradução"
+  },
+  {
+   "id": "joseph-beuys",
+   "onde": "x/0/0",
+   "antes": "Por sua própria conta, quando o Partido Nazista encenava sua queima de livros em Kleve em 19 de maio de 1933 em seu pátio escolar, ele salvou o livro Systema Naturae por Carl Linnaeus \"... daquela grande pilha flamejante\".",
+   "depois": "Segundo seu próprio relato, quando o Partido Nazista promoveu uma queima de livros no pátio de sua escola em Kleve, em 19 de maio de 1933, ele salvou o livro Systema Naturae, de Lineu, \"... daquela grande pilha em chamas\".",
+   "motivo": "falso cognato; nome em português"
+  },
+  {
+   "id": "joseph-h-lewis",
+   "onde": "l/0",
+   "antes": "foi um diretor e editor americano de cinema e televisão",
+   "depois": "foi um diretor e montador americano de cinema e televisão",
+   "motivo": "falso cognato (editor = montador)"
+  },
+  {
+   "id": "joseph-h-lewis",
+   "onde": "l/0",
+   "antes": "Seus elegantes filmes B vieram a ser apreciados pelos críticos de cinema que espoem a teoria do autor nos anos seguintes à sua aposentadoria em 1966.",
+   "depois": "Seus elegantes filmes B passaram a ser apreciados pelos críticos adeptos da teoria do autor nos anos seguintes à sua aposentadoria, em 1966.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joseph-h-lewis",
+   "onde": "f/Ocupação",
+   "antes": "Diretor, editor",
+   "depois": "Diretor, montador",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "joseph-h-lewis",
+   "onde": "f/Cônjuge",
+   "antes": "Buena Vista Lewis (?–2000; his death; 1 child)",
+   "depois": "Buena Vista Lewis (até a morte dele, em 2000)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "jules-dassin",
+   "onde": "l/0",
+   "antes": "Um sujeito da lista negra de Hollywood",
+   "depois": "Vítima da lista negra de Hollywood",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jules-dassin",
+   "onde": "l/0",
+   "antes": "Ele era mais conhecido por seus filmes noir e de crime, embora ele também trabalhasse em outros gêneros.",
+   "depois": "É mais conhecido por seus filmes noir e policiais, embora também tenha trabalhado em outros gêneros.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/0",
+   "antes": "um Oscar da Academia Britânica",
+   "depois": "um BAFTA",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/0",
+   "antes": "personagens charmosos e relacionáveis",
+   "depois": "personagens charmosos, com quem o público se identifica",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/1",
+   "antes": "Após os primeiros avanços em Mystic Pizza (1988) e Steel Magnolias (1989), Roberts se consolidou como uma líder de Hollywood",
+   "depois": "Depois de se destacar em Mystic Pizza (1988) e Steel Magnolias (1989), Roberts se firmou como estrela de Hollywood",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/1",
+   "antes": "por seu retrato do papel titular no drama",
+   "depois": "por interpretar a personagem-título do drama",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/1",
+   "antes": "Roberts então estrelou em filmes como",
+   "depois": "Depois estrelou filmes como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/1",
+   "antes": "Na televisão, ela estrelou como médica durante a crise de AIDS no filme da HBO The Normal Heart (2014), que lhe rendeu uma indicação ao Primetime Emmy Award, uma assistente social na primeira temporada da série de streaming Homecoming (2018), e retratou Martha Mitchell na série limitada política Gaslit (2022).",
+   "depois": "Na televisão, interpretou uma médica durante a crise da aids no telefilme da HBO The Normal Heart (2014), que lhe valeu uma indicação ao Emmy; uma assistente social na primeira temporada da série de streaming Homecoming (2018); e Martha Mitchell na minissérie política Gaslit (2022).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "l/2",
+   "antes": "através da qual ela atuou como produtora executiva para vários projetos que ela estrelou, bem como para os quatro primeiros filmes",
+   "depois": "por meio da qual foi produtora executiva de vários projetos que estrelou, bem como dos quatro primeiros filmes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "x/0/0",
+   "antes": "filho de Betty Lou Bredemus",
+   "depois": "filha de Betty Lou Bredemus",
+   "motivo": "gênero"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "x/0/0",
+   "antes": "Roberts foi criado católico. Seu irmão mais velho Eric (nascido em 1956), de quem ela foi afastada por vários anos até 2004, a irmã mais velha Lisa (nascida em 1965), e a sobrinha Emma, também são atores.",
+   "depois": "Roberts foi criada na fé católica. O irmão mais velho, Eric (nascido em 1956), de quem ela ficou afastada por vários anos até 2004, a irmã mais velha, Lisa (nascida em 1965), e a sobrinha Emma também são atores.",
+   "motivo": "gênero; pontuação"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "x/0/1",
+   "antes": "Decatur, Georgia,",
+   "depois": "Decatur, Geórgia,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "julia-roberts",
+   "onde": "x/0/1",
+   "antes": "freq entaram a escola, Walter Roberts serviu como treinador interino para sua filha, Yolanda. Em gratidão por seu serviço de dirigir a única trupe de teatro racialmente integrada na região e devido às dificuldades financeiras dos Roberts, Coretta King pagou a conta do hospital dos Roberts quando Julia nasceu.",
+   "depois": "frequentaram a escola, e Walter Roberts deu aulas de interpretação à filha do casal, Yolanda. Em gratidão por dirigirem a única companhia de teatro racialmente integrada da região, e por causa das dificuldades financeiras dos Roberts, Coretta King pagou a conta do hospital quando Julia nasceu.",
+   "motivo": "palavra partida; tradução literal (acting coach)"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "t",
+   "antes": "Julian (imperador)",
+   "depois": "Juliano (imperador)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/0",
+   "antes": "Julian (331 - 26 de junho de 363) foi César de Roma Ocidental de 355 a 360",
+   "depois": "Juliano (331 – 26 de junho de 363) foi césar do Ocidente romano de 355 a 360",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/0",
+   "antes": "fez com que ele fosse lembrado como Juliano, o apóstata na tradição cristã.",
+   "depois": "fizeram com que ele fosse lembrado na tradição cristã como Juliano, o Apóstata.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/1",
+   "antes": "Um sobrinho de Constantino",
+   "depois": "Sobrinho de Constantino",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/1",
+   "antes": "Julian ficou órfão",
+   "depois": "Juliano ficou órfão",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/1",
+   "antes": "permitiu que Juliana tivesse",
+   "depois": "permitiu que Juliano tivesse",
+   "motivo": "nome trocado"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/1",
+   "antes": "seu governo foi bem sucedido, derrotando e contrariando os ataques germânicos através do Reno e encorajando o retorno das províncias à prosperidade.",
+   "depois": "seu governo foi bem-sucedido: ele derrotou e conteve as incursões germânicas pelo Reno e favoreceu a volta das províncias à prosperidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/1",
+   "antes": "tendo nomeado Julian como seu sucessor",
+   "depois": "depois de nomear Juliano seu sucessor",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/2",
+   "antes": "Em 363, Julian embarcou",
+   "depois": "Em 363, Juliano embarcou",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/2",
+   "antes": "A campanha foi bem sucedida, garantindo uma vitória fora da capital de Ctesiphon. No entanto, em vez de cercar a cidade, Julian se mudou para o coração da Pérsia,",
+   "depois": "A campanha foi bem-sucedida e garantiu uma vitória diante da capital, Ctesifonte. No entanto, em vez de cercar a cidade, Juliano avançou para o interior da Pérsia,",
+   "motivo": "nomes em português; tradução"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/2",
+   "antes": "Durante a Batalha de Samarra, Julian foi mortalmente ferido. Ele foi sucedido por Jovian,",
+   "depois": "Durante a Batalha de Samarra, Juliano foi mortalmente ferido. Foi sucedido por Joviano,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/2",
+   "antes": "incluindo Nisibis,",
+   "depois": "incluindo Nísibis,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/2",
+   "antes": "Julian e Jovian foram os últimos imperadores a governar todo o Império para todo o seu reinado, após o qual foi permanentemente dividido entre uma corte ocidental e oriental.",
+   "depois": "Juliano e Joviano foram os últimos imperadores a governar o Império inteiro durante todo o seu reinado; depois disso, ele ficou permanentemente dividido entre uma corte ocidental e uma oriental.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/3",
+   "antes": "Julian era o último governante não-cristão",
+   "depois": "Juliano foi o último governante não cristão",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/3",
+   "antes": "Julian também expulsou",
+   "depois": "Juliano também expulsou",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "l/3",
+   "antes": "suas políticas não tiveram nenhum efeito duradouro sobre seu declínio contínuo.",
+   "depois": "suas políticas não tiveram efeito duradouro sobre o declínio contínuo do paganismo.",
+   "motivo": "sentido ambíguo"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "f/Morte",
+   "antes": "26 June 363 (aged 31–32)",
+   "depois": "26 de junho de 363 (31 ou 32 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "julian-emperor",
+   "onde": "f/Cônjuge",
+   "antes": "Helena (m. 355, died 360)",
+   "depois": "Helena (casados em 355; ela morreu em 360)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "t",
+   "antes": "Justin Martyr",
+   "depois": "Justino Mártir",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/0",
+   "antes": "Justino Mártir (90100 d.C.)",
+   "depois": "Justino Mártir (c. 90/100 – c. 165 d.C.)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/0",
+   "antes": "A Primeira Desculpa, seu texto",
+   "depois": "A Primeira Apologia, seu texto",
+   "motivo": "falso sentido (Apology)"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/0",
+   "antes": "Justin também indica que",
+   "depois": "Justino também sustenta que",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/0",
+   "antes": "eram cristãos desconhecidos.",
+   "depois": "eram cristãos sem o saber.",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/1",
+   "antes": "Justin foi martirizado",
+   "depois": "Justino foi martirizado",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "l/1",
+   "antes": "a Igreja Ortodoxa Oriental, as Igrejas Ortodoxas Orientais,",
+   "depois": "a Igreja Ortodoxa, as Igrejas ortodoxas orientais,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "x/0/0",
+   "antes": "Justin nasceu em 90-100 d.C.,",
+   "depois": "Justino nasceu entre 90 e 100 d.C.,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "x/0/0",
+   "antes": "e tinha apenas um conhecimento passageiro com o judaísmo",
+   "depois": "e conhecia o judaísmo apenas superficialmente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "x/0/0",
+   "antes": "logo após a sua criação",
+   "depois": "logo após a fundação da cidade",
+   "motivo": "sentido"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "f/Nascimento",
+   "antes": "c. AD 90100",
+   "depois": "c. 90–100 d.C.",
+   "motivo": "inglês; datas grudadas"
+  },
+  {
+   "id": "justin-martyr",
+   "onde": "f/Morte",
+   "antes": "c. AD 165 (aged 6575)",
+   "depois": "c. 165 d.C. (65 a 75 anos)",
+   "motivo": "inglês; datas grudadas"
+  },
+  {
+   "id": "kenne-duncan",
+   "onde": "l/0",
+   "antes": "foi uma atriz canadense de filmes B",
+   "depois": "foi um ator canadense de filmes B",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kenne-duncan",
+   "onde": "l/0",
+   "antes": "A grande maioria de suas aparições no cinema eram ocidentais,",
+   "depois": "A grande maioria de suas aparições no cinema foi em faroestes,",
+   "motivo": "falso sentido (westerns)"
+  },
+  {
+   "id": "kenne-duncan",
+   "onde": "x/0/1",
+   "antes": "Antes de se tornar ator, Duncan gostava de andar, e por um tempo trabalhou como jóquei. Suas conquistas como piloto incluíram ganhar a corrida de spledlechase na pista Blue Bonnets em Montreal.",
+   "depois": "Antes de se tornar ator, Duncan gostava de montar a cavalo e por um tempo trabalhou como jóquei. Entre suas conquistas nas corridas, venceu a prova de steeplechase (corrida com obstáculos) no hipódromo Blue Bonnets, em Montreal.",
+   "motivo": "tradução (conferido na base)"
+  },
+  {
+   "id": "kenne-duncan",
+   "onde": "x/1/0",
+   "antes": "seu 69o aniversário",
+   "depois": "seu 69º aniversário",
+   "motivo": "grafia"
+  },
+  {
+   "id": "kenne-duncan",
+   "onde": "x/1/1",
+   "antes": "Wood foi nomeado o executor da propriedade de Duncan, e ele realizou um pequeno funeral memorial em seu quintal ao redor da piscina. Wood e sua esposa e amigos se revezavam andando na prancha de mergulho, onde cada um deles entregaria um breve elogio.",
+   "depois": "O cineasta Ed Wood, com quem Duncan fez cinco filmes, foi nomeado executor do espólio de Duncan e organizou uma pequena cerimônia em memória dele, à beira de uma piscina. Wood, a esposa e os amigos se revezavam subindo no trampolim, de onde cada um fazia um breve elogio fúnebre.",
+   "motivo": "nome sem apresentação; tradução (conferido na base)"
+  },
+  {
+   "id": "kitsch",
+   "onde": "l/0",
+   "antes": "é um termo aplicado à arte e ao design que é percebido como imitação ingênua, excessivamente excêntrica, gratuita ou de gosto banal.",
+   "depois": "é um termo aplicado a obras de arte e de design vistas como imitação ingênua, extravagantes em excesso, gratuitas ou de gosto banal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "l/1",
+   "antes": "se opunha a kitsch",
+   "depois": "se opunha ao kitsch",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "l/1",
+   "antes": "Na primeira metade do século XX, kitsch foi usado em referência a produtos produzidos em massa, pop-cultural que não tinham a profundidade conceitual da arte. No entanto, desde o surgimento da Pop Art na década de 1950, Kitsch assumiu um novo apelo, muitas vezes exercido de maneiras conscientemente irônicas, humorísticas ou sinceras.",
+   "depois": "Na primeira metade do século 20, o termo era usado para produtos da cultura popular feitos em massa, sem a profundidade conceitual da arte. No entanto, desde o surgimento da pop art na década de 1950, o kitsch ganhou novo apelo, muitas vezes explorado de modo conscientemente irônico, humorístico ou sincero.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "l/2",
+   "antes": "Por exemplo, ele carrega a capacidade de ser pitoresco ou \"quirky\" sem parecer ofensivo, como nos cães jogando pinturas de poker.",
+   "depois": "Ele pode, por exemplo, ser pitoresco ou \"excêntrico\" sem parecer ofensivo, como nos quadros de cães jogando pôquer.",
+   "motivo": "frase sem sentido; inglês"
+  },
+  {
+   "id": "kitsch",
+   "onde": "l/3",
+   "antes": "Kitsch se relaciona com o acampamento, pois ambos incorporam ironia e extravagância.",
+   "depois": "O kitsch se relaciona com o camp, pois ambos envolvem ironia e extravagância.",
+   "motivo": "absurdo (camp = acampamento)"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/0/0",
+   "antes": "na década de 1860 e 1870",
+   "depois": "nas décadas de 1860 e 1870",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/0/0",
+   "antes": "(O Livro de Kitsch), publicado em 1936, Hans Reimann definiu-o como uma expressão profissional \"nascido em um estúdio de pintor\".",
+   "depois": "(O livro do kitsch), publicado em 1936, Hans Reimann definiu-o como uma expressão profissional \"nascida num ateliê de pintor\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/0/2",
+   "antes": "a ascensão da classe média e educação pública, dos quais têm levado a uma percepção de supersaturação da arte produzida para o gosto popular.",
+   "depois": "a ascensão da classe média e o ensino público, fatores que levaram à percepção de um excesso de arte produzida para o gosto popular.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/1/0",
+   "antes": "é um objeto utilitário sem toda a distância crítica entre objeto e observador",
+   "depois": "é um objeto utilitário desprovido de toda distância crítica entre objeto e observador",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/1/0",
+   "antes": "coisas e idéias de uma era passada merecia ser chamado de \"homem mobilado\"",
+   "depois": "coisas e ideias de uma era passada merecia ser chamado de \"homem mobiliado\"",
+   "motivo": "grafia"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/1/1",
+   "antes": "Kitsch é menos sobre a coisa observada do que sobre o observador.",
+   "depois": "O kitsch diz respeito menos à coisa observada do que ao observador.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/1/1",
+   "antes": "cujo propósito é enganar o consumidor a pensar que ele sente algo profundo e sério.",
+   "depois": "cujo propósito é levar o consumidor a acreditar, enganado, que sente algo profundo e sério.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/h",
+   "antes": "Kitsch em Milan Kundera's A Insuportável Leveza do Ser",
+   "depois": "O kitsch em A Insustentável Leveza do Ser, de Milan Kundera",
+   "motivo": "inglês; título brasileiro"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/0",
+   "antes": "A Insuportável Leveza do Ser",
+   "depois": "A Insustentável Leveza do Ser",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/0",
+   "antes": "e todos agem como se não existissem.",
+   "depois": "e todos agem como se ela não existisse.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/0",
+   "antes": "\"exclui tudo de sua visão, o que é essencialmente inaceitável na existência humana\"",
+   "depois": "\"exclui de seu campo de visão tudo o que é essencialmente inaceitável na existência humana\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/1",
+   "antes": "da cerimônia comunista do Dia de Maio",
+   "depois": "da cerimônia comunista do 1º de Maio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/2",
+   "antes": "Kitsch faz duas lágrimas fluirem em rápida sucessão.",
+   "depois": "O kitsch faz correr duas lágrimas em rápida sucessão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/2",
+   "antes": "Que bom ser movido, junto com toda a humanidade,",
+   "depois": "Que bom comover-se, junto com toda a humanidade,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/2",
+   "antes": "É a segunda lágrima que faz kitsch kitsch.",
+   "depois": "É a segunda lágrima que faz do kitsch o kitsch.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/4",
+   "antes": "deve ser banido para a vida toda",
+   "depois": "deve ser banido da vida",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/4",
+   "antes": "é um cuspir no olho da irmandade sorridente",
+   "depois": "é uma cusparada no olho da fraternidade sorridente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/5",
+   "antes": "acaba condenando Kitsch",
+   "depois": "acaba condenando o kitsch",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/2/5",
+   "antes": "\"um tela dobrável configurado para encobrir a morte\"",
+   "depois": "\"um biombo armado para esconder a morte\"",
+   "motivo": "tradução literal (folding screen)"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/3/0",
+   "antes": "um fenômeno especificamente do século XIX",
+   "depois": "um fenômeno especificamente do século 19",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/3/0",
+   "antes": "para argumentar pelo potencial utópico",
+   "depois": "para defender o potencial utópico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/4/0",
+   "antes": "para descrever representações de mercado de massa, excessivamente sentimentais do Holocausto desde o final da Guerra Fria em diante",
+   "depois": "para descrever representações comerciais e excessivamente sentimentais do Holocausto produzidas desde o fim da Guerra Fria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/4/0",
+   "antes": "O termo é geralmente usado para criticar obras vistas como confiando no melodrama e reconhecimento de massa para comercializar as experiências",
+   "depois": "O termo é geralmente usado para criticar obras vistas como apoiadas no melodrama e no apelo de massa para explorar comercialmente as experiências",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/4/0",
+   "antes": "como Life Is Beautiful ou",
+   "depois": "como La vita è bella ou",
+   "motivo": "título original"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/0/2",
+   "antes": "Kitsch é considerado um fenômeno moderno,",
+   "depois": "O kitsch é considerado um fenômeno moderno,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/1/h",
+   "antes": "Kitsch em teoria da arte e estética",
+   "depois": "O kitsch na teoria da arte e na estética",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitsch",
+   "onde": "x/3/h",
+   "antes": "Kitsch melancólico vs. kitsch nostálgico",
+   "depois": "Kitsch melancólico e kitsch nostálgico",
+   "motivo": "abreviatura inglesa"
+  },
+  {
+   "id": "kitty-foyle",
+   "onde": "l/0",
+   "antes": "Kitty Foyle (A História Natural de uma Mulher) é um filme",
+   "depois": "Kitty Foyle (com o subtítulo The Natural History of a Woman) é um filme",
+   "motivo": "subtítulo traduzido como título"
+  },
+  {
+   "id": "kitty-foyle",
+   "onde": "l/0",
+   "antes": "que se apaixona por uma jovem socialite, logo se encontrando em desacordo com sua família austera.",
+   "depois": "que se apaixona por um jovem da alta sociedade e logo entra em choque com a família austera dele.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "kitty-foyle",
+   "onde": "l/1",
+   "antes": "por sua interpretação do personagem-título",
+   "depois": "por sua interpretação da personagem-título",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kitty-foyle",
+   "onde": "x/0/0",
+   "antes": "que está prestes a deixar sua esposa e filho jovem",
+   "depois": "que está prestes a deixar a esposa e o filho pequeno",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kitty-foyle",
+   "onde": "x/1/0",
+   "antes": "foi oferecida o papel-título, mas recusou.",
+   "depois": "recebeu a oferta do papel-título, mas recusou.",
+   "motivo": "regência"
+  },
+  {
+   "id": "lex-barker",
+   "onde": "l/0",
+   "antes": "onde ele retratou personagens principais dos romances de Karl May",
+   "depois": "onde interpretou protagonistas dos romances de Karl May",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lex-barker",
+   "onde": "l/0",
+   "antes": "e recebeu indicações ao prêmio Bambi e Bravo Otto pela honra.",
+   "depois": "e recebeu indicações aos prêmios Bambi e Bravo Otto.",
+   "motivo": "expressão sem sentido"
+  },
+  {
+   "id": "lex-barker",
+   "onde": "x/0/0",
+   "antes": "e sua esposa americana, a ex-Marion Thornton Beals",
+   "depois": "e de sua mulher americana, Marion Thornton Beals (nome de solteira)",
+   "motivo": "tradução literal (the former)"
+  },
+  {
+   "id": "lex-barker",
+   "onde": "x/0/0",
+   "antes": "governador-geral histórico de Barbados",
+   "depois": "antigo governador-geral de Barbados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lorenzo-ghiberti",
+   "onde": "l/0",
+   "antes": "o mais tarde chamado por Michelangelo, o Portão do Paraíso",
+   "depois": "o segundo dos quais Michelangelo chamou de Porta do Paraíso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lorenzo-ghiberti",
+   "onde": "l/0",
+   "antes": "Seu livro de Commentarii contém uma importante escrita sobre arte, bem como o que pode ser a mais antiga autobiografia sobrevivente de qualquer artista.",
+   "depois": "Seu livro Commentarii contém textos importantes sobre arte, além do que talvez seja a mais antiga autobiografia de um artista que se conservou.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lorenzo-ghiberti",
+   "onde": "l/1",
+   "antes": "A carreira de Ghiberti foi dominada por suas duas sucessivas comissões por pares de portas de bronze para o Batistério de Florença (Battistero di San Giovanni). Eles são reconhecidos como uma grande obra-prima do início do Renascimento, e eram famosos e influentes por sua revelação.",
+   "depois": "A carreira de Ghiberti foi dominada por duas encomendas sucessivas de pares de portas de bronze para o Batistério de Florença (Battistero di San Giovanni). Elas são reconhecidas como uma grande obra-prima do início do Renascimento e foram famosas e influentes desde que foram reveladas.",
+   "motivo": "falso cognato (commission); frase sem sentido"
+  },
+  {
+   "id": "lorenzo-ghiberti",
+   "onde": "x/0/0",
+   "antes": "Fiore e Bartolo mantiveram um casamento de direito comum,",
+   "depois": "Fiore e Bartolo viviam em união não oficializada,",
+   "motivo": "tradução literal (common-law marriage)"
+  },
+  {
+   "id": "lowell-sherman",
+   "onde": "x/0/0",
+   "antes": "Nascido em São Francisco em 1888, John Sherman e Julia Louise Gray, ambos ligados ao teatro; John como agente de gestão teatral e Julia como atriz teatral.",
+   "depois": "Nasceu em São Francisco em 1888, filho de John Sherman e Julia Louise Gray, ambos ligados ao teatro: John como empresário teatral e Julia como atriz.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "lowell-sherman",
+   "onde": "x/0/0",
+   "antes": "aparecendo em muitas empresas de turismo.",
+   "depois": "em muitas companhias teatrais itinerantes.",
+   "motivo": "absurdo (touring companies)"
+  },
+  {
+   "id": "lowell-sherman",
+   "onde": "x/1/0",
+   "antes": "Booth pediu o divórcio alegando que Sherman não a providenciou e foi cruel. Ela recebeu o divórcio em 19 de março de 1922.",
+   "depois": "Booth pediu o divórcio alegando que Sherman não a sustentava e era cruel. O divórcio foi concedido em 19 de março de 1922.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lowell-sherman",
+   "onde": "x/1/0",
+   "antes": "por insistência de seus pais",
+   "depois": "por insistência dos pais dela",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lowell-sherman",
+   "onde": "x/1/0",
+   "antes": "Isso fez de Sherman um cunhado de John Barrymore, e ambos apareceram no primeiro talkie de Barrymore, o General Crack. Os dois, no entanto, caíram depois de um comentário que Sherman fez a Barrymore, sobre retratos de Shakespeare, no jardim da casa da Torre de Barrymore.",
+   "depois": "Isso fez de Sherman cunhado de John Barrymore, e os dois atuaram juntos no primeiro filme falado de Barrymore, General Crack. Mas brigaram depois de um comentário que Sherman fez a Barrymore sobre retratos de Shakespeare, no jardim da casa de Barrymore.",
+   "motivo": "inglês; tradução literal (fell out)"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/0",
+   "antes": "Ludi eram realizadas em conjunto com, ou às vezes como a principal característica de, festas religiosas romanas, e também foram apresentados como parte do culto do Estado.",
+   "depois": "Os ludi eram realizados junto com festas religiosas romanas, ou às vezes como sua principal atração, e também faziam parte do culto do Estado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/1",
+   "antes": "(ludi circos)",
+   "depois": "(ludi circenses)",
+   "motivo": "latim errado"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/1",
+   "antes": "Porque alguns desses entretenimentos não são competitivos \"jogos\", ludi também pode ser traduzido mais geralmente como \"shows\".",
+   "depois": "Como alguns desses entretenimentos não eram \"jogos\" competitivos, ludi também pode ser traduzido, de modo mais geral, como \"espetáculos\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/2",
+   "antes": "Dias em que ludi foram realizadas eram feriados, e nenhum negócio poderia ser conduzido - \"notavelmente\", tem sido notado, \"considerando que na era imperial mais de 135 dias poderiam ser gastos nesses entretenimentos\" durante o ano.",
+   "depois": "Os dias em que se realizavam ludi eram feriados, e nenhum negócio podia ser feito — o que é notável, como já se observou, \"considerando que na era imperial mais de 135 dias por ano podiam ser dedicados a esses entretenimentos\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/2",
+   "antes": "em qualquer momento, mesmo",
+   "depois": "em qualquer época, mesmo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/3",
+   "antes": "O estudioso de Sevilha, no entanto,",
+   "depois": "O estudioso Isidoro de Sevilha, no entanto,",
+   "motivo": "nome perdido"
+  },
+  {
+   "id": "ludi",
+   "onde": "l/3",
+   "antes": "gladiatorius (\"gladiatorial\") e scaenicus (\"teatrical\"). A relação dos jogos de gladiadores com o ludi é complexa. Veja Gladiador.",
+   "depois": "gladiatorius (\"de gladiadores\") e scaenicus (\"teatral\"). A relação dos jogos de gladiadores com os ludi é complexa.",
+   "motivo": "inglês; remissão solta"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "l/0",
+   "antes": "(também escrito Lugudunum,; moderno Lyon, França)",
+   "depois": "(também grafada Lugudunum; atual Lyon, na França)",
+   "motivo": "pontuação; tradução"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "l/1",
+   "antes": "mas continuou um assentamento gauleso existente",
+   "depois": "mas deu continuidade a um povoado gaulês já existente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "l/1",
+   "antes": "capital da província romana de Gallia Lugdunensis",
+   "depois": "capital da província romana da Gália Lugdunense",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "l/1",
+   "antes": "No período de 69 a 2 d.C.,",
+   "depois": "No período de 69 a 192 d.C.,",
+   "motivo": "algarismos perdidos (base: AD 69–192)"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "l/2",
+   "antes": "No final dos séculos do império,",
+   "depois": "Nos últimos séculos do império,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "x/0/0",
+   "antes": "até o final do século I dC",
+   "depois": "até o fim do século 1 d.C.",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "x/1/0",
+   "antes": "Lugdunum era um assentamento pré-galês desde a era neolítica, e um assentamento gaulês com ocupação contínua do século IV aC, durante o período La Tène.",
+   "depois": "Lugdunum era um povoado pré-gaulês desde o Neolítico, e um povoado gaulês ocupado continuamente a partir do século 4 a.C., no período de La Tène.",
+   "motivo": "galês = gaulês; séculos"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "f/Região",
+   "antes": "Gallia Lugdunensis",
+   "depois": "Gália Lugdunense",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "lugdunum",
+   "onde": "f/Construção",
+   "antes": "43 a.C",
+   "depois": "43 a.C.",
+   "motivo": "pontuação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "jack-warden",
+  "jacques-rivette",
+  "james-ellison",
+  "james-gregory",
+  "jane-eyre-2",
+  "jane-novak",
+  "jason-robards-sr",
+  "joan-woodbury",
+  "john-archer",
+  "john-forsythe",
+  "john-murray-publishing-house",
+  "joseph-beuys",
+  "joseph-h-lewis",
+  "jules-dassin",
+  "julia-roberts",
+  "julian-emperor",
+  "justin-martyr",
+  "kenne-duncan",
+  "kitsch",
+  "kitty-foyle",
+  "lex-barker",
+  "lorenzo-ghiberti",
+  "lowell-sherman",
+  "ludi",
+  "lugdunum"
+ ]
+}

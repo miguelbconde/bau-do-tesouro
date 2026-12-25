@@ -1,0 +1,1264 @@
+{
+ "edicoes": [
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "t",
+   "antes": "The Sign of the Cross",
+   "depois": "O Sinal da Cruz",
+   "motivo": "título brasileiro (pt.wikipedia [bra])"
+  },
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "l/0",
+   "antes": "The Sign of the Cross é um filme de drama americano de 1932",
+   "depois": "O Sinal da Cruz (The Sign of the Cross) é um filme de drama americano de 1932",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "l/1",
+   "antes": "A direção de arte e figurino foram de",
+   "depois": "A direção de arte e os figurinos foram de",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "l/2",
+   "antes": "O Signo da Cruz estreou em 30 de novembro de 1932, e foi um sucesso financeiro. Karl Struss foi indicado para Melhor Fotografia no 6o Oscar.",
+   "depois": "O Sinal da Cruz estreou em 30 de novembro de 1932 e foi um sucesso financeiro. Karl Struss foi indicado ao Oscar de Melhor Fotografia na 6ª cerimônia do prêmio.",
+   "motivo": "título; ordinal; redação"
+  },
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "x/0/0",
+   "antes": "o Imperador Nero \"se alastra\". Tigellinus informa Nero que ele é suspeito de iniciar o fogo. Nero, em vez disso, tem o fogo atribuído aos cristãos.",
+   "depois": "o imperador Nero toca sua lira. Tigelino avisa Nero de que ele é suspeito de ter iniciado o fogo. Nero então faz a culpa recair sobre os cristãos.",
+   "motivo": "\"fiddles\" mal traduzido; nome português; redação"
+  },
+  {
+   "id": "the-sign-of-the-cross",
+   "onde": "x/0/0",
+   "antes": "permitindo que os cristãos se libertem.",
+   "depois": "deixando os cristãos partirem.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "l/0",
+   "antes": "(que projetou cenários para o veículo original de 1924 para Douglas Fairbanks)",
+   "depois": "(que projetou os cenários da versão original de 1924, estrelada por Douglas Fairbanks)",
+   "motivo": "tradução literal de 'vehicle'"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "l/0",
+   "antes": "Conrad Veidt, ator indiano, nascido adolescente Sabu,",
+   "depois": "Conrad Veidt, o ator adolescente Sabu, nascido na Índia,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "l/1",
+   "antes": "Miklós Rózsa também foi indicado para Melhor Trilha Sonora Original, um primeiro filme britânico no Oscar.",
+   "depois": "Miklós Rózsa também foi indicado ao Oscar de Melhor Trilha Sonora Original, a primeira indicação desse tipo para um filme britânico.",
+   "motivo": "frase sem sentido (base: 'a first for a British film')"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "l/2",
+   "antes": "os dois filmes têm diferenças, sendo o mais significativo que o ladrão",
+   "depois": "os dois filmes têm diferenças; a mais importante é que o ladrão",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "f/Música",
+   "antes": "Miklos Rozsa",
+   "depois": "Miklós Rózsa",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-thief-of-bagdad",
+   "onde": "f/Fotografia",
+   "antes": "George Perinal",
+   "depois": "Georges Périnal",
+   "motivo": "grafia"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/0",
+   "antes": "(171-1868 a.C.)",
+   "depois": "(171–168 a.C.)",
+   "motivo": "data corrompida"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/0",
+   "antes": "Ele era anti-romano e agitava sentimentos anti-romanos em torno da Macedônia.",
+   "depois": "Ele era antirromano e incitava sentimentos antirromanos por toda a Macedônia.",
+   "motivo": "grafia e redação"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/1",
+   "antes": "em Callinicus em 171 a.C.",
+   "depois": "em Calínico em 171 a.C.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/2",
+   "antes": "terminou com a dinastia antigonida",
+   "depois": "pôs fim à dinastia antigônida",
+   "motivo": "grafia e redação"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/2",
+   "antes": "quatro repúblicas clientes, chamadas, com capitais",
+   "depois": "quatro repúblicas clientes, chamadas merides, com capitais",
+   "motivo": "palavra faltando (base)"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal de 'Background'"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "x/0/0",
+   "antes": "casou-se com Laodicéia, filha de Seleuco IV",
+   "depois": "casou-se com Laódice, filha de Seleuco IV",
+   "motivo": "nome (base: Laodice)"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "x/0/0",
+   "antes": "A filha de Perseu estava pronta para casar com",
+   "depois": "A filha de Perseu estava prometida em casamento a",
+   "motivo": "redação"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "x/0/0",
+   "antes": "que era inimiga de Eumenes II",
+   "depois": "que era inimigo de Eumenes II",
+   "motivo": "concordância (Prúsias)"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "f/Data",
+   "antes": "171–168 BC",
+   "depois": "171–168 a.C.",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "topper",
+   "onde": "l/0",
+   "antes": "e com Roland Young, Billie Burke, Alan Mowbray e Eugene Pallette em apoio.",
+   "depois": "com Roland Young, Billie Burke, Alan Mowbray e Eugene Pallette no elenco de apoio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "topper",
+   "onde": "l/0",
+   "antes": "um homem abafado, preso em seus caminhos,",
+   "depois": "um homem sisudo e preso à rotina,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "topper",
+   "onde": "x/0/0",
+   "antes": "Quando George destrói seu roadster, eles acordam",
+   "depois": "Quando George destrói seu carro esporte num acidente, eles acordam",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "topper",
+   "onde": "x/0/0",
+   "antes": "Percebendo que eles não estão",
+   "depois": "Ao perceberem que não estão",
+   "motivo": "redação"
+  },
+  {
+   "id": "topper",
+   "onde": "f/Roteiro",
+   "antes": "Jack Jevne Eric Hatch Eddie Moran",
+   "depois": "Jack Jevne, Eric Hatch, Eddie Moran",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "topper",
+   "onde": "f/Elenco",
+   "antes": "Constance Bennett Cary Grant Roland Young",
+   "depois": "Constance Bennett, Cary Grant, Roland Young",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/0",
+   "antes": "Terça-feira Weld (nascida",
+   "depois": "Tuesday Weld (nascida",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/0",
+   "antes": "Ela começou a atuar como uma criança e progrediu",
+   "depois": "Ela começou a atuar ainda criança e passou",
+   "motivo": "redação"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/0",
+   "antes": "Ela ganhou um Globo de Ouro de Novato Feminina Mais Promissora em 1960.",
+   "depois": "Em 1960, ganhou o Globo de Ouro de revelação feminina.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/1",
+   "antes": "foi nomeada para um Globo de Ouro por Play It as It Lays (1972), um Oscar",
+   "depois": "foi indicada a um Globo de Ouro por Play It as It Lays (1972), ao Oscar",
+   "motivo": "falso cognato/regência"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/1",
+   "antes": "um Emmy Award por O Inverno",
+   "depois": "a um Emmy por O Inverno",
+   "motivo": "redação"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/1",
+   "antes": "e um BAFTA por",
+   "depois": "e a um BAFTA por",
+   "motivo": "regência"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/0",
+   "antes": "no Forum Romanum",
+   "depois": "no Fórum Romano",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/0",
+   "antes": "A virgindade deles era considerada essencial para a sobrevivência de Roma; se considerados culpados de insensibilidade, eles foram enterrados ou enterrados vivos.",
+   "depois": "A virgindade delas era considerada essencial para a sobrevivência de Roma; se fossem consideradas culpadas de quebrar a castidade, eram enterradas ou emparedadas vivas.",
+   "motivo": "erro de tradução ('inchastity') e gênero"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/0",
+   "antes": "as matronas privilegiadas atravessaram a cidade descalças até o templo, onde apresentaram ofertas",
+   "depois": "matronas privilegiadas atravessavam a cidade descalças até o templo, onde apresentavam ofertas",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/0",
+   "antes": "o dela era um dos últimos cultos não-cristãos ainda ativos, até que foi dissolvida à força pelo imperador cristão Teodósio I em 391 d.C..",
+   "depois": "o culto a ela foi um dos últimos cultos não cristãos ainda ativos, até ser dissolvido à força pelo imperador cristão Teodósio I em 391 d.C.",
+   "motivo": "concordância; ponto duplo"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/1",
+   "antes": "e o benevolente rei Servius Tullius foram",
+   "depois": "e o benevolente rei Sérvio Túlio foram",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/1",
+   "antes": "Vesta estava entre os Dii Consentidos,",
+   "depois": "Vesta estava entre os Dii Consentes,",
+   "motivo": "nome latino deformado"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "l/1",
+   "antes": "O equivalente grego dela é Hestia.",
+   "depois": "Sua equivalente grega é Héstia.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vesta-mythology",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "vitellius",
+   "onde": "t",
+   "antes": "Vitellius",
+   "depois": "Vitélio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/0",
+   "antes": "Aulus Vitellius (24 de setembro de 1520 - 69 de dezembro)",
+   "depois": "Aulo Vitélio (24 de setembro de 15 – 20 de dezembro de 69)",
+   "motivo": "datas corrompidas (ficha: 24/9/15 e 20/12/69)"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/0",
+   "antes": "imperadores anteriores Galba e Otho,",
+   "depois": "imperadores anteriores Galba e Otão,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/0",
+   "antes": "Como seu antecessor, Otho, Vitélio tentou reunir apoio público para sua causa, honrando e imitando Nero que permaneceu popular no império.",
+   "depois": "Como seu antecessor, Otão, Vitélio tentou reunir apoio público para sua causa, honrando e imitando Nero, que continuava popular no império.",
+   "motivo": "forma portuguesa; vírgula"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/1",
+   "antes": "Ele era um nobre companheiro da aposentadoria de Tibério em Capri e lá fez amizade com Calígula.",
+   "depois": "Fez parte da companhia de Tibério em seu retiro em Capri, onde se tornou amigo de Calígula.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/1",
+   "antes": "o exército de Germania Inferior pelo imperador Galba. Mais tarde, foi proclamado imperador em janeiro pelos exércitos da Germania Inferior e Superior,",
+   "depois": "o exército da Germânia Inferior pelo imperador Galba. Em janeiro de 69, foi proclamado imperador pelos exércitos da Germânia Inferior e da Superior,",
+   "motivo": "forma portuguesa; ano do contexto"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/1",
+   "antes": "Galba foi assassinado por Otho, e Vitélio então enfrentou Otho em batalha. Ele derrotou Otho na Batalha de Bedriacum,",
+   "depois": "Galba foi assassinado por Otão, e Vitélio então enfrentou Otão em batalha. Derrotou-o na Batalha de Bedríaco,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/2",
+   "antes": "na Segunda Batalha de Bedriacum,",
+   "depois": "na Segunda Batalha de Bedríaco,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/2",
+   "antes": "Ele não foi autorizado a fazê-lo por seus apoiadores,",
+   "depois": "Seus partidários não permitiram,",
+   "motivo": "redação"
+  },
+  {
+   "id": "vitellius",
+   "onde": "f/Nascimento",
+   "antes": "24 September 15",
+   "depois": "24 de setembro de 15",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "l/0",
+   "antes": "foi um ator austríaco, nascido no cinema e no teatro, ativo",
+   "depois": "foi um ator de cinema e teatro nascido na Áustria, ativo",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "l/1",
+   "antes": "como capitão de submarino no filme Lifeboat de Alfred Hitchcock (1944), um charmoso e de dois tempos grande domo para um magnata em setembro de 1961, e um cigano",
+   "depois": "como capitão de submarino alemão no filme Lifeboat (1944), de Alfred Hitchcock, um mordomo encantador e trapaceiro de um magnata em Come September (1961) e um cigano",
+   "motivo": "título de filme traduzido como data; termos sem sentido"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "l/1",
+   "antes": "Ele se destacou como um astuto, sem escrúpulos investigadores privados no filme noir,",
+   "depois": "Destacou-se como detetive particular astuto e sem escrúpulos em filmes noir,",
+   "motivo": "concordância e redação"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "x/0/1",
+   "antes": "Slezak era amiga íntima em Viena na década de 1930 com a herdeira",
+   "depois": "Na década de 1930, em Viena, Slezak foi amigo íntimo da herdeira",
+   "motivo": "gênero e regência"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "x/1/0",
+   "antes": "uma lesão no ombro que requer vários tratamentos por semana.",
+   "depois": "uma lesão no ombro que exigia vários tratamentos por semana.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "william-asher",
+   "onde": "l/1",
+   "antes": "Com a televisão na infância, Asher apresentou a comédia Nossa Srta. Brooks,",
+   "depois": "Quando a televisão ainda dava os primeiros passos, Asher lançou a comédia Our Miss Brooks,",
+   "motivo": "tradução literal; título"
+  },
+  {
+   "id": "william-asher",
+   "onde": "l/1",
+   "antes": "Asher foi considerado um \"início de terra de TV\", e foi hiperbolicamente",
+   "depois": "Asher foi considerado um \"menino-prodígio da TV\" e foi, com exagero,",
+   "motivo": "expressão sem sentido (base: 'early wunderkind of TV-land')"
+  },
+  {
+   "id": "william-asher",
+   "onde": "l/1",
+   "antes": "Ele produziu a série da quarta temporada.",
+   "depois": "Ele produziu a série a partir da quarta temporada.",
+   "motivo": "sentido (base: 'from the fourth season')"
+  },
+  {
+   "id": "william-asher",
+   "onde": "l/2",
+   "antes": "Asher também foi crucial para o sucesso da série AIP Beach Party.",
+   "depois": "Asher também foi crucial para o sucesso da série de filmes de praia Beach Party, da AIP.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-asher",
+   "onde": "x/0/0",
+   "antes": "pouco antes de Bewitched começar a correr.",
+   "depois": "pouco antes da estreia de Bewitched.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/0",
+   "antes": "O 7o Céu foi inicialmente lançado",
+   "depois": "7th Heaven foi inicialmente lançado",
+   "motivo": "título inventado/ordinal"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/0",
+   "antes": "relançou o filme com uma trilha sonora sincronizada de Movietone com uma trilha sonora e efeitos sonoros.",
+   "depois": "relançou o filme com trilha sincronizada pelo sistema Movietone, com música e efeitos sonoros.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/1",
+   "antes": "Após seu lançamento, o 7o Céu foi",
+   "depois": "Após seu lançamento, 7th Heaven foi",
+   "motivo": "título"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/1",
+   "antes": "Foi um dos três primeiros filmes a ser indicado para o Oscar de Melhor Filme (então chamado de \"Melhor Filme\") no 1o Oscar realizado em 16 de maio de 1929.",
+   "depois": "Foi um dos três primeiros filmes indicados ao Oscar de Melhor Filme (então chamado de \"Melhor Produção\"), na 1ª cerimônia do prêmio, realizada em 16 de maio de 1929.",
+   "motivo": "parêntese sem sentido; ordinal"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/1",
+   "antes": "(ela também ganhou por suas performances em 1927 Sunrise: A Song of Two Humans e 1928 Street Angel)",
+   "depois": "(o prêmio também levou em conta suas atuações em Sunrise: A Song of Two Humans, de 1927, e Street Angel, de 1928)",
+   "motivo": "redação"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "l/2",
+   "antes": "Em 1995, o 7o Céu foi selecionado",
+   "depois": "Em 1995, 7th Heaven foi selecionado",
+   "motivo": "título"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "f/Idioma",
+   "antes": "Som (sincronizado) (Inglês intertítulos)",
+   "depois": "Mudo, com trilha sincronizada; intertítulos em inglês",
+   "motivo": "redação da ficha"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "l/0",
+   "antes": "Um dos atores principais da Era de Ouro de Hollywood, Tamiroff desenvolveu uma carreira prolífica apesar de seu sotaque grosso,",
+   "depois": "Um dos principais atores coadjuvantes de composição da Era de Ouro de Hollywood, Tamiroff fez carreira prolífica apesar do forte sotaque,",
+   "motivo": "erro de tradução ('character actors'); 'sotaque grosso'"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "l/1",
+   "antes": "Ele foi indicado duas vezes para o Oscar",
+   "depois": "Ele foi indicado duas vezes ao Oscar",
+   "motivo": "regência"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "l/1",
+   "antes": "e por Quem os sinos dobram (1943)",
+   "depois": "e Por Quem os Sinos Dobram (1943)",
+   "motivo": "título deformado"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "x/0/0",
+   "antes": "ele conheceu a colega armênia Nikita Balieff.",
+   "depois": "ele conheceu o também armênio Nikita Balieff.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "x/0/0",
+   "antes": "para formar a turnê La Chauve-Souris.",
+   "depois": "para formar a revista itinerante La Chauve-Souris.",
+   "motivo": "tradução ('touring revue')"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "x/1/0",
+   "antes": "com quem ele realizou shows em Los Angeles, em fevereiro de 1933.",
+   "depois": "com quem fazia números em casas noturnas; o casamento foi em fevereiro de 1933, em Los Angeles.",
+   "motivo": "sentido (base: 'nightclub acts') | conferente: a data e o lugar são do casamento (base: \"He married ... with whom he performed nightclub acts, in February 1933 in Los Angeles\")"
+  },
+  {
+   "id": "alan-mowbray",
+   "onde": "x/0/0",
+   "antes": "a Croix de Guerre Francesa",
+   "depois": "a Croix de Guerre francesa",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "alan-mowbray",
+   "onde": "x/0/0",
+   "antes": "Seu serviço chegou ao fim quando a Força Aérea Real queria mais sete anos dele.",
+   "depois": "Seu serviço terminou quando a Força Aérea Real quis que ele se comprometesse por mais sete anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alan-mowbray",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "alan-mowbray",
+   "onde": "x/1/0",
+   "antes": "Juntos tiveram dois filhos, incluindo a filha Patricia",
+   "depois": "Tiveram dois filhos, entre eles Patricia",
+   "motivo": "redação"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "t",
+   "antes": "Algiers",
+   "depois": "Argélia",
+   "motivo": "título brasileiro (pt.wikipedia [bra])"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/0",
+   "antes": "Argel é um filme de 1938,",
+   "depois": "Argélia (Algiers) é um filme de 1938,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/0",
+   "antes": "que conhece um belo turista francês.",
+   "depois": "que conhece uma bela turista francesa.",
+   "motivo": "gênero trocado (Hedy Lamarr)"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/0",
+   "antes": "que derivou seu enredo do romance de mesmo nome Henri La Bar.",
+   "depois": "cujo enredo vinha do romance homônimo de Henri La Barthe.",
+   "motivo": "nome truncado; redação"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/1",
+   "antes": "Argel se tornou uma sensação",
+   "depois": "Argélia se tornou uma sensação",
+   "motivo": "título"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/1",
+   "antes": "de 1942, que escreveu o filme posterior com Lamarr em mente",
+   "depois": "de 1942, que o escreveram pensando em Lamarr",
+   "motivo": "concordância e redação"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/1",
+   "antes": "porque os reclamantes não renovaram seu registro de direitos autorais no 28o ano",
+   "depois": "porque os detentores dos direitos não renovaram o registro no 28º ano",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "x/0/0",
+   "antes": "comprou todas as impressões do filme para evitar que ele competisse com seu filme nos EUA Wanger usou",
+   "depois": "comprou todas as cópias do filme para evitar que competisse com o seu nos EUA. Wanger usou",
+   "motivo": "falso cognato; ponto faltando"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "x/0/0",
+   "antes": "bem como sequências de fundo.",
+   "depois": "bem como cenas de ambientação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "allan-lane",
+   "onde": "x/0/0",
+   "antes": "em Mishawaka, Indiana, para Linnie Anne e William H. Albershardt.",
+   "depois": "em Mishawaka, Indiana, filho de Linnie Anne e William H. Albershardt.",
+   "motivo": "tradução literal ('to')"
+  },
+  {
+   "id": "allan-lane",
+   "onde": "x/1/0",
+   "antes": "mas assinou com a Warner Bros.",
+   "depois": "e depois assinou com a Warner Bros.",
+   "motivo": "conector sem sentido"
+  },
+  {
+   "id": "allan-lane",
+   "onde": "f/Cônjuge",
+   "antes": "Sheila Ryan Gladys Leslie (m. 19??; div. 19??)",
+   "depois": "Sheila Ryan, Gladys Leslie",
+   "motivo": "lixo"
+  },
+  {
+   "id": "allen-jenkins",
+   "onde": "l/0",
+   "antes": "Ele pode ser mais conhecido por alguns públicos como a voz",
+   "depois": "Parte do público o conhece sobretudo como a voz",
+   "motivo": "redação"
+  },
+  {
+   "id": "allen-jenkins",
+   "onde": "x/0/0",
+   "antes": "mas seu nascimento, censo e rascunho de registros de cartões, bem como",
+   "depois": "mas sua certidão de nascimento, os registros de censo e de alistamento militar, bem como",
+   "motivo": "tradução literal ('draft card')"
+  },
+  {
+   "id": "allen-jenkins",
+   "onde": "x/0/0",
+   "antes": "artista musical e professora Leona Jenkins (nascida Leonora Cooley), (1864-1935).",
+   "depois": "da artista musical e professora Leona Jenkins (nascida Leonora Cooley; 1864-1935).",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "l/0",
+   "antes": "A bolsa moderna identifica três etapas principais em escultura monumental",
+   "depois": "Os estudiosos modernos identificam três fases principais na escultura monumental",
+   "motivo": "falso cognato ('scholarship')"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "l/1",
+   "antes": "Um homem nu de Apolo ou Hércules mostra apenas pequenas diferenças no tratamento de uma escultura do campeão olímpico de boxe daquele ano.",
+   "depois": "Um nu masculino de Apolo ou Hércules difere pouco, no tratamento, de uma escultura do campeão olímpico de boxe daquele ano.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "l/1",
+   "antes": "A estátua (originalmente solteira,",
+   "depois": "A estátua (de início isolada,",
+   "motivo": "tradução literal ('single')"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "l/2",
+   "antes": "mas é o menos comum para sobreviver, pois sempre era caro e geralmente reciclado.",
+   "depois": "mas foi o que menos sobreviveu, pois sempre foi caro e geralmente era reciclado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "x/0/h",
+   "antes": "Pintura de escultura",
+   "depois": "Pintura das esculturas",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "x/0/0",
+   "antes": "inclusive na Helen de Eurípides, em que o personagem homônimo",
+   "depois": "inclusive na Helena de Eurípides, em que a personagem-título",
+   "motivo": "título; gênero"
+  },
+  {
+   "id": "ancient-greek-sculpture",
+   "onde": "x/0/0",
+   "antes": "e arqueólogos podem reconstruir o que eles podem ter originalmente parecido.",
+   "depois": "e os arqueólogos podem reconstituir como elas eram originalmente.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "l/0",
+   "antes": "Todos ou apenas parte de um animal sacrificial podem ser oferecidos; algumas culturas, como os gregos antigos, comeram",
+   "depois": "Pode-se oferecer o animal sacrificado inteiro ou só uma parte dele; algumas culturas, como a dos gregos antigos, comiam",
+   "motivo": "redação; tempo verbal"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "l/0",
+   "antes": "e queimaram o resto como uma oferta. Outros queimaram toda a oferta de animais, chamado holocausto.",
+   "depois": "e queimavam o resto como oferenda. Outras queimavam o animal inteiro, oferenda chamada holocausto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "l/2",
+   "antes": "os primeiros humanos começaram a se mover de culturas de caçadores-coletores para a agricultura",
+   "depois": "os primeiros humanos passaram da caça e coleta para a agricultura",
+   "motivo": "redação"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "l/2",
+   "antes": "Em uma teoria apresentada no Homo Necans, o mitologista Walter Burkert",
+   "depois": "Numa teoria apresentada no livro Homo Necans, o estudioso de mitologia Walter Burkert",
+   "motivo": "redação"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "l/2",
+   "antes": "como gado substituído jogo selvagem no abastecimento de alimentos.",
+   "depois": "à medida que o gado substituiu a caça como fonte de alimento.",
+   "motivo": "frase sem sentido ('game' = caça)"
+  },
+  {
+   "id": "animal-sacrifice",
+   "onde": "x/0/0",
+   "antes": "O sacrifício animal era geral entre as antigas civilizações do Oriente Próximo da antiga Mesopotâmia, Egito e Pérsia, bem como os hebreus (cobertos abaixo).",
+   "depois": "O sacrifício de animais era comum nas antigas civilizações do Oriente Próximo — Mesopotâmia, Egito e Pérsia — e também entre os hebreus.",
+   "motivo": "redação; remissão a seção inexistente"
+  },
+  {
+   "id": "ann-margret",
+   "onde": "l/0",
+   "antes": "Bye Birdie (1963)",
+   "depois": "Bye Bye Birdie (1963)",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "ann-margret",
+   "onde": "l/0",
+   "antes": "Grumpier Old Men (1993), Grumpier Old Men (1995)",
+   "depois": "Grumpy Old Men (1993), Grumpier Old Men (1995)",
+   "motivo": "título repetido por engano (o de 1993 é Grumpy Old Men)"
+  },
+  {
+   "id": "ann-margret",
+   "onde": "l/0",
+   "antes": "uma Hollywood Walk of Fame Star,",
+   "depois": "uma estrela na Calçada da Fama de Hollywood,",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "ann-margret",
+   "onde": "f/Anos de atividade",
+   "antes": "1961–Present",
+   "depois": "1961–presente",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "l/0",
+   "antes": "foi uma atriz canadense nascida nos Estados Unidos, no cinema, rádio e televisão.",
+   "depois": "foi uma atriz americana de cinema, rádio e televisão, nascida no Canadá.",
+   "motivo": "sentido invertido (base: 'Canadian-born American')"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "l/0",
+   "antes": "no filme Gone with the Wind (1939).",
+   "depois": "no filme E o Vento Levou (1939).",
+   "motivo": "título brasileiro consagrado"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "x/0/0",
+   "antes": "filho de John Rutherford",
+   "depois": "filha de John Rutherford",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "x/0/0",
+   "antes": "seu pai era um ex-tenor operístico.",
+   "depois": "seu pai era um ex-tenor de ópera.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "x/1/0",
+   "antes": "Rutherford foi casado duas vezes.",
+   "depois": "Rutherford foi casada duas vezes.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "ann-rutherford",
+   "onde": "f/Obras notáveis",
+   "antes": "E o vento se foi, a vida secreta de Walter Mitty",
+   "depois": "E o Vento Levou, The Secret Life of Walter Mitty",
+   "motivo": "título brasileiro deformado; título não confirmado fica no original"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/0",
+   "antes": "em papéis de bit em filmes. Em 1930, ela fez sua estréia no palco da Broadway e logo trabalhou até papéis de protagonista.",
+   "depois": "em pequenos papéis no cinema. Em 1930, estreou na Broadway e logo chegou a papéis de protagonista.",
+   "motivo": "inglês esquecido; redação"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/0",
+   "antes": "uma atriz impetuosa e adorável do Brooklyn. O personagem provou ser popular",
+   "depois": "uma corista atrevida, mas adorável, do Brooklyn. A personagem fez sucesso",
+   "motivo": "sentido (base: 'showgirl'); gênero"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/0",
+   "antes": "e uma série de rádio de rede (As Aventuras de Maisie).",
+   "depois": "e uma série de rádio em rede nacional (The Adventures of Maisie).",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/1",
+   "antes": "a estrela de sua própria sitcom, a Secretária Privada.",
+   "depois": "a estrela de sua própria sitcom, Private Secretary.",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/1",
+   "antes": "a voz de Gladys Crabtree, o personagem-título da comédia Minha Mãe, o Carro.",
+   "depois": "a voz de Gladys Crabtree, a personagem-título da comédia My Mother the Car.",
+   "motivo": "gênero; título inventado"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "l/2",
+   "antes": "\"a melhor comediante do negócio, sem barra nenhuma\".",
+   "depois": "\"a melhor comediante do ramo, sem exceção\".",
+   "motivo": "tradução literal ('bar none')"
+  },
+  {
+   "id": "ann-sothern",
+   "onde": "f/Local de nascimento",
+   "antes": "Vale da Cidade, Dakota do Norte, EUA",
+   "depois": "Valley City, Dakota do Norte, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "appian-way",
+   "onde": "t",
+   "antes": "Appian Way",
+   "depois": "Via Ápia",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/0",
+   "antes": "O Caminho dos Ápios, também conhecido pelo seu nome latino e italiano, Via Appia, é uma",
+   "depois": "A Via Ápia, em latim e italiano Via Appia, é uma",
+   "motivo": "nome deformado"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/0",
+   "antes": "Ele ligava Roma a Brindisi",
+   "depois": "Ela ligava Roma a Brindisi",
+   "motivo": "concordância"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/0",
+   "antes": "registrado por Statius, de \"'A Via Ápia, a rainha das longas estradas'\".",
+   "depois": "registrado por Estácio: \"a rainha das longas estradas\".",
+   "motivo": "forma portuguesa; aspas duplicadas"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/0",
+   "antes": "Ápio Cláudio Caecus, o censor romano",
+   "depois": "Ápio Cláudio Cego, o censor romano",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/0",
+   "antes": "para o sul em 312 a.C..",
+   "depois": "para o sul em 312 a.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "appian-way",
+   "onde": "l/1",
+   "antes": "o Caminho dos Apianos entrou",
+   "depois": "a Via Ápia entrou",
+   "motivo": "nome deformado"
+  },
+  {
+   "id": "appian-way",
+   "onde": "x/0/0",
+   "antes": "O Caminho dos Apíos era uma estrada romana que a República usava",
+   "depois": "A Via Ápia era uma estrada que a República Romana usava",
+   "motivo": "nome deformado"
+  },
+  {
+   "id": "appian-way",
+   "onde": "x/0/1",
+   "antes": "O Caminho dos Apianos - essencial aos romanos - foi a primeira longa estrada construída especificamente para transportar tropas para fora da pequena região da grande Roma. As poucas estradas fora da cidade primitiva eram etrusca e foram principalmente para Etrúria.",
+   "depois": "A Via Ápia, essencial para os romanos, foi a primeira estrada longa construída especificamente para levar tropas para além da pequena região da Grande Roma. As poucas estradas que saíam da cidade primitiva eram etruscas e seguiam sobretudo para a Etrúria.",
+   "motivo": "nome deformado; concordância"
+  },
+  {
+   "id": "appian-way",
+   "onde": "x/1/0",
+   "antes": "Os falantes de itálico no Lácio foram subjugados e incorporados",
+   "depois": "Os povos de língua itálica do Lácio haviam sido subjugados havia muito tempo e incorporados",
+   "motivo": "redação (base: 'had long ago been subdued') | conferente: redundância \"já ... havia muito tempo\""
+  },
+  {
+   "id": "appian-way",
+   "onde": "f/Construção",
+   "antes": "312-244 a.C",
+   "depois": "312–244 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "apuleius",
+   "onde": "l/0",
+   "antes": "Lúcio Apuleio Madaurensis",
+   "depois": "Lúcio Apuleio Madaurense",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "apuleius",
+   "onde": "l/0",
+   "antes": "Este discurso, que Apuleius publicou posteriormente,",
+   "depois": "Esse discurso, que Apuleio publicou depois,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "apuleius",
+   "onde": "l/1",
+   "antes": "Seu trabalho mais famoso é seu romance picaresque bawdy as metamorfoses, também conhecido como o rabo dourado.",
+   "depois": "Sua obra mais famosa é o romance picaresco e licencioso Metamorfoses, também conhecido como O Asno de Ouro.",
+   "motivo": "inglês esquecido; título deformado"
+  },
+  {
+   "id": "apuleius",
+   "onde": "l/1",
+   "antes": "Lucius, que experimenta com magia",
+   "depois": "Lúcio, que faz experiências com magia",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "apuleius",
+   "onde": "l/1",
+   "antes": "Lucius passa por várias aventuras antes de ser transformado em um ser humano pela deusa Isis.",
+   "depois": "Lúcio passa por muitas aventuras antes de voltar à forma humana graças à deusa Ísis.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "apuleius",
+   "onde": "x/0/0",
+   "antes": "A Esfera Apuleia descrita",
+   "depois": "A Esfera Apuleiana descrita",
+   "motivo": "coerência com o título da seção"
+  },
+  {
+   "id": "apuleius",
+   "onde": "f/Local de nascimento",
+   "antes": "Madaurus, Numídia",
+   "depois": "Madauros, Numídia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "apuleius",
+   "onde": "f/Ocupação",
+   "antes": "Novelista, escritor, orador público",
+   "depois": "Romancista, escritor, orador",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "apuleius",
+   "onde": "f/Obras notáveis",
+   "antes": "O rabo dourado",
+   "depois": "O Asno de Ouro",
+   "motivo": "título deformado"
+  },
+  {
+   "id": "arrian",
+   "onde": "t",
+   "antes": "Arrian",
+   "depois": "Arriano",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "arrian",
+   "onde": "l/0",
+   "antes": "Arriano (em grego: Arrianos;;;;;;;;;;;;;;;;;;;;;;;;;; ),",
+   "depois": "Arriano (em grego: Ἀρριανός, Arrianós),",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "arrian",
+   "onde": "l/1",
+   "antes": "A Anabasis de Alexandre de Arrian é considerada a melhor fonte nas campanhas de Alexandre, o Grande. Estudiosos geralmente preferem Arrian a outras fontes primárias existentes, embora essa atitude tenha mudado um pouco à luz dos estudos modernos no método de Arrian.",
+   "depois": "A Anábase de Alexandre, de Arriano, é considerada a melhor fonte sobre as campanhas de Alexandre, o Grande. Os estudiosos costumam preferir Arriano às outras fontes primárias que restaram, embora essa atitude tenha mudado um pouco à luz de estudos modernos sobre o método de Arriano.",
+   "motivo": "forma portuguesa; regência"
+  },
+  {
+   "id": "arrian",
+   "onde": "x/0/h",
+   "antes": "A vida de Arrian.",
+   "depois": "Vida",
+   "motivo": "forma portuguesa; ponto"
+  },
+  {
+   "id": "arrian",
+   "onde": "x/0/0",
+   "antes": "Arrian nasceu em Nicomédia",
+   "depois": "Arriano nasceu em Nicomédia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "arrian",
+   "onde": "x/0/0",
+   "antes": "Dio Cássio o chamou",
+   "depois": "Dião Cássio o chamou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "arrian",
+   "onde": "x/0/0",
+   "antes": "Fontes fornecem datas semelhantes para seu nascimento, alguns anos antes de 90, 89 e 85-90 d.C.. A linha de raciocínio para datas pertencentes a 85-90 d.C. é por causa de Arrian ser feito cônsul por volta de 130 d.C., e a idade usual para isso, durante este período, sendo 42 anos de idade. (Rep. pp. 312, e SYME 1958, ibid.).",
+   "depois": "As fontes dão datas próximas para seu nascimento: alguns anos antes de 90, 89, ou entre 85 e 90 d.C. A data entre 85 e 90 d.C. se deve ao fato de Arriano ter sido cônsul por volta de 130 d.C., e a idade usual para o consulado, nessa época, era de 42 anos.",
+   "motivo": "redação; resto de citação bibliográfica"
+  },
+  {
+   "id": "arrian",
+   "onde": "f/Morte",
+   "antes": "c. 160 (aged 73–74)",
+   "depois": "c. 160",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "arrian",
+   "onde": "f/Obras notáveis",
+   "antes": "A Anabasis de Alexander Indica Periplus do Mar Euxino",
+   "depois": "Anábase de Alexandre, Índica, Périplo do Mar Euxino",
+   "motivo": "inglês esquecido; vírgulas"
+  },
+  {
+   "id": "arthur-franz",
+   "onde": "l/0",
+   "antes": "como Tenente Junior Grade H. Paynter Jr. em The Caine Mutiny (1954).",
+   "depois": "como o tenente H. Paynter Jr. em The Caine Mutiny (1954).",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "arthur-franz",
+   "onde": "x/0/0",
+   "antes": "no Dia do Ano Leap 1920, um domingo.",
+   "depois": "em 29 de fevereiro de 1920, dia de ano bissexto, um domingo.",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "arthur-franz",
+   "onde": "x/1/0",
+   "antes": "Franz serviu como um B-24 Liberator navegador nas Forças Aéreas",
+   "depois": "Franz serviu como navegador de bombardeiro B-24 Liberator nas Forças Aéreas",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "arthur-franz",
+   "onde": "x/1/0",
+   "antes": "do qual ele escapou mais tarde.",
+   "depois": "do qual depois fugiu.",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/0",
+   "antes": "a tenente (JG) Cathy Connors",
+   "depois": "a tenente Cathy Connors",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/0",
+   "antes": "uma mãe viúva solteira, Stella Johnson, na comédia Harper Valley PTA (1978) e na série de televisão spinoff.",
+   "depois": "uma mãe viúva, Stella Johnson, na comédia Harper Valley PTA (1978) e na série de televisão derivada dela.",
+   "motivo": "redundância; inglês esquecido"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/1",
+   "antes": "Depois de Sonho com Jeannie, Eden",
+   "depois": "Depois de I Dream of Jeannie, Eden",
+   "motivo": "título inventado; coerência"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/1",
+   "antes": "como no filme de TV Stonestreet: Quem Matou o Modelo do Centrado? (1977).",
+   "depois": "como no filme de TV Stonestreet: Who Killed the Centerfold Model? (1977).",
+   "motivo": "título traduzido sem sentido"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/2",
+   "antes": "ela tocou ao lado de seu I Dream of Jeannie, Larry Hagman,",
+   "depois": "ela contracenou com seu colega de I Dream of Jeannie, Larry Hagman,",
+   "motivo": "frase truncada; falso sentido"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/2",
+   "antes": "que proclamaram seu comandante imperador Vespasiano.",
+   "depois": "que proclamaram imperador seu comandante, Vespasiano.",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "vitellius",
+   "onde": "l/2",
+   "antes": "Seus partidários não permitiram, resultando em uma batalha",
+   "depois": "Seus partidários não o permitiram, o que levou a uma batalha",
+   "motivo": "redação"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "l/1",
+   "antes": "ganhando o primeiro Globo de Ouro de Melhor Ator Coadjuvante para o último.",
+   "depois": "e ganhou, pelo segundo, o primeiro Globo de Ouro de Melhor Ator Coadjuvante.",
+   "motivo": "redação"
+  },
+  {
+   "id": "akim-tamiroff",
+   "onde": "l/1",
+   "antes": "elogiou-o como \"o maior de todos os atores de tela\".",
+   "depois": "chamou-o de \"o maior de todos os atores de cinema\".",
+   "motivo": "redação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "third-macedonian-war",
+   "onde": "x/0/0",
+   "problema": "'aliada de Roma' refere-se a Eumenes II: deve ser 'aliado de Roma'"
+  },
+  {
+   "id": "third-macedonian-war",
+   "onde": "l/2",
+   "problema": "'Pelagonia' -> 'Pelagônia'"
+  },
+  {
+   "id": "tuesday-weld",
+   "onde": "l/1",
+   "problema": "títulos com nome brasileiro conhecido ficaram em inglês: Looking for Mr. Goodbar (À Procura de Mr. Goodbar), Once Upon a Time in America (Era uma Vez na América) — confirmar"
+  },
+  {
+   "id": "walter-slezak",
+   "onde": "x/1/0",
+   "problema": "'auto-infligido' -> 'autoinfligido'"
+  },
+  {
+   "id": "algiers-2",
+   "onde": "l/0",
+   "problema": "'jóias' -> 'joias' (grafia atual)"
+  },
+  {
+   "id": "allen-jenkins",
+   "onde": "l/0",
+   "problema": "Top Cat é conhecido no Brasil como Manda-Chuva (e o oficial Dibble como Guarda Belo) — confirmar e usar o nome brasileiro"
+  },
+  {
+   "id": "appian-way",
+   "onde": "x/1/0",
+   "problema": "'Capua' -> 'Cápua'; 'traçava suas origens até os etruscos' soa traduzido"
+  },
+  {
+   "id": "appian-way",
+   "onde": "f/Local",
+   "problema": "ficha 'Fórum Romano, Roma a Brindisi' confusa"
+  },
+  {
+   "id": "arthur-franz",
+   "onde": "l/0",
+   "problema": "The Caine Mutiny tem título brasileiro (A Nave da Revolta) — confirmar"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/0",
+   "problema": "I Dream of Jeannie é conhecida no Brasil como Jeannie é um Gênio; Flaming Star (Estrela de Fogo), Voyage to the Bottom of the Sea (Viagem ao Fundo do Mar) — confirmar e uniformizar em l/0, l/1 e l/2"
+  },
+  {
+   "id": "barbara-eden",
+   "onde": "l/1",
+   "problema": "'Como se Casar com um Milionário' é tradução literal do título da série How to Marry a Millionaire; conferir"
+  },
+  {
+   "id": "7th-heaven",
+   "onde": "t",
+   "problema": "possível título brasileiro 'Sétimo Céu' — confirmar em fonte brasileira"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "the-sign-of-the-cross",
+  "the-thief-of-bagdad",
+  "third-macedonian-war",
+  "topper",
+  "tuesday-weld",
+  "vesta-mythology",
+  "vitellius",
+  "walter-slezak",
+  "william-asher",
+  "7th-heaven",
+  "akim-tamiroff",
+  "alan-mowbray",
+  "algiers-2",
+  "allan-lane",
+  "allen-jenkins",
+  "ancient-greek-sculpture",
+  "animal-sacrifice",
+  "ann-margret",
+  "ann-rutherford",
+  "ann-sothern",
+  "appian-way",
+  "apuleius",
+  "arrian",
+  "arthur-franz",
+  "barbara-eden"
+ ]
+}

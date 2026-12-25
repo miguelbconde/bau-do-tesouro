@@ -1,0 +1,1328 @@
+{
+ "edicoes": [
+  {
+   "id": "warner-oland",
+   "onde": "l/0",
+   "antes": "personagens chineses e chineses-americanos",
+   "depois": "personagens chineses e sino-americanos",
+   "motivo": "redação"
+  },
+  {
+   "id": "warner-oland",
+   "onde": "x/0/0",
+   "antes": "Ele alegou que sua vaga aparência asiática era devido a possuir alguma ancestralidade mongol, embora sua ancestralidade conhecida não contenha nenhuma indicação de que isso fosse assim. Em sua terra natal, a Suécia, uma teoria (para explicar sua aparência) é que a família de Oland era possivelmente de herança Sami. De acordo com uma biografia de 2024, há muitos Sami perto do local de nascimento de Oland, mas que não há muito na árvore genealógica de Oland que sugeriria que eles eram da herança Sami.",
+   "depois": "Ele atribuía sua aparência vagamente asiática a uma suposta ascendência mongol, embora nada em sua ascendência conhecida o indique. Na Suécia, uma teoria para explicar sua aparência é que a família de Oland teria origem sami. Segundo uma biografia de 2024, há muitos samis perto do local onde Oland nasceu, mas pouco em sua árvore genealógica sugere essa origem.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "warner-oland",
+   "onde": "x/1/0",
+   "antes": "ele começou a filmar Charlie Chan no Ringside. No entanto, uma semana depois de filmar, ele começou a se comportar de forma irregular e, eventualmente, saiu do set, fazendo com que o filme fosse abandonado.",
+   "depois": "começou a filmar *Charlie Chan at the Ringside*. Uma semana depois, porém, passou a se comportar de forma errática e acabou abandonando o set, o que levou ao cancelamento do filme.",
+   "motivo": "falso cognato, título traduzido literalmente"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "t",
+   "antes": "Guerras do Diadochi",
+   "depois": "Guerras dos Diádocos",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "l/0",
+   "antes": "As Guerras dos Diadochi ou Guerras dos Sucessores de Alexandre de 322-272 a.C. foram uma série de conflitos entre os generais de Alexandre, o Grande, conhecidos como Diadochi, sobre quem governaria seu império após sua morte. A luta começou quase imediatamente após sua morte em 323 a.C.. A batalha crucial de Ipsus lutou em 301 a.C., estabeleceu Ptolomeus e Seleucids como as duas grandes dinastias do mundo helenístico. A batalha de Corupédio em 281 a.C., deixou Seleuco I como o único sucessor vivo entre os Diadochi originais. No entanto, a luta sobre a Macedônia e hegemonia sobre a Grécia foi concluída em favor dos antigonidas apenas em 272 a.C. com a morte de Pirro de Epiro.",
+   "depois": "As Guerras dos Diádocos, ou Guerras dos Sucessores de Alexandre, de 322 a 272 a.C., foram uma série de conflitos entre os generais de Alexandre, o Grande, conhecidos como diádocos, pela disputa de quem governaria seu império após sua morte. A luta começou quase imediatamente depois que ele morreu, em 323 a.C. A batalha decisiva de Ipso, travada em 301 a.C., consolidou os Ptolomeus e os Selêucidas como as duas grandes dinastias do mundo helenístico. A batalha de Corupédio, em 281 a.C., deixou Seleuco I como o único sobrevivente entre os diádocos originais. A disputa pela Macedônia e pela hegemonia sobre a Grécia, porém, só se resolveu a favor dos Antigônidas em 272 a.C., com a morte de Pirro de Epiro.",
+   "motivo": "frases truncadas, nomes"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "x/0/0",
+   "antes": "com a família Argead neste momento consistindo do meio-irmão de Alexander, Arrideu, seu filho não nascido Alexandre IV,",
+   "depois": "e a família argéada era então formada pelo meio-irmão de Alexandre, Arrideu, por seu filho ainda por nascer, Alexandre IV,",
+   "motivo": "redação, inglês (ajustada pelo conferente)"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "x/1/0",
+   "antes": "sitiaram Antipater na fortaleza de Lamia. No entanto, Antipater foi aliviado por uma força enviada por Leonnatus, que foi morto em batalha. Os atenienses foram derrotados na Batalha de Crannon em 5 de setembro de 322 a.C., por Craterus e sua frota.",
+   "depois": "sitiaram Antípatro na fortaleza de Lâmia. Antípatro, porém, foi socorrido por uma força enviada por Leonato, que morreu em combate. Os atenienses foram derrotados na Batalha de Crânon, em 5 de setembro de 322 a.C., por Crátero e sua frota.",
+   "motivo": "nomes, tradução literal"
+  },
+  {
+   "id": "wars-of-the-diadochi",
+   "onde": "f/Data",
+   "antes": "322–272 BC (50 years)",
+   "depois": "322–272 a.C. (50 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "t",
+   "antes": "Gráficos de computador 3D",
+   "depois": "Computação gráfica 3D",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "l/0",
+   "antes": "3D computação gráfica, às vezes chamado 3D computação gerada imagens (3D-CGI), refere-se a computação gráfica que usam uma representação tridimensional (3D) de dados geométricos (muitas vezes cartesiano) armazenados no computador para fins de realização de cálculos e renderização de imagens digitais, geralmente imagens 2D, mas às vezes imagens 3D. As imagens resultantes podem ser armazenadas para visualização posterior (possivelmente como uma animação) ou exibidas em tempo real.",
+   "depois": "A computação gráfica 3D, às vezes chamada de imagens 3D geradas por computador (3D-CGI), é a computação gráfica que usa uma representação tridimensional (3D) de dados geométricos (muitas vezes cartesianos), armazenada no computador, para fazer cálculos e renderizar imagens digitais, geralmente em 2D, mas às vezes em 3D. As imagens resultantes podem ser armazenadas para visualização posterior (possivelmente como animação) ou exibidas em tempo real.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "l/1",
+   "antes": "Gráficos de computador 3D, ao contrário do que o nome sugere, são mais frequentemente exibidos em telas bidimensionais. Ao contrário do filme 3D e técnicas similares, o resultado é bidimensional, sem profundidade visual. Cada vez mais, os gráficos 3D também são exibidos em monitores 3D, como em sistemas de realidade virtual.",
+   "depois": "A computação gráfica 3D, ao contrário do que o nome sugere, é mais frequentemente exibida em telas bidimensionais. Diferentemente do cinema 3D e de técnicas semelhantes, o resultado é bidimensional, sem profundidade visual. Cada vez mais, porém, ela também é exibida em monitores 3D, como nos sistemas de realidade virtual.",
+   "motivo": "redação"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "l/2",
+   "antes": "Gráficos 3D contrastam com gráficos de computador 2D que normalmente usam métodos e formatos completamente diferentes para criação e renderização.",
+   "depois": "A computação gráfica 3D se distingue da computação gráfica 2D, que normalmente usa métodos e formatos completamente diferentes de criação e renderização.",
+   "motivo": "redação"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "l/3",
+   "antes": "Os gráficos de computador 3D dependem de muitos dos mesmos algoritmos que os gráficos vetoriais de computador 2D no modelo de quadro de arame e os gráficos de raster de computador 2D na exibição final renderizada. Em software de computação gráfica, aplicativos 2D podem usar técnicas 3D para alcançar efeitos como iluminação e, de forma similar, o 3D pode usar algumas técnicas de renderização 2D.",
+   "depois": "A computação gráfica 3D usa muitos dos mesmos algoritmos da computação gráfica vetorial 2D, no modelo em malha de arame (wireframe), e da computação gráfica raster 2D, na imagem final renderizada. Em programas de computação gráfica, aplicativos 2D podem usar técnicas 3D para obter efeitos como iluminação e, da mesma forma, aplicativos 3D podem usar algumas técnicas de renderização 2D.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "3d-computer-graphics",
+   "onde": "l/4",
+   "antes": "Os objetos em gráficos de computador 3D são frequentemente referidos como modelos 3D.",
+   "depois": "Os objetos da computação gráfica 3D costumam ser chamados de modelos 3D.",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "l/0",
+   "antes": "É dirigido por",
+   "depois": "Foi dirigido por",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "l/0",
+   "antes": "(em sua estréia no cinema)",
+   "depois": "(em sua estreia no cinema)",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "l/0",
+   "antes": "é adaptado da produção da peça do Reinhardt's Hollywood Bowl do ano anterior.",
+   "depois": "baseia-se na montagem da peça que Reinhardt fizera no Hollywood Bowl no ano anterior.",
+   "motivo": "inglês, frase sem sentido"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "l/1",
+   "antes": "A música de Felix Mendelssohn foi amplamente utilizada, como re-orquestrado por Erich Wolfgang Korngold. As sequências de balé com as fadas foram coreografadas por Ballets Russes, a veterana Bronislava Nijinska.",
+   "depois": "O filme usa amplamente a música de Felix Mendelssohn, reorquestrada por Erich Wolfgang Korngold. As sequências de balé das fadas foram coreografadas por Bronislava Nijinska, veterana dos Balés Russos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "l/2",
+   "antes": "Inicialmente recebeu críticas mistas e foi um fracasso financeiro, mas revisões retrospectivas foram muito mais positivas,",
+   "depois": "De início, recebeu críticas divididas e foi um fracasso financeiro, mas as avaliações posteriores foram muito mais positivas,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "x/0/0",
+   "antes": "Sua chegada na América seguiu uma longa e distinta carreira, \"inspirada no exemplo da participação social nos teatros gregos e medievais antigos\", de buscar \"a ponte entre a separação entre atores e audiências\".",
+   "depois": "Chegava à América depois de uma longa e destacada carreira em busca de \"uma ponte sobre a separação entre atores e público\", \"inspirada no exemplo da participação social nos antigos teatros gregos e medievais\".",
+   "motivo": "frase sem sentido, falso cognato"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "f/Música",
+   "antes": "Felix Mendelssohn (re-orchestrated by Erich Wolfgang Korngold)",
+   "depois": "Felix Mendelssohn (reorquestrada por Erich Wolfgang Korngold)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "a-midsummer-night-s-dream-2",
+   "onde": "f/Duração",
+   "antes": "133 minutos 143 minutos (com Abertura e Saída de Música)",
+   "depois": "133 minutos; 143 minutos (com abertura e música de saída)",
+   "motivo": "redação"
+  },
+  {
+   "id": "acropolis",
+   "onde": "l/0",
+   "antes": "Uma acrópole era o assentamento de uma parte superior de uma antiga cidade grega, especialmente uma cidadela, e frequentemente uma colina com lados precipitados, principalmente escolhidos para fins de defesa.",
+   "depois": "Uma acrópole era a parte alta de uma antiga cidade grega, especialmente uma cidadela, em geral numa colina de encostas íngremes, escolhida sobretudo para fins de defesa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "acropolis",
+   "onde": "l/0",
+   "antes": "O termo deriva da palavra grega homônima \"é\", composta de \"akron\" (é), que significa \"top\" e \"polis\" (é), que significa \"cidade\".",
+   "depois": "O termo vem do grego akropolis, composto de akron, \"topo\", e polis, \"cidade\".",
+   "motivo": "lixo, inglês"
+  },
+  {
+   "id": "acropolis",
+   "onde": "l/1",
+   "antes": "fortes e lugares onde o real e o alto status residiam. As acrópoles tornaram-se os núcleos das grandes cidades dos tempos antigos clássicos,",
+   "depois": "fortalezas e residências da realeza e da elite. As acrópoles tornaram-se os núcleos das grandes cidades da Antiguidade clássica",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "acropolis",
+   "onde": "l/1",
+   "antes": "As Acrópoles eram",
+   "depois": "As acrópoles eram",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "acropolis",
+   "onde": "x/0/0",
+   "antes": "O plural de acrópole (é) é acrópoles, também comumente como acropoles e acropoles, e é em grego. ",
+   "depois": "",
+   "motivo": "lixo sem sentido"
+  },
+  {
+   "id": "acropolis",
+   "onde": "x/0/0",
+   "antes": "para os assentamentos culturais Castro urbanas localizadas no noroeste das colinas ibéricas.",
+   "depois": "para os povoados urbanos da cultura castreja, situados no alto de colinas do noroeste da Península Ibérica.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "acropolis",
+   "onde": "x/1/0",
+   "antes": "As Acrópoles de hoje tornaram-se os epicentros do turismo e dos locais de atração em muitas cidades gregas modernas. A Acrópole Ateniense, em particular, é a mais famosa, e tem o melhor ponto de vista em Atenas, Grécia. Hoje, os turistas podem comprar ingressos para visitar a Acrópole Ateniense, incluindo passeios a pé, passeios turísticos e passeios de ônibus, bem como um jantar grego clássico.",
+   "depois": "Hoje, as acrópoles tornaram-se grandes centros de turismo em muitas cidades gregas. A Acrópole de Atenas, em particular, é a mais famosa e oferece a melhor vista da cidade. Os turistas podem comprar ingressos para visitá-la, com passeios a pé e de ônibus.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "l/0",
+   "antes": "nas Colinas de Alban. Os antigos romanos acreditavam que era o fundador e chefe da Liga Latina, antes de ser destruída pelo Reino Romano em meados do século VII aC e seus habitantes foram forçados a se estabelecer em Roma. Na lenda, Rômulo e Remo, fundadores de Roma, tinham vindo da dinastia real de Alba Longa, que na Eneida de Virgílio tinha sido a linhagem de Enéias, um filho de Vênus.",
+   "depois": "nos Montes Albanos. Os antigos romanos acreditavam que ela havia fundado e liderado a Liga Latina, antes de ser destruída pelo Reino de Roma em meados do século 7 a.C., e que seus habitantes foram obrigados a se mudar para Roma. Segundo a lenda, Rômulo e Remo, fundadores de Roma, pertenciam à dinastia real de Alba Longa, que na Eneida de Virgílio descende de Eneias, filho de Vênus.",
+   "motivo": "tradução literal, nomes"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "l/1",
+   "antes": "De acordo com Livy, famílias patrícias romanas como Julii, Servilii, Quinctii, Geganii, Curiatii e Cloelii se originaram em Alba Longa.",
+   "depois": "Segundo Tito Lívio, famílias patrícias romanas como os Júlios, Servílios, Quíncios, Gegânios, Curiácios e Clélios tinham origem em Alba Longa.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "x/0/0",
+   "antes": "Livy disse que Alba Longa foi fundada por Ascanius para aliviar a multidão em Lavinium. Ele colocou no sopé do Monte Alban e disse que tomou o nome de sua extensão ao longo de uma cordilheira. Dionísio de Halicarnasso repetiu a história, mas acrescentou que Ascanius, seguindo um oráculo dado ao pai, também coletou outras populações latinas. Observando que alba significa \"branco\" e longa significa \"longo\", ele traduziu o nome para a língua grega como \"cidade branca longa\". Dionísio colocou a cidade entre o Monte Alban e o Lago Alban,",
+   "depois": "Tito Lívio disse que Alba Longa foi fundada por Ascânio para aliviar a superpopulação de Lavínio. Situou-a no sopé do Monte Albano e disse que o nome vinha de sua extensão ao longo de uma serra. Dionísio de Halicarnasso repetiu a história, mas acrescentou que Ascânio, seguindo um oráculo dado a seu pai, também reuniu outras populações latinas. Observando que alba significa \"branca\" e longa, \"longa\", ele traduziu o nome para o grego como \"cidade branca longa\". Dionísio situou a cidade entre o Monte Albano e o Lago Albano,",
+   "motivo": "nomes, redação"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "f/Região",
+   "antes": "Alban Hills",
+   "depois": "Montes Albanos",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "f/Tipo",
+   "antes": "Ancião",
+   "depois": "Cidade antiga",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "l/0",
+   "antes": "Ele estrelou em produções da Broadway como Death of a Salesman (substituindo Lee J. Cobb), An Enemy of the People, A Man for All Seasons, e The Devils. Ele também era um ator de Hollywood, notavelmente interpretando vilões memoráveis em filmes como Dr. Cyclops (1940), The Killers (1946), Kiss Me Deadly (1955) e The Wild Bunch (1969).",
+   "depois": "Atuou em produções da Broadway como *Death of a Salesman* (substituindo Lee J. Cobb), *An Enemy of the People*, *A Man for All Seasons* e *The Devils*. Também trabalhou em Hollywood, destacando-se em vilões memoráveis em filmes como *Dr. Cyclops* (1940), *The Killers* (1946), *Kiss Me Deadly* (1955) e *The Wild Bunch* (1969).",
+   "motivo": "redação, títulos"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "l/1",
+   "antes": "57o distrito",
+   "depois": "57º distrito",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "x/0/0",
+   "antes": "O casal teve dois filhos, e os nomeou John e Benjamin, e sua filha, a quem eles chamaram Jan.",
+   "depois": "O casal teve dois filhos, John e Benjamin, e uma filha, Jan.",
+   "motivo": "redação"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "x/0/1",
+   "antes": "o filho de 16 anos de Dekker, John, matou-se com um rifle 22. Isso aconteceu na casa da família em Hastings-on-Hudson, Nova York. O ano inteiro ele estava trabalhando em um silenciador para o rifle.",
+   "depois": "John, filho de Dekker, de 16 anos, morreu com um tiro do próprio rifle calibre 22, na casa da família em Hastings-on-Hudson, Nova York. Durante todo aquele ano, o rapaz vinha trabalhando num silenciador para o rifle.",
+   "motivo": "redação; 'matou-se' contradiz morte acidental"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "x/0/2",
+   "antes": "Em seu livro-conta da produção de The Wild Bunch, o escritor W.K. Stratton descreve Dekker como \"completamente louco\", e possivelmente a pessoa mais problemática em um conjunto cheio de excêntricos.",
+   "depois": "Em seu livro sobre a produção de *The Wild Bunch*, o escritor W.K. Stratton descreve Dekker como \"completamente louco\" e talvez a pessoa mais problemática de um elenco cheio de excêntricos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "albert-dekker",
+   "onde": "x/0/2",
+   "antes": "dizendo às pessoas (falsamente) que ele era um médico, e que depois de filmar ele se aposentaria da atuação para ajudar os africanos empobrecidos.",
+   "depois": "dizendo (falsamente) que era médico e que, depois das filmagens, deixaria de atuar para ajudar africanos pobres.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "l/0",
+   "antes": "Alexandre IV (em grego:; Verão 323 a.C. - 311/304 a.C.), às vezes chamado de Aegus, era o filho mais novo de Alexandre, o Grande (Alexandre III da Macedônia) por sua esposa Roxana de Báctria, nascida após a morte de seu pai. Como filho legítimo do seu pai, Alexandre IV herdou o trono do Império macedônio depois dele, no entanto, ele foi assassinado na adolescência, nunca exercendo o poder real.",
+   "depois": "Alexandre IV (verão de 323 a.C. – 311/304 a.C.), às vezes chamado de Aegus, foi o filho mais novo de Alexandre, o Grande (Alexandre III da Macedônia), com sua esposa Roxana da Báctria, e nasceu depois da morte do pai. Como filho legítimo, herdou o trono do Império Macedônico, mas foi assassinado na adolescência, sem nunca exercer de fato o poder.",
+   "motivo": "lixo, redação"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/0/0",
+   "antes": "Roxana (um Sogdiano)",
+   "depois": "Roxana (uma sogdiana)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/0/0",
+   "antes": "um meio irmão",
+   "depois": "um meio-irmão",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/0/0",
+   "antes": "o sucessor primário de seu pai",
+   "depois": "o principal herdeiro de seu pai",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/1/h",
+   "antes": "Regentes.",
+   "depois": "Regentes",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/1/0",
+   "antes": "Após uma grave regência, falha militar no Egito, e motim no exército, Perdiccas foi assassinado",
+   "depois": "Depois de uma regência conturbada, de um fracasso militar no Egito e de um motim no exército, Pérdicas foi assassinado",
+   "motivo": "redação, nome"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/1/0",
+   "antes": "após o que Antipater foi nomeado como o novo regente na Partição de Triparadisus. Ele trouxe Roxana e os dois reis para a Macedônia e desistiu do pretexto de governar o Império de Alexandre, deixando as antigas províncias no Egito e na Ásia sob o controle dos sátrapas. Quando Antipater morreu em 319 a.C., ele deixou Polyperchon,",
+   "depois": "após o que Antípatro foi nomeado novo regente na Partilha de Triparadiso. Ele levou Roxana e os dois reis para a Macedônia e abandonou a pretensão de governar o império de Alexandre, deixando as antigas províncias do Egito e da Ásia sob o controle dos sátrapas. Quando Antípatro morreu, em 319 a.C., deixou Poliperconte,",
+   "motivo": "nomes, redação"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "x/1/0",
+   "antes": "seu próprio filho, Cassander.",
+   "depois": "seu próprio filho, Cassandro.",
+   "motivo": "nome"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "f/Nascimento",
+   "antes": "Summer 323 BC",
+   "depois": "Verão de 323 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "f/Local de nascimento",
+   "antes": "Babylon",
+   "depois": "Babilônia",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "f/Morte",
+   "antes": "Between 311-304 BC, (aged 11-19)",
+   "depois": "Entre 311 e 304 a.C. (aos 11–19 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-iv-of-macedon",
+   "onde": "f/Local da morte",
+   "antes": "Macedon",
+   "depois": "Macedônia",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "l/0",
+   "antes": "que foi fundamental ao longo de sua carreira de 50 anos em fazer da fotografia uma forma de arte aceita.",
+   "depois": "que, ao longo de 50 anos de carreira, foi fundamental para que a fotografia fosse aceita como forma de arte.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "l/0",
+   "antes": "no início do século XX, onde introduziu muitos artistas europeus de vanguarda nos EUA.",
+   "depois": "no início do século 20, onde apresentou aos EUA muitos artistas europeus de vanguarda.",
+   "motivo": "redação, século"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/0/0",
+   "antes": "Agnes (1869-1852)",
+   "depois": "Agnes (nascida em 1869)",
+   "motivo": "data de morte impossível (anterior ao nascimento)"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/0/0",
+   "antes": "desejava ter uma alma gêmea própria durante sua infância.",
+   "depois": "desejou, durante toda a infância, ter também uma alma gêmea.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/1/h",
+   "antes": "Interesse precoce em fotografia",
+   "depois": "Primeiro interesse pela fotografia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/1/0",
+   "antes": "coletou livros",
+   "depois": "colecionou livros",
+   "motivo": "redação"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/1/0",
+   "antes": "uma câmera de filme de 8x10 placas,",
+   "depois": "uma câmera de chapas de 8x10 polegadas,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alfred-stieglitz",
+   "onde": "x/1/0",
+   "antes": "Fotografia, ele escreveu mais tarde, \"me fascinava, primeiro como um brinquedo, depois como uma paixão, depois como uma obsessão.\"",
+   "depois": "A fotografia, escreveu ele mais tarde, \"me fascinou primeiro como brinquedo, depois como paixão, depois como obsessão\".",
+   "motivo": "redação"
+  },
+  {
+   "id": "altar",
+   "onde": "l/0",
+   "antes": "Muitas religiões medievais também fizeram uso delas,",
+   "depois": "Muitas religiões históricas também os usavam,",
+   "motivo": "concordância, sentido"
+  },
+  {
+   "id": "altar",
+   "onde": "x/0/0",
+   "antes": "A palavra moderna Inglês altar foi derivado do Inglês Médio altar, do Inglês Antigo alter, tirado do latim altare (\"altar\"), provavelmente relacionado com adolere (\"queimar\"); assim, \"lugar de queima\", influenciado por altus (\"alto\"). Ele deslocou a palavra nativa do inglês antigo wēofod.",
+   "depois": "A palavra altar vem do latim altare, provavelmente relacionado com adolere (\"queimar\"), ou seja, \"lugar de queima\", com influência de altus (\"alto\"). Em inglês, por meio do inglês médio e do inglês antigo, ela substituiu a palavra nativa wēofod.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/2/1",
+   "antes": "o Altar da Oferta Queimada, e o Altar do Incenso",
+   "depois": "o Altar dos Holocaustos e o Altar do Incenso",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/0",
+   "antes": "A palavra altar, em grego é (veja: é), aparece 24 vezes no Novo Testamento. Na teologia cristã católica e ortodoxa, a Eucaristia é uma reapresentação, no sentido literal do único sacrifício de Cristo na cruz sendo feito \"presente novamente\".",
+   "depois": "A palavra altar aparece 24 vezes no Novo Testamento. Na teologia católica e ortodoxa, a Eucaristia é uma re-apresentação, no sentido literal de tornar \"novamente presente\" o único sacrifício de Cristo na cruz.",
+   "motivo": "lixo, redação"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/1",
+   "antes": "que ocorre no altar em que o pão e o vinho para consagração são colocados.",
+   "depois": "pois é sobre ele que se colocam o pão e o vinho a serem consagrados.",
+   "motivo": "redação"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/1",
+   "antes": "Comumente entre essas igrejas, altares são colocados para uso permanente em locais designados de culto comunitário (muitas vezes chamados de \"santuários\"). Menos frequentemente, embora notáveis, os altares são colocados em espaços ocupados com menos regularidade, como ao ar livre na natureza, em cemitérios, em mausoléus / criptas e habitações familiares.",
+   "depois": "Nessas igrejas, os altares costumam ser instalados de forma permanente em locais destinados ao culto comunitário (muitas vezes chamados de \"santuários\"). Menos frequentemente, mas de modo notável, há altares em espaços usados com menos regularidade, como ao ar livre, em cemitérios, em mausoléus e criptas e em casas de família.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/1",
+   "antes": "São usados para práticas de piedade destinadas a uma pessoa (muitas vezes referida como uma \"devoção privada\").",
+   "depois": "São usados para práticas de piedade individuais (muitas vezes chamadas de \"devoção privada\").",
+   "motivo": "redação"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/1",
+   "antes": "uma tela de régua,",
+   "depois": "um jubé,",
+   "motivo": "tradução literal (rood screen)"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/2",
+   "antes": "O altar principal também era chamado de \"\".",
+   "depois": "O altar principal também era chamado de \"altar-mor\".",
+   "motivo": "termo apagado"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/2",
+   "antes": "pode ter um altar alto no corpo principal",
+   "depois": "pode ter um altar-mor no corpo principal",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/3",
+   "antes": "Arquitetônicamente",
+   "depois": "Arquitetonicamente",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/3",
+   "antes": "ao incender o altar",
+   "depois": "ao incensar o altar",
+   "motivo": "palavra errada"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "\"Quando os cristãos",
+   "depois": "Quando os cristãos",
+   "motivo": "aspas sem fechamento"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "o Sumo Sacerdote tenha enfrentado o Oriente ao sacrificar em Yom Kippur, o santuário dentro do qual ele estava estava estava localizado",
+   "depois": "o Sumo Sacerdote se voltasse para o leste ao oferecer o sacrifício no Yom Kippur, o santuário em que ele ficava estava localizado",
+   "motivo": "palavra repetida, tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "Os ministros (bispo, sacerdotes, diáconos, subdiáconos, acólitos), celebraram",
+   "depois": "Os ministros (bispo, sacerdotes, diáconos, subdiáconos, acólitos) celebravam",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "a congregação enfrentou o mesmo caminho.",
+   "depois": "a congregação se voltava para a mesma direção.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "Então os ministros e a congregação todos enfrentaram o leste",
+   "depois": "Então ministros e congregação passaram a ficar voltados para o leste",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/4/0",
+   "antes": "Pontificate Romanum",
+   "depois": "Pontificale Romanum",
+   "motivo": "grafia"
+  },
+  {
+   "id": "altar",
+   "onde": "x/4/0",
+   "antes": "re-redos",
+   "depois": "retábulos",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ancient-libya",
+   "onde": "l/0",
+   "antes": "(do grego Libyē, que veio de berbere: Libu)",
+   "depois": "(do grego Libyē, por sua vez do berbere Libu)",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-libya",
+   "onde": "l/0",
+   "antes": "que representa a parte oriental do território na época. A antiga Líbia era um dos três continentes do mundo antigo (Líbia, Ásia e Europa). O território também tinha parte do Mar Mediterrâneo, que recebeu o nome de Mare Libycum (que era a parte do Mediterrâneo ao sul de Creta, entre Cirene e Alexandria).",
+   "depois": "que corresponde apenas à parte oriental daquele território. A antiga Líbia era um dos três continentes do mundo antigo (Líbia, Ásia e Europa). Uma parte do Mar Mediterrâneo recebeu dela o nome de Mare Libycum (o trecho ao sul de Creta, entre Cirene e Alexandria).",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-libya",
+   "onde": "l/1",
+   "antes": "ling isticamente",
+   "depois": "linguisticamente",
+   "motivo": "palavra cortada"
+  },
+  {
+   "id": "ancient-libya",
+   "onde": "l/1",
+   "antes": "mas também racialmente (com o povo líbio ou berberes).",
+   "depois": "mas também etnicamente (habitada pelos líbios, ou berberes).",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-libya",
+   "onde": "l/3",
+   "antes": "Posteriormente, o nome \"África\" foi posteriormente estendido para todo o continente,",
+   "depois": "Mais tarde, o nome \"África\" foi estendido a todo o continente,",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "antes": "é um filme de drama épico americano de 1936",
+   "depois": "é um drama épico americano de 1936",
+   "motivo": "redação"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "antes": "extrai elementos de seu enredo de oito dos nove livros do romance histórico",
+   "depois": "tira elementos de oito dos nove livros que compõem o romance histórico",
+   "motivo": "redação"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "antes": "O público está a par de muitas verdades na vida de Anthony,",
+   "depois": "O espectador conhece muitas verdades sobre a vida de Anthony,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "antes": "Mais importante de tudo, Anthony",
+   "depois": "O mais importante: Anthony",
+   "motivo": "redação"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "antes": "A rajada de vento que sopra a nota é um dos muitos eventos fatais e fatídicos na história de Anthony.",
+   "depois": "A rajada de vento que leva o bilhete é um dos muitos acasos fatídicos da história de Anthony.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "f/Produção",
+   "antes": "Hal B. Wallis Jack L. Warner",
+   "depois": "Hal B. Wallis, Jack L. Warner",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "f/Roteiro",
+   "antes": "Sheridan Gibney Milton Krims",
+   "depois": "Sheridan Gibney, Milton Krims",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "anthony-adverse",
+   "onde": "f/Elenco",
+   "antes": "Fredric March Olivia de Havilland",
+   "depois": "Fredric March, Olivia de Havilland",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "aulos",
+   "onde": "l/1",
+   "antes": "como \"flute\" ou \"dupla flauta\", o instrumento era geralmente de dupla cana,",
+   "depois": "como \"flauta\" ou \"flauta dupla\", o instrumento era geralmente de palheta dupla,",
+   "motivo": "inglês, termo técnico"
+  },
+  {
+   "id": "aulos",
+   "onde": "l/1",
+   "antes": "como oboés ou gaitas de fole com um chanter e (modulado) drone.",
+   "depois": "como o oboé, ou de gaitas de fole com um tubo melódico e um bordão modulado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "aulos",
+   "onde": "l/2",
+   "antes": "Um auleto era o músico que se apresentava em um aulos. O equivalente romano antigo era o (plural), que tocava o. O aulodo neologismo é às vezes usado por analogia com rhapsode e citharode (citarde) para se referir a um aulos-player, que também pode ser chamado de aulista; no entanto, aulodo mais comumente se refere a um cantor que cantou o acompanhamento de uma peça tocada no aulos.",
+   "depois": "Auleta era o músico que tocava o aulos. O neologismo aulodo às vezes é usado, por analogia com rapsodo e citaredo, para designar quem toca aulos, também chamado de aulista; mais comumente, porém, aulodo designa um cantor que cantava acompanhado pelo aulos.",
+   "motivo": "lixo, frase truncada"
+  },
+  {
+   "id": "aulos",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Características",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "aulos",
+   "onde": "x/0/0",
+   "antes": "A variedade mais comum era um instrumento de cana. Achados arqueológicos, iconografia sobrevivente e outras evidências indicam que foi de dupla cana, como o oboé moderno, mas com um bocal maior, como o duduk armênio sobrevivente. Um único tubo sem uma cana era chamado de monaulos (é, de é \"solteiro\"). Um único tubo mantido horizontalmente, como a flauta moderna, era o plagiaulos (é, de é \"sideways\"). Um tubo com um saco para permitir o som contínuo (um tubo de fole) era o askaulos (é de é askos \"pele de vinho\").",
+   "depois": "A variedade mais comum era um instrumento de palheta. Achados arqueológicos, a iconografia que se conservou e outras evidências indicam que era de palheta dupla, como o oboé moderno, mas com uma boquilha maior, como a do duduk armênio, que existe até hoje. Um tubo único sem palheta chamava-se monaulos (de \"único\"). Um tubo único segurado na horizontal, como a flauta moderna, era o plagiaulos (de \"de lado\"). Um tubo com um saco que permitia som contínuo (uma gaita de foles) era o askaulos (de askos, \"odre\").",
+   "motivo": "lixo, inglês, termos"
+  },
+  {
+   "id": "aurelian",
+   "onde": "t",
+   "antes": "Aurelian",
+   "depois": "Aureliano",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/0",
+   "antes": "Aureliano (9 de setembro) foi um",
+   "depois": "Aureliano (c. 214 – 275) foi um",
+   "motivo": "data truncada"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/0",
+   "antes": "que reuniram o Império Romano",
+   "depois": "que reunificaram o Império Romano",
+   "motivo": "redação"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/1",
+   "antes": "Quintillus, irmão de Cláudio",
+   "depois": "Quintilo, irmão de Cláudio",
+   "motivo": "nome"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/2",
+   "antes": "Aureliano foi escolhido imperador romano pelos Illyriciani como um deles. Durante seu reinado, ele derrotou os Alamanni depois de uma guerra devastadora. Ele também derrotou os godos, vândalos, juthungi, sarmatianos e carpi. Aureliano restaurou as províncias orientais do Império após a conquista do Império Palmyrene em 273.",
+   "depois": "Aureliano foi escolhido imperador pelos militares ilírios (Illyriciani) como um dos seus. Durante seu reinado, derrotou os alamanos depois de uma guerra devastadora. Também derrotou os godos, vândalos, jutungos, sármatas e carpos. Aureliano recuperou as províncias orientais do Império ao conquistar o Império de Palmira, em 273.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/2",
+   "antes": "dos Muros Aurelianos em Roma, o abandono da província de Dacia,",
+   "depois": "da Muralha Aureliana em Roma, pelo abandono da província da Dácia",
+   "motivo": "nomes, redação"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/2",
+   "antes": "e reformas monetárias tentando conter",
+   "depois": "e por reformas monetárias que tentaram conter",
+   "motivo": "redação"
+  },
+  {
+   "id": "aurelian",
+   "onde": "l/3",
+   "antes": "exigiu ser oficialmente aclamado como ('mestre e deus'),",
+   "depois": "exigiu ser oficialmente aclamado como dominus et deus (\"senhor e deus\"),",
+   "motivo": "termo apagado (ajustada pelo conferente)"
+  },
+  {
+   "id": "aurelian",
+   "onde": "f/Nascimento",
+   "antes": "9 September c. 214",
+   "depois": "9 de setembro, c. 214",
+   "motivo": "inglês"
+  },
+  {
+   "id": "aurelian",
+   "onde": "f/Local de nascimento",
+   "antes": "Dacia Ripensis ou Sirmium (Pannonia)",
+   "depois": "Dácia Ripense ou Sírmio (Panônia)",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "aurelian",
+   "onde": "f/Morte",
+   "antes": "c. November 275",
+   "depois": "c. novembro de 275",
+   "motivo": "inglês"
+  },
+  {
+   "id": "aurelian",
+   "onde": "f/Local da morte",
+   "antes": "Caenofrurium, Thracia",
+   "depois": "Cenofrúrio, Trácia",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "aurelian",
+   "onde": "f/Cônjuge",
+   "antes": "Ulpia Severina",
+   "depois": "Úlpia Severina",
+   "motivo": "nome"
+  },
+  {
+   "id": "aureus",
+   "onde": "l/0",
+   "antes": "(pl. aurei, 'ouro')",
+   "depois": "(plural aurei; \"de ouro\")",
+   "motivo": "redação"
+  },
+  {
+   "id": "aureus",
+   "onde": "l/0",
+   "antes": "Este tipo de moeda foi esporadicamente emitida durante a República e padronizada durante o Império, originalmente avaliada em 25 denários de prata e 100 sestertii. Era do mesmo tamanho que o denário, mas mais pesado que o denário, já que o ouro é mais denso que a prata.",
+   "depois": "Esse tipo de moeda foi emitido esporadicamente durante a República e padronizado durante o Império, valendo originalmente 25 denários de prata ou 100 sestércios. Tinha o mesmo tamanho do denário, mas era mais pesado, já que o ouro é mais denso que a prata.",
+   "motivo": "redação, nome"
+  },
+  {
+   "id": "aureus",
+   "onde": "x/0/0",
+   "antes": "cunhagem de jumentos de bronze",
+   "depois": "cunhagem de asses de bronze",
+   "motivo": "tradução absurda (as = moeda)"
+  },
+  {
+   "id": "aureus",
+   "onde": "x/0/0",
+   "antes": "(218-201)",
+   "depois": "(218–201 a.C.)",
+   "motivo": "data"
+  },
+  {
+   "id": "aureus",
+   "onde": "x/0/0",
+   "antes": "o general Sulla retomou",
+   "depois": "o general Sula retomou",
+   "motivo": "nome"
+  },
+  {
+   "id": "aureus",
+   "onde": "x/0/0",
+   "antes": "Desconhecido pelo Senado e privado",
+   "depois": "Desautorizado pelo Senado e privado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "aureus",
+   "onde": "x/0/0",
+   "antes": "Essas questões também serviram",
+   "depois": "Essas emissões também serviram",
+   "motivo": "falso cognato (issues)"
+  },
+  {
+   "id": "bessie-love",
+   "onde": "l/0",
+   "antes": "(nascida Juanita Horton, 10 de setembro de 1898, 26 de abril de 1986) foi uma atriz americana-britânica que alcançou proeminência interpretando inocentes, jovens garotas e mulheres saudáveis em filmes de som silenciosos e precoces. Sua carreira de atriz durou quase sete décadas - de cinema mudo a filme de som, incluindo teatro, rádio e televisão - e sua performance em The Broadway Melody (1929)",
+   "depois": "(nascida Juanita Horton; 10 de setembro de 1898 – 26 de abril de 1986) foi uma atriz americano-britânica que se destacou interpretando moças ingênuas e mulheres saudáveis no cinema mudo e nos primeiros filmes sonoros. Sua carreira durou quase sete décadas, do cinema mudo ao sonoro, passando por teatro, rádio e televisão, e sua atuação em *The Broadway Melody* (1929)",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "bessie-love",
+   "onde": "x/0/0",
+   "antes": "O amor nasceu Juanita Horton em Midland, Texas, de John Cross Horton e Emma Jane Horton (Selvagem). Seu pai era um cowboy e barman,",
+   "depois": "Bessie Love nasceu Juanita Horton em Midland, Texas, filha de John Cross Horton e Emma Jane Horton (nascida Savage). Seu pai era caubói e barman,",
+   "motivo": "nome traduzido (Love = amor, Savage = selvagem)"
+  },
+  {
+   "id": "bessie-love",
+   "onde": "x/0/0",
+   "antes": "quando sua família se mudou para Arizona, Novo México, e depois para a Califórnia,",
+   "depois": "quando a família se mudou para o Arizona, o Novo México e depois a Califórnia,",
+   "motivo": "redação"
+  },
+  {
+   "id": "bessie-love",
+   "onde": "x/0/0",
+   "antes": "Quando em Hollywood, seu pai se tornou quiroprático, e sua mãe trabalhava na fábrica de roupas de banho e ternos de banho.",
+   "depois": "Em Hollywood, o pai se tornou quiroprático, e a mãe trabalhou numa fábrica de roupas de banho.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "betty-blythe",
+   "onde": "x/0/0",
+   "antes": "posaram para uma sessão de fotos da mais nova moda de natação para mulheres, um traje de banho. Anteriormente, esperava-se que as mulheres usassem meias com vestidos ou saias cheias na água.",
+   "depois": "posaram para uma sessão de fotos da mais nova moda feminina para nadar: o maiô. Antes disso, esperava-se que as mulheres entrassem na água de meias e com vestidos ou saias rodadas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "betty-blythe",
+   "onde": "x/1/0",
+   "antes": "Blythe começou seu trabalho teatral em peças teatrais como So Long Letty e The Peacock Princess. Ela trabalhou em vaudeville como a \"Califórnia Nightingale\" cantando canções",
+   "depois": "Blythe começou no teatro, em peças como *So Long Letty* e *The Peacock Princess*. Trabalhou no vaudeville como o \"Rouxinol da Califórnia\", cantando canções",
+   "motivo": "redação, inglês"
+  },
+  {
+   "id": "betty-blythe",
+   "onde": "x/2/0",
+   "antes": "Blythe foi casado",
+   "depois": "Blythe foi casada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "betty-blythe",
+   "onde": "x/2/0",
+   "antes": "Ela teria feito US$ 3,5 milhões quando vendeu uma parte da terra que agora faz parte da Sunset Strip.",
+   "depois": "Ela teria ganhado US$ 3,5 milhões ao vender parte de um terreno que hoje integra a Sunset Strip.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "billy-gilbert",
+   "onde": "l/0",
+   "antes": "sua habilidade como dialético e sua capacidade de esticar um simples espirro em uma rotina hilária.\" Ele apareceu em mais de 200 longas-metragens, curtas-metragens e programas de televisão, começando em 1929.",
+   "depois": "seu talento para imitar sotaques e sua capacidade de transformar um simples espirro num número hilariante.\" Ele apareceu em mais de 200 longas-metragens, curtas-metragens e programas de televisão, a partir de 1929.",
+   "motivo": "falso cognato (dialectician), tradução literal"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/0",
+   "antes": "Blood and Sand é um filme americano",
+   "depois": "*Blood and Sand* é um filme americano",
+   "motivo": "título"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/0",
+   "antes": "romance espanhol de 1908 Blood and Sand (Sangre y arena) de Vicente Blasco Ibá ez.",
+   "depois": "romance espanhol *Sangre y arena* (1908), de Vicente Blasco Ibáñez.",
+   "motivo": "nome cortado, redação"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/0",
+   "antes": "A voz de Rita Hayworth foi apelidada por Gracilla Pirraga.",
+   "depois": "A voz de Rita Hayworth foi dublada por Gracilla Pirraga.",
+   "motivo": "falso cognato (dubbed)"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/1",
+   "antes": "Outras versões de Blood and Sand incluem",
+   "depois": "Outras versões da história incluem",
+   "motivo": "redação"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/1",
+   "antes": "filmada por Blasco Ibanez",
+   "depois": "filmada por Blasco Ibáñez",
+   "motivo": "grafia"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "l/2",
+   "antes": "Blood and Sand foi o quarto e último filme em que Tyrone Power e Linda Darnell trabalharam juntos. Os outros eram Day-Time Wife (1939), Brigham Young (1940) e The Mark of Zorro (1940).",
+   "depois": "*Blood and Sand* foi o quarto e último filme em que Tyrone Power e Linda Darnell trabalharam juntos. Os outros foram *Day-Time Wife* (1939), *Brigham Young* (1940) e *The Mark of Zorro* (1940).",
+   "motivo": "títulos"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "x/0/0",
+   "antes": "ganhou um lucro de US $ 662.500.",
+   "depois": "deu lucro de US$ 662.500.",
+   "motivo": "redação"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "f/Produção",
+   "antes": "Associate producer: Robert T. Kane Producer: Darryl F. Zanuck",
+   "depois": "Darryl F. Zanuck (produtor), Robert T. Kane (produtor associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "f/Elenco",
+   "antes": "Tyrone Power Linda Darnell Rita Hayworth Nazimova Anthony Quinn J. Carrol Naish Lynn Bari John Carradine Laird Cregar Monty Banks Vicente Gómez",
+   "depois": "Tyrone Power, Linda Darnell, Rita Hayworth, Nazimova, Anthony Quinn, J. Carrol Naish, Lynn Bari, John Carradine, Laird Cregar, Monty Banks, Vicente Gómez",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "f/Música",
+   "antes": "Alfred Newman Vicente Gómez (guitarist)",
+   "depois": "Alfred Newman, Vicente Gómez (violonista)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "f/Fotografia",
+   "antes": "Ernest Palmer Ray Rennahan",
+   "depois": "Ernest Palmer, Ray Rennahan",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "broderick-crawford",
+   "onde": "l/0",
+   "antes": "Conhecido por seu \"rosto de bulldog e voz latindo\", ele era inicialmente um ator de personagens muitas vezes escalado papéis de durão ou desleixado, mas ganhou aclamação generalizada por sua interpretação de Willie Stark",
+   "depois": "Conhecido pela \"cara de buldogue e voz de latido\", foi de início um ator característico, muitas vezes escalado como durão ou desleixado, mas foi amplamente aclamado por sua interpretação de Willie Stark",
+   "motivo": "tradução literal (ajustada pelo conferente)"
+  },
+  {
+   "id": "broderick-crawford",
+   "onde": "l/0",
+   "antes": "Highway Patrol (1955-1959)",
+   "depois": "*Highway Patrol* (1955–1959)",
+   "motivo": "título"
+  },
+  {
+   "id": "broderick-crawford",
+   "onde": "x/0/0",
+   "antes": "que eram ambos artistas vaudeville, como seus avós tinham sido.",
+   "depois": "ambos artistas de vaudeville, como os avós dele também tinham sido.",
+   "motivo": "redação"
+  },
+  {
+   "id": "broderick-crawford",
+   "onde": "x/0/0",
+   "antes": "musicais de Fred Astaire e Ginger Rogers Top Hat e Swing Time.",
+   "depois": "musicais de Fred Astaire e Ginger Rogers *Top Hat* e *Swing Time*.",
+   "motivo": "títulos"
+  },
+  {
+   "id": "chill-wills",
+   "onde": "x/1/0",
+   "antes": "Ele forneceu a voz profunda para Stan Laurel na performance de \"The Trail of the Lonesome Pine\" em Way Out West (1937), em que o Quarteto Avalon Boys apareceu.",
+   "depois": "Ele emprestou sua voz grave a Stan Laurel na interpretação de \"The Trail of the Lonesome Pine\" em *Way Out West* (1937), filme em que o quarteto Avalon Boys aparece.",
+   "motivo": "redação"
+  },
+  {
+   "id": "chill-wills",
+   "onde": "x/2/0",
+   "antes": "em fazer aparições em nome do senador Barry Goldwater, o candidato republicano na campanha contra o presidente dos EUA Lyndon B. Johnson.",
+   "depois": "em aparições públicas em apoio ao senador Barry Goldwater, candidato republicano que disputou a eleição contra o presidente Lyndon B. Johnson.",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/0",
+   "antes": "Conhecido por seus sucessos de Hollywood com histórias complexas,",
+   "depois": "Conhecido por sucessos de Hollywood de narrativa complexa,",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/0",
+   "antes": "tornando-o o terceiro diretor de filmes com maior bilheteria de todos os tempos. Os prêmios de Nolan incluem dois Oscars, um Globo de Ouro e dois Oscars Britânicos. Ele também foi nomeado comandante do Império Britânico (CBE)",
+   "depois": "o que faz dele o terceiro diretor de maior bilheteria de todos os tempos. Entre os prêmios de Nolan estão dois Oscars, um Globo de Ouro e dois BAFTAs. Ele também foi nomeado Comendador da Ordem do Império Britânico (CBE)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/1",
+   "antes": "Nolan desenvolveu um interesse em cinema desde tenra idade.",
+   "depois": "Nolan interessou-se por cinema desde criança.",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/1",
+   "antes": "Após o lançamento do Tenet (2020), Nolan se separou da distribuidora Warner Bros. Pictures por causa de sua estratégia de lançamento de streaming e assinou com a Universal Pictures para o bem-sucedido Oppenheimer (2023) e The Odyssey (2026). O primeiro ganhou o Oscar de Melhor Diretor e Melhor Filme.",
+   "depois": "Após o lançamento de Tenet (2020), Nolan rompeu com a distribuidora Warner Bros. Pictures por causa de sua estratégia de lançamentos em streaming e assinou com a Universal Pictures para fazer o bem-sucedido Oppenheimer (2023) e The Odyssey (2026). O primeiro lhe deu os Oscars de Melhor Diretor e Melhor Filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "foram introduzidos no Registro Nacional de Cinema",
+   "depois": "foram incluídos no Registro Nacional de Filmes",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "Infundido com uma perspectiva metafísica, suas obras têm como tema",
+   "depois": "Marcadas por uma perspectiva metafísica, suas obras tratam de",
+   "motivo": "tradução literal, concordância"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "Eles apresentam imagens",
+   "depois": "Elas apresentam imagens",
+   "motivo": "concordância"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "fotografia de filmes de grande formato",
+   "depois": "fotografia em película de grande formato",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "Ele co-escreveu vários de seus filmes com seu irmão, Jonathan,",
+   "depois": "Escreveu vários de seus filmes em parceria com o irmão, Jonathan,",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/2",
+   "antes": "Nolan é presidente da Associação de Diretores da América desde 2025.",
+   "depois": "Nolan é presidente do Sindicato dos Diretores dos Estados Unidos (Directors Guild of America) desde 2025.",
+   "motivo": "nome da entidade"
+  },
+  {
+   "id": "cleopatra-2",
+   "onde": "t",
+   "antes": "Cleopatra",
+   "depois": "Cleópatra (1934)",
+   "motivo": "forma portuguesa; distingue da rainha"
+  },
+  {
+   "id": "cleopatra-2",
+   "onde": "l/1",
+   "antes": "A produção usou 250 mil metros quadrados de espaço para os sets e empregou mais de 5.000 atores, extras e técnicos.",
+   "depois": "A produção empregou mais de 5.000 atores, figurantes e técnicos.",
+   "motivo": "medida duvidosa (provável conversão errada de pés quadrados), cortada"
+  },
+  {
+   "id": "cleopatra-2",
+   "onde": "l/2",
+   "antes": "Indicado para cinco Oscars,",
+   "depois": "Indicado a cinco Oscars,",
+   "motivo": "regência"
+  },
+  {
+   "id": "cleopatra-2",
+   "onde": "f/Elenco",
+   "antes": "Claudette Colbert Warren William Henry Wilcoxon",
+   "depois": "Claudette Colbert, Warren William, Henry Wilcoxon",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "cleopatra-2",
+   "onde": "f/Música",
+   "antes": "Rudolph G. Kopp Milan Roder (uncredited)",
+   "depois": "Rudolph G. Kopp, Milan Roder (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "clifton-webb",
+   "onde": "l/0",
+   "antes": "ele alcançou proeminência na Broadway como uma estrela de musicais e revues, e suas aparições nas peças de Noël Coward, incluindo Blithe Spirit. Ele teve seu avanço no cinema aos 55 anos em Laura de Otto Preminger (1944),",
+   "depois": "destacou-se na Broadway como astro de musicais e revistas e em peças de Noël Coward, como *Blithe Spirit*. Seu grande momento no cinema veio aos 55 anos, com *Laura* (1944), de Otto Preminger,",
+   "motivo": "frase truncada, redação"
+  },
+  {
+   "id": "clifton-webb",
+   "onde": "l/1",
+   "antes": "Webb foi posteriormente recebido mais duas indicações ao Oscar, Melhor Ator Coadjuvante por The Razor's Edge (1946) e Melhor Ator por Sentado Bonito (1948). Ele também ganhou um Globo de Ouro para o primeiro, com uma segunda indicação para Estrelas e Listras Para Sempre (1952).",
+   "depois": "Depois, Webb recebeu mais duas indicações ao Oscar: Melhor Ator Coadjuvante por *The Razor's Edge* (1946) e Melhor Ator por *Sitting Pretty* (1948). Também ganhou um Globo de Ouro pelo primeiro, e teve outra indicação por *Stars and Stripes Forever* (1952).",
+   "motivo": "título traduzido literalmente, redação"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/0",
+   "antes": "(é 25 de julho de 306)",
+   "depois": "(c. 250 – 25 de julho de 306)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/0",
+   "antes": "O apelido Chlorus foi popularizado pela primeira vez pelos historiadores da era bizantina e não usado durante a vida do imperador.",
+   "depois": "O apelido Cloro foi popularizado pelos historiadores da era bizantina e não era usado em vida do imperador.",
+   "motivo": "nome, redação"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/1",
+   "antes": "Como soldado de origem humilde, Constâncio",
+   "depois": "Soldado de origem humilde, Constâncio",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/1",
+   "antes": "Consignado a governar a Gália, Constâncio derrotou o usurpador Carausius lá e seu sucessor Allectus na Grã-Bretanha, e fez campanha extensivamente ao longo da fronteira do Reno, derrotando os Alamanni e os Franks. Quando a perseguição Diocleciano foi anunciada em 303, Constâncio ordenou a demolição de igrejas, mas não ativamente caçar cristãos em seu domínio.",
+   "depois": "Encarregado de governar a Gália, Constâncio derrotou ali o usurpador Caráusio e, na Grã-Bretanha, seu sucessor Alecto; fez também longas campanhas na fronteira do Reno, derrotando os alamanos e os francos. Quando a perseguição de Diocleciano foi decretada, em 303, Constâncio mandou demolir igrejas, mas não perseguiu ativamente os cristãos em seus domínios.",
+   "motivo": "nomes, redação"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/1",
+   "antes": "além do Muro de Antonine.",
+   "depois": "além da Muralha de Antonino.",
+   "motivo": "nome"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/2",
+   "antes": "tetrarquia Diocleciano",
+   "depois": "tetrarquia de Diocleciano",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/2",
+   "antes": "De acordo com o Dicionário Clássico de Oxford, \"Avaliação de Constâncio por parte dos inimigos da propaganda, mas ele parece ter sido um general capaz e um governante generoso\". ",
+   "depois": "",
+   "motivo": "citação sem sentido, cortada"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "l/2",
+   "antes": "a dinastia Constantino, governaram o Império até a morte de seu neto Julian em 363.",
+   "depois": "a dinastia constantiniana, governaram o Império até a morte de seu neto Juliano, em 363.",
+   "motivo": "nomes"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "f/Nascimento",
+   "antes": "31 March c. 250",
+   "depois": "31 de março, c. 250",
+   "motivo": "inglês"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "f/Local de nascimento",
+   "antes": "Moesia Superior",
+   "depois": "Mésia Superior",
+   "motivo": "nome"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "f/Morte",
+   "antes": "25 July 306 (aged c. 56)",
+   "depois": "25 de julho de 306 (c. 56 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "constantius-chlorus",
+   "onde": "f/Cônjuge",
+   "antes": "Helena and Theodora",
+   "depois": "Helena e Teodora",
+   "motivo": "inglês"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "na Roma do século IV podiam",
+   "depois": "na Roma do século 4 puderam",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "A replicação cristã do layout e a orientação do Templo",
+   "depois": "A reprodução cristã da planta e da orientação do Templo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/5",
+   "antes": "Depois do século VI,",
+   "depois": "Depois do século 6,",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "altar",
+   "onde": "x/4/0",
+   "antes": "mesmo em livros do século XVII e posteriores",
+   "depois": "mesmo em livros do século 17 e posteriores",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "acropolis",
+   "onde": "l/1",
+   "antes": "especialmente, a Acrópole de Atenas.",
+   "depois": "especialmente a Acrópole de Atenas.",
+   "motivo": "pontuação"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "anthony-adverse",
+   "onde": "l/0",
+   "problema": "\"século XVIII para o século XIX\" em romanos; usar século 18 / século 19"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/0",
+   "problema": "\"século XXI\" em romanos"
+  },
+  {
+   "id": "christopher-nolan",
+   "onde": "l/1",
+   "problema": "\"estréia\" (grafia antiga); títulos dos filmes sem asteriscos e sem os títulos brasileiros consagrados (Amnésia, Insônia, O Grande Truque, A Origem, Interestelar) — confirmar em fonte brasileira"
+  },
+  {
+   "id": "blood-and-sand",
+   "onde": "t",
+   "problema": "título do app em inglês; o título brasileiro usual parece ser Sangue e Areia — confirmar em fonte brasileira"
+  },
+  {
+   "id": "betty-blythe",
+   "onde": "l/0",
+   "problema": "\"A Rainha de Sabá (1921)\" apresentado como título; confirmar título brasileiro ou usar *The Queen of Sheba*"
+  },
+  {
+   "id": "broderick-crawford",
+   "onde": "l/0",
+   "problema": "\"Todos os Homens do Rei\" apresentado como título do filme/romance; confirmar título brasileiro (o filme de 1949 saiu no Brasil com outro título) ou usar *All the King's Men* em asteriscos"
+  },
+  {
+   "id": "alba-longa",
+   "onde": "f/Construção",
+   "problema": "\"(mitologicamente)\" — melhor \"segundo a lenda\""
+  },
+  {
+   "id": "altar",
+   "onde": "x/3/3",
+   "problema": "\"podem ser percorridos\" (walked around) — melhor \"contornados\""
+  }
+ ],
+ "lidos": [
+  "warner-oland",
+  "wars-of-the-diadochi",
+  "3d-computer-graphics",
+  "a-midsummer-night-s-dream-2",
+  "acropolis",
+  "alba-longa",
+  "albert-dekker",
+  "alexander-iv-of-macedon",
+  "alfred-stieglitz",
+  "altar",
+  "ancient-libya",
+  "anthony-adverse",
+  "aulos",
+  "aurelian",
+  "aureus",
+  "bessie-love",
+  "betty-blythe",
+  "billy-gilbert",
+  "blood-and-sand",
+  "broderick-crawford",
+  "chill-wills",
+  "christopher-nolan",
+  "cleopatra-2",
+  "clifton-webb",
+  "constantius-chlorus"
+ ]
+}

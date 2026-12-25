@@ -1,0 +1,1415 @@
+{
+ "edicoes": [
+  {
+   "id": "richard-thorpe",
+   "onde": "l/1",
+   "antes": "Ele disse: \"Eu só os aceito quando eles vêm.\"",
+   "depois": "Ele disse: \"Eu simplesmente pego os filmes conforme eles vêm.\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "richard-thorpe",
+   "onde": "l/2",
+   "antes": "Thorpe também disse: \"Estou feliz em fazer qualquer tipo de foto. Se há um bom roteiro, acho que qualquer diretor pode fazer uma boa foto. Na verdade, se diz no roteiro o que você faz, não vejo por que ninguém pode fazer isso.\"",
+   "depois": "Thorpe também disse: \"Fico feliz em fazer qualquer tipo de filme. Se há um bom roteiro, acho que qualquer diretor pode fazer um bom filme. Na verdade, se o roteiro diz o que você deve fazer, não vejo por que qualquer um não possa fazê-lo.\"",
+   "motivo": "picture = filme; frase sem sentido"
+  },
+  {
+   "id": "richard-thorpe",
+   "onde": "l/3",
+   "antes": "\"Ele era um homem de companhia, um cara muito agradável, bonito, legal, bem comportado que se orgulhava de ser eficiente como um homem de negócios se orgulharia da maneira como administrava seu banco.\"",
+   "depois": "\"Ele era um homem fiel à empresa, um sujeito muito agradável, bonito, simpático, educado, que se orgulhava de ser eficiente como um banqueiro se orgulharia da maneira como administrava seu banco.\"",
+   "motivo": "company man; frase confusa; conferente: company man; tempo verbal"
+  },
+  {
+   "id": "richard-thorpe",
+   "onde": "l/4",
+   "antes": "Seus dois filmes favoritos foram Night Must Fall (1937) e Two Girls and a Sailor (1944).",
+   "depois": "Seus dois filmes favoritos foram *Night Must Fall* (1937) e *Two Girls and a Sailor* (1944).",
+   "motivo": "títulos no original em itálico"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/0",
+   "antes": "é frequentemente usado inclusive do calendário juliano estabelecido por Júlio César em 46 a.C..",
+   "depois": "também costuma abranger o calendário juliano, estabelecido por Júlio César em 46 a.C.",
+   "motivo": "tradução literal; ponto duplo; conferente: mais natural"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/1",
+   "antes": "Estes meses tinham 30 ou 31 dias e corriam por 38 ciclos de núndinos, cada um formando uma espécie de semana de oito dias, nove dias contados inclusive da maneira romana e terminando com rituais religiosos e um mercado público. Este calendário fixo tinha traços de sua origem como um lunar observacional. Em particular, os dias mais importantes de cada mês, seus calendas, nones e idesses parecem ter derivado da lua nova, a lua do primeiro trimestre e a lua cheia, respectivamente. Até tarde, o Colégio de Pontífices proclamou formalmente cada um desses dias no Capitólio e o namoro romano foi contado inclusive para o dia seguinte em qualquer mês. (Por exemplo, o festival de fim de ano de Terminalia em 23 de fevereiro foi chamado, o sexto dia antes dos calendas de março.)",
+   "depois": "Esses meses tinham 30 ou 31 dias e abrangiam 38 ciclos de nundinas, cada um formando uma espécie de semana de oito dias (nove, na contagem inclusiva dos romanos), que terminava com rituais religiosos e um mercado público. Esse calendário fixo guardava traços de sua origem como calendário lunar baseado na observação. Em particular, os dias mais importantes de cada mês, as calendas, as nonas e os idos, parecem ter derivado da lua nova, do quarto crescente e da lua cheia, respectivamente. Até uma época tardia, o Colégio dos Pontífices anunciava formalmente cada um desses dias no Capitólio, e as datas romanas eram contadas, de modo inclusivo, em direção ao próximo desses dias. (Por exemplo, a Terminália, festa de fim de ano, em 23 de fevereiro, era datada como o sexto dia antes das calendas de março.)",
+   "motivo": "frases sem sentido (namoro = dating; nones/ides)"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/2",
+   "antes": "O sucessor de Romulus, Numa Pompilius,",
+   "depois": "O sucessor de Rômulo, Numa Pompílio,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/2",
+   "antes": "e foi necessário para manter",
+   "depois": "e era necessária para manter",
+   "motivo": "concordância"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/3",
+   "antes": "Historiadores modernos discutem vários pontos desta narrativa.",
+   "depois": "Historiadores modernos contestam vários pontos dessa narrativa.",
+   "motivo": ""
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/3",
+   "antes": "Se isso já existiu, teria mudado para o sistema lunisolar mais tarde creditado a Numa durante o reino ou início da República",
+   "depois": "Se esse calendário existiu, teria passado ao sistema lunissolar mais tarde atribuído a Numa durante a monarquia ou no início da República",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/3",
+   "antes": "Após o estabelecimento da República, anos começaram a ser datados por consulados, mas o calendário e seus rituais foram mantidos de outra forma muito conservadora até a República Tardia. Mesmo quando os ciclos nidinais haviam se afastado completamente da correlação com as fases da lua, um pontífice foi obrigado a encontrar o rei sagrado, a afirmar que ele havia observado a lua nova, e a oferecer um sacrifício a Juno para solenizar cada kalends.",
+   "depois": "Depois do estabelecimento da República, os anos passaram a ser identificados pelos cônsules, mas, de resto, o calendário e seus rituais foram mantidos de forma muito conservadora até o fim da República. Mesmo quando os ciclos nundinais já não tinham relação alguma com as fases da lua, um pontífice ainda era obrigado a encontrar-se com o rei dos sacrifícios (rex sacrorum), afirmar que tinha observado a lua nova e oferecer um sacrifício a Juno para solenizar as calendas de cada mês.",
+   "motivo": "termos errados (nidinais, kalends, rei sagrado); conferente: calendas é plural"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/4",
+   "antes": "Eventos astronômicos registrados no programa de Livy, o calendário civil tinha variado desde o ano solar por uma temporada inteira e ainda estava com dois meses de folga. Pelo ou antes, o controle da intercalação foi dado ao pontifex maximus, mas como estes eram frequentemente líderes políticos ativos, como considerações de política caesar, continuaram a interferir com sua aplicação regular.",
+   "depois": "Eventos astronômicos registrados por Lívio mostram que, em 190 a.C., o calendário civil estava defasado em relação ao ano solar por uma estação inteira, e em 168 a.C. ainda estava dois meses fora. Em 191 a.C., ou antes, o controle da intercalação passou ao pontífice máximo, mas, como estes eram muitas vezes líderes políticos ativos, considerações políticas continuaram a atrapalhar sua aplicação regular.",
+   "motivo": "frases truncadas e sem sentido (datas conforme a base)"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/5",
+   "antes": "Victorioso",
+   "depois": "Vitorioso",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/5",
+   "antes": "e não ajustou nenhum ninguém ou ids, mesmo em meses que passaram a ter 31 dias. O calendário juliano foi projetado para ter um único dia bissexto a cada quatro anos repetindo 24 de fevereiro (um duplo ou ), mas,",
+   "depois": "e não alterou as nonas nem os idos, mesmo nos meses que passaram a ter 31 dias. O calendário juliano foi projetado para ter um único dia bissexto a cada quatro anos, repetindo o dia 24 de fevereiro (chamado ante diem bis sextum Kalendas Martias), mas,",
+   "motivo": "termos sem sentido; parêntese vazio"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/5",
+   "antes": "Augustus foi obrigado a suspender o intercalação",
+   "depois": "Augusto foi obrigado a suspender a intercalação",
+   "motivo": "forma portuguesa; gênero"
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/6",
+   "antes": "Em 365,25 dias, o calendário juliano permaneceu um pouco mais longo que o ano solar (365,24 dias). No século XVI, a data da Páscoa tinha se deslocado tão longe do equinócio vernal que o Papa Gregório XIII ordenou uma nova correção ao método do calendário,",
+   "depois": "Com 365,25 dias, o calendário juliano continuava um pouco mais longo que o ano solar (365,24 dias). No século 16, a data da Páscoa tinha se afastado tanto do equinócio da primavera que o papa Gregório XIII ordenou uma nova correção no cálculo do calendário,",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "russell-hayden",
+   "onde": "l/0",
+   "antes": "Ele é mais conhecido por sua interpretação como Lucky Jenkins na popular série de filmes Hopalong Cassidy da Paramount.",
+   "depois": "Ele é mais conhecido pelo papel de Lucky Jenkins na popular série de filmes de Hopalong Cassidy, da Paramount.",
+   "motivo": "redação"
+  },
+  {
+   "id": "russell-hayden",
+   "onde": "x/0/0",
+   "antes": "filho de Francis J. Lucid e da antiga Minnie Harvey. Mais tarde, ele levou o nome",
+   "depois": "filho de Francis J. Lucid e de Minnie Harvey. Mais tarde, adotou o nome",
+   "motivo": "née traduzido como 'antiga'"
+  },
+  {
+   "id": "russell-hayden",
+   "onde": "x/1/0",
+   "antes": "A estreia de Hayden foi em Hills of Old Wyoming (1937), um filme de Hopalong Cassidy. Em 27 filmes, ele interpretou Lucky Jenkins, um dos heróis dos westerns Cassidy estrelado por William Boyd.",
+   "depois": "A estreia de Hayden foi em *Hills of Old Wyoming* (1937), um filme de Hopalong Cassidy. Em 27 filmes, ele interpretou Lucky Jenkins, um dos heróis dos westerns de Hopalong Cassidy estrelados por William Boyd.",
+   "motivo": "redação"
+  },
+  {
+   "id": "russell-hayden",
+   "onde": "x/2/0",
+   "antes": "que mais tarde foi escalada como a primeira mãe na série de televisão Lassie na CBS.",
+   "depois": "que mais tarde foi a primeira atriz a interpretar a mãe na série de televisão *Lassie*, da CBS.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "russell-hayden",
+   "onde": "x/2/0",
+   "antes": "que se aposentou das fotos. Os Haydens permaneceram casados até sua morte em 9 de junho de 1981, três dias antes de seu 69o aniversário.",
+   "depois": "que deixou o cinema. Os dois permaneceram casados até a morte dele, em 9 de junho de 1981, três dias antes de seu 69º aniversário.",
+   "motivo": "pictures = cinema; ordinal"
+  },
+  {
+   "id": "sal-mineo",
+   "onde": "l/0",
+   "antes": "no filme de drama Rebel Without a Cause (1955)",
+   "depois": "no drama *Juventude Transviada* (1955)",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "sal-mineo",
+   "onde": "l/1",
+   "antes": "Mineo também estrelou filmes como Crime nas Ruas, Gigante (ambos 1956), Êxodo (1960), pelo qual ele ganhou um Globo de Ouro e recebeu uma segunda indicação ao Oscar; o Dia Mais Longo (1962), o último western de John Ford Cheyenne Autumn (1964), e Escape from the Planet of the Apes (1971).",
+   "depois": "Mineo também atuou em filmes como *Crime nas Ruas* e *Giant* (ambos de 1956), *Exodus* (1960), pelo qual ganhou um Globo de Ouro e recebeu uma segunda indicação ao Oscar, *O Mais Longo dos Dias* (1962), *Cheyenne Autumn* (1964), o último western de John Ford, e *Escape from the Planet of the Apes* (1971).",
+   "motivo": "títulos: brasileiros confirmados (pt.wikipedia) ou original"
+  },
+  {
+   "id": "sal-mineo",
+   "onde": "f/Conhecido por",
+   "antes": "Rebelde sem causa, Êxodo",
+   "depois": "Juventude Transviada, Exodus",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "l/0",
+   "antes": "Depois de receber críticas positivas por suas performances cômicas e dramáticas,",
+   "depois": "Depois de receber críticas positivas por suas atuações cômicas e dramáticas,",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "l/1",
+   "antes": "Ela fez sua estréia no cinema em 1961 como extra em Barrabás com Anthony Quinn. Ela apareceu em seguida no filme de terror britânico Eye of the Devil (1966) e co-estrelou no filme de 1967 Don't Make Waves. Seu primeiro papel importante foi como Jennifer North no filme americano de 1967 Valley of the Dolls, que lhe rendeu uma indicação ao Globo de Ouro. O papel a ajudaria a se tornar um símbolo sexual crescente de Hollywood, aparecendo em uma sessão de fotos da Playboy pelo cineasta Roman Polanski, com quem ela se casou. Naquele ano, ela também se apresentou no filme de terror de comédia The Fearless Vampire Killers, dirigido por Polanski. O último filme completo de Tate, 12+1, foi lançado postumamente em 1969.",
+   "depois": "Ela estreou no cinema em 1961, como figurante em *Barrabás*, com Anthony Quinn. Apareceu em seguida no filme de terror britânico *Eye of the Devil* (1966) e foi uma das estrelas de *Don't Make Waves* (1967). Seu primeiro papel importante foi o de Jennifer North no filme americano *Valley of the Dolls* (1967), que lhe rendeu uma indicação ao Globo de Ouro. O papel a ajudou a se tornar um símbolo sexual em ascensão em Hollywood, e ela posou para fotos da Playboy feitas pelo cineasta Roman Polanski, com quem se casou. Naquele ano, também atuou na comédia de terror *The Fearless Vampire Killers*, dirigida por Polanski. O último filme completo de Tate, *12+1*, foi lançado postumamente em 1969.",
+   "motivo": "redação; títulos em itálico"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "l/2",
+   "antes": "membros da Família Manson, um culto, na casa que ela compartilhou com Polanski,",
+   "depois": "membros da Família Manson, uma seita, na casa que ela dividia com Polanski,",
+   "motivo": "redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/0",
+   "antes": "Aos 16 anos, Tate já morava em seis cidades e teria tido dificuldade em manter amizades.",
+   "depois": "Aos 16 anos, Tate já tinha morado em seis cidades e, segundo relatos, tinha dificuldade em manter amizades.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/0",
+   "antes": "seus colegas disseram que ela namorava os mais \"maldosos/cool jocks\" da escola e muitas vezes era escolhida como rainha do baile. Ainda como adulta, Tate comentou que as pessoas interpretariam mal sua timidez como indiferença até que a conhecessem melhor.",
+   "depois": "seus colegas disseram que ela namorava os atletas mais \"descolados\" da escola e muitas vezes era escolhida rainha do baile. Já adulta, Tate comentou que as pessoas confundiam sua timidez com indiferença até conhecê-la melhor.",
+   "motivo": "lixo de tradução (jocks)"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/1",
+   "antes": "Tate frequentou a Escola Primária South Shaver em Pasadena, Texas, até 1955, a Escola Secundária Chefe Joseph Junior (mais tarde uma escola secundária) de setembro de 1955 a junho de 1958, e a Escola Secundária Columbia em Richland,",
+   "depois": "Tate frequentou a South Shaver Elementary School em Pasadena, Texas, até 1955, a Chief Joseph Junior High School de setembro de 1955 a junho de 1958, e a Columbia High School em Richland,",
+   "motivo": "nomes próprios traduzidos ('Chefe Joseph'); parêntese sem sentido"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/2",
+   "antes": "Enquanto amadureceu, as pessoas comentaram sobre a aparência de Tate;",
+   "depois": "À medida que crescia, as pessoas comentavam a aparência de Tate;",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/2",
+   "antes": "Tate soube que ela se tornou uma celebridade local devido à publicação de uma foto dela em um maiô na capa do jornal militar Stars and Stripes. Ela descobriu um parentesco com outros estudantes da escola americana que frequentou em Vicenza, reconhecendo que seus antecedentes e sentimentos de separação eram semelhantes aos seus,",
+   "depois": "Tate soube que tinha se tornado uma celebridade local por causa de uma foto sua de maiô publicada na capa do jornal militar *Stars and Stripes*. Ela se identificou com outros estudantes da escola americana que frequentou em Vicenza, ao perceber que suas origens e seu sentimento de desenraizamento eram semelhantes aos dela,",
+   "motivo": "tradução literal (parentesco = afinidade)"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/2",
+   "antes": "ela foi estuprada por ele, e depois que ela não contou aos pais nem às autoridades e ela ficou quieta sobre o que aconteceu para o resto de sua vida. Ela confidenciou em Polanski sobre o que aconteceu no primeiro encontro, que ele disse que \"não a deixou emocionalmente marcada\".",
+   "depois": "ela foi estuprada por ele. Não contou aos pais nem às autoridades e guardou silêncio sobre o ocorrido pelo resto da vida, mas confidenciou o caso a Polanski no primeiro encontro dos dois; segundo ele, aquilo \"não a deixou emocionalmente marcada\".",
+   "motivo": "frase truncada e confusa"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/3",
+   "antes": "Tate e seus amigos se interessaram pelas filmagens de Aventuras de um Jovem de Hemingway, que estava sendo feito nas proximidades com Paul Newman, Susan Strasberg e Richard Beymer, e obtiveram partes como extras de filme.",
+   "depois": "Tate e seus amigos se interessaram pelas filmagens de *Hemingway's Adventures of a Young Man*, que estava sendo rodado nas proximidades com Paul Newman, Susan Strasberg e Richard Beymer, e conseguiram trabalhar como figurantes.",
+   "motivo": "título no original; redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/3",
+   "antes": "Em 1960, Tate foi contratado pelo cantor Pat Boone e apareceu com ele em um episódio da série de televisão The Pat Boone Chevy Showroom,",
+   "depois": "Em 1960, Tate foi contratada pelo cantor Pat Boone e apareceu com ele em um episódio da série de televisão *The Pat Boone Chevy Showroom*,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/4",
+   "antes": "Tate foi novamente contratado como um extra.",
+   "depois": "Tate foi novamente contratada como figurante.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/4",
+   "antes": "Ele fez um teste para ela em Roma, mas isso não levou a mais trabalho. Tate voltou para os Estados Unidos sozinho,",
+   "depois": "Ele lhe arranjou um teste em Roma, mas isso não rendeu mais trabalho. Tate voltou para os Estados Unidos sozinha,",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/4",
+   "antes": "Doris Tate, sua mãe preocupada, sofreu um colapso nervoso e sua filha foi persuadida a voltar para a Itália.",
+   "depois": "a mãe, Doris, aflita, sofreu um colapso nervoso, e Tate foi convencida a voltar para a Itália.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/5",
+   "antes": "Martin Ransohoff, diretor da Filmways, Inc., que assinou um contrato de sete anos.",
+   "depois": "Martin Ransohoff, chefe da Filmways, Inc., que a contratou por sete anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/5",
+   "antes": "Ransohoff deu a Tate pequenos papéis no Mister Ed e The Beverly Hillbillies",
+   "depois": "Ransohoff deu a Tate pequenos papéis em *Mister Ed* e *The Beverly Hillbillies*",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/5",
+   "antes": "até que eu estivesse pronto",
+   "depois": "até que eu estivesse pronta",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/6",
+   "antes": "As pressões na carreira os separaram e terminaram no ano seguinte, em 1964.",
+   "depois": "As pressões da carreira os afastaram, e eles terminaram no ano seguinte, em 1964.",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/7",
+   "antes": "Em 1964, ela conheceu Jay Sebring, um ex-velejador que se estabeleceu como um cabeleireiro líder em Hollywood. Tate disse mais tarde que a natureza de Sebring era especialmente gentil, mas, quando ele propôs o casamento, ela recusou.",
+   "depois": "Em 1964, ela conheceu Jay Sebring, que se firmara como um dos principais cabeleireiros de Hollywood. Tate disse mais tarde que Sebring era especialmente gentil, mas, quando ele a pediu em casamento, ela recusou.",
+   "motivo": "tradução duvidosa cortada; redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/1/h",
+   "antes": "1964-1967: Reconhecimento de Hollywood e Vale das Bonecas",
+   "depois": "1964-1967: reconhecimento em Hollywood e Vale das Bonecas",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/1/0",
+   "antes": "Em 1964, Tate fez um teste para Sam Peckinpah ao lado de Steve McQueen para o filme The Cincinnati Kid. Ransohoff e Peckinpah concordaram que a timidez e a falta de experiência de Tate fariam com que ela caísse em uma parte tão grande, e ela foi rejeitada em favor de Terça-feira Weld.",
+   "depois": "Em 1964, Tate fez um teste com Sam Peckinpah, ao lado de Steve McQueen, para o filme *The Cincinnati Kid*. Ransohoff e Peckinpah concordaram que a timidez e a falta de experiência de Tate a deixariam perdida num papel tão grande, e Tuesday Weld ficou com ele.",
+   "motivo": "nome traduzido (Tuesday Weld); tradução literal"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "x/1/0",
+   "antes": "depois que ela fez o teste sem sucesso para o papel de Liesl na versão cinematográfica de The Sound of Music, Ransohoff deu a Tate papéis em dois filmes em que ele era o produtor: The Americanization of Emily e The Sandpiper. No final de 1965, Ransohoff finalmente deu a Tate seu primeiro papel importante em um filme no filme Eye of the Devil, co-estrelando David Niven,",
+   "depois": "depois de fazer, sem sucesso, um teste para o papel de Liesl na versão para o cinema de *The Sound of Music*, recebeu de Ransohoff papéis em dois filmes que ele produzia: *The Americanization of Emily* e *The Sandpiper*. No final de 1965, Ransohoff finalmente deu a Tate seu primeiro papel de destaque no cinema, em *Eye of the Devil*, ao lado de David Niven,",
+   "motivo": "redação"
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "f/Conhecido por",
+   "antes": "Vale das Bonecas (filme)",
+   "depois": "Vale das Bonecas",
+   "motivo": ""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "f/Altura",
+   "antes": "5 ft 6 in (168 cm)",
+   "depois": "1,68 m",
+   "motivo": "medida inglesa"
+  },
+  {
+   "id": "sidney-blackmer",
+   "onde": "x/0/0",
+   "antes": "Ele começou no negócio de seguros e aconselhamento financeiro, mas abandonou. Enquanto trabalhava como operário de construção em um novo prédio, ele viu um seriado de Pearl White sendo filmado e imediatamente decidiu seguir atuando como uma carreira.",
+   "depois": "Ele começou no ramo de seguros e consultoria financeira, mas desistiu. Quando trabalhava como operário na construção de um novo prédio, viu um seriado de Pearl White sendo filmado e decidiu na hora seguir a carreira de ator.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sidney-blackmer",
+   "onde": "x/0/0",
+   "antes": "no seriado altamente popular The Perils of Pauline (1914), sua estréia no cinema.",
+   "depois": "no popularíssimo seriado *The Perils of Pauline* (1914), sua estreia no cinema.",
+   "motivo": ""
+  },
+  {
+   "id": "sidney-blackmer",
+   "onde": "x/1/0",
+   "antes": "Blackmer tem uma estrela de cinema na Calçada da Fama de Hollywood em 1625 Vine Street.",
+   "depois": "Blackmer tem uma estrela na Calçada da Fama de Hollywood, no número 1625 da Vine Street.",
+   "motivo": "redação"
+  },
+  {
+   "id": "silhouette",
+   "onde": "l/0",
+   "antes": "com suas bordas combinando com o contorno do assunto. O interior de uma silhueta é inexpressivo, e a silhueta é geralmente apresentada em um fundo claro, geralmente branco, ou nenhum. A silhueta difere de um contorno, que descreve a borda de um objeto em uma forma linear, enquanto uma silhueta aparece como uma forma sólida. Imagens de silhueta podem ser criadas em qualquer meio artístico visual, mas foram usadas pela primeira vez para descrever pedaços de papel cortado,",
+   "depois": "cujas bordas coincidem com o contorno do modelo. O interior de uma silhueta não tem detalhes, e ela costuma ser apresentada sobre um fundo claro, geralmente branco, ou sem fundo algum. A silhueta difere do contorno, que representa a borda de um objeto por meio de uma linha, enquanto a silhueta aparece como uma forma cheia. Imagens em silhueta podem ser criadas em qualquer meio das artes visuais, mas o termo foi usado primeiro para designar recortes de papel,",
+   "motivo": "tradução literal (subject = modelo)"
+  },
+  {
+   "id": "silhouette",
+   "onde": "l/1",
+   "antes": "tornou-se popular em meados do século XVIII, embora o termo silhueta raramente foi usado até as primeiras décadas do século XIX, e a tradição continuou sob este nome até o século XXI. Eles representavam uma alternativa barata, mas eficaz, para a miniatura do retrato, e artistas especializados e qualificados podiam cortar um retrato de busto de alta qualidade, de longe o estilo mais comum, em questão de minutos, trabalhando puramente a olho nu. Outros artistas, especialmente de 1790, desenharam um esboço no papel, depois pintaram, o que poderia ser igualmente rápido.",
+   "depois": "tornou-se popular em meados do século 18, embora o termo silhueta raramente fosse usado antes das primeiras décadas do século 19, e a tradição continuou com esse nome até o século 21. Esses recortes eram uma alternativa barata, mas eficaz, ao retrato em miniatura, e artistas especializados e habilidosos podiam recortar um retrato de busto de alta qualidade, de longe o formato mais comum, em questão de minutos, trabalhando apenas a olho. Outros artistas, sobretudo a partir da década de 1790, desenhavam o contorno no papel e depois o pintavam, o que podia ser igualmente rápido.",
+   "motivo": "séculos; redação"
+  },
+  {
+   "id": "silhouette",
+   "onde": "l/2",
+   "antes": "que é retroiluminado e aparece escuro contra um fundo mais leve.",
+   "depois": "que é iluminado por trás e aparece escuro contra um fundo mais claro.",
+   "motivo": "lighter = mais claro"
+  },
+  {
+   "id": "smyrna",
+   "onde": "l/0",
+   "antes": "Esmirna (ou) era",
+   "depois": "Esmirna era",
+   "motivo": "parêntese vazio"
+  },
+  {
+   "id": "smyrna",
+   "onde": "l/1",
+   "antes": "dentro dos limites de zmir.",
+   "depois": "dentro dos limites de İzmir.",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "smyrna",
+   "onde": "l/1",
+   "antes": "A maioria dos dias atuais da cidade antiga data da era romana, a maioria após um terremoto do século II dC. Em termos práticos, muitas vezes é feita uma distinção entre estes. O antigo Esmirna foi o assentamento inicial fundado por volta do século XI a.C., primeiro como um assentamento eólico, e mais tarde assumiu e se desenvolveu durante o Período Arcaico pelos jônios. Esmirna era a nova cidade para a qual os moradores se mudaram a partir do século IV aC e cuja fundação foi inspirada por Alexandre, o Grande.",
+   "depois": "A maior parte das ruínas atuais da cidade antiga data da era romana, em sua maioria de depois de um terremoto do século 2 d.C. Na prática, costuma-se distinguir os dois locais. A Antiga Esmirna foi o assentamento inicial, fundado por volta do século 11 a.C., primeiro como povoado eólio, e mais tarde ocupado e desenvolvido pelos jônios durante o Período Arcaico. A Esmirna propriamente dita era a nova cidade, para a qual os moradores se mudaram a partir do século 4 a.C. e cuja fundação foi inspirada por Alexandre, o Grande.",
+   "motivo": "frase sem sentido (remains = ruínas); séculos"
+  },
+  {
+   "id": "smyrna",
+   "onde": "f/Região",
+   "antes": "Ionia",
+   "depois": "Jônia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "smyrna",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Assentamento",
+   "motivo": "settlement ≠ liquidação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "t",
+   "antes": "Sogdia",
+   "depois": "Sogdiana",
+   "motivo": "forma portuguesa usual (o próprio texto usa Sogdiana)"
+  },
+  {
+   "id": "sogdia",
+   "onde": "l/0",
+   "antes": "em 328 a.C.. Posteriormente,",
+   "depois": "em 328 a.C. Posteriormente,",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "sogdia",
+   "onde": "l/0",
+   "antes": "o Khaganate Turco Ocidental, e após a conquista muçulmana da Transoxiana.",
+   "depois": "o Canato Turco Ocidental e, por fim, com a conquista muçulmana da Transoxiana.",
+   "motivo": "inglês solto; frase incompleta; conferente: regência (mudaria de mãos com a conquista)"
+  },
+  {
+   "id": "sogdia",
+   "onde": "l/1",
+   "antes": "No entanto, um descendente de um de seus dialetos - Yaghnobi - ainda é falado pelos Yaghnobis do Tajiquistão. Sogdiano era amplamente falado na Ásia Central como língua franca e serviu como uma das línguas judiciais do Primeiro Khaganate Turco por escrever documentos.",
+   "depois": "No entanto, um descendente de um de seus dialetos, o yaghnobi, ainda é falado pelos yaghnobis do Tajiquistão. O sogdiano era amplamente falado na Ásia Central como língua franca e foi uma das línguas da corte do Primeiro Canato Turco, usada na redação de documentos.",
+   "motivo": "court languages ≠ judiciais; redação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "l/2",
+   "antes": "Sogdianos também viviam na China Imperial e ganharam destaque no exército e governo da dinastia Tang chinesa (618-907 CE). Comerciantes e diplomatas Sogdianos viajaram até o oeste do Império Bizantino. Eles desempenharam um papel essencial como intermediários na rota de comércio da Rota da Seda. Enquanto inicialmente praticava as crenças do zoroastrismo, maniqueísmo, budismo e, em menor grau, a Igreja do Oriente da Ásia Ocidental, a conversão gradual ao Islã entre os Sogdianos e seus descendentes começou com a conquista muçulmana da Transoxiana no século VIII. A conversão dos Sogdianos ao Islã foi praticamente completa no final do Império Samanid em 999, coincidindo com o declínio da língua Sogdiana, que foi em grande parte suplantada pelo Novo Persa.",
+   "depois": "Os sogdianos também viviam na China imperial e ganharam destaque no exército e no governo da dinastia Tang (618-907). Comerciantes e diplomatas sogdianos viajaram para o oeste até o Império Bizantino. Eles tiveram papel essencial como intermediários no comércio da Rota da Seda. Inicialmente seguidores do zoroastrismo, do maniqueísmo, do budismo e, em menor grau, da Igreja do Oriente, vinda da Ásia Ocidental, os sogdianos e seus descendentes começaram a se converter gradualmente ao islã com a conquista muçulmana da Transoxiana, no século 8. A conversão estava praticamente completa no fim do Império Samânida, em 999, e coincidiu com o declínio da língua sogdiana, em grande parte suplantada pelo persa moderno.",
+   "motivo": "redação; CE; século; nomes"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/0/0",
+   "antes": "Sogdiana ficava ao norte de Bactria, a leste de Khwarezm,",
+   "depois": "Sogdiana ficava ao norte da Báctria, a leste da Corásmia,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/0/0",
+   "antes": "(chamado de Politimetus pelos gregos antigos). Território sogdiano corresponde às regiões modernas de Samarcanda e Bukhara no atual Uzbequistão, bem como a região Sugda do Tajiquistão moderno.",
+   "depois": "(chamado de Politimeto pelos gregos antigos). O território sogdiano corresponde às regiões de Samarcanda e Bucara, no atual Uzbequistão, e à região de Sughd, no Tajiquistão.",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/1/0",
+   "antes": "Oswald Szemerényi dedica uma discussão completa às etimologias de palavras étnicas antigas para os citas em seu trabalho Quatro antigos nomes étnicos iranianos: cita - Skudra - Sogdian - Saka. Nele, os nomes fornecidos pelo historiador grego Heródoto e os nomes de seu título, exceto Saka, bem como muitas outras palavras para \"Scita\", como Assírio Aškuz e grego Skuthēs, descendem de * skeud-, uma antiga raiz indo-europeia que significa \"propulso, tiro\" (cf. *skud- é o grau zero, isto é, uma variante em que o -e- não está presente. O nome ciciano restaurado é Skuδa ('arqueiro'), que entre os cítios pônticos ou reais tornou-se Skula, em que o é tem sido regularmente substituído por um l. De acordo com Szemerényi, Sogdiana (Sugada-; é; é, é; é; é) foi nomeado a partir da forma Skuδa. A partir dos nomes da província dada em inscrições persas antigas, Sugda e Suguda, e o conhecimento derivado do Sogdiano Médio que o persa antigo -gd- aplicado a Sogdiano foi pronunciado como fricativas expressas, -é-, Szemerényi chega a *Suγδa como um endonimo Sogdiano antigo. Aplicando mudanças sonoras aparentes em outras palavras sogdianas e inerentes ao indo-europeu, ele traça o desenvolvimento de Suγδa de Skuδa, 'arqueiro', como segue: Skuδa > Sukuda de anaptixis > Sukuδa > Sukδa (síncope) > Suγδa (assimilação).",
+   "depois": "O linguista Oswald Szemerényi dedica uma discussão completa às etimologias de antigos nomes étnicos dos citas num estudo sobre quatro antigos nomes étnicos iranianos (cita, Skudra, sogdiano e saka). Segundo ele, os nomes registrados pelo historiador grego Heródoto e esses quatro nomes, exceto saka, assim como muitas outras palavras para \"cita\", como o assírio Aškuz e o grego Skuthēs, descendem de *skeud-, antiga raiz indo-europeia que significa \"impelir, atirar\". O nome cita reconstruído é Skuδa (\"arqueiro\"), que entre os citas pônticos, ou reais, se tornou Skula, com o δ regularmente substituído por l. Para Szemerényi, o nome Sogdiana deriva da forma Skuδa. A partir dos nomes da província nas inscrições em persa antigo, Sugda e Suguda, e do que se sabe do sogdiano médio, ele chega a *Suγδa como o antigo nome que os sogdianos davam a si mesmos. E traça assim a evolução de Skuδa, \"arqueiro\", até Suγδa: Skuδa > Sukuδa (anaptixe) > Sukδa (síncope) > Suγδa (assimilação).",
+   "motivo": "lixo de código ('é; é, é'), parêntese aberto, título traduzido literalmente"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/2/0",
+   "antes": "que remonta ao 4o milênio aC, e depois em Kök Tepe, perto do moderno Bulungur, Uzbequistão, pelo menos do século XV aC.",
+   "depois": "que remonta ao 4º milênio a.C., e depois em Kök Tepe, perto da atual Bulungur, no Uzbequistão, pelo menos desde o século 15 a.C.",
+   "motivo": "abreviações; século"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/h",
+   "antes": "Período jovem Avestan (c. 900-500 a.C.)",
+   "depois": "Período do avéstico recente (c. 900-500 a.C.)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/0",
+   "antes": "Na Avesta, ou seja, na Mihr Yasht e na Vendidad, o topônimo de Gava (gava-, goum) é mencionado como a terra dos Sogdianos.",
+   "depois": "No Avesta, mais precisamente no Mihr Yasht e no Vendidad, o topônimo Gava (gava-, goum) é mencionado como a terra dos sogdianos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/0",
+   "antes": "que colocaria a composição de textos do Jovem Avestan, como o Mihr Yasht e a Vendidad, na primeira metade do primeiro milênio aC.",
+   "depois": "que situaria a composição de textos em avéstico recente, como o Mihr Yasht e o Vendidad, na primeira metade do primeiro milênio a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/1",
+   "antes": "o hino dedicado à divindade Zoroastriana Mitra. No versículo 10.14, é descrito como Mithra chega ao Monte Hara e olha para a totalidade do Airyoshayan",
+   "depois": "o hino dedicado à divindade zoroastriana Mitra. No versículo 10.14, descreve-se como Mitra chega ao monte Hara e contempla todo o Airyoshayana",
+   "motivo": "redação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/2",
+   "antes": "Blockquoteé onde rios navegáveis correm com grande inchação em direção a Parutian Ishkata, Haraivian Margu, Gava Sogdia (gaom-ca suγδəm) e Chorasmia.",
+   "depois": "...onde rios navegáveis correm em largas ondas em direção à Ishkata de Paruta, à Margu de Haraiva, à Gava da Sogdiana (gaom-ca suγδəm) e à Corásmia.",
+   "motivo": "resto de código (Blockquote); tradução literal"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/4",
+   "antes": "Então veio Angra Mainyu, que é toda a morte, e ele contra-criou o gafanhoto, que traz a morte para o gado e plantas.",
+   "depois": "Então veio Angra Mainyu, que é todo morte, e criou em oposição o gafanhoto, que traz a morte para o gado e as plantas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/5",
+   "antes": "com Gabae, um reduto Sogdiano no oeste de Sogdia, e especula que durante o tempo da Avesta, o centro de Sogdia pode ter sido mais próximo de Bukhara do que de Samarcanda.",
+   "depois": "a Gabae, um reduto sogdiano no oeste da Sogdiana, e especula que, na época do Avesta, o centro da Sogdiana talvez ficasse mais perto de Bucara do que de Samarcanda.",
+   "motivo": "redação; grafia; conferente: sobreposição com a edição vizinha resolvida (associa o nome a Gabae)"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/4/0",
+   "antes": "Darius I introduziu o sistema de escrita aramaico e moeda para a Ásia Central, além de incorporar os Sogdianos em seu exército permanente como soldados regulares e cavaleiros. Sogdia também foi listado na Inscrição Behistun de Dario. Um contingente de soldados Sogdianos lutou no exército principal de Xerxes I durante sua segunda, em última análise, sem sucesso, invasão da Grécia em 480 a.C.. Uma inscrição persa de Susa afirma que o palácio lá foi adornado com lápis-lazúli e cornelian originários de Sogdiana.",
+   "depois": "Dario I levou à Ásia Central a escrita aramaica e a moeda, além de incorporar os sogdianos a seu exército permanente como soldados regulares e cavaleiros. A Sogdiana também foi listada na Inscrição de Behistun, de Dario. Um contingente de soldados sogdianos lutou no exército principal de Xerxes I em 480 a.C., na segunda invasão persa da Grécia, que acabou fracassando. Uma inscrição persa de Susa afirma que o palácio dali foi adornado com lápis-lazúli e cornalina vindos da Sogdiana.",
+   "motivo": "forma portuguesa; inglês solto; redação; conferente: regular soldiers ≠ infantaria"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/5/0",
+   "antes": "Uma Sogdiana agora independente e guerreira formou uma região de fronteira isolando os persas aquemênidas dos citas nômades ao norte e leste. Foi liderado no início por Bessus, o sátrapa aquemênida de Báctria. Depois de assassinar Dario III em sua fuga do exército grego macedônio, ele se tornou requerente do trono aquemênida.",
+   "depois": "Uma Sogdiana então independente e belicosa formou uma região de fronteira que separava os persas aquemênidas dos citas nômades, ao norte e a leste. De início, foi liderada por Besso, o sátrapa aquemênida da Báctria. Depois de assassinar Dario III, em fuga do exército greco-macedônio, ele se tornou pretendente ao trono aquemênida.",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/5/0",
+   "antes": "o basileu da Macedônia",
+   "depois": "o rei da Macedônia",
+   "motivo": ""
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/5/0",
+   "antes": "Oxyartes, um nobre sogdiano de Bactria, esperava manter sua filha Roxana segura na fortaleza da Rocha Sogdiana, mas depois de sua queda Roxana logo se casou com Alexander como uma de suas várias esposas. Roxana, um Sogdiano cujo nome Roshanak significa \"pequena estrela\", era a mãe de Alexandre IV da Macedônia, que herdou o trono de seu falecido pai em 323 a.C. (embora o império logo foi dividido nas Guerras dos Diadochi).",
+   "depois": "Oxiartes, um nobre sogdiano da Báctria, esperava manter a filha, Roxana, a salvo na fortaleza da Rocha Sogdiana, mas, depois da queda da fortaleza, Roxana logo se casou com Alexandre, tornando-se uma de suas várias esposas. Roxana, sogdiana cujo nome, Roshanak, significa \"pequena estrela\", foi a mãe de Alexandre IV da Macedônia, que herdou o trono do pai em 323 a.C. (embora o império logo tenha sido dividido nas guerras dos diádocos).",
+   "motivo": "gênero; forma portuguesa; conferente: construção truncada"
+  },
+  {
+   "id": "sogdia",
+   "onde": "f/Capital",
+   "antes": "Samarkand, Bukhara, Khujand, Kesh",
+   "depois": "Samarcanda, Bucara, Khujand, Kesh",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "l/0",
+   "antes": "tendo jogado e criado uma série de heróis de ação memoráveis atuando em inúmeros filmes que no total arrecadaram mais de US $ 7,5 bilhões em todo o mundo. Seus prêmios incluem um Globo de Ouro e um Prêmio de Escolha dos Críticos, bem como indicações para três Oscars e dois BAFTA Awards. Ele foi homenageado com uma estrela na Calçada da Fama de Hollywood em 1984, um César Honorário em 1992 e um Kennedy Center Honors em 2025.",
+   "depois": "tendo criado e interpretado uma série de heróis de ação memoráveis em inúmeros filmes que, somados, arrecadaram mais de 7,5 bilhões de dólares no mundo todo. Seus prêmios incluem um Globo de Ouro e um Critics' Choice, além de indicações a três Oscars e a dois prêmios BAFTA. Foi homenageado com uma estrela na Calçada da Fama de Hollywood em 1984, um César honorário em 1992 e o Kennedy Center Honors em 2025.",
+   "motivo": "played = interpretou; redação"
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "l/1",
+   "antes": "Stallone assumiu papéis iniciais em Os Senhores de Flatbush (1974) e Corrida da Morte 2000 (1975) antes de alcançar o estrelato, escrevendo o papel de e retratando boxeador Robert \"Rocky\" Balboa na franquia Rocky (1976-presente). Por Rocky (1976) ele foi indicado para dois Oscars de Melhor Roteiro Original e Melhor Ator. Ele reprisou o papel em Creed (2015) e Creed II (2018), o primeiro dos quais lhe rendeu uma indicação para o Oscar de Melhor Ator Coadjuvante, bem como um Globo de Ouro de Melhor Ator Coadjuvante - Filme.",
+   "depois": "Stallone teve seus primeiros papéis em *The Lords of Flatbush* (1974) e *Death Race 2000* (1975) antes de alcançar o estrelato escrevendo e interpretando o papel do boxeador Robert \"Rocky\" Balboa na franquia *Rocky* (de 1976 em diante). Por *Rocky* (1976), foi indicado ao Oscar de melhor roteiro original e ao de melhor ator. Voltou ao papel em *Creed* (2015) e *Creed II* (2018); o primeiro lhe rendeu uma indicação ao Oscar de melhor ator coadjuvante e o Globo de Ouro de melhor ator coadjuvante em cinema.",
+   "motivo": "títulos traduzidos literalmente; frase truncada"
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "l/2",
+   "antes": "Stallone também interpretou John Rambo em First Blood (1982), um papel que ele interpretaria em cinco filmes de Rambo (1982-2019), que ele também co-escreveu. Ele passou a se tornar, a partir de meados dos anos 1980 para o final dos anos 1990, um dos atores mais bem pagos de Hollywood, atuando em filmes como Rhinestone (1984), Cobra (1986), Over the Top (1987), Tango e Cash (1989), Oscar (1991), Cliffhanger, Demolition Man (ambos 1993), The Specialist (1994), e Cop Land (1997). Mais tarde, ele atuou na franquia de filmes The Expendables (2010-2014) e na série de filmes Escape Plan (2013-2019). Ele interpretou Stakar Ogord nos filmes Guardiões da Galáxia Vol. 2 (2017) e Guardiões da Galáxia Vol. 3 (2023).",
+   "depois": "Stallone também interpretou John Rambo em *First Blood* (1982), papel que faria em cinco filmes da série *Rambo* (1982-2019), dos quais também foi corroteirista. De meados dos anos 1980 ao fim dos anos 1990, tornou-se um dos atores mais bem pagos de Hollywood, com filmes como *Rhinestone* (1984), *Cobra* (1986), *Over the Top* (1987), *Tango & Cash* (1989), *Oscar* (1991), *Cliffhanger* e *Demolition Man* (ambos de 1993), *The Specialist* (1994) e *Cop Land* (1997). Mais tarde, atuou na franquia *The Expendables* (2010-2014) e na série *Escape Plan* (2013-2019). Interpretou Stakar Ogord em *Guardiões da Galáxia Vol. 2* (2017) e *Guardiões da Galáxia Vol. 3* (2023).",
+   "motivo": "redação; título"
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "l/3",
+   "antes": "Na televisão, ele estrelou a série policial Tulsa King (2022-presente) e a série de realidade The Family Stallone (2023-2024), ambos os quais ele também serviu como produtor executivo.",
+   "depois": "Na televisão, estrelou a série policial *Tulsa King* (desde 2022) e o reality show *The Family Stallone* (2023-2024), nos quais também foi produtor executivo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "taylor-holmes",
+   "onde": "l/0",
+   "antes": "que apareceu em mais de 100 peças da Broadway e performances na tela ao longo de sua carreira de cinco décadas. A gravação de 1915 de sua recitação de \"Boots\" de Rudyard Kipling foi destaque no aclamado trailer teatral de 28 Anos Depois de Danny Boyle (2025).",
+   "depois": "que atuou em mais de 100 peças da Broadway e filmes ao longo de uma carreira de cinco décadas. A gravação de 1915 em que ele recita \"Boots\", de Rudyard Kipling, aparece com destaque no aclamado trailer de cinema de *28 Years Later* (2025), de Danny Boyle.",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "taylor-holmes",
+   "onde": "x/1/0",
+   "antes": "trabalhou como \"parlamentar, clube e artista de concertos\". Quando Olga Nethersole estava se apresentando em Chicago, Holmes fez seu \"canto e ato de dança grotesca\" no palco para ela",
+   "depois": "trabalhou como \"artista de salões, clubes e concertos\". Quando Olga Nethersole se apresentava em Chicago, Holmes fez seu \"número de canto e dança grotesca\" no palco para ela",
+   "motivo": "parlor ≠ parlamentar"
+  },
+  {
+   "id": "taylor-holmes",
+   "onde": "x/2/1",
+   "antes": "Ele foi enterrado no Cemitério da Santa Cruz de Culver City.",
+   "depois": "Foi sepultado no cemitério Holy Cross, em Culver City.",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "teresa-wright",
+   "onde": "l/0",
+   "antes": "Ela foi nomeada para o mesmo prêmio em 1941 por seu trabalho de estréia em The Little Foxes. Também em 1942, ela recebeu uma indicação para o Oscar de Melhor Atriz por sua atuação em O Orgulho dos Yankees, ao lado de Gary Cooper. Ela também é conhecida por suas performances em Sombra de uma Dúvida (1943), de Alfred Hitchcock, e em Os Melhores Anos de Nossas Vidas (1946), de William Wyler.",
+   "depois": "Ela foi indicada ao mesmo prêmio em 1941 por sua estreia, em *The Little Foxes*. Também em 1942, recebeu uma indicação ao Oscar de melhor atriz por sua atuação em *The Pride of the Yankees*, ao lado de Gary Cooper. É conhecida ainda por suas atuações em *Shadow of a Doubt* (1943), de Alfred Hitchcock, e em *Os Melhores Anos de Nossas Vidas* (1946), de William Wyler.",
+   "motivo": "títulos traduzidos literalmente; redação"
+  },
+  {
+   "id": "teresa-wright",
+   "onde": "l/0",
+   "antes": "por seu papel como Carol Beldon em Mrs. Miniver.",
+   "depois": "pelo papel de Carol Beldon em *Mrs. Miniver*.",
+   "motivo": ""
+  },
+  {
+   "id": "teresa-wright",
+   "onde": "l/1",
+   "antes": "Wright recebeu três indicações ao Emmy por suas performances na versão original da Playhouse 90 de The Miracle Worker (1957), no NBC Sunday Showcase, The Margaret Bourke-White Story (1959), e na série de drama da CBS Dolphin Cove (1989). Ela ganhou a aclamação de diretores de cinema, incluindo William Wyler, que a chamou de a atriz mais promissora que ele dirigiu, e Alfred Hitchcock, que admirava sua completa preparação e profissionalismo silencioso.",
+   "depois": "Wright recebeu três indicações ao Emmy, por suas atuações na versão original de *The Miracle Worker* (1957), no programa *Playhouse 90*, em *The Margaret Bourke-White Story* (1959), no *NBC Sunday Showcase*, e na série dramática da CBS *Dolphin Cove* (1989). Foi elogiada por diretores de cinema como William Wyler, que a chamou de a atriz mais promissora que dirigiu, e Alfred Hitchcock, que admirava sua preparação minuciosa e seu profissionalismo discreto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "teresa-wright",
+   "onde": "x/0/0",
+   "antes": "Wright foi casado com o escritor",
+   "depois": "Wright foi casada com o escritor",
+   "motivo": "gênero"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/0",
+   "antes": "ele recebeu vários elogios, incluindo a Bolsa BAFTA para realização vitalícia em 2009, bem como indicações para um Oscar,",
+   "depois": "recebeu vários prêmios, entre eles o título de Fellow do BAFTA, pelo conjunto da obra, em 2009, além de indicações a um Oscar,",
+   "motivo": "fellowship ≠ bolsa"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/1",
+   "antes": "Gilliam começou sua carreira como animador e cartunista de tiras. Ele se juntou a Monty Python como animador de seus trabalhos, mas acabou se tornando um membro pleno e recebeu papéis de ator,",
+   "depois": "Gilliam começou a carreira como animador e autor de tiras de quadrinhos. Entrou para o Monty Python como animador dos trabalhos do grupo, mas acabou se tornando membro pleno e ganhou papéis como ator,",
+   "motivo": "redação"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/1",
+   "antes": "Juntos, eles colaboraram na série Monty Python's Flying Circus (1969-1974) e nos filmes Monty Python and the Holy Grail (1975, também co-dirigida), Life of Brian (1979) e The Meaning of Life (1983). Receberam o Prêmio BAFTA em 1988 por sua contribuição britânica ao cinema.",
+   "depois": "Juntos, fizeram a série *Monty Python's Flying Circus* (1969-1974) e os filmes *Monty Python and the Holy Grail* (1975, que ele também codirigiu), *Life of Brian* (1979) e *The Meaning of Life* (1983). Em 1988, o grupo recebeu o prêmio BAFTA de contribuição britânica ao cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/2",
+   "antes": "Quando Python começou a demorar mais tempo entre os projetos que seguiram Monty Python e o Santo Graal, Gilliam se tornou um cineasta solo; depois de dirigir The Crimson Permanente Assurance - para o qual ele foi nomeado para o BAFTA Award de Melhor Curta-Metragem - Python efetivamente deixou de trabalhar juntos,",
+   "depois": "Quando o Monty Python passou a demorar mais entre um projeto e outro depois de *Monty Python and the Holy Grail*, Gilliam se tornou cineasta solo; depois que ele dirigiu *The Crimson Permanent Assurance*, que lhe valeu uma indicação ao BAFTA de melhor curta-metragem, o grupo praticamente deixou de trabalhar junto,",
+   "motivo": "título traduzido literalmente; nome errado; concordância"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/2",
+   "antes": "Seus filmes são às vezes ambientados em mundos distópicos e envolvem comédias negras e elementos tragicômicos. Dirigiu treze longas-metragens, fazendo sua estréia na direção com Monty Python e o Santo Graal e sua estréia na direção solo com Jabberwocky (1977).",
+   "depois": "Seus filmes às vezes se passam em mundos distópicos e misturam humor negro e elementos tragicômicos. Dirigiu treze longas-metragens; estreou na direção com *Monty Python and the Holy Grail* e na direção solo com *Jabberwocky* (1977).",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "l/3",
+   "antes": "Gilliam ganhou avanço com Time Bandits (1981) e desde então dirigiu mais dez filmes, ganhando mais elogios com os próximos dois filmes \"Trilogy of Imagination\" - Brasil (1985) e As Aventuras do Barão Munchausen (1988) - e The Fisher King (1991), o primeiro e último dos quais lhe valeu indicações para o Oscar de Melhor Roteiro Original e o Globo de Ouro de Melhor Diretor, respectivamente. Ele também dirigiu 12 Monkeys (1995) e outros créditos de direção incluem Fear and Loathing em Las Vegas (1998), The Brothers Grimm (2005), The Imaginarium of Doctor Parnassus (2009), e The Man Who Killed Don Quixote (2018).",
+   "depois": "Gilliam teve sua grande virada com *Time Bandits* (1981) e, desde então, dirigiu mais dez filmes. Ganhou mais reconhecimento com os dois filmes seguintes de sua \"Trilogia da Imaginação\", *Brazil* (1985) e *The Adventures of Baron Munchausen* (1988), e com *The Fisher King* (1991); o primeiro e o último lhe valeram, respectivamente, indicações ao Oscar de melhor roteiro original e ao Globo de Ouro de melhor diretor. Dirigiu também *12 Monkeys* (1995), *Fear and Loathing in Las Vegas* (1998), *The Brothers Grimm* (2005), *The Imaginarium of Doctor Parnassus* (2009) e *The Man Who Killed Don Quixote* (2018).",
+   "motivo": "inglês solto; títulos traduzidos literalmente ('Brasil'); redação"
+  },
+  {
+   "id": "terry-gilliam",
+   "onde": "f/Ocupação",
+   "antes": "Roteiro, diretor,",
+   "depois": "Roteirista, diretor,",
+   "motivo": ""
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "t",
+   "antes": "The Asphalt Jungle",
+   "depois": "O Segredo das Joias",
+   "motivo": "título brasileiro (pt.wikipedia: bra O Segredo das Joias)"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "l/0",
+   "antes": "O Asfalto Selva é um filme de assalto americano de 1950 dirigido por John Huston, de um roteiro co-escrito com Ben Maddow.",
+   "depois": "*O Segredo das Joias* (*The Asphalt Jungle*) é um filme policial americano de 1950 sobre um assalto, dirigido por John Huston, com roteiro dele e de Ben Maddow.",
+   "motivo": "título traduzido literalmente; título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "l/0",
+   "antes": "Baseado no romance de 1949 de W. R. Burnett, ele conta a história de um roubo de jóias",
+   "depois": "Baseado no romance de 1949 de W. R. Burnett, conta a história de um roubo de joias",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "l/1",
+   "antes": "e Huston ganhou um Prêmio Nacional de Revisão por sua direção. No Festival de Veneza de 1950, Huston foi indicado ao Leão de Ouro",
+   "depois": "e Huston ganhou o prêmio de direção do National Board of Review. No Festival de Veneza de 1950, Huston concorreu ao Leão de Ouro",
+   "motivo": "nome de instituição traduzido literalmente"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "l/2",
+   "antes": "Revisões retrospectivas do filme foram altamente positivas,",
+   "depois": "As críticas retrospectivas do filme foram muito positivas,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "l/3",
+   "antes": "Em 2008, a Selva Asfalta foi selecionada",
+   "depois": "Em 2008, *O Segredo das Joias* foi selecionado",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-asphalt-jungle",
+   "onde": "f/Roteiro",
+   "antes": "Ben Maddow John Huston",
+   "depois": "Ben Maddow, John Huston",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "t",
+   "antes": "The Big Parade",
+   "depois": "O Grande Desfile",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "l/0",
+   "antes": "The Big Parade é um filme de drama de guerra mudo americano de 1925 dirigido pelo rei Vidor,",
+   "depois": "*O Grande Desfile* (*The Big Parade*) é um drama de guerra americano de 1925, mudo, dirigido por King Vidor,",
+   "motivo": "nome traduzido ('rei Vidor'); título brasileiro"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "l/0",
+   "antes": "o filme é sobre um garoto rico ocioso que se junta à Divisão Arco-Íris",
+   "depois": "o filme conta a história de um jovem rico e ocioso que se alista na Divisão Arco-Íris",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "l/0",
+   "antes": "Uma versão sonora do filme foi lançada em 1930. Enquanto a versão sonora do filme não tem diálogo audível, ela apresentava uma partitura musical sincronizada com efeitos sonoros usando o processo de som-em-disco e som-em-filme.",
+   "depois": "Uma versão sonora do filme foi lançada em 1930. Embora não tivesse diálogos, ela trazia uma trilha musical sincronizada com efeitos sonoros, gravada pelos processos de som em disco e de som no filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "l/1",
+   "antes": "especialmente All Quiet na Frente Ocidental (1930). O Grande Desfile é considerado",
+   "depois": "especialmente *All Quiet on the Western Front* (1930). *O Grande Desfile* é considerado",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "f/Produção",
+   "antes": "King Vidor (presented by) Irving Thalberg (uncredited)",
+   "depois": "King Vidor (apresentação), Irving Thalberg (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "f/Roteiro",
+   "antes": "Harry Behn (scenario) Joseph W. Farnham (titles)",
+   "depois": "Harry Behn (roteiro), Joseph W. Farnham (intertítulos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "f/Música",
+   "antes": "William Axt David Mendoza",
+   "depois": "William Axt, David Mendoza",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "f/Idioma",
+   "antes": "Filme em silêncio, intertítulos ingleses",
+   "depois": "Filme mudo, intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "t",
+   "antes": "The Four Horsemen of the Apocalypse",
+   "depois": "Os Quatro Cavaleiros do Apocalipse (1921)",
+   "motivo": "título em português (pt.wikipedia); ano distingue da refilmagem"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "l/0",
+   "antes": "Os Quatro Cavaleiros do Apocalipse é um filme de guerra épico de 1921",
+   "depois": "*Os Quatro Cavaleiros do Apocalipse* é um filme épico de guerra de 1921",
+   "motivo": ""
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "l/0",
+   "antes": "Baseado no romance espanhol de 1916 Os Quatro Cavaleiros do Apocalipse, de Vicente Blasco Ibá ez,",
+   "depois": "Baseado no romance espanhol de 1916 *Los cuatro jinetes del Apocalipsis*, de Vicente Blasco Ibáñez,",
+   "motivo": "letra perdida; título original"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "l/1",
+   "antes": "se tornou o filme de maior bilheteria de 1921, batendo Charlie Chaplin 's The Kid.",
+   "depois": "se tornou o filme de maior bilheteria de 1921, superando *The Kid*, de Charlie Chaplin.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "l/1",
+   "antes": "O filme também inspirou uma mania de tango e modas como calças gaúchas. O filme foi escrito por June Mathis, que, pelo seu sucesso, se tornou uma das mulheres mais poderosas de Hollywood da época.",
+   "depois": "O filme também desencadeou uma febre de tango e modas como a das bombachas. A roteirista, June Mathis, tornou-se com esse sucesso uma das mulheres mais poderosas da Hollywood da época.",
+   "motivo": "gaucho pants = bombachas; repetição"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "l/2",
+   "antes": "Em 1995, os Quatro Cavaleiros do Apocalipse foram selecionados para preservação",
+   "depois": "Em 1995, *Os Quatro Cavaleiros do Apocalipse* foi selecionado para preservação",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "f/Elenco",
+   "antes": "Pomeroy Cannon Josef Swickard Bridgetta Clark Rudolph Valentino Wallace Beery Alice Terry",
+   "depois": "Pomeroy Cannon, Josef Swickard, Bridgetta Clark, Rudolph Valentino, Wallace Beery, Alice Terry",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "f/Duração",
+   "antes": "134 minutos (versão editada) 156 minutos (versão completa)",
+   "depois": "134 minutos (versão editada), 156 minutos (versão completa)",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-four-horsemen-of-the-apocalypse-2",
+   "onde": "f/Idioma",
+   "antes": "Intertítulos em inglês silenciosos",
+   "depois": "Filme mudo, intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "t",
+   "antes": "The Great Ziegfeld",
+   "depois": "Ziegfeld - O Criador de Estrelas",
+   "motivo": "título brasileiro (pt.wikipedia: bra Ziegfeld - O Criador de Estrelas)"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "l/0",
+   "antes": "The Great Ziegfeld é um filme de 1936,",
+   "depois": "*Ziegfeld - O Criador de Estrelas* (*The Great Ziegfeld*) é um filme de 1936,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "l/1",
+   "antes": "é uma homenagem ficcional e higienizada a Florenz Ziegfeld Jr. e uma adaptação cinematográfica de Ziegfeld Follies da Broadway, com trajes, danças e sets altamente elaborados. Muitos dos artistas do teatro Ziegfeld Follies foram escalados no filme como eles mesmos, incluindo Fanny Brice e Harriet Hoctor, e o verdadeiro Billie Burke atuou como supervisor do filme. O conjunto \"Uma Linda Garota É Como Uma Melodia\" teria custado US$ 220 mil, com uma grande rotatividade de diâmetro com 175 degraus em espiral, pesando 100 toneladas. A música do filme foi fornecida por Walter Donaldson, Irving Berlin e o letrista Harold Adamson, com cenas coreografadas. Os trajes extravagantes foram projetados por Adrian, levando cerca de 250 alfaiates e costureiras seis meses para prepará-los usando lantejoulas de prata e plumas de avestruz brancas. Mais de mil pessoas foram empregadas na produção do filme, o que exigiu 16 rolos de filme após o corte.",
+   "depois": "é uma homenagem romanceada e edulcorada a Florenz Ziegfeld Jr. e uma adaptação para o cinema das *Ziegfeld Follies* da Broadway, com figurinos, danças e cenários muito elaborados. Muitos artistas das *Ziegfeld Follies* interpretaram a si mesmos no filme, entre eles Fanny Brice e Harriet Hoctor, e a verdadeira Billie Burke foi supervisora do filme. O cenário do número \"A Pretty Girl Is Like a Melody\" teria custado 220 mil dólares, com uma enorme plataforma giratória e uma escadaria em espiral de 175 degraus, pesando 100 toneladas. As canções do filme foram de Walter Donaldson, Irving Berlin e do letrista Harold Adamson. Os figurinos extravagantes foram criados por Adrian; cerca de 250 alfaiates e costureiras levaram seis meses para prepará-los, com lantejoulas prateadas e plumas brancas de avestruz. Mais de mil pessoas trabalharam na produção do filme, que, depois de montado, ocupava 16 rolos.",
+   "motivo": "frases sem sentido; gênero (Billie Burke); falso cognato (sets)"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "l/2",
+   "antes": "e ainda continua sendo um padrão na produção de filmes musicais. Ganhou três prêmios da Academia, incluindo Melhor Filme para a produtora Hunt Stromberg,",
+   "depois": "e ainda é uma referência na produção de musicais. Ganhou três Oscars, incluindo o de melhor filme para o produtor Hunt Stromberg,",
+   "motivo": "gênero (Hunt Stromberg); redação"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "l/3",
+   "antes": "que reciclaram algumas imagens de The Great Ziegfeld; e Ziegfeld Follies (1946) de Vincente Minnelli. Em 1951, o estúdio produziu um remake Technicolor de Show Boat,",
+   "depois": "que reaproveitou algumas cenas de *Ziegfeld - O Criador de Estrelas*, e *Ziegfeld Follies* (1946), de Vincente Minnelli. Em 1951, o estúdio produziu uma refilmagem em Technicolor de *Show Boat*,",
+   "motivo": "concordância; título"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "f/Elenco",
+   "antes": "William Powell Myrna Loy Luise Rainer",
+   "depois": "William Powell, Myrna Loy, Luise Rainer",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "f/Música",
+   "antes": "Walter Donaldson Lyrics: Harold Adamson",
+   "depois": "Walter Donaldson; letras: Harold Adamson",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-great-ziegfeld",
+   "onde": "f/Duração",
+   "antes": "177 minutos 185 minutos (roadshow)",
+   "depois": "177 minutos; 185 minutos (versão de lançamento especial)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-informer",
+   "onde": "t",
+   "antes": "The Informer",
+   "depois": "O Delator",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "the-informer",
+   "onde": "l/0",
+   "antes": "The Informer é um filme de drama americano de 1935",
+   "depois": "*O Delator* (*The Informer*) é um drama americano de 1935",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-informer",
+   "onde": "l/0",
+   "antes": "Situado em 1922, o enredo diz respeito ao lado inferior da Guerra de Independência da Irlanda e centra-se em um homem republicano desgraçado, interpretado por Victor McLaglen, que anonimamente informa sobre seus antigos companheiros e espirala em culpa como sua traição torna-se conhecida. Heather Angel, Preston Foster, Margot Grahame, Wallace Ford, Una O'Connor e J. M. Kerrigan co-estrela.",
+   "depois": "Ambientada em 1922, a trama mostra o submundo da Guerra de Independência da Irlanda e gira em torno de um republicano caído em desgraça, interpretado por Victor McLaglen, que denuncia anonimamente os antigos companheiros e mergulha na culpa à medida que a traição vem à tona. Heather Angel, Preston Foster, Margot Grahame, Wallace Ford, Una O'Connor e J. M. Kerrigan completam o elenco.",
+   "motivo": "tradução literal; concordância"
+  },
+  {
+   "id": "the-informer",
+   "onde": "l/1",
+   "antes": "Junto com Mutiny on the Bounty, The Informer foi um grande candidato no 8o Oscar, competindo diretamente em todas as seis categorias para as quais foram nomeados (embora Mutiny tenha recebido oito indicações no total, dado suas três indicações de Melhor Ator). O Informer ganhou quatro Oscars:",
+   "depois": "Ao lado de *Mutiny on the Bounty*, *O Delator* foi um dos grandes candidatos do 8º Oscar; os dois disputaram diretamente todas as seis categorias em que *O Delator* foi indicado (embora *Mutiny* tenha recebido oito indicações no total, por ter tido três indicações de melhor ator). *O Delator* ganhou quatro Oscars:",
+   "motivo": "redação; título"
+  },
+  {
+   "id": "the-informer",
+   "onde": "f/Elenco",
+   "antes": "Victor McLaglen Heather Angel Preston Foster Margot Grahame Wallace Ford Una O'Connor",
+   "depois": "Victor McLaglen, Heather Angel, Preston Foster, Margot Grahame, Wallace Ford, Una O'Connor",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-killers",
+   "onde": "t",
+   "antes": "The Killers",
+   "depois": "Os Assassinos",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "the-killers",
+   "onde": "l/0",
+   "antes": "The Killers é um filme americano de 1946",
+   "depois": "*Os Assassinos* (*The Killers*) é um filme americano de 1946",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-killers",
+   "onde": "l/0",
+   "antes": "Baseado em parte no conto de 1927 de mesmo nome de Ernest Hemingway, ele se concentra na investigação do detetive de seguros Jim Riordan sobre a execução por Al e Max, dois assassinos profissionais, do ex-boxeador Pete Lund, que não resistiu ao seu próprio assassinato.",
+   "depois": "Baseado em parte no conto homônimo de Ernest Hemingway, de 1927, acompanha a investigação do detetive de seguros Jim Riordan sobre a execução do ex-boxeador Pete Lund por Al e Max, dois assassinos profissionais; Lund não reagiu ao próprio assassinato.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-killers",
+   "onde": "l/1",
+   "antes": "Lançado em agosto de 1946, The Killers foi um sucesso comercial e crítico, ganhando quatro indicações ao Oscar, incluindo Melhor Diretor e Melhor Roteiro Adaptado. Hemingway, que habitualmente estava desgostoso com a forma como Hollywood distorceu suas intenções temáticas, era um admirador aberto do filme. É amplamente considerado como um dos clássicos do gênero filme noir.",
+   "depois": "Lançado em agosto de 1946, *Os Assassinos* foi um sucesso de público e de crítica e recebeu quatro indicações ao Oscar, incluindo melhor diretor e melhor roteiro adaptado. Hemingway, que em geral não gostava da forma como Hollywood distorcia suas intenções, admirava abertamente o filme. É amplamente considerado um dos clássicos do filme noir.",
+   "motivo": "redação; título; conferente: redação"
+  },
+  {
+   "id": "the-killers",
+   "onde": "l/2",
+   "antes": "Em 2008, The Killers foi selecionado",
+   "depois": "Em 2008, *Os Assassinos* foi selecionado",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "t",
+   "antes": "The Longest Day",
+   "depois": "O Mais Longo dos Dias",
+   "motivo": "título brasileiro (pt.wikipedia: bra O Mais Longo dos Dias; O Dia Mais Longo é o de Portugal)"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/0",
+   "antes": "O Dia Mais Longo é um filme épico de guerra americano de 1962",
+   "depois": "*O Mais Longo dos Dias* (*The Longest Day*) é um filme épico de guerra americano de 1962",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/0",
+   "antes": "dirigido por Ken Annakin (externos britânicos e franceses), Andrew Marton (externos americanos)",
+   "depois": "dirigido por Ken Annakin (exteriores britânicos e franceses), Andrew Marton (exteriores americanos)",
+   "motivo": ""
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/1",
+   "antes": "Vários membros do elenco viram a ação como militares durante a guerra. Eles incluem Richard Todd (Parachute Regt), que participou do ataque à Ponte Pegasus nas primeiras horas do Dia D. Entre outros que viram serviço ativo estavam",
+   "depois": "Vários membros do elenco combateram na guerra. Entre eles, Richard Todd (Regimento de Paraquedistas), que participou do ataque à Ponte Pegasus nas primeiras horas do Dia D. Entre outros que serviram estavam",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/1",
+   "antes": "Donald Houston (Artilheiro traseiro da RAF),",
+   "depois": "Donald Houston (artilheiro de cauda da RAF),",
+   "motivo": ""
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/1",
+   "antes": "Robert Ryan (Marines americanos), Steiger).",
+   "depois": "Robert Ryan (Fuzileiros Navais dos EUA) e Rod Steiger (Marinha dos EUA).",
+   "motivo": "frase truncada (completada pela base)"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/2",
+   "antes": "Frederick Morgan (chefe de gabinete da Força Expedicionária Alemã da Sede Suprema, SHAEF), John Howard (que liderou o ataque aéreo na Ponte Pegasus), Lord Lovat (que comandou a 1a Brigada de Serviço Especial), Philippe Kieffer (que liderou seus homens no ataque a Ouitham), Marie-Pierre-Keffer (que liderou os seus homens no ataque a Ouistram), Marie-Pierre Keffer (que. Priller (a piloto cabeça quente que foi um dos poucos pilotos da Luftwaffe a estrafe as praias) e Lucie Rommel (viúva do marechal Erwin Rommel).",
+   "depois": "Frederick Morgan (subchefe do estado-maior do Quartel-General Supremo da Força Expedicionária Aliada, SHAEF), John Howard (que liderou o ataque aerotransportado à Ponte Pegasus), Lord Lovat (que comandou a 1ª Brigada de Serviço Especial), Philippe Kieffer (que liderou seus homens no ataque a Ouistreham), Marie-Pierre Kœnig (que comandou as Forças Francesas Livres na invasão), Max Pemsel (um general alemão), Werner Pluskat (o major que foi o primeiro oficial alemão a avistar a frota invasora), Josef \"Pips\" Priller (o piloto esquentado que foi um dos poucos da Luftwaffe a metralhar as praias) e Lucie Rommel (viúva do marechal Erwin Rommel).",
+   "motivo": "trecho repetido e truncado; erros (Alemã por Aliada); completado pela base"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/3",
+   "antes": "O Dia Mais Longo estreou na França",
+   "depois": "*O Mais Longo dos Dias* estreou na França",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/3",
+   "antes": "tornando-se o filme preto e branco de maior bilheteria na época. No 35o Oscar, o filme foi indicado a cinco Oscars, incluindo Melhor Filme, e ganhou prêmios de Melhor Cinematografia (Black-and-White) e Melhores Efeitos Especiais.",
+   "depois": "tornando-se o filme em preto e branco de maior bilheteria até então. No 35º Oscar, foi indicado em cinco categorias, incluindo melhor filme, e ganhou os prêmios de melhor fotografia em preto e branco e de melhores efeitos especiais.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "f/Direção",
+   "antes": "British and French:, Ken Annakin, American:, Andrew Marton, German:, Bernhard Wicki",
+   "depois": "Ken Annakin (cenas britânicas e francesas), Andrew Marton (cenas americanas), Bernhard Wicki (cenas alemãs)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "f/Elenco",
+   "antes": "See Cast list",
+   "depois": "Grande elenco internacional",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "t",
+   "antes": "The Sea Hawk",
+   "depois": "O Gavião do Mar",
+   "motivo": "título brasileiro (pt.wikipedia, citando CinePlayers)"
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "l/0",
+   "antes": "O Falcão Marinho é um filme de aventura pirata de 1940 produzido e distribuído pela Warner Bros. Pictures que estrela Errol Flynn como um corsário inglês que defende os interesses de sua nação na véspera do lançamento da Armada Espanhola.",
+   "depois": "*O Gavião do Mar* (*The Sea Hawk*) é um filme de aventura de piratas de 1940, produzido e distribuído pela Warner Bros. Pictures, com Errol Flynn no papel de um corsário inglês que defende os interesses de seu país às vésperas da partida da Armada Espanhola.",
+   "motivo": "título traduzido literalmente; redação; conferente: launch = partida, não ataque"
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "l/0",
+   "antes": "juntamente com As Aventuras de Robin Hood (1938).",
+   "depois": "juntamente com a de *As Aventuras de Robin Hood* (1938).",
+   "motivo": ""
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "l/1",
+   "antes": "O filme foi um filme de aventura e uma peça de época sobre as lutas de Elizabeth com a Espanha, mas também foi concebido como um filme de propaganda pró-britânico para construir moral durante a Segunda Guerra Mundial e influenciar o público americano a ter uma perspectiva mais pró-britânica.",
+   "depois": "O filme era uma aventura e um drama de época sobre as lutas de Elizabeth I com a Espanha, mas também foi concebido como propaganda pró-britânica, para levantar o moral durante a Segunda Guerra Mundial e tornar o público americano mais favorável aos britânicos.",
+   "motivo": "repetição; tradução literal"
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "x/0/0",
+   "antes": "ansioso para fazer seu império chegar do norte da Europa à China e à Índia.",
+   "depois": "ansioso por estender seu império do norte da Europa à China e à Índia.",
+   "motivo": ""
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "x/0/0",
+   "antes": "o que ela hesita em fazer para poupar as bolsas de seus súditos.",
+   "depois": "o que ela hesita em fazer para poupar o bolso de seus súditos.",
+   "motivo": ""
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "f/Produção",
+   "antes": "Henry Blanke Hal B. Wallis",
+   "depois": "Henry Blanke, Hal B. Wallis",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-sea-hawk",
+   "onde": "f/Elenco",
+   "antes": "Errol Flynn Brenda Marshall Claude Rains",
+   "depois": "Errol Flynn, Brenda Marshall, Claude Rains",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "l/0",
+   "antes": "O Terceiro Alarme é um melodrama silencioso americano de 1922 dirigido por Emory Johnson. A FBO lançou o filme em janeiro de 1923. O elenco do filme \"All-Star\" incluiu Ralph Lewis,",
+   "depois": "*The Third Alarm* é um melodrama mudo americano de 1922 dirigido por Emory Johnson. A FBO lançou o filme em janeiro de 1923. O elenco \"de estrelas\" incluía Ralph Lewis,",
+   "motivo": "título traduzido literalmente; silent = mudo; inglês solto"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "l/0",
+   "antes": "O Terceiro Alarme foi a segunda foto do contrato de 8 filmes de Johnson com a FBO.",
+   "depois": "*The Third Alarm* foi o segundo filme do contrato de oito filmes de Johnson com a FBO.",
+   "motivo": "picture = filme"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "l/1",
+   "antes": "Dan McDowell era um bombeiro veterano e motorista de um Fire Engine puxado por cavalos. O departamento motoriza o equipamento da estação. Dan não pode dominar as habilidades de condução necessárias para operar os novos veículos motorizados. O chefe dos bombeiros se aposenta Dan com uma pequena pensão. Johnny, filho de Dan, está estudando para se tornar um médico. Dan apoiou as ambições do filho, mas não conseguiu manter a família e a educação de Johnnie. Ele aceita um trabalho cavando valas. As circunstâncias acontecem ao Dan, e ele vive de várias desgraças. Johnnie, não pode mais pagar a faculdade de medicina, trabalha como bombeiro. Todas as histórias convergem quando um fogo de três alarmes explode. Este Melodrama tem um final feliz previsível.",
+   "depois": "Dan McDowell é um bombeiro veterano que dirige um carro de bombeiros puxado a cavalos. O corpo de bombeiros motoriza os equipamentos do quartel, e Dan não consegue aprender a dirigir os novos veículos. O chefe dos bombeiros o aposenta com uma pequena pensão. Johnnie, filho de Dan, estuda para ser médico. Dan apoia as ambições do filho, mas não consegue mais sustentar a família e os estudos de Johnnie, e aceita um trabalho cavando valas. Sem poder pagar a faculdade de medicina, Johnnie vai trabalhar como bombeiro. As histórias convergem quando irrompe um grande incêndio, de terceiro alarme. O melodrama tem um previsível final feliz.",
+   "motivo": "frases sem sentido; inglês solto; frase lixo cortada"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "f/Direção",
+   "antes": "Emory Johnson, Dick Rosson Asst dir",
+   "depois": "Emory Johnson; Dick Rosson (assistente de direção)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "f/Duração",
+   "antes": "Sete (7) rolos, 6.700 pés 70 minutos",
+   "depois": "Sete rolos (cerca de 2.040 metros), 70 minutos",
+   "motivo": "medida inglesa"
+  },
+  {
+   "id": "the-third-alarm",
+   "onde": "f/Idioma",
+   "antes": "Silencio (inglês intertítulos), Títulos: Carrol Owen",
+   "depois": "Filme mudo, intertítulos em inglês (de Carrol Owen)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tommy-kirk",
+   "onde": "l/0",
+   "antes": "como Old Yeller, The Shaggy Dog, Swiss Family Robinson, The Absent-Minded Professor, e As Desventuras de Merlin Jones, bem como os filmes de festa de praia de meados dos anos 1960.",
+   "depois": "como *Old Yeller*, *The Shaggy Dog*, *Swiss Family Robinson*, *The Absent-Minded Professor* e *The Misadventures of Merlin Jones*, além das comédias de praia de meados dos anos 1960.",
+   "motivo": "título traduzido literalmente; tradução literal"
+  },
+  {
+   "id": "tommy-kirk",
+   "onde": "l/1",
+   "antes": "Kirk abriu um negócio de limpeza de tapetes e viveu uma vida normal, ocasionalmente aparecendo em convenções de fãs.",
+   "depois": "Kirk abriu uma empresa de limpeza de carpetes e levou uma vida comum, aparecendo de vez em quando em convenções de fãs.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tommy-kirk",
+   "onde": "f/Morte",
+   "antes": "28 de setembro de 2021 (date body found)",
+   "depois": "28 de setembro de 2021 (data em que o corpo foi encontrado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "tommy-kirk",
+   "onde": "f/Conhecido por",
+   "antes": "O cão Salsicha Família Suíça Robinson O professor ausente-mente Old Yeller",
+   "depois": "The Shaggy Dog, Swiss Family Robinson, The Absent-Minded Professor, Old Yeller",
+   "motivo": "títulos traduzidos sem sentido"
+  },
+  {
+   "id": "tribune",
+   "onde": "l/0",
+   "antes": "Tribune era o título de vários oficiais eleitos",
+   "depois": "Tribuno era o título de vários cargos eletivos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "tribune",
+   "onde": "l/0",
+   "antes": "mantendo o poder de ius intercectionis para intervir",
+   "depois": "detendo o poder de ius intercessionis para intervir",
+   "motivo": "grafia do termo latino"
+  },
+  {
+   "id": "tribune",
+   "onde": "l/0",
+   "antes": "como os cônsules e pretores, promagos e seus legados.",
+   "depois": "como os cônsules e pretores, os promagistrados e seus legados.",
+   "motivo": "palavra truncada"
+  },
+  {
+   "id": "tribune",
+   "onde": "x/0/h",
+   "antes": "Tribunos tribais",
+   "depois": "Tribunos das tribos",
+   "motivo": ""
+  },
+  {
+   "id": "tribune",
+   "onde": "x/0/0",
+   "antes": "A palavra tribuna é derivada das tribos romanas. As três tribos originais conhecidas como Ramnes ou Ramnenses, Titienses ou Titienses, e Luceres, eram cada uma chefiada por uma tribuna, que representava cada tribo em questões civis, religiosas e militares. Posteriormente, cada uma das tribos Servian também foi representada por um tribuno.",
+   "depois": "A palavra tribuno deriva das tribos romanas. As três tribos originais, conhecidas como Ramnes ou Ramnenses, Tities ou Titienses, e Luceres, eram chefiadas cada uma por um tribuno, que a representava em questões civis, religiosas e militares. Mais tarde, cada uma das tribos servianas também foi representada por um tribuno.",
+   "motivo": "tribuna ≠ tribuno; nome repetido; inglês solto"
+  },
+  {
+   "id": "tribune",
+   "onde": "x/1/h",
+   "antes": "Tribuno dos cemitérios",
+   "depois": "Tribuno dos céleres",
+   "motivo": "termo absurdo (celeres)"
+  },
+  {
+   "id": "tribune",
+   "onde": "x/1/0",
+   "antes": "o tribunus celerum, em inglês tribune dos celeres, ou tribune dos cavaleiros, era comandante do guarda-costas pessoal do rei, conhecido como os celeres. Este oficial só ficou atrás do rei, e tinha autoridade para aprovar a lei, conhecida como lex tribunicia, e presidir a comitia curiata. A menos que o próprio rei elegeu para liderar a cavalaria na batalha, esta responsabilidade caiu para a tribuna dos celeres.",
+   "depois": "o tribunus celerum, ou tribuno dos céleres, ou dos cavaleiros, comandava a guarda pessoal do rei, conhecida como céleres. Esse oficial vinha logo abaixo do rei e tinha autoridade para aprovar leis, conhecidas como lex tribunicia, e presidir os comícios curiatos (comitia curiata). A menos que o próprio rei decidisse comandar a cavalaria na batalha, essa responsabilidade cabia ao tribuno dos céleres.",
+   "motivo": "inglês solto; tribuna ≠ tribuno; redação"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "x/0/0",
+   "antes": "a mais nova das três filhas de Florence Anna Grey (Pauly; 1890-1930) e diretor Ray Grey.",
+   "depois": "a mais nova das três filhas de Florence Anna Grey (nascida Pauly; 1890-1930) e do diretor Ray Grey.",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "x/0/0",
+   "antes": "Grey estreou às 10 no filme mudo Uncle Tom's Cabin (1927) como Little Eva.",
+   "depois": "Grey estreou aos 10 anos no filme mudo *Uncle Tom's Cabin* (1927), como a pequena Eva.",
+   "motivo": "às 10 = hora"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "x/1/1",
+   "antes": "que conta sua amizade com John Basilone na turnê de guerra do último.",
+   "depois": "que retrata sua amizade com John Basilone durante a turnê que ele fez na época da guerra.",
+   "motivo": "tradução literal (the latter)"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "f/Conhecido por",
+   "antes": "Tudo o que o Céu permite, as mulheres",
+   "depois": "Tudo o que o Céu Permite, As Mulheres",
+   "motivo": "títulos com maiúsculas"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/4",
+   "antes": "foi a Gava dos Sogdianos",
+   "depois": "foi a Gava dos sogdianos",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/5",
+   "antes": "Embora seja amplamente aceito que Gava se referiu à região habitada pelos Sogdianos durante o período Avestan, seu significado não é claro. Por exemplo, Vogelsang conecta-o",
+   "depois": "Embora seja amplamente aceito que Gava designava a região habitada pelos sogdianos durante o período avéstico, seu significado exato não é claro. Por exemplo, Vogelsang associa o nome",
+   "motivo": "inglês solto; redação; conferente: trecho sobreposto à edição de Gabae; cortado"
+  },
+  {
+   "id": "the-killers",
+   "onde": "l/0",
+   "antes": "em sua estréia no cinema",
+   "depois": "em sua estreia no cinema",
+   "motivo": "grafia"
+  },
+  {
+   "id": "tommy-kirk",
+   "onde": "l/0",
+   "antes": "mais conhecido por suas performances em filmes",
+   "depois": "mais conhecido por suas atuações em filmes",
+   "motivo": ""
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "l/3",
+   "antes": "e escreveu livros sobre fitness.",
+   "depois": "e escreveu livros sobre boa forma física.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sogdia",
+   "onde": "x/3/0",
+   "antes": "Gava é, portanto, interpretado como referindo-se a Sogdia durante o tempo da Avesta.",
+   "depois": "Gava é, portanto, interpretada como referência à Sogdiana na época do Avesta.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sogdia",
+   "onde": "l/0",
+   "antes": "e está listada na Inscrição Behistun de Dario, o Grande.",
+   "depois": "e está listada na Inscrição de Behistun, de Dario, o Grande.",
+   "motivo": ""
+  },
+  {
+   "id": "roman-calendar",
+   "onde": "l/2",
+   "antes": "é geralmente creditado com um calendário revisado",
+   "depois": "costuma receber o crédito por um calendário revisado",
+   "motivo": "tradução literal"
+  }
+ ],
+ "rejeitadas": [
+  {
+   "id": "richard-thorpe",
+   "onde": "l/5",
+   "antes": "Em 2003, uma Estrela de Palma de Ouro na Calçada",
+   "motivo": "a forma atual (\"Estrela de Palma de Ouro\") já é português correto; a edição reintroduz inglês no texto"
+  }
+ ],
+ "faltou": [
+  {
+   "id": "sharon-tate",
+   "onde": "x/0/0",
+   "problema": "\"(née Willett)\" — termo estrangeiro; usar \"nascida Willett\""
+  },
+  {
+   "id": "sidney-blackmer",
+   "onde": "x/0/0",
+   "problema": "\"(née Alderman)\" — termo estrangeiro; usar \"nascida Alderman\""
+  },
+  {
+   "id": "taylor-holmes",
+   "onde": "x/1/0",
+   "problema": "\"produziu peças para empresas amadoras\" — companies = companhias (de teatro) amadoras; \"Ela gostou do ato dele\" — act = número"
+  },
+  {
+   "id": "the-longest-day",
+   "onde": "l/1",
+   "problema": "\"papéis que eram essencialmente aparições\" — cameos = pontas/participações rápidas"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "l/0",
+   "problema": "\"depois da morte prematura de sua esposa, Carole Lombard\" — ambíguo; esposa dele (de Gable)"
+  },
+  {
+   "id": "virginia-grey",
+   "onde": "x/1/0",
+   "problema": "\"enquanto residente no Motion Picture Home\" — construção decalcada; \"onde morava, no Motion Picture Home\""
+  },
+  {
+   "id": "the-big-parade",
+   "onde": "l/0",
+   "problema": "\"encontra amor com uma garota francesa\" — \"encontra o amor numa moça francesa\""
+  },
+  {
+   "id": "sharon-tate",
+   "onde": "l/0",
+   "problema": "\"apareceu em anúncios e pequenos papéis na televisão antes de aparecer em filmes, bem como trabalhar como modelo\" — frase truncada/decalcada"
+  },
+  {
+   "id": "teresa-wright",
+   "onde": "x/0/0",
+   "problema": "\"até o fim de sua vida\" — ambíguo; \"até a morte dele\" ou \"dela\" conforme a base"
+  },
+  {
+   "id": "sylvester-stallone",
+   "onde": "f/Anos de atividade",
+   "problema": "\"1968–presente\" — usar \"desde 1968\" (idem terry-gilliam f/Anos de atividade)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "richard-thorpe",
+  "roman-calendar",
+  "russell-hayden",
+  "sal-mineo",
+  "sharon-tate",
+  "sidney-blackmer",
+  "silhouette",
+  "smyrna",
+  "sogdia",
+  "sylvester-stallone",
+  "taylor-holmes",
+  "teresa-wright",
+  "terry-gilliam",
+  "the-asphalt-jungle",
+  "the-big-parade",
+  "the-four-horsemen-of-the-apocalypse-2",
+  "the-great-ziegfeld",
+  "the-informer",
+  "the-killers",
+  "the-longest-day",
+  "the-sea-hawk",
+  "the-third-alarm",
+  "tommy-kirk",
+  "tribune",
+  "virginia-grey"
+ ]
+}

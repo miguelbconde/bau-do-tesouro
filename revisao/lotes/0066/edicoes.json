@@ -1,0 +1,1138 @@
+{
+ "edicoes": [
+  {
+   "id": "claude-lorrain",
+   "onde": "l/0",
+   "antes": "desenhista e etcher da era barroca",
+   "depois": "desenhista e gravurista da era barroca",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/0",
+   "antes": "e é um dos primeiros artistas ocidentais significativos, além de seus contemporâneos na pintura da Idade de Ouro holandesa, para se concentrar na pintura de paisagem. Suas paisagens muitas vezes transitavam para o gênero mais prestigioso de pinturas históricas pela adição de algumas pequenas figuras, tipicamente representando uma cena da Bíblia ou mitologia clássica.",
+   "depois": "e é um dos primeiros artistas ocidentais importantes, ao lado de seus contemporâneos da pintura holandesa da Idade de Ouro, a se dedicar à pintura de paisagem. Suas paisagens muitas vezes passavam ao gênero mais prestigioso da pintura histórica com o acréscimo de algumas pequenas figuras, em geral representando uma cena da Bíblia ou da mitologia clássica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/1",
+   "antes": "ele foi estabelecido como o principal paisagista na Itália, e ele gostava de grandes taxas por seu trabalho. Suas paisagens gradualmente se tornaram maiores, mas com menos figuras, mais cuidadosamente pintadas, e produzidas a um ritmo menor. Ele não era um inovador em pintura de paisagem, exceto na introdução do sol e fluxo de luz solar em muitas pinturas, que tinha sido raro antes.",
+   "depois": "ele já era o principal paisagista da Itália e cobrava preços altos por seu trabalho. Com o tempo, suas paisagens ficaram maiores, com menos figuras, pintadas com mais cuidado e produzidas em ritmo mais lento. Ele não foi um inovador da pintura de paisagem, exceto por incluir o sol e a luz solar intensa em muitos quadros, algo raro até então.",
+   "motivo": "frases sem sentido (enjoyed large fees)"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/1",
+   "antes": "antes do final do século XIX, ele foi considerado como um pintor",
+   "depois": "até o fim do século 19, era considerado um pintor",
+   "motivo": "século e redação"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/1",
+   "antes": "Seus patronos também eram italianos",
+   "depois": "Seus clientes também eram sobretudo italianos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/2",
+   "antes": "Ele era um criador prolífico de desenhos em caneta e muitas vezes monocromático aquarela \"lavar\", geralmente marrom, mas às vezes cinza. O giz é usado às vezes para sub-desenhar, e o destaque branco em vários meios de comunicação pode ser empregado, muito menos frequentemente em outras cores, como o rosa. Estes se dividem em três grupos bastante distintos.",
+   "depois": "Foi um desenhista prolífico, a pena e muitas vezes com aguada monocromática, em geral marrom, às vezes cinza. Às vezes usava giz no esboço por baixo e realces em branco com diversos materiais; bem mais raramente, outras cores, como o rosa. Esses desenhos se dividem em três grupos bem distintos.",
+   "motivo": "absurdos de tradução (wash, media)"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/2",
+   "antes": "estes têm sido muito admirados e influenciado outros artistas",
+   "depois": "eles foram muito admirados e influenciaram outros artistas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/2",
+   "antes": "Este foi certamente o caso do último grupo, os 195 desenhos que gravam pinturas concluídas coletadas em seu Liber Veritatis (agora no Museu Britânico).",
+   "depois": "É certamente o caso do último grupo: os 195 desenhos que registram pinturas concluídas, reunidos em seu Liber Veritatis (hoje no Museu Britânico).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/2",
+   "antes": "Estes serviram a vários propósitos para ele, mas agora são considerados",
+   "depois": "Elas lhe serviram para vários fins, mas hoje são consideradas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "l/2",
+   "antes": "Ele pintou afrescos em sua carreira inicial, que desempenhou um papel importante em fazer sua reputação, mas agora estão quase todos perdidos.",
+   "depois": "No início da carreira pintou afrescos, que foram importantes para firmar sua reputação, mas hoje estão quase todos perdidos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "f/Nascimento",
+   "antes": "1600 or 1604/5",
+   "depois": "1600 ou 1604/1605",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "f/Morte",
+   "antes": "21 November or 23 de novembro de 1682 (aged 77/78 or 82)",
+   "depois": "21 ou 23 de novembro de 1682",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "claude-lorrain",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "t",
+   "antes": "Estado do cliente",
+   "depois": "Estado cliente",
+   "motivo": "título literal"
+  },
+  {
+   "id": "client-state",
+   "onde": "l/0",
+   "antes": "qualquer estado economicamente, politicamente e militarmente subordinado",
+   "depois": "qualquer estado subordinado econômica, política e militarmente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "l/1",
+   "antes": "colônia auto-governada",
+   "depois": "colônia autônoma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "x/0/h",
+   "antes": "Controlando estados na história",
+   "depois": "Estados controladores na história",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "x/1/0",
+   "antes": "mas o mais notável foram o Canato",
+   "depois": "mas os mais notáveis foram o Canato",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "x/1/0",
+   "antes": "Sharifado de Meca",
+   "depois": "Xarifado de Meca",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "client-state",
+   "onde": "x/2/0",
+   "antes": "(e em menor grau austríaco Habsburgo) contra Stanislaw I, influenciado pela França e pela Suécia, mais tarde permanecendo no poder com amplo apoio russo.",
+   "depois": "(e, em menor grau, da Áustria dos Habsburgos) contra Estanislau I, apoiado pela França e pela Suécia, e depois se mantiveram no poder com amplo apoio russo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "client-state",
+   "onde": "x/4/0",
+   "antes": "ou Françafrique sobre",
+   "depois": "conhecida como Françafrique, sobre",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/0",
+   "antes": "21 de novembro de 1894 13 de julho de 1979",
+   "depois": "21 de novembro de 1894 – 13 de julho de 1979",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/0",
+   "antes": "em A Divina Dama de Frank Lloyd (1929)",
+   "depois": "em The Divine Lady (1929), de Frank Lloyd",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/1",
+   "antes": "Originário do Texas",
+   "depois": "Natural do Texas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/1",
+   "antes": "ela começou a produzir filmes executivos e atuou como produtora em Déclassée e Classified de 1925, em ambos os quais ela estrelou.",
+   "depois": "ela passou a atuar também como produtora executiva, função que exerceu em Déclassée e Classified, ambos de 1925 e ambos estrelados por ela.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/2",
+   "antes": "a carreira cinematográfica de Griffith diminuiu, embora ela tivesse performances de liderança em Outcast (1928) e no drama The Garden of Eden (também 1928)",
+   "depois": "a carreira de Griffith no cinema declinou, embora ela tenha feito papéis principais em Outcast (1928) e no drama The Garden of Eden (também de 1928)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/2",
+   "antes": "por sua atuação em A Dama Divina. Ela estrelou Lilies of the Field, um remake do filme de 1924 no qual ela também estrelou.",
+   "depois": "por sua atuação em The Divine Lady. Estrelou também Lilies of the Field, refilmagem de um filme de 1924 em que ela própria atuara.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/2",
+   "antes": "Ela apareceu como protagonista em Lily Christine (1932) dois anos depois.",
+   "depois": "Mesmo assim, dois anos depois ela foi a protagonista de Lily Christine (1932).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/3",
+   "antes": "bem como aventurando-se em imóveis, nos quais ela começou a investir na década de 1920. Casou-se com seu terceiro marido, o dono de Washington Redskins,",
+   "depois": "e se aventurando no ramo imobiliário, no qual começara a investir na década de 1920. Casou-se com seu terceiro marido, o dono do time de futebol americano Washington Redskins,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/3",
+   "antes": "Um filme biográfico sobre Griffith foi lançado em 1963 intitulado \"Condição Delicada do Papa\", baseado em suas memórias de 1952 e focando na relação entre ela e seu pai.",
+   "depois": "Em 1963 foi lançado o filme Papa's Delicate Condition, baseado em suas memórias de 1952 e centrado na relação dela com o pai.",
+   "motivo": "Papa = papai, não o papa"
+  },
+  {
+   "id": "corinne-griffith",
+   "onde": "l/3",
+   "antes": "onde morreu pouco depois de um ataque cardíaco",
+   "depois": "onde morreu pouco depois, de um ataque cardíaco",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cornel-wilde",
+   "onde": "l/0",
+   "antes": "e em meados da década ele era um grande líder. Ele foi indicado ao Oscar de Melhor Ator por sua atuação em A Song to Remember de 1945.",
+   "depois": "e em meados da década já era um galã de primeiro plano. Foi indicado ao Oscar de Melhor Ator por sua atuação em A Song to Remember (1945).",
+   "motivo": "leading man"
+  },
+  {
+   "id": "cornel-wilde",
+   "onde": "l/1",
+   "antes": "Na década de 1950, ele se mudou para escrever, produzir e dirigir filmes, e ainda continuou sua carreira como ator. Seus notáveis esforços de direção incluíram",
+   "depois": "Na década de 1950, passou também a escrever, produzir e dirigir filmes, sem abandonar a carreira de ator. Entre os filmes que dirigiu destacam-se",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cornel-wilde",
+   "onde": "l/1",
+   "antes": "Ele também entrou em composições durante sua carreira.",
+   "depois": "Ao longo da carreira, também se arriscou como compositor.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "l/0",
+   "antes": "de cerca de 30 a.C. que culminou",
+   "depois": "de cerca de 133 a.C. a 30 a.C., que culminou",
+   "motivo": "período truncado; base: c. 133 BC to 30 BC (133 a.C. confirmado no próprio verbete, tribunato de Tibério Graco)"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "l/1",
+   "antes": "a crescente desigualdade entre riqueza e terra, e o conflito de classes entre a aristocracia tradicional (optamos)",
+   "depois": "a crescente desigualdade de riqueza e de terras e o conflito de classes entre a aristocracia tradicional (os optimates)",
+   "motivo": "optimates traduzido como verbo"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "l/1",
+   "antes": "Esses fatores foram agravados ao longo do tempo, como líderes como Marius, Sulla, Pompeu e Júlio César estabeleceram exércitos pessoalmente dedicados a eles, em vez do Estado.",
+   "depois": "Esses fatores se agravaram com o tempo, à medida que líderes como Mário, Sula, Pompeu e Júlio César formaram exércitos leais a eles pessoalmente, e não ao Estado.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "l/2",
+   "antes": "pelo contemporâneo Sallust, o moderno Edward Gibbon, e outros de suas respectivas escolas",
+   "depois": "por Salústio, autor da época, pelo moderno Edward Gibbon e por outros de suas respectivas escolas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "l/2",
+   "antes": "res publica - a coisa essencial do povo - os pobres e marginalizados não podem ser responsabilizados por tentar reparar suas queixas legítimas e legais.",
+   "depois": "res publica (a \"coisa do povo\"), os pobres e marginalizados não podem ser culpados por buscar reparação para suas queixas legítimas e legais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-roman-republic",
+   "onde": "x/0/0",
+   "antes": "O objetivo principal de Gracchus era reforma agrária e ele foi bem sucedido em aprovar legislação para persegui-lo. A legislação de Gracchus desafiaria o poder sócio-político da velha aristocracia, além de corroer seus interesses econômicos.",
+   "depois": "O objetivo principal de Graco era a reforma agrária, e ele conseguiu aprovar leis para promovê-la. A legislação de Graco desafiava o poder sociopolítico da velha aristocracia, além de corroer seus interesses econômicos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crossfire",
+   "onde": "l/0",
+   "antes": "onde o antissemitismo é um fator motivador",
+   "depois": "em que o antissemitismo é o motivo do crime",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crossfire",
+   "onde": "l/1",
+   "antes": "Embora produzido por especialistas em filmes B, RKO Pictures, o filme provou ser um sucesso crítico e comercial e foi indicado para cinco Oscars",
+   "depois": "Embora produzido pela RKO Pictures, especialista em filmes B, o filme foi um sucesso de crítica e de público e recebeu cinco indicações ao Oscar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crossfire",
+   "onde": "x/0/0",
+   "antes": "sua companheira, Miss Lewis,",
+   "depois": "sua acompanhante, a srta. Lewis,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crossfire",
+   "onde": "x/1/0",
+   "antes": "Foi um retrato de prestígio durante",
+   "depois": "Foi um filme de prestígio, feito durante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/0",
+   "antes": "as pessoas são animais de raciocínio, e o propósito da vida e o caminho para ganhar felicidade é alcançar a virtude",
+   "depois": "as pessoas são animais racionais, e o propósito da vida e o caminho para a felicidade é alcançar a virtude",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/0",
+   "antes": "vivendo de forma simples e descaradamente livre de restrições sociais. Os cínicos rejeitaram todos os desejos convencionais de riqueza, poder, prazer, glória, reconhecimento social, conformidade e posses mundanas e até mesmo desrespeitaram tais convenções abertamente e de forma irônica em público.",
+   "depois": "vivendo de forma simples e sem vergonha alguma, livre das convenções sociais. Os cínicos rejeitavam todos os desejos convencionais de riqueza, poder, prazer, glória, reconhecimento social, conformismo e bens materiais, e chegavam a desafiar essas convenções abertamente, em público e com zombaria.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/1",
+   "antes": "no final dos anos 400 a.C..",
+   "depois": "no fim do século 5 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/1",
+   "antes": "que deu uma grande fortuna para que ele pudesse viver",
+   "depois": "que abriu mão de uma grande fortuna para poder viver",
+   "motivo": "gave away"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/2",
+   "antes": "após o século III a.C., mas experimentou um renascimento com a ascensão do Império Romano no século I.",
+   "depois": "após o século 3 a.C., mas renasceu com a ascensão do Império Romano, no século 1.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/2",
+   "antes": "e idéias ascéticas",
+   "depois": "e ideias ascéticas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cynicism-philosophy",
+   "onde": "l/2",
+   "antes": "No século XIX, a ênfase nos aspectos negativos da filosofia cínica levou à compreensão moderna do cinismo para significar uma atitude",
+   "depois": "No século 19, a ênfase nos aspectos negativos da filosofia cínica levou ao sentido moderno da palavra cinismo: uma atitude",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dale-robertson",
+   "onde": "l/0",
+   "antes": "Ele era muitas vezes apresentado como um herói ocidental enganador e modesto. De 1968 a 1970, Robertson foi o quarto e último apresentador da série de antologia Dias do Vale da Morte.",
+   "depois": "Ele era muitas vezes apresentado como um herói de faroeste modesto e mais ponderado do que aparentava. De 1968 a 1970, Robertson foi o quarto e último apresentador da série de antologia Death Valley Days.",
+   "motivo": "base: deceptively thoughtful and modest Western hero; título não confirmado"
+  },
+  {
+   "id": "dale-robertson",
+   "onde": "l/0",
+   "antes": "atuou em filmes e programas de televisão ocidentais - bem mais de 60 títulos no total.",
+   "depois": "atuou em filmes e programas de televisão de faroeste: bem mais de 60 títulos no total.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dale-robertson",
+   "onde": "x/0/0",
+   "antes": "Nascido em 1923 para Melvin e Vervel Robertson em Harrah, Oklahoma, Robertson lutou como boxeador profissional enquanto se matriculava na Academia Militar de Oklahoma em Claremore.",
+   "depois": "Filho de Melvin e Vervel Robertson, nasceu em 1923 em Harrah, Oklahoma. Lutou boxe profissionalmente enquanto estudava na Academia Militar de Oklahoma, em Claremore.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/0",
+   "antes": "Dario III (- 330 a.C.) foi o décimo terceiro e último rei aquemênida dos reis da Pérsia, reinando de 336 a.C. até sua morte em 330 a.C..",
+   "depois": "Dario III (c. 380 a.C. – 330 a.C.) foi o décimo terceiro e último rei aquemênida da Pérsia, reinando de 336 a.C. até sua morte, em 330 a.C.",
+   "motivo": "parêntese vazio (data da ficha)"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/1",
+   "antes": "ele foi supostamente uma figura obscura",
+   "depois": "ele teria sido uma figura obscura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/1",
+   "antes": "na década de 350 a.C..",
+   "depois": "na década de 350 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/1",
+   "antes": "Ele só reinou por alguns anos, até que Bagoas o envenenou também. Darius foi posteriormente instalado no trono e logo forçou Bagoas a beber seu veneno depois de descobrir que o eunuco tinha planejado envenená-lo também.",
+   "depois": "Arses reinou apenas alguns anos, até que Bagoas o envenenou também. Dario foi então posto no trono e logo obrigou Bagoas a beber o próprio veneno, ao descobrir que o eunuco planejava envenená-lo também.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/2",
+   "antes": "pelo fogo em 330 a.C.. Com o Império Persa agora efetivamente sob o controle de Alexander, Alexander decidiu perseguir Darius.",
+   "depois": "pelo fogo, em 330 a.C. Com o Império Persa praticamente sob seu controle, Alexandre decidiu perseguir Dario.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "l/2",
+   "antes": "seu parente Bessus, que também era o sátrapa de Bactria.",
+   "depois": "seu parente Besso, que também era o sátrapa da Báctria.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "f/Nascimento",
+   "antes": "c. 380 BC",
+   "depois": "c. 380 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "darius-iii",
+   "onde": "f/Morte",
+   "antes": "July 330 BC (aged approximately 50)",
+   "depois": "julho de 330 a.C. (cerca de 50 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "l/1",
+   "antes": "do romance Dickens",
+   "depois": "do romance de Dickens",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "l/1",
+   "antes": "(e o não creditado Lenore J. Coffee)",
+   "depois": "(e da não creditada Lenore J. Coffee)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "l/2",
+   "antes": "O romance foi adaptado para três versões de filmes mudos antes disso, a primeira produção de som.",
+   "depois": "O romance já fora adaptado três vezes no cinema mudo; esta foi a primeira versão sonora.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "x/0/0",
+   "antes": "Ele encontra apoio válido em sua mãe e empregada Peggotty.",
+   "depois": "Ele encontra apoio na mãe e na criada Peggotty.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "x/0/0",
+   "antes": "e recebe sua irmã em casa; ela prova ser ainda mais insensível do que seu irmão.",
+   "depois": "que traz a irmã para morar com eles; ela se revela ainda mais insensível do que o irmão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "f/Roteiro",
+   "antes": "Lenore J. Coffee (uncredited)",
+   "depois": "Lenore J. Coffee (não creditada)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "david-copperfield-2",
+   "onde": "f/Música",
+   "antes": "William Axt (uncredited)",
+   "depois": "William Axt (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "delmer-daves",
+   "onde": "l/0",
+   "antes": "foi um roteirista, diretor de cinema e produtor de cinema americano. Ele trabalhou em muitos gêneros, incluindo filmes noir e guerra, mas ele é mais conhecido por seus filmes ocidentais, especialmente Broken Arrow (1950), The Last Wagon (1956), 3:10 para Yuma (1957)",
+   "depois": "foi um roteirista, diretor e produtor de cinema americano. Trabalhou em muitos gêneros, incluindo o filme noir e o filme de guerra, mas é mais conhecido por seus faroestes, especialmente Broken Arrow (1950), The Last Wagon (1956), 3:10 to Yuma (1957)",
+   "motivo": "westerns; título traduzido literalmente"
+  },
+  {
+   "id": "delmer-daves",
+   "onde": "l/0",
+   "antes": "Ele foi obrigado a trabalhar exclusivamente em filmes baseados em estúdio após problemas cardíacos em 1959, um dos quais, A Summer Place (1959), foi um enorme sucesso comercial.",
+   "depois": "Depois de problemas cardíacos em 1959, passou a trabalhar apenas em filmes rodados em estúdio; um deles, A Summer Place (1959), foi um enorme sucesso comercial.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "delmer-daves",
+   "onde": "l/1",
+   "antes": "Daves trabalhou com alguns dos jogadores mais conhecidos de seu tempo, incluindo estrelas estabelecidas como",
+   "depois": "Daves trabalhou com alguns dos atores mais conhecidos de seu tempo, incluindo astros consagrados como",
+   "motivo": "players = atores"
+  },
+  {
+   "id": "delmer-daves",
+   "onde": "l/1",
+   "antes": "as carreiras de jogadores promissores",
+   "depois": "as carreiras de atores promissores",
+   "motivo": "tradução"
+  },
+  {
+   "id": "destination-tokyo",
+   "onde": "l/0",
+   "antes": "Destino Tóquio é um filme de guerra submarino americano preto e branco de 1943. O filme foi dirigido por Delmer Daves em sua estréia na direção, e o roteiro foi escrito por Daves e Albert Maltz, baseado em uma história original do ex-submarino Steve Fisher. O filme é estrelado por Cary Grant e John Garfield e apresenta Dane Clark, Robert Hutton e Warner Anderson, junto com John Ridgely, Alan Hale Sr. e William Prince.",
+   "depois": "Destination Tokyo é um filme de guerra americano de 1943, em preto e branco, passado a bordo de um submarino. Foi o filme de estreia de Delmer Daves na direção, e o roteiro foi escrito por Daves e Albert Maltz, com base numa história original do ex-submarinista Steve Fisher. É estrelado por Cary Grant e John Garfield, com Dane Clark, Robert Hutton e Warner Anderson, além de John Ridgely, Alan Hale Sr. e William Prince.",
+   "motivo": "título traduzido sem confirmação; ex-submarino"
+  },
+  {
+   "id": "destination-tokyo",
+   "onde": "l/1",
+   "antes": "Destino Tóquio tem sido chamado de \"o avô de filmes submarinos como",
+   "depois": "Destination Tokyo já foi chamado de \"o avô dos filmes de submarino, como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "destination-tokyo",
+   "onde": "l/2",
+   "antes": "o filme foi usado como propaganda para aumentar o moral de volta para casa e para atrair jovens para se juntar ao Serviço de Submarino da Marinha dos EUA.",
+   "depois": "o filme foi usado como propaganda para elevar o moral da população no país e atrair jovens para a força de submarinos da Marinha dos EUA.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "destination-tokyo",
+   "onde": "x/0/0",
+   "antes": "Destino Tóquio estreou em Pittsburgh em 15 de dezembro de 1943, como um benefício para crianças aleijadas. De acordo com registros da Warner Bros., ganhou US$ 3.237.000 no mercado interno e US$ 1.307 mil no mercado internacional.",
+   "depois": "Destination Tokyo estreou em Pittsburgh em 15 de dezembro de 1943, numa sessão beneficente em favor de crianças com deficiência. Segundo registros da Warner Bros., rendeu US$ 3.237.000 nos Estados Unidos e US$ 1.307.000 no exterior.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "destination-tokyo",
+   "onde": "x/1/0",
+   "antes": "por sua história original para Destino Tóquio.",
+   "depois": "por sua história original para Destination Tokyo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dillinger",
+   "onde": "l/1",
+   "antes": "O filme B foi filmado em preto e branco e apresenta um assalto a banco com bomba de fumaça editado no filme de 1937, do filme de Fritz Lang, You Only Live Once. O filme foi lançado em DVD pela Warner Bros. para o filme Noir Classic Collections 2 em 2005, embora o filme geralmente não seja considerado como sendo filme noir.",
+   "depois": "Filme B rodado em preto e branco, inclui uma cena de assalto a banco com bomba de fumaça tirada de You Only Live Once (1937), de Fritz Lang. Foi lançado em DVD pela Warner Bros. em 2005, na coleção Film Noir Classic Collection 2, embora em geral não seja considerado um filme noir.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dillinger",
+   "onde": "x/0/0",
+   "antes": "Philip Yordan era um escritor emergente",
+   "depois": "Philip Yordan era um roteirista em ascensão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dillinger",
+   "onde": "x/0/0",
+   "antes": "mas não podiam oferecer a taxa regular de Beck",
+   "depois": "mas não podiam pagar o cachê habitual de Beck",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dillinger",
+   "onde": "x/0/0",
+   "antes": "depois de trabalhar em três roteiros filmados para os Reis. Ele escreveu o último desses roteiros, Quando Estranhos Casam,",
+   "depois": "depois de ter feito três roteiros filmados pelos King. Escreveu o último deles, When Strangers Marry,",
+   "motivo": "King traduzido como Reis; título"
+  },
+  {
+   "id": "dillinger",
+   "onde": "x/0/0",
+   "antes": "com o roteiro de Dillinger como ele esperava dirigi-lo.",
+   "depois": "com o roteiro de Dillinger, pois esperava dirigi-lo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dillinger",
+   "onde": "f/Produção",
+   "antes": "Frank and Maurice King",
+   "depois": "Frank e Maurice King",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "l/0",
+   "antes": "Doutor Vizinho é um filme mudo americano de 1916, melodrama preto e branco. O filme foi dirigido por Lloyd B. Carleton. É estrelado por Hobart Bosworth e Dorothy Davenport e Emory Johnson em papéis principais.",
+   "depois": "Doctor Neighbor é um melodrama mudo americano de 1916, em preto e branco, dirigido por Lloyd B. Carleton. Os papéis principais são de Hobart Bosworth, Dorothy Davenport e Emory Johnson.",
+   "motivo": "sobrenome Neighbor traduzido"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "l/2",
+   "antes": "em 1o de maio de 1916",
+   "depois": "em 1º de maio de 1916",
+   "motivo": "tradução"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "x/0/0",
+   "antes": "Ele construiu vasto conhecimento médico através de seus anos de prática",
+   "depois": "Acumulou vasto conhecimento médico em seus anos de prática",
+   "motivo": "tradução"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "x/0/0",
+   "antes": "Sua ala, Hazel Rogers,",
+   "depois": "Sua tutelada, Hazel Rogers,",
+   "motivo": "falso cognato ward"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "x/0/0",
+   "antes": "A Dra. Vizinha é a guardiã da fortuna de Hazel até que ela complete 21 anos. No caso de sua morte, o médico se tornaria o herdeiro da propriedade.",
+   "depois": "O dr. Neighbor é o guardião da fortuna de Hazel até que ela complete 21 anos. Se ela morrer, o médico herdará a fortuna.",
+   "motivo": "nome e gênero trocados"
+  },
+  {
+   "id": "doctor-neighbor",
+   "onde": "f/Idioma",
+   "antes": "Inglês intertitles",
+   "depois": "Inglês (intertítulos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "douglass-dumbrille",
+   "onde": "x/0/0",
+   "antes": "enquanto buscava um interesse em atuar. Ele acabou deixando o banco para o teatro, encontrando trabalho com uma empresa de ações que o levou a Chicago, Illinois, e outro que excursionou pelos Estados Unidos.",
+   "depois": "enquanto cultivava o interesse pela atuação. Por fim, trocou o banco pelo teatro e conseguiu trabalho numa companhia de repertório que o levou a Chicago, Illinois, e em outra que excursionou pelos Estados Unidos.",
+   "motivo": "stock company"
+  },
+  {
+   "id": "douglass-dumbrille",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "douglass-dumbrille",
+   "onde": "x/1/0",
+   "antes": "mãe de seu filho John e filha Douglass (Dougie)",
+   "depois": "mãe do filho John e da filha Douglass (Dougie)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "douglass-dumbrille",
+   "onde": "x/1/0",
+   "antes": "Em resposta às críticas ao casamento de maio a dezembro, Dumbrille rejeitou: \"Idade não significa uma coisa detonada.",
+   "depois": "Em resposta às críticas ao casamento, pela grande diferença de idade, Dumbrille respondeu: \"A idade não significa coisa nenhuma.",
+   "motivo": "expressões literais"
+  },
+  {
+   "id": "douglass-dumbrille",
+   "onde": "x/1/0",
+   "antes": "e que poderíamos compartilhá-los melhor.",
+   "depois": "e que era melhor compartilhá-los.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/0",
+   "antes": "Os agricultores neolíticos da Anatólia eram um componente ancestral, identificado pela primeira vez em agricultores da Anatólia (também conhecida como Ásia Menor) no Neolítico, e fora da Europa e do Noroeste da África.",
+   "depois": "\"Agricultores neolíticos da Anatólia\" designa um componente ancestral identificado pela primeira vez em agricultores neolíticos da Anatólia (também conhecida como Ásia Menor).",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/0",
+   "antes": "por causa da falta de DNA humano antigo desde os tempos pré-neolíticos, não se sabia como isso aconteceu até recentemente. No entanto, o DNA antigo mostrou",
+   "depois": "por falta de DNA humano antigo de tempos pré-neolíticos, até pouco tempo não se sabia como isso acontecera. O DNA antigo, porém, mostrou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/1",
+   "antes": "gradualmente se espalharam através da difusão demic norte e oeste,",
+   "depois": "espalharam-se gradualmente para o norte e o oeste por difusão démica,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/2",
+   "antes": "coexistiram e negociaram em alguns locais",
+   "depois": "coexistiram e comerciaram em alguns locais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/2",
+   "antes": "Nos próximos 4.000 anos, a Europa foi transformada em comunidades agrícolas",
+   "depois": "Nos 4.000 anos seguintes, a Europa se transformou num território de comunidades agrícolas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/2",
+   "antes": "pessoas que tinham ascendência ocidental de estepe Herder (WSH)",
+   "depois": "povos com ascendência de pastores das estepes ocidentais (WSH)",
+   "motivo": "Western Steppe Herder"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/2",
+   "antes": "da estepe pontiana",
+   "depois": "da estepe pôntica",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/3",
+   "antes": "(durante o Neolítico B pré-poteriano)",
+   "depois": "(durante o Neolítico Pré-Cerâmico B)",
+   "motivo": "termo técnico"
+  },
+  {
+   "id": "early-european-farmers",
+   "onde": "l/4",
+   "antes": "nas populações européias, ocidentais e norte-africanas",
+   "depois": "nas populações europeias, da Ásia Ocidental e norte-africanas",
+   "motivo": "West Asian"
+  },
+  {
+   "id": "edward-brophy",
+   "onde": "l/0",
+   "antes": "Pequeno de construção, calvície e voz estridente, ele frequentemente retratava policiais e gângsteres burros, sérios e cômicos.",
+   "depois": "Baixo, calvo e de voz estridente, frequentemente interpretava policiais e gângsteres tolos, em papéis sérios ou cômicos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-brophy",
+   "onde": "l/1",
+   "antes": "como o ajudante de The Falcon na série de filmes Tom Conway da década de 1940, e por expressar Timothy Q. Mouse em Dumbo de Walt Disney (1941).",
+   "depois": "como o ajudante do Falcão na série de filmes The Falcon, estrelada por Tom Conway na década de 1940, e por dar voz ao ratinho Timóteo (Timothy Q. Mouse) em Dumbo (1941), de Walt Disney.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-brophy",
+   "onde": "x/0/0",
+   "antes": "em Nova York e frequentou",
+   "depois": "em Nova York, e estudou na",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-brophy",
+   "onde": "x/1/0",
+   "antes": "durante a produção de Dois Rodes Juntos. (Uma fonte disse que Brophy \"morreu enquanto assistia a uma luta de prêmios na televisão.\")",
+   "depois": "durante a produção de Two Rode Together. (Segundo uma fonte, Brophy \"morreu enquanto assistia a uma luta de boxe na televisão\".)",
+   "motivo": "título absurdo"
+  },
+  {
+   "id": "elmer-clifton",
+   "onde": "l/0",
+   "antes": "foi um diretor, roteirista e ator americano desde os primeiros dias de silêncio.",
+   "depois": "foi um diretor, roteirista e ator americano dos primeiros tempos do cinema mudo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "elmer-clifton",
+   "onde": "x/1/0",
+   "antes": "Seu primeiro trabalho solo como diretor foi A Chama da Juventude com Jack Mulhall.",
+   "depois": "Seu primeiro trabalho como diretor solo foi The Flame of Youth, com Jack Mulhall.",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "l/1",
+   "antes": "o papel de Anne de Cleves com Laughton em A Vida Privada de Henry VIII (1933). Seu sucesso em filmes americanos resultou no casal se mudar para Hollywood,",
+   "depois": "o papel de Ana de Cleves, ao lado de Laughton, em The Private Life of Henry VIII (1933). Seu sucesso em filmes americanos levou o casal a se mudar para Hollywood,",
+   "motivo": "nome português; título"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "l/2",
+   "antes": "trouxe seu reconhecimento. Ela desempenhou a liderança em Passport to Destiny (1944) e papéis de apoio através dos anos 1940 e 1950. Ela foi indicada para o Oscar",
+   "depois": "trouxe-lhe reconhecimento. Foi a protagonista de Passport to Destiny (1944) e fez papéis coadjuvantes ao longo das décadas de 1940 e 1950. Foi indicada ao Oscar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "l/2",
+   "antes": "Festa do Pajama (1964), Esse Gato Maldito! (1965) e o Fantasma do Barba Negra (1968). O filme de terror Willard (1971) foi muito bem sucedido, e um de seus últimos papéis foi em Assassinato pela Morte (1976).",
+   "depois": "Pajama Party (1964), That Darn Cat! (1965) e Blackbeard's Ghost (1968). O filme de terror Willard (1971) foi muito bem-sucedido, e um de seus últimos papéis foi em Murder by Death (1976).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "x/0/0",
+   "antes": "Charles Laughton e eu.",
+   "depois": "Charles Laughton and I.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "x/0/0",
+   "antes": "a amiga e co-estrela de Laughton",
+   "depois": "a amiga e colega de elenco de Laughton",
+   "motivo": "tradução"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "x/0/0",
+   "antes": "foi por causa de um aborto fracassado que Lanchester teve no início de sua carreira ao realizar burlescos.",
+   "depois": "era um aborto malfeito a que Lanchester se submetera no início da carreira, quando se apresentava em espetáculos burlescos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "elsa-lanchester",
+   "onde": "x/0/1",
+   "antes": "Em 30 meses, ela sofreu dois derrames, tornando-se totalmente incapacitada. Ela precisava de cuidados constantes e estava confinada ao descanso. Em março de 1986, o Fundo de Cinema e Televisão entrou com pedido para se tornar conservador de Lanchester e de sua propriedade, que foi avaliada em US$ 900 mil.",
+   "depois": "Em 30 meses, sofreu dois derrames e ficou totalmente incapacitada. Precisava de cuidados constantes e estava presa ao leito. Em março de 1986, o Motion Picture & Television Fund pediu à Justiça para se tornar curador de Lanchester e de seus bens, avaliados em US$ 900 mil.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/0",
+   "antes": "Seu trabalho abrange mais de quatro décadas de tela e palco, e seus elogios incluem dois Oscars, três BAFTA Awards, dois Globo de Ouro, e um Primetime Emmy Award, bem como uma nomeação para dois Grammy Awards. Em 2018, ela foi feita uma dama pela rainha Elizabeth II por suas contribuições ao drama.",
+   "depois": "Sua carreira nas telas e nos palcos abrange mais de quatro décadas, e entre seus prêmios estão dois Oscars, três BAFTAs, dois Globos de Ouro e um Emmy do horário nobre, além de indicações a dois Grammys. Em 2018, recebeu da rainha Elizabeth II o título de dama, por sua contribuição às artes dramáticas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/1",
+   "antes": "Nascido nos atores Eric Thompson e Phyllida Law, Thompson foi educada no Newnham College, Cambridge,",
+   "depois": "Filha dos atores Eric Thompson e Phyllida Law, Thompson estudou no Newnham College, em Cambridge,",
+   "motivo": "gênero; sentido"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/1",
+   "antes": "ela estrelou o renascimento do West End do musical \"Me and My Girl\", que foi um avanço em sua carreira. Em 1987, ela ganhou destaque por suas performances",
+   "depois": "ela estrelou a remontagem do musical \"Me and My Girl\" no West End, que marcou uma virada em sua carreira. Em 1987, ganhou destaque por suas atuações",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/1",
+   "antes": "No início dos anos 90, ela frequentemente colaborava com o então marido, ator e diretor",
+   "depois": "No início dos anos 1990, trabalhou muitas vezes com o então marido, o ator e diretor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/2",
+   "antes": "pelos respectivos papéis de governanta de uma grande família em Os Restos do Dia e uma advogada em Em Nome do Pai, tornando-se um dos poucos atores a alcançar esse feito. Thompson escreveu e estrelou Sense and Sensible (1995)",
+   "depois": "pelos papéis de governanta de uma grande mansão em The Remains of the Day e de advogada em Em Nome do Pai, tornando-se uma das poucas pessoas a alcançar esse feito. Thompson escreveu e estrelou Sense and Sensibility (1995)",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/2",
+   "antes": "Mais elogios da crítica vieram",
+   "depois": "Outros elogios da crítica vieram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/3",
+   "antes": "Outros créditos notáveis do filme incluem",
+   "depois": "Entre seus outros filmes de destaque estão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emma-thompson",
+   "onde": "l/3",
+   "antes": "em uma produção do Lincoln Center de Stephen Sondheim, Sweeney Todd: O Barbeiro Demônio de Fleet Street em 2014. Autorizado pelos editores de Beatrix Potter, Thompson também escreveu três livros infantis de Peter Rabbit.",
+   "depois": "numa montagem do Lincoln Center de Sweeney Todd: The Demon Barber of Fleet Street, de Stephen Sondheim, em 2014. Com autorização dos editores de Beatrix Potter, escreveu também três livros infantis com o personagem Pedro Coelho (Peter Rabbit).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "t",
+   "antes": "Eudoxo de Cnidus",
+   "depois": "Eudoxo de Cnido",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "l/0",
+   "antes": "Eudoxos ho Knídios (em grego: Eudoxos ho Knídios) foi um astrônomo, matemático, médico e legislador grego. Ele era um estudante de Archytas e Platão. Todos os seus trabalhos originais estão perdidos, embora alguns fragmentos estejam preservados nos comentários de Hiparco sobre os fenômenos de Arato e Eudoxo. Esféricos de Teodósio da Bitínia podem ser baseados em um trabalho de Eudoxo.",
+   "depois": "Eudoxo de Cnido (em grego: Eúdoxos ho Knídios) foi um astrônomo, matemático, médico e legislador grego. Foi aluno de Arquitas e de Platão. Todas as suas obras originais se perderam, embora alguns fragmentos se conservem nos Comentários sobre os Fenômenos de Arato e Eudoxo, de Hiparco. A Esférica, de Teodósio da Bitínia, talvez se baseie numa obra de Eudoxo.",
+   "motivo": "nome repetido; formas portuguesas"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "x/0/0",
+   "antes": "Eudoxus, filho de Ésquines, nasceu e morreu em Cnidus (também transliterado Knidos), uma cidade na costa sudoeste da Anatólia. Os anos de nascimento e morte de Eudoxus não são totalmente conhecidos, mas Diógenes Laércio deu vários detalhes biográficos, mencionou que Apolodoro disse que ele atingiu seu auge na 103a Olimpíada (368-365 a.C.), e alegou que ele morreu em seu 53o ano. A partir deste século XIX historiadores matemáticos reconstruído datas de 408-355 a.C., mas os estudiosos do século XX acharam suas escolhas contraditórias e preferem um ano de nascimento de c. 390 a.C.. Seu nome Eudoxus significa \"honrado\" ou \"de boa reputação\" (é, da eu \"bom\" e doxa \"opinião, crença, fama\", análogo ao latim Benedictus).",
+   "depois": "Eudoxo, filho de Ésquines, nasceu e morreu em Cnido (também grafada Knidos), cidade da costa sudoeste da Anatólia. Os anos de seu nascimento e de sua morte não são conhecidos com certeza, mas Diógenes Laércio deu vários dados biográficos: mencionou que, segundo Apolodoro, ele atingiu o auge na 103ª Olimpíada (368-365 a.C.) e afirmou que morreu no 53º ano de vida. A partir disso, historiadores da matemática do século 19 reconstruíram as datas 408-355 a.C., mas estudiosos do século 20 as consideraram contraditórias e preferem situar o nascimento por volta de 390 a.C. Seu nome, Eudoxo, significa \"honrado\" ou \"de boa reputação\" (de eu, \"bom\", e doxa, \"opinião, crença, fama\"), como o latim Benedictus.",
+   "motivo": "frase sem sentido; lixo (é,)"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "x/1/0",
+   "antes": "Identificar o trabalho astronômico de Eudoxus",
+   "depois": "Identificar o trabalho astronômico de Eudoxo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "f/Nascimento",
+   "antes": "c. 390 BC",
+   "depois": "c. 390 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "f/Local de nascimento",
+   "antes": "Cnidus, Anatólia (agora",
+   "depois": "Cnido, Anatólia (hoje",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "f/Morte",
+   "antes": "c. 340 BC (aged c. 50)",
+   "depois": "c. 340 a.C. (c. 50 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "f/Local da morte",
+   "antes": "Cnidus, Anatólia",
+   "depois": "Cnido, Anatólia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eudoxus-of-cnidus",
+   "onde": "f/Conhecido por",
+   "antes": "Kampyle de Eudoxus Esferas concêntricas",
+   "depois": "Campila de Eudoxo; esferas concêntricas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/0",
+   "antes": "Lutou na província da Judéia, resultou na destruição de Jerusalém e do Templo Judaico, deslocamento em massa, apropriação de terras, e a dissolução da política judaica.",
+   "depois": "Travada na província da Judeia, resultou na destruição de Jerusalém e do Templo judaico, em deslocamentos em massa, na apropriação de terras e na dissolução da organização política judaica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/1",
+   "antes": "A Judéia, outrora independente sob os Hasmoneans, caiu na República Romana no primeiro século aC. Inicialmente um reino cliente, mais tarde se tornou uma província diretamente governada, marcada pelo governo de governadores opressivos,",
+   "depois": "A Judeia, outrora independente sob os asmoneus, caiu sob o domínio da República Romana no século 1 a.C. Inicialmente um reino cliente, mais tarde tornou-se uma província governada diretamente, marcada por governadores opressivos,",
+   "motivo": "inglês solto; repetição"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/1",
+   "antes": "sinagoga de Cesaréia. As tensões aumentaram quando o governador Gessius Florus",
+   "depois": "sinagoga de Cesareia. As tensões aumentaram quando o governador Géssio Floro",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/2",
+   "antes": "Cestius Gallus, o governador da Síria, invadiu a Judéia, mas foi derrotado em Bethoron",
+   "depois": "Céstio Galo, o governador da Síria, invadiu a Judeia, mas foi derrotado em Bete-Horom",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/2",
+   "antes": "invadindo a Galiléia e capturando Yodfat, Taichéa e Gamla",
+   "depois": "invadindo a Galileia e tomando Jotapata, Tariqueia e Gamla",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/2",
+   "antes": "e a cidade caiu no que acabou se tornando uma guerra de facções de três vias entre Eleazar ben Simon, John de Gischala e Simon bar Giora. Depois que Vespasiano subjugou a maior parte da província, o caos após a morte de Nero levou legiões a proclamá-lo imperador, levando sua partida para Roma.",
+   "depois": "e a cidade mergulhou numa guerra entre três facções, lideradas por Eleazar ben Simão, João de Giscala e Simão bar Giora. Depois que Vespasiano subjugou a maior parte da província, o caos que se seguiu à morte de Nero levou legiões a proclamá-lo imperador, e ele partiu para Roma.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/2",
+   "antes": "e Legio X Fretensis permaneceu",
+   "depois": "e a Legio X Fretensis permaneceu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/3",
+   "antes": "como ele se adaptou à realidade pós-Templo",
+   "depois": "à medida que este se adaptava à realidade sem o Templo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "l/3",
+   "antes": "a nova dinastia Flaviana",
+   "depois": "a nova dinastia flaviana",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "f/Data",
+   "antes": "66–73/74 CE",
+   "depois": "66–73/74 d.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "l/0",
+   "antes": "e foi pensado para ser o primeiro ator de cinema a ser nomeado publicamente até que as evidências publicadas em 2019 indicou que a primeira estrela de cinema nomeado foi o ator francês Max Linder.",
+   "depois": "e por muito tempo foi considerada a primeira pessoa do cinema a ter o nome divulgado ao público, até que provas publicadas em 2019 indicaram que esse primeiro astro identificado pelo nome foi o ator francês Max Linder.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "l/0",
+   "antes": "como uma das principais mulheres em filmes mudos da Biograph Company",
+   "depois": "como uma das principais atrizes dos filmes mudos da Biograph Company",
+   "motivo": "tradução"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "l/0",
+   "antes": "Fora de sua carreira no cinema, ela é mais conhecida por inventar o carro e os sinais de freio.",
+   "depois": "Fora do cinema, é mais conhecida por ter inventado o sinal de direção e o sinal de freio para automóveis.",
+   "motivo": "frase absurda: inventar o carro"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "x/0/0",
+   "antes": "Lawrence foi um dos vários pioneiros canadenses na indústria cinematográfica que foram atraídos",
+   "depois": "Lawrence foi uma entre os vários pioneiros canadenses da indústria cinematográfica atraídos",
+   "motivo": "gênero"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "x/0/0",
+   "antes": "mas ela não teve sucesso. No entanto,",
+   "depois": "sem sucesso. No entanto,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "florence-lawrence",
+   "onde": "x/0/0",
+   "antes": "Ela conseguiu o papel porque sabia como montar um cavalo. Ela e a mãe receberam peças e foram pagos cinco dólares por dia por duas semanas de filmagens ao ar livre em climas frios.",
+   "depois": "Conseguiu o papel porque sabia montar a cavalo. Ela e a mãe ganharam papéis e receberam cinco dólares por dia por duas semanas de filmagens ao ar livre, no frio.",
+   "motivo": "parts = papéis"
+  },
+  {
+   "id": "flying-tigers",
+   "onde": "l/0",
+   "antes": "Tigres Voadores (também conhecido como Tigres Voadores) Yank Over Singapore e Yanks Over the Burma Road) é um drama de 1942 americano de filmes de guerra em preto e branco da Republic Pictures,",
+   "depois": "Flying Tigers (também conhecido como Yank Over Singapore e Yanks Over the Burma Road) é um drama de guerra americano de 1942, em preto e branco, da Republic Pictures,",
+   "motivo": "parênteses quebrados; título traduzido sem confirmação"
+  },
+  {
+   "id": "flying-tigers",
+   "onde": "l/1",
+   "antes": "Tigres Voadores dramatizam as façanhas do Grupo de Voluntários Americanos (AVG), americanos que lutaram contra os japoneses na China durante a Segunda Guerra Mundial. O filme retrata-os como lutando antes da entrada dos EUA na guerra, mas, na verdade, eles não viram ação até depois do ataque a Pearl Harbor. É um filme de propaganda em tempo de guerra que foi bem recebido por uma audiência dos anos 1940 procurando por um \"bandeira\" patriótico.",
+   "depois": "Flying Tigers dramatiza as façanhas do Grupo de Voluntários Americanos (AVG), americanos que lutaram contra os japoneses na China durante a Segunda Guerra Mundial. O filme os mostra combatendo antes da entrada dos EUA na guerra, mas, na verdade, eles só entraram em ação depois do ataque a Pearl Harbor. É um filme de propaganda de guerra, bem recebido por um público dos anos 1940 ávido por obras patrióticas.",
+   "motivo": "audiência; flag-waver"
+  },
+  {
+   "id": "flying-tigers",
+   "onde": "x/0/0",
+   "antes": "Os pilotos são um bando misto,",
+   "depois": "Os pilotos formam um grupo heterogêneo,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "foederati",
+   "onde": "l/0",
+   "antes": "o termo identificou os socii, mas durante o Império Romano, foi usado para descrever estados estrangeiros, reinos clientes ou tribos bárbaras para os quais o império forneceu benefícios",
+   "depois": "o termo designava os socii; durante o Império Romano, passou a descrever estados estrangeiros, reinos clientes ou tribos bárbaras aos quais o império concedia benefícios",
+   "motivo": "tradução"
+  },
+  {
+   "id": "foederati",
+   "onde": "x/0/0",
+   "antes": "O atrito entre as obrigações do tratado sem os benefícios correspondentes da romanidade levou à Guerra Social",
+   "depois": "O atrito causado por obrigações de tratado sem os benefícios correspondentes da condição de romano levou à Guerra Social",
+   "motivo": "tradução"
+  },
+  {
+   "id": "foederati",
+   "onde": "x/0/0",
+   "antes": "(Heraclea e Nápoles). Outros federati estavam fora da Itália romana, como Gades (Cádiz)",
+   "depois": "(caso de Heracleia e Nápoles). Outros foederati ficavam fora da Itália romana, como Gades (Cádis)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "foederati",
+   "onde": "x/1/0",
+   "antes": "O termo feederati tinha seu uso e significado estendido pela prática romana de subsidiar tribos bárbaras inteiras, como os francos, vândalos, alanos, hunos e visigodos, sendo o último o mais conhecido, em troca de fornecer guerreiros para lutar nos exércitos romanos. Alaric, comecei sua carreira liderando um bando de inimigos góticos.",
+   "depois": "O uso e o sentido do termo foederati se ampliaram com a prática romana de subsidiar tribos bárbaras inteiras, como os francos, os vândalos, os alanos, os hunos e, o caso mais conhecido, os visigodos, em troca de guerreiros para os exércitos romanos. Alarico I começou a carreira à frente de um bando de foederati godos.",
+   "motivo": "base: Alaric I ... Gothic foederati"
+  },
+  {
+   "id": "first-jewish-roman-war",
+   "onde": "t",
+   "antes": "Primeira guerra judaico-romana",
+   "depois": "Primeira Guerra Judaico-Romana",
+   "motivo": "maiúsculas de nome de guerra"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "claude-lorrain",
+  "client-state",
+  "corinne-griffith",
+  "cornel-wilde",
+  "crisis-of-the-roman-republic",
+  "crossfire",
+  "cynicism-philosophy",
+  "dale-robertson",
+  "darius-iii",
+  "david-copperfield-2",
+  "delmer-daves",
+  "destination-tokyo",
+  "dillinger",
+  "doctor-neighbor",
+  "douglass-dumbrille",
+  "early-european-farmers",
+  "edward-brophy",
+  "elmer-clifton",
+  "elsa-lanchester",
+  "emma-thompson",
+  "eudoxus-of-cnidus",
+  "first-jewish-roman-war",
+  "florence-lawrence",
+  "flying-tigers",
+  "foederati"
+ ]
+}
