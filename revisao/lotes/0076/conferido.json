@@ -1,0 +1,1206 @@
+{
+ "edicoes": [
+  {
+   "id": "ethel-clayton",
+   "onde": "x/0/0",
+   "antes": "Nascido em",
+   "depois": "Nascida em",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/1/0",
+   "antes": "Clayton estreou no palco como um profissional como membro do coro em",
+   "depois": "Clayton estreou profissionalmente no palco como corista em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/1/1",
+   "antes": "seus créditos na Broadway incluem Fancy Free (1918), Você está apaixonado (1917), Ninguém em casa (1915), A Canário Vermelho (1914), O Bruto (1912), e Seu nome na porta (1909).",
+   "depois": "seus créditos na Broadway incluem *Fancy Free* (1918), *You're in Love* (1917), *Nobody Home* (1915), *The Red Canary* (1914), *The Brute* (1912) e *His Name on the Door* (1909).",
+   "motivo": "títulos traduzidos ao pé da letra; volta ao original"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/1/1",
+   "antes": "revues musicais como Ziegfeld Follies de 1911",
+   "depois": "revistas musicais como as *Ziegfeld Follies* de 1911",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/2/0",
+   "antes": "W.L. Rucker, deitasse 316 pérolas",
+   "depois": "W.L. Rucker, devolvesse 316 pérolas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/2/0",
+   "antes": "confiadas a Rucker para arrecadar dinheiro. O acordo foi fechado e ele se recusou a devolver as jóias.",
+   "depois": "confiadas a Rucker para levantar dinheiro. Ele se recusou a devolver as joias.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/3/0",
+   "antes": "Clayton foi casado com o ator-diretor Joseph Kaufman até sua morte em 1918 na epidemia de gripe espanhola. Mais tarde, ela se casou com o ator de cinema mudo e ex-estrela Ian Keith duas vezes e eles se divorciaram duas vezes.",
+   "depois": "Clayton foi casada com o ator e diretor Joseph Kaufman até a morte dele, em 1918, na epidemia de gripe espanhola. Mais tarde, casou-se duas vezes com o ator de cinema mudo e ex-astro Ian Keith, e duas vezes se divorciaram.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "f/Cônjuge",
+   "antes": "Joseph Kaufman (m. 1915; died 1918), Ian Keith",
+   "depois": "Joseph Kaufman (casados em 1915; ele morreu em 1918), Ian Keith",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "evelyn-ankers",
+   "onde": "l/0",
+   "antes": "foi uma atriz britânica-americana que muitas vezes interpretou variações sobre o papel da jovem líder culta em muitos filmes de terror americanos durante a década de 1940, mais notavelmente O Homem Lobo (1941), ao lado de Lon Chaney Jr., um parceiro de tela freq ente.",
+   "depois": "foi uma atriz britânico-americana que interpretou muitas vezes variações do papel da mocinha refinada em filmes de terror americanos da década de 1940, sobretudo O Homem Lobo (1941), ao lado de Lon Chaney Jr., seu parceiro frequente de cena.",
+   "motivo": "tradução; ajustado pelo conferente"
+  },
+  {
+   "id": "evelyn-ankers",
+   "onde": "x/0/0",
+   "antes": "Sua família estava nas montanhas dos Andes, enquanto",
+   "depois": "Sua família estava nos Andes, enquanto",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-ankers",
+   "onde": "x/0/0",
+   "antes": "\"Eu estive lá por dois anos, e a pior atriz de toda a academia.\"",
+   "depois": "\"Fiquei lá dois anos, e fui a pior atriz de toda a academia.\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-ankers",
+   "onde": "x/1/0",
+   "antes": "O casal teve um filho, Diana Denning (mais tarde Dwyer). Ankers mudou-se para o Havaí quando o marido aceitou o papel de governador no Havaí por 5-0.",
+   "depois": "O casal teve uma filha, Diana Denning (mais tarde Dwyer). Ankers mudou-se para o Havaí quando o marido aceitou o papel de governador na série Havaí 5-0.",
+   "motivo": "filho > filha; frase sem sentido"
+  },
+  {
+   "id": "evelyn-ankers",
+   "onde": "x/1/1",
+   "antes": "Ankers tornou-se um cidadão americano",
+   "depois": "Ankers tornou-se cidadã americana",
+   "motivo": "gênero"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/0",
+   "antes": "no início do século XX.",
+   "depois": "no início do século 20.",
+   "motivo": "século"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/1",
+   "antes": "Nesbit era frequentemente fotografado",
+   "depois": "Nesbit era frequentemente fotografada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/1",
+   "antes": "Ela começou a modelar quando",
+   "depois": "Ela começou a posar quando",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/2",
+   "antes": "inicialmente como dançarina de coro antes de se tornar uma estrela em destaque.",
+   "depois": "primeiro como corista, antes de se tornar uma estrela.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/2",
+   "antes": "Thaw atirou e matou White no meio de uma apresentação musical muito assistida no teatro do Madison Square Garden.",
+   "depois": "Thaw matou White a tiros durante um espetáculo musical muito concorrido no teatro do Madison Square Garden.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/3",
+   "antes": "A imprensa chamou o caso resultante de \"Avaliação do Século\", cuja cobertura foi sensacional.",
+   "depois": "A imprensa chamou o processo que se seguiu de \"Julgamento do Século\", e a cobertura foi sensacionalista.",
+   "motivo": "trial = julgamento"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/3",
+   "antes": "quando ela estava se apresentando como uma garota de coro, e que quando ela tinha cerca de 16 anos, ele tinha dado vinho a ela e drogado e depois a estuprou quando ela estava inconsciente.",
+   "depois": "quando ela trabalhava como corista, e que, quando ela tinha cerca de 16 anos, ele lhe deu vinho, drogou-a e a estuprou enquanto ela estava inconsciente.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/3",
+   "antes": "Dizia-se que Thaw matou White em retaliação por suas ações com Nesbit, baseado em sua própria obsessão por ela.",
+   "depois": "Dizia-se que Thaw, obcecado por Nesbit, matou White como vingança pelo que ele havia feito com ela.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/4",
+   "antes": "Thaw foi absolvido por assassinato baseado em uma defesa de insanidade.",
+   "depois": "Thaw foi absolvido do assassinato com base na alegação de insanidade.",
+   "motivo": "tradução; ajustado pelo conferente"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/4",
+   "antes": "Depois de ser mal tratada pela família",
+   "depois": "Depois de ser maltratada pela família",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "f/Nascimento",
+   "antes": "25 de dezembro de 1884, or 25 de dezembro de 1885",
+   "depois": "25 de dezembro de 1884 ou 25 de dezembro de 1885",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "f/Morte",
+   "antes": "(aged 81 or 82)",
+   "depois": "(aos 81 ou 82 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "evelyn-nesbit",
+   "onde": "f/Ocupação",
+   "antes": "garota de coro da Broadway",
+   "depois": "corista da Broadway",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "o reino Argead da Macedônia",
+   "depois": "o reino argéada da Macedônia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "passou a dominar a Grécia Antiga no período de menos de 25 anos",
+   "depois": "passou a dominar a Grécia Antiga em menos de 25 anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "combinado com cavalaria Companion, hipaspistas e infantaria leve. Seu exército e engenheiros também fizeram uso extensivo de motores de cerco. O chefe entre os inimigos de Philip era o governante Kersebleptes,",
+   "depois": "combinada com a cavalaria dos Companheiros, os hipaspistas e a infantaria leve. Seu exército e seus engenheiros também usaram muito as máquinas de cerco. O principal inimigo de Filipe era o governante Kersebleptes,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "Philip II conseguiu subjugar",
+   "depois": "Filipe II conseguiu subjugar",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "contra o rei Ilírio Bardylis",
+   "depois": "contra o rei ilírio Bardylis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "novas cidades como Philippi (atual Filippoi, Grécia), Philippopolis (moderna Plovdiv, Bulgária),",
+   "depois": "novas cidades como Filipos (atual Filippoi, Grécia), Filipópolis (atual Plovdiv, Bulgária),",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "Herakleia Sintike (moderna Rupite, Bulgária) e Herakleia Lynkestis (moderna Bitola, Macedônia do Norte)",
+   "depois": "Herakleia Sintike (atual Rupite, Bulgária) e Herakleia Lynkestis (atual Bitola, Macedônia do Norte)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/1",
+   "antes": "Em defesa da Liga Anfíctica de Delfos e em conjunto com a Liga Tessália, a Macedônia tornou-se um jogador-chave na Terceira Guerra Sagrada (356-346 a.C.), derrotando os Fócios, comandados por Onomarchus, na Batalha de Crocus Field em 352 a.C.. Enquanto estava pronto para lançar um ataque direto em Atenas em 346 a.C., o rei macedônio foi recebido com uma embaixada ateniense que organizou a Paz dos Filocratas.",
+   "depois": "Em defesa da Anfictionia de Delfos e junto com a Liga Tessália, a Macedônia teve papel decisivo na Terceira Guerra Sagrada (356-346 a.C.), derrotando os fócios, comandados por Onomarco, na Batalha do Campo de Crocus, em 352 a.C. Quando estava prestes a atacar diretamente Atenas, em 346 a.C., o rei macedônio recebeu uma embaixada ateniense que negociou a Paz de Filócrates.",
+   "motivo": "tradução; nomes em português"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/1",
+   "antes": "abandonar suas reivindicações para a cidade de Anfípolis",
+   "depois": "abandonar suas pretensões sobre a cidade de Anfípolis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/2",
+   "antes": "A Paz dos Filocratas finalmente desfez-se quando",
+   "depois": "A Paz de Filócrates acabou por se desfazer quando",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/2",
+   "antes": "que foi parcialmente responsável pela engenharia do tratado de paz",
+   "depois": "que teve parte na negociação do tratado de paz",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/2",
+   "antes": "na Batalha de Chaeronea em 338 a.C.. Na sequência",
+   "depois": "na Batalha de Queroneia, em 338 a.C. Na sequência",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/2",
+   "antes": "o que trouxe esses antigos adversários gregos e outros em uma aliança formal com a Macedônia.",
+   "depois": "que reuniu esses antigos adversários e outros gregos numa aliança formal com a Macedônia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/2",
+   "antes": "No entanto, Philip foi assassinado por seu guarda-costas Pausanias de Orestis antes que ele pudesse começar a campanha, uma tarefa que, em vez disso, caiu para seu filho",
+   "depois": "No entanto, Filipe foi assassinado por seu guarda-costas Pausânias de Orestis antes de iniciar a campanha, tarefa que coube a seu filho",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "f/Local",
+   "antes": "Paeônia",
+   "depois": "Peônia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "f/Data",
+   "antes": "359–336 BC",
+   "depois": "359–336 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "fabian",
+   "onde": "x/0/h",
+   "antes": "Início da vida",
+   "depois": "Primeiros anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fabian",
+   "onde": "x/1/h",
+   "antes": "Pico comercial",
+   "depois": "Auge do sucesso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fasti-poem",
+   "onde": "t",
+   "antes": "Fasti (poema)",
+   "depois": "Fastos (poema)",
+   "motivo": "nome usual em português"
+  },
+  {
+   "id": "fasti-poem",
+   "onde": "l/0",
+   "antes": "O Fasti (\"o Calendário\"), às vezes traduzido como O Livro dos Dias ou No Calendário Romano, é um poema latino de seis livros escrito pelo poeta romano Ovídio e publicado em 8 d.C.. Acredita-se que Ovídio deixou o Fasti incompleto quando foi exilado para Tomis pelo imperador Augusto em 8 d.C.. Escrito em dísticos elegíacos e baseado em convenções de poesia didática grega e latina, o Fasti é estruturado como uma série de relatos de testemunhas oculares e entrevistas de primeira pessoa com divindades romanas, que explicam as origens dos feriados romanos e costumes associados - muitas vezes com múltiplas etiologias. O poema é uma fonte significativa e, em alguns casos, única de fato em estudos de religião na Roma antiga. Cada livro cobre um mês, de janeiro a junho, do calendário romano, e foi escrito vários anos depois que Júlio César substituiu o antigo sistema de cronometragem romana pelo que viria a ser conhecido como o calendário juliano.",
+   "depois": "Os Fastos (Fasti, \"o Calendário\"), às vezes traduzido como O Livro dos Dias ou Sobre o Calendário Romano, é um poema latino em seis livros do poeta romano Ovídio, tornado público em 8 d.C. Acredita-se que Ovídio deixou os Fastos incompletos quando foi exilado para Tomis pelo imperador Augusto, em 8 d.C. Escrito em dísticos elegíacos e baseado nas convenções da poesia didática grega e latina, o poema se estrutura como uma série de relatos de testemunha ocular e de entrevistas em primeira pessoa com divindades romanas, que explicam as origens das festas romanas e dos costumes ligados a elas, muitas vezes com várias explicações para a mesma origem. O poema é uma fonte importante e, em alguns casos, única para o estudo da religião na Roma antiga. Cada livro cobre um mês do calendário romano, de janeiro a junho, e foi escrito vários anos depois que Júlio César substituiu o antigo calendário romano pelo que viria a ser conhecido como calendário juliano.",
+   "motivo": "tradução; nome em português"
+  },
+  {
+   "id": "fasti-poem",
+   "onde": "l/1",
+   "antes": "A popularidade e reputação do Fasti tem flutuado mais do que qualquer outra obra de Ovídio. O poema foi amplamente lido nos séculos XV e XIX, e influenciou uma série de pinturas mitológicas na tradição da arte ocidental. Em 1931, foi traduzido e anotado pelo influente antropólogo e ritualista J.G. Frazer para a série Loeb Classical Library. No entanto, como a estudiosa Carole E. Newlands observou, ao longo do século XX, \"antropólogos e estudantes da religião romana... acharam cheio de erros, uma fonte inadequada e não confiável para a prática e crença culta romana. Críticos literários geralmente consideram o Fasti como um fracasso artístico. No final dos anos 1980, no entanto, o poema teve um renascimento do interesse acadêmico e uma reavaliação subsequente; agora é considerado uma das principais obras de Ovídio, e foi publicado em várias novas traduções para o inglês. Ovídio foi exilado de Roma por seu tratamento subversivo de Augusto, mas o Fasti continua esse tratamento - o que levou ao surgimento de um argumento na academia para tratar o Fasti como um trabalho politicamente ponderado.",
+   "depois": "A popularidade e a reputação dos Fastos variaram mais do que as de qualquer outra obra de Ovídio. O poema foi muito lido entre os séculos 15 e 18 e influenciou uma série de pinturas mitológicas na tradição da arte ocidental. Em 1931, foi traduzido e anotado pelo influente antropólogo e estudioso dos ritos J.G. Frazer para a coleção Loeb Classical Library. No entanto, como observou a estudiosa Carole E. Newlands, ao longo do século 20 \"antropólogos e estudiosos da religião romana... o acharam cheio de erros, uma fonte inadequada e pouco confiável para a prática e a crença do culto romano. Os críticos literários em geral consideraram os Fastos um fracasso artístico.\" No fim dos anos 1980, porém, o poema voltou a despertar o interesse acadêmico e foi reavaliado; hoje é considerado uma das principais obras de Ovídio e ganhou várias novas traduções para o inglês. Ovídio foi exilado de Roma por seu tratamento subversivo de Augusto, e os Fastos continuam nessa linha, o que levou estudiosos a defender que o poema seja lido como obra de forte carga política.",
+   "motivo": "base: 15th–18th centuries (texto dizia XV e XIX); aspas não fechadas; tradução"
+  },
+  {
+   "id": "five-came-back",
+   "onde": "l/0",
+   "antes": "Embora considerada um filme B, as notas positivas recebidas por Ball ajudaram",
+   "depois": "Embora fosse considerado um filme B, as boas críticas recebidas por Ball ajudaram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "five-came-back",
+   "onde": "l/1",
+   "antes": "foi refeito (diferenciando apenas em pequenos detalhes) como o filme mexicano Los que volvieron e novamente em 1956 pelo produtor-diretor Farrow as Back from Eternity,",
+   "depois": "foi refilmado (com diferenças apenas em pequenos detalhes) como o filme mexicano *Los que volvieron* e, de novo, em 1956, pelo próprio Farrow, como produtor e diretor, com o título *Back from Eternity*,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "five-came-back",
+   "onde": "x/0/0",
+   "antes": "Judson Ellis e Alice Melhorne, fugindo porque seus pais desaprovam;",
+   "depois": "Judson Ellis e Alice Melhorne, que fogem para se casar porque os pais desaprovam a união;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "five-came-back",
+   "onde": "x/0/0",
+   "antes": "e Vasquez, um anarquista extraditado e enfrentando uma sentença de morte, assassinato. A tripulação é composta pelo piloto Bill, o copiloto Joe Brooks e o mordomo Larry.",
+   "depois": "e Vasquez, um anarquista extraditado que enfrenta uma sentença de morte por assassinato. A tripulação é formada pelo piloto Bill, pelo copiloto Joe Brooks e pelo comissário de bordo Larry.",
+   "motivo": "steward = comissário de bordo"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "t",
+   "antes": "For Whom the Bell Tolls",
+   "depois": "Por Quem os Sinos Dobram (filme)",
+   "motivo": "título brasileiro consagrado; há verbete do romance"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/0",
+   "antes": "For Whom the Bell Tolls é um filme de guerra",
+   "depois": "Por Quem os Sinos Dobram (For Whom the Bell Tolls) é um filme de guerra",
+   "motivo": "tradução"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/0",
+   "antes": "no romance de 1940 Por Quem os Peitos de Sino, do romancista",
+   "depois": "no romance de 1940 Por Quem os Sinos Dobram, do romancista",
+   "motivo": "título absurdo"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/0",
+   "antes": "sobre um voluntário das Brigadas Internacionais Americanas, Robert Jordan (Cooper),",
+   "depois": "sobre um americano voluntário das Brigadas Internacionais, Robert Jordan (Cooper),",
+   "motivo": "tradução"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/0",
+   "antes": "Jordan se apaixona por uma jovem guerreira (Bergman).",
+   "depois": "Jordan se apaixona por uma jovem guerrilheira (Bergman).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/1",
+   "antes": "Para quem os sinos dobram foi o primeiro filme de Ingrid Bergman. O desejo de Hemingway por Cooper e Bergman para os papéis principais foi muito divulgado, mas a Paramount inicialmente lançou Vera Zorina com Cooper. Depois de filmar com o cabelo cortado de Zorina (mais leve que o personagem do romance - uma cabeça de espinheiro - do que o \"olhar\" de Bergman no filme), ela foi substituída por Bergman.",
+   "depois": "Por Quem os Sinos Dobram foi o primeiro filme em Technicolor de Ingrid Bergman. O desejo de Hemingway de ter Cooper e Bergman nos papéis principais foi muito divulgado, mas a Paramount escalou primeiro Vera Zorina ao lado de Cooper. Zorina chegou a filmar com o cabelo cortado curto (visual mais próximo da personagem do romance do que o de Bergman no filme), mas foi substituída por Bergman.",
+   "motivo": "base: primeiro filme em Technicolor; frase sem sentido; ajustado pelo conferente"
+  },
+  {
+   "id": "for-whom-the-bell-tolls-2",
+   "onde": "l/2",
+   "antes": "Por Quem os Bell Tolls foi indicado para nove Oscars, incluindo Melhor Filme. O filme fez uma vitória como Katina Paxinou ganhou Melhor Atriz Coadjuvante. A trilha sonora de Victor Young para o filme foi a primeira trilha sonora completa de um filme americano a ser lançado.",
+   "depois": "Por Quem os Sinos Dobram foi indicado a nove Oscars, incluindo o de Melhor Filme, e ganhou um: Katina Paxinou levou o de Melhor Atriz Coadjuvante. A trilha de Victor Young foi a primeira trilha sonora completa de um filme americano lançada em disco.",
+   "motivo": "tradução; base"
+  },
+  {
+   "id": "frances-gifford",
+   "onde": "x/0/0",
+   "antes": "e aos 16 anos se candidatou à UCLA School of Law sem intenção de seguir uma carreira de ator. Com uma amiga, ela visitou os estúdios Samuel Goldwyn para assistir a um filme sendo feito, e foi vista por um caçador de talentos. Ele a chamou à atenção de Goldwyn, que assinou contrato de atuação.",
+   "depois": "e aos 16 anos se inscreveu na Faculdade de Direito da UCLA, sem pensar em seguir carreira de atriz. Com uma amiga, visitou os estúdios Samuel Goldwyn para ver uma filmagem e foi notada por um caçador de talentos. Ele a apresentou a Goldwyn, que a contratou como atriz.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "frances-gifford",
+   "onde": "x/1/0",
+   "antes": "Depois de apenas receber papéis menores, Gifford se mudou para RKO, onde ela foi escalada em vários papéis não creditados",
+   "depois": "Como só recebia papéis pequenos, Gifford foi para a RKO, onde fez vários papéis sem crédito",
+   "motivo": "tradução"
+  },
+  {
+   "id": "frank-mayo",
+   "onde": "x/0/1",
+   "antes": "porque o decreto de divórcio de Frank Mayo e Joyce Moore nunca foi escrito.",
+   "depois": "porque o divórcio de Frank Mayo e Joyce Moore nunca tinha sido concluído.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "frank-mayo",
+   "onde": "x/0/1",
+   "antes": "Mayo foi enterrado no Forest Lawn, Hollywood Hills Cemetery em Los Angeles.",
+   "depois": "Mayo foi enterrado no cemitério Forest Lawn Hollywood Hills, em Los Angeles.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "frontinus",
+   "onde": "t",
+   "antes": "Frontinus",
+   "depois": "Frontino",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "frontinus",
+   "onde": "l/0",
+   "antes": "Sexto Júlio Frontino (40-103 d.C.) foi um engenheiro civil romano, autor, soldado e senador do final do século I d.C. Ele era um general bem sucedido sob Domiciano, comandando forças na Grã-Bretanha romana, e nas fronteiras do Reno e Danúbio. Um novus homo, ele foi cônsul três vezes. Frontinus habilmente cumpriu vários deveres administrativos importantes para Nerva e Trajan.",
+   "depois": "Sexto Júlio Frontino (c. 40-103 d.C.) foi um engenheiro civil, autor, soldado e senador romano do final do século 1 d.C. Foi um general bem-sucedido sob Domiciano, comandando tropas na Britânia romana e nas fronteiras do Reno e do Danúbio. \"Homem novo\" (novus homo), foi cônsul três vezes. Frontino cumpriu com habilidade várias funções administrativas importantes para Nerva e Trajano.",
+   "motivo": "nomes em português; século"
+  },
+  {
+   "id": "frontinus",
+   "onde": "x/0/0",
+   "antes": "Devido à falta de um título honorário ou sepulcralis, não há um esboço da vida de Frontinus, os nomes de seus pais ou de sua esposa. Alguns detalhes podem ser inferidos a partir de menções aleatórias: Ele é pensado para ser de origem Narbonese, e originalmente da classe equestre. Da nomenclatura do nome de Públio Calvisius Ruso Julius Frontinus (c. 84), é provável que Frontinus tivesse uma irmã, que era a mãe do outro. Frontino tinha pelo menos uma filha, a esposa de Quinto Sosius Senecio (cos. 99, II 107) e mãe de Sosia Polla.",
+   "depois": "Como não se conservou nenhuma inscrição honorária ou funerária (titulus honorarius ou sepulcralis), não há um esboço da vida de Frontino nem se sabem os nomes de seus pais ou de sua esposa. Alguns detalhes podem ser deduzidos de menções esparsas: acredita-se que fosse originário da Gália Narbonense e, de início, da ordem equestre. Pelo nome de Públio Calvísio Ruso Júlio Frontino (c. 84), é provável que Frontino tivesse uma irmã, mãe desse Públio. Frontino teve pelo menos uma filha, esposa de Quinto Sósio Senecião (cônsul em 99 e 107) e mãe de Sósia Pola.",
+   "motivo": "tradução; nomes em português"
+  },
+  {
+   "id": "frontinus",
+   "onde": "f/Nascimento",
+   "antes": "c. 40 AD",
+   "depois": "c. 40 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "frontinus",
+   "onde": "f/Local de nascimento",
+   "antes": "Gallia Narbonensis",
+   "depois": "Gália Narbonense",
+   "motivo": "tradução"
+  },
+  {
+   "id": "frontinus",
+   "onde": "f/Morte",
+   "antes": "c. 103 AD",
+   "depois": "c. 103 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "t",
+   "antes": "Gaius Gracchus",
+   "depois": "Caio Graco",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "l/0",
+   "antes": "Gaius Sempronius Gracchus (é 121 a.C.) foi um político e soldado romano reformista que viveu durante o século II a.C.. Ele é mais conhecido por seus tribunatos plebeus em 123 e 122 a.C., durante o qual ele propôs um amplo conjunto de leis, incluindo leis para estabelecer colônias fora da Itália, se envolver em mais reforma agrária, reformar o sistema judicial e sistema para atribuições provinciais, e criar um suprimento de grãos subsidiados para Roma.",
+   "depois": "Caio Semprônio Graco (c. 154 a.C. - 121 a.C.) foi um político e soldado romano reformista que viveu no século 2 a.C. É mais conhecido por seus tribunatos da plebe, em 123 e 122 a.C., quando propôs um amplo conjunto de leis, entre elas leis para fundar colônias fora da Itália, ampliar a reforma agrária, reformar o sistema judicial e o sistema de atribuição das províncias e criar um abastecimento de trigo subsidiado para Roma.",
+   "motivo": "lixo '(é'; nomes; tradução"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "l/1",
+   "antes": "Seus inimigos políticos usaram essa agitação para declarar a lei marcial e marchar contra seus partidários, levando à sua morte,",
+   "depois": "Seus inimigos políticos usaram essa agitação para declarar estado de emergência e marchar contra seus partidários, o que levou à morte de Caio,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "l/2",
+   "antes": "Seu irmão era o reformador Tibério Sempronius Gracchus, que era tribuno plebeu em 133 a.C. e também foi morto em distúrbios políticos naquele ano. Eram os filhos dos Graco, que foi cônsul em 177 e 163 a.C.. Os dois irmãos, conhecidos juntos como os irmãos Gracchi, são frequentemente associados devido à auto-representação política de Gaius e sua transmissão aos tempos contemporâneos em Vidas Paralelas de Plutarco. O grau em que os dois irmãos devem ser associados e vistos como sucessores é contestado pelos estudiosos modernos.",
+   "depois": "Seu irmão era o reformador Tibério Semprônio Graco, tribuno da plebe em 133 a.C., também morto em distúrbios políticos naquele ano. Eram filhos do Graco pai, cônsul em 177 e 163 a.C. Os dois irmãos, conhecidos juntos como os Gracos, costumam ser associados por causa da imagem política que o próprio Caio construiu e que chegou até nós pelas Vidas Paralelas de Plutarco. Até que ponto os dois irmãos devem ser associados e vistos como continuadores um do outro é discutido pelos estudiosos modernos.",
+   "motivo": "tradução; base: 'the Gracchus who was consul'; ajustado pelo conferente"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "f/Nascimento",
+   "antes": "c. 154 BC",
+   "depois": "c. 154 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "f/Morte",
+   "antes": "121 BC (aged c. 33)",
+   "depois": "121 a.C. (aos cerca de 33 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gaius-gracchus",
+   "onde": "f/Cônjuge",
+   "antes": "Licinia (daughter of Crassus)",
+   "depois": "Licínia (filha de Crasso)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/1",
+   "antes": "fez sua estréia no cinema em Memória (1982)",
+   "depois": "estreou no cinema em *Remembrance* (1982)",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/1",
+   "antes": "com créditos como Cabaret, Romeu e Julieta, Entretendo o Sr. Sloane, Salvo, A Esposa do País e Hamlet.",
+   "depois": "com trabalhos em peças como *Cabaret*, *Romeu e Julieta*, *Entertaining Mr Sloane*, *Saved*, *The Country Wife* e *Hamlet*.",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/1",
+   "antes": "Rosencrantz em Rosencrantz & Guildenstern estão mortos (1990)",
+   "depois": "Rosencrantz em *Rosencrantz & Guildenstern Are Dead* (1990)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/2",
+   "antes": "e O Contender (2000)",
+   "depois": "e *The Contender* (2000)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/3",
+   "antes": "Slow Horses (2022-19), e seu papel como ator convidado",
+   "depois": "Slow Horses (desde 2022) e por sua participação como ator convidado",
+   "motivo": "lixo de data"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/3",
+   "antes": "Ele foi feito um Cavaleiro Bacharel pelo Rei Charles III em 2025 Honras de Aniversário.",
+   "depois": "Foi nomeado Cavaleiro Bacharel pelo rei Carlos III na lista de honrarias de aniversário do rei de 2025.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-bancroft",
+   "onde": "l/0",
+   "antes": "Mais tarde, ele foi um jogador de apoio em uma série de filmes notáveis, incluindo o Sr. Deeds vai para a cidade (1936) e Stagecoach (1939).",
+   "depois": "Mais tarde, foi ator coadjuvante em vários filmes importantes, entre eles *Mr. Deeds Goes to Town* (1936) e *Stagecoach* (1939).",
+   "motivo": "tradução; título inventado"
+  },
+  {
+   "id": "george-bancroft",
+   "onde": "x/1/h",
+   "antes": "Trabalho marítimo",
+   "depois": "Vida no mar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-bancroft",
+   "onde": "x/1/0",
+   "antes": "durante a Batalha de Manila Bay (1898), ele foi um artilheiro.",
+   "depois": "durante a Batalha da Baía de Manila (1898), ele serviu como artilheiro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-burns",
+   "onde": "l/0",
+   "antes": "20 de janeiro de 1896, 9 de março de 1996) foi um comediante, ator, escritor e cantor americano, e um dos poucos artistas cuja carreira durou vaudeville, rádio, cinema e televisão. Sua pontuação de sobrancelha arqueada e fumaça de charuto se tornou uma marca registrada.",
+   "depois": "20 de janeiro de 1896 - 9 de março de 1996) foi um comediante, ator, escritor e cantor americano, um dos poucos artistas cuja carreira atravessou o vaudeville, o rádio, o cinema e a televisão. A sobrancelha arqueada e as baforadas de charuto com que pontuava as piadas tornaram-se sua marca registrada.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "george-burns",
+   "onde": "l/1",
+   "antes": "como um amável, amado e anormalmente ativo estadista mais velho da comédia no filme",
+   "depois": "como um veterano da comédia simpático, querido e incomumente ativo no filme",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-burns",
+   "onde": "x/0/h",
+   "antes": "Palco a tela",
+   "depois": "Do palco à tela",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-burns",
+   "onde": "x/0/0",
+   "antes": "Como um ato de palco, o par, anunciado como \"Geo. N. Burns e Grace Allen\" apareceram no Palladium de Londres durante a semana de 25 de março de 1929, realizando um esboço de A.L. Boasberg intitulado \"Lamb Chops\".",
+   "depois": "Como número de palco, a dupla, anunciada como \"Geo. N. Burns e Grace Allen\", apresentou-se no Palladium de Londres na semana de 25 de março de 1929, com um esquete de A.L. Boasberg intitulado \"Lamb Chops\".",
+   "motivo": "sketch = esquete"
+  },
+  {
+   "id": "george-irving",
+   "onde": "x/0/0",
+   "antes": "notavelmente como líder de Maude Adams.",
+   "depois": "sobretudo como galã ao lado de Maude Adams.",
+   "motivo": "leading man = galã"
+  },
+  {
+   "id": "george-irving",
+   "onde": "x/0/0",
+   "antes": "que são esquecidos hoje. Ele mudou exclusivamente para atuar em meados da década de 1920 e se tornou um ator de personagens até o final da década de 1940.",
+   "depois": "hoje esquecidos. Em meados da década de 1920 passou a se dedicar só à atuação e foi ator coadjuvante até o final da década de 1940.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "l/0",
+   "antes": "Joe Patroni no Aeroporto (1970)",
+   "depois": "Joe Patroni em Aeroporto (1970)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "l/1",
+   "antes": "Entre outros filmes em que ele teve um papel significativo estão Lonely Are the Brave; Charade; Strait-Jacket, McHale's Navy; Hush... Silêncio, Doce Charlotte; Mirage; Shenandoah; os Filhos de Katie Elder; o Voo da Fênix; No Caminho do Mal; a Dúzia Suja; o Estrangulador de Boston; Armas dos Sete Magníficos; carrapato... carrapato... carrapato... carrapato...; Cahill U.S. Marshal; Trovão e Pé Leve; os Bons e os Maus; Terremoto; a Sanção Eiger e a Força Delta.",
+   "depois": "Entre outros filmes em que teve papel importante estão *Lonely Are the Brave*, *Charade*, *Strait-Jacket*, *McHale's Navy*, *Hush... Hush, Sweet Charlotte*, *Mirage*, *Shenandoah*, *The Sons of Katie Elder*, *The Flight of the Phoenix*, *In Harm's Way*, *The Dirty Dozen*, *The Boston Strangler*, *Guns of the Magnificent Seven*, *...tick...tick...tick...*, *Cahill U.S. Marshal*, *Thunderbolt and Lightfoot*, *The Good Guys and the Bad Guys*, *Earthquake*, *The Eiger Sanction* e *The Delta Force*.",
+   "motivo": "títulos traduzidos ao pé da letra (\"carrapato\"); volta ao original"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "l/2",
+   "antes": "Ele também retrata o Capitão de Polícia Ed Hocken na série de filmes Naked Gun, e o magnata do petróleo Carter McKay na série original de televisão de Dallas.",
+   "depois": "Também interpretou o capitão de polícia Ed Hocken na série de filmes *Naked Gun* e o magnata do petróleo Carter McKay na série de televisão original *Dallas*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "x/0/0",
+   "antes": "que havia servido no Corpo de Exércitos Femininos.",
+   "depois": "que havia servido no Corpo Feminino do Exército.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "x/0/0",
+   "antes": "Eles permaneceram casados até sua morte em setembro de 2015.",
+   "depois": "Ficaram casados até a morte dela, em setembro de 2015.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "l/0",
+   "antes": "(Veneza, 5 de março de 1696 Roma, 27 de março de 1770)",
+   "depois": "(Veneza, 5 de março de 1696 - Madri, 27 de março de 1770)",
+   "motivo": "morreu em Madri, como diz a ficha e a base"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "l/0",
+   "antes": "foi um pintor italiano e impressor da República de Veneza",
+   "depois": "foi um pintor e gravador italiano da República de Veneza",
+   "motivo": "printmaker = gravador"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "l/0",
+   "antes": "escola veneziana do século XVIII",
+   "depois": "escola veneziana do século 18",
+   "motivo": "século"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "l/1",
+   "antes": "são considerados os antigos mestres tradicionais daquele período.",
+   "depois": "são considerados os grandes mestres tradicionais daquele período.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "l/2",
+   "antes": "Desde o início de sua carreira, ele foi descrito por Michael Levey como \"o maior pintor decorativo da Europa do século XVIII, bem como seu artesão mais capaz\".",
+   "depois": "Michael Levey o descreveu como \"o maior pintor decorativo da Europa do século 18, além de seu artífice mais capaz\".",
+   "motivo": "frase sem sentido (Levey é do século 20)"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "x/0/0",
+   "antes": "Seu pai era um pequeno comerciante de navios que pertencia a uma família que tinha o prestigioso nome patrício de Tiepolo sem reivindicar qualquer descendência nobre. Algumas das crianças adquiriram nobres padrinhos, e Giambattista foi originalmente nomeado após seu padrinho,",
+   "depois": "Seu pai era um pequeno comerciante do ramo de navegação, de uma família que tinha o prestigioso sobrenome patrício Tiepolo sem pretender descender da nobreza. Alguns dos filhos tiveram padrinhos nobres, e Giambattista recebeu o nome do seu,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "f/Local da morte",
+   "antes": "Madrid, Espanha",
+   "depois": "Madri, Espanha",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "giovanni-battista-tiepolo",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gordon-jones",
+   "onde": "l/0",
+   "antes": "foi um ator americano, membro da companhia informal de John Wayne, mais conhecido por interpretar o inimigo de Lou Costello na TV \"Mike the Cop\" e aparecer como o Green Hornet no primeiro de dois seriados de filmes baseados naquele programa de rádio antigo.",
+   "depois": "foi um ator americano, membro da trupe informal de atores de John Wayne, mais conhecido por interpretar na televisão o policial Mike (\"Mike the Cop\"), antagonista de Lou Costello, e por ter vivido o Besouro Verde (Green Hornet) no primeiro de dois seriados de cinema baseados no antigo programa de rádio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/0",
+   "antes": "e os ostrogodos (Godos)",
+   "depois": "e os ostrogodos (godos)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/0",
+   "antes": "que haviam sido perdidas para invadir tribos bárbaras durante o Período de Migração.",
+   "depois": "que haviam sido perdidas para tribos bárbaras invasoras durante o Período das Migrações.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/1",
+   "antes": "a capital do Reino Ostrogothic.",
+   "depois": "a capital do Reino Ostrogodo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/1",
+   "antes": "contou com um renascimento gótico sob Totila que foi suprimido apenas após uma longa luta pelo general bizantino Narses.",
+   "depois": "viu um ressurgimento gótico sob Totila, que o general bizantino Narses só conseguiu esmagar depois de uma longa luta.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/1",
+   "antes": "Os bizantinos também tiveram que repelir uma invasão em 554 pelos francos, que eram inicialmente aliados dos bizantinos, mas também estavam em segredo com os godos.",
+   "depois": "Os bizantinos também tiveram de repelir em 554 uma invasão dos francos, que de início eram aliados dos bizantinos, mas também mantinham entendimentos secretos com os godos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/2",
+   "antes": "Em 554, Justiniano promulgou uma sanção pragmática que prescreveu o novo governo da Itália.",
+   "depois": "Em 554, Justiniano promulgou a Pragmática Sanção, que estabeleceu o novo governo da Itália.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/2",
+   "antes": "Foi visto como uma vitória pirríca para os bizantinos, que não conseguiram resistir a uma invasão pelos lombardos em 568, resultando em Constantinopla perdendo permanentemente",
+   "depois": "Foi vista como uma vitória pírrica dos bizantinos, que não conseguiram resistir à invasão dos lombardos em 568, e Constantinopla acabou perdendo para sempre",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "background = antecedentes"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/0",
+   "antes": "Para fornecer um amortecedor, os ostrogodos (godos) de Teodorico, o Grande, foram estabelecidos como inimigos (aliados estrangeiros) do império",
+   "depois": "Para servir de barreira, os ostrogodos (godos) de Teodorico, o Grande, foram instalados como federados (aliados estrangeiros) do império",
+   "motivo": "foederati = federados"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/0",
+   "antes": "No arranjo entre Teodorico e Zenão",
+   "depois": "No acordo entre Teodorico e Zenão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/0",
+   "antes": "imperador bizantino, Zeno,",
+   "depois": "imperador bizantino, Zenão,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/0",
+   "antes": "Zeno enviou os godos",
+   "depois": "Zenão enviou os godos",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/1",
+   "antes": "Este arranjo foi observado escrupulosamente por Teodorico; houve continuidade na administração civil da Itália, que foi composta exclusivamente por romanos, e a legislação permaneceu a preservação do imperador.",
+   "depois": "Teodorico respeitou escrupulosamente esse acordo: a administração civil da Itália continuou a mesma, composta só por romanos, e legislar continuou sendo prerrogativa do imperador.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/1",
+   "antes": "mas o sistema começou a quebrar durante seus últimos anos",
+   "depois": "mas começou a ruir em seus últimos anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/2",
+   "antes": "o fim do cisma acácio entre as igrejas orientais e ocidentais",
+   "depois": "o fim do cisma acaciano entre as igrejas do Oriente e do Ocidente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/2",
+   "antes": "A deposição e execução do ilustre magister officiorum Boethius e seu sogro em 524 faziam parte do lento afastamento do regime gótico.",
+   "depois": "A deposição e a execução do ilustre magister officiorum Boécio e de seu sogro, em 524, fizeram parte do lento afastamento entre essa aristocracia e o regime gótico.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/0/2",
+   "antes": "com sua mãe, Amalasuntha, como regente; ela tinha sido educada na tradição romana e ela começou uma aproximação com o Senado e o Império. Esta conciliação e a educação romana de Atalárico desagradaram os magnatas góticos, que conspiraram contra ela. Amalasuntha matou três dos principais conspiradores e escreveu para Justinian, pedindo santuário se ela foi deposta. Amalasuntha permaneceu na Itália.",
+   "depois": "tendo como regente sua mãe, Amalasunta, educada na tradição romana, que iniciou uma aproximação com o Senado e o Império. Essa conciliação e a educação romana de Atalarico desagradaram os grandes senhores godos, que conspiraram contra ela. Amalasunta mandou matar três dos principais conspiradores e escreveu a Justiniano pedindo asilo caso fosse deposta, mas permaneceu na Itália.",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/1/0",
+   "antes": "Como regente, Amalasuntha permitiu",
+   "depois": "Como regente, Amalasunta permitiu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/1/0",
+   "antes": "Após a morte de Athalaric em 534, Amalasuntha ofereceu o reinado a seu primo Theodahad, que aceitou a oferta, mas depois a prendeu; ela foi morta no início de 535. Justinian tentou, através de seus agentes, salvar a vida de Amalasuntha, e eventualmente sua morte se tornou um casus belli contra os godos. Procópio escreveu que \"ao saber o que havia acontecido com Amalasuntha, imediatamente entrou na guerra,",
+   "depois": "Após a morte de Atalarico em 534, Amalasunta ofereceu o trono a seu primo Teodato, que aceitou, mas depois a prendeu; ela foi morta no início de 535. Justiniano tentou, por meio de seus agentes, salvar a vida de Amalasunta, e por fim a morte dela se tornou um casus belli contra os godos. Procópio escreveu que Justiniano, \"ao saber o que havia acontecido com Amalasunta, imediatamente entrou na guerra,",
+   "motivo": "nomes; falso cognato; sujeito faltando"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/1/1",
+   "antes": "Mundus, o magister militum per Illyricum, foi ordenado a ocupar",
+   "depois": "Mundo, o magister militum per Illyricum, recebeu ordem de ocupar",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/1/1",
+   "antes": "e adotou o rei franco Theudebert I como seu filho.",
+   "depois": "e adotou como filho o rei franco Teodeberto I.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/0",
+   "antes": "cuja população estava bem disposta em direção ao Império.",
+   "depois": "cuja população era favorável ao Império.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/0",
+   "antes": "e Theoda enviou enviados para Justiniano, propondo a princípio ceder a Sicília e reconhecer seu senhorio, mas depois ceder toda a Itália.",
+   "depois": "e Teodato mandou emissários a Justiniano, propondo primeiro ceder a Sicília e reconhecer a suserania dele, e depois ceder toda a Itália.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/1",
+   "antes": "Em março de 536, Mundus invadiu a Dalmácia e capturou sua capital, Salona, mas um grande exército gótico chegou. O filho de Mundus, Mauricio, morreu em uma escaramuça. Mundus derrotou",
+   "depois": "Em março de 536, Mundo invadiu a Dalmácia e tomou sua capital, Salona, mas então chegou um grande exército godo. O filho de Mundo, Maurício, morreu numa escaramuça. Mundo derrotou",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/1",
+   "antes": "Encorajados por esses desenvolvimentos, Theoda prendeu os embaixadores bizantinos.",
+   "depois": "Encorajado por esses acontecimentos, Teodato prendeu os embaixadores bizantinos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/1",
+   "antes": "e ordenou Belisário para atravessar para a Itália.",
+   "depois": "e ordenou a Belisário que passasse à Itália.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/3/0",
+   "antes": "onde capturou Rhegium e fez o seu caminho para o norte.",
+   "depois": "onde tomou Régio e seguiu para o norte.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/3/0",
+   "antes": "Forças bizantinas, algumas de origem bárbara, e depois saquearam Nápoles.",
+   "depois": "As forças bizantinas, parte delas de origem bárbara, saquearam então Nápoles.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "gretchen-lederer",
+   "onde": "l/0",
+   "antes": "foi uma atriz alemã da era silenciosa.",
+   "depois": "foi uma atriz alemã do cinema mudo.",
+   "motivo": "silent era = cinema mudo"
+  },
+  {
+   "id": "gretchen-lederer",
+   "onde": "x/0/0",
+   "antes": "Gretchen Lederer ainda estava com ele em 1955, quando morreu em Anaheim, Califórnia, aos 64 anos.",
+   "depois": "Ainda estava casada com ele quando morreu, em 1955, em Anaheim, Califórnia, aos 64 anos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gretchen-lederer",
+   "onde": "f/Cônjuge",
+   "antes": "Otto Lederer,, Lewis Henry Haney",
+   "depois": "Otto Lederer, Lewis Henry Haney",
+   "motivo": "vírgula dupla"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "l/0",
+   "antes": "é um filme de comédia-drama de 1944",
+   "depois": "é uma comédia dramática de 1944",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "l/0",
+   "antes": "achando-o \"cultural",
+   "depois": "por considerá-lo \"cultural",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "l/1",
+   "antes": "embora O Grande Momento tenha sido lançado depois. Sturges escreveu mais tarde sobre sua partida, \"Eu acho que a Paramount estava feliz por se livrar de mim, eventualmente, como ninguém nunca entendeu uma palavra que eu disse.\"",
+   "depois": "embora *The Great Moment* tenha sido lançado depois. Sturges escreveu mais tarde sobre sua saída: \"Acho que, no fim, a Paramount ficou feliz por se livrar de mim, já que ninguém nunca entendia uma palavra do que eu dizia.\"",
+   "motivo": "título inventado; falso cognato"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "x/0/0",
+   "antes": "é um garoto da cidade cujo pai",
+   "depois": "é um rapaz de cidade pequena cujo pai",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "x/0/0",
+   "antes": "devido à sua febre crônica do feno. Em vez de desapontar a mãe, ele finge",
+   "depois": "por causa de sua rinite alérgica crônica. Para não desapontar a mãe, ele finge",
+   "motivo": "hay fever = rinite alérgica"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "f/Produção",
+   "antes": "Preston Sturges Buddy G. DeSylva (uncredited)",
+   "depois": "Preston Sturges, Buddy G. DeSylva (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "f/Elenco",
+   "antes": "Eddie Bracken Ella Raines William Demarest",
+   "depois": "Eddie Bracken, Ella Raines, William Demarest",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hail-the-conquering-hero",
+   "onde": "f/Música",
+   "antes": "Werner R. Heymann Victor Young Preston Sturges Frank Loesser Robert Emmett Dolan",
+   "depois": "Werner R. Heymann, Victor Young, Preston Sturges, Frank Loesser, Robert Emmett Dolan",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harvey-kurtzman",
+   "onde": "l/0",
+   "antes": "O método de trabalho de Kurtzman foi comparado ao de um autor, e ele esperava",
+   "depois": "O método de trabalho de Kurtzman foi comparado ao de um cineasta-autor, e ele esperava",
+   "motivo": "auteur"
+  },
+  {
+   "id": "harvey-kurtzman",
+   "onde": "l/1",
+   "antes": "Kurtzman começou a trabalhar na linha de quadrinhos da Nova Tendência na EC Comics em 1950. Ele escreveu e editou as histórias em quadrinhos de Guerra de Dois-Fisted Tales e Frontline Combat, onde também desenhou muitas das histórias cuidadosamente pesquisadas, antes de criar sua mais lembrada história em quadrinhos, Mad, em 1952. Kurtzman escreveu as histórias e as desenhou por cartunistas da EC, mais frequentemente Will Elder, Wally Wood e Jack Davis; o Mad era conhecido por sua crítica social e paródias da cultura pop. A revista mudou para um formato de revista em 1955, e Kurtzman deixou em 1956 por causa de uma disputa com o dono da EC, William Gaines, sobre o controle financeiro. Após sua partida, ele fez uma variedade de trabalhos de desenho animado, incluindo a edição do Trump de curta duração e do Humbug auto-publicado. Em 1959, ele produziu o primeiro livro de quadrinhos originais, o livro da selva, orientado para adultos. Ele editou o livro de baixo orçamento Help! de 1960 a 1965, uma revista de humor que contou com o trabalho do futuro membro do Monty Python e diretor de cinema Terry Gilliam e o primeiro trabalho de cartunistas underground como Robert Crumb e Gilbert Shelton. Ele trouxe Help! ao fim depois que o sucesso da característica da Playboy Annie Fanny começou a ocupar seu tempo. Enquanto Annie Fanny forneceu grande parte de sua renda para o resto de sua carreira, ele continuou a produzir um corpo eclético de trabalho, incluindo roteiros para a Mad Monster Party, em 1967, e dirigir, escrever e projetar vários curtas para Sesame Street, em 1969.",
+   "depois": "Kurtzman começou a trabalhar na linha de revistas New Trend da EC Comics em 1950. Escreveu e editou as revistas de guerra Two-Fisted Tales e Frontline Combat, nas quais também desenhou muitas das histórias, cuidadosamente pesquisadas, antes de criar sua revista mais lembrada, Mad, em 1952. Kurtzman escrevia as histórias e as fazia desenhar por cartunistas da EC, mais frequentemente Will Elder, Wally Wood e Jack Davis; Mad era conhecida por sua crítica social e por suas paródias da cultura pop. Em 1955, Mad passou do formato de gibi ao de revista, e Kurtzman saiu em 1956 por causa de uma disputa com o dono da EC, William Gaines, sobre o controle financeiro. Depois disso, fez trabalhos variados como cartunista, entre eles a edição da efêmera Trump e da Humbug, que ele mesmo publicava. Em 1959, produziu o primeiro livro inteiro de quadrinhos inéditos, o satírico Jungle Book, voltado para adultos. De 1960 a 1965, editou Help!, revista de humor de baixo orçamento que publicou o trabalho do futuro integrante do Monty Python e diretor de cinema Terry Gilliam e os primeiros trabalhos de cartunistas underground como Robert Crumb e Gilbert Shelton. Encerrou Help! quando o sucesso de Little Annie Fanny, série da Playboy, passou a ocupar seu tempo. Embora Annie Fanny tenha garantido boa parte de sua renda pelo resto da carreira, ele continuou a produzir uma obra eclética, que inclui roteiros para Mad Monster Party, em 1967, e a direção, o roteiro e o desenho de vários curtas para a Vila Sésamo, em 1969.",
+   "motivo": "frases sem sentido; base; ajustado pelo conferente (sem adjetivo fora da base)"
+  },
+  {
+   "id": "harvey-kurtzman",
+   "onde": "l/2",
+   "antes": "Ele foi introduzido no Hall da Fama da História em 1989, e seu trabalho ganhou cinco posições no Top 100 Comics do Século 20.",
+   "depois": "Foi incluído no Hall da Fama dos Quadrinhos Will Eisner em 1989, e seu trabalho ocupou cinco posições na lista dos 100 melhores quadrinhos do século 20 da revista The Comics Journal.",
+   "motivo": "base: Will Eisner Comic Book Hall of Fame"
+  },
+  {
+   "id": "harvey-kurtzman",
+   "onde": "f/Artista",
+   "antes": "y",
+   "depois": "",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "l/1",
+   "antes": "O filme não tem conexão com a peça de teatro baseada em fantasia do mesmo título que foi adaptado como o filme de 1941 Here Comes Mr. Jordan (também indicado a Melhor Filme), nem remakes do Sr. Jordan usando o título original da peça, incluindo o filme de 1978, Heaven Can Wait.",
+   "depois": "O filme não tem relação com a peça de fantasia de mesmo título que foi adaptada no filme de 1941 Here Comes Mr. Jordan (também indicado a Melhor Filme), nem com as refilmagens de Mr. Jordan que usaram o título original da peça, como o filme de 1978 Heaven Can Wait.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "x/0/0",
+   "antes": "Para provar sua dignidade (e indignidade do Céu),",
+   "depois": "Para provar que merece o Inferno (e não o Céu),",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hecate",
+   "onde": "t",
+   "antes": "Hecate",
+   "depois": "Hécate",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "hecate",
+   "onde": "l/0",
+   "antes": "Hecate é uma deusa da religião e mitologia gregas antigas. Várias vezes associada a encruzilhada, noite, luz, magia, bruxaria e a Lua, ela é mais frequentemente mostrada segurando um par de tochas, uma chave, ou cobras, ou acompanhadas por cães, e em períodos posteriores ela é tipicamente descrita como três formadas ou três corpos. Sua primeira aparição na literatura foi na Teogonia de Hesíodo no século VIII aC, onde ela é descrita como uma deusa de grande honra com domínios no céu, terra e mar. Ela tinha seguidores populares entre as bruxas da Tessália, e um importante santuário entre os carianos da Ásia Menor em Lagina. A evidência mais antiga para o culto de Hecate vem de Selinunte, na Sicília.",
+   "depois": "Hécate é uma deusa da religião e da mitologia gregas antigas. Associada de diversas maneiras às encruzilhadas, à noite, à luz, à magia, à bruxaria e à Lua, ela é mais frequentemente mostrada segurando um par de tochas, uma chave ou serpentes, ou acompanhada de cães, e em períodos posteriores é tipicamente representada como triforme, com três corpos. Sua primeira aparição na literatura foi na Teogonia de Hesíodo, no século 8 a.C., onde é descrita como uma deusa de grande honra, com domínios no céu, na terra e no mar. Era popular entre as bruxas da Tessália e tinha um importante santuário entre os cários da Ásia Menor, em Lagina. Os indícios mais antigos do culto de Hécate vêm de Selinunte, na Sicília.",
+   "motivo": "nome; gênero; século; tradução"
+  },
+  {
+   "id": "hecate",
+   "onde": "l/1",
+   "antes": "Hecate era uma das várias divindades adoradas na antiga Atenas como protetora da oikos (família), ao lado de Zeus, Hestia, Hermes e Apolo. Nos Oráculos Caldeus do século II a III d.C., ela também era considerada com algum domínio sobre a terra, o mar e o céu, bem como um papel mais universal como Salvador (Soteira), Mãe dos Anjos e a anima mundi. Quanto à natureza de seu culto, foi observado: \"ela está mais à margem do que no centro do politeísmo grego. Intrinsecamente ambivalente e polimorfa, ela atravessa fronteiras convencionais e escapa à definição.",
+   "depois": "Hécate era uma das várias divindades adoradas na antiga Atenas como protetoras do oikos (a casa, a família), ao lado de Zeus, Héstia, Hermes e Apolo. Nos Oráculos Caldeus, dos séculos 2 e 3 d.C., ela também era vista como detentora de algum domínio sobre a terra, o mar e o céu, além de um papel mais universal como Salvadora (Soteira), Mãe dos Anjos e alma do mundo (anima mundi). Quanto à natureza de seu culto, já se observou: \"ela está mais à margem do que no centro do politeísmo grego. Intrinsecamente ambivalente e polimorfa, ela atravessa fronteiras convencionais e escapa à definição.\"",
+   "motivo": "nome; aspas não fechadas; século"
+  },
+  {
+   "id": "hecate",
+   "onde": "l/2",
+   "antes": "Os romanos a conheciam muitas vezes pelo epíteto de Trívia, um epíteto que ela compartilha com Diana, cada um em seus papéis como protetora das viagens e das encruzilhadas (trívia, \"três maneiras\"). Hecate foi intimamente identificado com Diana e Artemis na era romana.",
+   "depois": "Os romanos a conheciam muitas vezes pelo epíteto de Trívia, que ela partilha com Diana, ambas em seu papel de protetoras das viagens e das encruzilhadas (trivia, \"três caminhos\"). Na era romana, Hécate foi estreitamente identificada com Diana e Ártemis.",
+   "motivo": "nome; gênero"
+  },
+  {
+   "id": "hecate",
+   "onde": "f/Tipo",
+   "antes": "Grego",
+   "depois": "Grega",
+   "motivo": "gênero"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "l/0",
+   "antes": "é um filme de comédia romântica sobrenatural americano de 1943",
+   "depois": "é uma comédia romântica sobrenatural americana de 1943",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "l/0",
+   "antes": "no final do século XIX em Nova York",
+   "depois": "no final do século 19 em Nova York",
+   "motivo": "século"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "l/0",
+   "antes": "e a cinematografia de Edward Cronjager",
+   "depois": "e a fotografia de Edward Cronjager",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heaven-can-wait",
+   "onde": "x/0/0",
+   "antes": "Um velho Henry Van Cleve entra na opulenta área de recepção de \"onde inúmeras pessoas lhe disseram para ir\",",
+   "depois": "Já idoso, Henry Van Cleve chega à opulenta recepção do lugar \"aonde inúmeras pessoas lhe disseram para ir\",",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/1",
+   "antes": "A guerra seguiu a reconquista bizantina da diocese da África dos vândalos.",
+   "depois": "A guerra veio depois da reconquista bizantina da diocese da África, tomada aos vândalos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "l/2",
+   "antes": "resistiram contra Constantinopla até 562",
+   "depois": "resistiram a Constantinopla até 562",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gothic-war-535-554",
+   "onde": "x/2/1",
+   "antes": "O general gótico, Gripas, abandonou",
+   "depois": "O general godo Gripas abandonou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-bancroft",
+   "onde": "x/0/0",
+   "antes": "Bancroft nasceu em Filadélfia",
+   "depois": "Bancroft nasceu na Filadélfia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "expansion-of-macedonia-under-philip-ii",
+   "onde": "l/0",
+   "antes": "na Ilíria (centrado na Albânia moderna)",
+   "depois": "na Ilíria (região centrada na atual Albânia)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/1",
+   "antes": "com seus retratos de Sid Vicious",
+   "depois": "com suas interpretações de Sid Vicious",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/1",
+   "antes": "Considerado como um membro do \"Brit Pack\", ele alcançou",
+   "depois": "Considerado membro do \"Brit Pack\", alcançou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/3",
+   "antes": "da Apple TV + Slow Horses",
+   "depois": "da Apple TV+ Slow Horses",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gary-oldman",
+   "onde": "l/3",
+   "antes": "Oldman atuou em vídeos musicais para",
+   "depois": "Oldman atuou em videoclipes de",
+   "motivo": "tradução"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "evelyn-nesbit",
+   "onde": "l/4",
+   "problema": "'confinado a asilos mentais' -> 'internado em manicômios'"
+  },
+  {
+   "id": "ethel-clayton",
+   "onde": "x/1/0",
+   "problema": "'companhias de cinema em Milwaukee e Minneapolis' provavelmente são companhias teatrais (stock companies); conferir na base"
+  },
+  {
+   "id": "fabian",
+   "onde": "x/1/0",
+   "problema": "Marcucci aparece sem apresentação (Bob Marcucci, produtor/empresário); trecho cortado do contexto"
+  },
+  {
+   "id": "frontinus",
+   "onde": "l/0",
+   "problema": "'De aquaeductu, lidando com os aquedutos de Roma' -> 'que trata dos aquedutos de Roma'; 'um autor de tratados' -> 'autor de tratados'"
+  },
+  {
+   "id": "george-kennedy",
+   "onde": "l/2",
+   "problema": "'série Airport' em inglês; usar 'série Aeroporto' (coerente com l/0)"
+  },
+  {
+   "id": "fasti-poem",
+   "onde": "l/0",
+   "problema": "concordância 'Os Fastos ... às vezes traduzido ... é um poema' pode ficar 'são um poema'/'traduzidos'"
+  }
+ ]
+}

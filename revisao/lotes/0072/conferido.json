@@ -1,0 +1,997 @@
+{
+ "edicoes": [
+  {
+   "id": "the-secret-life-of-walter-mitty",
+   "onde": "l/0",
+   "antes": "é um filme americano de 1947, dirigido por Norman Z. McLeod, baseado em um roteiro de Ken Englund, Everett Freeman e Philip Rapp (não creditado), baseado no conto de 1939 de James Thurber. O filme é estrelado por Danny Kaye como um jovem revisor sonhador para uma editora de revistas",
+   "depois": "é um filme americano de 1947, dirigido por Norman Z. McLeod, com roteiro de Ken Englund, Everett Freeman e Philip Rapp (não creditado), a partir do conto de 1939 de James Thurber. O filme é estrelado por Danny Kaye como um jovem revisor sonhador de uma editora de revistas",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-secret-life-of-walter-mitty",
+   "onde": "x/0/0",
+   "antes": "Walter Mitty é um homem gentil, mas gentil, obcecado e assediado por sua mãe arrogante, seu chefe ladrão de ideias Bruce Pierce, sua noiva mal-humorada Gertrude, o desagradável pretendente de Gertrude, Tubby, e a mãe de boca alta de Gertrude. Walter escapa de seu incessante necessidade imaginando-se levando vidas excitantes, alimentado pelas revistas de celulose que ele revisa",
+   "depois": "Walter Mitty é um homem bondoso e manso, dominado e atormentado pela mãe autoritária, pelo chefe Bruce Pierce, que lhe rouba as ideias, pela noiva tola, Gertrude, pelo desagradável pretendente de Gertrude, Tubby, e pela mãe falastrona de Gertrude. Walter foge dessas pressões imaginando-se em vidas emocionantes, inspiradas nas revistas baratas de aventura (pulp) que ele revisa",
+   "motivo": "tradução literal; \"celulose\" por pulp; conferido na base"
+  },
+  {
+   "id": "the-secret-life-of-walter-mitty",
+   "onde": "f/Roteiro",
+   "antes": "Philip Rapp (uncredited)",
+   "depois": "Philip Rapp (não creditado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-secret-life-of-walter-mitty",
+   "onde": "f/Música",
+   "antes": "Sylvia Fine (songs), David Raksin (score)",
+   "depois": "Sylvia Fine (canções), David Raksin (trilha sonora)",
+   "motivo": "inglês; ajuste do conferente"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "l/0",
+   "antes": "A She-Creature (ou The She Creature)",
+   "depois": "The She-Creature (ou The She Creature)",
+   "motivo": "título"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "l/0",
+   "antes": "(irmão-de-lei do executivo",
+   "depois": "(cunhado do executivo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "l/1",
+   "antes": "como um filme duplo com It Conquered the World",
+   "depois": "em sessão dupla com It Conquered the World",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "x/0/0",
+   "antes": "que levam sua súbdito feminina inconsciente Andrea Talbott a uma vida passada como uma forma humanóide pré-histórica de vida marinha",
+   "depois": "que levam sua cobaia em transe, Andrea Talbott, a uma vida passada como uma forma humanoide pré-histórica de vida marinha",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "x/1/0",
+   "antes": "A história foi inspirada pelo sucesso do best-seller Morey Bernstein, The Search for Bridey Murphy, que dizia respeito ao hipnotismo e à reencarnação. O expositor Jerry Zigmond sugeriu que esse assunto fizesse um bom filme",
+   "depois": "A história foi inspirada no sucesso do best-seller de Morey Bernstein The Search for Bridey Murphy, que tratava de hipnotismo e reencarnação. O exibidor Jerry Zigmond sugeriu que o tema daria um bom filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-she-creature",
+   "onde": "f/Elenco",
+   "antes": "Chester Morris Marla English Tom Conway Cathy Downs Paul Blaisdell",
+   "depois": "Chester Morris, Marla English, Tom Conway, Cathy Downs, Paul Blaisdell",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-song-of-bernadette",
+   "onde": "l/0",
+   "antes": "que supostamente experimentou dezoito visões",
+   "depois": "que, segundo relatou, teve dezoito visões",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-song-of-bernadette",
+   "onde": "l/1",
+   "antes": "que abriu no Teatro Belasco",
+   "depois": "que estreou no Teatro Belasco",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-song-of-bernadette",
+   "onde": "x/0/0",
+   "antes": "Ela está envergonhada pela professora católica, Irmã Vauzou, por ficar para trás em seus estudos por causa de sua asma. Naquela tarde, enquanto procura lenha com a irmã Marie e uma amiga, Bernadette espera por eles na gruta Massabielle.",
+   "depois": "Ela é humilhada pela professora, a freira Vauzou, por estar atrasada nos estudos por causa da asma. Naquela tarde, quando sai para catar lenha com a irmã, Marie, e uma amiga, Bernadette fica esperando as duas junto à gruta de Massabielle.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-song-of-bernadette",
+   "onde": "x/0/0",
+   "antes": "Bernadette diz aos companheiros o que viu, e prometem não contar a ninguém. No entanto, Marie conta a mãe",
+   "depois": "Bernadette conta às companheiras o que viu, e elas prometem não contar a ninguém. Mas Marie conta à mãe",
+   "motivo": "gênero/redação"
+  },
+  {
+   "id": "the-song-of-bernadette",
+   "onde": "f/Elenco",
+   "antes": "Jennifer Jones William Eythe Charles Bickford Vincent Price Lee J. Cobb Gladys Cooper",
+   "depois": "Jennifer Jones, William Eythe, Charles Bickford, Vincent Price, Lee J. Cobb, Gladys Cooper",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "l/0",
+   "antes": "O elenco do filme \"All-Star\" incluiu",
+   "depois": "O elenco, anunciado como \"all-star\" (só de estrelas), incluiu",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "l/1",
+   "antes": "Quando Ester tenta cruzar os trilhos, seu cavalo fica preso na pista. Enquanto tenta ajudar o cavalo, Ester também se envolve. O engenheiro ferroviário Bill Buckley está descendo a linha principal em direção à indefesa Esther e seu cavalo.",
+   "depois": "Quando Esther tenta atravessar os trilhos, seu cavalo fica preso neles. Ao tentar soltar o cavalo, Esther também fica presa. O maquinista Bill Buckley vem pela linha principal em direção a Esther e ao cavalo, indefesos.",
+   "motivo": "tradução literal; nome"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "l/1",
+   "antes": "Uma Esther grata dá a Johnny seu cavalo, e um pai de conteúdo fornece à família Buckley uma nova casa. Logo, o conselheiro geral do Presidente, J. Lawrence Wilton,",
+   "depois": "Agradecida, Esther dá seu cavalo a Johnny, e o pai dela, satisfeito, dá à família Buckley uma casa nova. Logo, o consultor jurídico do presidente da ferrovia, J. Lawrence Wilton,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "l/1",
+   "antes": "Wilton organiza uma cadeia de maquinações envolvendo",
+   "depois": "Wilton trama uma série de armações envolvendo",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "l/1",
+   "antes": "Johnny resgata Esther do vilão Wilton e se apaixona. As intrigas de Wilton finalmente colhem suas recompensas justas, e todos",
+   "depois": "Johnny salva Esther do vilão Wilton, e os dois se apaixonam. Wilton por fim recebe o castigo merecido, e todos",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "f/Direção",
+   "antes": "Emory JohnsonCharles M. Watt Asst dir",
+   "depois": "Emory Johnson; Charles M. Watt (assistente de direção)",
+   "motivo": "lixo/inglês"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "f/Produção",
+   "antes": "Pat PowersEmory Johnson",
+   "depois": "Pat Powers, Emory Johnson",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "f/Duração",
+   "antes": "6272 minutos",
+   "depois": "",
+   "motivo": "número grudado sem sentido"
+  },
+  {
+   "id": "the-west-bound-limited",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "erro"
+  },
+  {
+   "id": "the-wolf-man",
+   "onde": "l/0",
+   "antes": "O Homem Lobo é um filme de terror gótico americano",
+   "depois": "*The Wolf Man* é um filme de terror gótico americano",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-wolf-man",
+   "onde": "l/0",
+   "antes": "como o Homem Lobo. Claude Rains",
+   "depois": "como o Homem-Lobo. Claude Rains",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-wolf-man",
+   "onde": "l/0",
+   "antes": "estrelam papéis coadjuvantes",
+   "depois": "fazem papéis coadjuvantes",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-wolf-man",
+   "onde": "l/1",
+   "antes": "precedido seis anos antes pelo menos bem sucedido comercial Lobisomem de Londres (1935). É um dos filmes dos Monstros Universais, e ganhou aclamação por sua produção. Após o sucesso do filme, Lon Chaney Jr. reprisou seu papel como \"O Homem Lobo\" em quatro sequências, começando com Frankenstein Meets the Wolf Man em 1943.",
+   "depois": "precedido, seis anos antes, por *Werewolf of London* (1935), de menor sucesso comercial. É um dos filmes da série Monstros da Universal e foi aclamado pela produção. Depois do sucesso do filme, Lon Chaney Jr. voltou a viver o Homem-Lobo em quatro continuações, a começar por *Frankenstein Meets the Wolf Man*, de 1943.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "l/0",
+   "antes": "O Raft da Medusa",
+   "depois": "A Balsa da Medusa",
+   "motivo": "título português usual"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "x/1/h",
+   "antes": "São Domingue e o Musée français",
+   "depois": "São Domingos e o Musée Français",
+   "motivo": "grafia"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "x/1/0",
+   "antes": "Em 1797, a relação de Saint Domingue de Théodore Géricault Louis Robillard de Peronville chegou a Paris com sua família, tendo fugido da guerra e da revolução na colônia caribenha da França.",
+   "depois": "Em 1797, Louis Robillard de Peronville, parente de Géricault vindo de São Domingos, chegou a Paris com a família, fugindo da guerra e da revolução nessa colônia francesa do Caribe.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "x/1/0",
+   "antes": "uma parceria de negócios privada que produz gravuras",
+   "depois": "uma sociedade comercial privada que produzia gravuras",
+   "motivo": "redação"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "x/1/0",
+   "antes": "O círculo familiar de Géricault abraçou o Musée Français, como o empreendimento era conhecido, proporcionando assim a Géricault uma educação rara",
+   "depois": "A família de Géricault se envolveu no Musée Français, como o empreendimento era conhecido, o que deu a Géricault uma formação rara",
+   "motivo": "redação"
+  },
+  {
+   "id": "theodore-gericault",
+   "onde": "x/2/0",
+   "antes": "O primeiro grande trabalho de Géricault, O Chasseur de Carregamento, exibido no Salão de Paris de 1812, revelou a influência do estilo de Rubens e um interesse na representação do assunto contemporâneo. Este sucesso juvenil, ambicioso e monumental, foi seguido por uma mudança de direção: durante os próximos anos,",
+   "depois": "O primeiro grande trabalho de Géricault, *The Charging Chasseur* (um oficial de cavalaria em plena carga), exibido no Salão de Paris de 1812, revelou a influência do estilo de Rubens e o interesse por temas contemporâneos. Esse sucesso precoce, ambicioso e monumental, foi seguido por uma mudança de rumo: nos anos seguintes,",
+   "motivo": "título inventado; redação"
+  },
+  {
+   "id": "thomas-meighan",
+   "onde": "l/0",
+   "antes": "ator americano de filmes mudos e falantes antigos. Ele interpretou vários papéis de protagonistas ao lado de atrizes populares do dia, incluindo Mary Pickford e Gloria Swanson. Em um momento ele ganhava",
+   "depois": "ator americano do cinema mudo e dos primeiros filmes falados. Foi protagonista ao lado de atrizes populares da época, como Mary Pickford e Gloria Swanson. Chegou a ganhar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "thomas-meighan",
+   "onde": "x/0/0",
+   "antes": "Seu pai era o presidente de Pittsburgh, enfrentando Mills, e sua família estava bem-sucedida.",
+   "depois": "Seu pai era presidente da empresa Pittsburgh Facing Mills, e a família tinha boa situação financeira.",
+   "motivo": "nome de empresa traduzido como verbo"
+  },
+  {
+   "id": "thomas-meighan",
+   "onde": "x/1/0",
+   "antes": "Meighan se tornou um jogador juvenil na Pittsburgh Stock Company, liderada por Henrietta Crosman. Ele recebia 35 dólares por semana.",
+   "depois": "Meighan passou a fazer papéis de jovem na companhia teatral Pittsburgh Stock Company, encabeçada por Henrietta Crosman. Recebia US$ 35 por semana.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "three-on-a-match",
+   "onde": "l/0",
+   "antes": "Três em uma partida é um filme americano de drama criminal pré-Code lançado",
+   "depois": "*Three on a Match* é um filme americano de drama criminal de 1932, do período pré-Code, lançado",
+   "motivo": "título traduzido errado (\"match\" = fósforo)"
+  },
+  {
+   "id": "three-on-a-match",
+   "onde": "x/0/0",
+   "antes": "Cada um acende um cigarro do mesmo fósforo e discute a superstição de que tal ato é azarado, e levará Vivian, a última a acender seu cigarro, sendo a primeira a morrer.",
+   "depois": "Cada uma acende o cigarro no mesmo fósforo, e elas comentam a superstição de que isso dá azar e de que Vivian, a última a acender, será a primeira a morrer.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "three-on-a-match",
+   "onde": "x/0/1",
+   "antes": "Mary é uma showgirl que estabeleceu estabilidade em sua vida depois de passar algum tempo em uma escola de reforma, enquanto Ruth trabalha como estenógrafo. Vivian é a melhor das três, casada com um advogado proeminente, Robert Kirkwood, e com um filho jovem,",
+   "depois": "Mary é uma corista que pôs a vida em ordem depois de passar um tempo num reformatório; Ruth trabalha como estenógrafa. Vivian é a mais bem de vida das três, casada com um advogado proeminente, Robert Kirkwood, e mãe de um menino pequeno,",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "three-on-a-match",
+   "onde": "x/1/0",
+   "antes": "Dvorak foi o último dos quatro atores principais a serem escalados. Esta foi a primeira aparição de Bogart como um tipo de bandido, embora seu trabalho em Midnight (lançado em 1934) precedesse esse papel, e levou a ser escalado pelo diretor LeRoy.",
+   "depois": "Ann Dvorak foi a última dos quatro protagonistas a ser escalada. Foi o primeiro papel de Bogart como bandido, embora seu trabalho em Midnight (lançado só em 1934) seja anterior e tenha levado o diretor LeRoy a escalá-lo.",
+   "motivo": "gênero; frase confusa"
+  },
+  {
+   "id": "three-on-a-match",
+   "onde": "f/Música",
+   "antes": "Leo F. Forbstein Ray Heindorf",
+   "depois": "Leo F. Forbstein, Ray Heindorf",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "tom-keene",
+   "onde": "l/0",
+   "antes": "quando fez sua primeira foto",
+   "depois": "quando fez seu primeiro filme",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "tom-keene",
+   "onde": "l/0",
+   "antes": "foi Perdoar Minha Arma. Começando com o filme de 1930 Tol'able David, ele usou Tom Keene como seu apelido. Este nome ele usou até 1944, quando ele mudou para Richard Powers.",
+   "depois": "foi *Pardon My Gun*. A partir do filme de 1930 Tol'able David, passou a usar o nome artístico Tom Keene, que manteve até 1944, quando o trocou por Richard Powers.",
+   "motivo": "título inventado; redação"
+  },
+  {
+   "id": "tony-randall",
+   "onde": "l/1",
+   "antes": "Ele é mais notável por retratar o papel de Felix Unger na adaptação para a televisão de 1970-75 da peça de 1965 The Odd Couple de Neil Simon.",
+   "depois": "É mais lembrado pelo papel de Felix Unger na adaptação para a televisão (1970–75) da peça The Odd Couple (1965), de Neil Simon.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tony-randall",
+   "onde": "x/0/0",
+   "antes": "onde estudou discurso e drama",
+   "depois": "onde estudou oratória e teatro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "travertine",
+   "onde": "l/0",
+   "antes": "variedades brancas, bronzeadas, de cor creme e enferrujadas",
+   "depois": "variedades brancas, castanho-claras, cor de creme e cor de ferrugem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "travertine",
+   "onde": "l/0",
+   "antes": "Neste último, pode formar",
+   "depois": "Nas cavernas, pode formar",
+   "motivo": "redação"
+  },
+  {
+   "id": "travertine",
+   "onde": "l/1",
+   "antes": "Semelhantes, mas mais suaves e extremamente porosos, depósitos formados a partir de água a temperatura ambiente são conhecidos como tufa.",
+   "depois": "Depósitos semelhantes, porém mais moles e muito porosos, formados por água à temperatura ambiente, são chamados de tufo calcário.",
+   "motivo": "redação"
+  },
+  {
+   "id": "travertine",
+   "onde": "x/1/0",
+   "antes": "e também as características da caverna conhecidas como espeleotemas",
+   "depois": "e também as formações de cavernas conhecidas como espeleotemas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "travertine",
+   "onde": "x/1/0",
+   "antes": "Calcrete, que é minerais de cálcio depositados como um horizonte no perfil do solo, não é considerado uma forma de travertino.",
+   "depois": "O calcrete, formado por minerais de cálcio depositados como uma camada (horizonte) do solo, não é considerado uma forma de travertino.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "travertine",
+   "onde": "x/1/0",
+   "antes": "incluindo a rocha esponjosa conhecida como tufa",
+   "depois": "incluindo a rocha esponjosa conhecida como tufo calcário",
+   "motivo": "termo"
+  },
+  {
+   "id": "trevor-howard",
+   "onde": "l/0",
+   "antes": "ele alcançou o status de estrela principal no filme Brief Encounter (1945)",
+   "depois": "ele se tornou astro com o filme Brief Encounter (1945)",
+   "motivo": "redação"
+  },
+  {
+   "id": "trevor-howard",
+   "onde": "l/0",
+   "antes": "\"um novo tipo de liderança masculina em filmes britânicos: estável, de classe média, tranquilizador... mas também capaz de sugerir neurose sob o comportamento tweedy.\"",
+   "depois": "\"um novo tipo de galã no cinema britânico: firme, de classe média, tranquilizador... mas também capaz de sugerir neurose sob os modos de cavalheiro de tweed.\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "trevor-howard",
+   "onde": "l/1",
+   "antes": "Howard foi indicado ao BAFTA Award de Melhor Ator quatro vezes",
+   "depois": "Howard foi indicado quatro vezes ao BAFTA de melhor ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "trevor-howard",
+   "onde": "l/1",
+   "antes": "Suas outras performances notáveis no cinema incluem Salamandra de Ouro (1950), O Amarelo Nublado (1951), Mutiny on the Bounty (1962), A Carga da Brigada Ligeira (1968), Batalha da Grã-Bretanha (1969), Lola (1969), Filha de Ryan (1970), Superman (1978), Gandhi (1982), e White Mischief (1987). Ele também foi um ganhador do Emmy, e três vezes indicado ao Globo de Ouro.",
+   "depois": "Outras atuações de destaque no cinema: Golden Salamander (1950), The Clouded Yellow (1951), Mutiny on the Bounty (1962), The Charge of the Light Brigade (1968), Battle of Britain (1969), Lola (1969), Ryan's Daughter (1970), Superman (1978), Gandhi (1982) e White Mischief (1987). Também ganhou um Emmy e foi indicado três vezes ao Globo de Ouro.",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "trevor-howard",
+   "onde": "x/0/0",
+   "antes": "e Peter, o Grande (1986)",
+   "depois": "e Peter the Great (1986)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "trireme",
+   "onde": "t",
+   "antes": "Trireme",
+   "depois": "Trirreme",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "trireme",
+   "onde": "l/0",
+   "antes": "Um trirreme (cf.) era um navio antigo e um tipo de galera que foi usado",
+   "depois": "A trirreme era um navio antigo, um tipo de galera usado",
+   "motivo": "lixo; gênero"
+  },
+  {
+   "id": "trireme",
+   "onde": "l/1",
+   "antes": "O trirreme deriva seu nome de suas três fileiras de remos, tripulados com um homem por remos. O trirreme inicial foi um desenvolvimento do penteconter, um antigo navio de guerra com uma única fileira de 25 remos de cada lado (ou seja, um barco de um único banco), e do bireme, um navio de guerra com duas margens de remos, de origem fenícia. A palavra dieres não aparece até o período romano.",
+   "depois": "A trirreme deve seu nome às três fileiras de remos, cada remo manejado por um homem. As primeiras trirremes derivaram da pentecôntera, um antigo navio de guerra com uma única fileira de 25 remos de cada lado, e da birreme, navio de guerra de origem fenícia com duas fileiras de remos. A palavra grega dieres (birreme) só aparece no período romano.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "trireme",
+   "onde": "l/1",
+   "antes": "Como um navio, era rápido e ágil e era o navio de guerra dominante no Mediterrâneo dos séculos VII a 4 a.C., após o qual foi amplamente substituído pelos quadrirremes e quinquerremes maiores. Trirremes desempenhou um papel vital nas guerras persas, a criação do império marítimo ateniense e sua queda durante a Guerra do Peloponeso.",
+   "depois": "Rápida e ágil, foi o navio de guerra dominante no Mediterrâneo do século 7 ao 4 a.C.; depois, foi em grande parte substituída pelas quadrirremes e quinquerremes, maiores. As trirremes tiveram papel vital nas Guerras Médicas, na formação do império marítimo ateniense e em sua queda durante a Guerra do Peloponeso.",
+   "motivo": "concordância; séculos"
+  },
+  {
+   "id": "trireme",
+   "onde": "l/2",
+   "antes": "Galés medievais e modernas com três arquivos de remadores por lado são às vezes referidos como trirremes.",
+   "depois": "Galés medievais e do início da Idade Moderna com três fileiras de remadores de cada lado às vezes também são chamadas de trirremes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "l/0",
+   "antes": "antes de sua aparição no cinema em 1914",
+   "depois": "antes de estrear no cinema, em 1914",
+   "motivo": "redação"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "x/0/0",
+   "antes": "Frequentou escolas particulares e Santa Clara College",
+   "depois": "Frequentou escolas particulares e o Santa Clara College",
+   "motivo": "redação"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "x/1/0",
+   "antes": "aparecendo em Saratoga no Jardim de Inverno em São Francisco em 8 de março de 1883. Ele desempenhou uma grande variedade de papéis na Broadway de 1887.",
+   "depois": "na peça Saratoga, no teatro Winter Garden de São Francisco, em 8 de março de 1883. A partir de 1887, fez uma grande variedade de papéis na Broadway.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "x/2/0",
+   "antes": "Em 1914, Marshall chegou em Hollywood. Sua estréia na tela foi em Paid in Full (1914). Quando D. W. Griffith o apresentou",
+   "depois": "Em 1914, Marshall chegou a Hollywood. Sua estreia na tela foi em Paid in Full (1914). Quando D. W. Griffith o escalou",
+   "motivo": "redação"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "x/3/0",
+   "antes": "Marshall era casado com roteirista, dramaturgo, atriz e chefe de seu próprio estúdio, Marion Fairfax, de 1899 até sua morte em 1943.",
+   "depois": "Marshall foi casado com Marion Fairfax, roteirista, dramaturga, atriz e dona de seu próprio estúdio, de 1899 até a morte dele, em 1943.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "tully-marshall",
+   "onde": "f/Local de nascimento",
+   "antes": "Cidade de Nevada, Califórnia",
+   "depois": "Nevada City, Califórnia",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "twelve-tables",
+   "onde": "t",
+   "antes": "Doze mesas",
+   "depois": "Lei das Doze Tábuas",
+   "motivo": "tradução errada (\"mesas\")"
+  },
+  {
+   "id": "twelve-tables",
+   "onde": "l/0",
+   "antes": "as Tabelas consolidaram",
+   "depois": "as Tábuas consolidaram",
+   "motivo": "termo"
+  },
+  {
+   "id": "twelve-tables",
+   "onde": "l/1",
+   "antes": "No Fórum, \"As Doze Tábuas\" declarou os direitos e deveres do cidadão romano. Sua formulação foi o resultado de considerável agitação da classe plebeia, que até então havia sido excluída dos maiores benefícios da República. A lei já havia sido escrita e interpretada exclusivamente por sacerdotes de classe alta, os pontifices. Algo do respeito com que mais tarde Romanos vieram a ver as Doze Tábuas é capturado na observação de Cícero (106103 a.C.) que as",
+   "depois": "Expostas no Fórum, as Doze Tábuas declaravam os direitos e deveres do cidadão romano. Sua elaboração resultou de considerável agitação da plebe, que até então fora excluída dos principais benefícios da República. Antes, a lei não era escrita e só os sacerdotes da classe alta, os pontífices, a interpretavam. Algo do respeito que os romanos de épocas posteriores tinham pelas Doze Tábuas aparece na observação de Cícero (106–43 a.C.) de que as",
+   "motivo": "sentido invertido (\"unwritten\"); data grudada; conferido na base"
+  },
+  {
+   "id": "twelve-tables",
+   "onde": "l/2",
+   "antes": "As Doze Tábuas são suficientemente abrangentes que sua substância tem sido descrita como um \"código\"",
+   "depois": "As Doze Tábuas são tão abrangentes que seu conteúdo já foi descrito como um \"código\"",
+   "motivo": "redação"
+  },
+  {
+   "id": "twelve-tables",
+   "onde": "l/2",
+   "antes": "As Tabelas são uma sequência de definições de vários direitos e procedimentos privados. Eles geralmente tomavam como certo coisas como as instituições da família e vários rituais para transações formais. As provisões eram",
+   "depois": "As Tábuas são uma sequência de definições de vários direitos e procedimentos privados. Em geral, pressupunham coisas como a instituição da família e vários rituais de transações formais. As disposições eram",
+   "motivo": "redação"
+  },
+  {
+   "id": "twentieth-century",
+   "onde": "l/0",
+   "antes": "ela mesma baseada na peça não produzida Napoleão da Broadway de Charles Bruce Millholland",
+   "depois": "ela mesma baseada na peça inédita Napoleon of Broadway, de Charles Bruce Millholland",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "twentieth-century",
+   "onde": "l/1",
+   "antes": "Junto com Frank Capra's It Happened One Night, também lançado em 1934 (que coincidentemente tem a mesma música sobre os títulos de abertura), o século XX é considerado um protótipo para a comédia de \"screwball\". \"A comédia romântica de Howard Hawks estabeleceu os ingredientes essenciais do \"bolinho de merda\" - uma dama tonta, uma encantadora, mas confusa, heróia, diálogo deslumbrante e um toque de pastelão.\" Seu sucesso levou Lombard à frente dos comediantes de cinema.",
+   "depois": "Junto com It Happened One Night, de Frank Capra, também lançado em 1934 (e que, por coincidência, tem a mesma música nos créditos de abertura), Twentieth Century é considerado um protótipo da comédia maluca (screwball comedy). \"A comédia romântica de Howard Hawks estabeleceu os ingredientes essenciais da comédia maluca: uma dama tonta, um herói encantador mas confuso, diálogos deslumbrantes e um toque de pastelão.\" O sucesso pôs Lombard entre as principais comediantes do cinema.",
+   "motivo": "absurdo de tradução; título traduzido"
+  },
+  {
+   "id": "unconquered",
+   "onde": "l/0",
+   "antes": "na fronteira ocidental em meados do século XVIII durante",
+   "depois": "na fronteira oeste, em meados do século 18, durante",
+   "motivo": "século"
+  },
+  {
+   "id": "unconquered",
+   "onde": "x/0/0",
+   "antes": "é julgada pela morte de um oficial da Marinha Real que ocorreu quando tentou salvar seu irmão doente da gangue de imprensa. O juiz condena-a a ser enforcada, depois oferece-lhe a \"misericórdia do rei\": transporte para as colônias britânicas na América do Norte e um termo de \"não menos de 14 anos como empregada contratada, a ser vendida em leilão\". Ela escolhe o último.",
+   "depois": "é julgada pela morte de um oficial da Marinha Real, ocorrida quando ela tentava salvar o irmão doente de um grupo de recrutamento forçado. O juiz a condena à forca e depois lhe oferece a \"clemência do rei\": ser levada para as colônias britânicas na América do Norte e cumprir \"não menos de 14 anos como serva por contrato, a ser vendida em leilão\". Ela escolhe a segunda opção.",
+   "motivo": "tradução literal (\"press gang\")"
+  },
+  {
+   "id": "unconquered",
+   "onde": "f/Elenco",
+   "antes": "Gary Cooper Paulette Goddard Howard da Silva Boris Karloff Cecil Kellaway Ward Bond",
+   "depois": "Gary Cooper, Paulette Goddard, Howard da Silva, Boris Karloff, Cecil Kellaway, Ward Bond",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "underworld",
+   "onde": "l/0",
+   "antes": "O filme lançou a colaboração de oito anos de Sternberg com a Paramount Pictures, com quem ele produziria seus sete filmes com a atriz Marlene Dietrich. O jornalista e roteirista Ben Hecht ganhou um Oscar de Melhor História Original.",
+   "depois": "Com ele começou a colaboração de oito anos de Sternberg com a Paramount Pictures, onde ele faria seus sete filmes com a atriz Marlene Dietrich. Pelo filme, o jornalista e roteirista Ben Hecht ganhou o Oscar de melhor história original.",
+   "motivo": "redação"
+  },
+  {
+   "id": "underworld",
+   "onde": "x/0/0",
+   "antes": "O bandido chefe do gangster \"Bull\" Weed reabilita o \"Rolls Royce\" Wensel, um ex-advogado que caiu no alcoolismo.",
+   "depois": "O chefão do crime \"Bull\" Weed ajuda a reerguer \"Rolls Royce\" Wensel, ex-advogado afundado no alcoolismo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "underworld",
+   "onde": "x/0/0",
+   "antes": "pela namorada de Weed, McCoy.",
+   "depois": "pela namorada de Weed, Feathers McCoy.",
+   "motivo": "nome incompleto (a personagem reaparece como Feathers)"
+  },
+  {
+   "id": "underworld",
+   "onde": "x/0/1",
+   "antes": "de se envolver em seu território. O antagonismo deles culmina com o Weed matando Mulligan e ele está preso. Esperando uma sentença de morte, Rolls Royce elabora um plano de fuga, mas ele e Feathers enfrentam um dilema, imaginando se eles devem fugir juntos e deixar Bull Weed para seu destino.",
+   "depois": "de invadir seu território. A rivalidade culmina quando Weed mata Mulligan e é preso. Enquanto Weed espera a execução, Rolls Royce arma um plano de fuga, mas ele e Feathers enfrentam um dilema: fugir juntos e deixar Bull Weed entregue à própria sorte?",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "underworld",
+   "onde": "x/1/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "underworld",
+   "onde": "x/1/0",
+   "antes": "logo depois que ele saiu do set de um veículo da Mae Murray, The Masked Bride. O filme foi completado pela diretora Christy Cabanne.",
+   "depois": "logo depois que ele abandonou as filmagens de The Masked Bride, filme feito para Mae Murray. O filme foi concluído por Christy Cabanne.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "underworld",
+   "onde": "f/Produção",
+   "antes": "Hector Turnbull B. P. Schulberg",
+   "depois": "Hector Turnbull, B. P. Schulberg",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "underworld",
+   "onde": "f/Elenco",
+   "antes": "Clive Brook Evelyn Brent George Bancroft Larry Semon Fred Kohler",
+   "depois": "Clive Brook, Evelyn Brent, George Bancroft, Larry Semon, Fred Kohler",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "underworld",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "erro"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "l/0",
+   "antes": "Utagawa Kuniyoshi (é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é é, é é, é, é é é é,, é, é é é é é é é, é é, é é é é, é é é,, é,, é é é é é é é é é,,, é é é, é,,,,,,,,,,,,,,,, é é é,,, é,,,, é,,, é é,, é,,,, Ele era membro da escola Utagawa.",
+   "depois": "Utagawa Kuniyoshi (1798–1861) foi um artista japonês de xilogravuras e pinturas no estilo ukiyo-e. Ele era membro da escola Utagawa.",
+   "motivo": "lixo \"é, é, é\"; datas e estilo conforme a ficha"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "l/1",
+   "antes": "Sua obra incorporou aspectos da representação ocidental na pintura de paisagem e caricatura.",
+   "depois": "Sua obra incorporou aspectos da representação ocidental na pintura de paisagem e na caricatura.",
+   "motivo": "redação"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/0/0",
+   "antes": "filho de um seda-tinteiro, Yanagiya Kichiyemon, originalmente chamado Yoshisaburō. Aparentemente ele ajudou o negócio de seu pai como designer de padrões",
+   "depois": "filho de um tintureiro de seda, Yanagiya Kichiyemon; seu nome original era Yoshisaburō. Ao que parece, ajudou no negócio do pai como desenhista de padronagens",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/0/0",
+   "antes": "ficou impressionado, na idade de sete ou oito anos, com as impressões de guerreiros ukiyo-e, e com as fotos de artesãos e plebeus (como retratado nos manuais de artesãos), e é possível que estas tenham influenciado suas próprias impressões posteriores.",
+   "depois": "ficou impressionado, aos sete ou oito anos, com as gravuras ukiyo-e de guerreiros e com as imagens de artesãos e gente comum (como as dos manuais de artesãos), e é possível que elas tenham influenciado suas próprias gravuras posteriores.",
+   "motivo": "\"fotos\" e \"impressões\" por gravuras"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/1/h",
+   "antes": "Pupilas",
+   "depois": "Alunos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/1/0",
+   "antes": "Normalmente, seus alunos começaram um aprendizado no qual trabalhavam principalmente em musha-e em um estilo semelhante ao de seu mestre.",
+   "depois": "Em geral, os alunos começavam como aprendizes, trabalhando sobretudo em musha-e (gravuras de guerreiros) num estilo parecido com o do mestre.",
+   "motivo": "redação"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/1/0",
+   "antes": "o \"último mestre\" da impressão em xilogravura japonesa",
+   "depois": "o \"último mestre\" da xilogravura japonesa",
+   "motivo": "redação"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "f/Área",
+   "antes": "Pintor, impressor, artista ukiyo-e, artista, ilustrador",
+   "depois": "Pintor, gravador, artista ukiyo-e, ilustrador",
+   "motivo": "termo; repetição"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/0",
+   "antes": "(2 de julho de 41916 de março de 455) foi imperador romano no Ocidente de 425 a 455. Começando na infância, seu reinado sobre o Império Romano foi um dos mais longos, mas foi dominado por guerras civis entre generais poderosos e as invasões bárbaras. Ele era o imperador mais jovem do Império Romano do Ocidente (6 anos).",
+   "depois": "(2 de julho de 419 – 16 de março de 455) foi imperador romano do Ocidente de 425 a 455. Iniciado na infância, seu reinado foi um dos mais longos do Império Romano, mas foi dominado por guerras civis entre generais poderosos e pelas invasões bárbaras. Foi o imperador mais jovem do Império Romano do Ocidente, aos 6 anos.",
+   "motivo": "datas grudadas; redação"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/1",
+   "antes": "Ele era filho de Galla Placidia e Constâncio III",
+   "depois": "Ele era filho de Gala Placídia e Constâncio III",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/1",
+   "antes": "membro da dinastia Teodósio,",
+   "depois": "membro da dinastia teodosiana,",
+   "motivo": "redação"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/1",
+   "antes": "por seu meio-primo e co-imperador Teodósio II. A augusta Galla Placidia teve grande influência durante o governo de seu filho, assim como o comandante militar Flavius Aetius,",
+   "depois": "por seu primo e coimperador Teodósio II. A augusta Gala Placídia teve grande influência durante o governo do filho, assim como o comandante militar Flávio Aécio,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/1",
+   "antes": "sendo repelido por uma coalizão sob a liderança de Aécio na Batalha das Planícies Catalaunianas e cancelando uma invasão subsequente após negociações lideradas pelo Papa Leão I.",
+   "depois": "foi repelido por uma coalizão liderada por Aécio na Batalha dos Campos Cataláunicos e desistiu de uma invasão posterior depois de negociações conduzidas pelo papa Leão I.",
+   "motivo": "redação"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/2",
+   "antes": "O imperador mais tarde caiu com Aécio e o matou. Valentinian foi assassinado por sua vez pelos guarda-costas de Aécio,",
+   "depois": "Mais tarde, o imperador se desentendeu com Aécio e o matou. Valentiniano, por sua vez, foi assassinado por guarda-costas de Aécio,",
+   "motivo": "tradução literal (\"fell out with\")"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "f/Nascimento",
+   "antes": "2 July 419",
+   "depois": "2 de julho de 419",
+   "motivo": "inglês"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "f/Local de nascimento",
+   "antes": "Ravenna",
+   "depois": "Ravena",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "f/Morte",
+   "antes": "16 March 455 (aged 35)",
+   "depois": "16 de março de 455",
+   "motivo": "inglês"
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "f/Cônjuge",
+   "antes": "Licinia Eudoxia",
+   "depois": "Licínia Eudóxia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "t",
+   "antes": "Vault (arquitetura)",
+   "depois": "Abóbada",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "l/0",
+   "antes": "que eram estruturas subterrâneas com cofres cônicos. Este tipo de cofre é uma das primeiras evidências da arquitetura de tijolos curvos",
+   "depois": "estruturas subterrâneas com abóbadas cônicas. Esse tipo de abóbada é um dos primeiros testemunhos de arquitetura curva em tijolo",
+   "motivo": "\"cofre\" por abóbada"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/0/0",
+   "antes": "Abóbadas corbelled, também chamadas de falsas abóbadas, com camadas de pedra horizontalmente unidas foram documentadas desde os tempos pré-históricos; no século XIV aC de Micenas. Eles foram construídos regionalmente até os tempos modernos.",
+   "depois": "Abóbadas por aproximação de fiadas, também chamadas de falsas abóbadas, com camadas de pedra assentadas na horizontal, são documentadas desde a pré-história, como no século 14 a.C. em Micenas. Continuaram a ser construídas em algumas regiões até os tempos modernos.",
+   "motivo": "inglês; redação; termo técnico ajustado pelo conferente"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/0/1",
+   "antes": "A construção real do cofre com pedras radialmente unidas",
+   "depois": "A verdadeira abóbada, com pedras assentadas em disposição radial,",
+   "motivo": "\"cofre\" por abóbada"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/0/2",
+   "antes": "As abóbadas de tijolos têm sido usadas no Egito desde o início do terceiro milênio aC, e foram amplamente utilizadas até o final do século VIII aC, quando as abóbadas de Keystone foram construídas.",
+   "depois": "As abóbadas de tijolo são usadas no Egito desde o início do terceiro milênio a.C. e já eram amplamente empregadas no final do século 8 a.C., quando se construíram abóbadas com pedra de fecho.",
+   "motivo": "sentido errado (\"by the end\"); conferido na base"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/1/h",
+   "antes": "Abóbada de barril de tijolo",
+   "depois": "Abóbada de tijolos inclinados",
+   "motivo": "título de seção errado (pitched-brick)"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/1/0",
+   "antes": "Os abóbadas de tijolos são nomeados por sua construção, os tijolos são instalados verticalmente (não radialmente) e estão inclinados (arrastados) em um ângulo: Isso permite que sua construção seja concluída sem o uso de centralização. Exemplos foram encontrados em escavações arqueológicas na Mesopotâmia que datam do segundo e terceiro milênio aC, que foram definidas em argamassa de gesso.",
+   "depois": "As abóbadas de tijolos inclinados têm esse nome por causa de sua construção: os tijolos são assentados na vertical (e não em disposição radial) e inclinados num ângulo. Isso permite construí-las sem cimbre (armação de apoio). Exemplos assentados com argamassa de gesso foram encontrados em escavações arqueológicas na Mesopotâmia, datados do segundo e do terceiro milênio a.C.",
+   "motivo": "tradução literal; conferido na base"
+  },
+  {
+   "id": "viagem-a-lua-1902",
+   "onde": "l/0",
+   "antes": "Georges Méli Às. Inspirado no romance de Jules Verne From the Earth to the Moon (1865) e sua sequência A Volta à Lua (1870), o filme segue um grupo de astrônomos que viajam para a Lua em uma cápsula com canhões, exploram a superfície da Lua, escapam de um grupo subterrâneo de selenitas (habitantes lunares) e retornam à Terra com uma selenita cativa. Méli Às lidera um elenco de artistas franceses como o personagem principal Professor Barbenfouillis.",
+   "depois": "Georges Méliès. Inspirado no romance de Jules Verne *Da Terra à Lua* (1865) e em sua continuação (1870), o filme acompanha um grupo de astrônomos que viajam à Lua numa cápsula disparada por um canhão, exploram a superfície lunar, fogem de um grupo de selenitas (habitantes da Lua) que vivem no subsolo e voltam à Terra com um selenita prisioneiro. Méliès encabeça o elenco de atores franceses, no papel principal, o professor Barbenfouillis.",
+   "motivo": "nome estropiado; tradução literal"
+  },
+  {
+   "id": "viagem-a-lua-1902",
+   "onde": "l/1",
+   "antes": "após a aposentadoria de Méli Às da indústria cinematográfica, foi redescoberto por volta de 1930, quando a importância de Méli Às para a história do cinema estava começando a ser reconhecida pelos devotos do cinema. Uma impressão original colorida à mão",
+   "depois": "depois que Méliès se afastou do cinema, foi redescoberto por volta de 1930, quando sua importância para a história do cinema começava a ser reconhecida pelos cinéfilos. Uma cópia original colorida à mão",
+   "motivo": "nome estropiado; redação"
+  },
+  {
+   "id": "viagem-a-lua-1902",
+   "onde": "l/2",
+   "antes": "foi classificada em 84o entre os 100 maiores filmes do século XX pela The Village Voice. O filme continua sendo o mais conhecido de Méli Às,",
+   "depois": "ficou em 84º lugar entre os 100 maiores filmes do século 20 na lista do The Village Voice. O filme continua sendo o mais conhecido de Méliès,",
+   "motivo": "nome estropiado; século"
+  },
+  {
+   "id": "viagem-a-lua-1902",
+   "onde": "f/Idioma",
+   "antes": "Silêncio",
+   "depois": "Mudo",
+   "motivo": "erro"
+  },
+  {
+   "id": "walter-abel",
+   "onde": "x/0/0",
+   "antes": "onde estudou em 1917 e se juntou a uma empresa de turismo. Seu irmão Alfred morreu em 1922 de tuberculose, enquanto servia no exterior na Primeira Guerra Mundial.",
+   "depois": "onde estudou em 1917, e entrou para uma companhia teatral itinerante. Seu irmão Alfred morreu em 1922 de tuberculose, contraída quando servia no exterior na Primeira Guerra Mundial.",
+   "motivo": "falso cognato (\"touring company\"); incoerência de datas"
+  },
+  {
+   "id": "walter-abel",
+   "onde": "x/1/0",
+   "antes": "Abel fez sua estréia no cinema em 1918 com uma pequena participação em Out of a Clear Sky, e sua estréia na Broadway em Proibido em 1919.",
+   "depois": "Abel estreou no cinema em 1918, com uma pequena participação em Out of a Clear Sky, e na Broadway em 1919, em Forbidden.",
+   "motivo": "título traduzido; ortografia"
+  },
+  {
+   "id": "walter-abel",
+   "onde": "x/2/0",
+   "antes": "na Pequena Igreja ao Redor da Corner, em Manhattan",
+   "depois": "na Little Church Around the Corner, em Manhattan",
+   "motivo": "nome próprio estropiado"
+  },
+  {
+   "id": "walter-abel",
+   "onde": "f/Local de nascimento",
+   "antes": "São Paulo, Minnesota",
+   "depois": "St. Paul, Minnesota",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "way-down-east",
+   "onde": "l/0",
+   "antes": "da peça de mesmo nome do século XIX, de Lottie Blair Parker. Havia duas versões anteriores silenciosas e uma versão sonora em 1935, estrelada por Henry Fonda. A versão de Griffith é particularmente lembrada por seu clímax em que o personagem de Gish é resgatado da desgraça em um rio gelado.",
+   "depois": "da peça homônima do século 19, de Lottie Blair Parker. Houve duas versões mudas anteriores e uma sonora, de 1935, com Henry Fonda. A versão de Griffith é lembrada sobretudo pelo clímax, em que a personagem de Gish é salva no último instante num rio congelado.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "way-down-east",
+   "onde": "x/0/0",
+   "antes": "Anna é uma pobre garota do campo que é enganada por um homem bonito na cidade de Lennox em um casamento falso. Quando ela fica grávida, ele revela a verdade do relacionamento e a deixa. Ela tem o bebê, chamado Trust Lennox, sozinho em uma pensão.",
+   "depois": "Anna é uma moça pobre do interior, levada a um casamento falso por Lennox, um homem bonito da cidade. Quando ela engravida, ele revela a verdade e a abandona. Ela dá à luz o bebê, chamado Trust Lennox, sozinha numa pensão.",
+   "motivo": "Lennox é o homem, não a cidade; gênero"
+  },
+  {
+   "id": "way-down-east",
+   "onde": "x/1/0",
+   "antes": "que foi elaborada por Joseph R. Grismer. A esposa de Grismer, a atriz galesa Phoebe Davies, se identificou com a peça começando em 1897 e estrelou mais de 4.000 performances até 1909, tornando-se uma das peças mais populares nos Estados Unidos. Davies morreu em 1912, tendo excursionado pela peça por mais de dez anos. A peça, uma história antiquada que defendia ideais americanos e vitorianos do século XIX,",
+   "depois": "desenvolvida por Joseph R. Grismer. A esposa de Grismer, a atriz galesa Phoebe Davies, ficou identificada com a peça a partir de 1897 e a estrelou em mais de 4.000 apresentações até 1909; a peça se tornou uma das mais populares dos Estados Unidos. Davies morreu em 1912, depois de mais de dez anos excursionando com ela. A peça, uma história antiquada que defendia ideais americanos e vitorianos do século 19,",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "way-down-east",
+   "onde": "f/Produção",
+   "antes": "D. W. Griffith (uncredited)",
+   "depois": "D. W. Griffith (não creditado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "way-down-east",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "erro"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "l/0",
+   "antes": "Onde os Garotos Estão é um filme de comédia romântica de 1960 da American CinemaScope dirigido",
+   "depois": "*Where the Boys Are* é uma comédia romântica americana de 1960, em CinemaScope, dirigida",
+   "motivo": "título traduzido ao pé da letra; redação"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "l/0",
+   "antes": "foi cantada por Francis, que tocou um dos quartetos.",
+   "depois": "foi cantada por Connie Francis, que interpreta uma das quatro moças.",
+   "motivo": "tradução literal (\"played one of the foursome\")"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "l/1",
+   "antes": "Onde os Garotos Estão foi um dos primeiros filmes adolescentes",
+   "depois": "*Where the Boys Are* foi um dos primeiros filmes para adolescentes",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "l/1",
+   "antes": "Ele ganhou Laurel Awards de Melhor Comédia do Ano e Melhor Atriz de Comédia (Prentiss).",
+   "depois": "Recebeu os prêmios Laurel de melhor comédia do ano e de melhor atriz de comédia (Prentiss).",
+   "motivo": "redação"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "x/0/0",
+   "antes": "que originalmente era conhecido como Primavera Profunda, mesmo antes de ser publicado",
+   "depois": "que originalmente se chamava Unholy Spring, antes mesmo de ser publicado",
+   "motivo": "título inventado; conferido na base"
+  },
+  {
+   "id": "where-the-boys-are",
+   "onde": "f/Música",
+   "antes": "Pete Rugolo (original dialectic jazz)",
+   "depois": "Pete Rugolo (jazz)",
+   "motivo": "inglês"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "the-she-creature",
+   "onde": "x/0/0",
+   "problema": "\"hipnotizador de carnaval\": carnival = parque de diversões/feira itinerante (falso cognato)"
+  },
+  {
+   "id": "tom-keene",
+   "onde": "l/0",
+   "problema": "\"B Westerns\" em inglês: faroestes B"
+  },
+  {
+   "id": "vault-architecture",
+   "onde": "x/0/1",
+   "problema": "\"abóbadas de barril, cruz e cúpula\": abóbadas de berço, de aresta e cúpulas"
+  },
+  {
+   "id": "trireme",
+   "onde": "l/1",
+   "problema": "citação de Morrison e Williams com \"pentekontor\" fica solta e confusa; grafia diverge de \"pentecôntera\" na frase anterior"
+  },
+  {
+   "id": "viagem-a-lua-1902",
+   "onde": "l/0",
+   "problema": "texto abre com \"Uma Viagem à Lua\" e l/2 repete; título do app é \"Viagem à Lua\""
+  },
+  {
+   "id": "valentinian-iii",
+   "onde": "l/1",
+   "problema": "\"dinastia Valentiniana\": dinastia valentiniana"
+  },
+  {
+   "id": "utagawa-kuniyoshi",
+   "onde": "x/1/0",
+   "problema": "frases repetidas de l/1 (\"excelente professor... ramo da escola Utagawa\" e \"Seu aluno mais importante foi Yoshitoshi\")"
+  },
+  {
+   "id": "walter-abel",
+   "onde": "x/2/0",
+   "problema": "\"Suas cinzas foram combinadas com as da esposa\": misturadas/reunidas"
+  },
+  {
+   "id": "thomas-meighan",
+   "onde": "x/2/0",
+   "problema": "seção \"Vida pessoal\" só repete o salário já dito em l/0"
+  }
+ ],
+ "lidos": [
+  "the-secret-life-of-walter-mitty",
+  "the-she-creature",
+  "the-song-of-bernadette",
+  "the-west-bound-limited",
+  "the-wolf-man",
+  "theodore-gericault",
+  "thomas-meighan",
+  "three-on-a-match",
+  "tom-keene",
+  "tony-randall",
+  "travertine",
+  "trevor-howard",
+  "trireme",
+  "tully-marshall",
+  "twelve-tables",
+  "twentieth-century",
+  "unconquered",
+  "underworld",
+  "utagawa-kuniyoshi",
+  "valentinian-iii",
+  "vault-architecture",
+  "viagem-a-lua-1902",
+  "walter-abel",
+  "way-down-east",
+  "where-the-boys-are"
+ ]
+}

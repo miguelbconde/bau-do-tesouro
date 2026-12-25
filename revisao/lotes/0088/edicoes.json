@@ -1,0 +1,1046 @@
+{
+ "edicoes": [
+  {
+   "id": "frances-dee",
+   "onde": "l/0",
+   "antes": "Ela estrelou em filmes como",
+   "depois": "Atuou em filmes como",
+   "motivo": "redação"
+  },
+  {
+   "id": "frances-dee",
+   "onde": "x/0/0",
+   "antes": "A filha mais nova de Francis \"Frank\" Marion Dee e sua esposa, a ex-Henrette Putnam, Frances Marion Dee nasceu",
+   "depois": "Filha mais nova de Francis \"Frank\" Marion Dee e de sua esposa, Henrette Putnam, Frances Marion Dee nasceu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frances-dee",
+   "onde": "x/1/0",
+   "antes": "Depois do segundo ano, em 1929, ela saiu de férias de verão com sua mãe e irmã mais velha para visitar a família na área de Los Angeles. Ela começou a trabalhar como figurante de filme como cotovia. Sua grande chance veio quando ela ainda era um extra, ela foi oferecida a liderança ao lado de Maurice Chevalier na Playboy de Paris.",
+   "depois": "Depois do segundo ano de faculdade, em 1929, ela saiu de férias de verão com a mãe e a irmã mais velha para visitar a família na região de Los Angeles. Começou a trabalhar como figurante de cinema por brincadeira. Sua grande chance veio quando, ainda figurante, recebeu o papel principal ao lado de Maurice Chevalier em Playboy of Paris.",
+   "motivo": "\"como cotovia\" (on a lark) e frases sem sentido"
+  },
+  {
+   "id": "frances-dee",
+   "onde": "x/2/0",
+   "antes": "O casal se casou em 20 de outubro de 1933, depois de um namoro,",
+   "depois": "Os dois se casaram em 20 de outubro de 1933, depois de um namoro,",
+   "motivo": "redação"
+  },
+  {
+   "id": "frances-dee",
+   "onde": "x/2/0",
+   "antes": "Eles finalmente doaram centenas de acres de sua propriedade pessoal para a recém-formada Vale do Conejo YMCA para a cidade de Thousand Oaks, Califórnia. Dee, como McCrea, era um republicano. Joel McCrea morreu no aniversário de 57 anos.",
+   "depois": "Mais tarde, doaram centenas de acres de sua propriedade à recém-criada ACM (YMCA) do Vale do Conejo, na cidade de Thousand Oaks, Califórnia. Dee, como McCrea, era republicana. Joel McCrea morreu no dia em que o casal completava 57 anos de casamento.",
+   "motivo": "falso cognato, gênero, frase sem sentido"
+  },
+  {
+   "id": "frances-dee",
+   "onde": "x/2/1",
+   "antes": "Dee foi homenageado",
+   "depois": "Dee foi homenageada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "frances-langford",
+   "onde": "l/0",
+   "antes": "4 de abril de 1913 11 de julho de 2005",
+   "depois": "4 de abril de 1913 – 11 de julho de 2005",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "frances-langford",
+   "onde": "l/0",
+   "antes": "Era de Ouro da Rádio",
+   "depois": "Era de Ouro do Rádio",
+   "motivo": "gênero da palavra"
+  },
+  {
+   "id": "frances-langford",
+   "onde": "l/1",
+   "antes": "Ela era conhecida como \"GI Nightingale\", uma namorada das forças armadas americanas, que entretinha tropas por freq entemente em turnê com Bob Hope. Langford aparece no DVD, entretendo as tropas com Hope.",
+   "depois": "Ela era conhecida como \"GI Nightingale\", uma querida das forças armadas americanas, que entretinha as tropas, frequentemente em turnê com Bob Hope.",
+   "motivo": "tradução literal, frase sem sentido cortada"
+  },
+  {
+   "id": "frances-langford",
+   "onde": "x/0/0",
+   "antes": "que mudou sua escala de soprano para um rico contralto. Como resultado, ela foi forçada a mudar sua abordagem vocal para uma big band mais contemporânea, estilo de música popular. Aos 17 anos, ela cantava para danças locais.",
+   "depois": "que transformou sua voz de soprano num rico contralto. Por isso, teve de mudar seu jeito de cantar para o estilo mais contemporâneo da música popular das big bands. Aos 17 anos, cantava em bailes locais.",
+   "motivo": "frase truncada, tradução literal"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "l/0",
+   "antes": "desenhista e etc., que",
+   "depois": "desenhista e gravador, que",
+   "motivo": "\"etc.\" por etcher (gravador)"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "l/0",
+   "antes": "Ele foi talvez o pintor mais célebre e artista decorativo do século XVIII.",
+   "depois": "Foi talvez o pintor e artista decorativo mais célebre do século 18.",
+   "motivo": "ordem das palavras, século"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "x/0/0",
+   "antes": "Lemoyne mais tarde nomeou Boucher como seu aprendiz, mas depois de apenas três meses, ele foi trabalhar",
+   "depois": "Lemoyne depois aceitou Boucher como aprendiz, mas, apenas três meses depois, Boucher foi trabalhar",
+   "motivo": "redação ambígua"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "x/0/1",
+   "antes": "Em 1720, ele ganhou o Grande Prêmio de Roma de elite para pintura, mas não aproveitou a oportunidade conseq ente para estudar na Itália até cinco anos depois,",
+   "depois": "Em 1720, ganhou o prestigioso Prêmio de Roma de pintura, mas só aproveitou a oportunidade de estudar na Itália cinco anos depois,",
+   "motivo": "tradução literal, lixo"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "x/0/1",
+   "antes": "foi admitido na Académie de peinture et de sculpture",
+   "depois": "foi admitido na Academia Real de Pintura e Escultura",
+   "motivo": "coerência"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "x/0/2",
+   "antes": "O casal teve três filhos juntos.",
+   "depois": "O casal teve três filhos.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "x/0/2",
+   "antes": "quando foi promovido Professor, então Reitor da academia, tornando-se inspetor na Real Manufactory Gobelins e finalmente Premier Peintre du Roi",
+   "depois": "sendo promovido a professor e depois a reitor da academia, tornando-se inspetor da Manufatura Real dos Gobelins e, por fim, Premier Peintre du Roi",
+   "motivo": "inglês esquecido, redação"
+  },
+  {
+   "id": "francois-boucher",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "l/0",
+   "antes": "(24 de agosto de 1875, 1 de setembro de 1945) foi um ator de teatro e cinema americano, dramaturgo e roteirista, mais conhecido por ter originado o papel do Gerente de Palco em Thornton Wilder's Our Town.",
+   "depois": "(24 de agosto de 1875 – 1º de setembro de 1945) foi um ator de teatro e cinema, dramaturgo e roteirista americano, mais conhecido por ter criado o papel do Diretor de Cena na peça Our Town, de Thornton Wilder.",
+   "motivo": "inglês esquecido, redação"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "x/0/0",
+   "antes": "em uma parte de criança em O Rei Prateado,",
+   "depois": "num papel infantil em The Silver King,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "x/0/0",
+   "antes": "Essa experiência despertou interesse em atuar como uma carreira.",
+   "depois": "Essa experiência despertou nele o interesse pela carreira de ator.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "x/1/0",
+   "antes": "Ele morreu em sua casa de uma doença cardíaca em Beverly Hills, Califórnia, em 1o de setembro de 1945, pouco depois de terminar seu trabalho no Raid do Coronel Effingham.",
+   "depois": "Morreu de doença cardíaca em sua casa, em Beverly Hills, Califórnia, em 1º de setembro de 1945, pouco depois de terminar seu trabalho em Colonel Effingham's Raid.",
+   "motivo": "título traduzido literalmente, redação"
+  },
+  {
+   "id": "frank-craven",
+   "onde": "f/Cônjuge",
+   "antes": "Mazie B. Daly Mary Blyth",
+   "depois": "Mazie B. Daly, Mary Blyth",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "frank-reicher",
+   "onde": "x/0/0",
+   "antes": "sua mãe morreu dois anos depois, enquanto em Trieste. Sua meia-irmã, Hedwiga Reicher, também se tornaria um ator de Hollywood.",
+   "depois": "sua mãe morreu dois anos depois, em Trieste. Sua meia-irmã, Hedwiga Reicher, também se tornaria atriz de Hollywood.",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "frank-reicher",
+   "onde": "x/1/0",
+   "antes": "Frank Reicher casou com sua esposa Ella por volta de 1899 antes de sua chegada à América. Ella Reicher, uma nativa de Oldenburg, se juntou a ele lá no ano seguinte. O casal permaneceu junto até sua morte em 1948.",
+   "depois": "Frank Reicher casou-se com Ella por volta de 1899, antes de ir para os Estados Unidos. Ella Reicher, natural de Oldenburg, juntou-se a ele lá no ano seguinte. O casal permaneceu junto até a morte dela, em 1948.",
+   "motivo": "redação ambígua"
+  },
+  {
+   "id": "frank-reicher",
+   "onde": "x/2/0",
+   "antes": "Ele foi deixado por sua irmã e um irmão. Seu enterro foi no Cemitério de Inglewood Park.",
+   "depois": "Deixou uma irmã e um irmão. Foi sepultado no Cemitério Inglewood Park.",
+   "motivo": "tradução literal (survived by)"
+  },
+  {
+   "id": "frank-reicher",
+   "onde": "f/Cônjuge",
+   "antes": "Ella Reicher (m. circa 1899–1948; her death)",
+   "depois": "Ella Reicher (c. 1899–1948, morte dela)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "fred-niblo",
+   "onde": "x/0/0",
+   "antes": "em York, Nebraska, para uma mãe francesa e um pai que tinha servido como capitão",
+   "depois": "em York, Nebraska, filho de mãe francesa e de um pai que servira como capitão",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fred-niblo",
+   "onde": "x/0/0",
+   "antes": "Depois de mais de 20 anos fazendo performances ao vivo como monólogo, durante o qual viajou extensivamente pelo mundo, ele trabalhou",
+   "depois": "Depois de mais de 20 anos se apresentando ao vivo como monologuista, período em que viajou muito pelo mundo, trabalhou",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "friendly-persuasion",
+   "onde": "t",
+   "antes": "Friendly Persuasion",
+   "depois": "Sublime Tentação",
+   "motivo": "título brasileiro (Filmow, JustWatch BR)"
+  },
+  {
+   "id": "friendly-persuasion",
+   "onde": "l/0",
+   "antes": "Friendly Persuasion é um filme de 1956 da Guerra Civil Americana,",
+   "depois": "Sublime Tentação (Friendly Persuasion) é um filme de 1956 sobre a Guerra Civil Americana,",
+   "motivo": "título brasileiro, redação"
+  },
+  {
+   "id": "friendly-persuasion",
+   "onde": "l/1",
+   "antes": "O filme recebeu críticas positivas, elogiadas por suas performances, mas enfrentou algumas críticas por imprecisões na representação de visões Quaker. Ganhou US$ 4 milhões nas bilheterias, ganhou a Palma de Ouro no Festival de Cannes e recebeu seis indicações ao Oscar, incluindo Melhor Filme. Michael Wilson, o roteirista, foi inicialmente não creditado por estar na lista negra de Hollywood, mas foi restaurado em 1996.",
+   "depois": "O filme recebeu críticas positivas, com elogios às atuações, mas também algumas críticas por imprecisões na representação das ideias quacres. Arrecadou US$ 4 milhões nas bilheterias, ganhou a Palma de Ouro no Festival de Cannes e recebeu seis indicações ao Oscar, incluindo Melhor Filme. O roteirista, Michael Wilson, inicialmente ficou sem crédito por estar na lista negra de Hollywood; o crédito foi restaurado em 1996.",
+   "motivo": "redação truncada"
+  },
+  {
+   "id": "friendly-persuasion",
+   "onde": "l/2",
+   "antes": "Ronald Reagan presenteou o filme ao líder soviético Mikhail Gorbachev, simbolizando a busca de soluções pacíficas para conflitos.",
+   "depois": "Ronald Reagan deu o filme de presente ao líder soviético Mikhail Gorbachev, como símbolo da busca de soluções pacíficas para os conflitos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "t",
+   "antes": "From Russia with Love",
+   "depois": "Moscou contra 007",
+   "motivo": "título brasileiro (Filmow, AdoroCinema)"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "l/0",
+   "antes": "From Russia with Love é um filme",
+   "depois": "Moscou contra 007 (From Russia with Love) é um filme",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "l/1",
+   "antes": "A imagem foi produzida por Albert R. Broccoli e Harry Saltzman, e escrita por",
+   "depois": "O filme foi produzido por Albert R. Broccoli e Harry Saltzman e escrito por",
+   "motivo": "tradução literal (picture)"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "l/2",
+   "antes": "Após o sucesso do Dr. Não, a United Artists aprovou uma sequência e dobrou o orçamento disponível para os produtores. Além de filmarem na Turquia, as cenas de ação foram filmadas nos estúdios Pinewood, Buckinghamshire e na Escócia. A produção correu por cima do orçamento e atrasou, mas foi apressadamente concluída até a data de lançamento.",
+   "depois": "Após o sucesso de Dr. No, a United Artists aprovou uma continuação e dobrou o orçamento disponível para os produtores. Além das filmagens na Turquia, as cenas de ação foram rodadas nos estúdios Pinewood, em Buckinghamshire, e na Escócia. A produção estourou o orçamento e atrasou, mas foi concluída às pressas a tempo da data de lançamento.",
+   "motivo": "\"Dr. Não\", tradução literal"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "l/3",
+   "antes": "Da Rússia com Amor foi um sucesso crítico e comercial. Ele arrecadou US$ 78 milhões em todo o mundo, muito mais do que seu orçamento de US$ 2 milhões e mais do que seu antecessor, Dr. Não, tornando-se assim um sucesso de bilheteria no cinema dos anos 1960. Em 2004, a revista Total Film nomeou-o o nono maior filme britânico de todos os tempos; foi o único filme de Bond a aparecer na lista. Foi também o primeiro filme da série a ganhar um prêmio BAFTA de Melhor Fotografia.",
+   "depois": "Moscou contra 007 foi um sucesso de crítica e de público. Arrecadou US$ 78 milhões no mundo todo, muito mais do que seu orçamento de US$ 2 milhões e mais do que seu antecessor, Dr. No, tornando-se um dos grandes sucessos de bilheteria dos anos 1960. Em 2004, a revista Total Film elegeu-o o nono maior filme britânico de todos os tempos; foi o único filme de Bond a aparecer na lista. Foi também o primeiro filme da série a ganhar um prêmio BAFTA, o de Melhor Fotografia.",
+   "motivo": "título brasileiro, \"Dr. Não\", redação"
+  },
+  {
+   "id": "from-russia-with-love",
+   "onde": "l/4",
+   "antes": "Da Rússia com Amor foi seguido por Goldfinger em 1964.",
+   "depois": "Moscou contra 007 foi seguido por Goldfinger, em 1964.",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "fugindo-do-inferno-1963",
+   "onde": "l/0",
+   "antes": "The Great Escape é um filme épico de 1963,",
+   "depois": "Fugindo do Inferno (The Great Escape) é um filme épico de 1963,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "fugindo-do-inferno-1963",
+   "onde": "l/0",
+   "antes": "Adaptado do livro de Paul Brickhill de 1950, de mesmo nome, o filme",
+   "depois": "Adaptado do livro The Great Escape, de Paul Brickhill (1950), o filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "fugindo-do-inferno-1963",
+   "onde": "l/0",
+   "antes": "O filme fez inúmeros compromissos para o seu apelo comercial, incluindo a sua representação do envolvimento americano na fuga.",
+   "depois": "Para ampliar seu apelo comercial, o filme fez muitas concessões, entre elas a representação da participação americana na fuga.",
+   "motivo": "falso cognato (compromises)"
+  },
+  {
+   "id": "fugindo-do-inferno-1963",
+   "onde": "l/1",
+   "antes": "A Grande Fuga foi feita pela Companhia Mirisch, lançada pela United Artists, e produzida e dirigida por John Sturges. O filme teve sua estreia mundial real na Odeon Leicester Square em Londres West End em 20 de junho de 1963. O Grande Fuga recebeu aclamação da crítica e emergiu como um dos filmes de maior bilheteria do ano, ganhando McQueen o prêmio de Melhor Ator no Festival Internacional de Cinema de Moscou, e nos últimos anos ganhou um culto de seguidores. O filme também é conhecido por sua cena de perseguição e salto de motocicleta, que é considerada uma das melhores cenas de sempre.",
+   "depois": "Fugindo do Inferno foi feito pela Mirisch Company, lançado pela United Artists e produzido e dirigido por John Sturges. O filme teve sua estreia mundial, em sessão de gala real, no cinema Odeon Leicester Square, no West End de Londres, em 20 de junho de 1963. Foi aclamado pela crítica e ficou entre as maiores bilheterias do ano; McQueen ganhou o prêmio de Melhor Ator no Festival Internacional de Cinema de Moscou. Nos últimos anos, o filme conquistou um público cult. É também conhecido pela cena de perseguição e salto de motocicleta, considerada uma das melhores de todos os tempos.",
+   "motivo": "título brasileiro, \"O Grande Fuga\", \"estreia real\", redação"
+  },
+  {
+   "id": "fuzzy-knight",
+   "onde": "l/0",
+   "antes": "geralmente como um cowboy herói sidekick cômico.",
+   "depois": "geralmente como o parceiro cômico do caubói herói.",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "fuzzy-knight",
+   "onde": "f/Cônjuge",
+   "antes": "Patricia Ryan (née Thelma de Long) (m. 19??)",
+   "depois": "Patricia Ryan (nascida Thelma de Long)",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "galatia",
+   "onde": "t",
+   "antes": "Galatia",
+   "depois": "Galácia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "galatia",
+   "onde": "l/0",
+   "antes": "Galácia (Galatía, ), também chamado Gallograikia, era uma área antiga nas terras altas da Anatólia central, correspondendo aproximadamente às províncias de Ancara e Eskişehir na Turquia moderna. Galatia foi nomeado após os gauleses da Trácia (cf. Tylis), que se estabeleceu aqui e se tornou uma pequena tribo estrangeira transitória no século III aC, após a invasão gaulesa dos Balcãs em 279 a.C..",
+   "depois": "A Galácia (em grego, Galatía), também chamada Gallograikia, era uma região antiga nas terras altas da Anatólia central, correspondente aproximadamente às províncias de Ancara e Eskişehir, na Turquia moderna. A Galácia recebeu o nome dos gauleses vindos da Trácia (cf. Tylis), que ali se estabeleceram no século 3 a.C., como uma pequena tribo estrangeira de passagem, após a invasão gaulesa dos Bálcãs em 279 a.C.",
+   "motivo": "parênteses vazios, gênero, tradução literal, século"
+  },
+  {
+   "id": "galatia",
+   "onde": "x/1/h",
+   "antes": "Galatia Celta",
+   "depois": "Galácia celta",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "galatia",
+   "onde": "x/1/0",
+   "antes": "Os termos \"Gálatas\" vieram a ser usados pelos gregos para os três povos celtas",
+   "depois": "O termo \"gálatas\" passou a ser usado pelos gregos para os três povos celtas",
+   "motivo": "redação"
+  },
+  {
+   "id": "galatia",
+   "onde": "x/1/0",
+   "antes": "No século I a.C., os celtas se tornaram tão helenizados que alguns escritores gregos os chamavam de helenogalatai (é).",
+   "depois": "No século 1 a.C., os celtas estavam tão helenizados que alguns escritores gregos os chamavam de helenogalatai.",
+   "motivo": "lixo \"(é)\", século"
+  },
+  {
+   "id": "gale-storm",
+   "onde": "l/0",
+   "antes": "Seis das músicas dela foram top 10 hits.",
+   "depois": "Seis de suas gravações chegaram ao top 10 das paradas.",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "gale-storm",
+   "onde": "x/0/0",
+   "antes": "Tempestade nasceu em Bloomington",
+   "depois": "Storm nasceu em Bloomington",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "gale-storm",
+   "onde": "x/0/0",
+   "antes": "significa \"Bluebird\" em uma língua",
+   "depois": "significa \"pássaro-azul\" em uma língua",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "gale-storm",
+   "onde": "f/Conhecido por",
+   "antes": "Minha pequena Margie, o show da tempestade Gale",
+   "depois": "My Little Margie, The Gale Storm Show",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "l/0",
+   "antes": "uma meia dúzia de séries de TV de curta duração e dezenas de aparições de convidados de televisão.",
+   "depois": "meia dúzia de séries de TV de curta duração e dezenas de participações especiais na televisão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "x/1/0",
+   "antes": "e adotou sua filha, Barbara, de um casamento anterior. Adotaram mais dois filhos, Margot e Michael, mas tiveram um divórcio amargo em 1960.",
+   "depois": "e adotou a filha dela, Barbara, de um casamento anterior. O casal adotou mais dois filhos, Margot e Michael, mas teve um divórcio amargo em 1960.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "x/1/1",
+   "antes": "Muitas vezes politicamente ativo, ele fez campanha",
+   "depois": "Politicamente ativo, fez campanha",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "x/1/1",
+   "antes": "ele sem sucesso procurou a nomeação para a legislatura do Maine como um candidato primário anti-guerra, pró-ambientalista.",
+   "depois": "tentou sem sucesso, nas primárias, a indicação para o Legislativo do Maine, como candidato contra a guerra e a favor do meio ambiente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gary-merrill",
+   "onde": "x/1/2",
+   "antes": "Ele foi socorrido por um filho, Michael;",
+   "depois": "Deixou um filho, Michael;",
+   "motivo": "falso sentido (survived by)"
+  },
+  {
+   "id": "genius-mythology",
+   "onde": "l/0",
+   "antes": "o gênio (: genii) é o exemplo individual de uma natureza divina geral",
+   "depois": "o gênio (plural: genii) é a manifestação individual de uma natureza divina geral",
+   "motivo": "parênteses vazios, redação"
+  },
+  {
+   "id": "genius-mythology",
+   "onde": "l/0",
+   "antes": "até o dia em que ele morreu.",
+   "depois": "até o dia de sua morte.",
+   "motivo": "redação"
+  },
+  {
+   "id": "genius-mythology",
+   "onde": "x/0/0",
+   "antes": "Cada lugar tinha um gênio (gênio loci) e assim fizeram objetos poderosos, como vulcões. O conceito se estendeu a alguns detalhes: o gênio do teatro, das vinhas e dos festivais, que fizeram performances bem-sucedidas, uvas crescem e celebrações são bem-sucedidas, respectivamente. Era extremamente importante na mente romana propiciar os gênios apropriados para os grandes empreendimentos e eventos de suas vidas.",
+   "depois": "Cada lugar tinha um gênio (genius loci), assim como objetos poderosos, como os vulcões. O conceito se estendeu a alguns detalhes: havia o gênio do teatro, o das vinhas e o dos festivais, que faziam, respectivamente, as apresentações serem bem-sucedidas, as uvas crescerem e as celebrações darem certo. Era extremamente importante, na mentalidade romana, tornar propícios os gênios adequados aos grandes empreendimentos e acontecimentos da vida.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "genius-mythology",
+   "onde": "x/0/1",
+   "antes": "Assim, o homem, seguindo os ditames de seu coração, venerava algo mais elevado e mais divino do que ele poderia encontrar em sua própria individualidade limitada, e trouxe para \"este grande desconhecido de si mesmo\" ofertas como um deus; assim compensando pela veneração para o conhecimento indistinto de sua origem divina.",
+   "depois": "Assim, o homem, seguindo os ditames de seu coração, venerava algo mais elevado e mais divino do que poderia encontrar em sua própria individualidade limitada, e levava a \"este grande desconhecido de si mesmo\" oferendas como a um deus, compensando assim, com a veneração, o conhecimento indistinto de sua origem divina.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "genius-mythology",
+   "onde": "x/1/0",
+   "antes": "O termo inglês é emprestado do gênio latino, \"espírito guardião doméstico\"; mais cedo, \"poder masculino inato de uma raça ou clã\", derivado da raiz indo-europeia *g enh1-, \"dar à luz, produzir\", que também se reflete em latim gignō, \"dar à luz\", e gēns, gentis, \"tribo, pessoas\".",
+   "depois": "O termo genius foi tomado do latim, em que significava \"espírito guardião doméstico\" e, antes, \"poder masculino inato de uma raça ou clã\"; deriva da raiz indo-europeia *ǵenh₁-, \"gerar, produzir\", que também aparece no latim gignō, \"dar à luz\", e gēns, gentis, \"família, povo\".",
+   "motivo": "\"gênio latino\", lixo na raiz"
+  },
+  {
+   "id": "george-grosz",
+   "onde": "l/0",
+   "antes": "Abandonando o estilo e o assunto de seu trabalho anterior, ele exibiu regularmente e ensinou por muitos anos na Liga de Estudantes de Arte de Nova York.",
+   "depois": "Abandonando o estilo e os temas de seus trabalhos anteriores, expôs regularmente e lecionou por muitos anos na Art Students League de Nova York.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-grosz",
+   "onde": "x/0/0",
+   "antes": "o terceiro filho de um dono de pub.",
+   "depois": "terceiro filho de um dono de bar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-grosz",
+   "onde": "x/0/0",
+   "antes": "na cidade pomeraniana de Stolp, Prússia/Estado Livre da Prússia (agora Supsk, Polônia). Após a morte de seu pai em 1900, ele se mudou para o distrito de casamento de Berlim",
+   "depois": "na cidade pomerana de Stolp, na Prússia (hoje Słupsk, Polônia). Após a morte do pai, em 1900, mudou-se para o distrito de Wedding, em Berlim,",
+   "motivo": "lixo, nome de bairro traduzido (\"casamento\")"
+  },
+  {
+   "id": "george-grosz",
+   "onde": "x/1/0",
+   "antes": "durante a revolta de Spartakus",
+   "depois": "durante a Revolta Espartaquista",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "george-macready",
+   "onde": "x/0/0",
+   "antes": "Ele se formou na Escola Clássica local",
+   "depois": "Formou-se na Classical High School da cidade",
+   "motivo": "nome de escola"
+  },
+  {
+   "id": "george-macready",
+   "onde": "x/1/0",
+   "antes": "Macready fez sua estréia na Broadway",
+   "depois": "Macready estreou na Broadway",
+   "motivo": "ortografia, redação"
+  },
+  {
+   "id": "george-macready",
+   "onde": "x/1/0",
+   "antes": "Através de 1958, ele apareceu em quinze peças, tanto drama e comédia, incluindo",
+   "depois": "Até 1958, atuou em quinze peças, entre dramas e comédias, incluindo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-macready",
+   "onde": "x/2/0",
+   "antes": "Em 1931, Macready casou com a atriz Elizabeth Dana Patterson, eles se divorciaram em 1943.",
+   "depois": "Em 1931, Macready casou-se com a atriz Elizabeth Dana Patterson; divorciaram-se em 1943.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-melford",
+   "onde": "l/0",
+   "antes": "Muitas vezes considerado como um diretor hoje, o nome do firme Melford na década de 1920 foi, como Cecil B. DeMille, aparecendo em grandes letras ousadas acima do título de seus filmes.",
+   "depois": "Hoje pouco valorizado como diretor, Melford tinha, na década de 1920, como Cecil B. DeMille, o nome em grandes letras em negrito acima do título de seus filmes.",
+   "motivo": "frase sem sentido (conferida na base)"
+  },
+  {
+   "id": "george-melford",
+   "onde": "x/0/0",
+   "antes": "(embora fontes mais antigas dessem a conhecer o estado de 1888)",
+   "depois": "(embora fontes mais antigas indiquem 1888)",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "george-melford",
+   "onde": "x/0/0",
+   "antes": "(Sra. Edmond Francois Bernoudy) -- toda de Los Angeles -- e",
+   "depois": "(Sra. Edmond Francois Bernoudy), todas de Los Angeles, e",
+   "motivo": "lixo, gênero"
+  },
+  {
+   "id": "george-melford",
+   "onde": "x/1/0",
+   "antes": "Melford adorava o negócio do cinema, e apesar de ser financeiramente independente, ele nunca parou de trabalhar. Dirigindo mais de 140 filmes, ele continuou a trabalhar em pequenos papéis. Na década de 1940, ele fazia parte da \"empresa de ações\" não oficial de atores de personagens de Preston Sturges,",
+   "depois": "Melford adorava o cinema e, apesar de ter independência financeira, nunca parou de trabalhar. Depois de dirigir mais de 140 filmes, continuou atuando em pequenos papéis. Na década de 1940, fazia parte da \"companhia\" informal de atores coadjuvantes de Preston Sturges,",
+   "motivo": "tradução literal (stock company)"
+  },
+  {
+   "id": "george-melford",
+   "onde": "x/2/0",
+   "antes": "Melford casou com Louise Leroy",
+   "depois": "Melford casou-se com Louise Leroy",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/0",
+   "antes": "Depois de primeiro ganhar destaque",
+   "depois": "Depois de ganhar destaque",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/0",
+   "antes": "ele co-estrelou no drama",
+   "depois": "coestrelou o drama",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/1",
+   "antes": "Durante a próxima década e meia, Segal estrelou consistentemente em filmes notáveis",
+   "depois": "Nos quinze anos seguintes, Segal estrelou regularmente filmes notáveis",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/1",
+   "antes": "A Coruja e o Gato de Gato (1970), Nascido para Vencer (1971), A Rocha Quente (1972), Blume in Love (1973), Um Toque de Classe (1973), Califórnia Split (1974), O Homem Terminal (1974), A Duquesa e a Raposa de Água Suja (1976), Divertimento com Dick e Jane (1977), Quem Está Matando os Grandes Chefs da Europa? (1978), O Último Casal Casado na América (1980)",
+   "depois": "The Owl and the Pussycat (1970), Born to Win (1971), The Hot Rock (1972), Blume in Love (1973), A Touch of Class (1973), California Split (1974), The Terminal Man (1974), The Duchess and the Dirtwater Fox (1976), Fun with Dick and Jane (1977), Who Is Killing the Great Chefs of Europe? (1978), The Last Married Couple in America (1980)",
+   "motivo": "títulos traduzidos literalmente (absurdos)"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/1",
+   "antes": "a chegar ao status de líder com um sobrenome judeu inalterado",
+   "depois": "a chegar a astro principal mantendo um sobrenome judeu inalterado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/2",
+   "antes": "Flerting with Disaster",
+   "depois": "Flirting with Disaster",
+   "motivo": "grafia do título"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/3",
+   "antes": "Melhor Ator em um Musical de Filme ou Comédia",
+   "depois": "Melhor Ator em Filme Musical ou Comédia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-segal",
+   "onde": "l/4",
+   "antes": "jogando Jack Gallo",
+   "depois": "interpretando Jack Gallo",
+   "motivo": "falso sentido (playing)"
+  },
+  {
+   "id": "george-sherman",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema americano e produtor de filmes ocidentais de baixo orçamento. Um obituário disse que seu \"rival de crédito em número é o de qualquer um na indústria do entretenimento.\"",
+   "depois": "foi um diretor e produtor de cinema americano, conhecido por faroestes de baixo orçamento. Um obituário disse que seus créditos rivalizavam em número com os de qualquer pessoa da indústria do entretenimento.",
+   "motivo": "\"filmes ocidentais\", frase sem sentido"
+  },
+  {
+   "id": "george-sherman",
+   "onde": "x/0/0",
+   "antes": "ele navegou a bordo da SS Mongólia para Los Angeles",
+   "depois": "viajou a bordo do navio SS Mongolia para Los Angeles",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-sherman",
+   "onde": "x/0/1",
+   "antes": "Gentlemen Prefere Blondes",
+   "depois": "Gentlemen Prefer Blondes",
+   "motivo": "grafia do título"
+  },
+  {
+   "id": "george-sherman",
+   "onde": "x/1/0",
+   "antes": "O Leão e a Casa (1932), e depois no curta-metragem Hipnotizado (1932).",
+   "depois": "The Lion and the House (1932), e depois no curta-metragem Hypnotized (1932).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "george-sherman",
+   "onde": "x/1/0",
+   "antes": "Tio Jake (1933)",
+   "depois": "Uncle Jake (1933)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "x/0/0",
+   "antes": "Ele freq entava escolas lá.",
+   "depois": "Frequentou escolas na cidade.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "x/0/0",
+   "antes": "cuidando de vários deveres nos bastidores.",
+   "depois": "encarregado de várias tarefas nos bastidores.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "x/0/1",
+   "antes": "Langan foi para Nova York, lavando pratos em uma cafeteria e aceitando outros empregos enquanto procurava emprego de ator visitando escritórios de produtores. Desmaiar numa rua resultou em uma estadia no Hospital Policlínico para tratamento da desnutrição.",
+   "depois": "Langan foi para Nova York, onde lavou pratos numa lanchonete e aceitou outros empregos enquanto procurava trabalho como ator, visitando escritórios de produtores. Um desmaio na rua o levou ao Hospital Policlínico, onde foi tratado de desnutrição.",
+   "motivo": "redação"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "x/1/0",
+   "antes": "Um Beijo pela Cinderela (1942) e Um Encontro Fantástico com Você de Novo (1952). Ele fez sua estréia no cinema em O Retorno do Doutor X (1939).",
+   "depois": "A Kiss for Cinderella (1942) e Fancy Meeting You Again (1952). Estreou no cinema em The Return of Doctor X (1939).",
+   "motivo": "títulos traduzidos literalmente (conferidos na base)"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "x/2/h",
+   "antes": "Anos mais tarde/família",
+   "depois": "Família",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "glenn-langan",
+   "onde": "f/Cônjuge",
+   "antes": "Helen Weston Adele Jergens (1951-his death)",
+   "depois": "Helen Weston, Adele Jergens (1951 até a morte dele)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/0/0",
+   "antes": "ambas ex-atrizes de vaudeville. Um artigo de 1983 relatou: \"Miss DeHaven...",
+   "depois": "ambos ex-artistas de vaudeville. Um artigo de 1983 relatou: \"A srta. DeHaven...",
+   "motivo": "gênero, inglês"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/1/0",
+   "antes": "A estreia da Broadway de DeHaven foi em 1955. Ela tocou Diane na versão musical do Sétimo Céu. Ela também fez turnês em uma produção de verão de No, No, Nanette.",
+   "depois": "DeHaven estreou na Broadway em 1955, no papel de Diane na versão musical de Seventh Heaven. Também excursionou com uma montagem de verão de No, No, Nanette.",
+   "motivo": "falso sentido (\"tocou\"), redação"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/2/0",
+   "antes": "estrela de A Arma Inquieta,",
+   "depois": "estrela da série The Restless Gun,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/2/0",
+   "antes": "um negociante de Miami Oldsmobile, de 1957 a 1963. Eles se casaram em 1965 e se divorciaram novamente em 1969.",
+   "depois": "revendedor de automóveis Oldsmobile em Miami, de 1957 a 1963. Os dois voltaram a se casar em 1965 e se divorciaram de novo em 1969.",
+   "motivo": "tradução literal, sentido"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/2/1",
+   "antes": "filha Kathleen Hope (nascido em 1945)",
+   "depois": "a filha Kathleen Hope (nascida em 1945)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/2/1",
+   "antes": "filha Faith (nascido em 1962)",
+   "depois": "a filha Faith (nascida em 1962)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/3/0",
+   "antes": "com 91 anos,",
+   "depois": "aos 91 anos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gloria-dehaven",
+   "onde": "x/3/0",
+   "antes": "Ela sobreviveu com seus quatro filhos.",
+   "depois": "Deixou os quatro filhos.",
+   "motivo": "falso sentido (survived by)"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "t",
+   "antes": "Tensão gramatical",
+   "depois": "Tempo verbal",
+   "motivo": "\"tense\" traduzido como tensão"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "l/0",
+   "antes": "Em gramática, tempo é uma categoria que expressa referência de tempo. As Tenses são geralmente manifestadas pelo uso de formas específicas de verbos, particularmente em seus padrões de conjugação.",
+   "depois": "Em gramática, tempo é uma categoria que expressa referência temporal. Os tempos verbais geralmente se manifestam pelo uso de formas específicas dos verbos, sobretudo em seus padrões de conjugação.",
+   "motivo": "\"Tenses\", redação"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "l/1",
+   "antes": "Há também línguas sem tensão,",
+   "depois": "Há também línguas sem tempo verbal,",
+   "motivo": "\"tensão\" por tempo"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "l/2",
+   "antes": "Tenses geralmente expressam tempo em relação ao momento de falar. Em alguns contextos, no entanto, seu significado pode ser relativizado a um ponto no passado ou futuro que é estabelecido no discurso (o momento em que está sendo falado). Isso é chamado de relativo (em oposição ao absoluto) tenso. Algumas línguas têm formas verbais ou construções diferentes que manifestam um tempo relativo, como pluperfect (\"passado-no-passado\") e \"futuro-no-passado\".",
+   "depois": "Os tempos verbais geralmente situam a ação em relação ao momento da fala. Em alguns contextos, porém, seu significado pode ser relativizado a um ponto no passado ou no futuro estabelecido no discurso (o momento de que se está falando). Isso se chama tempo relativo (em oposição a absoluto). Algumas línguas têm formas verbais ou construções diferentes que expressam um tempo relativo, como o mais-que-perfeito (\"passado no passado\") e o \"futuro do passado\".",
+   "motivo": "\"Tenses\", \"tenso\", inglês"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "l/3",
+   "antes": "Expressões de tempo são frequentemente intimamente ligadas com expressões da categoria de aspecto; às vezes o que são tradicionalmente chamados de tempos (em línguas como o latim) pode, em análise moderna, ser considerado como combinações de tempo com aspecto. Verbos também são frequentemente conjugados para o humor, e como em muitos casos as três categorias não são manifestadas separadamente, algumas línguas podem ser descritas em termos de um sistema combinado de tempo-aspecto-mood (TAM).",
+   "depois": "As expressões de tempo costumam estar intimamente ligadas às da categoria de aspecto; às vezes, o que tradicionalmente se chama de tempos (em línguas como o latim) pode ser considerado, na análise moderna, uma combinação de tempo e aspecto. Os verbos também costumam ser conjugados quanto ao modo e, como em muitos casos as três categorias não se manifestam separadamente, algumas línguas podem ser descritas por um sistema combinado de tempo-aspecto-modo (TAM).",
+   "motivo": "\"humor\" por modo (mood), inglês"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/0/0",
+   "antes": "O tempo do substantivo inglês vem do francês antigo \"tempo\" (Temps grafados em francês moderno através de arqueação deliberada), do latim tempus, \"tempo\". Não está relacionado ao adjetivo tempo, que vem do latim tensus, o particípio passivo perfeito do terno, \"stretch\".",
+   "depois": "O substantivo inglês tense (\"tempo verbal\") vem do francês antigo tens (grafado temps no francês moderno, por arcaização deliberada), do latim tempus, \"tempo\". Não tem relação com o adjetivo inglês tense (\"tenso\"), que vem do latim tensus, particípio passado passivo de tendere, \"esticar\".",
+   "motivo": "frase sem sentido (termos ingleses traduzidos)"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/0",
+   "antes": "expressa (gramáticaliza) referência de tempo; ou seja, uma que, usando meios gramaticais, coloca um estado ou ação em um momento relativo ao da expressão.",
+   "depois": "expressa (gramaticaliza) referência temporal; ou seja, que, por meios gramaticais, situa um estado ou ação no tempo em relação ao momento do enunciado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/0",
+   "antes": "o termo \"tensa\" é aplicado",
+   "depois": "o termo \"tempo\" é aplicado",
+   "motivo": "\"tensa\""
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/1",
+   "antes": "A categoria de aspecto expressa como um estado ou ação se relaciona com o tempo - seja visto como um evento completo, uma situação contínua ou repetida, etc. Muitas línguas fazem uma distinção entre aspecto perfectivo (denotando eventos completos) e aspecto imperfeito (denotando situações contínuas ou repetidas); o primeiro pode empregar um tempo perfeito, mas tal relação entre aspecto e tempo pode não ser simples. Algumas das tradicionais \"tenses\" expressam referência de tempo junto com informações aspectuais. Em latim e francês, por exemplo, o imperfeito denota o tempo passado em combinação com o aspecto imperfeito, enquanto outras formas verbais (o latim perfeito, e o francês composé ou passe simples) são usadas para referência no tempo passado com aspecto perfectivo.",
+   "depois": "A categoria de aspecto expressa como um estado ou ação se relaciona com o tempo: se é visto como um evento completo, uma situação contínua ou repetida etc. Muitas línguas distinguem o aspecto perfectivo (que denota eventos completos) do aspecto imperfectivo (que denota situações contínuas ou repetidas); o primeiro pode empregar um tempo perfeito, mas essa relação entre aspecto e tempo pode não ser simples. Alguns dos \"tempos\" tradicionais expressam referência temporal junto com informação de aspecto. Em latim e em francês, por exemplo, o imperfeito denota o passado combinado com o aspecto imperfectivo, enquanto outras formas verbais (o perfeito latino e o passé composé ou o passé simple franceses) são usadas para o passado com aspecto perfectivo.",
+   "motivo": "\"tenses\", \"imperfeito\" por imperfectivo, nomes franceses truncados"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/2",
+   "antes": "A categoria de humor é usada para expressar a modalidade, que inclui propriedades como incerteza, probabilidade e obrigação. Os humores comumente encontrados incluem o indicativo, subjuntivo e condicional. O humor pode estar ligado ao tempo, aspecto, ou ambos, em particular formas verbais. Assim, certas línguas são analisadas como tendo um único sistema de tempo-aspecto-mood (TAM), sem manifestação separada das três categorias.",
+   "depois": "A categoria de modo é usada para expressar a modalidade, que inclui propriedades como incerteza, probabilidade e obrigação. Os modos mais comuns são o indicativo, o subjuntivo e o condicional. O modo pode estar ligado ao tempo, ao aspecto ou a ambos em determinadas formas verbais. Assim, certas línguas são analisadas como tendo um único sistema de tempo-aspecto-modo (TAM), sem manifestação separada das três categorias.",
+   "motivo": "\"humor\" por modo (mood)"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/3",
+   "antes": "O termo tempo, então, particularmente em contextos menos formais, é às vezes usado para denotar qualquer combinação de tempo próprio, aspecto e humor. No que diz respeito ao inglês, há muitas formas verbais e construções que combinam referência de tempo com aspecto contínuo e/ou perfeito, e com humor indicativo, subjuntivo ou condicional.",
+   "depois": "O termo tempo, então, sobretudo em contextos menos formais, às vezes é usado para designar qualquer combinação de tempo propriamente dito, aspecto e modo. No inglês, há muitas formas verbais e construções que combinam referência temporal com aspecto contínuo e/ou perfeito e com o modo indicativo, subjuntivo ou condicional.",
+   "motivo": "\"humor\" por modo"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/4",
+   "antes": "Formas tensas particulares nem sempre têm",
+   "depois": "Certas formas de tempo verbal nem sempre têm",
+   "motivo": "\"tensas\""
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/1/4",
+   "antes": "O fenômeno do tempo falso é comum",
+   "depois": "O fenômeno do \"falso tempo\" é comum",
+   "motivo": "redação"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/h",
+   "antes": "Possíveis tempos.",
+   "depois": "Tempos possíveis",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/0",
+   "antes": "Nem todas as línguas têm tensão: as línguas sem tensão incluem Dyirbal. Algumas línguas têm os três tempos básicos (o passado, presente e futuro), enquanto outras têm apenas dois: algumas têm tempos passados e não passados, esta última cobrindo os tempos presente e futuro, como em árabe, japonês e inglês; enquanto outras como Gronelândia, Quechua e Nivkh têm futuro e não futuro. Algumas línguas têm quatro ou mais tempos, fazendo distinções mais sutis no passado (por exemplo, remoto vs. passado recente) ou no futuro (por exemplo, futuro próximo vs. remoto). A linguagem de seiscentos Kalaw Lagaw Ya da Austrália tem o passado remoto, o passado recente, o passado de hoje, o presente, o futuro de hoje e o futuro remoto. Algumas línguas, como a língua Cubeo da Amazônia, têm um passado histórico, usado para eventos percebidos como históricos.",
+   "depois": "Nem todas as línguas têm tempo verbal: entre as que não têm está o dyirbal. Algumas línguas têm os três tempos básicos (passado, presente e futuro), enquanto outras têm apenas dois: algumas têm passado e não passado, este último abrangendo presente e futuro, como o árabe, o japonês e o inglês; outras, como o groenlandês, o quíchua e o nivkh, têm futuro e não futuro. Algumas línguas têm quatro ou mais tempos, com distinções mais sutis no passado (por exemplo, passado remoto e passado recente) ou no futuro (por exemplo, futuro próximo e futuro remoto). A língua kalaw lagaw ya, da Austrália, tem passado remoto, passado recente, passado de hoje, presente, futuro de hoje e futuro remoto. Algumas línguas, como o cubeo, da Amazônia, têm um passado histórico, usado para eventos percebidos como históricos.",
+   "motivo": "\"tensão\", \"Gronelândia\", \"linguagem de seiscentos\""
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/1",
+   "antes": "Tenses que se referem especificamente a \"hoje\" são chamados de tempos hodiernos; estes podem ser passados ou futuros. Além de Kalaw Lagaw Ya, outra língua com tais tempos é Mwera, uma língua bantu da Tanzânia. Também é sugerido que no francês do século XVII, o composé de passe serviu como um passado hodierno. Tenses que se referem ao passado antes de hoje ou ao futuro depois de hoje são chamadas de pré-hodiernais e pós-hodiernais, respectivamente. Algumas línguas também têm um tempo crastinal, um tempo futuro referindo-se especificamente ao amanhã (encontrado em algumas línguas bantu); ou um tempo hestern, um tempo passado referindo-se especificamente a ontem (embora este nome também seja usado às vezes para significar pré-hodiernal). Um tempo para depois de amanhã é assim chamado de pós-crastinal, e um para antes de ontem é chamado de pré-hestern.",
+   "depois": "Os tempos que se referem especificamente a \"hoje\" são chamados de tempos hodiernos; podem ser passados ou futuros. Além do kalaw lagaw ya, outra língua com esses tempos é o mwera, língua banta da Tanzânia. Também se sugere que, no francês do século 17, o passé composé funcionava como passado hodierno. Os tempos que se referem ao passado anterior a hoje ou ao futuro posterior a hoje são chamados, respectivamente, de pré-hodiernos e pós-hodiernos. Algumas línguas também têm um tempo crastinal, um futuro que se refere especificamente a amanhã (encontrado em algumas línguas bantas), ou um tempo hesternal, um passado que se refere especificamente a ontem (embora esse nome às vezes também seja usado no sentido de pré-hodierno). Um tempo para depois de amanhã é chamado de pós-crastinal, e um para anteontem, de pré-hesternal.",
+   "motivo": "\"Tenses\", \"composé de passe\", termos truncados"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/2",
+   "antes": "incluindo o Swahili, é o tempo persistente",
+   "depois": "incluindo o suaíli, é o tempo persistente",
+   "motivo": "grafia"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/2",
+   "antes": "A linguagem Washo tem",
+   "depois": "A língua washo tem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/2/3",
+   "antes": "Algumas línguas têm formas tensas especiais que são usadas para expressar o tempo relativo. As teses que se referem ao passado em relação a algum tempo diferente do que o enunciado são chamadas anteriores; estas incluem o pluperfect (para o passado em relação a um tempo passado) e o futuro perfeito (para o passado em relação a um tempo futuro). Da mesma forma, tempos posteriores referem-se ao futuro em relação ao tempo em consideração, como com o inglês \"futuro-no-passado\": (ele disse que) ele iria. Tensões relativos também são às vezes analisados como aspectos: o aspecto perfeito no caso anterior, ou o aspecto prospectivo no caso posterior.",
+   "depois": "Algumas línguas têm formas verbais especiais usadas para expressar o tempo relativo. Os tempos que se referem ao passado em relação a algum momento diferente do enunciado são chamados de anteriores; entre eles estão o mais-que-perfeito (passado em relação a um momento passado) e o futuro perfeito (passado em relação a um momento futuro). Da mesma forma, os tempos posteriores referem-se ao futuro em relação ao momento considerado, como no \"futuro do passado\" do inglês: (ele disse que) ele iria. Os tempos relativos às vezes também são analisados como aspectos: o aspecto perfeito, no caso dos anteriores, e o aspecto prospectivo, no caso dos posteriores.",
+   "motivo": "\"teses\", \"tensões\", \"pluperfect\""
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/3/h",
+   "antes": "Marcação tensa",
+   "depois": "Marcação do tempo",
+   "motivo": "\"tensa\""
+  },
+  {
+   "id": "grammatical-tense",
+   "onde": "x/3/0",
+   "antes": "Morfologia do tempo A tensão é normalmente indicada pelo uso de uma forma verbal particular - ou uma forma inflexível do verbo principal, ou uma construção de várias palavras, ou ambas em combinação. A inflexão pode envolver o uso de afixos, como o final do ed que marca o passado dos verbos regulares em inglês, mas também pode implicar modificações no tronco, como o ablaut, como encontrado nos verbos fortes em inglês e outras línguas germânicas, ou redutulação. Construções tensas de várias palavras geralmente envolvem verbos auxiliares ou clíticos. Exemplos que combinam ambos os tipos de marcação tensa incluem o francês passé composé, que tem um verbo auxiliar junto com a forma flexionada do particípio passado do verbo léxico; e o passado irlandês, onde o proclitic do (em várias formas de superfície) aparece com a forma afixada ou ablaut-modificada do verbo léxico.",
+   "depois": "O tempo é normalmente indicado pelo uso de uma forma verbal particular: uma forma flexionada do verbo principal, uma construção de várias palavras, ou ambas combinadas. A flexão pode envolver o uso de afixos, como a terminação -ed, que marca o passado dos verbos regulares em inglês, mas também pode implicar modificações no radical, como a apofonia (ablaut), encontrada nos verbos fortes do inglês e de outras línguas germânicas, ou a reduplicação. As construções de várias palavras geralmente envolvem verbos auxiliares ou clíticos. Exemplos que combinam os dois tipos de marcação são o passé composé francês, que tem um verbo auxiliar junto com a forma flexionada do particípio passado do verbo principal, e o passado do irlandês, em que o proclítico do (em várias formas) aparece com a forma do verbo principal modificada por afixo ou por apofonia.",
+   "motivo": "resto de título grudado, \"tensa\", \"redutulação\", \"inflexível\""
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "l/0",
+   "antes": "porque tinha 6'2\" e tinha uma construção muscular de anos de trabalho em fazendas e jogando beisebol",
+   "depois": "porque media 1,88 m e tinha um físico musculoso, fruto de anos de trabalho em fazendas e de jogar beisebol",
+   "motivo": "medida em pés, tradução literal"
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "l/0",
+   "antes": "simplesmente como \"Big Boy\". Williams, ou como Guinn \"Big Boy\" Williams ou \"Big Boy\" Guinn Williams em cartazes e no filme em si.",
+   "depois": "simplesmente como \"Big Boy\" Williams, ou como Guinn \"Big Boy\" Williams ou \"Big Boy\" Guinn Williams, nos cartazes e nos créditos dos filmes.",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "x/0/1",
+   "antes": "quebrando um retrato emoldurado de Williams sobre sua cabeça e depois urinando na foto.",
+   "depois": "quebrando na cabeça dele um retrato emoldurado do próprio Williams e depois urinando na foto.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "x/0/2",
+   "antes": "Como seu pai, Williams era ativo em uma série de causas notáveis e relacionadas ao estado. Ele trabalhou com a Associação Regional de Crédito Agrícola, a Corporação de Crédito de Produção, a Associação de Levantadores de Cabra, a Companhia de Lã e Mohair do Texas e a Associação de Banqueiros (todos coincidiram tanto em sua terra natal, Texas e Califórnia adotada).",
+   "depois": "Como o pai, Williams participou de várias causas importantes ligadas ao estado. Trabalhou com a Associação Regional de Crédito Agrícola, a Corporação de Crédito de Produção, a Associação dos Criadores de Cabras, a Companhia de Lã e Mohair do Texas e a Associação de Banqueiros (todas atuantes tanto no Texas, sua terra natal, quanto na Califórnia, que adotou).",
+   "motivo": "\"Levantadores de Cabra\", frase sem sentido"
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "f/Cônjuge",
+   "antes": "Barbara Weeks (m. 19??; div. 19??) Kathleen Collins (m. 19??; div. 19??) Dorothy Peterson",
+   "depois": "Barbara Weeks, Kathleen Collins, Dorothy Peterson",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "guinn-big-boy-williams",
+   "onde": "f/Altura",
+   "antes": "6'2\"",
+   "depois": "1,88 m",
+   "motivo": "medida em pés"
+  },
+  {
+   "id": "harry-lauter",
+   "onde": "x/0/0",
+   "antes": "Ele trabalhava como modelo para um fotógrafo profissional e era um cavaleiro de rodeio antes de se mudar para a atuação.",
+   "depois": "Trabalhou como modelo para um fotógrafo profissional e foi cavaleiro de rodeio antes de se dedicar à atuação.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "harry-lauter",
+   "onde": "x/0/1",
+   "antes": "com seu pai e avô fazendo parte do ato de trapézio dos Flying Lauters.",
+   "depois": "já que o pai e o avô faziam parte do número de trapézio dos Flying Lauters.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-lauter",
+   "onde": "x/1/0",
+   "antes": "A atuação de Lauter veio com um papel em",
+   "depois": "A carreira de ator de Lauter começou com um papel em",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "harry-lauter",
+   "onde": "x/2/0",
+   "antes": "ele se casou com a colega pintora Doris Gilbert.",
+   "depois": "casou-se com a também pintora Doris Gilbert.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-lauter",
+   "onde": "f/Ocupação",
+   "antes": "Ator (1930-1979), Artista (1979-1990)",
+   "depois": "Ator (1930–1979), artista plástico (1979–1990)",
+   "motivo": "ficha"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "t",
+   "antes": "Hispania Tarraconensis",
+   "depois": "Hispânia Tarraconense",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "l/0",
+   "antes": "Hispania Tarraconensis foi uma das três províncias romanas na Hispânia. Abrangeu grande parte dos territórios do norte, leste e centro da Espanha moderna, juntamente com o norte de Portugal moderno. O sul da Espanha, a região agora chamada Andaluzia, era a província da Hispania Baetica. No oeste do Atlântico estava a província da Lusitânia, parcialmente coincidente com Portugal moderno.",
+   "depois": "A Hispânia Tarraconense foi uma das três províncias romanas na Hispânia. Abrangia grande parte do norte, do leste e do centro da Espanha atual, além do norte do atual Portugal. O sul da Espanha, região hoje chamada Andaluzia, era a província da Hispânia Bética. A oeste, junto ao Atlântico, ficava a província da Lusitânia, que coincidia em parte com o atual Portugal.",
+   "motivo": "formas portuguesas, tradução literal"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "x/0/0",
+   "antes": "Os fenícios e cartagineses colonizaram a costa mediterrânea da Ibéria nos séculos VIII a VI aC. Os gregos mais tarde também estabeleceram colônias ao longo da costa. Os romanos chegaram no século II a.C. durante a Segunda Guerra Púnica.",
+   "depois": "Os fenícios e os cartagineses colonizaram a costa mediterrânea da Península Ibérica entre os séculos 8 e 6 a.C. Mais tarde, os gregos também fundaram colônias ao longo da costa. Os romanos chegaram durante a Segunda Guerra Púnica.",
+   "motivo": "século em algarismos arábicos; século dos romanos cortado (base diz séc. 2 a.C., mas a Segunda Guerra Púnica foi no séc. 3 a.C.)"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "x/1/h",
+   "antes": "Pacificação e romanização sob os Julio-Claudians e Flavians",
+   "depois": "Pacificação e romanização sob os Júlio-Claudianos e os Flavianos",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "x/1/0",
+   "antes": "o status privilegiado de colônia ou município (romano ou latim), especialmente ao longo da costa do Levante, a parte de Baética transferida",
+   "depois": "o status privilegiado de colônia ou município (romano ou latino), especialmente ao longo da costa do Levante, na parte da Bética transferida",
+   "motivo": "redação, forma portuguesa"
+  },
+  {
+   "id": "hispania-tarraconensis",
+   "onde": "x/1/0",
+   "antes": "os civitates stipendiaria (comunidades sujeitas a tributo), cujos assuntos poderiam ser intervindo diretamente pelo governador.",
+   "depois": "as civitates stipendiariae (comunidades sujeitas a tributo), em cujos assuntos o governador podia intervir diretamente.",
+   "motivo": "frase sem sentido"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "guinn-big-boy-williams",
+   "tipo": "duplicado",
+   "motivo": "mesma base que guinn-big-boy-williams-2 (Guinn \"Big Boy\" Williams); manter só um"
+  }
+ ],
+ "lidos": [
+  "frances-dee",
+  "frances-langford",
+  "francois-boucher",
+  "frank-craven",
+  "frank-reicher",
+  "fred-niblo",
+  "friendly-persuasion",
+  "from-russia-with-love",
+  "fugindo-do-inferno-1963",
+  "fuzzy-knight",
+  "galatia",
+  "gale-storm",
+  "gary-merrill",
+  "genius-mythology",
+  "george-grosz",
+  "george-macready",
+  "george-melford",
+  "george-segal",
+  "george-sherman",
+  "glenn-langan",
+  "gloria-dehaven",
+  "grammatical-tense",
+  "guinn-big-boy-williams",
+  "harry-lauter",
+  "hispania-tarraconensis"
+ ]
+}

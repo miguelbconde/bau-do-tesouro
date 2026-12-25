@@ -1,0 +1,809 @@
+{
+ "edicoes": [
+  {
+   "id": "dan-dailey",
+   "onde": "x/1/h",
+   "antes": "Teatro.",
+   "depois": "Teatro",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "dan-dailey",
+   "onde": "x/1/0",
+   "antes": "Ele trabalhou como vendedor de sapatos e caddy de golfe antes de ter sua primeira chance, tocando em um show em um navio de cruzeiro sul-americano em 1934.",
+   "depois": "Trabalhou como vendedor de sapatos e carregador de tacos de golfe antes de ter sua primeira oportunidade, num espetáculo a bordo de um navio de cruzeiro para a América do Sul, em 1934.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-dailey",
+   "onde": "x/2/0",
+   "antes": "Oficial de cavalaria de reserva do exército, Dailey foi contratado da Escola de Candidatos do Corpo de Sinalização em Fort Monmouth, Nova Jersey. Eventualmente, ele foi servido com o 88o Regimento de Infantaria no norte da Itália.",
+   "depois": "Oficial de cavalaria da reserva do Exército, Dailey recebeu sua patente na Escola de Candidatos a Oficial do Corpo de Sinais, em Fort Monmouth, Nova Jersey. Por fim, serviu no 88º Regimento de Infantaria, no norte da Itália.",
+   "motivo": "tradução literal, falso cognato"
+  },
+  {
+   "id": "dan-dailey",
+   "onde": "f/Anos de atividade",
+   "antes": "1921 1937–1977",
+   "depois": "1921; 1937–1977",
+   "motivo": "separação"
+  },
+  {
+   "id": "dan-dailey",
+   "onde": "f/Cônjuge",
+   "antes": "Esther Rodier (m. 19??; div. 1941)",
+   "depois": "Esther Rodier (divorciados em 1941)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "dan-o-herlihy",
+   "onde": "l/0",
+   "antes": "Seus papéis mais conhecidos incluem seu papel indicado ao Oscar no personagem-título em Robinson Crusoe (1954), Brigadeiro-General Warren A. Black",
+   "depois": "Entre seus papéis mais conhecidos estão o personagem-título de Robinson Crusoe (1954), que lhe valeu uma indicação ao Oscar, o general de brigada Warren A. Black",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-o-herlihy",
+   "onde": "l/0",
+   "antes": "e Andrew Packard Gême em Série (1990).",
+   "depois": "e Andrew Packard na segunda temporada da série Twin Peaks.",
+   "motivo": "título da série truncado (base)"
+  },
+  {
+   "id": "dan-o-herlihy",
+   "onde": "x/0/0",
+   "antes": "em Wexford, County Wexford,",
+   "depois": "em Wexford, no condado de Wexford,",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dan-o-herlihy",
+   "onde": "x/1/0",
+   "antes": "do arquiteto Lorcan O'Herlihy, e do artista visual que se tornou produtor teatral Olwen O'Herlihy.",
+   "depois": "do arquiteto Lorcan O'Herlihy e de Olwen O'Herlihy, que passou das artes visuais à produção teatral.",
+   "motivo": "tradução; gênero não informado"
+  },
+  {
+   "id": "dan-o-herlihy",
+   "onde": "f/Local de nascimento",
+   "antes": "Wexford, County Wexford, Irlanda",
+   "depois": "Wexford, condado de Wexford, Irlanda",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dance-girl-dance",
+   "onde": "l/0",
+   "antes": "filme musical pré-Code de 1933",
+   "depois": "filme musical de 1933, da era pré-Código,",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dance-girl-dance",
+   "onde": "l/0",
+   "antes": "estreou em 1o de setembro",
+   "depois": "estreou em 1º de setembro",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "dance-girl-dance",
+   "onde": "x/0/0",
+   "antes": "foi anunciado que Frank Strayer estava dirigindo para Invincible Pictures, e estava sendo produzido no Mack Sennett Studios.",
+   "depois": "foi anunciado que Frank Strayer dirigiria o filme para a Invincible Pictures e que ele seria rodado nos Mack Sennett Studios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dance-girl-dance",
+   "onde": "x/0/0",
+   "antes": "e co-escreveu a música tema para o filme, \"Seeing is Believing\". O filme estreou em 1 de setembro de 1933.",
+   "depois": "e foi coautor da canção-tema do filme, \"Seeing is Believing\".",
+   "motivo": "tradução; repetição da estreia"
+  },
+  {
+   "id": "daniel-craig",
+   "onde": "l/1",
+   "antes": "Ele começou a atuar com o drama The Power of One (1992), e teve seu papel inovador no drama Our Friends in the North (1996).",
+   "depois": "Estreou no cinema com o drama The Power of One (1992) e ganhou projeção com a série dramática Our Friends in the North (1996).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "daniel-craig",
+   "onde": "l/2",
+   "antes": "um reboot da franquia Bond que foi recebido",
+   "depois": "um recomeço da série de filmes de Bond que foi recebido",
+   "motivo": "inglês"
+  },
+  {
+   "id": "daniel-craig",
+   "onde": "l/2",
+   "antes": "a ficção científica Western Cowboys & Aliens (2011)",
+   "depois": "o faroeste de ficção científica Cowboys & Aliens (2011)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "daniel-craig",
+   "onde": "l/2",
+   "antes": "Ele também interpretou Benoit Blanc na série de filmes Knives Out desde 2019. Ele estrelou o drama romântico Queer (2024), pelo qual foi indicado para Melhor Ator no Globo de Ouro, Critics' Choice Movie Awards e Screen Actors Guild Awards.",
+   "depois": "Desde 2019, interpreta Benoit Blanc na série de filmes Knives Out. Estrelou o drama romântico Queer (2024), pelo qual foi indicado ao prêmio de melhor ator no Globo de Ouro, no Critics' Choice Movie Awards e no Screen Actors Guild Awards.",
+   "motivo": "redação"
+  },
+  {
+   "id": "daniel-craig",
+   "onde": "l/3",
+   "antes": "Ele fez sua estréia na Broadway na peça A Steady Rain (2009) e voltou para a Broadway nos revivals de Harold Pinter's Betrayal (2011) e William Shakespeare's Macbeth (2022).",
+   "depois": "Estreou na Broadway na peça A Steady Rain (2009) e voltou à Broadway nas remontagens de Betrayal, de Harold Pinter, e de Macbeth, de William Shakespeare (2022).",
+   "motivo": "inglês; ano de Betrayal contraditório na base, cortado"
+  },
+  {
+   "id": "dark-passage",
+   "onde": "l/0",
+   "antes": "é um filme americano de 1947 do diretor Delmer Daves e estrelado",
+   "depois": "é um filme americano de 1947 dirigido por Delmer Daves e estrelado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dark-passage",
+   "onde": "l/0",
+   "antes": "no romance de 1946 do mesmo título de David Goodis.",
+   "depois": "no romance de mesmo título de David Goodis, de 1946.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "dark-passage",
+   "onde": "l/1",
+   "antes": "de se esconder da lei e limpar seu nome de assassinato. A primeira parte do filme retrata subjetivamente o ponto de vista do protagonista masculino, escondendo",
+   "depois": "de se esconder da polícia e livrar seu nome de uma acusação de assassinato. A primeira parte do filme é mostrada do ponto de vista subjetivo do protagonista, escondendo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dark-passage",
+   "onde": "x/0/0",
+   "antes": "Parry recorre a espancá-lo inconsciente. A rica diletante Irene Jansen, uma estranha, pega Parry e o contrabandeia para São Francisco. Ela oferece abrigo no apartamento dela enquanto compra roupas novas.",
+   "depois": "Parry acaba por espancá-lo até deixá-lo inconsciente. A rica e ociosa Irene Jansen, uma desconhecida, recolhe Parry e o leva escondido para São Francisco. Ela o abriga em seu apartamento enquanto lhe compra roupas novas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "david-alfaro-siqueiros",
+   "onde": "l/0",
+   "antes": "mais conhecido por seus grandes murais públicos usando o mais recente em equipamentos, materiais e técnicas. Junto com Diego Rivera e José Clemente Orozco, ele era um dos mais famosos dos muralistas mexicanos.",
+   "depois": "mais conhecido por seus grandes murais públicos, feitos com os equipamentos, materiais e técnicas mais modernos da época. Ao lado de Diego Rivera e José Clemente Orozco, foi um dos mais famosos muralistas mexicanos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-alfaro-siqueiros",
+   "onde": "l/1",
+   "antes": "Embora tenha ido à Espanha para apoiar a República Espanhola contra as forças de Francisco Franco com sua arte, ele se ofereceu e serviu em combate de linha de frente como tenente-coronel no Exército da República até 1938 antes de retornar à Cidade do México. Em 1940, ele liderou uma tentativa de assassinato falhada em Leon Trotsky, em que o neto de 14 anos de Trotsky foi baleado",
+   "depois": "Embora tenha ido à Espanha para apoiar com sua arte a República Espanhola contra as forças de Francisco Franco, alistou-se como voluntário e combateu na linha de frente como tenente-coronel do Exército republicano até 1938, antes de voltar à Cidade do México. Em 1940, liderou uma tentativa fracassada de assassinar Leon Trótski, na qual o neto de 14 anos de Trótski foi baleado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-alfaro-siqueiros",
+   "onde": "l/1",
+   "antes": "fugindo das autoridades mexicanas disfarçadas de camponesas,",
+   "depois": "fugindo das autoridades mexicanas disfarçado de camponês,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "david-alfaro-siqueiros",
+   "onde": "l/2",
+   "antes": " Uma fonte diz que a descoberta de sua certidão de nascimento em 2003 foi que era conhecida como a principal autoridade sobre o muralismo mexicano e que tinha sido um conhecido próximo de Siqueiros, embora não tenha havido qualquer evidência para provar isso. Siqueiros mudou seu nome para \"David\" depois que sua primeira esposa o chamou em alusão ao David de Michelangelo.",
+   "depois": " Siqueiros passou a usar o nome David depois que sua primeira mulher começou a chamá-lo assim, em alusão ao Davi de Michelangelo.",
+   "motivo": "frase truncada sem sentido cortada; tradução"
+  },
+  {
+   "id": "david-and-bathsheba",
+   "onde": "l/0",
+   "antes": "David e Bathsheba é um filme épico americano de 1951 produzido pela 20th Century-Fox e estrelado por Gregory Peck como o Rei David.",
+   "depois": "David and Bathsheba é um filme épico americano de 1951, produzido pela 20th Century-Fox e estrelado por Gregory Peck como o rei Davi.",
+   "motivo": "título original; nome bíblico"
+  },
+  {
+   "id": "david-and-bathsheba",
+   "onde": "l/1",
+   "antes": "O filme segue a vida do Rei David e seu relacionamento com a esposa de Urias, Bathsheba, interpretada",
+   "depois": "O filme acompanha a vida do rei Davi e sua relação com Bate-Seba, mulher de Urias, interpretada",
+   "motivo": "nomes bíblicos"
+  },
+  {
+   "id": "david-and-bathsheba",
+   "onde": "x/0/0",
+   "antes": "David ben Jesse, o segundo rei de Israel, retorna a Jerusalém depois de uma vitória militar sobre os filisteus. No caminho, um carrinho com a Arca da Aliança quase vira. Uzzah, um capitão do exército de David, tenta impedir que a Arca caia e morre abruptamente tocando-a. Enquanto o profeta Nathan declara que é a vontade de Deus, um Davi cético declara que é causas naturais. David é atraído",
+   "depois": "Davi, filho de Jessé e segundo rei de Israel, volta a Jerusalém depois de uma vitória militar sobre os filisteus. No caminho, o carro que leva a Arca da Aliança quase tomba. Uzá, um capitão do exército de Davi, tenta impedir que a Arca caia e morre de repente ao tocá-la. O profeta Natã diz que foi a vontade de Deus, mas Davi, cético, atribui a morte a causas naturais. Davi se sente atraído",
+   "motivo": "nomes bíblicos; tradução"
+  },
+  {
+   "id": "david-and-bathsheba",
+   "onde": "x/1/0",
+   "antes": "Enquanto a Twentieth Century-Fox possuía os direitos do livro de 1943 David escrito por Duff Cooper, o filme não foi baseado nesse livro.",
+   "depois": "Embora a Twentieth Century-Fox tivesse os direitos do livro David (1943), de Duff Cooper, o filme não se baseou nele.",
+   "motivo": "falso sentido de 'while'"
+  },
+  {
+   "id": "david-and-bathsheba",
+   "onde": "x/1/0",
+   "antes": "para escrever um roteiro baseado no Rei David.",
+   "depois": "para escrever um roteiro sobre o rei Davi.",
+   "motivo": "nome"
+  },
+  {
+   "id": "dean-jones",
+   "onde": "l/0",
+   "antes": "Ele era mais conhecido como o principal líder da Walt Disney Company nos anos 70 com seus papéis como Agente Zeke Kelso em That Darn Cat! (1965), Jim Douglas na franquia Herbie (1969-1997), e com outras empresas de cinema como o Dr. Herman Varnick em Beethoven (1992).",
+   "depois": "Ficou mais conhecido como protagonista de filmes da Walt Disney nos anos 70, em papéis como o agente Zeke Kelso em That Darn Cat! (1965) e Jim Douglas na série de filmes Herbie (1969-1997), e, fora da Disney, como o Dr. Herman Varnick em Beethoven (1992).",
+   "motivo": "'leading man' traduzido como líder"
+  },
+  {
+   "id": "dean-jones",
+   "onde": "l/0",
+   "antes": "Em 1995, ele foi introduzido como uma lenda da Disney por seu trabalho no cinema.",
+   "depois": "Em 1995, foi incluído entre as Lendas da Disney por seu trabalho no cinema.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "dean-jones",
+   "onde": "x/0/0",
+   "antes": "e da ex-Nolia Elizabeth Wilhite.",
+   "depois": "e de Nolia Elizabeth Wilhite.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "death-of-alexander-the-great",
+   "onde": "l/0",
+   "antes": "com a idade de 32 anos.",
+   "depois": "aos 32 anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "death-of-alexander-the-great",
+   "onde": "l/1",
+   "antes": "A mãe de Dario III, Sisygambis, tendo aprendido da morte de Alexandre, ficou deprimida e se matou mais tarde. Os historiadores variam em suas avaliações de fontes primárias sobre a morte de Alexander,",
+   "depois": "A mãe de Dario III, Sisigambis, ao saber da morte de Alexandre, caiu em depressão e mais tarde se matou. Os historiadores divergem na avaliação das fontes primárias sobre a morte de Alexandre,",
+   "motivo": "tradução; nome"
+  },
+  {
+   "id": "death-of-alexander-the-great",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "falso sentido de 'background'"
+  },
+  {
+   "id": "death-of-alexander-the-great",
+   "onde": "x/0/0",
+   "antes": "Em fevereiro de 323 a.C., Alexander ordenou que seus exércitos se preparassem para a marcha para Babilônia. De acordo com Arrian, depois de atravessar o Tigre Alexander foi encontrado por caldeus, que o aconselhou a não entrar na cidade porque sua divindade Bel tinha avisado que fazê-lo naquele momento seria fatal para Alexander. Os caldeus também advertiram Alexandre contra marchar para o oeste, como ele olharia para o pôr do sol, um símbolo de declínio. Foi sugerido que ele entrasse na Babilônia através do Portão Real, na parede ocidental, onde ele iria para o leste. Alexander seguiu este conselho,",
+   "depois": "Em fevereiro de 323 a.C., Alexandre ordenou que seus exércitos se preparassem para marchar para a Babilônia. Segundo Arriano, depois de atravessar o Tigre, Alexandre foi recebido por caldeus, que o aconselharam a não entrar na cidade, porque seu deus Bel avisara que fazê-lo naquele momento seria fatal para ele. Os caldeus também o advertiram a não marchar para o oeste, pois ficaria de frente para o pôr do sol, símbolo de declínio. Sugeriram que ele entrasse na Babilônia pelo Portão Real, na muralha ocidental, de modo que caminharia para o leste. Alexandre seguiu o conselho,",
+   "motivo": "nomes; concordância; tradução"
+  },
+  {
+   "id": "death-of-alexander-the-great",
+   "onde": "x/0/0",
+   "antes": "no trono babilônico, que tomaria o peso do presságio.",
+   "depois": "no trono babilônico, para que ela recebesse o peso do presságio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dennis-moore",
+   "onde": "l/0",
+   "antes": "em filmes e seriados ocidentais.",
+   "depois": "em faroestes e seriados de cinema.",
+   "motivo": "'western' traduzido como ocidental"
+  },
+  {
+   "id": "dennis-moore",
+   "onde": "x/0/1",
+   "antes": "ele não conseguiu passar no exame físico para uma licença de piloto, então ele escolheu mudar de aviação para atuar.",
+   "depois": "ele não conseguiu passar no exame médico para a licença de piloto e por isso trocou a aviação pela carreira de ator.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dennis-moore",
+   "onde": "x/1/0",
+   "antes": "Dennis Moore também apareceu na televisão no sindicato The Range Rider,",
+   "depois": "Dennis Moore também apareceu na televisão na série The Range Rider (vendida diretamente às emissoras),",
+   "motivo": "'syndicated' traduzido como sindicato"
+  },
+  {
+   "id": "dennis-moore",
+   "onde": "f/Cônjuge",
+   "antes": "Marilyn Mason (1947-1964) (his death) (1 child)",
+   "depois": "Marilyn Mason (1947–1964, até a morte dele)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "denzel-washington",
+   "onde": "l/0",
+   "antes": "Em 2020, o New York Times nomeou Washington o maior ator do século XXI.",
+   "depois": "Em 2020, o New York Times apontou Washington como o maior ator do século 21.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "denzel-washington",
+   "onde": "l/0",
+   "antes": "o Prêmio AFI Life Achievement (2019) a Palma de Ouro Honorária (2025)",
+   "depois": "o Prêmio AFI Life Achievement (2019), a Palma de Ouro honorária (2025)",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "denzel-washington",
+   "onde": "l/2",
+   "antes": "The High Equalizer trilogy (20142023), Gladiator II (2024) Washington também dirigiu",
+   "depois": "a trilogia The Equalizer (2014–2023) e Gladiator II (2024). Washington também dirigiu",
+   "motivo": "lixo; inglês; datas grudadas"
+  },
+  {
+   "id": "denzel-washington",
+   "onde": "l/3",
+   "antes": "No palco, Washington apareceu em The Public Theater produções de Coriolanus (1979) e A Tragédia de Ricardo III (1990). Ele fez sua estréia na Broadway no Ron Milner jogar Checkmates (1988). Ele ganhou o Tony Award de Melhor Ator em uma peça por seu papel como um desiludido pai da classe trabalhadora no renascimento da Broadway de August Wilson, na peça Fences (2010).",
+   "depois": "No palco, Washington atuou em montagens do Public Theater de Coriolano (1979) e A Tragédia de Ricardo III (1990). Estreou na Broadway na peça Checkmates (1988), de Ron Milner. Ganhou o Tony Award de melhor ator em peça pelo papel de um pai operário desiludido na remontagem da Broadway de Fences, de August Wilson (2010).",
+   "motivo": "tradução literal ('play' como jogar)"
+  },
+  {
+   "id": "detour",
+   "onde": "l/0",
+   "antes": "O roteiro foi adaptado por Martin Goldsmith e um não creditado Martin Mooney do romance de 1939 de Goldsmith com o mesmo título, e lançado pela Producers Releasing Corporation, um dos chamados estúdios de cinema Poverty Row em meados do século XX Hollywood.",
+   "depois": "O roteiro foi adaptado por Martin Goldsmith e por Martin Mooney (não creditado) a partir do romance de mesmo título de Goldsmith, de 1939. O filme foi lançado pela Producers Releasing Corporation, um dos pequenos estúdios da chamada Poverty Row na Hollywood de meados do século 20.",
+   "motivo": "ordem; inglês"
+  },
+  {
+   "id": "detour",
+   "onde": "x/0/0",
+   "antes": "chega a um restaurante na estrada em Reno, Nevada, depois de pegar carona. Ele fica chateado com um cliente por tocar uma música na jukebox, como lembra-lhe de seu tempo desperdiçando seu talento em uma boate barata em Nova York. Quando sua namorada e a vocalista da boate Sue Harvey deixam o emprego e vão procurar fama em Hollywood, Al fica deprimido. Eventualmente, ele decide viajar para a Califórnia para se casar com ela. Sendo quase quebrado, ele é forçado a pegar carona em todo o país.",
+   "depois": "chega de carona a um restaurante de beira de estrada em Reno, Nevada. Ele se irrita quando um cliente põe uma música na jukebox, porque ela o faz lembrar do tempo em que desperdiçava seu talento numa boate barata de Nova York. Quando sua namorada, Sue Harvey, cantora da boate, deixa o emprego e vai procurar fama em Hollywood, Al fica deprimido. Por fim, decide ir para a Califórnia e se casar com ela. Quase sem dinheiro, é obrigado a atravessar o país de carona.",
+   "motivo": "tradução; falso cognato"
+  },
+  {
+   "id": "diane-baker",
+   "onde": "x/0/0",
+   "antes": "cresceu nos bairros de Los Angeles, no norte de Hollywood e Studio City. Ela é filha do empresário Clyde Lucius Baker e Dorothy Helen Harrington, que Diane afirma que foi \"sempre usada\" para sentar-se no joelho de um dos irmãos Marx em alguns de seus primeiros filmes, mas \"odiado\" e \"sair assim que ela se casou\".",
+   "depois": "cresceu nos bairros de North Hollywood e Studio City, em Los Angeles. É filha do empresário Clyde Lucius Baker e de Dorothy Helen Harrington, que, segundo Diane, \"sempre era usada\" para sentar no colo de um dos irmãos Marx em alguns dos primeiros filmes deles, mas \"detestava\" aquilo e \"saiu assim que se casou\".",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "diane-baker",
+   "onde": "f/Conhecido por",
+   "antes": "O Diário de Anne Frank Viagem ao Centro da Terra O Prêmio Marnie Mirage O Silêncio dos Inocentes",
+   "depois": "O Diário de Anne Frank, Viagem ao Centro da Terra, O Prêmio, Marnie, Mirage, O Silêncio dos Inocentes",
+   "motivo": "lista sem separação"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/0",
+   "antes": "durante o qual ela ganhou destaque",
+   "depois": "durante as quais ganhou destaque",
+   "motivo": "concordância"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/0",
+   "antes": "Ela foi homenageada com o filme no Lincoln Center Gala Tribute em 2007 e o AFI Life Achievement Award em 2017.",
+   "depois": "Foi homenageada na gala da Film Society do Lincoln Center em 2007 e recebeu o AFI Life Achievement Award em 2017.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/1",
+   "antes": "atuando no conjunto da produção original da Broadway do musical Hair (1968) e o interesse romântico na peça de Woody Allen, Play It Again, Sam (1969), a última das quais lhe valeu uma indicação para um Tony Award de Melhor Atriz em Destaque em uma peça.",
+   "depois": "no elenco da montagem original da Broadway do musical Hair (1968) e como o par romântico na peça de Woody Allen Play It Again, Sam (1969), que lhe valeu uma indicação ao Tony Award de melhor atriz coadjuvante em peça.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/1",
+   "antes": "antes de ganhar destaque com seu primeiro papel no cinema como Kay Adams em Francis Ford Coppola, O Poderoso Chefão (1972),",
+   "depois": "antes de ganhar destaque com seu primeiro papel importante no cinema, Kay Adams em O Poderoso Chefão (1972), de Francis Ford Coppola,",
+   "motivo": "contradição; ordem"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/1",
+   "antes": "Ela frequentemente colaborava com Allen se estabelecendo como uma atriz cômica atuando na adaptação cinematográfica de Play It Again, Sam (1972), seguido por Sleeper (1973), Love and Death (1975), e Annie Hall (1977).",
+   "depois": "Em parceria frequente com Allen, firmou-se como atriz cômica na adaptação para o cinema de Play It Again, Sam (1972), seguida de Sleeper (1973), Love and Death (1975) e Annie Hall (1977).",
+   "motivo": "redação"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/2",
+   "antes": "Book Club (2018), e sua sequência 20.",
+   "depois": "Book Club (2018) e sua sequência.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "l/3",
+   "antes": "Keaton também era conhecida por seu estilo distinto e era muitas vezes rotulada como um ícone da moda e escreveu quatro livros,",
+   "depois": "Keaton também era conhecida por seu estilo próprio de vestir e muitas vezes foi apontada como ícone da moda. Escreveu quatro livros,",
+   "motivo": "frase emendada"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/0",
+   "antes": "John Newton Inácio \"Jack\" Hall (1922-1990), Ela era a mais velha de seus quatro filhos.",
+   "depois": "John Newton Ignatius \"Jack\" Hall (1922-1990). Era a mais velha dos quatro filhos do casal.",
+   "motivo": "nome traduzido; pontuação"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/0",
+   "antes": "Através de sua matrilina, Jack era meio irlandês. Keaton foi criada uma metodista livre por sua mãe.",
+   "depois": "Por parte de mãe, Jack era meio irlandês. Keaton foi criada pela mãe na Igreja Metodista Livre.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/0",
+   "antes": "e, finalmente, seu desejo de trabalhar no palco.",
+   "depois": "e, mais tarde, seu desejo de trabalhar no palco.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/1",
+   "antes": "Keaton era um graduado de 1963 da Santa Ana High School em Santa Ana, Califórnia.",
+   "depois": "Keaton formou-se em 1963 na Santa Ana High School, em Santa Ana, Califórnia.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/1",
+   "antes": "em uma produção escolar de A Streetcar Named Desire.",
+   "depois": "em uma montagem escolar de Um Bonde Chamado Desejo.",
+   "motivo": "título brasileiro consagrado"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/1",
+   "antes": "Depois de se juntar à Associação de Atores,",
+   "depois": "Ao se filiar ao sindicato dos atores (Actors' Equity),",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/1",
+   "antes": "Por um breve tempo, ela também brilhou em boates com um ato de canto. Ela revisitou seu show em Annie Hall (1977), E So It Goes (2014), e uma participação especial em Radio Days (1987).",
+   "depois": "Por pouco tempo, também se apresentou em boates com um número de canto. Ela retomou esse número em Annie Hall (1977), em And So It Goes (2014) e numa participação especial em Radio Days (1987).",
+   "motivo": "tradução; título"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/2",
+   "antes": "\"tão boa quanto a pessoa com quem você está agindo... Ao invés de ir sozinho e forjar meu caminho",
+   "depois": "\"tão boa quanto a pessoa com quem você contracena... Em vez de seguir sozinha e abrir meu caminho",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/0/2",
+   "antes": "\"Ela se aproxima de um roteiro como uma peça, em que ela tem todo o roteiro memorizado antes de você começar a fazer o filme, que eu não conheço nenhum outro ator fazendo isso.\"",
+   "depois": "\"Ela encara um roteiro como uma peça: tem o roteiro inteiro decorado antes de começarem as filmagens, e não conheço nenhum outro ator que faça isso.\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/1/0",
+   "antes": "Keaton tornou-se um substituto para o papel",
+   "depois": "Keaton tornou-se substituta no papel",
+   "motivo": "gênero"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/1/0",
+   "antes": "fosse opcional para atores (aqueles que se apresentaram nus receberam um bônus de US $ 50). Depois de atuar em Hair por nove meses, ela fez um teste para uma parte da produção de Woody Allen, Play It Again, Sam. Depois de quase ser passada por ser muito alta (a 5 pés ela tinha 2 em mais alto do que Allen) ela ganhou o papel. Ela foi nomeada ao Tony Award de Melhor Atriz em uma peça por sua atuação.",
+   "depois": "fosse opcional para o elenco (quem se apresentava nu recebia um bônus de US$ 50). Depois de nove meses em Hair, fez um teste para um papel na montagem de Play It Again, Sam, de Woody Allen. Quase foi recusada por ser alta demais (era cerca de 5 cm mais alta que Allen), mas ganhou o papel e foi indicada ao Tony Award por sua atuação.",
+   "motivo": "tradução literal; medidas em inglês; categoria contraditória"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/1/1",
+   "antes": "em um comercial de desodorante para Hora Depois da Hora. Nesse mesmo ano, ela fez sua estréia no cinema em Amantes e Outros Estranhos.",
+   "depois": "em um comercial do desodorante Hour After Hour. No mesmo ano, estreou no cinema em Lovers and Other Strangers.",
+   "motivo": "nome de produto e título traduzidos"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/2/h",
+   "antes": "1980-1989: Atriz estabelecida e aclamação contínua",
+   "depois": "Anos 1980: atriz consagrada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/2/0",
+   "antes": "Com Manhattan (1979), Keaton e Allen terminaram seu longo relacionamento de trabalho; foi sua última grande colaboração até 1993. Então, em 1978, ela se envolveu romanticamente com Warren Beatty e ele a colocou ao seu lado no épico drama histórico Reds. No filme, ela interpretou Louise Bryant, uma jornalista e feminista, que foge do marido para trabalhar com o jornalista radical John Reed (Beatty) e depois entra na Rússia para encontrá-lo enquanto ele narra a Guerra Civil Russa.",
+   "depois": "Manhattan (1979) encerrou a longa parceria de trabalho de Keaton e Allen; foi a última grande colaboração dos dois até 1993. Em 1978, ela começou um romance com Warren Beatty, que a escalou para contracenar com ele no épico histórico Reds. No filme, ela interpretou Louise Bryant, jornalista e feminista que deixa o marido para trabalhar com o jornalista radical John Reed (Beatty) e depois vai à Rússia ao encontro dele, enquanto ele relata a Guerra Civil Russa.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-keaton",
+   "onde": "x/3/0",
+   "antes": "Ela mudava para papéis mais maduros, freq entemente fazendo matriarcas de famílias de classe média. Sobre suas escolhas de papel e evitar ser modelo, ela disse: \"Na maioria das vezes, um papel em particular faz algo de bom e Bang!",
+   "depois": "Passou a papéis mais maduros, frequentemente como matriarcas de famílias de classe média. Sobre suas escolhas e o cuidado para não ficar presa a um tipo, disse: \"Na maioria das vezes, um papel específico faz sucesso e, bang!",
+   "motivo": "palavra quebrada; tradução"
+  },
+  {
+   "id": "diarchy",
+   "onde": "l/0",
+   "antes": "Diarquia (do grego, di-, \"duplo\", e, -arkhía, \"governado\"), duarchy, ou duumvirate é uma forma de governo caracterizada pela co-regra, com duas pessoas governando uma política juntos, seja legalmente ou de fato, por conluio e força. Os líderes de tal sistema são geralmente conhecidos como corulos.",
+   "depois": "Diarquia (do grego di-, \"duplo\", e -arkhía, \"governado\"), também chamada duarquia ou duunvirato, é uma forma de governo em que duas pessoas governam juntas um Estado, de direito ou de fato, por acordo ou pela força. Os governantes desse sistema costumam ser chamados de corregentes.",
+   "motivo": "inglês; palavras inventadas"
+  },
+  {
+   "id": "diarchy",
+   "onde": "l/1",
+   "antes": "estabelecido pelo Governo da Índia Atos 1919 e 1935, que devolveu alguns poderes para conselhos locais, que incluíram a representação indígena nativa sob o Ato Conselhos indianos 1892. Ambos, juntamente com sinônimos menos comuns, como biarquia e tandemocracia, são usados mais geralmente para se referir a qualquer sistema de governo ou escritório conjunto. Uma monarquia temporariamente controlada por duas ou mais pessoas é, no entanto, geralmente distinguida como uma coregência.",
+   "depois": "estabelecido pelas Leis do Governo da Índia de 1919 e 1935, que transferiram alguns poderes para conselhos locais, nos quais havia representação nativa desde a Lei dos Conselhos Indianos de 1892. Os dois termos, ao lado de sinônimos menos comuns, como biarquia e tandemocracia, são usados de modo mais geral para qualquer sistema de governo ou cargo conjunto. Já uma monarquia controlada temporariamente por duas ou mais pessoas costuma ser chamada de corregência.",
+   "motivo": "tradução literal ('office' como escritório)"
+  },
+  {
+   "id": "diarchy",
+   "onde": "l/2",
+   "antes": "A Corule é uma das formas mais antigas de governo.",
+   "depois": "O governo compartilhado é uma das formas mais antigas de governo.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "diarchy",
+   "onde": "l/2",
+   "antes": "Sistemas de herança que muitas vezes levaram a co-reinados nas monarquias germânica e daciana podem ser incluídos também, assim como os ocupantes duplos do título imperial do Império Inca, ou seu sistema de sucessão.",
+   "depois": "Também podem ser incluídos os sistemas de herança que muitas vezes levaram a reinados conjuntos nas monarquias germânicas e dácias, assim como a ocupação dupla do título imperial no Império Inca, ou seu sistema de sucessão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diarchy",
+   "onde": "l/3",
+   "antes": "Eswatini, que é conjuntamente chefiado por um monarca masculino e uma mulher, o Ngwenyama (rei) e o Ndlovukati (mãe rainha) respectivamente; Nicarágua, que foi liderada por dois co-presidentes (que também são marido e mulher) desde uma emenda constitucional em 2025; e San Marino, que é o capitão.",
+   "depois": "Essuatíni, chefiado em conjunto por um rei, o Ngwenyama, e pela rainha-mãe, a Ndlovukati; Nicarágua, governada por dois copresidentes (que são marido e mulher) desde uma emenda constitucional de 2025; e San Marino, governado por dois capitães-regentes.",
+   "motivo": "frase truncada (base: two Captains Regent); tradução"
+  },
+  {
+   "id": "dick-tracy-s-g-men",
+   "onde": "l/0",
+   "antes": "é um filme de 15 capítulos da República baseado",
+   "depois": "é um seriado de cinema em 15 capítulos da Republic Pictures, baseado",
+   "motivo": "nome do estúdio traduzido"
+  },
+  {
+   "id": "dick-tracy-s-g-men",
+   "onde": "l/1",
+   "antes": "Assim como as outras três séries de Dick Tracy, Ralph Byrd é o protagonista. Desta vez ele enfrenta Irving Pichel como Zarnoff, chefe de um anel de espionagem internacional. Jennifer Jones, vencedora do Oscar, é co-estrelada por Gwen Andrews.",
+   "depois": "Como nos outros três seriados de Dick Tracy, Ralph Byrd é o protagonista. Desta vez ele enfrenta Irving Pichel, no papel de Zarnoff, chefe de uma rede internacional de espionagem. Jennifer Jones, que depois ganharia o Oscar, faz Gwen Andrews (creditada como Phylis Isley).",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "dick-tracy-s-g-men",
+   "onde": "l/2",
+   "antes": "G-Man é uma gíria contemporânea para um agente do FBI.",
+   "depois": "G-Man era a gíria da época para agente do FBI.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "dick-tracy-s-g-men",
+   "onde": "x/0/0",
+   "antes": "Os G-Men de Dick Tracy foram orçados em US$ 159.876, embora o custo negativo final tenha sido de US$ 163.530 (um gasto excessivo de US$ 3.654, ou 2,3%).",
+   "depois": "Dick Tracy's G-Men teve orçamento de US$ 159.876, mas o custo final do negativo foi de US$ 163.530 (um estouro de US$ 3.654, ou 2,3%).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dick-tracy-s-g-men",
+   "onde": "x/0/0",
+   "antes": "A maioria dos seriados da República foi um pouco acima do orçamento e este não foi significativamente assim em comparação.",
+   "depois": "A maioria dos seriados da Republic estourava um pouco o orçamento, e este não fugiu muito à regra.",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "donald-cook",
+   "onde": "l/0",
+   "antes": "Baby Face (1933) e Viva Villa! Em 1934, e também para seu papel",
+   "depois": "Baby Face (1933) e Viva Villa! (1934), e também por seu papel",
+   "motivo": "data deslocada"
+  },
+  {
+   "id": "donald-cook",
+   "onde": "x/0/0",
+   "antes": "Durante seu noivado de 1930 no Elith Theatre, Cook conheceu e se apaixonou por Frances Beranger, outro membro da empresa. \"Estávamos apaixonados, e ela me pediu para ir a Hollywood,\" Cook disse. \"Eu fiz, e nós nos casamos quando ela voltou para a costa de Denver.\" O casamento durou seis meses. No entanto, \"o prestígio do meu noivado com Elitch me ajudou",
+   "depois": "Durante sua temporada de 1930 no Elitch Theatre, Cook conheceu e se apaixonou por Frances Beranger, também integrante da companhia. \"Estávamos apaixonados, e ela me pediu para ir a Hollywood\", disse Cook. \"Eu fui, e nós nos casamos quando ela voltou de Denver para a costa.\" O casamento durou seis meses. Mesmo assim, \"o prestígio da minha temporada no Elitch me ajudou",
+   "motivo": "'engagement' (temporada) traduzido como noivado"
+  },
+  {
+   "id": "donald-cook",
+   "onde": "x/0/1",
+   "antes": "Cook foi casado com a princesa Gioia Tasca di Cuto, de 1937 até sua morte em 1961 (embora fossem legalmente separados na época) de um ataque cardíaco em New Haven, Connecticut, cinco dias após seu 60o aniversário, no meio dos ensaios para a nova peça de Cook, A Shot in the Dark, uma adaptação de L'Idiote.",
+   "depois": "Cook foi casado com a princesa Gioia Tasca di Cuto de 1937 até sua morte, em 1961, embora estivessem separados legalmente na época. Morreu de ataque cardíaco em New Haven, Connecticut, cinco dias depois de completar 60 anos, em meio aos ensaios da nova peça em que atuava, A Shot in the Dark, adaptação de L'Idiote.",
+   "motivo": "frase emendada"
+  },
+  {
+   "id": "donald-cook",
+   "onde": "x/0/3",
+   "antes": "localizada na Vine Street 1718.",
+   "depois": "no número 1718 da Vine Street.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "donald-cook",
+   "onde": "f/Cônjuge",
+   "antes": "Princess Gioia Tasca di Cuto",
+   "depois": "princesa Gioia Tasca di Cuto",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "donald-woods",
+   "onde": "x/0/1",
+   "antes": "começou sua carreira no teatro de ações da Costa Oeste.",
+   "depois": "começou a carreira em companhias teatrais de repertório da Costa Oeste.",
+   "motivo": "'stock theater' traduzido como teatro de ações"
+  },
+  {
+   "id": "donald-woods",
+   "onde": "x/1/0",
+   "antes": "Ferguson... um agente do governo enviado pelo presidente Chester A. Arthur... para Tombstone para investigar o crime... no episódio 4 da 3a temporada.",
+   "depois": "",
+   "motivo": "fragmento sem sentido (sem nome da série nem na base)"
+  },
+  {
+   "id": "donald-woods",
+   "onde": "x/1/h",
+   "antes": "Televisão",
+   "depois": "",
+   "motivo": "seção ficaria vazia"
+  },
+  {
+   "id": "dorothy-mackaill",
+   "onde": "x/0/0",
+   "antes": "e uma das quatro casas escolares é nomeada em homenagem a ela.",
+   "depois": "e uma das quatro \"casas\" (grupos de alunos) da escola leva seu nome.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-mackaill",
+   "onde": "x/1/0",
+   "antes": "Mackaill foi casado três vezes.",
+   "depois": "Mackaill foi casada três vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "dorothy-mackaill",
+   "onde": "f/Cônjuge",
+   "antes": "Lothar Mendes Neil Miller Harold Patterson",
+   "depois": "Lothar Mendes, Neil Miller, Harold Patterson",
+   "motivo": "lista sem separação"
+  },
+  {
+   "id": "drums-along-the-mohawk",
+   "onde": "l/0",
+   "antes": "é um filme de 1939 americano de drama histórico ocidental baseado em um romance de 1936 com o mesmo nome do autor americano Walter D. Edmonds.",
+   "depois": "é um faroeste histórico americano de 1939, baseado no romance de mesmo título do escritor americano Walter D. Edmonds, de 1936.",
+   "motivo": "'western' traduzido como ocidental"
+  },
+  {
+   "id": "drums-along-the-mohawk",
+   "onde": "l/1",
+   "antes": "durante a Guerra Revolucionária Americana e defende sua fazenda dos ataques legalistas e nativos americanos antes que",
+   "depois": "durante a Guerra de Independência dos Estados Unidos e defende sua fazenda dos ataques de legalistas e de indígenas antes que",
+   "motivo": "nome usual em português"
+  },
+  {
+   "id": "drums-along-the-mohawk",
+   "onde": "l/2",
+   "antes": "O filme, o primeiro filme da Ford Technicolor, foi bem recebido.",
+   "depois": "O filme, o primeiro de Ford em Technicolor, foi bem recebido.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "drums-along-the-mohawk",
+   "onde": "x/0/0",
+   "antes": "no Vale Mohawk, no centro de Nova York. Em julho de 1776, depois que a Guerra Revolucionária Americana estourou,",
+   "depois": "no vale do Mohawk, no centro do estado de Nova York. Em julho de 1776, depois que estourou a Guerra de Independência dos Estados Unidos,",
+   "motivo": "nome usual; precisão"
+  },
+  {
+   "id": "dub-taylor",
+   "onde": "x/0/0",
+   "antes": "Filmeé Um artista vaudeville, Taylor fez sua estréia no cinema em 1938 como o alegre ex-capitão de futebol Ed Carmichael em Frank Capra, Você não pode levá-lo com você, lançado pela Columbia Pictures. Ele garantiu o papel porque o papel exigia um ator que pudesse tocar percussão sintonizada. Durante os anos 1950 e início dos anos 1960, ele usou suas habilidades de xilofone em vários programas de televisão, incluindo a série sindicada Ranch Party.",
+   "depois": "Artista de vaudeville, Taylor estreou no cinema em 1938 como o alegre ex-capitão de futebol americano Ed Carmichael em You Can't Take It with You, de Frank Capra, lançado pela Columbia Pictures. Conseguiu o papel porque ele exigia um ator que soubesse tocar percussão afinada. Nos anos 1950 e no início dos 1960, mostrou seu talento no xilofone em vários programas de televisão, entre eles a série Ranch Party, vendida diretamente às emissoras.",
+   "motivo": "lixo; título traduzido literalmente; tradução"
+  },
+  {
+   "id": "edward-earle",
+   "onde": "l/0",
+   "antes": "foi um ator canadense, de cinema e televisão.",
+   "depois": "foi um ator canadense de cinema e televisão.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "edward-weston",
+   "onde": "l/0",
+   "antes": "cenas de gênero e até paródias caprichosas. Diz-se que ele desenvolveu uma abordagem americana quintessencial, e especialmente californiana,",
+   "depois": "cenas de gênero e até paródias bem-humoradas. Diz-se que ele desenvolveu uma abordagem tipicamente americana, e sobretudo californiana,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edward-weston",
+   "onde": "l/0",
+   "antes": "usando sua câmera de 8x10. Algumas de suas fotografias mais famosas foram tiradas das árvores e rochas em Point Lobos,",
+   "depois": "com sua câmera de grande formato (8x10 polegadas). Algumas de suas fotografias mais famosas retratam árvores e rochas de Point Lobos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-weston",
+   "onde": "l/1",
+   "antes": "passou a ser um dos principais campeões de imagens fotográficas altamente detalhadas.",
+   "depois": "tornou-se um dos principais defensores das imagens fotográficas de grande nitidez e detalhe.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edward-weston",
+   "onde": "f/Obras notáveis",
+   "antes": "Nude, 1925 (1925)",
+   "depois": "Nude (1925)",
+   "motivo": "repetição"
+  },
+  {
+   "id": "edwin-s-porter",
+   "onde": "l/0",
+   "antes": "De mais de 250 filmes criados por Porter, seu mais importante incluem O que aconteceu na vigésima terceira rua, Nova York (1901), Jack e o Beanstalk (1902), Vida de um bombeiro americano (1903), O Grande Roubo de Trem (1903), A Cura do Resto Europeu (1904), O Kleptomaniac (1905), Vida de um Cowboy (1906), Resgatado de um Ninho de Águia (1908), O Prisioneiro de Zenda (1913) e Tess (1913).",
+   "depois": "Dos mais de 250 filmes de Porter, os mais importantes incluem What Happened on Twenty-third Street, New York City (1901), Jack and the Beanstalk (1902), Life of an American Fireman (1903), The Great Train Robbery (1903), The European Rest Cure (1904), The Kleptomaniac (1905), Life of a Cowboy (1906), Rescued from an Eagle's Nest (1908), The Prisoner of Zenda (1913) e Tess (1913).",
+   "motivo": "títulos traduzidos literalmente; concordância"
+  },
+  {
+   "id": "el-cid-2",
+   "onde": "l/0",
+   "antes": "(do árabe as-Sayyed é, que significa \"O Senhor\")",
+   "depois": "(do árabe as-sayyid, \"o senhor\")",
+   "motivo": "lixo"
+  },
+  {
+   "id": "el-cid-2",
+   "onde": "l/0",
+   "antes": "soletrado \"Chimene\" no roteiro e pronunciado dessa forma (Shim-Ain) no filme.",
+   "depois": "grafado \"Chimene\" no roteiro e pronunciado assim no filme.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "el-cid-2",
+   "onde": "l/1",
+   "antes": "Para fortalecer os laços cordiais com o governo espanhol governado por Francisco Franco, Bronston começou a desenvolver um filme biográfico de El Cid. Durante seu reinado, Franco se admirava e se comparava ao El Cid. Em 1960, Bronston comprou o roteiro de Frederic M. Frank,",
+   "depois": "Para estreitar as boas relações com o governo espanhol de Francisco Franco, Bronston começou a desenvolver um filme biográfico sobre El Cid. Durante seu governo, Franco admirava El Cid e se comparava a ele. Em 1960, Bronston comprou o roteiro de Fredric M. Frank,",
+   "motivo": "tradução; grafia do nome"
+  },
+  {
+   "id": "el-cid-2",
+   "onde": "l/1",
+   "antes": "tornando o filme uma co-produção italiana.",
+   "depois": "tornando o filme uma coprodução com a Itália.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "el-cid-2",
+   "onde": "l/2",
+   "antes": "Ele arrecadou US$ 26,6 milhões durante sua primeira exibição teatral. Foi indicado para três Oscars de Melhor Direção de Arte, Melhor Trilha Sonora de Drama ou Comédia e Melhor Canção Original.",
+   "depois": "Arrecadou US$ 26,6 milhões em seu primeiro lançamento nos cinemas. Recebeu três indicações ao Oscar: melhor direção de arte, melhor trilha sonora de drama ou comédia e melhor canção original.",
+   "motivo": "'theatrical' traduzido como teatral"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "dan-dailey",
+  "dan-o-herlihy",
+  "dance-girl-dance",
+  "daniel-craig",
+  "dark-passage",
+  "david-alfaro-siqueiros",
+  "david-and-bathsheba",
+  "dean-jones",
+  "death-of-alexander-the-great",
+  "dennis-moore",
+  "denzel-washington",
+  "detour",
+  "diane-baker",
+  "diane-keaton",
+  "diarchy",
+  "dick-tracy-s-g-men",
+  "donald-cook",
+  "donald-woods",
+  "dorothy-mackaill",
+  "drums-along-the-mohawk",
+  "dub-taylor",
+  "edward-earle",
+  "edward-weston",
+  "edwin-s-porter",
+  "el-cid-2"
+ ]
+}

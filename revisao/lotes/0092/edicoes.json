@@ -1,0 +1,1082 @@
+{
+ "edicoes": [
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "l/0",
+   "antes": "Mystery of the Wax Museum é um filme americano de 1933 pré-Code de terror de mistério dirigido",
+   "depois": "*Mystery of the Wax Museum* é um filme americano de terror e mistério de 1933, da fase pré-Code, dirigido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "l/0",
+   "antes": "Doutor X e Mistério do Museu de Cera foram os dois últimos filmes",
+   "depois": "*Doctor X* e *Mystery of the Wax Museum* foram os dois últimos filmes",
+   "motivo": "título misturado"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "x/0/0",
+   "antes": "e sua favorita, Marie Antoinette.",
+   "depois": "e sua favorita, Maria Antonieta.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "x/0/0",
+   "antes": "depois que ele retorna de uma viagem ao Egito.",
+   "depois": "depois que voltar de uma viagem ao Egito.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "x/0/0",
+   "antes": "O parceiro de Igor, Joe Worth, que está frustrado com Igor, não criará exposições macabras como aquelas que atraem multidões para seus concorrentes, propõe que que queimem seu museu para coletar uma apólice de seguro de 10.000 libras.",
+   "depois": "O sócio de Igor, Joe Worth, frustrado porque Igor se recusa a criar exposições macabras como as que atraem multidões aos concorrentes, propõe que queimem o museu para receber um seguro de 10.000 libras.",
+   "motivo": "frase sem sentido; palavra repetida"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "x/0/0",
+   "antes": "Worth o deixa morrer na conflagração, mas ele acorda.",
+   "depois": "Worth o deixa para morrer no incêndio, mas ele volta a si.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "f/Produção",
+   "antes": "Henry Blanke (uncredited), Hal B. Wallis (uncredited)",
+   "depois": "Henry Blanke (sem crédito), Hal B. Wallis (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "f/Roteiro",
+   "antes": "Don Mullally Carl Erickson",
+   "depois": "Don Mullally, Carl Erickson",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "f/Música",
+   "antes": "Cliff Hess (uncredited)",
+   "depois": "Cliff Hess (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mystery-of-the-wax-museum",
+   "onde": "f/Estúdio",
+   "antes": "Warner Bros. Pictures Vitaphone",
+   "depois": "Warner Bros. Pictures, Vitaphone",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/0",
+   "antes": "tem sido o principal centro-direita do partido político de direita e um dos",
+   "depois": "tem sido o principal partido de centro-direita e de direita e um dos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/0",
+   "antes": "da Terceira República Helénica. A Nova Democracia é membro do Partido Popular Europeu, o maior partido político europeu desde 1999, a Internacional Democrata Centrista e a União Internacional da Democracia.",
+   "depois": "da Terceira República Helênica. A Nova Democracia é membro do Partido Popular Europeu (o maior partido político europeu desde 1999), da Internacional Democrata Centrista e da União Internacional Democrata.",
+   "motivo": "grafia; regência"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/1",
+   "antes": "Ática Oriental, Norte de Atenas e Chios. Seu apoio é geralmente mais fraco em Epirus e na Grécia Ocidental, como Arta, Achaia, Ioannina, a cidade de Thessaloniki e Creta. Tradicionalmente, a Nova Democracia recebia as maiores porcentagens em Laconia, Messenia, Kastoria e Serres.",
+   "depois": "Ática Oriental, Norte de Atenas e Quios. Seu apoio é geralmente mais fraco no Épiro e na Grécia Ocidental, como em Arta, Acaia, Ioánina, na cidade de Salônica e em Creta. Tradicionalmente, a Nova Democracia recebia as maiores porcentagens na Lacônia, na Messênia, em Kastoria e em Serres.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/1",
+   "antes": "em oposição ao governo do Syriza",
+   "depois": "na oposição ao governo do Syriza",
+   "motivo": "tradução"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/1",
+   "antes": "no Parlamento Helénico",
+   "depois": "no Parlamento Helênico",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/2",
+   "antes": "O partido tem recebido elogios por seus avanços no desenvolvimento econômico desde 2019, enfatizando a digitalização e a economia de recuperação pós-crise, depois de entregar o crescimento econômico.",
+   "depois": "O partido tem recebido elogios pelos avanços no desenvolvimento econômico desde 2019, com ênfase na digitalização e na recuperação da economia depois da crise, e pelo crescimento econômico obtido.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/2",
+   "antes": "Além disso, o elogio foi estendido ao partido por efetivamente reduzir",
+   "depois": "O partido também foi elogiado por reduzir",
+   "motivo": "tradução"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/3",
+   "antes": "a propensão do partido por falta de transparência",
+   "depois": "a propensão do partido à falta de transparência",
+   "motivo": "tradução"
+  },
+  {
+   "id": "new-democracy-greece",
+   "onde": "l/3",
+   "antes": "no valor de 435 milhões de euros a partir de 2023.",
+   "depois": "no valor de 435 milhões de euros em 2023.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noah-s-ark",
+   "onde": "l/0",
+   "antes": "Noah's Ark é um filme épico de 1928, dirigido por Michael Curtiz e estrelado por Dolores Costello e George O'Brien. Além de sequências com diálogos audíveis ou sequências de fala, o filme apresenta uma partitura musical sincronizada e efeitos sonoros, juntamente com intertítulos em inglês.",
+   "depois": "*Noah's Ark* é um filme épico de 1928, dirigido por Michael Curtiz e estrelado por Dolores Costello e George O'Brien. Além de trechos com diálogos falados, o filme tem trilha musical sincronizada e efeitos sonoros, além de intertítulos em inglês.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noah-s-ark",
+   "onde": "l/0",
+   "antes": "A maioria das cenas são silenciosas com uma partitura sincronizada e efeitos sonoros, em particular os bíblicos, enquanto algumas cenas têm diálogo.",
+   "depois": "A maioria das cenas, em especial as bíblicas, é muda, com trilha sincronizada e efeitos sonoros; algumas cenas têm diálogo.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "noah-s-ark",
+   "onde": "x/0/0",
+   "antes": "louvando a Jeová, seguido por representações",
+   "depois": "louvando a Jeová; seguem-se representações",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noah-s-ark",
+   "onde": "x/1/0",
+   "antes": "Durante as filmagens da cena de inundação climática, o US$ 600 mil de água usada foi tão esmagador que três extras se afogaram, um ficou tão gravemente ferido que sua perna precisou ser amputada, e um número sofreu membros quebrados e outros ferimentos graves,",
+   "depois": "Durante as filmagens da cena culminante da inundação, a quantidade de água usada foi tão avassaladora que três figurantes se afogaram, um ficou tão ferido que teve a perna amputada e vários sofreram fraturas e outros ferimentos graves,",
+   "motivo": "quantidade de água mal traduzida (cortada); frase sem sentido"
+  },
+  {
+   "id": "noah-s-ark",
+   "onde": "x/1/0",
+   "antes": "Dolores Costello pegou um caso grave de pneumonia.",
+   "depois": "Dolores Costello contraiu uma pneumonia grave.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noricum",
+   "onde": "l/0",
+   "antes": "No primeiro século d.C., tornou-se",
+   "depois": "No século 1 d.C., tornou-se",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "noricum",
+   "onde": "l/0",
+   "antes": "Raetia e Vindelici ao oeste, Panônia ao leste e sudeste, e Itália (Venetia et Histria) ao sul.",
+   "depois": "a Récia e a Vindelícia a oeste, a Panônia a leste e sudeste, e a Itália (Venetia et Histria) ao sul.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "noricum",
+   "onde": "x/0/0",
+   "antes": "eles se fundiram com pessoas de outras áreas nas regiões sudoeste da Alemanha e leste da França.",
+   "depois": "eles se fundiram com povos de outras áreas, do sudoeste da Alemanha e do leste da França.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noricum",
+   "onde": "x/0/1",
+   "antes": "O país é montanhoso e rico em ferro e sal. Ele forneceu material para a fabricação de armas na Panônia, Moesia e norte da Itália. O famoso aço Nórico",
+   "depois": "A região é montanhosa e rica em ferro e sal. Forneceu material para a fabricação de armas na Panônia, na Mésia e no norte da Itália. O famoso aço nórico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noricum",
+   "onde": "x/0/1",
+   "antes": "cresceu em abundância e foi usada como perfume de acordo com Plínio, o Velho.",
+   "depois": "crescia em abundância e, segundo Plínio, o Velho, era usada como perfume.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noricum",
+   "onde": "x/1/0",
+   "antes": "A linguagem nórica é atestada em apenas inscrições fragmentárias, uma de Ptuj e duas de Grafenstein, nenhuma das quais fornece informações suficientes para quaisquer conclusões sobre a natureza da linguagem.",
+   "depois": "A língua nórica é atestada apenas em inscrições fragmentárias, uma de Ptuj e duas de Grafenstein, nenhuma das quais permite tirar conclusões sobre a natureza da língua.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "l/0",
+   "antes": "(: novi homines ou homines novi)",
+   "depois": "(plural: novi homines ou homines novi)",
+   "motivo": "parêntese truncado"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/0/0",
+   "antes": "Na República Antiga, a tradição",
+   "depois": "No início da República, a tradição",
+   "motivo": "tradução"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/0/0",
+   "antes": "já era uma sensação que novi homines foram eleitos cônsules em dois anos consecutivos (Gaius Fundanius Fundulus em 243 a.C. e Gaius Lutatius Catulus em 242 a.C.).",
+   "depois": "já causou sensação que novi homines fossem eleitos cônsules em dois anos seguidos (Caio Fundânio Fúndulo em 243 a.C. e Caio Lutácio Cátulo em 242 a.C.).",
+   "motivo": "tradução; nomes em português"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/0/1",
+   "antes": "Na República Tardia,",
+   "depois": "No fim da República,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/0/1",
+   "antes": "uma aristocracia artificial de todos que poderiam demonstrar descida direta na linha masculina de um cônsul.",
+   "depois": "uma aristocracia artificial formada por todos os que pudessem provar descendência direta, por linha masculina, de um cônsul.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/1/0",
+   "antes": "foi o topo da influente Epístola XLIV de Sêneca. No final da Antiguidade Tardia, também era um assunto na Consolação da Filosofia de Boécio (iii, vi). Na Idade Média, o Convivio de Dante (livro IV) e o De remediis utriusque fortunae de Petrarch (I.16; II.5) retomam o assunto, e a \"Vida do Conto de Chaucer\".",
+   "depois": "foi o tema da influente Epístola XLIV de Sêneca. Na Antiguidade Tardia, também era um assunto de A Consolação da Filosofia, de Boécio (iii, vi). Na Idade Média, o Convivio de Dante (livro IV), o De remediis utriusque fortunae de Petrarca (I.16; II.5) e o \"Conto da Mulher de Bath\", de Chaucer, retomam o assunto.",
+   "motivo": "topos≠topo; nome; título deturpado"
+  },
+  {
+   "id": "obverse-and-reverse",
+   "onde": "t",
+   "antes": "Objetivo e reverso",
+   "depois": "Anverso e reverso",
+   "motivo": "título errado"
+  },
+  {
+   "id": "obverse-and-reverse",
+   "onde": "l/0",
+   "antes": "O inverso e o inverso são as duas faces planas de moedas e alguns outros objetos de dois lados, incluindo papel-moeda, bandeiras, selos, medalhas, desenhos, impressões mestras antigas e outras obras de arte, e tecidos impressos. Neste uso, o inverso significa a face frontal do objeto e o inverso significa a face traseira. O oposto de uma moeda é comumente chamado de cabeças, porque muitas vezes retrata a cabeça de uma pessoa proeminente, e as caudas inversas. A superfície entre os rostos é a borda.",
+   "depois": "Anverso e reverso são as duas faces planas de moedas e de alguns outros objetos de dois lados, como papel-moeda, bandeiras, selos, medalhas, desenhos, gravuras de antigos mestres e outras obras de arte, e tecidos estampados. Nesse uso, anverso é a face da frente do objeto, e reverso, a de trás. Em inglês, o anverso de uma moeda é comumente chamado de \"cabeça\", porque muitas vezes traz a cabeça de uma pessoa importante, e o reverso, de \"cauda\". A superfície entre as duas faces é a borda.",
+   "motivo": "anverso/reverso trocados por inverso"
+  },
+  {
+   "id": "obverse-and-reverse",
+   "onde": "l/1",
+   "antes": "Em numismática, a abreviatura obv. é usada para o inverso, enquanto rev., e )( são usados para o inverso. Vexilologistas usam os símbolos \"normais\" para o inverso e \"reverso\" para o inverso. Os símbolos \"dois lados\", \"espelho\" e \"igual\" são usados para descrever a relação entre os lados inversos e inversos de uma bandeira.",
+   "depois": "Em numismática, a abreviatura obv. é usada para o anverso, enquanto rev. e )( são usados para o reverso. Os vexilologistas usam os símbolos \"normal\" para o anverso e \"reverso\" para o reverso. Os símbolos \"dois lados\", \"espelho\" e \"igual\" descrevem a relação entre o anverso e o reverso de uma bandeira.",
+   "motivo": "anverso/reverso"
+  },
+  {
+   "id": "obverse-and-reverse",
+   "onde": "l/2",
+   "antes": "Em campos de estudos fora da numismática, o termo frente é mais comumente usado do que o inverso, enquanto o uso do inverso é generalizado.",
+   "depois": "Fora da numismática, o termo \"frente\" é mais usado do que \"anverso\", enquanto \"reverso\" é de uso generalizado.",
+   "motivo": "anverso/reverso"
+  },
+  {
+   "id": "obverse-and-reverse",
+   "onde": "x/0/0",
+   "antes": "o inverso é sua coruja",
+   "depois": "o reverso é a sua coruja",
+   "motivo": "reverso"
+  },
+  {
+   "id": "olympia-manet",
+   "onde": "l/0",
+   "antes": "após uma assinatura pública organizada",
+   "depois": "após uma subscrição pública organizada",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "olympia-manet",
+   "onde": "l/1",
+   "antes": "e a de seu servo por Laure.",
+   "depois": "e a da criada, por Laure.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "olympia-manet",
+   "onde": "l/1",
+   "antes": "vários detalhes na foto a identificaram",
+   "depois": "vários detalhes na pintura a identificavam",
+   "motivo": "tradução"
+  },
+  {
+   "id": "olympia-manet",
+   "onde": "x/0/0",
+   "antes": "foi associado com prostitutas em Paris de 1860.",
+   "depois": "era associado a prostitutas na Paris da década de 1860.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "olympia-manet",
+   "onde": "x/0/1",
+   "antes": "o xale oriental em que ela está, e o gato preto ereto são símbolos de riqueza e sensualidade. A fita preta em volta do pescoço, em contraste com a pele pálida e o chinelo, enfatiza a atmosfera voluptuosa.",
+   "depois": "o xale oriental sobre o qual está deitada e o gato preto de cauda erguida são símbolos de riqueza e sensualidade. A fita preta no pescoço, em forte contraste com a pele clara, e o chinelo descalçado realçam a atmosfera voluptuosa.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "l/0",
+   "antes": "Em seu livro Vidas dos Pintores Mais Excelentes, Escultores e Arquitetos,",
+   "depois": "Em seu livro Vidas dos mais excelentes pintores, escultores e arquitetos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "l/0",
+   "antes": "ficaria acordado a noite toda em seu estudo tentando entender o ponto exato de fuga.",
+   "depois": "passava a noite toda acordado no ateliê tentando entender o ponto de fuga exato.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "l/1",
+   "antes": "em vez do realismo clássico que outros artistas eram pioneiros.",
+   "depois": "em vez do realismo clássico que outros artistas inauguravam.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "l/1",
+   "antes": "Ele teve alguma influência na arte do século XX e crítica literária (por exemplo, nos Vies imaginários de Marcel Schwob, Uccello le poil de Antonin Artaud e O Mundo Como Ideia de Bruno Tolentino).",
+   "depois": "Teve alguma influência na arte e na crítica literária do século 20 (por exemplo, nas *Vies imaginaires* de Marcel Schwob, em *Uccello le poil* de Antonin Artaud e em *O Mundo como Ideia* de Bruno Tolentino).",
+   "motivo": "título deturpado; século"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "x/0/0",
+   "antes": "Sua mãe, Antonia, era uma florentina.",
+   "depois": "Sua mãe, Antonia, era florentina.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "paolo-uccello",
+   "onde": "x/1/0",
+   "antes": "sobre o Siena em 1432. As formas extraordinariamente encurtadas que se estendem em muitos aviões acentuam o virtuosismo de Uccello como um desenhista,",
+   "depois": "sobre Siena em 1432. As formas em escorço extraordinário, que se estendem por muitos planos, acentuam o virtuosismo de Uccello como desenhista,",
+   "motivo": "planes = planos, não aviões"
+  },
+  {
+   "id": "pedro-armendariz",
+   "onde": "l/0",
+   "antes": "por The Pearl (1948) e Soledad's Shawl, um ano após seu lançamento em 1952.",
+   "depois": "por *La perla* (1948) e por *El rebozo de Soledad*, este premiado um ano após o lançamento, em 1952.",
+   "motivo": "títulos originais"
+  },
+  {
+   "id": "pedro-armendariz",
+   "onde": "x/0/0",
+   "antes": "Carmelita Bohr (née Pardo)",
+   "depois": "Carmelita Bohr (nascida Pardo)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pedro-armendariz",
+   "onde": "x/0/0",
+   "antes": "License to Kill (1989)",
+   "depois": "*Licence to Kill* (1989)",
+   "motivo": "título"
+  },
+  {
+   "id": "pedro-armendariz",
+   "onde": "x/0/0",
+   "antes": "era casado e depois divorciado Michel Pierson Cuadra, um cidadão nicaraguense.",
+   "depois": "foi casada com o nicaraguense Michel Pierson Cuadra, de quem se divorciou.",
+   "motivo": "gênero; frase truncada"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/0",
+   "antes": "na série da NBC/ABC Columbo (1968-78, 1989-2003)",
+   "depois": "na série *Columbo*, da NBC e da ABC (1968-78, 1989-2003)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/0",
+   "antes": "classificou Falk No. 21 em sua lista",
+   "depois": "colocou Falk em 21º lugar em sua lista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/1",
+   "antes": "Ele estrelou como Columbo em duas horas \"World Premiere\" Pilotos de TV, o primeiro",
+   "depois": "Ele interpretou Columbo em dois telefilmes-piloto de duas horas, o primeiro",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/1",
+   "antes": "como parte da série The NBC Mystery Movie",
+   "depois": "como parte da série *The NBC Mystery Movie*",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/2",
+   "antes": "por Murder, Inc. (1960) e Pocketful of Miracles (1961), e ganhou seu primeiro Emmy Award em 1962 por \"The Price of Tomatoes\" ao lado de Inger Stevens no The Dick Powell Theatre.",
+   "depois": "por *Murder, Inc.* (1960) e *Pocketful of Miracles* (1961), e ganhou seu primeiro Emmy em 1962 pelo episódio \"The Price of Tomatoes\", ao lado de Inger Stevens, na série *The Dick Powell Theatre*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/2",
+   "antes": "Ele passou a aparecer em filmes como It's a Mad, Mad, Mad World (1963), ao lado de Frank Sinatra em Robin and the 7 Hoods (1964), The Great Race (1965), Anzio (1968), Murder by Death (1976), The Cheap Detective (1978), The Brink's Job (1978), The In-Laws (1979), The Princess Bride (1987), Wings of Desire (1987), The Player (1992), e Next (2007), como convidado também.",
+   "depois": "Depois apareceu em filmes como *It's a Mad, Mad, Mad, Mad World* (1963), *Robin and the 7 Hoods* (1964), ao lado de Frank Sinatra, *The Great Race* (1965), *Anzio* (1968), *Murder by Death* (1976), *The Cheap Detective* (1978), *The Brink's Job* (1978), *The In-Laws* (1979), *The Princess Bride* (1987), *Wings of Desire* (1987), *The Player* (1992) e *Next* (2007).",
+   "motivo": "títulos; resto solto"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "l/3",
+   "antes": "atuando em filmes como Maridos (1970), Uma Mulher Sob a Influência (1974), Grande Problema (1986), Mikey e Nicky (1976) de Elaine May e o episódio de Columbo \"Étude de Preto\" (1972). Ele apareceu como um frequentador de teatro no filme de Cassavetes de 1977 Noite de Abertura.",
+   "depois": "atuando em filmes como *Husbands* (1970), *A Woman Under the Influence* (1974) e *Big Trouble* (1986), além de *Mikey and Nicky* (1976), de Elaine May, e do episódio de *Columbo* \"Étude in Black\" (1972). Ele apareceu como espectador de teatro no filme de Cassavetes *Opening Night* (1977).",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "peter-falk",
+   "onde": "f/Conhecido por",
+   "antes": "Columbo, The In-Laws, Murder, Inc., Bolso cheio de milagres, o preço dos tomates",
+   "depois": "Columbo, The In-Laws, Murder, Inc., Pocketful of Miracles, The Price of Tomatoes",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "peter-finch",
+   "onde": "l/0",
+   "antes": "foi um ator australiano e inglês.",
+   "depois": "foi um ator anglo-australiano.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-finch",
+   "onde": "l/1",
+   "antes": "ele alcançou sucesso na crítica britânica tanto para performances de palco quanto para tela. Um dos homens mais célebres do cinema britânico da época,",
+   "depois": "obteve sucesso de crítica no Reino Unido, tanto no teatro quanto no cinema. Um dos atores mais célebres do cinema britânico da época,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-finch",
+   "onde": "l/1",
+   "antes": "por sua interpretação do ator de televisão Howard Beale no filme de 1976 Network. Ele morreu apenas dois meses antes do 49o Oscar, tornando-o a primeira pessoa a ganhar um Oscar póstumo em uma categoria de atuação.",
+   "depois": "por sua interpretação do apresentador de televisão Howard Beale no filme *Network* (1976). Morreu dois meses antes da 49ª cerimônia do Oscar, tornando-se a primeira pessoa a ganhar um Oscar póstumo de atuação.",
+   "motivo": "Beale é apresentador, não ator"
+  },
+  {
+   "id": "peter-finch",
+   "onde": "l/2",
+   "antes": "\"é discutível que nenhum outro ator tenha atribuído um currículo tão gratificante em filmes britânicos, e ele acumulou os prêmios para reforçar essa visão\".",
+   "depois": "pode-se dizer que nenhum outro ator reuniu uma filmografia tão rica no cinema britânico, e ele acumulou os prêmios que confirmam essa opinião.",
+   "motivo": "frase sem sentido; paráfrase"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/0",
+   "antes": "ambos adaptados dos romances de mesmo nome por J. R. R. Tolkien. Outros filmes notáveis de Jackson incluem os filmes de terror de comédia Braindead (1992) e The Frighteners (1996), o drama Heavenly Creatures (1994), o remake de monstro King Kong (2005), e o documentário da Primeira Guerra Mundial They Shall Not Grow Old (2018). Jackson também dirigiu e produziu a minissérie documental The Beatles: Get Back (2021).",
+   "depois": "ambas adaptadas dos romances homônimos de J. R. R. Tolkien. Entre outros filmes notáveis de Jackson estão as comédias de terror *Braindead* (1992) e *The Frighteners* (1996), o drama *Heavenly Creatures* (1994), a refilmagem do filme de monstro *King Kong* (2005) e o documentário sobre a Primeira Guerra Mundial *They Shall Not Grow Old* (2018). Jackson também dirigiu e produziu a minissérie documental *The Beatles: Get Back* (2021).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/0",
+   "antes": "tornando-o o quinto diretor de filmes com maior bilheteria",
+   "depois": "tornando-o o quinto diretor de maior bilheteria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/1",
+   "antes": "com filmes de terror de comédia como Bad Taste (1987) e Meet the Feebles (1989), seguido na década de 1990 com Braindead (1992) e The Frighteners (1996). Ele compartilhou uma indicação para o Oscar de Melhor Roteiro Original com seu colaborador Fran Walsh para Heavenly Creatures, o que o levou à proeminência popular na indústria cinematográfica.",
+   "depois": "com comédias de terror como *Bad Taste* (1987) e *Meet the Feebles* (1989), seguidas, na década de 1990, por *Braindead* (1992) e *The Frighteners* (1996). Dividiu com sua colaboradora Fran Walsh uma indicação ao Oscar de Melhor Roteiro Original por *Heavenly Creatures*, o que o tornou conhecido na indústria cinematográfica.",
+   "motivo": "gênero (Fran Walsh)"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/1",
+   "antes": "Jackson ganhou três Oscars de Melhor Filme, Melhor Diretor e Melhor Roteiro Adaptado. Seus outros prêmios incluem três BAFTA,",
+   "depois": "Jackson ganhou três Oscars: Melhor Filme, Melhor Diretor e Melhor Roteiro Adaptado. Entre seus outros prêmios estão três BAFTAs,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/2",
+   "antes": "para lidar com efeitos especiais e físicos, e a Wita Digital,",
+   "depois": "para cuidar de efeitos especiais físicos, e a Weta Digital,",
+   "motivo": "nome"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/2",
+   "antes": "Mais tarde, foi nomeado cavaleiro de Ordem pelo Governador-Geral da Nova Zelândia,",
+   "depois": "Mais tarde, foi armado cavaleiro pelo governador-geral da Nova Zelândia,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/2",
+   "antes": "no 79o Festival de Cannes",
+   "depois": "no 79º Festival de Cannes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "peter-jackson",
+   "onde": "l/2",
+   "antes": "Ele é um dos mais ricos neozelandeses,",
+   "depois": "Ele é um dos neozelandeses mais ricos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phil-karlson",
+   "onde": "l/0",
+   "antes": "conhecido por seus filmes de crime corajoso e filmes noir. Seus trabalhos notáveis incluem Kansas City Confidential (1952), Scandal Sheet (também 1952), 99 River Street (1953), Hell's Island (1955), The Phenix City Story (também 1955), Tight Spot (também 1955) e 5 Against the House (também 1955).",
+   "depois": "conhecido por seus filmes policiais crus e filmes noir. Entre seus trabalhos notáveis estão *Kansas City Confidential* (1952), *Scandal Sheet* (também de 1952), *99 River Street* (1953), *Hell's Island* (1955), *The Phenix City Story*, *Tight Spot* e *5 Against the House* (todos também de 1955).",
+   "motivo": "gritty ≠ corajoso"
+  },
+  {
+   "id": "phil-karlson",
+   "onde": "l/1",
+   "antes": "Outros filmes de Karlson, incluindo Gunman's Walk (1958), Hell to Eternity (1960), The Young Doctors (1961), o veículo de Elvis Presley Kid Galahad (1962), a comédia de espionagem Dean Martin The Silencers (1966), o filme de terror Ben (1972), e o original Walking Tall (1973).",
+   "depois": "Entre seus outros filmes estão *Gunman's Walk* (1958), *Hell to Eternity* (1960), *The Young Doctors* (1961), *Kid Galahad* (1962), estrelado por Elvis Presley, a comédia de espionagem *The Silencers* (1966), com Dean Martin, o filme de terror *Ben* (1972) e o *Walking Tall* original (1973).",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "picts",
+   "onde": "l/0",
+   "antes": "podem ser coletados de textos medievais e pedras pictianas. O nome aparece em registros escritos como um exonímio do final do século III dC. Eles são considerados descendentes dos Caledôni e outras tribos",
+   "depois": "podem ser deduzidos de textos medievais e das pedras pictas. O nome aparece em registros escritos como exônimo a partir do final do século 3 d.C. Eles são considerados descendentes dos caledônios e de outras tribos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "picts",
+   "onde": "l/1",
+   "antes": "Seu território é referido como \"Pictland\" pelos historiadores modernos. Inicialmente composta de vários chefes, passou a ser dominada pelo reino picto de Fortriu do século VII. Durante essa hegemonia Verturiana, Picti foi adotado como um endonimo.",
+   "depois": "Seu território é chamado de \"Pictland\" pelos historiadores modernos. Inicialmente composto de vários chefados, passou a ser dominado pelo reino picto de Fortriu a partir do século 7. Durante essa hegemonia verturiana, Picti foi adotado como endônimo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "picts",
+   "onde": "l/2",
+   "antes": "A sociedade pictográfica era típica",
+   "depois": "A sociedade picta era típica",
+   "motivo": "picta ≠ pictográfica"
+  },
+  {
+   "id": "picts",
+   "onde": "l/2",
+   "antes": "Arqueologia dá alguma impressão de sua cultura. Fontes medievais relatam a existência de uma língua picto, e evidências mostram que era uma língua celta insular relacionada ao Brittônico falado pelos britânicos celtas ao sul. Pictish foi gradualmente deslocado pelo gaélico médio como parte da gaelicização mais ampla do final do século IX.",
+   "depois": "A arqueologia dá alguma ideia de sua cultura. Fontes medievais relatam a existência de uma língua picta, e as evidências mostram que era uma língua celta insular aparentada ao britônico, falado pelos bretões ao sul. O picto foi gradualmente substituído pelo gaélico médio, como parte da gaelicização mais ampla do final do século 9.",
+   "motivo": "inglês solto; grafia"
+  },
+  {
+   "id": "picts",
+   "onde": "l/2",
+   "antes": "hagiografias de santos como a de Columba por Adomnán,",
+   "depois": "hagiografias de santos como a de Columba, por Adomnán,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "t",
+   "antes": "Praga de Atenas",
+   "depois": "Peste de Atenas",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "l/0",
+   "antes": "A praga matou cerca de",
+   "depois": "A peste matou cerca de",
+   "motivo": "tradução"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "l/2",
+   "antes": "A praga voltou em 429, e uma terceira vez no inverno de 427/426 a.C.. Tucídides deixou um relato detalhado dos sintomas da peste e epidemiologia. Cerca de 30 patógenos foram sugeridos como tendo causado a praga.",
+   "depois": "A peste voltou em 429 a.C. e uma terceira vez no inverno de 427/426 a.C. Tucídides deixou um relato detalhado dos sintomas e da epidemiologia da peste. Cerca de 30 patógenos já foram apontados como possíveis causas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "x/0/0",
+   "antes": "refugiados da Guerra do Peloponeso imigraram dentro das Longas Muralhas",
+   "depois": "refugiados da Guerra do Peloponeso se abrigaram dentro das Longas Muralhas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "x/0/0",
+   "antes": "de uma população pré-guerra de cerca de 100 a 50.000 (60.000 cidadãos, 25.000 metics e não mais de 70.000 escravos) para 300 a 400.000. Isso deu uma densidade populacional de 25.000 PD/sqmi a 100.000 PD/sqmi.",
+   "depois": "de uma população pré-guerra de cerca de 100 mil a 150 mil (60 mil cidadãos, 25 mil metecos e não mais de 70 mil escravos) para 300 mil a 400 mil. Isso deu uma densidade de 25 mil a 100 mil habitantes por milha quadrada (cerca de 9.700 a 39.000 por km²).",
+   "motivo": "números truncados e código, conferidos na base"
+  },
+  {
+   "id": "plague-of-athens",
+   "onde": "f/Data",
+   "antes": "430–426 BC",
+   "depois": "430–426 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "pomerium",
+   "onde": "x/0/0",
+   "antes": "da frase latina pós-mério.",
+   "depois": "da expressão latina post moerium.",
+   "motivo": "termo latino deturpado"
+  },
+  {
+   "id": "pomerium",
+   "onde": "x/0/0",
+   "antes": "referente a um único lado da parede,",
+   "depois": "referente a um único lado da muralha,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pomerium",
+   "onde": "x/0/0",
+   "antes": "impedir que edifícios fossem erguidos perto da parede (embora ele escreve que, em seu tempo, casas foram de fato construídas contra a parede na linha). Outros escritores sugerem uma derivação de prō moerium, \"contra a parede\".",
+   "depois": "impedir que edifícios fossem erguidos perto da muralha (embora ele escreva que, em seu tempo, casas foram de fato construídas encostadas à muralha, sobre essa linha). Outros escritores sugerem uma derivação de prō moerium, \"diante da muralha\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pomerium",
+   "onde": "x/1/0",
+   "antes": "a linha original ritualmente lavrada por Rômulo ao redor das muralhas da cidade original e que foi expandida por Servius Tullius.",
+   "depois": "a linha original traçada ritualmente com o arado por Rômulo ao redor das muralhas da cidade original e que foi ampliada por Sérvio Túlio.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/0",
+   "antes": "é uma cidade e (município) na cidade metropolitana",
+   "depois": "é uma cidade e comuna (município) da cidade metropolitana",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/0",
+   "antes": "A principal cidade da Península de Phlegrean,",
+   "depois": "Principal cidade da península Flégrea,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/1",
+   "antes": "por refugiados que fogem da tirania de Policrates em Samos.",
+   "depois": "por refugiados que fugiam da tirania de Polícrates em Samos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/1",
+   "antes": "do general cartaginês Hannibal.",
+   "depois": "do general cartaginês Aníbal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/1",
+   "antes": "A região era importante para a sua pozolana,",
+   "depois": "A região era importante pela sua pozolana,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/2",
+   "antes": "apesar de estar localizado a partir da capital.",
+   "depois": "apesar de ficar longe da capital.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/2",
+   "antes": "em meados do século I dC,",
+   "depois": "em meados do século 1 d.C.,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/2",
+   "antes": "No final do século V dC,",
+   "depois": "No final do século 5 d.C.,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "f/Região",
+   "antes": "Campania",
+   "depois": "Campânia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "t",
+   "antes": "Publius Clodius Pulcher",
+   "depois": "Públio Clódio Pulcro",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/0",
+   "antes": "Públio Clódio Pulcher (é 18 de janeiro de 52 a.C.) foi um político",
+   "depois": "Públio Clódio Pulcro (c. 92 a.C. – 18 de janeiro de 52 a.C.) foi um político",
+   "motivo": "lixo no parêntese"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/0",
+   "antes": "por uma expansão maciça do dole de grãos romanos, bem como o exílio de Cícero da cidade. Líder de uma das multidões políticas nos anos 50, suas táticas políticas - combinando conexões em toda a oligarquia com o apoio de massa dos pobres plebs - fizeram dele",
+   "depois": "por uma enorme ampliação da distribuição de trigo em Roma, bem como pelo exílio de Cícero. Líder de uma das turbas políticas da década de 50 a.C., suas táticas - que combinavam ligações em toda a oligarquia com o apoio maciço da plebe pobre - fizeram dele",
+   "motivo": "tradução"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/1",
+   "antes": "ele foi envolvido no início de sua carreira política em um escândalo religioso que o viu desenvolver uma rivalidade com o orador Cícero e se tornar um plebeu para ser elegível para o tribunato plebeu. Ele conseguiu ser tribuno dos plebeus por 58 a.C. e aprovou seis leis para restaurar a colegiada de Roma ( guildas e fraternidades privadas), expandir o dole de grãos (tornando-o livre em vez de subsidiado enquanto também usava esses colegiados como meio de distribuição), anexar Chipre para pagar o dole, esclarecer a lei augural sobre obstrução religiosa, dificultar para os censores expulsarem senadores do senado, do senado.",
+   "depois": "envolveu-se, no início da carreira política, num escândalo religioso que deu origem à rivalidade com o orador Cícero; depois tornou-se plebeu para poder concorrer ao tribunato da plebe. Conseguiu ser tribuno da plebe em 58 a.C. e aprovou seis leis para restabelecer os collegia de Roma (associações e confrarias privadas), ampliar a distribuição de trigo (tornando-a gratuita em vez de subsidiada e usando os collegia como meio de distribuição), anexar Chipre para custeá-la, esclarecer a lei augural sobre a obstrução religiosa, dificultar que os censores expulsassem senadores do Senado e promover o exílio de Cícero.",
+   "motivo": "frase truncada; sexta lei conferida na base"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/2",
+   "antes": "Quando curule aedile em 56 a.C., ele rivalizou e tentou processar seu inimigo político, Titus Annius Milo, que controlava um grupo rival de multidões urbanas.",
+   "depois": "Como edil curul em 56 a.C., enfrentou e tentou processar seu inimigo político Tito Ânio Milão, que controlava um grupo rival de turbas urbanas.",
+   "motivo": "inglês solto; nome"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/2",
+   "antes": "Milo e Clódio se encontraram na via Appia,",
+   "depois": "Milão e Clódio se encontraram na Via Ápia,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/2",
+   "antes": "depois cremado na casa do Senado, causando sua destruição pelo fogo.",
+   "depois": "depois cremado na Cúria, a sede do Senado, que acabou destruída pelo fogo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/3",
+   "antes": "Sua política foi avançada em grande parte pelo cultivo de multidões urbanas em Roma que, exercendo controle violento dos lugares onde a república operava, promoveu seus objetivos políticos.",
+   "depois": "Sua política avançou em grande parte graças às turbas urbanas que ele cultivava em Roma e que, controlando com violência os lugares onde a república funcionava, promoviam seus objetivos políticos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "l/3",
+   "antes": "incluindo, em vários momentos, César, Cato e Pompeu",
+   "depois": "incluindo, em vários momentos, César, Catão e Pompeu",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "f/Nascimento",
+   "antes": "c. 92 BC",
+   "depois": "c. 92 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "f/Morte",
+   "antes": "18 January 52 BC",
+   "depois": "18 de janeiro de 52 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "publius-clodius-pulcher",
+   "onde": "f/Cônjuge",
+   "antes": "Fulvia",
+   "depois": "Fúlvia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/0",
+   "antes": "Considerado um dos maiores e mais bem sucedidos atores da história do cinema indiano, ele é considerado o primeiro superstar do cinema hindi. Seus elogios incluem cinco prêmios Filmfare,",
+   "depois": "Tido como um dos maiores e mais bem-sucedidos atores da história do cinema indiano, é considerado o primeiro superastro do cinema hindi. Entre suas distinções estão cinco prêmios Filmfare,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/1",
+   "antes": "que foi a primeira entrada oficial da Academia da Índia em 1967.",
+   "depois": "que foi o candidato oficial da Índia ao Oscar em 1967.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/1",
+   "antes": "fez dele uma sensação de noite.",
+   "depois": "fez dele uma sensação da noite para o dia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/1",
+   "antes": "Esses filmes transformaram Khanna em uma Superestrela e marcaram o início de Rajesh Khanna Mania do início dos anos 1970. Ele continuou sua dominação nas bilheterias",
+   "depois": "Esses filmes transformaram Khanna em superastro e marcaram o início da \"Rajesh Khanna-mania\" do começo dos anos 1970. Ele manteve o domínio nas bilheterias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/1",
+   "antes": "eventualmente dando 17 sucessos consecutivos em um período de três anos, um recorde que permanece sem data.",
+   "depois": "chegando a 17 sucessos consecutivos em três anos, recorde até hoje não batido.",
+   "motivo": "falso cognato; frase sem sentido"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "l/2",
+   "antes": "no 50o aniversário do Filmfare Awards. Foi deputado no 10o Lok Sabha, eleito pelo eleitorado de Nova Deli entre 1992 e 1996, eleito em 1992 pela eleição de Nova Deli como candidato do Congresso Nacional Indiano. Ele se casou com Dimple Kapadia em março de 1973, oito meses antes de seu filme de estréia Bobby ser lançado e ter duas filhas do casamento.",
+   "depois": "no 50º aniversário do Filmfare Awards. Foi deputado na 10ª Lok Sabha, eleito em 1992 pelo distrito de Nova Délhi como candidato do Congresso Nacional Indiano, com mandato até 1996. Casou-se com Dimple Kapadia em março de 1973, oito meses antes do lançamento de *Bobby*, o filme de estreia dela, e teve duas filhas com ela.",
+   "motivo": "repetição; ambiguidade"
+  },
+  {
+   "id": "rajesh-khanna",
+   "onde": "f/Anos de atividade",
+   "antes": "19662012",
+   "depois": "1966–2012",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "ralph-morgan",
+   "onde": "l/0",
+   "antes": "foi um ator de Hollywood, ator de cinema e ator de cinema, e ativista sindical. Ele era irmão do ator Frank Morgan, assim como o pai da atriz Claudia Morgan.",
+   "depois": "foi um ator americano de teatro e cinema e ativista sindical. Era irmão do ator Frank Morgan e pai da atriz Claudia Morgan.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "ralph-morgan",
+   "onde": "x/0/0",
+   "antes": "ele abandonou o mundo da jurisprudência para a vocação de ator viajante,",
+   "depois": "ele trocou o direito pela carreira de ator itinerante,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ralph-morgan",
+   "onde": "x/0/0",
+   "antes": "Em 1905, anunciado como Raphael Kuhner Wupperman, ele apareceu no Khan of Kathan,",
+   "depois": "Em 1905, creditado como Raphael Kuhner Wupperman, ele apareceu em *Khan of Kathan*,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ralph-morgan",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "ralph-morgan",
+   "onde": "f/Cônjuge",
+   "antes": "(nee Georgiana Louise Iverson)",
+   "depois": "(nascida Georgiana Louise Iverson)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "red-buttons",
+   "onde": "l/0",
+   "antes": "Ele ganhou proeminência nacional como a estrela homônima do programa de televisão The Red Buttons Show (1952-1955), antes de ganhar um Oscar e Globo de Ouro de Melhor Ator Coadjuvante por sua atuação no filme Sayonara (1957).",
+   "depois": "Ficou conhecido em todo o país como astro do programa de televisão que levava seu nome, *The Red Buttons Show* (1952-1955), e depois ganhou um Oscar e um Globo de Ouro de Melhor Ator Coadjuvante por sua atuação no filme *Sayonara* (1957).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "red-buttons",
+   "onde": "l/1",
+   "antes": "Ele apareceu posteriormente em filmes como The Longest Day (1962), Harlow (1965), Eles Atiram em Cavalos, Não é? (1969), A Aventura Poseidon (1972) e Pete's Dragon (1977), e estrelou a série A Vida Dupla de Henry Phyfe. A partir dos anos 1970, ele era um rosto familiar na TV, com seus monólogos de comédia",
+   "depois": "Depois apareceu em filmes como *The Longest Day* (1962), *Harlow* (1965), *They Shoot Horses, Don't They?* (1969), *The Poseidon Adventure* (1972) e *Pete's Dragon* (1977), e estrelou a série *The Double Life of Henry Phyfe*. A partir dos anos 1970, foi um rosto conhecido na TV, com seus monólogos cômicos",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "red-buttons",
+   "onde": "l/2",
+   "antes": "Durante sua carreira, ele foi indicado para dois Globos de Ouro adicionais,",
+   "depois": "Durante a carreira, foi indicado a mais dois Globos de Ouro,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "red-buttons",
+   "onde": "l/2",
+   "antes": "recebeu uma estrela da Calçada da Fama",
+   "depois": "recebeu uma estrela na Calçada da Fama",
+   "motivo": "tradução"
+  },
+  {
+   "id": "richard-avedon",
+   "onde": "x/0/0",
+   "antes": "era um imigrante russo que passou do trabalho brando para o início de seu próprio negócio de roupas de varejo de sucesso na Quinta Avenida.",
+   "depois": "era um imigrante russo que passou de trabalhos humildes à abertura de sua própria loja de roupas, bem-sucedida, na Quinta Avenida.",
+   "motivo": "menial ≠ brando"
+  },
+  {
+   "id": "richard-avedon",
+   "onde": "x/0/0",
+   "antes": "Seu pai era um disciplinador crítico e remoto, que insistiu que a força física, educação e dinheiro preparavam um para a vida.",
+   "depois": "Seu pai era um disciplinador severo e distante, que insistia que força física, educação e dinheiro preparavam a pessoa para a vida.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "richard-avedon",
+   "onde": "x/1/0",
+   "antes": "Brodovitch e o editor-chefe Carmel Snow revisaram o portfólio de Avedon e o contrataram no local. Brodovitch também o matriculou em uma aula de fotografia que ele ensinou em seu Laboratório de Design na Nova Escola de Pesquisa Social.",
+   "depois": "Brodovitch e a editora-chefe Carmel Snow examinaram o portfólio de Avedon e o contrataram na hora. Brodovitch também o matriculou num curso de fotografia que dava em seu Design Laboratory, na New School for Social Research.",
+   "motivo": "gênero (Carmel Snow)"
+  },
+  {
+   "id": "richard-avedon",
+   "onde": "x/1/0",
+   "antes": "na edição de outubro de 1944 na seção Junior Bazaar",
+   "depois": "na edição de outubro de 1944, na seção Junior Bazaar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "richard-carlson",
+   "onde": "l/0",
+   "antes": "no clássico de ficção científica It Came from Outer Space (1953) e no icônico filme de Monstro Universal Creature from the Black Lagoon (1954).",
+   "depois": "no clássico de ficção científica *It Came from Outer Space* (1953) e no icônico filme de monstro da Universal *Creature from the Black Lagoon* (1954).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "richard-carlson",
+   "onde": "x/0/h",
+   "antes": "Voltar para filmes",
+   "depois": "Volta ao cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "richard-carlson",
+   "onde": "x/0/0",
+   "antes": "Carlson foi assinado por David O. Selznick para The Young in Heart (1938), o primeiro filme de Carlson. Ele teve um papel de apoio em O Duque de West Point (1938) e depois foi cobrado para Ann Sheridan no Carnaval de Inverno (1939). Ele voltou para a Broadway para Stars In Your Eyes (1939). Metro-Goldwyn-Mayer o lançou em dois filmes com Lana Turner (These Glamour Girls e Dancing Co-Ed, ambos lançados em 1939).",
+   "depois": "Carlson foi contratado por David O. Selznick para *The Young in Heart* (1938), seu primeiro filme. Teve um papel coadjuvante em *The Duke of West Point* (1938) e depois contracenou com Ann Sheridan em *Winter Carnival* (1939). Voltou à Broadway para *Stars in Your Eyes* (1939). A Metro-Goldwyn-Mayer o escalou para dois filmes com Lana Turner (*These Glamour Girls* e *Dancing Co-Ed*, ambos de 1939).",
+   "motivo": "tradução literal; títulos"
+  },
+  {
+   "id": "robert-armstrong",
+   "onde": "l/0",
+   "antes": "na versão de 1933 de King Kong da RKO Pictures. Ele entregou a famosa frase final do filme:",
+   "depois": "em *King Kong*, da RKO Pictures, de 1933. É dele a famosa frase final do filme:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-armstrong",
+   "onde": "x/0/0",
+   "antes": "até 1902, e se mudou para Seattle.",
+   "depois": "até 1902, quando se mudou para Seattle.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-armstrong",
+   "onde": "x/1/0",
+   "antes": "morreram em 16 horas um do outro.",
+   "depois": "morreram com 16 horas de diferença.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "l/0",
+   "antes": "tornando-se um dos diretores mais prolíficos da tela silenciosa. Dirigiu alguns filmes nos primeiros anos de filmes de som, mas sua carreira essencialmente terminou na era silenciosa.",
+   "depois": "tornando-se um dos diretores mais prolíficos do cinema mudo. Dirigiu alguns filmes nos primeiros anos do cinema falado, mas sua carreira praticamente terminou com o cinema mudo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "x/0/0",
+   "antes": "tocando com Eleanor Robson Belmont e Kyrle Bellew. Nos anos seguintes, ele interpretou protagonistas e se tornou um ator de personagens.",
+   "depois": "atuando com Eleanor Robson Belmont e Kyrle Bellew. Nos anos seguintes, interpretou protagonistas e se tornou ator característico.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "x/2/0",
+   "antes": "Segundo a lenda, a amante de Hearst, Marion Davies, foi autorizada a ficar sem ele na mansão de Vignola, preocupada com os casos e considerando Vignola uma companheira de confiança para ela, já que ele era homossexual.",
+   "depois": "Segundo a lenda, Hearst permitia que sua amante, Marion Davies, ficasse sem ele na mansão de Vignola, sem temer casos amorosos, pois considerava Vignola, que era homossexual, um acompanhante de confiança para ela.",
+   "motivo": "frase sem sentido; gênero"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "x/2/0",
+   "antes": "passou sua vida na casa de Vignola,",
+   "depois": "passou o resto da vida na casa de Vignola,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "x/2/0",
+   "antes": "Vignola foi descrita por Delight Evans",
+   "depois": "Vignola foi descrito por Delight Evans",
+   "motivo": "gênero"
+  },
+  {
+   "id": "robert-g-vignola",
+   "onde": "x/2/0",
+   "antes": "Ele se identificou como um republicano,",
+   "depois": "Declarava-se republicano,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/1",
+   "antes": "Pozzuoli, conhecido na antiguidade como Puteoli, foi estabelecido em 531 a.C.",
+   "depois": "Pozzuoli, conhecida na Antiguidade como Puteoli, foi fundada em 531 a.C.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/1",
+   "antes": "em Puteoli em 194 a.C.. A região",
+   "depois": "em Puteoli em 194 a.C. A região",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "pozzuoli",
+   "onde": "l/2",
+   "antes": "o porto de Ostia, em Lácio,",
+   "depois": "o porto de Óstia, no Lácio,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "novus-homo",
+   "onde": "x/1/0",
+   "antes": "foi o tema da influente",
+   "depois": "foi o assunto da influente",
+   "motivo": "repetição"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "mystery-of-the-wax-museum",
+  "new-democracy-greece",
+  "noah-s-ark",
+  "noricum",
+  "novus-homo",
+  "obverse-and-reverse",
+  "olympia-manet",
+  "paolo-uccello",
+  "pedro-armendariz",
+  "peter-falk",
+  "peter-finch",
+  "peter-jackson",
+  "phil-karlson",
+  "picts",
+  "plague-of-athens",
+  "pomerium",
+  "pozzuoli",
+  "publius-clodius-pulcher",
+  "rajesh-khanna",
+  "ralph-morgan",
+  "red-buttons",
+  "richard-avedon",
+  "richard-carlson",
+  "robert-armstrong",
+  "robert-g-vignola"
+ ]
+}

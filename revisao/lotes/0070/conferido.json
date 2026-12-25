@@ -1,0 +1,841 @@
+{
+ "edicoes": [
+  {
+   "id": "photorealism",
+   "onde": "x/0/0",
+   "antes": "Como um movimento artístico completo, o fotorrealismo evoluiu da Pop Art e como um contraponto",
+   "depois": "Como movimento artístico propriamente dito, o fotorrealismo nasceu da Pop Art e como contraponto",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "photorealism",
+   "onde": "x/0/0",
+   "antes": "No entanto, a admissão dos artistas de seu uso de fotografias no fotorrealismo foi recebida com intensas críticas quando o movimento começou a ganhar impulso no final dos anos 1960, apesar do fato de que os dispositivos visuais foram usados desde o século XV para ajudar os artistas com seu trabalho.",
+   "depois": "No entanto, quando o movimento ganhou força, no final dos anos 1960, o fato de os artistas admitirem que usavam fotografias foi recebido com duras críticas, embora recursos ópticos ajudassem os artistas em seu trabalho desde o século 15.",
+   "motivo": "frase confusa; século em arábico"
+  },
+  {
+   "id": "photorealism",
+   "onde": "x/1/0",
+   "antes": "para o show \"Vinte e dois realistas\". Também é às vezes rotulado como Super-Realismo, Novo Realismo, Realismo de Foco Agudo, ou hiper-realismo.",
+   "depois": "da exposição *Twenty-two Realists*. Às vezes também é chamado de Super-Realismo, Novo Realismo, Realismo de Foco Nítido ou hiper-realismo.",
+   "motivo": "show; título traduzido inventado"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "l/0",
+   "antes": "Piero della Francesca (- 12 de outubro de 1492)",
+   "depois": "Piero della Francesca (c. 1415 – 12 de outubro de 1492)",
+   "motivo": "data de nascimento faltando (ficha)"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "x/0/0",
+   "antes": "na cidade de Borgo Santo Sepolcro, Toscana moderna, para Benedetto de' Franceschi, um comerciante, e Romana di Perino da Monterchi, membros da família nobre florentino e toscano Franceschi.",
+   "depois": "em Borgo Santo Sepolcro, na atual Toscana, filho de Benedetto de' Franceschi, comerciante, e de Romana di Perino da Monterchi, membros da nobre família Franceschi, florentina e toscana.",
+   "motivo": "tradução literal; ajuste conferente: fiel à base (ambos membros da família)"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "x/0/0",
+   "antes": "e ele foi chamado de Piero della Francesca após sua mãe, que foi referida como \"la Francesca\" devido ao seu casamento na família Franceschi (semelhante a Lisa Gherardini, que era conhecida como \"la Gioconda\" através de seu casamento na família Giocondo). Romana apoiou sua educação em matemática e arte.",
+   "depois": "e ele passou a ser chamado Piero della Francesca por causa da mãe, conhecida como \"la Francesca\" por ter se casado na família Franceschi (assim como Lisa Gherardini ficou conhecida como \"la Gioconda\" por ter se casado na família Giocondo). Romana incentivou seus estudos de matemática e arte.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "x/1/h",
+   "antes": "Trabalho maduro.",
+   "depois": "Maturidade",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "x/1/0",
+   "antes": "Três anos depois, ele recebeu sua primeira comissão, para pintar o retábulo Madonna della Misericordia para a igreja da Misericórdia em Sansepolcro, que foi concluída no início dos anos 1460. Em 1449, ele executou vários afrescos no Castello Estense e na igreja de Sant'Andrea de Ferrara, agora também perdida. Sua influência foi particularmente forte nas obras alegóricas de Ferrarese de Cosimo Tura.",
+   "depois": "Três anos depois, recebeu sua primeira encomenda: o retábulo *Madonna della Misericordia*, para a igreja da Misericórdia de Sansepolcro, concluído no início dos anos 1460. Em 1449, pintou vários afrescos no Castello Estense e na igreja de Sant'Andrea, em Ferrara, hoje perdidos. Sua influência foi especialmente forte nas obras alegóricas do ferrarense Cosimo Tura.",
+   "motivo": "comissão = encomenda; frases confusas"
+  },
+  {
+   "id": "piero-della-francesca",
+   "onde": "f/Área",
+   "antes": "Pintura, Fresco",
+   "depois": "Pintura, afresco",
+   "motivo": "grafia"
+  },
+  {
+   "id": "plataea",
+   "onde": "t",
+   "antes": "Plataea",
+   "depois": "Plateias",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "plataea",
+   "onde": "l/0",
+   "antes": "Plataea (em grego antigo: é) ou Plataeae era uma antiga cidade-estado grega situada na Beócia, perto da fronteira com Ática, no sopé do Monte Cithaeron, entre a montanha e o rio Asopus, que dividia seu território do de Tebas. Seus habitantes eram conhecidos como os Plataeans.",
+   "depois": "Plateias (ou Plateia) era uma antiga cidade-estado grega situada na Beócia, perto da fronteira com a Ática, no sopé do monte Citerão, entre a montanha e o rio Asopo, que separava seu território do de Tebas. Seus habitantes eram chamados de plateenses.",
+   "motivo": "lixo; nomes em inglês"
+  },
+  {
+   "id": "plataea",
+   "onde": "l/1",
+   "antes": "Batalha de Plataea",
+   "depois": "Batalha de Plateias",
+   "motivo": "nome português"
+  },
+  {
+   "id": "plataea",
+   "onde": "l/2",
+   "antes": "Plataea foi destruída",
+   "depois": "Plateias foi destruída",
+   "motivo": "nome português"
+  },
+  {
+   "id": "plataea",
+   "onde": "x/0/0",
+   "antes": "Plataea foi estabelecida durante a Idade do Bronze. (Foi mencionado em Homero na Ilíada como entre as outras cidades da Béocia). A tradição local, como relatado pelo geógrafo Pausanias, era que seu povo estava \"derramado do solo\" (autóctone, ou indígena). Seu nome é a filha de um antigo rei, Asopus, para quem o rio próximo é nomeado. De acordo com os antigos Tebas, que reivindicavam autoridade sobre a cidade, Plataea foi fundada por eles.",
+   "depois": "Plateias foi fundada na Idade do Bronze; Homero a menciona na *Ilíada* entre as cidades da Beócia. Segundo a tradição local, relatada pelo geógrafo Pausânias, seu povo tinha \"brotado do solo\" (era autóctone). O nome da cidade é o de uma filha de um antigo rei, Asopo, que deu nome ao rio próximo. Já os tebanos, que reivindicavam autoridade sobre a cidade, diziam que ela fora fundada por eles.",
+   "motivo": "tradução literal; nomes"
+  },
+  {
+   "id": "plataea",
+   "onde": "x/1/h",
+   "antes": "Guerras Persas (Batalhas de Maratona e Plataea)",
+   "depois": "Guerras Persas (Batalhas de Maratona e Plateias)",
+   "motivo": "nome português"
+  },
+  {
+   "id": "plataea",
+   "onde": "x/1/0",
+   "antes": "Quando o rei persa Dareios enviou uma armada para invadir Ática em 490 a.C., Plataea enviou",
+   "depois": "Quando o rei persa Dario enviou uma frota para invadir a Ática em 490 a.C., Plateias enviou",
+   "motivo": "nomes"
+  },
+  {
+   "id": "plataea",
+   "onde": "x/1/0",
+   "antes": "na batalha marítima em Artemisium, embora não tivessem navios próprios. Eles perderam a posterior Batalha de Salamina, a fim de remover suas famílias e propriedades da cidade na aproximação do exército persa. Após a chegada dos persas, pouco depois, sua cidade foi queimada.",
+   "depois": "na batalha naval de Artemísio, embora não tivessem navios próprios. Não participaram da Batalha de Salamina, que veio em seguida, porque precisaram retirar as famílias e os bens da cidade diante da aproximação do exército persa. Pouco depois, os persas chegaram e incendiaram a cidade.",
+   "motivo": "missed = não participaram; tradução literal"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "t",
+   "antes": "Praxiteles",
+   "depois": "Praxíteles",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "l/0",
+   "antes": "Praxiteles de Atenas, filho de Cefisódio, o Velho, era o mais renomado dos escultores ático do século IV aC. Ele foi o primeiro a esculpir a forma feminina nua em uma estátua em tamanho natural. Embora nenhuma escultura atribuível por Praxiteles seja existente, numerosas cópias de suas obras sobreviveram; vários autores, incluindo Plínio, o Velho, escreveram sobre suas obras; e moedas gravadas com silhuetas de seus vários tipos de estatuárias famosas do período ainda existem.",
+   "depois": "Praxíteles de Atenas, filho de Cefisódoto, o Velho, foi o mais renomado escultor ático do século 4 a.C. Foi o primeiro a esculpir o corpo feminino nu numa estátua em tamanho natural. Embora não reste nenhuma escultura que se possa atribuir com segurança a Praxíteles, sobreviveram numerosas cópias de suas obras; vários autores, entre eles Plínio, o Velho, escreveram sobre elas; e ainda existem moedas da época gravadas com as silhuetas de suas estátuas famosas.",
+   "motivo": "concordância; tradução literal; nome"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "l/1",
+   "antes": "Uma suposta relação entre Praxiteles e seu belo modelo, o cortesão tespiono Phryne, inspirou especulação e interpretação em obras de arte que vão desde pintura (Gérôme) até ópera cômica (Saint-Saëns) e jogo de sombras (Donnay).",
+   "depois": "Uma suposta relação entre Praxíteles e sua bela modelo, a cortesã Frineia, de Téspias, inspirou especulações e obras de arte que vão da pintura (Gérôme) à ópera cômica (Saint-Saëns) e ao teatro de sombras (Donnay).",
+   "motivo": "gênero trocado; nomes"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "l/2",
+   "antes": "Alguns escritores afirmam que havia dois escultores do nome Praxiteles. Um era contemporâneo de Pheidias, e o outro seu neto mais célebre. Embora a repetição do mesmo nome em todas as outras gerações seja comum na Grécia, não há evidências certas para qualquer posição.",
+   "depois": "Alguns autores afirmam que houve dois escultores chamados Praxíteles: um, contemporâneo de Fídias, e o outro, seu neto, mais célebre. Embora fosse comum na Grécia repetir o mesmo nome a cada duas gerações, não há provas seguras de nenhuma das hipóteses.",
+   "motivo": "nomes; tradução literal"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "x/0/h",
+   "antes": "Data",
+   "depois": "Datas",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "x/0/0",
+   "antes": "Datas precisas para Praxiteles são indescritíveis, mas é provável que ele não estivesse mais trabalhando no tempo de Alexandre, o Grande, na ausência de evidências de que Alexander empregou Praxiteles, como ele provavelmente teria feito.",
+   "depois": "É difícil datar com precisão a vida de Praxíteles, mas é provável que ele já não trabalhasse na época de Alexandre, o Grande, pois não há indícios de que Alexandre o tenha contratado, como provavelmente teria feito.",
+   "motivo": "elusive = difícil de determinar"
+  },
+  {
+   "id": "praxiteles",
+   "onde": "x/0/1",
+   "antes": "Os temas escolhidos por Praxiteles eram seres humanos ou divindades dignas e menos idosas, como Apolo, Hermes e Afrodite, ao invés de Zeus, Poseidon ou Themis. Ele provavelmente inventou a curva S.",
+   "depois": "Praxíteles escolhia como temas seres humanos ou divindades dignas e mais jovens, como Apolo, Hermes e Afrodite, e não Zeus, Posêidon ou Têmis. Provavelmente foi ele quem criou a postura em \"S\" das estátuas.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "t",
+   "antes": "Ptolomeu III Euergetes",
+   "depois": "Ptolomeu III Evérgeta",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "l/0",
+   "antes": "Ptolomeu III Euergetes (Ptolomeu, o Benfeitor; c. 280 – novembro/dezembro de 222 a.C.) foi o terceiro faraó da dinastia ptolemaica no Egito de 246 a 222 a.C.. O Reino Ptolemaico atingiu o auge de seu poder militar e econômico durante seu reinado, iniciado por seu pai Ptolomeu II Filadelfo.",
+   "depois": "Ptolomeu III Evérgeta (\"o Benfeitor\"; c. 280 – novembro/dezembro de 222 a.C.) foi o terceiro faraó da dinastia ptolemaica, no Egito, de 246 a 222 a.C. O Reino Ptolemaico atingiu o auge de seu poder militar e econômico durante seu reinado, num processo iniciado por seu pai, Ptolomeu II Filadelfo.",
+   "motivo": "nome; ponto duplo; frase truncada; ajuste conferente: 'dando continuidade à obra' interpretativo"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "l/1",
+   "antes": "Arsinoe I.",
+   "depois": "Arsínoe I.",
+   "motivo": "nome"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "l/1",
+   "antes": "sucedeu seu pai como rei sem problemas em 246 a.C.. Em sua sucessão, Ptolomeu III casou-se com Berenice II, rainha reinante de Cirenaica,",
+   "depois": "sucedeu o pai como rei, sem contestação, em 246 a.C. Ao subir ao trono, Ptolomeu III casou-se com Berenice II, rainha da Cirenaica,",
+   "motivo": "ponto duplo; redação"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "l/1",
+   "antes": "No rescaldo desta rebelião, Ptolomeu forjou um vínculo mais estreito com a elite sacerdotal egípcia, que foi codificada no decreto Canopus de 238 a.C. e estabeleceu uma tendência para o poder ptolemaico no Egito para o resto da dinastia.",
+   "depois": "Depois dessa revolta, Ptolomeu estreitou os laços com a elite sacerdotal egípcia, aliança registrada no Decreto de Canopo, de 238 a.C., que serviu de modelo para o poder ptolemaico no Egito até o fim da dinastia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "l/1",
+   "antes": "antigonidas",
+   "depois": "antigônidas",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "f/Nascimento",
+   "antes": "c. 280 BC",
+   "depois": "c. 280 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ptolemy-iii-euergetes",
+   "onde": "f/Morte",
+   "antes": "November/December 222 BC (aged c. 58)",
+   "depois": "novembro/dezembro de 222 a.C. (c. 58 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "punic-language",
+   "onde": "l/0",
+   "antes": "também chamada de fenício-puni ou cartaginês, é uma variedade extinta da língua fenícia, uma língua cananéia do ramo semítico do noroeste das línguas semíticas. Um ramo da língua fenícia da costa oeste da Ásia (atual Líbano e noroeste da Síria), foi principalmente falado",
+   "depois": "também chamada de fenício-púnico ou cartaginês, é uma variedade extinta do fenício, língua cananeia do ramo noroeste das línguas semíticas. Derivada do fenício falado na costa ocidental da Ásia (atuais Líbano e noroeste da Síria), foi falada principalmente",
+   "motivo": "tradução literal; repetição"
+  },
+  {
+   "id": "punic-language",
+   "onde": "l/0",
+   "antes": "do século VIII aC ao século VI dC.",
+   "depois": "do século 8 a.C. ao século 6 d.C.",
+   "motivo": "séculos"
+  },
+  {
+   "id": "punic-language",
+   "onde": "x/0/0",
+   "antes": "é História Púnica é considerada como tendo gradualmente separado de seu pai fenício na época em que Cartago se tornou a principal cidade fenícia sob Mago I, mas as tentativas acadêmicas de delinear os dialetos não têm precisão e geralmente discordam sobre a classificação.",
+   "depois": "Considera-se que o púnico se separou gradualmente do fenício, sua língua-mãe, na época em que Cartago se tornou a principal cidade fenícia, sob Magão I; mas as tentativas dos estudiosos de delimitar os dialetos são imprecisas e costumam divergir quanto à classificação.",
+   "motivo": "lixo; frase sem sentido"
+  },
+  {
+   "id": "queen-christina",
+   "onde": "l/0",
+   "antes": "A Rainha Christina é um filme biográfico pré-Código de Hollywood, produzido para Metro-Goldwyn-Mayer em 1933",
+   "depois": "*Rainha Cristina* é um filme biográfico de Hollywood da era pré-Código, produzido para a Metro-Goldwyn-Mayer em 1933",
+   "motivo": "título traduzido não confirmado; ajuste conferente: título brasileiro confirmado na pt.wikipedia (bra: Rainha Cristina)"
+  },
+  {
+   "id": "queen-christina",
+   "onde": "x/0/1",
+   "antes": "Esfolamentos, glória, bandeiras e trombetas! O que está por trás dessas palavras de alto som?",
+   "depois": "Despojos, glória, bandeiras e trombetas! O que há por trás dessas palavras pomposas?",
+   "motivo": "spoils = despojos"
+  },
+  {
+   "id": "queen-christina",
+   "onde": "x/0/1",
+   "antes": "Eu digo a você, eu não quero mais disso. Quero para o meu povo segurança e felicidade. Quero cultivar as artes da paz, as artes da vida. Eu quero paz e paz que eu terei!",
+   "depois": "Eu lhes digo: não quero mais isso. Quero para o meu povo segurança e felicidade. Quero cultivar as artes da paz, as artes da vida. Quero a paz, e a paz eu terei!",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ralph-lewis",
+   "onde": "l/1",
+   "antes": "de O Caminho de Primrose.",
+   "depois": "de *The Primrose Path*.",
+   "motivo": "título traduzido não confirmado"
+  },
+  {
+   "id": "ralph-lewis",
+   "onde": "l/2",
+   "antes": "O ator de personagem permanece talvez mais lembrado por seu papel como o abolicionista representante dos EUA Austin Stoneman em O Nascimento de uma Nação (1915) de D. W. Griffith e o governador em Intolerância (1916). A estreia do Lewis no cinema veio em 1912. Ele também estrelou um dos primeiros shorts de Hollywood, Gaunt, em 1931.",
+   "depois": "Ator coadjuvante, é talvez mais lembrado pelo papel do deputado abolicionista Austin Stoneman em *O Nascimento de uma Nação* (1915), de D. W. Griffith, e pelo do governador em *Intolerância* (1916). Estreou no cinema em 1912. Também estrelou um dos primeiros curtas-metragens de Hollywood, *Gaunt*, em 1931.",
+   "motivo": "character actor; representante = deputado"
+  },
+  {
+   "id": "ralph-lewis",
+   "onde": "l/3",
+   "antes": "depois de ser atingido em 25 de novembro de 1937, por uma limusine dirigida por um motorista trabalhando para Jack L. Warner.",
+   "depois": "depois de ser atropelado, em 25 de novembro de 1937, por uma limusine dirigida por um motorista de Jack L. Warner.",
+   "motivo": "redação"
+  },
+  {
+   "id": "raymond-walburn",
+   "onde": "x/0/0",
+   "antes": "Walburn nasceu em 9 de setembro de 1887, em Plymouth, Indiana, e saiu lá quando tinha 16 anos, e se juntou a uma companhia de teatro na Califórnia, seguindo o ensino médio com sua mãe e começou a atuar no palco, que também era a profissão de sua mãe.",
+   "depois": "Walburn nasceu em 9 de setembro de 1887, em Plymouth, Indiana. Depois do ensino médio, mudou-se com a mãe para Oakland, na Califórnia, e começou a atuar no palco, profissão que também era a dela.",
+   "motivo": "frase sem sentido; corrigido pela base"
+  },
+  {
+   "id": "raymond-walburn",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "raymond-walburn",
+   "onde": "x/1/0",
+   "antes": "a ex-Gertrude Steinman, Walburn mais ou menos aposentado, mas encontrou",
+   "depois": "Gertrude Steinman, Walburn praticamente se aposentou, mas encontrou",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "raymond-walburn",
+   "onde": "f/Cônjuge",
+   "antes": "Gertrude Steinman (m.?-1953; her death) Jane Davis (m.1955-1969; his death)",
+   "depois": "Gertrude Steinman (até 1953, morte dela), Jane Davis (1955–1969, morte dele)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "l/0",
+   "antes": "Ernst Carlton Brimmer (nascido em 18 de julho de 1893 - 20 de setembro de 1949)",
+   "depois": "Ernst Carlton Brimmer (18 de julho de 1893 – 20 de setembro de 1949)",
+   "motivo": "redação"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "l/0",
+   "antes": "Sua imagem padrão na tela era a do herói robusto e robusto.",
+   "depois": "Na tela, fazia geralmente o herói forte e viril.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "l/1",
+   "antes": "Dix apareceu em 101 papéis no cinema, creditados desde sua primeira aparição.",
+   "depois": "Dix fez 101 papéis no cinema.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "x/0/0",
+   "antes": "Seu primeiro Western foi em 1923, Para o Último Homem, seu décimo sétimo filme, imediatamente seguido por seu melhor-lembrado papel inicial na versão silenciosa de Cecil B. Demille de Os Dez Mandamentos.",
+   "depois": "Seu primeiro faroeste foi *To the Last Man* (1923), seu 17º filme, logo seguido pelo papel mais lembrado do início de sua carreira, na versão muda de *Os Dez Mandamentos*, de Cecil B. DeMille.",
+   "motivo": "tradução literal; silenciosa = muda"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "x/1/1",
+   "antes": "Dix sofreu um grave ataque cardíaco em 56 de setembro de 1949 (ou em um trem de Nova York para Los Angeles ou enquanto a bordo de um navio que retorna da França).",
+   "depois": "Dix sofreu um grave ataque cardíaco em setembro de 1949 (num trem de Nova York para Los Angeles ou, segundo outra versão, a bordo de um navio que voltava da França).",
+   "motivo": "data impossível"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "f/Local de nascimento",
+   "antes": "São Paulo, Minnesota, EUA",
+   "depois": "Saint Paul, Minnesota, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "robert-alda",
+   "onde": "l/0",
+   "antes": "durante o início dos anos 1960. Ele apareceu em muitos filmes europeus ao longo das próximas duas décadas, ocasionalmente retornando aos EUA para aparições no cinema, como A Garota que Sabia Demais (1969).",
+   "depois": "no início dos anos 1960. Atuou em muitos filmes europeus nas duas décadas seguintes, voltando de vez em quando aos EUA para filmar, como em *The Girl Who Knew Too Much* (1969).",
+   "motivo": "tradução literal; título não confirmado"
+  },
+  {
+   "id": "robert-alda",
+   "onde": "x/1/0",
+   "antes": "A primeira esposa de Alda, e mãe do ator Alan Alda, Joan Browne, foi dona de casa e ex-vencedora de concursos de beleza.",
+   "depois": "A primeira mulher de Alda, Joan Browne, mãe do ator Alan Alda, era dona de casa e tinha vencido concursos de beleza.",
+   "motivo": "ordem da frase"
+  },
+  {
+   "id": "robert-alda",
+   "onde": "x/2/0",
+   "antes": "Ele está enterrado no cemitério de floresta de 9101 Garden of Ascension, Glendale, Califórnia.",
+   "depois": "Está sepultado no Garden of Ascension do cemitério Forest Lawn, em Glendale, Califórnia.",
+   "motivo": "nome de cemitério traduzido"
+  },
+  {
+   "id": "robert-lowery",
+   "onde": "x/0/1",
+   "antes": "\"um descendente direto de Nancy Hanks\" (Lincoln).",
+   "depois": "\"um descendente direto de Nancy Hanks\" (mãe de Abraham Lincoln).",
+   "motivo": "parêntese obscuro; ajuste conferente: glosa mais curta"
+  },
+  {
+   "id": "robert-lowery",
+   "onde": "x/1/0",
+   "antes": "Lowery estreou em filmes em Come and Get It (1936).",
+   "depois": "Lowery estreou no cinema em *Come and Get It* (1936).",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-lowery",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "robert-lowery",
+   "onde": "f/Cônjuge",
+   "antes": "Vivan Wilcox (1941–1944) (divorced) Rusty Farrell (1947–1948) (divorced) Jean Parker (m. 1951); 1 child",
+   "depois": "Vivan Wilcox (1941–1944, divórcio), Rusty Farrell (1947–1948, divórcio), Jean Parker (casados em 1951; 1 filho)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "robert-lowery",
+   "onde": "f/Conhecido por",
+   "antes": "A Marca de Zorro, O Fantasma da Múmia, Passagem Perigosa, Batman e Robin, A Ascensão e Queda de Pernas Diamante, Circus Boy",
+   "depois": "The Mark of Zorro, The Mummy's Ghost, Dangerous Passage, Batman e Robin, The Rise and Fall of Legs Diamond, Circus Boy",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "robert-sterling",
+   "onde": "x/0/0",
+   "antes": "O filho do jogador de beisebol William Frank Hart, estudou",
+   "depois": "Filho do jogador de beisebol William Frank Hart, estudou",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-sterling",
+   "onde": "x/1/0",
+   "antes": "com o astro ocidental silencioso William S. Hart.",
+   "depois": "com William S. Hart, astro dos faroestes do cinema mudo.",
+   "motivo": "western silent = faroeste mudo"
+  },
+  {
+   "id": "robert-sterling",
+   "onde": "x/1/0",
+   "antes": "Seu nome foi legalmente mudado enquanto ele era um segundo tenente participando de treinamento de voo",
+   "depois": "A mudança de nome tornou-se oficial quando ele era segundo-tenente e fazia treinamento de voo",
+   "motivo": "redação"
+  },
+  {
+   "id": "rod-la-rocque",
+   "onde": "x/0/0",
+   "antes": "Ele começou a aparecer no cinema aos sete anos e acabou no Essanay Studios quando era adolescente em Chicago, onde encontrou trabalho estável até os estúdios fecharem. Ele então se mudou para Nova York e trabalhou no palco até que foi notado por Samuel Goldwyn que o levou para Hollywood. Nas duas décadas seguintes, ele apareceu em filmes e fez a transição para filmes de som.",
+   "depois": "Começou a atuar aos sete anos e, ainda adolescente, foi parar nos Estúdios Essanay, em Chicago, onde teve trabalho regular até o fechamento do estúdio. Mudou-se então para Nova York e trabalhou no teatro até ser notado por Samuel Goldwyn, que o levou para Hollywood. Nas duas décadas seguintes, fez filmes e passou para o cinema falado.",
+   "motivo": "tradução literal; ajuste conferente: 'com sucesso' não está na base"
+  },
+  {
+   "id": "roman-concrete",
+   "onde": "l/1",
+   "antes": "Anteriormente, pensava-se que sua força era reforçada pela incorporação de cinzas pozolânicas, quando disponíveis (particularmente na Baía de Nápoles). A adição de cinzas impediu que rachaduras se espalhassem. No entanto, pesquisas em 2023 mostraram que a incorporação de misturas de diferentes tipos de cal, formando conglomerados \"clastos\" permitiu que o concreto se auto-reparasse rachaduras, o que era mais provável.",
+   "depois": "Pensava-se que sua resistência vinha da adição de cinzas pozolânicas, quando disponíveis (sobretudo na baía de Nápoles), que impediam que as rachaduras se espalhassem. No entanto, pesquisas de 2023 mostraram que o mais provável é que a mistura de diferentes tipos de cal, formando pequenos fragmentos chamados \"clastos\", permitia que o concreto reparasse sozinho as próprias rachaduras.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "roman-concrete",
+   "onde": "l/3",
+   "antes": "Mais desenvolvimentos inovadores no material, parte da chamada revolução concreta, contribuíram para formas estruturalmente complicadas. O exemplo mais proeminente é a cúpula do Panteão, a maior e mais antiga cúpula de concreto não reforçada do mundo.",
+   "depois": "Novas inovações no material, parte da chamada \"revolução do concreto\", permitiram formas estruturalmente complexas. O exemplo mais notável é a cúpula do Panteão, a maior e mais antiga cúpula de concreto não armado do mundo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-concrete",
+   "onde": "l/4",
+   "antes": "portanto, foi colocado em vez de derramado. Concretos romanos, como qualquer concreto hidráulico, eram geralmente capazes de colocar debaixo d'água,",
+   "depois": "por isso era assentado em camadas, e não despejado. O concreto romano, como qualquer concreto hidráulico, geralmente podia endurecer debaixo d'água,",
+   "motivo": "set = endurecer"
+  },
+  {
+   "id": "roman-currency",
+   "onde": "l/0",
+   "antes": "consistia em ouro, prata, bronze, orichalcum (brass), e coinage de cobre. Desde a sua introdução durante a República, no terceiro século aC, através dos tempos imperiais, a moeda romana viu muitas mudanças na forma, denominação e composição. Uma característica foi a degradação inflacionária e substituição de moedas ao longo dos séculos.",
+   "depois": "consistia em moedas de ouro, prata, bronze, oricalco (latão) e cobre. Desde sua introdução durante a República, no século 3 a.C., até o período imperial, a moeda romana passou por muitas mudanças de forma, valor e composição. Uma característica constante foi a desvalorização das moedas pela inflação e sua substituição ao longo dos séculos.",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "roman-currency",
+   "onde": "l/1",
+   "antes": "sistema monetário carolíngia",
+   "depois": "sistema monetário carolíngio",
+   "motivo": "concordância"
+  },
+  {
+   "id": "roman-currency",
+   "onde": "x/0/0",
+   "antes": "Barras de lingotes e lingotes foram usados como dinheiro na Mesopotâmia desde o sétimo milênio aC; e os gregos na Ásia Menor tinham sido pioneiros no uso de cunhagem (que empregaram, além de outros meios monetários mais primitivos de troca) já no século VII aC.",
+   "depois": "Barras e lingotes de metal eram usados como dinheiro na Mesopotâmia desde o sétimo milênio a.C., e os gregos da Ásia Menor foram pioneiros no uso de moedas cunhadas (ao lado de outros meios de troca mais primitivos) já no século 7 a.C.",
+   "motivo": "repetição; séculos"
+  },
+  {
+   "id": "roman-historiography",
+   "onde": "l/0",
+   "antes": "os primeiros anais conhecidos de Roma Quintus Fabius Pictor e Lucius Cincius Alimentarus registraram a história em grego e confiaram em historiadores gregos como Timaeus. Histórias romanas não foram escritas em latim clássico até o século II aC com as origens de Catão, o Velho. Historiadores gregos contemporâneos, como Políbio, escreveram sobre a ascensão de Roma durante sua conquista da Grécia e ascensão como a principal potência do Mediterrâneo no século II aC. Afastando-se da tradição analista, historiadores romanos do século I a.C., como Sallust,",
+   "depois": "os primeiros analistas conhecidos de Roma, Quinto Fábio Pictor e Lúcio Cíncio Alimento, escreveram a história em grego e se apoiaram em historiadores gregos como Timeu. Só no século 2 a.C. surgiram histórias de Roma escritas em latim, com as *Origens* de Catão, o Velho. Historiadores gregos da mesma época, como Políbio, escreveram sobre a ascensão de Roma, que conquistou a Grécia e se tornou a principal potência do Mediterrâneo no século 2 a.C. Afastando-se da tradição dos anais, historiadores romanos do século 1 a.C., como Salústio,",
+   "motivo": "anais = analistas; nomes; séculos"
+  },
+  {
+   "id": "roman-historiography",
+   "onde": "l/0",
+   "antes": "Enquanto De Bello Gallico de César se concentrava",
+   "depois": "Enquanto *De Bello Gallico*, de César, se concentrava",
+   "motivo": "redação; ajuste conferente: 'tratava ... em' ficaria errado com o resto da frase"
+  },
+  {
+   "id": "roman-historiography",
+   "onde": "l/0",
+   "antes": "Estes trabalhos formaram a base dos modelos historiográficos romanos utilizados pelos autores imperiais posteriores da era dos Principados, como Tácito e Suetônio.",
+   "depois": "Essas obras serviram de base aos modelos historiográficos usados pelos autores posteriores da época do Principado, como Tácito e Suetônio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-historiography",
+   "onde": "x/0/0",
+   "antes": "O primeiro historiador não-análistico de Roma foi de fato grego, Políbio que escreveu no final do segundo século aC, que era proeminente na Liga Aqueia. Ao ser capturado pelos romanos e transportado para Roma, Políbio tomou conta de si mesmo em suas histórias para registrar a história de Roma, a fim de explicar a tradição romana para seus companheiros gregos.",
+   "depois": "Na verdade, o primeiro historiador de Roma fora da tradição dos anais foi um grego, Políbio, figura de destaque na Liga Aqueia, que escreveu no fim do século 2 a.C. Capturado pelos romanos e levado para Roma, Políbio tomou para si a tarefa de registrar a história de Roma, para explicar a tradição romana aos outros gregos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "l/0",
+   "antes": "estrelado por: Charles Laughton",
+   "depois": "estrelado por Charles Laughton",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "l/1",
+   "antes": "no início do século XX.",
+   "depois": "no início do século 20.",
+   "motivo": "século"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "x/0/0",
+   "antes": "O Conde diz a Ruggles que ele o jogou fora em um jogo de pôquer bêbado, e ele deve se reportar a seus novos mestres - nouveau riche milionários americanos Egbert e Effie Floud - imediatamente. Ruggles lamenta a ideia de ser relegado para \"a terra da escravidão\", mas ele leva sua nova ocupação em andamento.",
+   "depois": "O conde conta a Ruggles que o perdeu numa partida de pôquer, quando estava bêbado, e que ele deve se apresentar imediatamente aos novos patrões, os milionários americanos novos-ricos Egbert e Effie Floud. Ruggles lamenta ser mandado para \"a terra da escravidão\", mas aceita a nova situação com serenidade.",
+   "motivo": "tradução literal; inglês"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "x/1/0",
+   "antes": "por Humphery Pearson",
+   "depois": "por Humphrey Pearson",
+   "motivo": "grafia do nome (como no l/0)"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "x/1/0",
+   "antes": "na era do silêncio:",
+   "depois": "na época do cinema mudo:",
+   "motivo": "silent era"
+  },
+  {
+   "id": "russell-simpson",
+   "onde": "x/0/0",
+   "antes": "Frequentou a escola de gramática no distrito de Danville",
+   "depois": "Frequentou a escola primária no distrito de Danville",
+   "motivo": "grammar school"
+  },
+  {
+   "id": "russell-simpson",
+   "onde": "x/0/0",
+   "antes": "Aos 18 anos, Simpson prosperou ouro no Alasca. Ele começou a ter aulas de teatro em Seattle, Washington. Ele era casado com Gertrude Aller de Nova York em 19 de janeiro de 1910.",
+   "depois": "Aos 18 anos, Simpson foi procurar ouro no Alasca. Depois, começou a ter aulas de teatro em Seattle, Washington. Casou-se com Gertrude Aller, de Nova York, em 19 de janeiro de 1910.",
+   "motivo": "prospected = procurou; falso sentido"
+  },
+  {
+   "id": "russell-simpson",
+   "onde": "x/1/0",
+   "antes": "Em 1909, ele tinha ido ao teatro. Ele apareceu em pelo menos duas peças na Broadway entre 1909 e 1912, e fez sua estréia no cinema na versão original de Cecil B. DeMille de 1914 de The Virginian em um pouco.",
+   "depois": "Em 1909, já tinha se dedicado ao teatro. Atuou em pelo menos duas peças na Broadway entre 1909 e 1912 e estreou no cinema num pequeno papel na versão original de *The Virginian*, de Cecil B. DeMille, em 1914.",
+   "motivo": "tradução literal (bit = pequeno papel)"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/0/0",
+   "antes": "filho de Elizabeth Lillian Hauser",
+   "depois": "filha de Elizabeth Lillian Hauser",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/0/0",
+   "antes": "O pai dela gerenciou um teatro",
+   "depois": "O pai dela administrava um teatro",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/1/0",
+   "antes": "Roland era casado com Lionel T. Kent em 16 de maio de 1917.",
+   "depois": "Roland casou-se com Lionel T. Kent em 16 de maio de 1917.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/1/1",
+   "antes": "que também tinha um fundo de teatro, e dirigiu uma escola de Hollywood depois que se casaram.",
+   "depois": "que também vinha do teatro e, depois do casamento, dirigiu uma escola em Hollywood.",
+   "motivo": "background = formação"
+  },
+  {
+   "id": "ruth-roland",
+   "onde": "x/1/2",
+   "antes": "no 6220 Hollywood Boulevard",
+   "depois": "no número 6220 do Hollywood Boulevard",
+   "motivo": "redação"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/0",
+   "antes": "ocorreu em abril de 1204. E marcou o culminar da Quarta Cruzada.",
+   "depois": "ocorreu em abril de 1204 e marcou o ponto culminante da Quarta Cruzada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/0",
+   "antes": "(conhecido pelos bizantinos como o Frankokratia, ou a ocupação latina) foi estabelecido e Balduíno IX de Flandres coroado imperador em Hagia Sophia.",
+   "depois": "(chamado pelos bizantinos de Frankokratia, ou ocupação latina) foi estabelecido, e Balduíno IX de Flandres foi coroado imperador na Santa Sofia.",
+   "motivo": "redação; nome português"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/1",
+   "antes": "Após a demissão da cidade, a maioria dos territórios",
+   "depois": "Após o saque da cidade, a maior parte dos territórios",
+   "motivo": "sack = saque (não demissão)"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/1",
+   "antes": "vários pequenos estados independentes de fragmentação - um deles sendo o Império de Niceia, que eventualmente recapturou Constantinopla em 1261 e proclamou a reintegração do Império.",
+   "depois": "vários pequenos Estados independentes, remanescentes do império; um deles, o Império de Niceia, acabou por reconquistar Constantinopla em 1261 e proclamou a restauração do Império.",
+   "motivo": "eventualmente; tradução literal"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/2",
+   "antes": "e no longo prazo ajudou a facilitar",
+   "depois": "e, a longo prazo, ajudaram a facilitar",
+   "motivo": "concordância"
+  },
+  {
+   "id": "sack-of-constantinople",
+   "onde": "l/3",
+   "antes": "as relações entre as igrejas católicas e ortodoxas ficaram feridas por muitos séculos depois.",
+   "depois": "as relações entre a Igreja Católica e a Ortodoxa ficaram abaladas por muitos séculos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/0",
+   "antes": "é um ator e produtor indiano que trabalha principalmente em filmes hindis. O chefe titular da família Pataudi desde 2011,",
+   "depois": "é um ator e produtor indiano que trabalha principalmente em filmes em híndi. Chefe titular da família Pataudi desde 2011,",
+   "motivo": "redação"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/0",
+   "antes": "e recebeu o Padma Shri, o quarto maior prêmio civil indiano em 2010.",
+   "depois": "e recebeu em 2010 o Padma Shri, a quarta maior condecoração civil da Índia.",
+   "motivo": "ordem da frase"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/1",
+   "antes": "Khan fez sua estréia como ator em Parampara (1993), e teve sucesso nos multi-estrelas",
+   "depois": "Khan estreou como ator em *Parampara* (1993) e fez sucesso em filmes com vários astros, como",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/2",
+   "antes": "Entre outra série de empreendimentos de baixo desempenho, Khan foi apreciado por liderar",
+   "depois": "Em meio a uma série de fracassos, Khan foi elogiado por protagonizar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/3",
+   "antes": "Khan tem sido conhecido por seus papéis em uma série de gêneros de filmes - de dramas de crime a thrillers de ação e romances cômicos.",
+   "depois": "Khan é conhecido por papéis em vários gêneros, dos dramas policiais aos filmes de ação e às comédias românticas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/3",
+   "antes": "e é dono das empresas de produção Illuminati Films",
+   "depois": "e é dono das produtoras Illuminati Films",
+   "motivo": "redação"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "x/0/0",
+   "antes": "recebeu uma bolsa privada do governo da Índia sob termos trabalhados na integração política da Índia,",
+   "depois": "recebia uma pensão do governo da Índia, segundo os termos acertados na integração política do país,",
+   "motivo": "privy purse; tradução literal"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "x/0/0",
+   "antes": "que Khan atendeu para agradar os sentimentos dos aldeões, que queriam que ele continuasse uma tradição familiar.",
+   "depois": "à qual Khan compareceu para atender ao desejo dos moradores, que queriam que ele mantivesse uma tradição de família.",
+   "motivo": "falso cognato atender"
+  },
+  {
+   "id": "sam-newfield",
+   "onde": "l/0",
+   "antes": "Dirigiu mais de 250 filmes da era silenciosa até 1958.",
+   "depois": "Dirigiu mais de 250 filmes, da época do cinema mudo até 1958.",
+   "motivo": "silent era"
+  },
+  {
+   "id": "sam-newfield",
+   "onde": "l/0",
+   "antes": "Ele foi chamado de o diretor mais prolífico da era do som.",
+   "depois": "Já foi chamado de o diretor mais prolífico do cinema falado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sam-newfield",
+   "onde": "l/1",
+   "antes": "Os filmes produzidos pela RPC eram produções de baixo orçamento, a maioria sendo ocidentais, com filmes de terror ocasionais ou dramas de crime.",
+   "depois": "Os filmes da PRC eram produções de baixo orçamento, em sua maioria faroestes, com um ou outro filme de terror ou policial.",
+   "motivo": "westerns = faroestes; sigla errada"
+  },
+  {
+   "id": "samnite-wars",
+   "onde": "l/0",
+   "antes": "ao norte da tribo Lucaniana.",
+   "depois": "ao norte do território dos lucanos.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "samnite-wars",
+   "onde": "l/1",
+   "antes": "e também atraíram os povos para o leste, norte e oeste de Samnia (terra dos samnitas), bem como os da Itália central ao norte de Roma (os etruscos, Umbri e Picentes) e os gauleses senoneses, mas em diferentes momentos e níveis de envolvimento.",
+   "depois": "e envolveram também os povos a leste, norte e oeste do Sâmnio (a terra dos samnitas), assim como os da Itália central ao norte de Roma (etruscos, úmbrios e picenos) e os gauleses sênones, em momentos e graus diferentes.",
+   "motivo": "tradução literal; nomes"
+  },
+  {
+   "id": "samnite-wars",
+   "onde": "x/0/0",
+   "antes": "Livy é a única fonte preservada para dar um relato contínuo da guerra que se tornou conhecida na historiografia moderna como a Primeira Guerra Samnita. Além disso, o Fasti Triumphales registra dois triunfos romanos que datam desta guerra e alguns dos eventos descritos por Livy também são mencionados",
+   "depois": "Tito Lívio é a única fonte preservada que dá um relato contínuo da guerra que a historiografia moderna chama de Primeira Guerra Samnita. Além disso, os Fastos Triunfais registram dois triunfos romanos dessa guerra, e alguns dos fatos descritos por Lívio também são mencionados",
+   "motivo": "nome português"
+  },
+  {
+   "id": "samnite-wars",
+   "onde": "f/Data",
+   "antes": "1st: 343–341 BC, 2nd: 327–304 BC, 3rd: 298–290 BC",
+   "depois": "1ª: 343–341 a.C.; 2ª: 327–304 a.C.; 3ª: 298–290 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "samuel-fuller",
+   "onde": "l/1",
+   "antes": "e fez sua estréia na direção com o Western I Shot Jesse James (1949). Ele continuou a dirigir vários outros filmes de guerra e ocidentais durante os anos 1950.",
+   "depois": "e estreou na direção com o faroeste *I Shot Jesse James* (1949). Nos anos 1950, dirigiu vários outros filmes de guerra e faroestes.",
+   "motivo": "westerns = faroestes"
+  },
+  {
+   "id": "samuel-fuller",
+   "onde": "l/2",
+   "antes": "semi-autobiográfico",
+   "depois": "semiautobiográfico",
+   "motivo": "grafia"
+  },
+  {
+   "id": "samuel-fuller",
+   "onde": "l/2",
+   "antes": "cujo roteiro ele co-escreveu com Curtis Hanson. Vários de seus filmes influenciaram cineastas franceses de New Wave, notavelmente Jean-Luc Godard, que lhe deu uma aparição em Pierrot le Fou (1965).",
+   "depois": "cujo roteiro escreveu com Curtis Hanson. Vários de seus filmes influenciaram cineastas da Nouvelle Vague francesa, em especial Jean-Luc Godard, que lhe deu uma ponta em *Pierrot le Fou* (1965).",
+   "motivo": "New Wave; redação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "queen-christina",
+   "onde": "t",
+   "problema": "título em inglês; título brasileiro confirmado na pt.wikipedia: Rainha Cristina"
+  },
+  {
+   "id": "richard-dix-2",
+   "onde": "l/0",
+   "problema": "'em ambos os filmes mudos e sonoros' = tanto no cinema mudo quanto no falado"
+  },
+  {
+   "id": "raymond-walburn",
+   "onde": "l/0",
+   "problema": "'apareceu em dezenas de comédias ... e um papel dramático ocasional' sem concordância (e em um ou outro papel dramático)"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "l/1",
+   "problema": "'uma pequena cidade da América Ocidental' = do Oeste americano"
+  },
+  {
+   "id": "ruggles-of-red-gap",
+   "onde": "l/2",
+   "problema": "'confirmou a estatura de Leo McCarey como o cineasta de comédia de destaque da Paramount de sua época' tradução literal"
+  },
+  {
+   "id": "russell-simpson",
+   "onde": "x/1/0",
+   "problema": "'Simpson tinha progredido para interpretar o vilão principal' tradução literal (já fazia o vilão principal)"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/1",
+   "problema": "'teve sucesso como estrela solo masculina nos romances' tradução literal"
+  },
+  {
+   "id": "saif-ali-khan",
+   "onde": "l/3",
+   "problema": "'performer de palco' e 'endossa várias marcas' (inglês/literal: artista de palco; é garoto-propaganda)"
+  },
+  {
+   "id": "samnite-wars",
+   "onde": "f/Data",
+   "problema": "ficha diz 2ª guerra 327–304 a.C., lead diz 326–304 a.C.; conferir"
+  },
+  {
+   "id": "roman-currency",
+   "onde": "l/0",
+   "problema": "'Exemplos notáveis disso seguiram as reformas de Diocleciano' frase literal"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "richard-dix-2",
+   "tipo": "duplicado",
+   "motivo": "mesma base (en: Richard Dix) que o verbete richard-dix; manter só um"
+  }
+ ]
+}
