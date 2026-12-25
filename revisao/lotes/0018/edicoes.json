@@ -1,0 +1,1642 @@
+{
+ "edicoes": [
+  {
+   "id": "film-genre",
+   "onde": "l/0",
+   "antes": "\"no Oeste americano, que embode o espírito, a luta e o fim da nova fronteira\". Clint Eastwood no filme ocidental de Spaghetti, A Fistful of Dollars (1964).",
+   "depois": "",
+   "motivo": "legenda de imagem solta, sem sentido"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/1",
+   "antes": "para filmes baseados em semelhanças, seja nos",
+   "depois": "de filmes, baseada em semelhanças nos",
+   "motivo": "redação"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/2",
+   "antes": "pelo tom, tema/tópico, humor, formato",
+   "depois": "pelo tom, tema, clima, formato",
+   "motivo": "mood = clima"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/3",
+   "antes": "como o uso de flashbacks e iluminação discreta noir do filme; enquadramento apertado em filmes de terror; ou fontes que parecem troncos ásperos para os títulos de filmes ocidentais",
+   "depois": "como os flashbacks e a iluminação escura (low-key) do filme noir, o enquadramento fechado nos filmes de terror ou as letras que imitam troncos rústicos nos títulos dos faroestes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/3",
+   "antes": "Gênero também afeta",
+   "depois": "O gênero também afeta",
+   "motivo": "redação"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/4",
+   "antes": "avant-garde",
+   "depois": "vanguarda",
+   "motivo": "inglês"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/5",
+   "antes": "a comédia romântica e o filme de comédia de ação",
+   "depois": "a comédia romântica e a comédia de ação",
+   "motivo": "redação"
+  },
+  {
+   "id": "film-genre",
+   "onde": "l/6",
+   "antes": "Não só gênero se refere a um tipo de filme ou sua categoria, um papel fundamental também é desempenhado pelas expectativas de um público sobre um filme, bem como discursos institucionais que criam estruturas genéricas.",
+   "depois": "O gênero não se refere apenas a um tipo ou categoria de filme: as expectativas do público em relação a um filme também têm papel fundamental, assim como os discursos institucionais que criam as estruturas de gênero.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/0",
+   "antes": "no início do século III aC",
+   "depois": "no início do século III a.C.",
+   "motivo": "aC"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/1",
+   "antes": "sitiar a base principal de Cartago em Akragas",
+   "depois": "sitiar a principal base de Cartago, Agrigento (Akragas)",
+   "motivo": "nome português"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/1",
+   "antes": "na Batalha de Akragas. Os romanos construíram uma marinha para desafiar os cartagineses, e usando táticas novas infligiram várias derrotas.",
+   "depois": "na Batalha de Agrigento. Os romanos construíram uma marinha para enfrentar os cartagineses e, com táticas novas, infligiram-lhes várias derrotas.",
+   "motivo": "nome e redação"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/1",
+   "antes": "Batalha do Cabo Ecnomus",
+   "depois": "Batalha do Cabo Ecnomo",
+   "motivo": "nome português"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/1",
+   "antes": "os termos propostos foram tão duros que eles lutaram, derrotando os invasores. Os romanos enviaram uma frota para evacuar seus sobreviventes e os cartagineses se opuseram na Batalha de Cape Hermaeum, na África, os cartagineses foram fortemente derrotados.",
+   "depois": "os termos propostos foram tão duros que eles continuaram a lutar e derrotaram os invasores. Os romanos enviaram uma frota para retirar os sobreviventes; os cartagineses tentaram barrá-la na Batalha do Cabo Hermeu, na África, mas foram fortemente derrotados.",
+   "motivo": "frase quebrada; nome"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "recapturaram Akragas em 255 a.C. Mas, não acreditando que poderiam manter a cidade, eles arrasaram e abandonaram.",
+   "depois": "recapturaram Agrigento em 255 a.C. Mas, não acreditando que poderiam manter a cidade, arrasaram-na e a abandonaram.",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "capturaram Panormus (atual Palermo) em 254 a.C..",
+   "depois": "capturaram Panormo (atual Palermo) em 254 a.C.",
+   "motivo": "nome; ponto duplo"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "tentaram recapturar Panormus",
+   "depois": "tentaram recapturar Panormo",
+   "motivo": "nome"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "Batalha de Drepana",
+   "depois": "Batalha de Drépano",
+   "motivo": "nome português"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "Batalha de Pintias",
+   "depois": "Batalha de Fíntias",
+   "motivo": "nome português"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/2",
+   "antes": "tentou aliviá-los, mas foi destruída na Batalha das Ilhas Aegates em 241 a.C., forçando as tropas cartagineses",
+   "depois": "tentou socorrê-las, mas foi destruída na Batalha das Ilhas Égadas em 241 a.C., forçando as tropas cartaginesas",
+   "motivo": "falso cognato; nome; concordância"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/3",
+   "antes": "A partir de agora, Roma foi",
+   "depois": "A partir de então, Roma passou a ser",
+   "motivo": "redação"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/3",
+   "antes": "levou à erupção da Segunda Guerra Púnica em 218 a.C..",
+   "depois": "levou à deflagração da Segunda Guerra Púnica em 218 a.C.",
+   "motivo": "redação; ponto duplo"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "f/Data",
+   "antes": "264–241 BC",
+   "depois": "264–241 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/0",
+   "antes": "várias aldeias no topo da colina",
+   "depois": "várias aldeias no alto das colinas",
+   "motivo": "redação"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/0",
+   "antes": "Algumas evidências no Capitólio possivelmente datam tão cedo quanto o vale próximo que mais tarde abrigou o Fórum Romano teve uma necrópole desenvolvida por pelo menos 1000 a.C.. A combinação dos assentamentos no topo de uma colina em uma única política no final do século VIII aC",
+   "depois": "Alguns vestígios no Capitólio podem datar de cerca de 1700 a.C., e o vale vizinho, que mais tarde abrigou o Fórum Romano, já tinha uma necrópole desenvolvida pelo menos em 1000 a.C. A união dos povoados das colinas numa única comunidade política, no final do século VIII a.C.,",
+   "motivo": "frase truncada (base: c. 1700 a.C.)"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/1",
+   "antes": "e da virgem Vestal Rhea Silvia",
+   "depois": "e da vestal Reia Sílvia",
+   "motivo": "nome português"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/1",
+   "antes": "pelo pastor Faustulo, vingando-se de seu tio-avô usurpador Amulius,",
+   "depois": "pelo pastor Fáustulo, vingaram-se do tio-avô usurpador Amúlio",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/1",
+   "antes": "foram a cronologia varrônica 753 a.C. (usado por Jogos Seculares de Cláudio e Romaea de Adriano) e o ano adjacente de 752 a.C. (usado pelos Fasti e os Jogos Seculares de Antonino Pio e Filipe o Árabe). Apesar dos erros conhecidos nos cálculos de Varro, é a data de 753 a.C. que continua a formar a base para os cálculos mais modernos da era do calendário da AUC.",
+   "depois": "foram 753 a.C., da cronologia de Varrão (usada nos Jogos Seculares de Cláudio e na festa Romaea de Adriano), e o ano vizinho, 752 a.C. (usado nos Fastos e nos Jogos Seculares de Antonino Pio e de Filipe, o Árabe). Apesar dos erros conhecidos nos cálculos de Varrão, é a data de 753 a.C. que continua a servir de base para a maioria dos cálculos modernos da contagem dos anos \"desde a fundação da cidade\" (ab urbe condita).",
+   "motivo": "redação; nomes"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/2",
+   "antes": "O relato lendário ainda era muito discutido e celebrado nos tempos romanos. O Festival de Parilia, em 21 de abril, foi considerado para comemorar o aniversário da fundação da cidade durante o final da República e esse aspecto do feriado cresceu em importância sob o Império até que foi totalmente transformado em Romaea em 121. A maioria dos historiadores modernos descarta esses relatos antigos de um único fundador descendente de uma linhagem de Tróia que estabelece a cidade em um ponto específico no tempo como ficção.",
+   "depois": "O relato lendário ainda era muito discutido e celebrado nos tempos romanos. No fim da República, a festa das Parílias, em 21 de abril, passou a ser vista como a comemoração do aniversário da fundação da cidade; esse aspecto do feriado ganhou importância sob o Império, até que, em 121, a festa foi totalmente transformada na Romaea. A maioria dos historiadores modernos considera ficção esses relatos antigos de um único fundador, descendente de uma linhagem troiana, que teria fundado a cidade num momento preciso.",
+   "motivo": "redação confusa"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/0",
+   "antes": "A colisão precipitante entre o mundo político fracionado da Grécia antiga e o enorme império da Pérsia antiga tinha começado",
+   "depois": "O choque entre o mundo político fragmentado da Grécia antiga e o enorme império persa começou",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/0",
+   "antes": "para governar cada um deles, embora isso provasse ser",
+   "depois": "para governar cada uma delas, o que acabou sendo",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/1",
+   "antes": "Antecipando sua demissão, Aristagoras incitou",
+   "depois": "Prevendo que seria destituído, Aristágoras incitou",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/1",
+   "antes": "Apesar de inicialmente faltar apoio da Grécia continental, Aristagoras garantiu alianças com Atenas e Eretria que o ajudaram a capturar e arrasar Sardis em 498 a.C..",
+   "depois": "Embora de início lhe faltasse apoio da Grécia continental, Aristágoras conseguiu alianças com Atenas e Erétria, que o ajudaram a tomar e incendiar Sardes em 498 a.C.",
+   "motivo": "redação; nomes"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/1",
+   "antes": "dos eretrianos. Ambos os lados efetivamente estancaram até 495 a.C., mas em 494 a.C., o exército persa consolidou e lançou um grande ataque no coração da Revolta Ionion em Mileto; Ionia sofreu",
+   "depois": "dos eretrienses. A guerra ficou num impasse até 495 a.C., mas em 494 a.C. o exército persa se reagrupou e lançou um grande ataque ao centro da revolta, Mileto; os jônios sofreram",
+   "motivo": "tradução literal; nomes"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/2",
+   "antes": "tanto para evitar sua interferência política e militar na Ásia Menor e cumprir",
+   "depois": "tanto para evitar sua interferência política e militar na Ásia Menor quanto para cumprir",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/2",
+   "antes": "punir especificamente Atenas e Eretria",
+   "depois": "punir especificamente Atenas e Erétria",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/2",
+   "antes": "sob o comando de Mardonio, que re-subjugou com sucesso",
+   "depois": "sob o comando de Mardônio, que voltou a subjugar",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/2",
+   "antes": "antes de demolir Eretria",
+   "depois": "antes de arrasar Erétria",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/2",
+   "antes": "pelos atenienses e os plateanos",
+   "depois": "pelos atenienses e plateenses",
+   "motivo": "gentílico"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/3",
+   "antes": "seu filho Xerxes eu assumi o trono e a responsabilidade de continuar a conquista parada do Império Aquemênida da Grécia.",
+   "depois": "seu filho Xerxes I assumiu o trono e a tarefa de retomar a conquista da Grécia, interrompida.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/3",
+   "antes": "permitiu ao exército persa evacuar Atenas e ocupar a maior parte do continente grego. Depois de tentar destruir a frota grega combinada,",
+   "depois": "permitiu ao exército persa arrasar Atenas, que havia sido evacuada, e ocupar a maior parte da Grécia continental. Ao tentar destruir a frota grega aliada,",
+   "motivo": "sentido invertido (base: raze an evacuated Athens)"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/3",
+   "antes": "Batalha de Plataea",
+   "depois": "Batalha de Plateias",
+   "motivo": "nome português"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "sucesso em Plataea",
+   "depois": "sucesso em Plateias",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "Batalha de Mycale",
+   "depois": "Batalha de Mícale",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "o general espartano Pausanias tinha conspirado",
+   "depois": "o general espartano Pausânias tinha conspirado",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "levou a aliança anti-persa a cair na hegemonia ateniense sob a Liga Delian. Nas três décadas seguintes, as Guerras da Liga Deli se concentraram",
+   "depois": "fizeram a aliança antipersa se reorganizar sob a hegemonia ateniense, como Liga de Delos. Nas três décadas seguintes, as guerras da Liga de Delos se concentraram",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "Batalha do Eurímedo",
+   "depois": "Batalha do Eurimedonte",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "conseguiu uma vantagem estratégica de Memphis e infligiu",
+   "depois": "conseguiu uma vantagem estratégica a partir de Mênfis e infligiu",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "Paz de Callias",
+   "depois": "Paz de Cálias",
+   "motivo": "nome"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/0/0",
+   "antes": "os eólios, os dorianos e os jônios. Os jônios se estabeleceram nas costas de Lídia e Caria",
+   "depois": "os eólios, os dórios e os jônios. Os jônios se estabeleceram no litoral da Lídia e da Cária",
+   "motivo": "nomes"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/0/0",
+   "antes": "Mileto, Myus e Priene em Caria; Éfeso, Colofonte, Lebedos, Teos, Clazomenae, Focaea e Erythrae em Lydia; e as ilhas de Samos e Chios.",
+   "depois": "Mileto, Miunte e Priene, na Cária; Éfeso, Colofão, Lebedos, Teos, Clazômenas, Foceia e Eritras, na Lídia; e as ilhas de Samos e Quios.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/0/0",
+   "antes": "ou mesmo outros ionianos tribais.",
+   "depois": "nem mesmo outros jônios.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/1/0",
+   "antes": "infantaria armada com lança e tropas de mísseis leves",
+   "depois": "infantaria armada com lança e tropas leves armadas com projéteis",
+   "motivo": "missile = projétil"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/2/0",
+   "antes": "atraídos pelas várias nações",
+   "depois": "recrutados nas várias nações",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/2/0",
+   "antes": "Eles usavam um jerkin de couro",
+   "depois": "Usavam um gibão de couro",
+   "motivo": "inglês"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/2/0",
+   "antes": "e então fecharam para dar o golpe final",
+   "depois": "e depois se aproximavam para dar o golpe final",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/2/0",
+   "antes": "O primeiro posto de formações de infantaria persa",
+   "depois": "A primeira fileira das formações de infantaria persas",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "x/2/0",
+   "antes": "proteger os bastidores da formação. A cavalaria provavelmente lutou como cavalaria de mísseis levemente armada.",
+   "depois": "proteger as fileiras de trás. A cavalaria provavelmente lutava como cavalaria leve armada com projéteis.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "f/Local",
+   "antes": "(Anatolia e Chipre)",
+   "depois": "(Anatólia e Chipre)",
+   "motivo": "acento"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "f/Data",
+   "antes": "499–449 BC (50 years)",
+   "depois": "499–449 a.C. (50 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/0",
+   "antes": "os palácios e cidades dos micênicas",
+   "depois": "os palácios e as cidades micênicos",
+   "motivo": "concordância"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/1",
+   "antes": "o Novo Reino caiu em desordem",
+   "depois": "o Império Novo caiu em desordem",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/1",
+   "antes": "houve menos assentamentos menores, o que sugere",
+   "depois": "os povoados se tornaram menos numerosos e menores, o que sugere",
+   "motivo": "sentido"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/1",
+   "antes": "o roteiro linear B",
+   "depois": "a escrita linear B",
+   "motivo": "script = escrita"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/1",
+   "antes": "no início da Idade do Ferro Proto-histórica, 800 a.C..",
+   "depois": "no início da Idade do Ferro proto-histórica, por volta de 800 a.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "x/0/0",
+   "antes": "Os palácios micênicas",
+   "depois": "Os palácios micênicos",
+   "motivo": "concordância"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "x/0/0",
+   "antes": "patente no desaparecimento",
+   "depois": "como mostra o desaparecimento",
+   "motivo": "redação"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "x/0/0",
+   "antes": "entre as políticas micênicos como Orchomenos, Gla e Tebas. Embora Tebas e Eleon tivessem um padrão de reocupação importante, mesmo no final do século III, c. 1170100 a.C., quando outros locais menores ao redor também começaram a subir, palácios deixaram de existir junto com a arte e costumes funerários.",
+   "depois": "entre Estados micênicos como Orcômeno, Gla e Tebas. Embora Tebas e Eleon mostrem uma reocupação importante ainda por volta de 1170–1100 a.C., quando outros locais menores ao redor também começaram a crescer, os palácios deixaram de existir, assim como sua arte e seus costumes funerários.",
+   "motivo": "datas grudadas; frase confusa"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "t",
+   "antes": "Helena de Tróia",
+   "depois": "Helena de Troia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "l/0",
+   "antes": "Helen, comumente conhecida como Helen de Tróia e às vezes como Helen de Esparta, é uma figura na mitologia grega que se diz ter sido a mulher mais bonita do mundo. Acreditava-se que ela fosse filha de Zeus por Leda ou Nemesis, e irmã de Clytemnestra, Castor, Pollux, Philonoe, Phoebe e Timandra. Ela foi casada com o rei Menelau de Esparta, que se tornou por ela o pai de Hermione, e, segundo outros, de Nicostratus também. Seu casamento com Paris de Tróia foi a causa mais imediata da Guerra de Tróia.",
+   "depois": "Helena, conhecida como Helena de Troia e às vezes como Helena de Esparta, é uma figura da mitologia grega que, segundo se dizia, foi a mulher mais bonita do mundo. Acreditava-se que fosse filha de Zeus com Leda ou com Nêmesis, e irmã de Clitemnestra, Castor, Pólux, Filonoé, Febe e Timandra. Foi casada com o rei Menelau de Esparta, com quem teve Hermíone e, segundo outros, também Nicóstrato. Seu casamento posterior com Páris, de Troia, foi a causa mais imediata da Guerra de Troia.",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "l/1",
+   "antes": "Elementos de sua biografia putativa vêm de antigos autores gregos e romanos, como Homero, Hesíodo, Eurípides, Virgílio e Ovídio. Na juventude, ela foi raptada por Teseu. Uma competição entre seus pretendentes por sua mão em casamento viu Menelaus sair vitorioso. Todos os pretendentes dela foram obrigados a fazer um juramento (conhecido como o Juramento de Tyndareus) prometendo fornecer assistência militar ao pretendente vencedor, se Helen fosse roubada dele. As obrigações do juramento precipitaram a Guerra de Tróia. Quando se casou com Menelau, ela ainda era muito jovem. Na maioria dos relatos, incluindo Homer, Helen finalmente se apaixonou por Paris e voluntariamente foi para Troy com ele, embora também haja histórias em que ela foi sequestrada.",
+   "depois": "Os elementos de sua suposta biografia vêm de autores gregos e romanos antigos, como Homero, Hesíodo, Eurípides, Virgílio e Ovídio. Na juventude, ela foi raptada por Teseu. Uma disputa entre seus pretendentes pela mão dela terminou com a vitória de Menelau. Todos os pretendentes foram obrigados a fazer um juramento (o Juramento de Tíndaro), prometendo dar ajuda militar ao vencedor se Helena lhe fosse roubada. As obrigações desse juramento desencadearam a Guerra de Troia. Quando se casou com Menelau, ela ainda era muito jovem. Na maioria dos relatos, inclusive em Homero, Helena acabou se apaixonando por Páris e foi com ele para Troia por vontade própria, embora também haja histórias em que foi raptada.",
+   "motivo": "nomes; falso cognato"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "l/2",
+   "antes": "As lendas de Helen durante seu tempo em Troy são contraditórias. Homer a retrata ambivalentemente, arrependida de sua escolha e maliciosa em suas tentativas de redimir sua imagem pública. Outros relatos têm uma Helen traiçoeira que simulou ritos de Bacchic e se alegrou com a carnificina que causou. Em algumas versões, Helen não chega em Troy, mas espera a guerra no Egito. Paris foi morta em ação, e no relato de Homero, Helen se reuniu com Menelau, embora outras versões da lenda a recontam subindo para o Olimpo. Um culto associado a ela desenvolveu-se na Laconia Helenística, tanto em Esparta quanto em outros lugares; em Terapne, ela compartilhou um santuário com Menelaus. Ela também era adorada em Ática e em Rodes.",
+   "depois": "As lendas sobre o tempo de Helena em Troia são contraditórias. Homero a retrata de modo ambivalente: arrependida da sua escolha e astuta nas tentativas de recuperar sua imagem pública. Outros relatos mostram uma Helena traiçoeira, que simulou ritos báquicos e se alegrou com a carnificina que causou. Em algumas versões, Helena nem chega a Troia e espera o fim da guerra no Egito. Páris morreu em combate e, no relato de Homero, Helena voltou para Menelau, embora outras versões contem que ela subiu ao Olimpo. Um culto a ela se desenvolveu na Lacônia helenística, em Esparta e em outros lugares; em Terapne, ela dividia um santuário com Menelau. Também era cultuada na Ática e em Rodes.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "l/3",
+   "antes": "As imagens de Helen começaram a aparecer no século VII aC.",
+   "depois": "As imagens de Helena começaram a aparecer no século VII a.C.",
+   "motivo": "nome; aC"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "l/3",
+   "antes": "(i. e., um sequestro forçado) por Paris. As falas de Christopher Marlowe de sua tragédia, Doutor Fausto (1604) são frequentemente citadas: \"Foi este o rosto que lançou mil navios / E queimou as torres sem top de Ilium?\"",
+   "depois": "(isto é, um rapto à força) por Páris. Os versos de Christopher Marlowe em sua tragédia Doutor Fausto (1604) são muito citados: \"Foi este o rosto que lançou mil navios / e incendiou as altíssimas torres de Ílion?\"",
+   "motivo": "tradução literal (topless = altíssimas)"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "f/Local da morte",
+   "antes": "Rhodes (de acordo com Pausanias)",
+   "depois": "Rodes (segundo Pausânias)",
+   "motivo": "nomes"
+  },
+  {
+   "id": "helen-of-troy",
+   "onde": "f/Cônjuge",
+   "antes": "Menelaus, Paris, Deiphobus",
+   "depois": "Menelau, Páris, Deífobo",
+   "motivo": "nomes"
+  },
+  {
+   "id": "jackie-coogan",
+   "onde": "l/0",
+   "antes": "O papel de Coogan no filme de Charlie Chaplin, The Kid (1921), fez dele uma das primeiras estrelas da história de Hollywood.",
+   "depois": "O papel-título de Coogan no filme de Charlie Chaplin O Garoto (The Kid, 1921) fez dele um dos primeiros astros mirins da história de Hollywood.",
+   "motivo": "omitido \"child\"; título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "jackie-coogan",
+   "onde": "l/1",
+   "antes": "processou sua mãe e seu padrasto por causa de seus ganhos desperdiçados no cinema",
+   "depois": "processou a mãe e o padrasto por terem esbanjado o que ele ganhara no cinema",
+   "motivo": "redação"
+  },
+  {
+   "id": "jackie-coogan",
+   "onde": "l/2",
+   "antes": "Coogan continuou a agir ao longo de sua vida, ganhando fama renovada na meia-idade retratando Tio Fester na série de televisão dos anos 1960 The Addams Family.",
+   "depois": "Coogan continuou atuando a vida toda e voltou à fama na meia-idade como o Tio Fester (no Brasil, Tio Chico) da série de televisão dos anos 1960 A Família Addams.",
+   "motivo": "falso cognato; nome brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "jackie-coogan",
+   "onde": "x/0/0",
+   "antes": "com a então esposa Betty Grable",
+   "depois": "com a então mulher, Betty Grable,",
+   "motivo": "redação"
+  },
+  {
+   "id": "maurice-tourneur",
+   "onde": "x/0/0",
+   "antes": "Nascido Maurice Félix Thomas no distrito de Épinettes, 17o distrito de Paris, seu pai era um atacadista.",
+   "depois": "Nasceu Maurice Félix Thomas no bairro de Épinettes, no 17º distrito de Paris, filho de um atacadista.",
+   "motivo": "frase solta"
+  },
+  {
+   "id": "maurice-tourneur",
+   "onde": "x/0/0",
+   "antes": "Eles tinham um filho, Jacques (1904-1977), que iria seguir seu pai",
+   "depois": "Tiveram um filho, Jacques (1904–1977), que seguiria o pai",
+   "motivo": "redação"
+  },
+  {
+   "id": "maurice-tourneur",
+   "onde": "f/Cônjuge",
+   "antes": "Fernande Petit Louise Lagrange",
+   "depois": "Fernande Petit, Louise Lagrange",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "milton-berle",
+   "onde": "l/0",
+   "antes": "Mendel Berlinger;;",
+   "depois": "Mendel Berlinger;",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "milton-berle",
+   "onde": "l/0",
+   "antes": "Como apresentador do Teatro Texaco Star da NBC (1948-1953)",
+   "depois": "Como apresentador do Texaco Star Theater, da NBC (1948–1953)",
+   "motivo": "nome de programa"
+  },
+  {
+   "id": "milton-berle",
+   "onde": "l/0",
+   "antes": "\"Mr. Televisão\"",
+   "depois": "\"Mr. Television\"",
+   "motivo": "meia-tradução"
+  },
+  {
+   "id": "milton-berle",
+   "onde": "f/Cônjuge",
+   "antes": "Joyce Mathews,, Ruth",
+   "depois": "Joyce Mathews, Ruth",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "nadar",
+   "onde": "l/0",
+   "antes": "Retratos fotográficos de Nadar são mantidos por muitas das grandes coleções nacionais de fotografias.",
+   "depois": "Retratos fotográficos de Nadar fazem parte de muitos dos grandes acervos nacionais de fotografia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nadar",
+   "onde": "x/0/0",
+   "antes": "algumas fontes afirmam",
+   "depois": "algumas fontes afirmem",
+   "motivo": "modo verbal"
+  },
+  {
+   "id": "nadar",
+   "onde": "x/0/1",
+   "antes": "Ele se apaixonou pelo grupo boêmio parisiense",
+   "depois": "Juntou-se ao grupo boêmio parisiense",
+   "motivo": "fell in with ≠ apaixonar-se"
+  },
+  {
+   "id": "nadar",
+   "onde": "x/0/1",
+   "antes": "Seus amigos escolheram um apelido para ele, talvez pelo hábito lúdico de adicionar \"dar\" ao final das palavras, Tournadar, que mais tarde se tornou Nadar.",
+   "depois": "Os amigos lhe deram o apelido Tournadar, talvez por seu hábito brincalhão de acrescentar \"dar\" ao fim das palavras; mais tarde ele virou Nadar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/0",
+   "antes": "da era do silêncio. Um grande sorteio de bilheteria",
+   "depois": "do cinema mudo. Grande atração de bilheteria",
+   "motivo": "tradução literal (box-office draw)"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/1",
+   "antes": "Talmadge é especialista em melodrama.",
+   "depois": "Talmadge especializou-se em melodramas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/1",
+   "antes": "ela também marcou triunfos artísticos",
+   "depois": "ela também obteve triunfos artísticos",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/2",
+   "antes": "dos anos 20. No entanto, no final da era silenciosa",
+   "depois": "dos anos 1920. No entanto, no fim do cinema mudo",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/2",
+   "antes": "Depois que seus dois falantes se mostraram",
+   "depois": "Depois que seus dois filmes falados se mostraram",
+   "motivo": "tradução literal (talkies)"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "l/2",
+   "antes": "ela se aposentou ainda uma mulher muito rica",
+   "depois": "ela se aposentou, ainda muito rica",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "x/0/0",
+   "antes": "Quando o contrato acabou, os Talmadges voltaram para Nova York. Em uma festa, Talmadge conheceu a Broadway e o produtor de cinema Joseph M. Schenck, um rico expositor que queria produzir seus próprios filmes. Imediatamente tomada por Talmadge, pessoal e profissionalmente, Schenck propôs casamento e um estúdio de produção.",
+   "depois": "Quando seu contrato terminou, a família Talmadge voltou para Nova York. Numa festa, Talmadge conheceu o produtor de teatro e cinema Joseph M. Schenck, um rico exibidor que queria produzir seus próprios filmes. Imediatamente encantado por Talmadge, pessoal e profissionalmente, Schenck lhe propôs casamento e um estúdio de produção.",
+   "motivo": "frase absurda; sujeito trocado"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "x/0/0",
+   "antes": "controlou e alimentou sua carreira",
+   "depois": "controlou e impulsionou sua carreira",
+   "motivo": "redação"
+  },
+  {
+   "id": "norma-talmadge",
+   "onde": "f/Local de nascimento",
+   "antes": "Cidade de Jersey",
+   "depois": "Jersey City",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "paul-muni",
+   "onde": "l/1",
+   "antes": "Muni muitas vezes desempenhou personagens poderosos",
+   "depois": "Muni muitas vezes interpretou personagens fortes",
+   "motivo": "redação"
+  },
+  {
+   "id": "paul-muni",
+   "onde": "l/2",
+   "antes": "a Copa Volpi de Melhor Ator",
+   "depois": "a Taça Volpi de melhor ator",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "paul-muni",
+   "onde": "l/2",
+   "antes": "ganhou o Tony Award de Melhor Ator em uma peça",
+   "depois": "ganhou o prêmio Tony de melhor ator em peça",
+   "motivo": "redação"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "t",
+   "antes": "Reincarnação",
+   "depois": "Reencarnação",
+   "motivo": "grafia"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "l/1",
+   "antes": "e os povos indígenas das Américas e dos aborígenes australianos (embora a maioria acredite em um mundo pós-vida ou espírito)",
+   "depois": "e entre povos indígenas das Américas e aborígenes australianos (embora a maioria acredite numa vida após a morte ou num mundo dos espíritos)",
+   "motivo": "redação"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "l/2",
+   "antes": "seguidores históricos e contemporâneos do Catharismo, Alawitas, Judaísmo Hassídico, Druso, Cabalística, Rastafarianos e Rosacruzes",
+   "depois": "seguidores históricos e contemporâneos do catarismo, alauítas, judeus hassídicos, drusos, cabalistas, rastafáris e rosa-cruzes",
+   "motivo": "nomes"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/1",
+   "antes": "e entrou na língua inglesa",
+   "depois": "e entrou no vocabulário inglês",
+   "motivo": "redação"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/2",
+   "antes": "O grego equivalente à reencarnação, metempsicose (é), deriva de meta ('mudança') e ('colocar uma alma'), um termo atribuído a Pitágoras. Outro termo grego usado às vezes como sinônimo é palingênese, \"nascer de novo\".",
+   "depois": "O equivalente grego de reencarnação, metempsicose, deriva de meta (\"mudança\") e empsykhoun (\"colocar uma alma\"), termo atribuído a Pitágoras. Outro termo grego às vezes usado como sinônimo é palingênese, \"nascer de novo\".",
+   "motivo": "restos de código; palavra faltando"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/3",
+   "antes": "Punarjanman (é, \"renascimento, transmigração\"), é discutido nos textos antigos em sânscrito do hinduísmo, budismo e jainismo, com muitos termos alternativos, como punarāvṛtti (é), punarājāti (é), punarjīvātu (é), punarbhava (é), āgati-gati (é-é, comum no texto pali budista), nibapatin (é up). Essas religiões acreditam que a reencarnação é cíclica e uma Saṃsāra sem fim",
+   "depois": "Punarjanman (\"renascimento, transmigração\") é discutido nos textos antigos em sânscrito do hinduísmo, do budismo e do jainismo, com muitos termos alternativos, como punarāvṛtti, punarājāti, punarjīvātu, punarbhava e āgati-gati (este comum nos textos budistas em páli). Essas religiões acreditam que a reencarnação é cíclica, um saṃsāra sem fim",
+   "motivo": "restos de código"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/4",
+   "antes": "Gilgulei Ha Neshamot (é é) é o conceito",
+   "depois": "Gilgulei Ha Neshamot é o conceito",
+   "motivo": "restos de código"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/4",
+   "antes": "entre os judeus Ashkenazi",
+   "depois": "entre os judeus asquenazes",
+   "motivo": "nome português"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/0/4",
+   "antes": "A reencarnação Cabalística diz que os humanos reencarnam apenas para os humanos",
+   "depois": "Segundo a cabala, os humanos reencarnam apenas como humanos",
+   "motivo": "redação"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/1/0",
+   "antes": "também são relatados por terem ensinado",
+   "depois": "teriam ensinado",
+   "motivo": "redação"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/2/0",
+   "antes": "meio do primeiro milênio aC. As primeiras referências textuais à idéia de reencarnação aparecem nos Rigveda, Yajurveda e Upanishads",
+   "depois": "meio do primeiro milênio a.C. As primeiras referências textuais à ideia de reencarnação aparecem no Rigveda, no Yajurveda e nos Upanishads",
+   "motivo": "aC; ortografia"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/2/1",
+   "antes": "A idéia de reencarnação",
+   "depois": "A ideia de reencarnação",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/2/1",
+   "antes": "de maneira \"ou\" e desproporcional",
+   "depois": "de modo binário (\"ou um, ou outro\") e desproporcional",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/2/2",
+   "antes": "meados do primeiro milênio aC",
+   "depois": "meados do primeiro milênio a.C.",
+   "motivo": "aC"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/4/0",
+   "antes": "A discussão grega sobre o conceito data do século VI aC. Um pensador grego conhecido por ter considerado o renascimento é o Pereces de Syros (fl. 540 a.C.). Seu contemporâneo Pitágoras (c. 570 c. 495 a.C.)",
+   "depois": "A discussão grega sobre o conceito data do século VI a.C. Um pensador grego conhecido por ter considerado o renascimento é Ferécides de Siros (ativo por volta de 540 a.C.). Seu contemporâneo Pitágoras (c. 570 – c. 495 a.C.)",
+   "motivo": "nome; datas"
+  },
+  {
+   "id": "reincarnation",
+   "onde": "x/4/0",
+   "antes": "era aluno de Pherecydes, outras que Pitágoras assumiu a idéia de reencarnação da doutrina do Orfismo, uma religião trácio",
+   "depois": "era aluno de Ferécides; outras, que Pitágoras tirou a ideia de reencarnação da doutrina do orfismo, uma religião trácia",
+   "motivo": "nome; concordância"
+  },
+  {
+   "id": "scythians",
+   "onde": "t",
+   "antes": "Cítias",
+   "depois": "Citas",
+   "motivo": "nome português"
+  },
+  {
+   "id": "scythians",
+   "onde": "l/1",
+   "antes": "Com a habilidade de montar a guerra, os citas deslocaram os agatirsi",
+   "depois": "Hábeis na guerra a cavalo, os citas substituíram os agatirsos",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "scythians",
+   "onde": "l/2",
+   "antes": "para a estepe pontica, e mais tarde foram conquistados pelos sarmatianos",
+   "depois": "para a estepe pôntica, e mais tarde foram conquistados pelos sármatas",
+   "motivo": "acento; nome"
+  },
+  {
+   "id": "scythians",
+   "onde": "l/2",
+   "antes": "No século III dC",
+   "depois": "No século III d.C.",
+   "motivo": "dC"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/0/0",
+   "antes": "O nome é derivado do endonimo cita, que foi derivado da raiz proto-indo-europeia (s)kewd-,. Este nome era semanticamente semelhante ao endônimo dos Sauromatians",
+   "depois": "O nome vem do nome que os citas davam a si mesmos, *Skuδa (\"arqueiros\"), derivado da raiz proto-indo-europeia *(s)kewd- (\"atirar, lançar\"). Esse nome tinha sentido semelhante ao do nome próprio dos sauromatas",
+   "motivo": "palavras faltando (base)"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/0/1",
+   "antes": "A partir deste termo anterior foram derivados: * a designação acadiana dos citas: **, **, **, ** e; * o nome hebraico (é), que através de um erro escriba foi corrompido para (é); * e o nome grego antigo, a partir do qual foi derivado o nome latino Scythae, que por sua vez deu o nome Inglês.",
+   "depois": "",
+   "motivo": "lista com termos faltando"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/0/2",
+   "antes": "O nome urartiano para os citas poderia ter sido.",
+   "depois": "",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/0/3",
+   "antes": "Devido a uma mudança de som de /é/ para comumente atestado na família de línguas iranianas orientais a que pertenciam os citas, o nome evoluiu para, que foi gravado em grego antigo como, em que o sufixo de formação plural grega foi adicionado ao nome. O nome do rei Scyles do século V a.C. representou esta forma posterior.",
+   "depois": "",
+   "motivo": "frase com termos faltando"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/1/h",
+   "antes": "Cítias propriamente ditas",
+   "depois": "Os citas propriamente ditos",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/1/0",
+   "antes": "O nome \"Citanos\" foi inicialmente usado por autores antigos para designar especificamente o povo iraniano que viveu na Estepe Pôntica entre o Danúbio e os rios Don.",
+   "depois": "O nome \"citas\" foi usado de início pelos autores antigos para designar especificamente o povo iraniano que viveu na estepe pôntica, entre os rios Danúbio e Don.",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/1/1",
+   "antes": "o termo \"Citanos\" é usado em seu sentido original como um nome estritamente para o povo iraniano que viveu nas estepes do Pontic e da Crimeia, entre os rios Danúbio e Don, dos séculos VII a 3 a.C..",
+   "depois": "o termo \"citas\" é usado em seu sentido original, apenas para o povo iraniano que viveu na estepe pôntica e na Crimeia, entre os rios Danúbio e Don, do século VII ao III a.C.",
+   "motivo": "nome; inglês; séculos"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/0",
+   "antes": "No período helenístico, autores como Hecataeus de Mileto, mas às vezes estendevam a designação \"Citanos\"",
+   "depois": "Autores antigos como Hecateu de Mileto às vezes estendiam a designação \"citas\"",
+   "motivo": "frase quebrada; nome"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/1",
+   "antes": "Este amplo uso do termo \"Scythian\" tem sido criticado por agrupar várias populações heterogêneas pertencentes a diferentes culturas, e, portanto, levando a vários erros na cobertura das várias culturas guerreiras-nômades da Idade do Ferro - período Eurasian Steppe. Portanto, o uso estreito do termo \"Scythian\" como denotando especificamente as pessoas que dominaram a estepe pontiana entre os séculos VII e 3 a.C. é preferido por citas como Askold Ivantchik.",
+   "depois": "Esse uso amplo do termo \"cita\" tem sido criticado por agrupar populações heterogêneas, de culturas diferentes, o que gera vários erros no estudo das culturas nômades guerreiras da estepe eurasiática na Idade do Ferro. Por isso, estudiosos dos citas como Askold Ivantchik preferem o uso restrito do termo \"cita\", para designar especificamente o povo que dominou a estepe pôntica entre os séculos VII e III a.C.",
+   "motivo": "inglês; \"citas\" por estudiosos"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/2",
+   "antes": "Dentro deste amplo uso, os citas que viviam nas estepes ponticas são às vezes referidos como.",
+   "depois": "",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/3",
+   "antes": "preferem usar o termo \"Scytho-Siberians\"",
+   "depois": "preferem usar o termo \"cito-siberianos\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/3",
+   "antes": "a tríade cita, que é de armas distintas, chicotes de cavalos e a arte do \"Estilo Animal\".",
+   "depois": "a \"tríade cita\": armas características, arreios de cavalo e objetos decorados no \"estilo animal\".",
+   "motivo": "tradução errada (horse harness)"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/4",
+   "antes": "O termo \"Scytho-Siberian\" também foi criticado",
+   "depois": "O termo \"cito-siberiano\" também foi criticado",
+   "motivo": "inglês"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/2/4",
+   "antes": "incluindo aqueles que não faziam parte de nenhum cita ou Saka. Os estudiosos Nicola Di Cosmo e Andrzej Rozwadowski preferem o uso do termo \"Nomadic precoce\"",
+   "depois": "inclusive os que não eram citas nem sakas. Os estudiosos Nicola Di Cosmo e Andrzej Rozwadowski preferem o termo \"primeiros nômades\" (Early Nomadic)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/3/h",
+   "antes": "Saka.",
+   "depois": "Sakas",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/3/0",
+   "antes": "especificamente se referiam aos citas pônticos como (é é é é é é; ), o nome",
+   "depois": "chamavam os citas pônticos de \"sakas que vivem além do mar\", o nome",
+   "motivo": "restos de código; base"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/3/0",
+   "antes": "no primeiro milênio aC",
+   "depois": "no primeiro milênio a.C.",
+   "motivo": "aC"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/4/h",
+   "antes": "Cimérios.",
+   "depois": "Cimérios",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/5/0",
+   "antes": "Existem duas fontes principais de informação sobre os citas históricos: * Textos cuneiformes acadianos da Mesopotâmia que lidam com a história citas do início do século VII aC; * e fontes greco-romanas que cobrem toda a história citas, mais proeminentemente aqueles escritos por Heródoto de Halicarnasso, que são menos confiáveis porque a informação que eles contêm é misturada com contos populares e construções aprendidas de historiadores.",
+   "depois": "Há duas fontes principais de informação sobre os citas históricos: os textos cuneiformes acadianos da Mesopotâmia, que tratam da história cita a partir do início do século VII a.C., e as fontes greco-romanas, que cobrem toda a história cita, sobretudo as obras de Heródoto de Halicarnasso; estas são menos confiáveis, porque misturam suas informações com contos populares e construções eruditas dos historiadores.",
+   "motivo": "marcas de lista; redação"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/6/h",
+   "antes": "Período proto-citado",
+   "depois": "Período protocita",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/6/0",
+   "antes": "incluindo cimérios, sauromatianos e sarmatianos, em direção ao oeste em direção ao Sudeste e Europa Central do primeiro milênio aC ao primeiro milênio dC.",
+   "depois": "incluindo cimérios, sauromatas e sármatas, rumo ao oeste, para o sudeste e o centro da Europa, do primeiro milênio a.C. ao primeiro milênio d.C.",
+   "motivo": "redação; nomes"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/6/1",
+   "antes": "Os citas já estavam familiarizados com a qualidade da ourivesaria e sofisticada fundição de bronze neste momento, como atestado por peças de ouro encontradas no século VIII aC Aržan-1 kurgan.",
+   "depois": "Nessa época os citas já dominavam a ourivesaria de qualidade e a fundição sofisticada do bronze, como atestam as peças de ouro encontradas no kurgan (túmulo) Aržan-1, do século VIII a.C.",
+   "motivo": "redação"
+  },
+  {
+   "id": "scythians",
+   "onde": "f/Capital",
+   "antes": "Kamianka (c. 6th century BC–c. 200 BC)",
+   "depois": "Kamianka (c. século VI a.C. – c. 200 a.C.)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "stanley-kramer",
+   "onde": "l/0",
+   "antes": "(29 de setembro de 1913, 19 de fevereiro de 2001) foi um diretor e produtor de cinema americano, responsável por fazer muitos dos mais famosos filmes de Hollywood. (ele chamou seus filmes de dramas pesados) e um ícone liberal do cinema.",
+   "depois": "(29 de setembro de 1913 – 19 de fevereiro de 2001) foi um diretor e produtor de cinema americano, responsável por muitos dos mais famosos \"filmes de mensagem\" de Hollywood (ele os chamava de \"dramas pesados\"), e um ícone do cinema liberal.",
+   "motivo": "frase quebrada (base)"
+  },
+  {
+   "id": "stanley-kramer",
+   "onde": "l/0",
+   "antes": "It's a Mad, Mad, Mad World",
+   "depois": "It's a Mad, Mad, Mad, Mad World",
+   "motivo": "título incompleto (base)"
+  },
+  {
+   "id": "stanley-kramer",
+   "onde": "l/1",
+   "antes": "mais pugnaz do que",
+   "depois": "mais combativo do que",
+   "motivo": "redação"
+  },
+  {
+   "id": "stanley-kramer",
+   "onde": "l/2",
+   "antes": "membro do júri do 3o Festival",
+   "depois": "membro do júri do 3º Festival",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "stanley-kramer",
+   "onde": "l/2",
+   "antes": "para ser concedido a destinatários cujo trabalho",
+   "depois": "para premiar pessoas cujo trabalho",
+   "motivo": "redação"
+  },
+  {
+   "id": "stele",
+   "onde": "t",
+   "antes": "Stele",
+   "depois": "Estela",
+   "motivo": "nome português"
+  },
+  {
+   "id": "stele",
+   "onde": "l/0",
+   "antes": "Uma estela ou estela é uma pedra",
+   "depois": "Uma estela é uma pedra",
+   "motivo": "repetição"
+  },
+  {
+   "id": "stele",
+   "onde": "l/1",
+   "antes": "Stelae foram criadas por muitas razões.",
+   "depois": "As estelas foram criadas por muitas razões.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "stele",
+   "onde": "l/1",
+   "antes": "Estelas como lajes de pedra também seriam usadas como avisos do governo grego e romano antigo ou como marcadores de fronteira para marcar fronteiras ou linhas de propriedade.",
+   "depois": "Lajes de pedra desse tipo também eram usadas para avisos públicos dos governos da Grécia e da Roma antigas, ou como marcos de fronteira e de divisas de propriedades.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stele",
+   "onde": "l/1",
+   "antes": "nos locais de ações notáveis dos participantes em batalha",
+   "depois": "nos locais de ações notáveis da batalha",
+   "motivo": "redação"
+  },
+  {
+   "id": "stele",
+   "onde": "l/2",
+   "antes": "Uma lápide ocidental tradicional (pedra, lápide, lápide ou marcador) pode tecnicamente ser considerada o equivalente moderno de estelas antigas, embora o termo seja muito raramente aplicado dessa maneira.",
+   "depois": "A lápide tradicional do Ocidente pode, tecnicamente, ser considerada o equivalente moderno das estelas antigas, embora o termo raramente seja usado assim.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "stele",
+   "onde": "l/2",
+   "antes": "e as palavras \"estele\" e \"stelae\" são mais consistentemente aplicadas",
+   "depois": "e a palavra \"estela\" é aplicada com mais regularidade",
+   "motivo": "inglês"
+  },
+  {
+   "id": "stele",
+   "onde": "x/0/0",
+   "antes": "Stelae também tem sido usado para publicar",
+   "depois": "As estelas também foram usadas para publicar",
+   "motivo": "inglês; concordância"
+  },
+  {
+   "id": "stele",
+   "onde": "x/0/0",
+   "antes": "Eles foram amplamente utilizados",
+   "depois": "Foram amplamente utilizadas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "tallulah-bankhead",
+   "onde": "l/0",
+   "antes": "Principalmente uma atriz do palco, Bankhead",
+   "depois": "Sobretudo atriz de teatro, Bankhead",
+   "motivo": "redação"
+  },
+  {
+   "id": "tallulah-bankhead",
+   "onde": "l/0",
+   "antes": "Ela também teve uma breve, mas bem sucedida carreira",
+   "depois": "Também teve uma carreira breve, mas bem-sucedida,",
+   "motivo": "redação"
+  },
+  {
+   "id": "tallulah-bankhead",
+   "onde": "l/0",
+   "antes": "Ela foi postumamente introduzida no",
+   "depois": "Foi incluída postumamente no",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "tallulah-bankhead",
+   "onde": "l/2",
+   "antes": "Bankhead era uma usuária de álcool e drogas, ela fumava 120 cigarros por dia e falava abertamente sobre seus vícios. Ela também teve uma série de relações sexuais com homens e mulheres.",
+   "depois": "Bankhead bebia e usava drogas; dizia-se que fumava 120 cigarros por dia, e falava abertamente sobre seus vícios. Teve também uma série de relacionamentos com homens e com mulheres.",
+   "motivo": "redação; \"reportedly\""
+  },
+  {
+   "id": "theseus",
+   "onde": "l/0",
+   "antes": "Teseu () foi",
+   "depois": "Teseu foi",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/1",
+   "antes": "Ele é criado por sua mãe, Aethra,",
+   "depois": "É criado pela mãe, Etra,",
+   "motivo": "nome"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/1",
+   "antes": "ele descobre que Aegeus é casado com Medea (ex-esposa de Jason)",
+   "depois": "descobre que Egeu está casado com Medeia (ex-mulher de Jasão)",
+   "motivo": "nomes"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/2",
+   "antes": "A lenda mais famosa sobre Teseu é a sua morte do Minotauro, meio homem e meio touro. Ele então vai unir Ática sob o domínio ateniense: o sínoikismos ('morando juntos').",
+   "depois": "A lenda mais famosa sobre Teseu é a da morte do Minotauro, meio homem e meio touro, por suas mãos. Depois ele une a Ática sob o domínio ateniense: o sinecismo (\"morar juntos\").",
+   "motivo": "sentido; nome"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/2",
+   "antes": "Pausanias relata que depois de sinoikismos, Teseu estabeleceu um culto de Afrodite (Afrodite de todo o povo)",
+   "depois": "Pausânias relata que, depois do sinecismo, Teseu instituiu um culto a Afrodite Pandemos (\"Afrodite de todo o povo\")",
+   "motivo": "nomes; palavra faltando"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/3",
+   "antes": "A vida de Teseu de Plutarco faz uso de relatos variados da morte do Minotauro, da fuga de Teseu, e seu envolvimento romântico com a traição de Ariadne, filha do rei Minos.",
+   "depois": "A Vida de Teseu, de Plutarco, recorre a relatos variados da morte do Minotauro, da fuga de Teseu e de seu romance com Ariadne, filha do rei Minos, a quem depois traiu.",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/4",
+   "antes": "O propósito declarado de Plutarco é construir uma vida que se assemelha à Vida de Rômulo, o mito fundador de Roma. As fontes de Plutarco, nem todos cujos textos sobreviveram independentemente, incluem Pherecydes (meados do século V aC), Demônio (c. 400 a.C.), Philochorus e Cleidemus (ambos do quarto século aC).",
+   "depois": "O propósito declarado de Plutarco é compor uma vida paralela à Vida de Rômulo, sobre o fundador mítico de Roma. As fontes de Plutarco, nem todas com textos que sobreviveram, incluem Ferécides (meados do século V a.C.), Demon (c. 400 a.C.), Filócoro e Clidemo (ambos do século IV a.C.).",
+   "motivo": "nomes (\"Demônio\" = Demon); aC"
+  },
+  {
+   "id": "theseus",
+   "onde": "l/4",
+   "antes": "ou possivelmente como rei no século VIII ou 9 a.C..",
+   "depois": "talvez como rei no século VIII ou IX a.C.",
+   "motivo": "séculos; ponto duplo"
+  },
+  {
+   "id": "theseus",
+   "onde": "f/Local de nascimento",
+   "antes": "Troezen",
+   "depois": "Trezena",
+   "motivo": "nome português"
+  },
+  {
+   "id": "theseus",
+   "onde": "f/Local da morte",
+   "antes": "Skyros",
+   "depois": "Esquiros",
+   "motivo": "nome português"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "l/0",
+   "antes": "roteirista, artista vaudeville, e show de carnaval e artista de circo. Dirigiu vários filmes de vários gêneros",
+   "depois": "roteirista e artista de vaudeville, de parques de diversões itinerantes e de circo. Dirigiu filmes de vários gêneros",
+   "motivo": "tradução literal (carnival)"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "l/1",
+   "antes": "pelas eras do cinema silencioso e sonoro",
+   "depois": "pelas eras do cinema mudo e do falado",
+   "motivo": "redação"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "x/0/0",
+   "antes": "forneceu à família uma família de classe média e batista. O tio de Browning, o astro de beisebol Pete \"Louisville Slugger\" Browning viu seu apelido conferido ao icônico taco de beisebol.",
+   "depois": "garantiu à família uma vida de classe média, num lar batista. O apelido do tio de Browning, o astro do beisebol Pete Browning, \"Louisville Slugger\", acabou dando nome ao famoso taco de beisebol.",
+   "motivo": "frase absurda"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "x/1/0",
+   "antes": "pelo circo e pela vida de carnaval quando criança",
+   "depois": "pelo circo e pela vida dos parques itinerantes desde criança",
+   "motivo": "carnival ≠ carnaval"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "x/2/h",
+   "antes": "Ator de cinema: 1909-13",
+   "depois": "Ator de cinema: 1909–1913",
+   "motivo": "datas"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "x/2/0",
+   "antes": "depois de 13 anos atuando em carnavais e circuitos de vaudeville",
+   "depois": "depois de 13 anos atuando em parques itinerantes e circuitos de vaudeville",
+   "motivo": "carnival ≠ carnaval"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "x/2/0",
+   "antes": "quando ele se apresentou com o diretor",
+   "depois": "quando trabalhou com o diretor",
+   "motivo": "redação"
+  },
+  {
+   "id": "tod-browning",
+   "onde": "f/Ocupação",
+   "antes": "Ator, diretor, roteirista, vaudevillian, comediante, carnaval/trabalhador de espetáculos",
+   "depois": "Ator, diretor, roteirista, artista de vaudeville, comediante, artista de parques itinerantes",
+   "motivo": "inglês; carnival"
+  },
+  {
+   "id": "twelve-olympians",
+   "onde": "t",
+   "antes": "Doze atletas olímpicos",
+   "depois": "Doze deuses olímpicos",
+   "motivo": "título absurdo"
+  },
+  {
+   "id": "twelve-olympians",
+   "onde": "l/0",
+   "antes": "Na religião e mitologia gregas antigas, os doze Olimpianos são as principais divindades do panteão grego, comumente considerados Zeus, Poseidon, Hera, Deméter, Afrodite, Atena, Artemis, Apolo, Ares, Hefesto, Hermes, e Hestia ou Dionísio. Eles eram chamados de Olimpianos porque, de acordo com a tradição, eles residiam no Monte Olimpo.",
+   "depois": "Na religião e na mitologia da Grécia antiga, os doze deuses olímpicos são as principais divindades do panteão grego, que em geral se considera serem Zeus, Poseidon, Hera, Deméter, Afrodite, Atena, Ártemis, Apolo, Ares, Hefesto, Hermes e Héstia ou Dionísio. Eram chamados de olímpicos porque, segundo a tradição, moravam no monte Olimpo.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "twelve-olympians",
+   "onde": "l/1",
+   "antes": "Além dos doze Olimpianos, havia muitos outros grupos de cultos de doze deuses.",
+   "depois": "Além dos doze olímpicos, havia muitos outros grupos de doze deuses cultuados.",
+   "motivo": "redação"
+  },
+  {
+   "id": "twelve-olympians",
+   "onde": "x/0/h",
+   "antes": "Olimpianos.",
+   "depois": "Os olímpicos",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "twelve-olympians",
+   "onde": "x/0/0",
+   "antes": "Os Olimpianos são uma raça de divindades, consistindo principalmente de uma terceira e quarta geração de seres imortais, adorados como os principais deuses do panteão grego e assim chamados por causa de sua residência no topo do Monte Olimpo. Eles ganharam sua supremacia em uma guerra de deuses de dez anos, na qual Zeus levou seus irmãos à vitória sobre a geração anterior de seres imortais governantes, os Titãs, filhos das divindades primordiais Gaia e Urano. Eram uma família de deuses, o mais importante consistindo da primeira geração de atletas olímpicos, descendentes dos Titãs Cronus e Rhea: Zeus, Poseidon, Hera, Demeter e Hestia, juntamente com a principal descendência de Zeus: Afrodite, Atena, Artemis, Apolo, Ares, Hefesto, Hermes e Dionísio. Embora Hades fosse uma divindade importante no panteão grego e fosse irmão de Zeus e da outra primeira geração de atletas olímpicos, seu reino estava longe do Olimpo no submundo, e assim ele não era geralmente considerado um dos atletas olímpicos. Deuses olímpicos podem ser contrastados com deuses ctônicos, incluindo Hades e sua esposa Perséfone, por meio de sacrifício, este último recebendo sacrifícios em um botros (é, \"coco\") ou megaron (é, \"câmara afundada\") ao invés de um altar.",
+   "depois": "Os olímpicos são uma raça de divindades, formada sobretudo pela terceira e quarta gerações de seres imortais, cultuados como os principais deuses do panteão grego e assim chamados por morarem no alto do monte Olimpo. Conquistaram a supremacia numa guerra de dez anos entre deuses, na qual Zeus levou os irmãos à vitória sobre a geração anterior de imortais que governava o mundo, os Titãs, filhos das divindades primordiais Gaia e Urano. Eram uma família de deuses; os mais importantes eram a primeira geração de olímpicos, filhos dos Titãs Cronos e Reia — Zeus, Poseidon, Hera, Deméter e Héstia —, além dos principais filhos de Zeus: Afrodite, Atena, Ártemis, Apolo, Ares, Hefesto, Hermes e Dionísio. Embora Hades fosse uma divindade importante do panteão grego e irmão de Zeus e dos outros olímpicos da primeira geração, seu reino, o mundo subterrâneo, ficava longe do Olimpo, e por isso ele geralmente não era contado entre os olímpicos. Os deuses olímpicos se distinguem dos deuses ctônicos, como Hades e sua mulher, Perséfone, pela forma do sacrifício: estes recebiam oferendas num bothros (\"cova\") ou num megaron (\"câmara subterrânea\"), e não num altar.",
+   "motivo": "\"atletas olímpicos\"; \"coco\" (bothros = cova); restos de código"
+  },
+  {
+   "id": "aristotelianism",
+   "onde": "l/1",
+   "antes": "Avicena e Averroes traduziram as obras de Aristóteles para o árabe e sob elas,",
+   "depois": "Avicena e Averróis traduziram as obras de Aristóteles para o árabe e, com eles,",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "aristotelianism",
+   "onde": "l/2",
+   "antes": "baseou seu Guia para os Perplexos nele e isso se tornou",
+   "depois": "baseou nele seu Guia dos Perplexos, que se tornou",
+   "motivo": "título usual; redação"
+  },
+  {
+   "id": "aristotelianism",
+   "onde": "l/2",
+   "antes": "não foi até as traduções latinas do século XII e o surgimento do escolástico que as obras",
+   "depois": "foi só com as traduções latinas do século XII e o surgimento da escolástica que as obras",
+   "motivo": "redação"
+  },
+  {
+   "id": "aristotelianism",
+   "onde": "l/3",
+   "antes": "ainda influência de Hegel é muitas vezes considerado como uma grande fonte",
+   "depois": "ainda assim, a influência de Hegel é muitas vezes considerada uma grande fonte",
+   "motivo": "redação"
+  },
+  {
+   "id": "aristotelianism",
+   "onde": "l/4",
+   "antes": "pode aparecer completamente aristotélica",
+   "depois": "pode parecer inteiramente aristotélica",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "l/0",
+   "antes": "Os conspiradores, numerados em 60 indivíduos e liderados por Marcus Junius Brutus, Gaius Cassius Longinus e Decimus Junius Brutus Albinus,",
+   "depois": "Os conspiradores, cerca de 60, liderados por Marco Júnio Bruto, Caio Cássio Longino e Décimo Júnio Bruto Albino,",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "l/0",
+   "antes": "afirmando que a acumulação de autoridade política ao longo da vida por César",
+   "depois": "afirmando que o acúmulo vitalício de poder político por César",
+   "motivo": "redação"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "l/0",
+   "antes": "marcando o início da era Principado",
+   "depois": "marcando o início do Principado",
+   "motivo": "redação"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "x/0/0",
+   "antes": "as \"três últimas palhas\" no que diz respeito a alguns romanos",
+   "depois": "as \"gotas d'água\", aos olhos de alguns romanos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "f/Data",
+   "antes": "15 March 44 BC; ago",
+   "depois": "15 de março de 44 a.C.",
+   "motivo": "inglês; lixo"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "l/0",
+   "antes": "Ateneu de Naucratis (ou Né, Athēnaios Naukrat Às ou Naukratios;) foi um antigo retórico e gramático grego, florescendo no final do século II e início do século III dC.",
+   "depois": "Ateneu de Náucratis foi um retórico e gramático grego antigo, que viveu no final do século II e início do século III d.C.",
+   "motivo": "lixo; dC"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "l/1",
+   "antes": "apenas os 15 volumes de Deipnosophistae sobrevivem",
+   "depois": "só sobreviveram os 15 livros do Deipnosophistae",
+   "motivo": "redação"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "x/0/0",
+   "antes": "É uma imensa loja de informações, principalmente sobre assuntos relacionados com cozinheiros famosos, jantares, mas também contendo comentários sobre música, músicas, danças",
+   "depois": "É um imenso repositório de informações, principalmente sobre cozinheiros famosos e banquetes, mas também com comentários sobre música, canções, danças",
+   "motivo": "tradução literal (store-house)"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "x/0/0",
+   "antes": "são referidos por Athenaeus; um de seus personagens (não necessariamente para ser identificado com o próprio autor histórico) se orgulha de ter lido 800 peças da comédia média ateniense sozinho. Se não fosse por Athenaeus,",
+   "depois": "são citados por Ateneu; um de seus personagens (que não deve necessariamente ser identificado com o próprio autor) se gaba de ter lido 800 peças só da Comédia Média ateniense. Se não fosse por Ateneu,",
+   "motivo": "nome; sentido"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "x/0/0",
+   "antes": "sobrevive em 3,63.",
+   "depois": "sobrevive no trecho 3.63.",
+   "motivo": "redação"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "f/Nascimento",
+   "antes": "Late 2nd century AD",
+   "depois": "Fim do século II d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "athenaeus",
+   "onde": "f/Morte",
+   "antes": "Early 3rd century AD",
+   "depois": "Início do século III d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "blake-edwards",
+   "onde": "l/0",
+   "antes": "Muitas vezes pensado como principalmente um diretor de comédias, ele também dirigiu vários filmes de drama, musicais e detetives.",
+   "depois": "Embora seja muitas vezes visto sobretudo como diretor de comédias, também dirigiu dramas, musicais e filmes policiais.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "blake-edwards",
+   "onde": "l/0",
+   "antes": "Ele recebeu um Oscar Honorário em reconhecimento de sua escrita, dirigindo e produzindo um extraordinário trabalho para a tela.",
+   "depois": "Recebeu um Oscar honorário em reconhecimento a sua extraordinária obra como roteirista, diretor e produtor.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "blake-edwards",
+   "onde": "l/1",
+   "antes": "começou a escrever roteiros e roteiros de rádio",
+   "depois": "começou a escrever roteiros de cinema e de rádio",
+   "motivo": "repetição"
+  },
+  {
+   "id": "blake-edwards",
+   "onde": "l/1",
+   "antes": "Breakfast at Tiffany's (1961), Days of Wine and Roses (1962), A Shot in the Dark (1964), A Grande Raça (1965), 10 (1979), Victor / Vitória (1982), Blind Date (1987), e a série de filmes de enorme sucesso Pantera Rosa",
+   "depois": "Bonequinha de Luxo (1961), Vício Maldito (1962), Um Tiro no Escuro (1964), A Corrida do Século (1965), Mulher Nota 10 (1979), Victor ou Vitória? (1982), Encontro às Escuras (1987) e a série de enorme sucesso A Pantera Cor-de-Rosa",
+   "motivo": "títulos brasileiros (pt.wikipedia); \"A Grande Raça\" era tradução literal"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/0",
+   "antes": "(nascida Kathleen Morrison, 19 de agosto",
+   "depois": "(nascida Kathleen Morrison; 19 de agosto",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/0",
+   "antes": "ajudou a popularizar o corte de cabelo.",
+   "depois": "ajudou a popularizar o cabelo curto \"à la garçonne\".",
+   "motivo": "palavra faltando (bobbed haircut)"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/1",
+   "antes": "30 são existentes em sua totalidade",
+   "depois": "30 sobrevivem completos",
+   "motivo": "redação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/1",
+   "antes": "Suas duas primeiras fotos falantes, Olhos e Medo e Tolos Irlandeses Sorridentes, ambos de 1929, estão perdidos, além dos discos da trilha sonora do Vitaphone. O que talvez tenha sido seu filme mais celebrado, Juventude Flamejante (1923), agora está perdido também, com apenas um filme de 11 minutos sobrevivendo.",
+   "depois": "Seus dois primeiros filmes falados, Smiling Irish Eyes e Footlights and Fools, ambos de 1929, estão perdidos; restam só os discos Vitaphone da trilha sonora. O que talvez tenha sido seu filme mais celebrado, Flaming Youth (1923), também está quase todo perdido: sobrevive apenas um rolo de 11 minutos.",
+   "motivo": "títulos inventados; \"fotos falantes\""
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/2",
+   "antes": "Moore fez um hiato de atuar entre 1929 e 1933, assim como o som estava sendo adicionado aos filmes. Depois que ela voltou, suas últimas quatro imagens sonoras, O Poder e a Glória (1933), Registro Social (1934), Sucesso a Qualquer Preço (1934) e A Carta Escarlate (1934), não foram sucessos financeiros. Ela se aposentou permanentemente da atuação no cinema.",
+   "depois": "Moore afastou-se das telas entre 1929 e 1933, justamente quando o som chegava aos filmes. Depois da volta, seus quatro últimos filmes falados, The Power and the Glory (1933), Social Register (1934), Success at Any Price (1934) e The Scarlet Letter (1934), não deram lucro, e ela abandonou de vez o cinema.",
+   "motivo": "tradução literal; títulos inventados"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/3",
+   "antes": "tornando-se parceira de Merrill Lynch",
+   "depois": "e tornou-se sócia da Merrill Lynch",
+   "motivo": "redação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/3",
+   "antes": "manteve sua riqueza através de investimentos astutos,",
+   "depois": "manteve sua fortuna com investimentos astutos",
+   "motivo": "redação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/4",
+   "antes": "Moore também alimentou uma paixão por casas de bonecas",
+   "depois": "Moore também cultivou a vida toda a paixão por casas de bonecas",
+   "motivo": "redação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/4",
+   "antes": "ao longo de sua vida e ajudou",
+   "depois": "e ajudou",
+   "motivo": "redação"
+  },
+  {
+   "id": "colleen-moore",
+   "onde": "l/4",
+   "antes": "A casa de bonecas, medindo, foi estimada em 1985 em US $ 7 milhões",
+   "depois": "Em 1985, a casa de bonecas foi avaliada em US$ 7 milhões",
+   "motivo": "medida faltando"
+  },
+  {
+   "id": "first-punic-war",
+   "onde": "l/0",
+   "antes": "século III a.C.. Durante",
+   "depois": "século III a.C. Durante",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/0",
+   "antes": "A habitação pré-histórica da península italiana ocorreu há 48 mil anos, com a área de Roma sendo colonizada por volta de 1600 a.C..",
+   "depois": "A península italiana já era habitada há 48 mil anos, e a área de Roma foi povoada por volta de 1600 a.C.",
+   "motivo": "redação; ponto duplo"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/1",
+   "antes": "descendente de Eneias de Tróia",
+   "depois": "descendente de Eneias, de Troia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "founding-of-rome",
+   "onde": "l/1",
+   "antes": "antes de serem criados pelo pastor Fáustulo, vingaram-se do tio-avô usurpador Amúlio e restaurando Alba Longa ao seu avô Numitor.",
+   "depois": "antes de serem criados pelo pastor Fáustulo; depois, vingaram-se do tio-avô usurpador Amúlio e devolveram Alba Longa ao avô, Numitor.",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/0",
+   "antes": "a 449 a.C.. O choque",
+   "depois": "a 449 a.C. O choque",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/0",
+   "antes": "os gregos de Jônia em 547 a.C.. Enquanto",
+   "depois": "os gregos, a Jônia, em 547 a.C. Enquanto",
+   "motivo": "ponto duplo; redação"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "Bizâncio em 478 a.C.. Essas",
+   "depois": "Bizâncio em 478 a.C. Essas",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "greco-persian-wars",
+   "onde": "l/4",
+   "antes": "infligiu uma derrota desastrosa na Liga",
+   "depois": "infligiu uma derrota desastrosa à Liga",
+   "motivo": "regência"
+  },
+  {
+   "id": "greek-dark-ages",
+   "onde": "l/1",
+   "antes": "com cidades como Tróia sendo destruídas",
+   "depois": "com a destruição de cidades como Troia",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/0/0",
+   "antes": "*Skuδa (\"arqueiros\"), derivado da raiz proto-indo-europeia *(s)kewd- (\"atirar, lançar\")",
+   "depois": "Skuδa (\"arqueiros\"), derivado da raiz proto-indo-europeia (s)kewd- (\"atirar, lançar\")",
+   "motivo": "asteriscos viram itálico"
+  },
+  {
+   "id": "scythians",
+   "onde": "x/3/0",
+   "antes": "no primeiro milênio a.C..",
+   "depois": "no primeiro milênio a.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "x/0/0",
+   "antes": "em 49 a.C.. Depois",
+   "depois": "em 49 a.C. Depois",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "assassination-of-julius-caesar",
+   "onde": "x/0/0",
+   "antes": "no início de 44 a.C.. O historiador romano",
+   "depois": "no início de 44 a.C. O historiador romano",
+   "motivo": "ponto duplo"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "film-genre",
+  "first-punic-war",
+  "founding-of-rome",
+  "greco-persian-wars",
+  "greek-dark-ages",
+  "helen-of-troy",
+  "jackie-coogan",
+  "maurice-tourneur",
+  "milton-berle",
+  "nadar",
+  "norma-talmadge",
+  "paul-muni",
+  "reincarnation",
+  "scythians",
+  "stanley-kramer",
+  "stele",
+  "tallulah-bankhead",
+  "theseus",
+  "tod-browning",
+  "twelve-olympians",
+  "aristotelianism",
+  "assassination-of-julius-caesar",
+  "athenaeus",
+  "blake-edwards",
+  "colleen-moore"
+ ]
+}

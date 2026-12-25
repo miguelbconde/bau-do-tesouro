@@ -1,0 +1,1887 @@
+{
+ "edicoes": [
+  {
+   "id": "claude-rains",
+   "onde": "l/0",
+   "antes": "foi um ator inglês e americano cuja carreira",
+   "depois": "foi um ator inglês, depois também cidadão americano, cuja carreira",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/0",
+   "antes": "é considerado uma das grandes estrelas do cinema que interpretou vilões cultos durante a Era de Ouro de Hollywood.",
+   "depois": "é considerado um dos grandes astros do cinema, conhecido pelos vilões refinados que interpretou durante a Era de Ouro de Hollywood.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/1",
+   "antes": "Ele se tornou um tespião líder no West End, e um professor de atuação na Academia Real de Artes Dramáticas.",
+   "depois": "Tornou-se um dos principais atores do West End e professor de interpretação na Academia Real de Arte Dramática.",
+   "motivo": "tradução (thespian = ator)"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/1",
+   "antes": "se tornou uma estrela bem sucedida da Broadway, antes de fazer sua estréia no cinema americano",
+   "depois": "se tornou um astro de sucesso da Broadway, antes de estrear no cinema americano",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/1",
+   "antes": "Ele passou a desempenhar papéis de destaque em produções de grande tela como As Aventuras de Robin Hood (1938), o Sr. Smith vai para Washington (1939), O Homem Lobo (1941), Casablanca (1942), Kings Row (1942), Fantasma da Ópera (1943) e Notorious (1946).",
+   "depois": "Passou então a ter papéis de destaque em grandes produções como As Aventuras de Robin Hood (1938), Mr. Smith Goes to Washington (1939), The Wolf Man (1941), Casablanca (1942), Kings Row (1942), O Fantasma da Ópera (1943) e Notorious (1946).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/2",
+   "antes": "ganhou o Tony Award de Melhor Ator em uma peça por sua performance em Darkness at Noon. Ele continuou a trabalhar como ator de destaque em filmes, notavelmente como o Sr. Dryden em Lawrence da Arábia (1962) e seu papel final no épico bíblico",
+   "depois": "ganhou o prêmio Tony de melhor ator em peça por sua atuação em Darkness at Noon. Continuou a trabalhar em papéis de destaque no cinema, como o do Sr. Dryden em Lawrence da Arábia (1962) e o seu último papel, no épico bíblico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claude-rains",
+   "onde": "l/3",
+   "antes": "\"um dos melhores atores do século XX\", enquanto Bette Davis o considerava um de seus co-estrelas favoritos.",
+   "depois": "\"um dos melhores atores do século 20\", enquanto Bette Davis o considerava um de seus colegas de cena favoritos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "delphi",
+   "onde": "t",
+   "antes": "Delphi",
+   "depois": "Delfos",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "delphi",
+   "onde": "l/0",
+   "antes": "Delphi, em lenda anteriormente chamada Pytho (é), era um antigo recinto sagrado no centro da Grécia. Foi a sede de Pitia, o oráculo maior que foi consultado sobre decisões importantes em todo o mundo clássico antigo. Os antigos gregos consideravam o centro do mundo em Delfos, marcado pelo monumento de pedra conhecido como Omphalos de Delfos. O termo omphalos era a palavra grega para \"umbigo\".",
+   "depois": "Delfos, que segundo a lenda se chamava antes Pito, era um antigo santuário no centro da Grécia. Foi a sede da Pítia, o grande oráculo consultado sobre decisões importantes em todo o mundo clássico. Os antigos gregos consideravam que o centro do mundo ficava em Delfos, marcado pelo monumento de pedra conhecido como Ônfalo de Delfos. A palavra grega omphalos significa \"umbigo\".",
+   "motivo": "lixo (é), nomes em português, tradução"
+  },
+  {
+   "id": "delphi",
+   "onde": "l/1",
+   "antes": "De acordo com os Suda, Delphi tomou o nome do Delphyne, a serpente (drakaina) que viveu lá e foi morta pelo deus Apollo (em outros relatos a serpente era o homem serpente (drakon) Python). O recinto sagrado ocupa uma região delineada na encosta sudoeste do Monte Parnassus. É agora um extenso sítio arqueológico, e desde 1938, faz parte do Parque Nacional de Parnassos.",
+   "depois": "Segundo a Suda, Delfos tirou seu nome de Delfine, a serpente (drakaina) que vivia ali e foi morta pelo deus Apolo (em outros relatos, a serpente era o dragão macho (drakon) Píton). O santuário ocupa uma área delimitada na encosta sudoeste do monte Parnaso. Hoje é um extenso sítio arqueológico e, desde 1938, faz parte do Parque Nacional do Parnaso.",
+   "motivo": "nomes em português, tradução"
+  },
+  {
+   "id": "delphi",
+   "onde": "l/2",
+   "antes": "A delegacia é reconhecida pela UNESCO como Patrimônio da Humanidade por ter tido uma grande influência no mundo antigo, como evidenciado pelos vários monumentos construídos lá pela maioria das importantes cidades-estados gregas antigas, demonstrando sua unidade helénica fundamental.",
+   "depois": "O santuário é reconhecido pela UNESCO como Patrimônio da Humanidade por sua grande influência no mundo antigo, evidenciada pelos vários monumentos ali erguidos pela maioria das principais cidades-estado gregas, que demonstram sua unidade helênica fundamental.",
+   "motivo": "absurdo (precinct = santuário, não delegacia)"
+  },
+  {
+   "id": "delphi",
+   "onde": "x/0/0",
+   "antes": "Adjacente à delegacia sagrada, há uma pequena cidade moderna com o mesmo nome.",
+   "depois": "Junto ao santuário, há uma pequena cidade moderna com o mesmo nome.",
+   "motivo": "absurdo (delegacia)"
+  },
+  {
+   "id": "delphi",
+   "onde": "x/1/0",
+   "antes": "Delphi compartilha a mesma raiz com a palavra grega para útero, é delphys.",
+   "depois": "O nome Delfos tem a mesma raiz da palavra grega para útero, delphys.",
+   "motivo": "lixo, nome"
+  },
+  {
+   "id": "delphi",
+   "onde": "f/Local",
+   "antes": "Phocis, Grécia",
+   "depois": "Fócida, Grécia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "delphi",
+   "onde": "f/Tipo",
+   "antes": "Ruínas de um antigo recinto sagrado",
+   "depois": "Ruínas de um antigo santuário",
+   "motivo": "tradução"
+  },
+  {
+   "id": "delphi",
+   "onde": "f/Arqueólogos",
+   "antes": "French School at Athens",
+   "depois": "Escola Francesa de Atenas",
+   "motivo": "inglês"
+  },
+  {
+   "id": "delphi",
+   "onde": "f/Altura",
+   "antes": "Top of a scarp 500 m maximum off the valley floor",
+   "depois": "Topo de uma escarpa, no máximo 500 m acima do fundo do vale",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "l/0",
+   "antes": "e diretor de estúdio americano. Embora ele tenha chegado ao estrelato como um performer de comédia musical, ele mostrou versatilidade e se transformou com sucesso em um líder hardboiled, estrelando em projetos de natureza mais dramática. Ele foi o primeiro ator a retratar",
+   "depois": "e executivo de estúdio americano. Embora tenha chegado ao estrelato como astro de comédias musicais, mostrou versatilidade e passou com sucesso a protagonista durão de filmes policiais, estrelando projetos de natureza mais dramática. Foi o primeiro ator a interpretar",
+   "motivo": "tradução (hardboiled, studio head)"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "x/0/0",
+   "antes": "Powell nasceu no meio de três filhos de Ewing Powell e da mãe Sally Rowena em Mountain View, Arkansas.",
+   "depois": "Powell, o do meio dos três filhos de Ewing Powell e Sally Rowena, nasceu em Mountain View, Arkansas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "x/1/h",
+   "antes": "Stardom",
+   "depois": "Estrelato",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "x/1/0",
+   "antes": "onde encontrou grande sucesso local como mestre de cerimônias",
+   "depois": "onde fez grande sucesso local como mestre de cerimônias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "x/2/0",
+   "antes": "Em abril de 1930, a Warner Bros. comprou a Brunswick Records, que na época possuía a Vocalion. Warner Bros. ficou impressionado com o canto de Powell e a presença no palco para oferecer-lhe um contrato de filme em 1932. Ele fez sua estréia no cinema como líder de banda em Blessed Event.",
+   "depois": "Em abril de 1930, a Warner Bros. comprou a Brunswick Records, que na época era dona da Vocalion, gravadora pela qual Powell tinha gravado discos no fim dos anos 1920. A Warner ficou impressionada o bastante com o canto e a presença de palco de Powell para lhe oferecer um contrato de cinema em 1932. Ele estreou no cinema como líder de banda cantor em Blessed Event.",
+   "motivo": "frase solta sem contexto (base), tradução"
+  },
+  {
+   "id": "dick-powell",
+   "onde": "f/Ocupação",
+   "antes": "diretor, diretor de estúdio",
+   "depois": "diretor, executivo de estúdio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/0",
+   "antes": "dois Copas Volpi, o Urso de Prata, bem como indicações para três BAFTA Awards e três Emmy Awards.",
+   "depois": "duas Copas Volpi e o Urso de Prata, além de indicações a três prêmios BAFTA e três Emmy.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/1",
+   "antes": "como figurante em filmes filmados em Nova York.",
+   "depois": "como figurante em filmes rodados em Nova York.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/1",
+   "antes": "Ele fez sete fotos em 1929.",
+   "depois": "Fez sete filmes em 1929.",
+   "motivo": "absurdo (pictures = filmes)"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/1",
+   "antes": "A Família Real da Broadway (1930), Nasce Uma Estrela (1937) e Morte de um Vendedor (1951).",
+   "depois": "The Royal Family of Broadway (1930), Nasce uma Estrela (1937) e Death of a Salesman (1951).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/2",
+   "antes": "Seus papéis no cinema mais tarde incluem",
+   "depois": "Entre seus papéis posteriores no cinema estão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/2",
+   "antes": "Herança do Vento (1960)",
+   "depois": "Inherit the Wind (1960)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/3",
+   "antes": "ele ganhou duas vezes o Tony Award de Melhor Ator em uma peça, por suas performances na peça Ruth Gordon Years Ago (1947) e em",
+   "depois": "ganhou duas vezes o prêmio Tony de melhor ator em peça, por suas atuações em Years Ago (1947), de Ruth Gordon, e em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/1",
+   "antes": "Ele fez sua estréia no palco na Broadway em 1926, aos 29 anos, e até o final da década, ele havia assinado um contrato de filme com a Paramount Pictures.",
+   "depois": "Estreou nos palcos da Broadway em 1926, aos 29 anos, e até o fim da década tinha assinado um contrato de cinema com a Paramount Pictures.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/1",
+   "antes": "por suas performances em",
+   "depois": "por suas atuações em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fredric-march",
+   "onde": "l/3",
+   "antes": "ele fez sua estréia na Broadway",
+   "depois": "ele estreou na Broadway",
+   "motivo": "grafia"
+  },
+  {
+   "id": "nubia",
+   "onde": "l/0",
+   "antes": "Núbia (Nobiin: Né;) é uma região",
+   "depois": "A Núbia é uma região",
+   "motivo": "lixo"
+  },
+  {
+   "id": "nubia",
+   "onde": "l/0",
+   "antes": "até sua conquista pelo Novo Reino do Egito sob o faraó Tutmés I por volta de 1500 a.C.. Os herdeiros egípcios governaram a Núbia pelos quatro séculos seguintes.",
+   "depois": "até ser conquistada pelo Império Novo do Egito, sob o faraó Tutmés I, por volta de 1500 a.C. Os sucessores egípcios governaram grande parte da Núbia nos quatro séculos seguintes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "l/1",
+   "antes": "Núbia foi o lar de vários impérios, mais proeminentemente o Reino de Kush. Este reino conquistou o Egito no século VIII aC sob Piye, governando como sua 25a dinastia. Do século III a.C. ao século III d.C., o norte da Núbia foi invadido e anexado pelo Egito, então sob o domínio dos gregos e depois dos romanos; esse território era conhecido no mundo greco-romano como os Dodekaschoinos.",
+   "depois": "A Núbia abrigou vários impérios, com destaque para o Reino de Kush, que conquistou o Egito no século 8 a.C., sob Piye, e o governou como sua 25.ª dinastia. Do século 3 a.C. ao século 3 d.C., o norte da Núbia foi invadido e anexado pelo Egito, então sob domínio dos gregos e depois dos romanos; esse território era conhecido no mundo greco-romano como Dodecasqueno.",
+   "motivo": "tradução, séculos"
+  },
+  {
+   "id": "nubia",
+   "onde": "l/2",
+   "antes": "O colapso de Kush no século IV dC foi precedido por uma invasão do Reino de Aksum e seguido pela ascensão de três reinos cristãos: Nobatia, Makuria e Alodia. Makuria e Alodia resistiram por cerca de um milênio. Seu declínio eventual precipitou tanto a divisão da Núbia no século XVI - em uma metade norte conquistada pelo Império Otomano e uma metade sulista pelo sultanato de Sennar - e um rápido processo de islamização e arabização parcial do povo núbio. Núbia foi reunida sob o Quedivato do Egito no século XIX. Hoje, a região está dividida entre Egito e Sudão.",
+   "depois": "O colapso de Kush, no século 4 d.C., foi precedido por uma invasão do Reino de Axum e seguido pela ascensão de três reinos cristãos: Nobácia, Macúria e Alódia. Macúria e Alódia resistiram por cerca de um milênio. Seu declínio final provocou tanto a divisão da Núbia no século 16 — em uma metade norte conquistada pelo Império Otomano e uma metade sul conquistada pelo Sultanato de Senar — quanto um rápido processo de islamização e de arabização parcial do povo núbio. A Núbia foi reunificada sob o Quedivato do Egito no século 19. Hoje, a região está dividida entre Egito e Sudão.",
+   "motivo": "tradução, falso cognato (eventual), nomes"
+  },
+  {
+   "id": "nubia",
+   "onde": "l/3",
+   "antes": "Os antigos núbios foram pioneiros em antibióticos e estabeleceram um sistema de geometria que serviu de base para os relógios de sol iniciais. Os núbios também exerceram uma metodologia trigonométrica comparável às suas contrapartes egípcias.",
+   "depois": "Os antigos núbios foram pioneiros no uso de antibióticos primitivos e criaram um sistema de geometria que serviu de base para os primeiros relógios de sol. Também usaram métodos trigonométricos comparáveis aos de seus vizinhos egípcios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/0/0",
+   "antes": "a um conjunto de línguas sudanesas possivelmente orientais que",
+   "depois": "a um conjunto de línguas possivelmente sudânicas orientais que",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/0/0",
+   "antes": "e as várias línguas núbias da Colina faladas na região montanhosa de Nuba, no Sudão.",
+   "depois": "e as várias línguas núbias das colinas, faladas nos montes Nuba, no Sudão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/0/1",
+   "antes": "baseada na Núbia central e meridional (também chamada de Núbia Superior), é incerta, com alguns pesquisadores sugerindo que ela pertencia ao ramo cushitic das línguas afro-asiáticas, embora pesquisas mais recentes geralmente tendam a apoiar uma afiliação sudanesa oriental (assim, Nilo-Saara). Outros povos do norte da Núbia (também chamado de Núbia Inferior), como a cultura C-Group e os Blemmyes, são pensados para ter falado uma língua cushitic antes da chegada do oriental sudanês da Núbia Superior.",
+   "depois": "baseada na Núbia central e meridional (também chamada de Alta Núbia), é incerta: alguns pesquisadores sugerem que pertencia ao ramo cuchítico das línguas afro-asiáticas, mas pesquisas mais recentes em geral tendem a apoiar uma filiação sudânica oriental (portanto, nilo-saariana). Outros povos do norte da Núbia (também chamado de Baixa Núbia), como a cultura do Grupo C e os blêmios, teriam falado uma língua cuchítica antes da chegada das línguas sudânicas orientais vindas da Alta Núbia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/1/0",
+   "antes": "\"Baixo\" se referia a regiões a jusante (mais ao norte) e \"superior\" a regiões a montante (mais ao sul). A Núbia Inferior ficava",
+   "depois": "\"Baixa\" referia-se às regiões a jusante (mais ao norte) e \"Alta\", às regiões a montante (mais ao sul). A Baixa Núbia ficava",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/1/0",
+   "antes": "e a Núbia Superior ficava ao sul",
+   "depois": "e a Alta Núbia ficava ao sul",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/1",
+   "antes": "no sul de Dongola Reach, no norte do Sudão, que abriga \"os restos bem preservados de campos pré-históricos (relíquias da mais antiga cabana ao ar livre do mundo) e caça e coleta de loci com cerca de 50.000 anos de idade\".",
+   "depois": "na parte sul do trecho do Nilo chamado Dongola Reach, no norte do Sudão, que abriga \"os restos bem preservados de acampamentos pré-históricos (relíquias da mais antiga cabana ao ar livre do mundo) e diversos locais de caça e coleta com cerca de 50 mil anos\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/2",
+   "antes": "do nono ao sexto milênios antes de Cristo, os pescadores-caçadores-coletores mesolíticos de Cartum produziram cerâmica sofisticada.",
+   "depois": "do 9.º ao 6.º milênio a.C., pescadores, caçadores e coletores mesolíticos da região de Cartum produziram cerâmica sofisticada.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/3",
+   "antes": "Os relevos rupestres saarianos retratam cenas que foram pensadas para sugerir a presença de um culto de gado, típico daqueles vistos em partes da África Oriental e do Vale do Nilo até hoje. A arte rupestre núbia retrata caçadores usando arcos e flechas no período neolítico, que é um precursor da cultura arqueiro núbia em tempos posteriores.",
+   "depois": "As gravuras rupestres do Saara mostram cenas interpretadas como sinal de um culto ao gado, semelhante aos que ainda se veem em partes da África Oriental e do Vale do Nilo. A arte rupestre núbia mostra caçadores com arcos e flechas no período neolítico, precursores da cultura dos arqueiros núbios de épocas posteriores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/4",
+   "antes": "Essa complexidade, expressa por diferentes níveis de autoridade dentro da sociedade, provavelmente formou a base para a estrutura da sociedade neolítica em Nabta e do Antigo Reino do Egito.",
+   "depois": "A complexidade social de Nabta, expressa em diferentes níveis de autoridade, provavelmente serviu de base para a estrutura da sociedade neolítica local e do Império Antigo do Egito.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/5",
+   "antes": "O antropólogo americano Joseph Vogel escreveu que: \"O período",
+   "depois": "O antropólogo americano Joseph Vogel escreveu: \"O período",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/5",
+   "antes": "Populações e culturas agora encontradas ao sul do deserto vagavam para o norte. A cultura do Alto Egito, que se tornou civilização egípcia dinástica, poderia ser chamada de transplante sudanês.",
+   "depois": "Populações e culturas hoje encontradas ao sul do deserto circulavam bem mais ao norte. A cultura do Alto Egito, que se tornou a civilização egípcia dinástica, poderia muito bem ser chamada de transplante sudanês.\"",
+   "motivo": "aspas não fechadas, tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/6",
+   "antes": "delineou que \"os antigos egípcios pertenciam, isto é, não a qualquer região egípcia específica ou herança do Oriente Próximo, mas a essa ampla comunidade de povos que viviam entre o Mar Vermelho e o Oceano Atlântico, compartilhavam uma \"cultura saharauana-sudanesa\" comum, e atraíam seus reforços da mesma grande fonte, embora, com o passar do tempo, eles também absorvessem vários viajantes do Oriente Próximo\".",
+   "depois": "afirmou que \"os antigos egípcios pertenciam, isto é, não a uma região egípcia específica ou a uma herança do Oriente Próximo, mas a essa ampla comunidade de povos que viviam entre o mar Vermelho e o oceano Atlântico, compartilhavam uma 'cultura saariano-sudanesa' comum e recebiam seus reforços da mesma grande fonte, embora, com o tempo, também tenham absorvido vários viajantes vindos do Oriente Próximo\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/7",
+   "antes": "\"Estudos da crania do Egito pré-dinástico do sul, do período formativo (4000-3100 a.C.), mostram que eles geralmente são mais semelhantes aos cranias dos antigos núbios, cushitas, saarianos ou grupos modernos do Corno de África do que os dos egípcios do norte dinásticos ou antigos ou modernos europeus do sul.\"",
+   "depois": "\"estudos de crânios do Egito pré-dinástico do sul, do período formativo (4000-3100 a.C.), mostram que em geral se assemelham mais aos crânios de antigos núbios, cuchitas, saarianos ou de grupos modernos do Chifre da África do que aos de egípcios dinásticos do norte ou de europeus do sul, antigos ou modernos\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/2/8",
+   "antes": "Evidências arqueológicas atestaram que assentamentos populacionais ocorreram na Núbia desde o Pleistoceno tardio e a partir do 5o milênio a.C., enquanto que há \"nenhuma ou escassa evidência\" da presença humana no Vale do Nilo egípcio durante esses períodos, o que pode ser devido a problemas na preservação do local. Vários estudiosos têm argumentado que as origens africanas da civilização egípcia derivaram de comunidades pastorais que surgiram nas regiões egípcia e sudanesa do Vale do Nilo no quinto milênio aC.",
+   "depois": "Evidências arqueológicas atestam assentamentos humanos na Núbia desde o fim do Pleistoceno e a partir do 5.º milênio a.C., ao passo que há \"pouca ou nenhuma evidência\" de presença humana no Vale do Nilo egípcio nesses períodos, o que pode se dever a problemas de preservação dos sítios. Vários estudiosos sustentam que as origens africanas da civilização egípcia estão em comunidades pastoris que surgiram nas regiões egípcia e sudanesa do Vale do Nilo no 5.º milênio a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/3/h",
+   "antes": "Núbia superior.",
+   "depois": "Alta Núbia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nubia",
+   "onde": "x/3/0",
+   "antes": "na Núbia Superior (sul)",
+   "depois": "na Alta Núbia (sul)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/0",
+   "antes": "Ray Milland (nascido Alfred Reginald Jones; 3 de janeiro de 1907 - 10 de março de 1986) foi um ator galês e americano. Inicialmente conhecido como uma estrela de comédias de luz, ele conseguiu um avanço dramático com seu retrato de um escritor alcoólico em Billy Wilder 's The Lost Weekend (1945). Sua performance lhe rendeu o Prêmio Festival de Cannes de Melhor Ator, um Globo de Ouro, e, finalmente, um Oscar - o primeiro tal reconhecimento para qualquer ator nascido no País de Gales.",
+   "depois": "Ray Milland (nascido Alfred Reginald Jones; 3 de janeiro de 1907 - 10 de março de 1986) foi um ator galês naturalizado americano. Inicialmente conhecido como astro de comédias leves, deu uma virada dramática na carreira ao interpretar um escritor alcoólatra em The Lost Weekend (1945), de Billy Wilder. O papel lhe valeu o prêmio de melhor ator no Festival de Cannes, um Globo de Ouro e, por fim, o Oscar — o primeiro concedido a um ator nascido no País de Gales.",
+   "motivo": "tradução (light comedies), sintaxe inglesa"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/1",
+   "antes": "tornando-se um atirador proficiente, cavaleiro e piloto de avião.",
+   "depois": "onde se tornou exímio atirador, cavaleiro e piloto de avião.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/1",
+   "antes": "apareceu como um extra em várias produções",
+   "depois": "apareceu como figurante em várias produções",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/1",
+   "antes": "Milland foi pego pela Paramount, que o usou em uma variedade de partes de fala menor, geralmente como um personagem inglês.",
+   "depois": "Milland foi contratado pela Paramount, que o escalou para diversos papéis menores com falas, geralmente como personagem inglês.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/1",
+   "antes": "ao lado de nova estrela Dorothy Lamour. O filme foi bem sucedido",
+   "depois": "ao lado da estreante Dorothy Lamour. O filme foi bem-sucedido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ray-milland",
+   "onde": "l/2",
+   "antes": "Milland apareceu em muitos outros filmes notáveis, incluindo Easy Living (1937), Beau Geste (1939), Billy Wilder O Maior e o Menor (1942), em frente a um corrupto John Wayne em Reap the Wild Wind (1942), The Uninvited (1944), Fritz Lang Ministério do Medo (1944), The Big Clock (1948) e The Thief (1952) - para o qual ele foi nomeado para seu segundo Globo de Ouro. Dois filmes de destaque mais tarde em sua carreira incluem Dial M for Murder (1954) de Alfred Hitchcock e Love Story (1970). Depois de deixar a Paramount, ele começou a dirigir e se mudou para a televisão. Uma vez que a Paramount Pictures era a atriz mais bem paga, Milland co-estrelou ao lado de muitas das atrizes mais populares da época, incluindo Gene Tierney, Jean Arthur, Grace Kelly, Lana Turner, Marlene Dietrich, Maureen O'Hara, Ginger Rogers, Jane Wyman, Loretta Young e Veronica Lake.",
+   "depois": "Milland apareceu em muitos outros filmes notáveis, entre eles Easy Living (1937), Beau Geste (1939), The Major and the Minor (1942), de Billy Wilder, Reap the Wild Wind (1942), ao lado de John Wayne no papel de um homem corrupto, The Uninvited (1944), Ministry of Fear (1944), de Fritz Lang, The Big Clock (1948) e The Thief (1952), que lhe valeu a segunda indicação ao Globo de Ouro. Entre os filmes de destaque da fase final de sua carreira estão Dial M for Murder (1954), de Alfred Hitchcock, e Love Story (1970). Depois de deixar a Paramount, passou à direção e à televisão. Tendo sido um dos atores mais bem pagos da Paramount, Milland contracenou com muitas das atrizes mais populares da época, entre elas Gene Tierney, Jean Arthur, Grace Kelly, Lana Turner, Marlene Dietrich, Maureen O'Hara, Ginger Rogers, Jane Wyman, Loretta Young e Veronica Lake.",
+   "motivo": "absurdo (\"a Paramount era a atriz mais bem paga\"), títulos, sintaxe inglesa"
+  },
+  {
+   "id": "self-portrait",
+   "onde": "t",
+   "antes": "Auto-retrato",
+   "depois": "Autorretrato",
+   "motivo": "grafia"
+  },
+  {
+   "id": "self-portrait",
+   "onde": "l/0",
+   "antes": "Os autorretratos são retratos que os artistas fazem de si mesmos. Embora os auto-retratos tenham sido feitos desde os primeiros tempos, não é até meados do século XV que os artistas podem ser frequentemente identificados se descrevendo, como o principal assunto ou personagens importantes em seu trabalho. Com espelhos melhores e mais baratos, e com o advento do retrato de painel, muitos pintores, escultores e impressores tentaram alguma forma de autorretrato. Retrato de um homem em um turbante por Jan van Eyck de 1433 pode muito bem ser o mais antigo auto-retrato conhecido. Ele pintou um retrato separado de sua esposa, e ele pertencia ao grupo social que tinha começado a encomendar retratos, já mais comum entre os ricos neandertais do que o sul dos Alpes. O gênero é venerável, mas não até o Renascimento, com riqueza e interesse no indivíduo como sujeito, ele se tornou verdadeiramente popular.",
+   "depois": "Os autorretratos são retratos que os artistas fazem de si mesmos. Embora existam desde tempos remotos, só a partir de meados do século 15 é possível identificar com frequência artistas retratando a si mesmos, seja como tema principal, seja como personagens importantes de suas obras. Com espelhos melhores e mais baratos e com o advento do retrato em painel, muitos pintores, escultores e gravadores experimentaram alguma forma de autorretrato. O Retrato de um homem de turbante, de Jan van Eyck, de 1433, pode muito bem ser o mais antigo autorretrato conhecido. Ele pintou um retrato à parte de sua esposa e pertencia ao grupo social que começara a encomendar retratos, prática então mais comum entre os ricos dos Países Baixos do que ao sul dos Alpes. O gênero é antigo, mas só se tornou realmente popular no Renascimento, com o aumento da riqueza e do interesse pelo indivíduo como tema.",
+   "motivo": "absurdo (\"ricos neandertais\" = Netherlandish), tradução, grafia"
+  },
+  {
+   "id": "self-portrait",
+   "onde": "l/1",
+   "antes": "No período barroco, a maioria dos artistas com uma reputação estabelecida pelo menos deixou desenhos de si mesmos. Retratos impressos de artistas tinham um mercado, e muitos eram auto-retratos. Às vezes, também eram dados como presentes para a família e amigos. Evitavam a necessidade de arranjar um modelo, e para os muitos pintores profissionais, um auto-retrato mantido no estúdio funcionava como uma demonstração da habilidade do artista para potenciais novos clientes. O número sem precedentes de auto-retratos de Rembrandt, tanto como pinturas e gravuras, deixou claro o potencial da forma, e deve ter incentivado ainda mais a tendência.",
+   "depois": "No período barroco, a maioria dos artistas de reputação estabelecida deixou pelo menos desenhos de si mesmos. Retratos de artistas em gravura tinham mercado, e muitos eram autorretratos. Às vezes também eram dados de presente à família e aos amigos. Dispensavam a necessidade de contratar um modelo e, para muitos pintores profissionais, um autorretrato mantido no ateliê servia para demonstrar a habilidade do artista a possíveis novos clientes. O número sem precedentes de autorretratos de Rembrandt, em pinturas e em gravuras, deixou claro o potencial da forma e deve ter estimulado ainda mais a tendência.",
+   "motivo": "tradução, grafia"
+  },
+  {
+   "id": "virtue",
+   "onde": "l/0",
+   "antes": "Quando alguém tem prazer em fazer o que é certo, mesmo quando é difícil ou inicialmente desagradável, eles podem estabelecer a virtude como um hábito. Tal pessoa é dita virtuosa por ter cultivado tal disposição.",
+   "depois": "Quando alguém tem prazer em fazer o que é certo, mesmo quando é difícil ou de início desagradável, pode estabelecer a virtude como hábito. Diz-se que essa pessoa é virtuosa por ter cultivado tal disposição.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "l/1",
+   "antes": "bem como (chinês, \"personagem\", \"integridade\").",
+   "depois": "bem como o conceito chinês de de (德, \"caráter\", \"integridade\").",
+   "motivo": "termo perdido, falso cognato (character)"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/0/0",
+   "antes": "(derivada do vir, sua palavra para homem) para se referir a todas as \"qualidades excelentes dos homens, incluindo força física, conduta valiosa e retidão moral\".",
+   "depois": "(derivada de vir, sua palavra para homem) para se referir a todas as \"qualidades excelentes dos homens, incluindo força física, conduta valorosa e retidão moral\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/0/0",
+   "antes": "A palavra virtude foi emprestada para o inglês no século XIII.",
+   "depois": "A palavra virtue entrou no inglês no século 13.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/1/0",
+   "antes": "Maat também foi retratado como regulando as estrelas, estações, e as ações de ambos os mortais e as divindades. As divindades definiram a ordem do universo do caos no momento da criação. Sua contraparte (ideológica) era Isfet",
+   "depois": "Maat também era retratada como reguladora das estrelas, das estações e das ações tanto dos mortais quanto das divindades. As divindades estabeleceram a ordem do universo a partir do caos no momento da criação. Seu oposto ideológico era Isfet",
+   "motivo": "gênero, tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/2/0",
+   "antes": "Esta enumeração é atribuída à filosofia grega e foi listada por Platão que também acrescentou piedade (é, é, é) e substituiu prudência por sabedoria. Alguns estudiosos consideram que qualquer uma das quatro combinações de virtudes acima é mutuamente redutível e, portanto, não cardeal.",
+   "depois": "As quatro virtudes cardeais clássicas — prudência, fortaleza, temperança e justiça — remontam à filosofia grega e foram listadas por Platão, que também acrescentou a piedade (hosiotes) e substituiu a prudência pela sabedoria. Alguns estudiosos consideram que essas virtudes são redutíveis umas às outras e, portanto, não são cardeais.",
+   "motivo": "lixo (é, é, é), referência a lista cortada"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/2/1",
+   "antes": "Em Protágoras e Meno ele afirma que as virtudes separadas não podem existir independentemente e oferece como evidência as contradições de agir com sabedoria, mas de uma forma injusta; ou agindo com bravura (fortaleza), mas sem sabedoria. A narrativa no Meno começa com o personagem homônimo perguntando sobre a virtude, mas quando Sócrates pergunta a ele \"O que é virtude?\"",
+   "depois": "No Protágoras e no Mênon, ele afirma que as virtudes não podem existir separadamente e dá como prova as contradições de agir com sabedoria, mas de forma injusta, ou com bravura (fortaleza), mas sem sabedoria. O Mênon começa com o personagem que dá nome ao diálogo perguntando sobre a virtude, mas, quando Sócrates lhe pergunta \"O que é a virtude?\"",
+   "motivo": "nome em português, tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/3/0",
+   "antes": "Em sua Ética Nicômaco, Aristóteles definiu uma virtude como um ponto entre uma deficiência e um excesso de uma característica. O ponto de maior virtude não está no meio exato, mas em um meio dourado, às vezes mais próximo de um extremo do que o outro. Este meio dourado obtém em um meio desejável entre excesso e deficiência. Para Aristóteles, a conveniência do traço no meio dourado - o que o torna uma virtude - consiste em sua disposição de ser \"escolhido sob a orientação adequada da razão\". Isto é, em sua disposição de promover o florescimento humano, um estado definido com respeito à natureza humana concebida teleologicamente, ou como um fim a ser realizado em vez de um fato descritivo a ser entendido.",
+   "depois": "Em sua Ética a Nicômaco, Aristóteles definiu a virtude como um ponto entre a falta e o excesso de uma característica. O ponto de maior virtude não está no meio exato, mas num justo meio, às vezes mais próximo de um extremo do que do outro. Esse justo meio é o ponto desejável entre o excesso e a falta. Para Aristóteles, o que torna desejável o traço situado no justo meio — o que faz dele uma virtude — é sua disposição de ser \"escolhido sob a orientação adequada da razão\", isto é, de promover o florescimento humano, estado definido em relação à natureza humana concebida teleologicamente, ou seja, como um fim a ser alcançado, e não como um fato descritivo a ser compreendido.",
+   "motivo": "título da obra, frase sem sentido, tradução"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/3/1",
+   "antes": "Como Aristóteles diz na Ética Nicômaco:",
+   "depois": "Como diz Aristóteles na Ética a Nicômaco:",
+   "motivo": "título da obra"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/3/1",
+   "antes": "Por exemplo, generosidade é uma virtude entre os dois extremos da miséria e ser destituído. Outros exemplos incluem coragem entre covardia e tolice e confiança entre autodepreciação e presunção.",
+   "depois": "Por exemplo, a generosidade é uma virtude entre os extremos da avareza e da prodigalidade. Outros exemplos são a coragem, entre a covardia e a temeridade, e a confiança, entre a autodepreciação e a vaidade.",
+   "motivo": "tradução errada (miserliness, profligate)"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/5/0",
+   "antes": "O termo virtude em si é derivado do latim virtus (a personificação de que era a divindade Virtus), e tinha conotações de \"manal\", \"honra\", dignidade de respeito deferente, e dever cívico como cidadão e soldado. Esta virtude era apenas uma das muitas virtudes que os romanos de bom caráter deveriam exemplificar e passar através das gerações, como parte do mos maiorum; tradições ancestrais que definiam \"romanismo\". Romanos distinguiam entre as esferas da vida privada e pública, e assim, as virtudes também foram divididas entre aquelas consideradas como estando no reino da vida familiar privada (como vivida e ensinada pelos paterfamilias) e aquelas esperadas de um cidadão romano de pé.",
+   "depois": "O próprio termo virtude vem do latim virtus (personificado pela divindade Virtus) e tinha conotações de \"virilidade\", \"honra\", merecimento de respeito e dever cívico como cidadão e soldado. Essa virtude era apenas uma das muitas que os romanos de bom caráter deveriam encarnar e transmitir de geração em geração, como parte do mos maiorum, as tradições ancestrais que definiam a \"romanidade\". Os romanos distinguiam as esferas da vida privada e da pública, e por isso as virtudes também se dividiam entre as próprias da vida familiar privada (como vividas e ensinadas pelo pater familias) e as esperadas de um cidadão romano respeitável.",
+   "motivo": "tradução (manliness, standing)"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/5/1",
+   "antes": "A maioria dos conceitos romanos de virtude também foram personificados como uma divindade numinosa.",
+   "depois": "A maioria dos conceitos romanos de virtude também foi personificada como divindade numinosa.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "virtue",
+   "onde": "x/6/0",
+   "antes": "Enquanto as escrituras religiosas geralmente consideram ou (o termo tâmil para virtude) como uma virtude divina, Valluvar descreve isso como um modo de vida, em vez de qualquer observância espiritual, um modo de vida harmoniosa que leva à felicidade universal. Por esta razão, Valluvar mantém como a pedra angular ao longo da escrita da literatura Kural. Valluvar considerava a justiça como uma faceta ou produto de. Enquanto muitos antes de seu tempo opinavam que a justiça não pode ser definida e que era um mistério divino, Valluvar sugeriu que uma origem divina não é necessária para definir o conceito de justiça. Nas palavras de V. R. Nedunchezhiyan, a justiça segundo Valluvar \"mora nas mentes daqueles que têm conhecimento do padrão do certo e do errado; assim também o engano habita nas mentes que geram fraude\".",
+   "depois": "Enquanto as escrituras religiosas geralmente consideram o aṟam (termo tâmil para virtude) uma virtude divina, Valluvar o descreve como um modo de vida, e não como uma observância espiritual: um modo de vida harmonioso que leva à felicidade universal. Por isso, Valluvar mantém o aṟam como pedra angular de toda a obra do Kural. Valluvar considerava a justiça uma faceta ou produto do aṟam. Enquanto muitos antes dele achavam que a justiça não podia ser definida e era um mistério divino, Valluvar sugeriu que não é preciso uma origem divina para definir o conceito de justiça. Nas palavras de V. R. Nedunchezhiyan, a justiça segundo Valluvar \"mora nas mentes daqueles que têm conhecimento do padrão do certo e do errado; assim também o engano habita nas mentes que geram fraude\".",
+   "motivo": "termo perdido (aṟam), frases truncadas"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/0",
+   "antes": "Calábria é uma região no sul da Itália. É uma península delimitada pela região Basilicata ao norte, o Mar Jônico ao leste, o Estreito de Messina ao sudoeste, que a separa da Sicília, e o Mar Tirreno ao oeste. Tem uma população de 1.827.571 em uma área total de. Catanzaro",
+   "depois": "A Calábria é uma região do sul da Itália. É uma península limitada pela Basilicata ao norte, pelo mar Jônico a leste, pelo estreito de Messina, que a separa da Sicília, a sudoeste, e pelo mar Tirreno a oeste. Tem 1.827.571 habitantes. Catanzaro",
+   "motivo": "frase truncada (área sem número)"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/1",
+   "antes": "Calábria é o berço do nome da Itália, dado a ele pelos gregos antigos que se estabeleceram nesta terra a partir do século VIII aC. Eles estabeleceram as primeiras cidades, principalmente na costa, como colônias gregas. Durante este período, a Calábria foi o coração da Magna Grécia, lar de figuras-chave da história, como Pitágoras, Heródoto e Milo.",
+   "depois": "A Calábria é o berço do nome Itália, dado pelos gregos antigos que se estabeleceram nessa terra a partir do século 8 a.C. Eles fundaram as primeiras cidades, sobretudo no litoral, como colônias gregas. Nesse período, a Calábria foi o coração da Magna Grécia, terra de figuras-chave da história, como Pitágoras, Heródoto e Mílon de Crotona.",
+   "motivo": "tradução, nome"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/2",
+   "antes": "uma região da Itália Augusta.",
+   "depois": "uma das regiões da Itália de Augusto.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/2",
+   "antes": "com a ascensão em toda a península de numerosas igrejas, eremitérios e mosteiros nos quais monges basilianos eram dedicados à transcrição.",
+   "depois": "com o surgimento, em toda a península, de numerosas igrejas, eremitérios e mosteiros onde monges basilianos se dedicavam à cópia de manuscritos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/2",
+   "antes": "No século XI,",
+   "depois": "No século 11,",
+   "motivo": "século"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/3",
+   "antes": "os Grecanici, falando grego calabrio; o povo Arbëreshë, falando língua albanesa; e os Occitans da Guarda Piemontese.",
+   "depois": "os grecânicos, que falam o grego da Calábria; os arbëreshë, que falam albanês; e os occitanos de Guardia Piemontese.",
+   "motivo": "nomes"
+  },
+  {
+   "id": "calabria",
+   "onde": "l/4",
+   "antes": "Três parques nacionais são encontrados na região: o Parque Nacional Pollino (que é o maior da Itália), o Parque Nacional Sila e o Parque Nacional Aspromonte.",
+   "depois": "Há três parques nacionais na região: o do Pollino (o maior da Itália), o da Sila e o do Aspromonte.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/0",
+   "antes": "David Hume (nascido David Home; - 25 de agosto de 1776) foi um filósofo escocês, historiador, economista e ensaísta que é conhecido por seu sistema altamente influente de empirismo, ceticismo filosófico e naturalismo metafísico. Começando com Um Tratado da Natureza Humana (1739-1840), Hume se esforçou para criar uma ciência naturalista do homem que examinasse a base psicológica da natureza humana. Seguindo John Locke, Hume rejeitou a existência de idéias inatas, sustentando que todas as nossas ideias derivam, em última análise, de impressões, mas em seu garfo ele distinguiu relações de idéias, conhecidas a priori, de questões de fato, cujo conhecimento repousa na experiência. Isso o coloca na tradição empirista de Locke e George Berkeley, enquanto desenha seu método experimental de Francis Bacon.",
+   "depois": "David Hume (nascido David Home; 7 de maio de 1711 - 25 de agosto de 1776) foi um filósofo, historiador, economista e ensaísta escocês, conhecido por seu influentíssimo sistema de empirismo, ceticismo filosófico e naturalismo metafísico. A partir do Tratado da natureza humana (1739-1740), Hume procurou criar uma ciência naturalista do homem que examinasse a base psicológica da natureza humana. Seguindo John Locke, rejeitou a existência de ideias inatas, sustentando que todas as nossas ideias derivam, em última análise, de impressões; mas, no chamado \"garfo de Hume\", distinguiu as relações de ideias, conhecidas a priori, das questões de fato, cujo conhecimento se apoia na experiência. Isso o situa na tradição empirista de Locke e George Berkeley, ao passo que seu método experimental vem de Francis Bacon.",
+   "motivo": "data de nascimento ausente, data errada (1840), tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/1",
+   "antes": "em vez disso, resultam de hábito e hábito mental. As pessoas nunca percebem que um evento causa outro, mas experimentam apenas a \"conjunção constante\" de eventos. Este problema de indução significa que para tirar quaisquer inferências causais da experiência passada, é necessário pressupor que o futuro se assemelhará ao passado; esta pressuposição metafísica não pode ser baseada em experiência anterior.",
+   "depois": "em vez disso, resultam do costume e do hábito mental. As pessoas nunca percebem diretamente que um evento causa outro: apenas experimentam a \"conjunção constante\" de eventos. Esse problema da indução significa que, para tirar quaisquer inferências causais da experiência passada, é preciso pressupor que o futuro se assemelhará ao passado; e essa pressuposição metafísica não pode basear-se na própria experiência anterior.",
+   "motivo": "repetição (hábito e hábito)"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/2",
+   "antes": "Um oponente dos racionalistas filosóficos, Hume considerou que as paixões, em vez da razão, governam o comportamento humano, proclamando que \"A razão é, e só deve ser, escrava das paixões.\" Hume também era um sentimentalista que sustentava que a ética é baseada em emoção ou sentimento, em vez de princípio moral abstrato. Ele manteve um compromisso inicial com explicações naturalistas de fenômenos morais e é geralmente aceito pelos historiadores da filosofia européia para ter primeiro claramente exposto o problema é-deveria, ou a idéia de que uma declaração de fato por si só nunca pode dar origem a uma conclusão normativa do que deve ser feito.",
+   "depois": "Adversário dos racionalistas, Hume sustentou que as paixões, e não a razão, governam o comportamento humano, proclamando que \"a razão é, e só deve ser, escrava das paixões\". Hume também era sentimentalista: sustentava que a ética se baseia na emoção ou no sentimento, e não em princípios morais abstratos. Manteve desde cedo o compromisso com explicações naturalistas dos fenômenos morais, e os historiadores da filosofia europeia costumam considerá-lo o primeiro a expor claramente o problema do \"é-deve\", isto é, a ideia de que uma afirmação de fato, por si só, nunca pode levar a uma conclusão normativa sobre o que deve ser feito.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/3",
+   "antes": "Hume negou que as pessoas têm uma concepção real do eu, postulando que elas experimentam apenas um feixe de sensações e que o eu não é nada mais do que esse feixe de percepções conectadas por uma associação de idéias. A teoria compatibilista do livre arbítrio de Hume",
+   "depois": "Hume negou que as pessoas tenham uma concepção real do eu, postulando que experimentam apenas um feixe de sensações e que o eu não passa desse feixe de percepções ligadas por associação de ideias. A teoria compatibilista do livre-arbítrio de Hume",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/3",
+   "antes": "incluindo sua rejeição de milagres e crítica do argumento do design,",
+   "depois": "incluindo a rejeição dos milagres e a crítica ao argumento do desígnio,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/4",
+   "antes": "Durante sua vida, Hume era conhecido principalmente como historiador e ensaísta, como sua História da Inglaterra se tornou um bestseller, enquanto seu Tratado inicialmente recebeu pouca atenção e seu suposto ateísmo o viu passar por cadeiras universitárias.",
+   "depois": "Em vida, Hume foi conhecido sobretudo como historiador e ensaísta: sua História da Inglaterra tornou-se um sucesso de vendas, enquanto o Tratado de início recebeu pouca atenção, e a fama de ateu lhe custou cátedras universitárias.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/4",
+   "antes": "a filosofia analítica primitiva,",
+   "depois": "a filosofia analítica inicial,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "l/4",
+   "antes": "Immanuel Kant creditou Hume como a inspiração que o despertou de seus \"dormecimentos dogmáticos\".",
+   "depois": "Immanuel Kant reconheceu em Hume quem o despertou de seu \"sono dogmático\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/0",
+   "antes": "em um apartamento no lado norte do mercado de Lawnmarket de Edimburgo.",
+   "depois": "em um prédio de apartamentos no lado norte do Lawnmarket, em Edimburgo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/0",
+   "antes": "um defensor de Ninewells. Joseph morreu logo após o segundo aniversário de David. Catherine, que nunca mais se casou, criou os dois irmãos e a irmã por conta própria. O tio de David, George Home, era ministro na paróquia de Chirnside, onde provavelmente participou durante sua juventude.",
+   "depois": "advogado, de Ninewells. Joseph morreu logo depois do segundo aniversário de David. Catherine, que não voltou a se casar, criou sozinha os dois filhos e a filha. O tio de David, George Home, era pastor da paróquia de Chirnside, que David provavelmente frequentou na juventude.",
+   "motivo": "falso cognato (advocate = advogado)"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/1",
+   "antes": "viveu em parte em sua casa da família Chirnside em Berwickshire, que pertencia à família desde o século XVI. Suas finanças quando jovem eram muito \"delgadas\"",
+   "depois": "viveu parte do tempo na casa da família em Chirnside, em Berwickshire, que pertencia à família desde o século 16. Suas finanças na juventude eram muito \"magras\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/2",
+   "antes": "em uma idade incomumente precoce - 12 ou possivelmente tão jovem quanto 10 - em uma época em que 14 era a idade típica. Inicialmente, Hume considerava uma carreira em direito, por causa de sua família. No entanto, em suas palavras, ele veio a ter:",
+   "depois": "com idade invulgarmente precoce — 12 anos, ou talvez até 10 —, numa época em que o normal era 14. De início, Hume pensou em seguir carreira no direito, por causa da família. No entanto, em suas palavras, acabou tendo:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/3",
+   "antes": "Uma aversão intransponível a tudo, menos à filosofia e à aprendizagem geral; e enquanto [minha família] fantasiava, eu estava olhando para Voet e Vinnius, Cícero e Virgílio eram os autores que eu estava secretamente devorando.",
+   "depois": "uma aversão insuperável a tudo o que não fosse a filosofia e o saber em geral; e, enquanto [minha família] imaginava que eu estava debruçado sobre Voet e Vinnius, Cícero e Virgílio eram os autores que eu devorava em segredo.",
+   "motivo": "citação mal traduzida"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/0/4",
+   "antes": "que não deve ser encontrado em Livros\".",
+   "depois": "que não se possa encontrar nos livros\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/1/h",
+   "antes": "\"Doença dos instruídos\"",
+   "depois": "\"Doença dos eruditos\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/1/0",
+   "antes": "inspirando-o a \"jogar todos os outros prazeres ou negócios para se aplicar inteiramente a ele\". Como ele não contou exatamente o que era essa cena, comentaristas ofereceram uma variedade de especulações. Uma interpretação proeminente entre a erudição Humeana contemporânea é que esta nova \"cena de pensamento\" foi a percepção de Hume de que",
+   "depois": "que o levou a \"deixar de lado qualquer outro prazer ou ocupação para dedicar-se inteiramente a ela\". Como ele não revelou exatamente o que era essa cena, os comentaristas fizeram várias especulações. Uma interpretação de destaque entre os estudiosos atuais de Hume é que essa nova \"cena de pensamento\" foi a percepção de que",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/1/1",
+   "antes": "Ele logo chegou à beira de um colapso mental, começando com uma frieza - que ele atribuiu a uma \"Laziness of Temper\" - que durou cerca de nove meses. Manchas escorbuto mais tarde estourou em seus dedos, persuadindo o médico de Hume para diagnosticá-lo com a \"Doença dos Aprendidos\".",
+   "depois": "Logo chegou à beira de um colapso mental, que começou com uma apatia — atribuída por ele a uma \"preguiça de temperamento\" — que durou cerca de nove meses. Mais tarde surgiram-lhe manchas de escorbuto nos dedos, o que levou o médico de Hume a diagnosticar a \"Doença dos Eruditos\".",
+   "motivo": "inglês, concordância"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/1/2",
+   "antes": "\"passou por um curso de Bitters e Comprimidos Anti-Histéricos\", tomados junto com um litro de clarete todos os dias. Ele também decidiu ter uma vida mais ativa para continuar aprendendo. Sua saúde melhorou um pouco, mas em 1731, ele foi afligido com um apetite voraz e palpitações. Depois de comer bem por um tempo, ele passou de \"alto, magro e cru\" para \"estúpido, robusto [e] saudável-como.\" De fato, Hume se tornaria bem conhecido por ser obeso e ter um gosto por bom porto e queijo, muitas vezes usando-os como metáforas filosóficas para suas conjecturas.",
+   "depois": "\"fez um tratamento com amargos e pílulas anti-histéricas\", tomados com uma pinta (pouco mais de meio litro) de vinho clarete todos os dias. Também decidiu levar uma vida mais ativa para continuar estudando. Sua saúde melhorou um pouco, mas em 1731 ele foi acometido de apetite voraz e palpitações. Depois de comer bem por algum tempo, passou de \"alto, magro e ossudo\" a \"forte, robusto [e] com ar saudável\". Hume ficaria de fato conhecido por ser obeso e por gostar de um bom vinho do Porto e de queijo, que muitas vezes usava como metáforas filosóficas.",
+   "motivo": "citações erradas (estúpido = sturdy; litro = pint)"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/2/0",
+   "antes": "Apesar de ter ascendência nobre, Hume não tinha fonte de renda e nenhuma profissão aprendida aos 25 anos. Como era comum na época, ele se tornou assistente de um comerciante, apesar de ter que deixar sua terra natal, a Escócia. Ele viajou de Bristol para La Flèche em Anjou, França. Lá ele teve um discurso frequente com os jesuítas",
+   "depois": "Apesar da ascendência nobre, aos 25 anos Hume não tinha fonte de renda nem profissão. Como era comum na época, tornou-se assistente de um comerciante, embora para isso tivesse de deixar a Escócia. Viajou, passando por Bristol, até La Flèche, em Anjou, na França. Lá conversava com frequência com os jesuítas",
+   "motivo": "falso cognato (discourse)"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/3/h",
+   "antes": "1730s",
+   "depois": "Década de 1730",
+   "motivo": "inglês"
+  },
+  {
+   "id": "david-hume",
+   "onde": "x/3/0",
+   "antes": "Um Tratado da Natureza Humana, intitulado \"Sendo uma tentativa de introduzir o método experimental de raciocínio em assuntos morais\", completando-o em 1738 aos 27 anos. Os livros 1 e 2 de seu tratado foram destinados a \"provar o gosto do público\", levando a que o Livro 3 de Morals fosse publicado após sua sensação de que ele havia \"encontrado com sucesso\".",
+   "depois": "o Tratado da natureza humana, com o subtítulo \"Uma tentativa de introduzir o método experimental de raciocínio nos assuntos morais\", e o concluiu em 1738, aos 27 anos. Os livros 1 e 2 do tratado deveriam \"testar o gosto do público\"; o livro 3, Da moral, foi publicado depois que ele sentiu ter \"alcançado sucesso\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-hume",
+   "onde": "f/Nascimento",
+   "antes": "7 May [26 April OS] 1711",
+   "depois": "7 de maio de 1711 (26 de abril no calendário juliano)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "doric-greek",
+   "onde": "l/0",
+   "antes": "Doric ou Dorian, também conhecido como grego ocidental, era um grupo de dialetos gregos antigos; suas variedades são divididas em subgrupos dóricos próprios e dóricos do noroeste. O grego ocidental era falado em uma vasta área do mundo grego antigo, cobrindo grande parte da Grécia Central e do norte da Grécia, a maior parte do Peloponeso, ilhas do Egeu Meridional (incluindo Creta e Rodes), bem como muitas colônias gregas dóricas mais distantes. Também foi falado nos santuários gregos de Dodona, Delphi e Olympia, bem como nos quatro festivais pan-helênicos; os Jogos Olímpicos de stmo, Nemeias, Pitas e.",
+   "depois": "O dórico, também conhecido como grego ocidental, era um grupo de dialetos do grego antigo; suas variedades se dividem nos subgrupos do dórico propriamente dito e do dórico do noroeste. O grego ocidental era falado em uma vasta área do mundo grego antigo, que abrangia grande parte da Grécia Central e do norte da Grécia, a maior parte do Peloponeso e as ilhas do sul do Egeu (incluindo Creta e Rodes), além de muitas colônias gregas dóricas mais distantes. Também era falado nos santuários gregos de Dodona, Delfos e Olímpia e nos locais dos quatro festivais pan-helênicos: os Jogos Ístmicos, Nemeus, Píticos e Olímpicos.",
+   "motivo": "frase truncada, nomes em português"
+  },
+  {
+   "id": "doric-greek",
+   "onde": "l/1",
+   "antes": "Por vezes helenístico, sob a Liga Acaeana, um aqueano dórico koine apareceu, exibindo muitas peculiaridades comuns a todos os dialetos dóricos, que atrasou a propagação do ático baseado Koine grego para o Peloponeso até o século II aC.",
+   "depois": "Na época helenística, sob a Liga Aqueia, surgiu uma coiné dórica aqueia, com muitas peculiaridades comuns a todos os dialetos dóricos, que retardou até o século 2 a.C. a difusão, no Peloponeso, da coiné grega de base ática.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "doric-greek",
+   "onde": "l/2",
+   "antes": "O único descendente vivo de Doric é Tsakonian, um dialeto distante do grego moderno que ainda é falado em uma pequena área na costa sul de Argolid, no Peloponeso, nas prefeituras modernas de Arcadia e Laconia. Agora está criticamente ameaçada, com apenas algumas centenas - a maioria idosos - falantes fluentes. Tsakonian é o único dialeto grego moderno que não descende do ático-iônico, e é considerado um provável descendente de dórico lacônico.",
+   "depois": "O único descendente vivo do dórico é o tsacônio, um dialeto bem distinto do grego moderno, ainda falado em uma pequena área da costa sul da Argólida, no Peloponeso, nas atuais prefeituras da Arcádia e da Lacônia. Hoje está criticamente ameaçado, com apenas algumas centenas de falantes fluentes, a maioria idosos. O tsacônio é o único dialeto grego moderno que não descende do ático-jônico e é considerado provável descendente do dórico da Lacônia.",
+   "motivo": "nomes, concordância"
+  },
+  {
+   "id": "doric-greek",
+   "onde": "x/0/h",
+   "antes": "Argólico.",
+   "depois": "Argólico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "doric-greek",
+   "onde": "x/0/0",
+   "antes": "Argólico foi falado no nordeste do Peloponeso, por exemplo, Argos, Micenas, Hermione, Troezen, Epidaurus, e tão perto de Atenas como a ilha de Egina. Como o grego micênico tinha sido falado nesta região dialetal na Idade do Bronze, é claro que os dorianos invadiram, mas não conseguiram tomar Ática. Os Dorianos foram de Argos a Creta e Rodes.",
+   "depois": "O argólico era falado no nordeste do Peloponeso, por exemplo em Argos, Micenas, Hermíone, Trezena e Epidauro, e até na ilha de Egina, tão perto de Atenas. Como na Idade do Bronze se falara grego micênico nessa região, fica claro que os dórios a invadiram, mas não conseguiram tomar a Ática. De Argos, os dórios seguiram para Creta e Rodes.",
+   "motivo": "tradução, nomes"
+  },
+  {
+   "id": "eddie-cantor",
+   "onde": "l/1",
+   "antes": "Alguns de seus sucessos incluem \"Makin 'Whoopee\", \"Ida (doce como maçã)\", \"Se você sabia Susie\", \"Ma! Ele está me fazendo olhares, Mandy, Meu Bebê só se importa comigo, Margie, e como você vai mantê-los na fazenda depois que eles viram Paree? Ele também escreveu algumas músicas, incluindo \"Merrily We Roll Along\", o tema dos desenhos animados da Merrie Melodies Warner Bros..",
+   "depois": "Entre seus sucessos estão \"Makin' Whoopee\", \"Ida (Sweet as Apple Cider)\", \"If You Knew Susie\", \"Ma! He's Making Eyes at Me\", \"Mandy\", \"My Baby Just Cares for Me\", \"Margie\" e \"How Ya Gonna Keep 'em Down on the Farm (After They've Seen Paree?)\". Ele também compôs algumas canções, entre elas \"Merrily We Roll Along\", tema dos desenhos animados Merrie Melodies, da Warner Bros.",
+   "motivo": "títulos de canções traduzidos e truncados"
+  },
+  {
+   "id": "eddie-cantor",
+   "onde": "l/2",
+   "antes": "Suas rotinas de canto e dança acabaram levando ao apelido de \"Banjo Eyes\". Em 1933, o artista Frederick J. Garner caricaturou Cantor com grandes olhos redondos, parecidos com o tambor de um banjo. Os olhos de Cantor tornaram-se sua marca registrada, muitas vezes exagerada em ilustrações, e levando a sua aparição na Broadway no musical Banjo Eyes (1941).",
+   "depois": "Seus números de canto e dança acabaram lhe valendo o apelido de \"Banjo Eyes\" (\"olhos de banjo\"). Em 1933, o artista Frederick J. Garner caricaturou Cantor com olhos grandes e redondos, parecidos com o tampo de um banjo. Os olhos de Cantor tornaram-se sua marca registrada, muitas vezes exagerada em ilustrações, e deram nome ao musical da Broadway Banjo Eyes (1941), que ele estrelou.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eddie-cantor",
+   "onde": "l/3",
+   "antes": "Ele ajudou a desenvolver a Marcha de Dimes e é creditado com a cunhagem de seu nome. Cantor recebeu um Oscar honorário em 1956 por um serviço distinto para a indústria cinematográfica.",
+   "depois": "Ele ajudou a criar a campanha beneficente March of Dimes e é tido como o autor do nome. Cantor recebeu um Oscar honorário em 1956 por serviços notáveis prestados à indústria cinematográfica.",
+   "motivo": "nome próprio traduzido, tradução"
+  },
+  {
+   "id": "greek-tragedy",
+   "onde": "l/0",
+   "antes": "Tragédia grega é um dos três principais gêneros teatrais da Grécia Antiga e Anatólia habitada pela Grécia, juntamente com comédia e a peça de sátiro. Ele atingiu sua forma mais significativa em Atenas no século V aC, cujas obras são às vezes chamadas de tragédia Ética.",
+   "depois": "A tragédia grega é um dos três principais gêneros teatrais da Grécia Antiga e da Anatólia habitada por gregos, ao lado da comédia e do drama satírico. Atingiu sua forma mais significativa em Atenas, no século 5 a.C., e as obras dessa época às vezes são chamadas de tragédia ática.",
+   "motivo": "erro (Ética = ática), tradução"
+  },
+  {
+   "id": "greek-tragedy",
+   "onde": "l/1",
+   "antes": "e influenciou muito o teatro da Roma Antiga e o Renascimento. Tragicamente, as tramas eram baseadas em mitos das tradições orais dos épicos arcaicos. No teatro trágico, no entanto, essas narrativas foram apresentadas por atores.",
+   "depois": "e influenciou muito o teatro da Roma Antiga e do Renascimento. As tramas trágicas baseavam-se em mitos das tradições orais das epopeias arcaicas. No teatro trágico, porém, essas narrativas eram apresentadas por atores.",
+   "motivo": "absurdo (\"tragicamente\")"
+  },
+  {
+   "id": "greek-tragedy",
+   "onde": "l/1",
+   "antes": "Esses tragedianos frequentemente exploravam muitos temas da natureza humana, principalmente como uma forma de se conectar com o público, mas também como uma maneira de trazer o público para a peça.",
+   "depois": "Esses autores exploravam muitos temas da natureza humana, sobretudo como forma de se conectar com o público, mas também de trazê-lo para dentro da peça.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "greek-tragedy",
+   "onde": "x/0/0",
+   "antes": "Aristóteles conseguiu reunir documentação em primeira mão de teatro em Attica, que é inacessível aos estudiosos hoje. Seu trabalho é, portanto,",
+   "depois": "Aristóteles pôde reunir documentação de primeira mão sobre o teatro na Ática, hoje inacessível aos estudiosos. Sua obra é, portanto,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "greek-tragedy",
+   "onde": "x/1/0",
+   "antes": "O Dicionário de Inglês de Oxford acrescenta à referência padrão à \"canção do cabra\", que: \"Quanto à razão do nome, muitas teorias foram oferecidas, algumas até mesmo disputando a conexão com 'cabra\".",
+   "depois": "O dicionário Oxford English Dictionary acrescenta à explicação habitual, \"canção do bode\", que: \"Quanto à razão do nome, muitas teorias foram propostas, algumas até contestando a ligação com 'bode'\".",
+   "motivo": "tradução, aspas"
+  },
+  {
+   "id": "groucho-marx",
+   "onde": "l/0",
+   "antes": "vocalista de quadrinhos e apresentador de game show americano que se apresentou em vaudeville, Broadway, filmes, rádio e televisão. Um mestre da réplica de uma linha, ele é considerado um dos maiores comediantes da América.",
+   "depois": "cantor cômico e apresentador de programas de auditório americano que se apresentou no vaudeville, na Broadway, no cinema, no rádio e na televisão. Mestre das tiradas rápidas, é considerado um dos maiores comediantes dos Estados Unidos.",
+   "motivo": "absurdo (comic singer)"
+  },
+  {
+   "id": "groucho-marx",
+   "onde": "l/1",
+   "antes": "Groucho era o terceiro nascido dos Irmãos Marx, com quem ele apareceu em três shows da Broadway e treze filmes, geralmente retratando um protagonista rápido, ligeiramente sombrio e frequente às palhaçadas de seus irmãos Chico e Harpo. Ele também teve uma carreira solo de sucesso, principalmente na rádio e na televisão, principalmente como apresentador do quiz / entrevista show Você Aposta Sua Vida.",
+   "depois": "Groucho era o terceiro dos Irmãos Marx, com quem atuou em três espetáculos da Broadway e treze filmes, em geral como um protagonista falastrão e meio trapaceiro, contraponto frequente às palhaçadas dos irmãos Chico e Harpo. Também teve uma carreira solo de sucesso, sobretudo no rádio e na televisão, em especial como apresentador do programa de perguntas e entrevistas You Bet Your Life.",
+   "motivo": "tradução, título traduzido"
+  },
+  {
+   "id": "groucho-marx",
+   "onde": "l/2",
+   "antes": "Sua aparência distinta, realizada de seus dias em vaudeville, incluía peculiaridades como uma postura exagerada, óculos, charuto e um bigode grosso (mais tarde um bigode real) e sobrancelhas.",
+   "depois": "Seu visual característico, trazido dos tempos de vaudeville, incluía uma postura curvada exagerada, óculos, charuto e bigode e sobrancelhas grossos pintados com tinta de maquiagem (mais tarde, um bigode de verdade).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/0",
+   "antes": "Hedonismo psicológico é a teoria",
+   "depois": "O hedonismo psicológico é a teoria",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/0",
+   "antes": "Hedonismo axiológico é a visão",
+   "depois": "O hedonismo axiológico é a visão",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/0",
+   "antes": "Hedonismo ético aplica hedonismo axiológico à moralidade",
+   "depois": "O hedonismo ético aplica o hedonismo axiológico à moralidade",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/1",
+   "antes": "Hedonistas normalmente entendem prazer e dor amplamente para incluir qualquer experiência positiva ou negativa. Embora tradicionalmente vistos como sensações corporais, alguns filósofos contemporâneos os vêem como",
+   "depois": "Os hedonistas normalmente entendem prazer e dor em sentido amplo, incluindo qualquer experiência positiva ou negativa. Embora tradicionalmente vistos como sensações corporais, alguns filósofos contemporâneos os veem como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/1",
+   "antes": "são barreiras psicológicas propostas para o objetivo hedonista da felicidade a longo prazo.",
+   "depois": "são barreiras psicológicas apontadas ao objetivo hedonista da felicidade duradoura.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "l/2",
+   "antes": "Várias críticas ao hedonismo surgiram no século XX,",
+   "depois": "Várias críticas ao hedonismo surgiram no século 20,",
+   "motivo": "século"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/0/0",
+   "antes": "dependendo se estudam a relação entre prazer e motivação, valor ou ação correta, respectivamente. Embora essas distinções sejam comuns na filosofia contemporânea, os filósofos anteriores nem sempre diferenciavam claramente entre eles",
+   "depois": "conforme estudem a relação do prazer com a motivação, com o valor ou com a ação correta. Embora essas distinções sejam comuns na filosofia contemporânea, os filósofos anteriores nem sempre as diferenciavam claramente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/0/0",
+   "antes": "A palavra hedonismo deriva da palavra grega antiga é, que significa. Seu primeiro uso conhecido na língua inglesa é a partir da década de 1850.",
+   "depois": "A palavra hedonismo deriva do grego antigo hēdonē, que significa \"prazer\". Seu primeiro uso conhecido em inglês data da década de 1850.",
+   "motivo": "lixo, termo perdido"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/1/0",
+   "antes": "Hedonismo psicológico ou motivacional é",
+   "depois": "O hedonismo psicológico ou motivacional é",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/1/0",
+   "antes": "Isso implica que uma pessoa só está motivada a ajudar os outros se for do seu próprio interesse, porque eles esperam um benefício pessoal dele.",
+   "depois": "Isso implica que uma pessoa só se sente motivada a ajudar os outros se for do seu próprio interesse, porque espera tirar disso algum benefício pessoal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/1/0",
+   "antes": "eles podem tentar produzir prazer, mas não conseguem alcançar o resultado pretendido.",
+   "depois": "ela pode tentar produzir prazer, mas não alcançar o resultado pretendido.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/1/2",
+   "antes": "Sugere que a motivação altruísta produz algum comportamento necessário, como o cuidado parental, mais confiável, já que não depende de mecanismos adicionais, como a crença do indivíduo de que o cuidado parental leva ao prazer pessoal.",
+   "depois": "Sugere que a motivação altruísta torna mais confiáveis certos comportamentos necessários, como o cuidado com os filhos, pois não depende de mecanismos adicionais, como a crença do indivíduo de que cuidar dos filhos lhe dá prazer.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/2/0",
+   "antes": "Hedonismo axiológico ou avaliativo é",
+   "depois": "O hedonismo axiológico ou avaliativo é",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hedonism",
+   "onde": "x/3/0",
+   "antes": "Hedonismo ético ou normativo é",
+   "depois": "O hedonismo ético ou normativo é",
+   "motivo": "artigo"
+  },
+  {
+   "id": "hegemony",
+   "onde": "l/0",
+   "antes": "hegemonia () é",
+   "depois": "hegemonia é",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "hegemony",
+   "onde": "l/1",
+   "antes": "Na Grécia Antiga (cerca de 8 a.C. - 6 d.C.), a hegemonia denota o domínio político-militar da cidade-estado hegemônica sobre outras cidades-estado. No século XIX, a hegemonia denotava a \"predominação ou ascendência social ou cultural;",
+   "depois": "Na Grécia Antiga (do século 8 a.C. ao século 6 d.C.), hegemonia designava o domínio político-militar da cidade-estado hegemônica sobre outras cidades-estado. No século 19, hegemonia passou a designar a \"predominância ou ascendência social ou cultural;",
+   "motivo": "data errada (séculos), tradução"
+  },
+  {
+   "id": "hegemony",
+   "onde": "l/2",
+   "antes": "a hegemonia distingue-se do império como governando apenas assuntos externos, mas não internos de outros estados.",
+   "depois": "a hegemonia distingue-se do império por controlar apenas os assuntos externos, e não os internos, de outros estados.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hegemony",
+   "onde": "x/0/0",
+   "antes": "Da palavra latina pós-clássica (1513 ou anterior) da palavra grega, relacionada à palavra é,,, Liderança, traduzida para o grego, torna hegemonia; uma tradução alternativa é archia - palavra grega comum para império. Muitos estudiosos usam o termo \"hegemonia\" de forma intercambiável ou sinônimo de \"império\" ou \"dominação\" e são referidos nos respectivos artigos.",
+   "depois": "O termo vem do latim pós-clássico hegemonia (registrado em 1513 ou antes), derivado do grego hēgemonía (\"autoridade, domínio, supremacia política\"), aparentado com hēgemṓn (\"líder\"). Muitos estudiosos usam o termo \"hegemonia\" como sinônimo de \"império\" ou \"dominação\".",
+   "motivo": "lixo (é,,,), referência a outros artigos"
+  },
+  {
+   "id": "hegemony",
+   "onde": "x/0/1",
+   "antes": "seja por um governo interno, patrocinado ou por um governo externo, instalado.",
+   "depois": "seja por meio de um governo local patrocinado, seja por um governo externo instalado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hegemony",
+   "onde": "x/1/0",
+   "antes": "Na escrita histórica do século XIX, a denotação da hegemonia se estendia para descrever a predominância de um país sobre outros países; e, por extensão, o hegemonismo denotava a política da Grande Potência (c.1880s14) para estabelecer hegemonia (regra imperial indireta), que então leva a uma definição de imperialismo (regra estrangeira direta).",
+   "depois": "Na historiografia do século 19, o sentido de hegemonia ampliou-se para descrever a predominância de um país sobre outros; por extensão, hegemonismo designava a política das grandes potências (de c. 1880 a 1914) para estabelecer hegemonia (domínio imperial indireto), o que leva a uma definição de imperialismo (domínio estrangeiro direto).",
+   "motivo": "data corrompida, falso cognato (rule = domínio)"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/0",
+   "antes": "O Império Maurya era um poder histórico geograficamente extenso da Idade do Ferro no sul da Ásia com sua base de poder em Magadha. Fundada por Chandragupta Maurya por volta de 320 a.C., ela existiu de forma frouxa até 185 a.C.. As fontes primárias para os registros escritos dos tempos maurianos são registros parciais da história perdida de Megastenes em textos romanos de vários séculos depois, e os Editos de Ashoka. Arqueologicamente, o período de domínio Mauryan no sul da Ásia cai na era do Norte Preto Polido Ware (NBPW).",
+   "depois": "O Império Maurya foi uma potência histórica da Idade do Ferro, de grande extensão geográfica, no sul da Ásia, com centro de poder em Magadha. Fundado por Chandragupta Maurya por volta de 320 a.C., existiu de forma frouxa até 185 a.C. As principais fontes escritas sobre a época maurya são trechos da história perdida de Megástenes conservados em textos romanos escritos vários séculos depois e os Éditos de Ashoka. Do ponto de vista arqueológico, o período maurya no sul da Ásia corresponde à época da cerâmica negra polida do norte (NBPW).",
+   "motivo": "tradução, nome inglês da cerâmica"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/1",
+   "antes": "estendeu sua suserania para o oeste, como o Afeganistão abaixo do Hindu Kush e até o sul, como o norte do Deccan; no entanto, além da área central de Magadha, os níveis predominantes de tecnologia e infra-estrutura",
+   "depois": "estendeu sua suserania a oeste até o Afeganistão, ao sul do Hindu Kush, e ao sul até o norte do Decão; no entanto, fora da área central de Magadha, os níveis de tecnologia e de infraestrutura da época",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/1",
+   "antes": "o império controlava brevemente os principais centros urbanos e artérias do subcontinente, exceto o sul profundo. A capital Mauryan (que é hoje Patna)",
+   "depois": "o império controlou por pouco tempo os principais centros urbanos e vias do subcontinente, exceto o extremo sul. A capital maurya (onde hoje fica Patna)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/1",
+   "antes": "e o precioso planalto de Deccan, rico em metais. Fora das regiões centrais, a extensão geográfica do império dependia da lealdade dos comandantes militares que controlavam as cidades armadas espalhadas dentro dele.",
+   "depois": "e o planalto do Decão, rico em metais preciosos. Fora das regiões centrais, a extensão geográfica do império dependia da lealdade dos comandantes militares que controlavam as cidades fortificadas espalhadas por ele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/2",
+   "antes": "A economia Maurya foi ajudada pela ascensão anterior do budismo e do jainismo - credos que promoveram a não violência, proscreviam ostentação, sacrifícios e rituais supérfluos, e reduziam os custos das transações econômicas; pela cunhagem que aumentava a acomodação econômica na região; e pelo uso da escrita, que poderia ter impulsionado negócios mais complexos. Apesar da agricultura estabelecida rentável na planície gangética oriental fértil, esses fatores ajudaram o comércio marítimo e fluvial, que eram essenciais para a aquisição de bens para consumo, bem como metais de alto valor econômico. Para promover o movimento e o comércio, a dinastia Maurya construiu estradas, principalmente uma estrada de inverno - o Uttarapath - que ligava o leste do Afeganistão à sua capital Pataliputra durante a época do ano, quando os níveis de água nos rios que se cruzavam eram baixos, e eles poderiam ser facilmente abandonados. Outras estradas ligaram a bacia do Ganges à costa do Mar Arábico, no oeste, e minas preciosas ricas em metais no sul.",
+   "depois": "A economia maurya foi favorecida pela ascensão anterior do budismo e do jainismo — credos que promoviam a não violência, condenavam a ostentação, os sacrifícios e os rituais supérfluos e reduziam os custos das transações econômicas —, pela cunhagem de moedas, que facilitava os acordos econômicos na região, e pelo uso da escrita, que pode ter impulsionado negócios mais complexos. Apesar da agricultura sedentária e lucrativa da fértil planície gangética oriental, esses fatores favoreceram o comércio marítimo e fluvial, essencial para a obtenção de bens de consumo e de metais de alto valor econômico. Para promover a circulação e o comércio, a dinastia Maurya construiu estradas, em especial uma estrada de inverno, a Uttarapatha, que ligava o leste do Afeganistão à capital, Pataliputra, na época do ano em que os rios a atravessar estavam baixos e podiam ser vadeados com facilidade. Outras estradas ligavam a bacia do Ganges à costa do mar Arábico, a oeste, e às minas ricas em metais preciosos do sul.",
+   "motivo": "absurdo (rios \"abandonados\" = forded), tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "l/3",
+   "antes": "A população do sul da Ásia durante o período Mauryan foi estimada entre 15 e 30 milhões. O período de domínio do império foi marcado pela criatividade excepcional na arte, arquitetura, inscrições e textos produzidos, mas também pela consolidação da casta na planície gangética, e o declínio dos direitos das mulheres nas principais regiões indo-arianas da Índia. Após a Guerra de Kalinga, na qual as tropas de Ashoka infligiram muita violência na região, ele abraçou o budismo e promoveu seus princípios em decretos espalhados pelo sul da Ásia, mais comumente em grupos ao longo das redes rodoviárias bem viajadas. Ele patrocinou missionários budistas para o Sri Lanka, noroeste da Índia e Ásia Central, que desempenhou um papel saliente no budismo se tornando uma religião mundial, e ele mesmo uma figura da história mundial. Como os decretos de Ashoka proibiam tanto a matança de animais selvagens quanto a destruição de florestas, ele é visto por alguns historiadores ambientais modernos como uma encarnação precoce desse ethos. Em julho de 1947, Jawaharlal Nehru, o primeiro-ministro interino da Índia, propôs na Assembléia Constituinte da Índia que a Capital Leão de Ashoka em Sarnath fosse o Emblema do Estado da Índia, e o Chakra Ashoka de 24 pontas no ábaco em forma de tambor da capital a característica central da bandeira nacional da Índia. A proposta foi aceita em dezembro de 1947.",
+   "depois": "A população do sul da Ásia durante o período maurya foi estimada entre 15 e 30 milhões de pessoas. O período de domínio do império foi marcado por criatividade excepcional na arte, na arquitetura, nas inscrições e nos textos, mas também pela consolidação das castas na planície gangética e pelo declínio dos direitos das mulheres nas principais regiões indo-arianas da Índia. Depois da Guerra de Kalinga, em que suas tropas cometeram grande violência na região, Ashoka abraçou o budismo e promoveu seus princípios em éditos espalhados pelo sul da Ásia, em geral agrupados ao longo das estradas mais movimentadas. Patrocinou missionários budistas no Sri Lanka, no noroeste da Índia e na Ásia Central, o que teve papel de destaque na transformação do budismo em religião mundial e dele próprio em figura da história mundial. Como os éditos de Ashoka proibiam tanto a matança de animais selvagens quanto a destruição de florestas, alguns historiadores ambientais modernos o veem como precursor dessa ética. Em julho de 1947, Jawaharlal Nehru, primeiro-ministro interino da Índia, propôs à Assembleia Constituinte que o Capitel dos Leões de Ashoka, em Sarnath, fosse o emblema nacional da Índia, e que a roda de Ashoka, de 24 raios, gravada no ábaco em forma de tambor desse capitel, fosse o elemento central da bandeira nacional. A proposta foi aceita em dezembro de 1947.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/0/0",
+   "antes": "como a Indica de Megastenes, mas é atestado pelas seguintes fontes:",
+   "depois": "como a Indica de Megástenes, mas é atestado em outras fontes.",
+   "motivo": "lista cortada"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/0/1",
+   "antes": "(século II a.C.) menciona a era do Império Maurya como Muriya Kala (era Mauryan), mas esta leitura é contestada: outros estudiosos - como o epígrafe D.C. Sircar -",
+   "depois": "(século 2 a.C.) menciona a era do Império Maurya como Muriya Kala (era maurya), mas essa leitura é contestada: outros estudiosos, como o epigrafista D. C. Sircar,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/0/2",
+   "antes": "(mora em Pali) eram abundantes. Portanto, eles vieram a ser conhecidos como \"Moriyas\", literalmente significando \"pertencente ao lugar dos pavões\". De acordo com outro relato budista, esses ancestrais construíram uma cidade chamada Moriya-nagara (\"Peacock-city\"), que foi assim chamada, porque foi construída",
+   "depois": "(mora, em páli) eram abundantes. Por isso, passaram a ser conhecidos como \"Moriyas\", literalmente \"os do lugar dos pavões\". Segundo outro relato budista, esses ancestrais construíram uma cidade chamada Moriya-nagara (\"cidade dos pavões\"), assim chamada porque foi construída",
+   "motivo": "inglês, tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/0/3",
+   "antes": "figuras de pavões são encontradas no pilar Ashoka em Nandangarh e várias esculturas na Grande Stupa de Sanchi.",
+   "depois": "há figuras de pavões no pilar de Ashoka em Nandangarh e em várias esculturas da Grande Estupa de Sanchi.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/0/4",
+   "antes": "(um comentarista do século XVIII sobre o Mudrarakshasa e um anotador do Vishnu Purana), afirmam que a palavra \"Muriya\" é derivada de Mura e a mãe do primeiro imperador Maurya. No entanto, os Puranas não fazem menção de Mura e não falam de qualquer relação entre os Nanda e as dinastias Maurya.",
+   "depois": "(comentador do século 18 do Mudrarakshasa e anotador do Vishnu Purana), afirmam que a palavra \"Muriya\" deriva de Mura, mãe do primeiro imperador Maurya. No entanto, os Puranas não mencionam Mura nem falam de qualquer relação entre as dinastias Nanda e Maurya.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/1/0",
+   "antes": "Os domínios de Ashoka são tratados como Jaṃbudīpa em seus decretos.",
+   "depois": "Os domínios de Ashoka são chamados de Jaṃbudīpa em seus éditos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/1/0",
+   "antes": "Culturas vizinhas geralmente abordavam esta terra por uma variedade de exônimos, como o grego é (derivado do rio Indo), que dava à maioria das línguas européias o nome comum para o subcontinente, incluindo o inglês. Ambos os termos são, no entanto, mais geográficos do que políticos, e em linguagem comum poderia incluir áreas fora do controle Mauryan.",
+   "depois": "Os povos vizinhos costumavam designar essa terra por diversos exônimos, como o grego Indía (derivado do rio Indo), que deu à maioria das línguas europeias, inclusive ao inglês, o nome comum do subcontinente. Ambos os termos, porém, são mais geográficos do que políticos e, no uso comum, podiam incluir áreas fora do controle maurya.",
+   "motivo": "lixo (é), tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/2/0",
+   "antes": "As fontes primárias para os registros escritos dos tempos maurianos são registros parciais da história perdida de Megastenes em textos romanos de vários séculos depois; e os Editos de Ashoka, que foram lidos pela primeira vez na era moderna por James Prinsep depois que ele decifrou os scripts Brahmi e Kharoshthi em 1838. O Arthashastra, um trabalho descoberto no início do século XX, e anteriormente atribuído a um Kautilya, que foi erroneamente identificado com Chanakya, é agora pensado para ser composto por vários autores nos primeiros séculos da era comum, perdeu seu valor como fonte para os tempos maurianos, como descreve costumes pós-mauris.",
+   "depois": "As principais fontes escritas sobre a época maurya são trechos da história perdida de Megástenes conservados em textos romanos escritos vários séculos depois e os Éditos de Ashoka, lidos pela primeira vez na era moderna por James Prinsep depois que ele decifrou as escritas brahmi e kharoshthi, em 1838. O Arthashastra, obra descoberta no início do século 20 e antes atribuída a um certo Kautilya, erroneamente identificado com Chanakya, é hoje considerado obra de vários autores dos primeiros séculos da era comum; por isso perdeu o valor como fonte para a época maurya, pois descreve costumes posteriores a ela.",
+   "motivo": "frase sem sentido, tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "x/3/0",
+   "antes": "mas são quase silenciosos sobre a sua conquista do Império Nanda. Fontes indianas, por outro lado, apenas narram a conquista do Império Nanda, e não fornecem informações",
+   "depois": "mas quase silenciam sobre sua conquista do Império Nanda. As fontes indianas, por sua vez, narram apenas a conquista do Império Nanda e não dão informações",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maurya-empire",
+   "onde": "f/Capital",
+   "antes": "Pataliputra (near present-day Patna)",
+   "depois": "Pataliputra (perto da atual Patna)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/0",
+   "antes": "conhecido monônimo como Rembrandt, foi um pintor, impressor e desenhista da Idade de Ouro Holandesa.",
+   "depois": "conhecido simplesmente como Rembrandt, foi um pintor, gravador e desenhista da Idade de Ouro Holandesa.",
+   "motivo": "falso cognato (printmaker)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/0",
+   "antes": "Estima-se que os trabalhos sobreviventes de Rembrandt sejam de cerca de trezentos quadros, trezentos gravuras e várias centenas de desenhos.",
+   "depois": "Estima-se que as obras de Rembrandt que chegaram até nós somem cerca de trezentas pinturas, trezentas gravuras e várias centenas de desenhos.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/1",
+   "antes": "Ao contrário da maioria dos pintores holandeses do século XVII, as obras de Rembrandt retratam uma ampla gama de estilos e assuntos,",
+   "depois": "Ao contrário das obras da maioria dos pintores holandeses do século 17, as de Rembrandt abrangem uma ampla gama de estilos e temas,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/1",
+   "antes": "assuntos bíblicos e mitológicos e estudos com animais.",
+   "depois": "temas bíblicos e mitológicos e estudos de animais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/2",
+   "antes": "Depois que ele alcançou sucesso juvenil como pintor de retratos, os últimos anos de Rembrandt",
+   "depois": "Depois do sucesso que alcançou ainda jovem como retratista, os últimos anos de Rembrandt",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "l/2",
+   "antes": "auto-retratos e ilustrações de cenas da Bíblia são considerados seus maiores triunfos criativos. Seus cerca de 100 auto-retratos,",
+   "depois": "autorretratos e ilustrações de cenas da Bíblia são considerados seus maiores triunfos criativos. Seus cerca de 100 autorretratos,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/0/0",
+   "antes": "Rembrandt Harmenszoon (abbr. Van Rijn nasceu em 15 de julho de 1606 em Leiden, na República Holandesa, agora Holanda.",
+   "depois": "Rembrandt Harmenszoon van Rijn nasceu em 15 de julho de 1606 em Leiden, na República Holandesa, hoje Países Baixos.",
+   "motivo": "lixo (abbr.)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/0/0",
+   "antes": "Sua família era muito boa, seu pai era um moleiro e sua mãe era filha de padeiro.",
+   "depois": "Sua família era bem de vida: o pai era moleiro e a mãe, filha de padeiro.",
+   "motivo": "tradução (well-to-do)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/0/0",
+   "antes": "e o período religioso em que ele viveu faz de sua fé uma questão de interesse.",
+   "depois": "e o contexto religioso da época em que viveu faz de sua fé uma questão de interesse.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/0/1",
+   "antes": "embora ele tinha uma maior inclinação para a pintura e logo foi aprendiz",
+   "depois": "embora tivesse mais inclinação para a pintura; logo se tornou aprendiz",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/0/1",
+   "antes": "embora Simon van Leeuwen afirmou que Rembrandt foi ensinado por Joris van Schooten e então começou sua própria oficina.",
+   "depois": "embora Simon van Leeuwen tenha afirmado que Rembrandt foi aluno de Joris van Schooten. Depois, abriu sua própria oficina.",
+   "motivo": "concordância verbal"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/0",
+   "antes": "Joan Huydecoper é mencionada como a primeira compradora de uma pintura de Rembrandt em 1628. Em 1629, Rembrandt foi descoberto pelo estadista Constantijn Huygens que adquiriu para Rembrandt importantes comissões da corte de Haia.",
+   "depois": "Joan Huydecoper é mencionado como o primeiro comprador de uma pintura de Rembrandt, em 1628. Em 1629, Rembrandt foi descoberto pelo estadista Constantijn Huygens, que lhe conseguiu importantes encomendas da corte de Haia.",
+   "motivo": "gênero trocado (Joan Huydecoper era homem), falso cognato (commissions)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/1",
+   "antes": "Começou a praticar como retratista profissional pela primeira vez, com grande sucesso.",
+   "depois": "Passou a trabalhar pela primeira vez como retratista profissional, com grande sucesso.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/1",
+   "antes": "casou-se com o primo de Hendrick, Saskia van Uylenburgh.",
+   "depois": "casou-se com a prima de Hendrick, Saskia van Uylenburgh.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/1",
+   "antes": "seu pai Rombertus era advogado e tinha sido o chefe de estado de Leeuwarden. O casal se casou na igreja local de St. Annaparochie sem a presença dos parentes de Rembrandt.",
+   "depois": "seu pai, Rombertus, era advogado e tinha sido burgomestre (prefeito) de Leeuwarden. O casamento foi na igreja local de Sint Annaparochie, sem a presença dos parentes de Rembrandt.",
+   "motivo": "erro (burgomaster)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/1",
+   "antes": "Ele também adquiriu vários estudantes,",
+   "depois": "Também passou a ter vários alunos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/2",
+   "antes": "alugaram um alojamento elegante com vista para o rio Amstel. Em 1637, Rembrandt se mudou para Vlooienburg, em um prédio no local anterior da atual Stopera. Em maio de 1639, eles se mudaram para uma casa recentemente modernizada na luxuosa Breestraat com artistas e negociantes de arte;",
+   "depois": "alugaram uma residência elegante com vista para o rio Amstel. Em 1637, Rembrandt mudou-se para Vlooienburg, para um prédio no local onde hoje fica a Stopera. Em maio de 1639, mudaram-se para uma casa recém-modernizada na elegante Breestraat, rua de artistas e negociantes de arte;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/2",
+   "antes": "A hipoteca para financiar a compra de 13 mil florins seria motivo de dificuldades financeiras posteriores.",
+   "depois": "A hipoteca contraída para pagar os 13 mil florins da compra seria a causa de dificuldades financeiras posteriores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/2",
+   "antes": "Foi lá que Rembrandt freq entemente procurava seus vizinhos judeus para modelar suas cenas bíblicas hebraicas. Um dos grandes patronos",
+   "depois": "Foi ali que Rembrandt muitas vezes recorreu aos vizinhos judeus como modelos para suas cenas bíblicas. Um dos grandes mecenas",
+   "motivo": "palavra quebrada, falso cognato (patron)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/3",
+   "antes": "três crianças morreram em semanas após o nascimento.",
+   "depois": "três filhos morreram poucas semanas depois de nascer.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/3",
+   "antes": "Os desenhos de Rembrandt dela em seu leito de morte e doente estão entre os trabalhos mais comoventes. Depois da doença de Saskia, a viúva Geertje Dircx foi contratada como enfermeira cuidadora e seca de Titus;",
+   "depois": "Os desenhos que Rembrandt fez dela doente e no leito de morte estão entre suas obras mais comoventes. Depois da doença de Saskia, a viúva Geertje Dircx foi contratada como cuidadora e ama-seca de Titus;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/3",
+   "antes": "acusou Rembrandt de quebra de promessa e pediu pensão alimentícia. Rembrandt tentou resolver o assunto amigavelmente, mas para pagar o advogado dela ela penhorou o anel de diamante que ele havia dado a ela que uma vez pertencia a Saskia. Em 14 de outubro chegaram a um acordo, o tribunal declarou particularmente que Rembrandt tinha que pagar um subsídio de manutenção anual, desde que Titus continuasse sendo seu único herdeiro e ela não vendesse nenhuma das posses de Rembrandt. Como Dircx quebrou sua promessa, Rembrandt e membros da própria família de Dircx a comprometeram com uma casa de correção feminina em Gouda em agosto de 1650.",
+   "depois": "acusou Rembrandt de quebra de promessa de casamento e pediu pensão. Rembrandt tentou resolver o assunto amigavelmente, mas, para pagar o advogado, ela penhorou o anel de diamante que ele lhe dera e que pertencera a Saskia. Em 14 de outubro, chegaram a um acordo: o tribunal determinou que Rembrandt pagasse uma pensão anual, desde que Titus continuasse sendo o único herdeiro dela e ela não vendesse nenhum dos bens de Rembrandt. Como Dircx não cumpriu o acordo, Rembrandt e parentes da própria Dircx conseguiram interná-la numa casa de correção feminina em Gouda, em agosto de 1650.",
+   "motivo": "falso cognato (commit = internar), tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/4",
+   "antes": "começou um relacionamento com os estoffels de Hendrickje, de 23 anos, que inicialmente tinham sido sua empregada.",
+   "depois": "começou um relacionamento com Hendrickje Stoffels, de 23 anos, que de início fora sua empregada.",
+   "motivo": "absurdo (sobrenome tratado como palavra)"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/4",
+   "antes": "Em 1654 Rembrandt pintou uma Bathsheba nua em seu banho.",
+   "depois": "Em 1654, Rembrandt pintou Betsabá no banho, um nu.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/1/4",
+   "antes": "para responder à acusação de que ela havia cometido os atos de uma prostituta com Rembrandt, o pintor. Em julho, ela admitiu sua culpa e foi proibida de receber comunhão.",
+   "depois": "para responder à acusação de ter \"cometido os atos de uma prostituta com Rembrandt, o pintor\". Em julho, admitiu a culpa e foi proibida de receber a comunhão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/2/0",
+   "antes": "Sua propensão para adquirir arte, estampas e itens raros o levou a viver além de seus meios. Em janeiro de 1653, a venda da propriedade foi formalmente finalizada,",
+   "depois": "Sua inclinação para colecionar arte, gravuras e objetos raros levou-o a viver acima de suas posses. Em janeiro de 1653, a venda da casa foi formalmente concluída,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "x/2/0",
+   "antes": "Os credores começaram a pressionar por parcelas, mas Rembrandt, enfrentando tensão financeira, procurou um adiamento.",
+   "depois": "Os credores começaram a cobrar as parcelas, mas Rembrandt, em dificuldades, pediu um adiamento.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "rembrandt",
+   "onde": "f/Local da morte",
+   "antes": "Amsterdam, República Holandesa",
+   "depois": "Amsterdã, República Holandesa",
+   "motivo": "grafia"
+  },
+  {
+   "id": "rhodes",
+   "onde": "t",
+   "antes": "Rhodes",
+   "depois": "Rodes",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "rhodes",
+   "onde": "l/0",
+   "antes": "Rhodes é a maior das ilhas do Dodecaneso da Grécia e sua capital histórica, bem como a nona maior ilha do Mar Mediterrâneo. Administrativamente, Rhodes constitui um município dentro da unidade regional de Rhodes, que faz parte da região administrativa do Egeu Sul. A principal cidade da ilha e sede do município é a cidade de Rodes, lar de 50.636 habitantes de acordo com o censo de 2011. Em 2022, a população da ilha tinha crescido para 125.113 pessoas. Localizado a nordeste de Creta e sudeste de Atenas, Rhodes é referido por vários apelidos: \"a ilha do sol\" após seu deus sol patrono Helios; \"a ilha das pérolas\"; e \"a ilha dos cavaleiros\", uma referência aos Cavaleiros de São João de Jerusalém, que governou a ilha de 1310 a 1522.",
+   "depois": "Rodes é a maior das ilhas gregas do Dodecaneso e sua capital histórica, além de ser a nona maior ilha do mar Mediterrâneo. Administrativamente, Rodes constitui um município da unidade regional de Rodes, que faz parte da região administrativa do Egeu Meridional. A principal cidade da ilha e sede do município é a cidade de Rodes, com 50.636 habitantes segundo o censo de 2011. Em 2022, a população da ilha tinha chegado a 125.113 pessoas. Situada a nordeste de Creta e a sudeste de Atenas, Rodes tem vários apelidos: \"a ilha do sol\", em referência a seu deus padroeiro, o deus-sol Hélio; \"a ilha das pérolas\"; e \"a ilha dos cavaleiros\", referência aos Cavaleiros de São João de Jerusalém, que governaram a ilha de 1310 a 1522.",
+   "motivo": "nome em português, concordância"
+  },
+  {
+   "id": "rhodes",
+   "onde": "l/1",
+   "antes": "Historicamente, Rhodes era famoso pelo Colosso de Rhodes, uma das Sete Maravilhas do Mundo Antigo. A Cidade Velha medieval da cidade de Rhodes foi declarada Patrimônio da Humanidade. Durante o início do século XXI, a ilha era um dos destinos turísticos mais populares da Europa. É frequentemente descrita como uma ilha de festas, pois tem mais casas noturnas e bares per capita do que Nova York ou Paris. Hoje, a ilha está completamente dominada pelo turismo. A intensidade da atividade de visitantes rotineiramente sobrecarrega sua pequena população e infraestrutura limitada.",
+   "depois": "Historicamente, Rodes era famosa pelo Colosso de Rodes, uma das Sete Maravilhas do Mundo Antigo. A Cidade Velha medieval de Rodes foi declarada Patrimônio da Humanidade. No início do século 21, a ilha era um dos destinos turísticos mais populares da Europa. Hoje, está totalmente dominada pelo turismo, e a intensidade do movimento de visitantes costuma sobrecarregar sua pequena população e sua infraestrutura limitada.",
+   "motivo": "nome em português; cortada afirmação duvidosa (mais boates per capita que Nova York ou Paris)"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/0",
+   "antes": "O triunfo romano (triunfo) foi",
+   "depois": "O triunfo romano (triumphus) foi",
+   "motivo": "termo latino"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/0",
+   "antes": "ou, em algumas tradições históricas, um que tinha concluído",
+   "depois": "ou, em algumas tradições históricas, o que tinha concluído",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/1",
+   "antes": "No dia de seu triunfo, o general usava uma coroa de loureiro e um todo-roxo, ouro bordado triunfal toga picta (\"pintado\" toga), regalia que o identificou como quase divino ou quase real. Em alguns relatos, seu rosto foi pintado de vermelho, talvez imitando o deus mais alto e poderoso de Roma, Júpiter. O general cavalgava em uma carruagem de quatro cavalos pelas ruas de Roma em procissão desarmada com seu exército, cativos e os despojos de sua guerra. No templo de Júpiter, no Capitólio, ele ofereceu sacrifício e os sinais de sua vitória a Júpiter.",
+   "depois": "No dia do triunfo, o general usava uma coroa de louros e a toga picta (\"toga pintada\") triunfal, toda púrpura e bordada a ouro, trajes que o identificavam como quase divino ou quase rei. Em alguns relatos, seu rosto era pintado de vermelho, talvez imitando o deus mais alto e poderoso de Roma, Júpiter. O general percorria as ruas de Roma num carro puxado por quatro cavalos, em procissão desarmada com seu exército, os cativos e os despojos da guerra. No templo de Júpiter, no Capitólio, oferecia sacrifícios e os símbolos de sua vitória a Júpiter.",
+   "motivo": "sintaxe inglesa, tradução"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/2",
+   "antes": "os próprios historiadores romanos colocaram o primeiro triunfo no passado mítico.",
+   "depois": "os próprios historiadores romanos situavam o primeiro triunfo no passado mítico.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/2",
+   "antes": "como um cidadão mortal que triunfou em nome do Senado de Roma, do povo e dos deuses. Inevitavelmente, o triunfo ofereceu oportunidades",
+   "depois": "como um cidadão mortal que triunfava em nome do Senado de Roma, do povo e dos deuses. Inevitavelmente, o triunfo oferecia oportunidades",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-triumph",
+   "onde": "l/3",
+   "antes": "A maioria dos festivais romanos eram calendários, ligados à adoração de divindades particulares. Enquanto a procissão triunfal culminou no templo de Júpiter na extremidade da Via Sacra (estrada sagrada) no Fórum Romano, a procissão em si, os banquetes e os jogos públicos promoveram o status e a realização do general. No final da era republicana, triunfos foram atraídos e extravagantes, motivados pela crescente competição entre os aventureiros político-militares que comandavam o império nascente de Roma. Alguns triunfos foram prolongados por vários dias de jogos públicos e entretenimentos. Do Principado em diante, o triunfo refletiu a ordem imperial e a preeminência da família imperial. O triunfo foi conscientemente imitado pelos estados medievais e posteriores na entrada real e outros eventos cerimoniais.",
+   "depois": "A maioria dos festivais romanos seguia o calendário e estava ligada ao culto de divindades específicas. Embora a procissão triunfal culminasse no templo de Júpiter, no extremo da Via Sacra (estrada sagrada), no Fórum Romano, a própria procissão, os banquetes e os jogos públicos promoviam o prestígio e os feitos do general. No fim da era republicana, os triunfos tornaram-se longos e extravagantes, impulsionados pela crescente rivalidade entre os aventureiros político-militares que comandavam o império nascente de Roma. Alguns triunfos se prolongavam por vários dias de jogos públicos e diversões. A partir do Principado, o triunfo passou a refletir a ordem imperial e a preeminência da família imperial. Foi conscientemente imitado pelos Estados medievais e posteriores nas entradas régias e em outras cerimônias.",
+   "motivo": "frase sem sentido (\"eram calendários\", \"atraídos\"), tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "l/0",
+   "antes": "para formar unidades maiores bem formadas, como frases e frases. As preocupações centrais nesta área da linguística incluem ordem de palavras, relações gramaticais, estrutura hierárquica de sentenças (constituição),",
+   "depois": "para formar unidades maiores bem formadas, como sintagmas e orações. As questões centrais desta área da linguística incluem ordem das palavras, relações gramaticais, estrutura hierárquica das orações (constituência),",
+   "motivo": "repetição, falso cognato"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/0/0",
+   "antes": "A palavra sintaxe vem da palavra grega antiga, significando um arranjo ordenado ou sistemático, que consiste em é- (syn-, \"juntos\" ou \"semelhantes\"), e é (táxis, \"arranjo\"). Em grego helenístico, isso também desenvolveu especificamente um uso referente à ordem gramatical das palavras, com uma ortografia ligeiramente alterada: é. O termo inglês, que apareceu pela primeira vez em 1548, é parcialmente emprestado do latim (sintáxis) e do grego, embora o termo latino tenha se desenvolvido do grego.",
+   "depois": "A palavra sintaxe vem do grego antigo sýntaxis, que significa arranjo ordenado ou sistemático, formado por syn- (\"juntos\" ou \"semelhantes\") e táxis (\"arranjo\"). No grego helenístico, a palavra passou a designar também, especificamente, a ordem gramatical das palavras, com grafia ligeiramente alterada. O termo inglês syntax, registrado pela primeira vez em 1548, veio em parte do latim (syntaxis) e em parte do grego, embora o termo latino venha do grego.",
+   "motivo": "lixo (é)"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/1/0",
+   "antes": "O campo de sintaxe tem uma série de tópicos que uma teoria sintática é projetada para explicar.",
+   "depois": "O campo da sintaxe abrange uma série de tópicos que uma teoria sintática procura explicar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/2/0",
+   "antes": "Uma descrição básica da sintaxe de uma linguagem é a sequência em que o sujeito (S), verbo (V) e objeto (O) geralmente aparecem em frases. Mais de 85% das línguas geralmente colocam o assunto em primeiro lugar, seja na sequência SVO ou na sequência SOV. As outras sequências possíveis são VSO, VOS, OVS e OSV, as três últimas das quais são raras. Algumas línguas não têm ordem dominante para esses três elementos de sentença. Na maioria das teorias geradoras de sintaxe, essas diferenças de superfície surgem de uma estrutura complexa de frases de clausal, e cada ordem pode ser compatível com múltiplas derivações. A ordem das palavras também pode refletir a semântica ou a função dos elementos ordenados.",
+   "depois": "Uma descrição básica da sintaxe de uma língua é a sequência em que o sujeito (S), o verbo (V) e o objeto (O) costumam aparecer nas orações. Mais de 85% das línguas costumam pôr o sujeito em primeiro lugar, seja na sequência SVO, seja na SOV. As outras sequências possíveis são VSO, VOS, OVS e OSV, das quais as três últimas são raras. Algumas línguas não têm ordem dominante para esses três elementos. Na maioria das teorias gerativas da sintaxe, essas diferenças superficiais decorrem de uma estrutura sintagmática mais complexa da oração, e cada ordem pode ser compatível com várias derivações. A ordem das palavras também pode refletir a semântica ou a função dos elementos ordenados.",
+   "motivo": "falso cognato (subject = sujeito, não assunto), frase sem sentido"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/3/0",
+   "antes": "Outra descrição de uma linguagem considera o conjunto de possíveis relações gramaticais em uma linguagem ou em geral e como elas se comportam em relação umas às outras no alinhamento morfossintático da linguagem. A descrição das relações gramaticais também pode refletir transitividade, passivação, marcação de cabeça dependente ou outro acordo. As línguas têm critérios diferentes para as relações gramaticais. Por exemplo, os critérios de subjetividade podem ter implicações sobre como o assunto é referido a partir de uma cláusula relativa ou coreferencial com um elemento em uma cláusula infinita.",
+   "depois": "Outra descrição de uma língua considera o conjunto de relações gramaticais possíveis, numa língua ou em geral, e como elas se comportam umas em relação às outras no alinhamento morfossintático da língua. A descrição das relações gramaticais também pode refletir transitividade, voz passiva, marcação no núcleo ou no dependente ou outros tipos de concordância. As línguas têm critérios diferentes para as relações gramaticais. Por exemplo, os critérios para ser sujeito podem ter implicações sobre como o sujeito é retomado a partir de uma oração relativa ou é correferente com um elemento de uma oração infinitiva.",
+   "motivo": "tradução (linguagem/língua, assunto/sujeito)"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/4/h",
+   "antes": "Constituinte",
+   "depois": "Constituência",
+   "motivo": "tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/4/0",
+   "antes": "Constituinte é a característica de ser um constituinte e como as palavras podem trabalhar juntas para formar um constituinte (ou frase). Os constituintes são frequentemente movidos como unidades, e o constituinte pode ser o domínio do acordo. Algumas línguas permitem frases descontínuas em que as palavras pertencentes ao mesmo constituinte não são imediatamente adjacentes, mas são quebradas por outros constituintes (tmeses). Os constituintes podem ser recursivos, pois podem consistir de outros constituintes, potencialmente do mesmo tipo.",
+   "depois": "Constituência é a propriedade de ser um constituinte e o modo como as palavras podem funcionar juntas para formar um constituinte (ou sintagma). Os constituintes costumam ser deslocados como unidades, e o constituinte pode ser o domínio da concordância. Algumas línguas admitem sintagmas descontínuos, em que palavras do mesmo constituinte não ficam imediatamente juntas, mas são separadas por outros constituintes. Os constituintes podem ser recursivos, pois podem ser formados por outros constituintes, potencialmente do mesmo tipo.",
+   "motivo": "tradução (acordo = concordância)"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/5/0",
+   "antes": "A Aṣṭādhyāyī de Pāṇini, do século IV a.C. na Índia Antiga, é frequentemente citada como um exemplo de um trabalho pré-moderno que aborda a sofisticação de uma teoria sintática moderna, uma vez que trabalhos sobre gramática foram escritos muito antes da sintaxe moderna surgir. No Ocidente, a escola de pensamento que veio a ser conhecida como \"gramática tradicional\" começou com o trabalho de Dionísio Thrax.",
+   "depois": "A Aṣṭādhyāyī de Pāṇini, do século 4 a.C., na Índia Antiga, é muitas vezes citada como exemplo de obra pré-moderna que se aproxima da sofisticação de uma teoria sintática moderna, já que tratados de gramática foram escritos muito antes do surgimento da sintaxe moderna. No Ocidente, a escola de pensamento que ficou conhecida como \"gramática tradicional\" começou com a obra de Dionísio da Trácia.",
+   "motivo": "nome em português, tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/5/1",
+   "antes": "um quadro conhecido como gramaire général, exposto pela primeira vez em 1660 por Antoine Arnauld e Claude Lancelot em um livro de mesmo título, dominou o trabalho em sintaxe; sua premissa básica é a suposição de que a linguagem é um reflexo direto dos processos de pensamento, e assim há uma maneira mais natural de expressar um pensamento.",
+   "depois": "um modelo conhecido como grammaire générale, exposto pela primeira vez em 1660 por Antoine Arnauld e Claude Lancelot em livro de mesmo título, dominou os estudos de sintaxe; sua premissa básica é a de que a linguagem é reflexo direto dos processos de pensamento e que, portanto, existe uma maneira mais natural de expressar um pensamento.",
+   "motivo": "grafia do título francês"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/5/2",
+   "antes": "No entanto, no século XIX, com o desenvolvimento da linguística histórico-comparativa, linguistas começaram a perceber a diversidade da linguagem humana e questionar suposições fundamentais sobre a relação entre linguagem e lógica. Tornou-se evidente que não havia tal coisa como a maneira mais natural de expressar um pensamento e assim a lógica não poderia mais ser invocada",
+   "depois": "No entanto, no século 19, com o desenvolvimento da linguística histórico-comparativa, os linguistas começaram a perceber a diversidade das línguas humanas e a questionar pressupostos fundamentais sobre a relação entre linguagem e lógica. Ficou evidente que não existia uma maneira mais natural de expressar um pensamento e que, portanto, a lógica já não podia ser invocada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/5/3",
+   "antes": "(De fato, grandes partes da Lógica Portuária foram copiadas ou adaptadas da Grammaire générale.) Categorias sintáticas foram identificadas com as lógicas, e todas as sentenças foram analisadas em termos de \"sujeito - copula - predicado\". Inicialmente, essa visão foi adotada até mesmo pelos linguistas comparativos iniciais, como Franz Bopp.",
+   "depois": "(De fato, grandes partes da Lógica de Port-Royal foram copiadas ou adaptadas da Grammaire générale.) As categorias sintáticas eram identificadas com as categorias lógicas, e todas as orações eram analisadas em termos de \"sujeito – cópula – predicado\". De início, essa visão foi adotada até pelos primeiros linguistas comparatistas, como Franz Bopp.",
+   "motivo": "absurdo (Lógica Portuária)"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/5/4",
+   "antes": "O papel central da sintaxe dentro da linguística teórica só ficou claro no século XX, que poderia razoavelmente ser chamado de \"século da teoria sintática\" no que diz respeito à linguística. (Para uma pesquisa detalhada e crítica da história da sintaxe nos últimos dois séculos, veja o trabalho monumental de Giorgio Graffi (2001).)",
+   "depois": "O papel central da sintaxe na linguística teórica só ficou claro no século 20, que poderia com razão ser chamado de \"século da teoria sintática\" no que diz respeito à linguística.",
+   "motivo": "remissão a leitura (resto de enciclopédia)"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/6/0",
+   "antes": "Gramática de dependência é uma abordagem à estrutura de sentenças na qual unidades sintáticas são organizadas de acordo com a relação de dependência, ao contrário da relação de círculo de gramáticas de estrutura de frases. Dependências são ligações diretas entre palavras. O verbo (finito) é visto como a raiz de toda a estrutura da cláusula e todas as outras palavras na cláusula são direta ou indiretamente dependentes dessa raiz (ou seja, o verbo). Algumas teorias de sintaxe baseadas em dependências proeminentes são as seguintes:",
+   "depois": "A gramática de dependência é uma abordagem da estrutura da oração em que as unidades sintáticas se organizam segundo a relação de dependência, ao contrário da relação de constituência das gramáticas de estrutura sintagmática. As dependências são ligações diretas entre palavras. O verbo (finito) é visto como a raiz de toda a estrutura da oração, e todas as outras palavras da oração dependem, direta ou indiretamente, dessa raiz (ou seja, do verbo).",
+   "motivo": "absurdo (\"relação de círculo\"), lista cortada"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/6/1",
+   "antes": "é amplamente visto como o pai das teorias modernas baseadas em dependência de sintaxe e gramática. Ele argumentou fortemente contra a divisão binária da cláusula em sujeito e predicado que está associada com as gramáticas de seu dia (S é NP VP) e permanece no centro da maioria das gramáticas de estrutura de frases. No lugar dessa divisão, ele posicionou o verbo como a raiz de toda a estrutura de cláusulas.",
+   "depois": "é amplamente visto como o pai das teorias modernas de sintaxe e gramática baseadas em dependência. Ele se opôs com veemência à divisão binária da oração em sujeito e predicado, associada às gramáticas de sua época (S → NP VP) e que continua no centro da maioria das gramáticas de estrutura sintagmática. No lugar dessa divisão, pôs o verbo como raiz de toda a estrutura da oração.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/7/h",
+   "antes": "Gramática categórica",
+   "depois": "Gramática categorial",
+   "motivo": "termo técnico"
+  },
+  {
+   "id": "syntax",
+   "onde": "x/7/0",
+   "antes": "A gramática categórica é uma abordagem na qual os constituintes se combinam como função e argumento, de acordo com possibilidades combinatórias especificadas em suas categorias sintáticas. Por exemplo, outras abordagens podem postular uma regra que combina uma frase nominal (NP) e uma frase verbal (VP), mas CG postularia uma categoria sintática NP e outra NPS, lida como \"uma categoria que procura à esquerda (indicada por é) por um NP (o elemento à esquerda) e produz uma frase (o elemento à direita)\". Assim, a categoria sintática para um verbo intransitivo é uma fórmula complexa que representa o fato de que o verbo atua como uma palavra de função que requer um NP como entrada e produz uma estrutura de nível de sentença como uma saída. A categoria complexa é notada como (NPS) em vez de V. A categoria de verbo transitivo é definida como um elemento que requer dois NPs (seu sujeito e seu objeto direto) para formar uma sentença. Isso é indicado como (NP/(NPS)), que significa \"uma categoria que busca à direita (indicada por /) por um NP (o objeto) e gera uma função (equivalente ao VP) que é (NPS), que por sua vez representa uma função que procura à esquerda por um NP e produz uma sentença.\"",
+   "depois": "A gramática categorial é uma abordagem em que os constituintes se combinam como função e argumento, de acordo com possibilidades combinatórias especificadas em suas categorias sintáticas. Por exemplo, outras abordagens podem postular uma regra que combina um sintagma nominal (NP) e um sintagma verbal (VP), mas a gramática categorial postularia uma categoria sintática NP e outra NP\\S, lida como \"uma categoria que procura à esquerda (indicado por \\) um NP (o elemento à esquerda) e produz uma oração (o elemento à direita)\". Assim, a categoria sintática de um verbo intransitivo é uma fórmula complexa que representa o fato de que o verbo atua como uma função que requer um NP como entrada e produz como saída uma estrutura do nível da oração. Essa categoria complexa é anotada como (NP\\S), em vez de V. A categoria do verbo transitivo é definida como um elemento que requer dois NPs (seu sujeito e seu objeto direto) para formar uma oração. Isso é indicado como (NP/(NP\\S)), que significa \"uma categoria que procura à direita (indicado por /) um NP (o objeto) e gera uma função (equivalente ao VP) que é (NP\\S), a qual, por sua vez, representa uma função que procura à esquerda um NP e produz uma oração\".",
+   "motivo": "símbolos perdidos (\\\\), lixo (é), tradução"
+  },
+  {
+   "id": "w-c-fields",
+   "onde": "l/0",
+   "antes": "onde alcançou sucesso internacional como malabarista silencioso. Ele começou a incorporar comédia em seu ato e foi um comediante destaque no Ziegfeld Follies por vários anos. Ele se tornou uma estrela na comédia musical da Broadway Poppy (1923), em que ele interpretou um pequeno vigarista colorido. Seus papéis subsequentes no palco e no cinema eram muitas vezes semelhantes a canalha ou personagens de todos os homens.",
+   "depois": "onde alcançou sucesso internacional como malabarista em número sem falas. Passou a incluir comédia em seu número e foi, por vários anos, um dos comediantes de destaque das Ziegfeld Follies. Tornou-se astro com a comédia musical da Broadway Poppy (1923), em que interpretou um vigarista pitoresco. Seus papéis posteriores no palco e no cinema foram muitas vezes patifes parecidos ou homens comuns dominados pela mulher.",
+   "motivo": "frase sem sentido (everyman, henpecked)"
+  },
+  {
+   "id": "w-c-fields",
+   "onde": "l/1",
+   "antes": "Entre suas marcas estavam sua comédia física, seu sotaque raspy, seu nariz grande e seu vocabulário grandiloquente. Sua personalidade de cinema e rádio era geralmente identificada com o próprio Fields. Foi mantido pelos departamentos de publicidade dos estúdios Fields (Paramount e Universal) e foi reforçado pela biografia de Robert Lewis Taylor, W. C. Fields, His Follies and Fortunes, de 1949. Começando em 1973, com a publicação das cartas, fotos e notas pessoais de Fields no livro de Ronald Fields, W.C. Fields, foi mostrado que Fields era casado (e posteriormente afastado de sua esposa), financeiramente apoiado seu filho e amava seus netos.",
+   "depois": "Entre suas marcas registradas estavam a comédia física, a fala arrastada e rouca, o nariz grande e o vocabulário grandiloquente. Sua persona do cinema e do rádio costumava ser confundida com o próprio Fields. Essa imagem foi mantida pelos departamentos de publicidade dos estúdios de Fields (Paramount e Universal) e reforçada pela biografia escrita por Robert Lewis Taylor, W. C. Fields, His Follies and Fortunes, de 1949. A partir de 1973, com a publicação de cartas, fotos e anotações pessoais de Fields no livro W. C. Fields by Himself, de seu neto Ronald Fields, mostrou-se que Fields era casado (embora vivesse separado da mulher), sustentava o filho e amava os netos.",
+   "motivo": "inglês (raspy), frase sem sujeito, título do livro truncado"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/0",
+   "antes": "(31 de agosto de 12-24 de janeiro de 41 d.C.), também chamado Caio ou Calígula, foi o terceiro imperador romano, governando desde 37 d.C. até seu assassinato em 41 d.C. Era filho do general romano Germânico e Agripina, a neta de Augusto,",
+   "depois": "(31 de agosto de 12 - 24 de janeiro de 41 d.C.), também chamado Caio ou Calígula, foi o terceiro imperador romano e governou de 37 d.C. até ser assassinado, em 41 d.C. Era filho do general romano Germânico e de Agripina, neta de Augusto,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/0",
+   "antes": "Gaius acompanhou seu pai, mãe e irmãos em campanha na Germânia, com pouco mais de quatro ou cinco anos de idade. Ele tinha sido nomeado após Caio Júlio César, mas os soldados de seu pai carinhosamente o apelidaram de \"Caligula\". ('Botazinha').",
+   "depois": "Caio acompanhou o pai, a mãe e os irmãos em campanha na Germânia quando tinha pouco mais de quatro ou cinco anos. Recebeu o nome em homenagem a Caio Júlio César, mas os soldados de seu pai o apelidaram carinhosamente de \"Calígula\" (\"botinha\").",
+   "motivo": "nome em inglês, pontuação"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/1",
+   "antes": "Germanicus morreu em Antioquia",
+   "depois": "Germânico morreu em Antioquia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/1",
+   "antes": "que era tio biológico e pai adotivo de Germanicus.",
+   "depois": "que era tio e pai adotivo de Germânico.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/2",
+   "antes": "muito depois dos eventos que eles pretendem descrever. Durante a primeira parte de seu reinado, ele é dito ter sido \"bom, generoso, justo e comunitário\", mas cada vez mais auto-indulgente,",
+   "depois": "muito depois dos fatos que dizem descrever. Diz-se que, no início do reinado, ele foi \"bom, generoso, justo e comunitário\", mas depois se tornou cada vez mais autoindulgente,",
+   "motivo": "falso cognato (purport), sintaxe inglesa"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/2",
+   "antes": "depois disso, um tirano insano",
+   "depois": "— um tirano insano",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/2",
+   "antes": "e planejou fazer seu cavalo, Incitatus, um cônsul.",
+   "depois": "e planejou fazer de seu cavalo, Incitatus, cônsul.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "Calígula trabalhou para aumentar o poder pessoal irrestrito do imperador, em oposição aos poderes compensadores dentro do principado.",
+   "depois": "Calígula procurou ampliar o poder pessoal irrestrito do imperador, em detrimento dos contrapesos existentes no Principado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "incluindo pistas de corrida,",
+   "depois": "incluindo hipódromos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "o Aqua Claudia e o Anio Novus",
+   "depois": "a Aqua Claudia e o Anio Novus",
+   "motivo": "gênero"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "Ele teve que abandonar uma tentativa de invasão da Grã-Bretanha, e a instalação de sua estátua no Templo em Jerusalém. No início dos anos 41, Calígula foi assassinada como resultado de uma conspiração",
+   "depois": "Teve de desistir de uma tentativa de invadir a Britânia e de instalar sua estátua no Templo de Jerusalém. No início de 41, Calígula foi assassinado em consequência de uma conspiração",
+   "motivo": "gênero trocado, data"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "Pelo menos alguns dos conspiradores poderiam ter planejado isso como uma oportunidade para restaurar a República Romana e privilégios aristocráticos. Se assim for,",
+   "depois": "Ao menos alguns dos conspiradores podem ter visto nisso uma oportunidade de restaurar a República Romana e os privilégios aristocráticos. Se foi assim,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "l/3",
+   "antes": "marcou o fim oficial dos Júlios Césares na linha masculina, embora a dinastia Júlio-Claudiana continuasse a governar até o desaparecimento do sobrinho de Calígula,",
+   "depois": "marcou o fim oficial dos Júlios Césares por linha masculina, embora a dinastia júlio-claudiana continuasse a governar até a morte do sobrinho de Calígula,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caligula",
+   "onde": "f/Nascimento",
+   "antes": "31 August AD 12",
+   "depois": "31 de agosto de 12 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "caligula",
+   "onde": "f/Local de nascimento",
+   "antes": "Antium, Itália",
+   "depois": "Âncio, Itália",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "caligula",
+   "onde": "f/Morte",
+   "antes": "24 January AD 41 (aged 28)",
+   "depois": "24 de janeiro de 41 d.C. (28 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/0",
+   "antes": "foi um ator, soldado, contador, escritor e escritor inglês. Niven era conhecido como um homem bonito e desobrigado nos filmes clássicos de Hollywood.",
+   "depois": "foi um ator, soldado, contador de histórias, memorialista e romancista inglês. Niven ficou conhecido como galã bonito e elegante dos filmes clássicos de Hollywood.",
+   "motivo": "repetição, tradução (debonair)"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/0",
+   "antes": "além de indicações para um BAFTA e dois Emmy.",
+   "depois": "além de indicações a um BAFTA e a dois Emmy.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/1",
+   "antes": "antes de ganhar um lugar no Royal Military College, Sandhurst. Depois de Sandhurst, ele foi contratado como segundo tenente na Infantaria Leve Highland. Ao desenvolver um interesse em atuar, ele encontrou um papel extra",
+   "depois": "antes de ser admitido no Real Colégio Militar de Sandhurst. Depois de Sandhurst, recebeu a patente de segundo-tenente na Highland Light Infantry. Interessado em atuar, conseguiu um papel de figurante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/1",
+   "antes": "ele renunciou a sua comissão em 1933,",
+   "depois": "renunciou à patente em 1933,",
+   "motivo": "falso cognato (commission)"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/1",
+   "antes": "incluindo um papel não-falante em Metro-Goldwyn-Mayer's Mutiny on the Bounty (1935).",
+   "depois": "entre eles um papel sem falas em Mutiny on the Bounty (1935), da Metro-Goldwyn-Mayer.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/2",
+   "antes": "Partes, inicialmente pequenas, em grandes filmes seguiram, incluindo Dodsworth (1936), A Carga da Brigada Ligeira (1936), e O Prisioneiro de Zenda (1937). Em 1938, ele estava estrelando como um homem de liderança em filmes como Wuthering Heights (1939). Após a eclosão da Segunda Guerra Mundial, Niven voltou para a Grã-Bretanha e voltou ao exército, sendo recommissionado como tenente. Em 1942, ele co-estrelou no filme de construção de moral sobre o desenvolvimento do renomado avião de combate Supermarine Spitfire, The First of the Few (1942).",
+   "depois": "Seguiram-se papéis, de início pequenos, em grandes filmes, como Dodsworth (1936), A Carga da Brigada Ligeira (1936) e O Prisioneiro de Zenda (1937). Em 1938, já atuava como protagonista em filmes como Wuthering Heights (1939). Com o início da Segunda Guerra Mundial, Niven voltou à Grã-Bretanha e ao Exército, recebendo de novo a patente de tenente. Em 1942, coestrelou The First of the Few (1942), filme para elevar o moral sobre o desenvolvimento do célebre caça Supermarine Spitfire.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/3",
+   "antes": "pelo qual detém o recorde de menor desempenho vencedor nessa categoria (a 23 minutos e 39 segundos). Seus outros filmes notáveis durante este período de tempo incluem A Matter of Life and Death (1946), The Bishop's Wife (1947), Encantamento (1948), O Pimpernel Elusivo (1950), A Lua é Azul (1953), A Volta ao Mundo em 80 Dias (1956), Meu Homem Godfrey (1957), As Armas de Navarone (1961),",
+   "depois": "pelo qual detém o recorde de atuação premiada mais curta nessa categoria (23 minutos e 39 segundos em cena). Entre seus outros filmes de destaque estão A Matter of Life and Death (1946), The Bishop's Wife (1947), Enchantment (1948), The Elusive Pimpernel (1950), The Moon Is Blue (1953), A Volta ao Mundo em 80 Dias (1956), My Man Godfrey (1957), The Guns of Navarone (1961),",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "david-niven",
+   "onde": "l/3",
+   "antes": "Ele também ganhou aclamação e notoriedade interpretando",
+   "depois": "Também ganhou aplausos e fama ao interpretar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "x/0/0",
+   "antes": "(née Degacher)",
+   "depois": "(nascida Degacher)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "david-niven",
+   "onde": "x/0/0",
+   "antes": "Ele foi nomeado David depois de seu nascimento no dia de São Davi. Niven mais tarde afirmou que ele nasceu",
+   "depois": "Recebeu o nome David por ter nascido no dia de São Davi. Mais tarde, Niven afirmou ter nascido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "x/0/0",
+   "antes": "e o escultor Grizel Rosemary Graham Niven (1906-2007), que criou a escultura de bronze Bessie que é apresentada aos vencedores anuais do Prêmio das Mulheres de Ficção.",
+   "depois": "e a escultora Grizel Rosemary Graham Niven (1906-2007), autora da escultura de bronze Bessie, entregue anualmente às vencedoras do Women's Prize for Fiction.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "david-niven",
+   "onde": "x/0/1",
+   "antes": "O pai de Niven, William Niven, era descendente de escocês, foi morto na Primeira Guerra Mundial servindo com o Berkshire Yeomanry durante a campanha Gallipoli em 21 de agosto de 1915. Ele está enterrado no Cemitério Green Hill, na Turquia, na Seção Memorial Especial na Plot F. 10.",
+   "depois": "O pai de Niven, William Niven, de ascendência escocesa, morreu na Primeira Guerra Mundial, servindo no Berkshire Yeomanry durante a campanha de Galípoli, em 21 de agosto de 1915. Está sepultado no cemitério de Green Hill, na Turquia, na Seção Memorial Especial, lote F. 10.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "x/0/1",
+   "antes": "Um médico, ele se casou em Worcestershire, e viveu em Pershore.",
+   "depois": "Médico, casou-se em Worcestershire e viveu em Pershore.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-niven",
+   "onde": "f/Local da morte",
+   "antes": "Château-d'Êx, Suíça",
+   "depois": "Château-d'Œx, Suíça",
+   "motivo": "grafia"
+  },
+  {
+   "id": "david-niven",
+   "onde": "f/Ocupação",
+   "antes": "Ator, soldado, memoria, romancista",
+   "depois": "Ator, soldado, memorialista, romancista",
+   "motivo": "palavra truncada"
+  },
+  {
+   "id": "david-niven",
+   "onde": "f/Obras notáveis",
+   "antes": "Lista completa",
+   "depois": "",
+   "motivo": "resto de enciclopédia"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/0",
+   "antes": "Hermes é uma divindade olímpica na antiga religião grega e mitologia considerada o arauto dos deuses.",
+   "depois": "Hermes é uma divindade olímpica da religião e da mitologia da Grécia Antiga, considerada o arauto dos deuses.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/0",
+   "antes": "Ele é capaz de se mover rápida e livremente entre os mundos dos mortais e os divinos auxiliados por suas sandálias aladas. Hermes desempenha o papel de psicopompa ou \"guia da alma\" - um condutor de almas para a vida após a morte.",
+   "depois": "Graças às sandálias aladas, move-se rápida e livremente entre o mundo dos mortais e o dos deuses. Hermes desempenha o papel de psicopompo, ou \"guia das almas\", que conduz as almas para o além.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/1",
+   "antes": "Maia, o Plêiade. Ele é considerado como \"o divino trapaceiro\", sobre o qual o Hino Homero de Hermes oferece o relato mais conhecido.",
+   "depois": "Maia, uma das Plêiades. É considerado \"o divino trapaceiro\", e o Hino Homérico a Hermes é o relato mais conhecido sobre ele.",
+   "motivo": "título da obra, gênero"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/2",
+   "antes": "incluem o herma, o galo,",
+   "depois": "incluem a herma, o galo,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/2",
+   "antes": "seu principal símbolo é o caduceu, um cajado alado entrelaçado com duas cobras copulando e esculturas dos outros deuses.",
+   "depois": "seu principal símbolo é o caduceu, um bastão alado envolvido por duas serpentes entrelaçadas, com entalhes de outros deuses.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "l/3",
+   "antes": "que significa \"merchandise\", e a origem das palavras \"mercado\" e \"comércio\".",
+   "depois": "que significa \"mercadoria\" e está na origem de palavras como \"mercador\" e \"comércio\".",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/0",
+   "antes": "A forma mais antiga do nome Hermes (é) é o grego micênica *hermāhās, escrito e-ma-a2 (e-ma-ha) no script silábico Linear B. Outras formas do nome são Hermeías (é, grego épico), Hermáōn (é), Hermâs (é, grego bêotian e dórico), Hermáōn (é, Hesiodus), Hermán (é, Laconic, grego arcadia etc.), Hérmaios (é), e Hérmaiuos (é). Hermes tem sido derivado do grego é (herma 'stone heap, cairn'), mas esta especulação acadêmica também é contestada.",
+   "depois": "A forma mais antiga do nome Hermes é o grego micênico *hermāhās, escrito e-ma-a2 (e-ma-ha) na escrita silábica Linear B. Outras formas do nome são Hermeías (grego épico), Hermáōn (em Hesíodo), Hermâs (grego beócio e dórico), Hermán (grego lacônio, arcádio etc.), Hérmaios e Hérmaiuos. Já se propôs que Hermes derive do grego herma (\"monte de pedras, marco\"), mas essa hipótese acadêmica também é contestada.",
+   "motivo": "lixo (é), inglês"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/1",
+   "antes": "A etimologia de é (hérma) em si não é clara. Pode ser ligado a várias raízes proto-indo-europeias, denotando qualquer uma das \"protrusões\" (wers-), \"polos\" (swer-) ou \"pesagem\" (swer-). R.S.P. Beekes rejeita a conexão com hérma e sugere uma origem pré-grega ao nome de Deus.",
+   "depois": "A etimologia do próprio hérma não é clara. Pode estar ligada a várias raízes protoindo-europeias, que indicam \"saliências\" (*wers-), \"postes\" (*swer-) ou \"peso\" (*swer-). R. S. P. Beekes rejeita a ligação com hérma e sugere para o nome do deus uma origem pré-grega.",
+   "motivo": "lixo (é), absurdo (\"nome de Deus\")"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/2",
+   "antes": "cognato do Sarama védico cujo nome poderia significar \"o corredor\".",
+   "depois": "cognato de Saramā, figura védica cujo nome poderia significar \"a que corre\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/3",
+   "antes": "mas as origens exatas de sua adoração helénica permanecem tão obscuras quanto a natureza desses outros deuses e sua adoração, cujo \"herdeiro\" ele é dito ser. Em 1916, Arthur Frothingham pensou que o deus existia como um deus-serpente mesopotâmico, semelhante ou idêntico a Ninguszida,",
+   "depois": "mas as origens exatas de seu culto entre os gregos continuam tão obscuras quanto a natureza dos deuses e cultos anteriores de que ele seria o \"herdeiro\". Em 1916, Arthur Frothingham sugeriu que o deus teria surgido como um deus-serpente mesopotâmico, semelhante ou idêntico a Ningishzida,",
+   "motivo": "referência solta, nome"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/4",
+   "antes": "Angelo (1997) acha que Hermes é baseado no arquétipo Thoth. Ainda assim, a absorção dos atributos de Hermes para Thoth desenvolveu-se após o tempo de Homero entre gregos e romanos; Heródoto foi o primeiro a identificar o deus grego com o egípcio escrevendo sobre Hermópolis. Plutarco e Diodoro também o fizeram, mas Platão achou que os deuses eram diferentes.",
+   "depois": "Para Angelo (1997), Hermes se baseia no arquétipo de Thoth. Mas a associação dos atributos de Hermes aos de Thoth desenvolveu-se entre gregos e romanos depois da época de Homero; Heródoto foi o primeiro a identificar o deus grego com o egípcio, ao escrever sobre Hermópolis. Plutarco e Diodoro também o fizeram, mas Platão considerava que eram deuses diferentes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/0/5",
+   "antes": "Seu culto foi estabelecido na Grécia em regiões remotas, provavelmente tornando-o originalmente um deus da natureza, agricultores e pastores. Também é possível que desde o início ele tenha sido uma divindade com atributos xamânicos ligados à adivinhação, reconciliação, magia, sacrifícios, iniciação e contato com outros planos de existência, um papel de mediador entre os mundos do visível e do invisível. De acordo com uma teoria que recebeu considerável aceitação acadêmica, Hermes se originou como uma forma do deus Pan, que foi identificado como um reflexo do deus pastoral proto-indo-europeu Péh2us Ín, em seu aspecto como o deus dos marcadores de fronteira (herma). A raiz de PIE peh2 \"proteger\" também aparece em latim pastor \"pastor\" (de onde a pastoral Inglês). Um grau zero da forma completa de PIE (ph2usōn) produz o nome do psicopompo sânscrito Pushan, que, como Pan, está associado a cabras. Hermes poderia ter sido um epíteto deste deus indo-europeu. Mais tarde, o epíteto suplantou o nome original e Hermes assumiu o papel de psychopomp como deus dos mensageiros, viajantes e fronteiras, que originalmente pertenciam a Pan, enquanto o próprio Pan continuou a ser venerado por seu nome original em seu aspecto mais rústico como o deus da natureza na região montanhosa relativamente isolada de Arcadia. Em mitos posteriores, depois que o culto de Pan foi reintroduzido em Ática, Pan foi dito ser filho de Hermes.",
+   "depois": "Seu culto estabeleceu-se na Grécia em regiões remotas, o que provavelmente faz dele, na origem, um deus da natureza, dos camponeses e dos pastores. Também é possível que, desde o início, tenha sido uma divindade com atributos xamânicos, ligada à adivinhação, à reconciliação, à magia, aos sacrifícios, à iniciação e ao contato com outros planos de existência, num papel de mediador entre os mundos do visível e do invisível. Segundo uma teoria que tem considerável aceitação acadêmica, Hermes surgiu como uma forma do deus Pã, identificado como reflexo do deus pastoral protoindo-europeu *Péh₂usōn, em seu aspecto de deus dos marcos de fronteira (herma). A raiz protoindo-europeia *peh₂- (\"proteger\") aparece também no latim pastor (\"pastor\"), de onde vem a palavra pastoral. Uma forma de grau zero (*ph₂usōn) deu o nome do deus psicopompo sânscrito Pushan, que, como Pã, está associado às cabras. Hermes pode ter sido um epíteto desse deus indo-europeu. Mais tarde, o epíteto substituiu o nome original, e Hermes assumiu o papel de psicopompo e de deus dos mensageiros, dos viajantes e das fronteiras, que originalmente pertencia a Pã, enquanto o próprio Pã continuou a ser venerado com o nome original, em seu aspecto mais rústico de deus da natureza, na região montanhosa e relativamente isolada da Arcádia. Em mitos posteriores, depois que o culto de Pã foi reintroduzido na Ática, passou-se a dizer que Pã era filho de Hermes.",
+   "motivo": "lixo (Péh2us Ín, PIE), inglês, nomes"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/1/0",
+   "antes": "Esta imagem permaneceu comum no Hermai, que serviu como marcadores de fronteira, marcadores de estrada e marcadores de túmulo, bem como ofertas votivas.",
+   "depois": "Essa imagem continuou comum nas hermas, que serviam de marcos de fronteira, de estrada e de túmulo, além de oferendas votivas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/1/1",
+   "antes": "Homer descreveu Hermes como um jovem com o primeiro no lábio superior, enquanto o satirista Lucian do século II anotou o baixo em suas bochechas.",
+   "depois": "Homero descreveu Hermes como um jovem com o primeiro buço no lábio superior, enquanto o satirista Luciano, do século 2, mencionou a penugem em suas faces.",
+   "motivo": "absurdo (down = penugem), nomes"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/1/2",
+   "antes": "Hermes era geralmente retratado como um jovem, homem atlético sem barba. Quando representado como Logios (em grego: é, falante), sua atitude é consistente com o atributo. Hermes Ludovisi de Phidias ou Myron possivelmente representam Hermes Logios sem barba. Praxiteles mostrou-o com o bebê Dionísio nos braços.",
+   "depois": "Hermes era geralmente retratado como um jovem atlético e imberbe. Quando representado como Logios (\"o orador\"), sua postura condiz com esse atributo. O Hermes Ludovisi, atribuído a Fídias ou a Míron, possivelmente representa um Hermes Logios imberbe. Praxíteles o mostrou com o menino Dionísio nos braços.",
+   "motivo": "lixo (é), nomes"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/1/3",
+   "antes": "Em todos os momentos, no entanto, através dos períodos helenísticos, romanos, e ao longo da história ocidental até os dias atuais, vários de seus objetos característicos estão presentes como identificação, mas nem sempre todos juntos. Entre esses objetos está um chapéu de abas largas, os petasos, amplamente utilizados por pessoas rurais da antiguidade para se protegerem do sol, e que em tempos posteriores foi adornado com um par de pequenas asas; às vezes esse chapéu não está presente, e pode ter sido substituído por asas que se levantam do cabelo.",
+   "depois": "Em todas as épocas, porém — nos períodos helenístico e romano e ao longo da história ocidental até hoje —, vários de seus objetos característicos aparecem como identificação, embora nem sempre todos juntos. Entre eles está um chapéu de abas largas, o petasos, muito usado pela gente do campo na Antiguidade para se proteger do sol e que, mais tarde, foi adornado com um par de pequenas asas; às vezes esse chapéu não aparece e pode ter sido substituído por asas que brotam do cabelo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/2/0",
+   "antes": "Hermes começou como um deus com fortes associações ctônicas, ou submundos. Ele era um psicopompa, líder de almas ao longo da estrada entre \"o Mundo Subordinado e o Mundo Superior\".",
+   "depois": "Hermes começou como um deus com fortes associações ctônicas, isto é, ligadas ao mundo subterrâneo. Era um psicopompo, condutor das almas pela estrada entre \"o mundo inferior e o mundo superior\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/3/0",
+   "antes": "Começando com os primeiros registros de sua adoração, Hermes tem sido entendido como uma divindade ctônica (fortemente associada com a terra ou submundo). Como uma divindade ctônica, a adoração de Hermes também incluiu um aspecto relacionado à fertilidade, com o falo sendo incluído entre seus principais símbolos.",
+   "depois": "Desde os primeiros registros de seu culto, Hermes é entendido como divindade ctônica (fortemente associada à terra ou ao mundo subterrâneo). Como divindade ctônica, seu culto também tinha um aspecto ligado à fertilidade, e o falo estava entre seus principais símbolos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/3/0",
+   "antes": "pode refletir uma crença nos tempos antigos de que Hermes era um símbolo da fertilidade da casa, especificamente a potência do chefe masculino da casa na produção de filhos.",
+   "depois": "pode refletir a crença antiga de que Hermes era símbolo da fertilidade do lar, especificamente da potência do chefe da família para gerar filhos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hermes",
+   "onde": "x/4/0",
+   "antes": "Na Grécia Antiga, Hermes era um deus fálico de limites. Seu nome, na forma de herma, foi aplicado a uma pilha de pedras, e cada viajante acrescentou uma pedra à pilha. No século VI aC, Hiparco, filho de Pisistratus, substituiu os cairns que marcavam o ponto intermediário entre cada aldeia deme na ágora central de Atenas com um pilar quadrado ou retangular de pedra ou bronze coberto por um busto de um Hermes barbudo. Um falo ereto se levantou da base. No monte Kyllini ou nos herms mais primitivos, a pedra ou pilar de madeira era simplesmente um falo esculpido. \"Que um monumento deste tipo poderia ser transformado em um deus olímpico é surpreendente,\" Walter Burkert comentou. Em Atenas, os eremitas foram colocados fora das casas, tanto como uma forma de proteção para o lar, um símbolo de fertilidade masculina, e como uma ligação entre a casa e seus deuses com os deuses da comunidade em geral.",
+   "depois": "Na Grécia Antiga, Hermes era um deus fálico dos limites. Seu nome, na forma herma, era aplicado a um monte de pedras, e cada viajante acrescentava uma pedra ao monte. No século 6 a.C., Hiparco, filho de Pisístrato, substituiu os montes de pedras que marcavam o ponto intermediário entre cada aldeia (demo) e a ágora central de Atenas por um pilar quadrado ou retangular de pedra ou bronze encimado pelo busto de um Hermes barbado. Da base erguia-se um falo ereto. No monte Cilene, ou nas hermas mais primitivas, a pedra ou o pilar de madeira era simplesmente um falo esculpido. \"É surpreendente que um monumento desse tipo pudesse se transformar em um deus olímpico\", comentou Walter Burkert. Em Atenas, as hermas eram colocadas do lado de fora das casas, ao mesmo tempo como proteção do lar, símbolo da fertilidade masculina e elo entre a casa e seus deuses e os deuses da comunidade.",
+   "motivo": "absurdo (\"eremitas\" = hermas), nomes, séculos"
+  },
+  {
+   "id": "hermes",
+   "onde": "f/Tipo",
+   "antes": "Grego",
+   "depois": "Deus grego",
+   "motivo": "tradução"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "claude-rains",
+  "delphi",
+  "dick-powell",
+  "fredric-march",
+  "nubia",
+  "ray-milland",
+  "self-portrait",
+  "virtue",
+  "calabria",
+  "david-hume",
+  "doric-greek",
+  "eddie-cantor",
+  "greek-tragedy",
+  "groucho-marx",
+  "hedonism",
+  "hegemony",
+  "maurya-empire",
+  "rembrandt",
+  "rhodes",
+  "roman-triumph",
+  "syntax",
+  "w-c-fields",
+  "caligula",
+  "david-niven",
+  "hermes"
+ ]
+}

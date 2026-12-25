@@ -1,0 +1,2232 @@
+{
+ "edicoes": [
+  {
+   "id": "christians",
+   "onde": "l/0",
+   "antes": "derivam do título grego koine, uma tradução do termo hebraico bíblico mashiach (geralmente traduzido como messias em inglês)",
+   "depois": "derivam do título grego koiné Christós, tradução do termo hebraico bíblico mashiach (geralmente traduzido como \"messias\")",
+   "motivo": "frase truncada; \"em inglês\" sem sentido"
+  },
+  {
+   "id": "christians",
+   "onde": "l/1",
+   "antes": "incluindo os ortodoxos orientais, ortodoxos orientais e a Igreja do Oriente, compreendem",
+   "depois": "incluindo os ortodoxos, os ortodoxos orientais (não calcedonianos) e a Igreja do Oriente, compreendem",
+   "motivo": "repetição"
+  },
+  {
+   "id": "christians",
+   "onde": "f/Fundador",
+   "antes": "Jesus, according to sacred tradition",
+   "depois": "Jesus, segundo a tradição sagrada",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "ritual",
+   "onde": "l/0",
+   "antes": "como luto de elefantes ou abandono de objetos corvos. Eles podem ser prescritos pela tradição, incluindo práticas religiosas, e são muitas vezes caracterizados por formalismo, tradicionalismo, governo de regras e desempenho.",
+   "depois": "como o luto dos elefantes ou o hábito dos corvos de deixar objetos. Podem ser prescritos pela tradição, inclusive em práticas religiosas, e muitas vezes se caracterizam por formalismo, tradicionalismo, sujeição a regras e encenação.",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "ritual",
+   "onde": "l/1",
+   "antes": "expiação e purificação ritos",
+   "depois": "ritos de expiação e purificação",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "ritual",
+   "onde": "l/2",
+   "antes": "O campo de estudos rituais tem visto uma série de definições conflitantes do termo. Um dado por Kyriakidis é que um ritual é uma categoria de outsider ou \"ético\" para uma atividade definida (ou conjunto de ações) que, para o outsider, parece irracional, não contíguo ou ilógico. O termo também pode ser usado pelo artista interno ou \"emico\" como um reconhecimento de que esta atividade pode ser vista como tal pelo espectador não iniciado.",
+   "depois": "O campo de estudos rituais tem visto uma série de definições conflitantes do termo. Uma delas, de Kyriakidis, diz que o ritual é uma categoria do observador de fora (dita \"ética\") para uma atividade definida (ou conjunto de ações) que, para quem está de fora, parece irracional, desconexa ou ilógica. O termo também pode ser usado pelo participante (ponto de vista \"êmico\"), como reconhecimento de que essa atividade pode ser vista assim pelo espectador não iniciado.",
+   "motivo": "tradução literal (\"outsider\", \"artista interno\")"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/0/0",
+   "antes": "sânscrito tá (\"ordem visível\")",
+   "depois": "sânscrito ṛtá (\"ordem visível\")",
+   "motivo": "palavra truncada"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/0/0",
+   "antes": "foi gravada pela primeira vez em inglês",
+   "depois": "foi registrada pela primeira vez em inglês",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/1/0",
+   "antes": "uso de vestidos especiais",
+   "depois": "uso de roupas especiais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/1/1",
+   "antes": "invariância, governo, simbolismo sacro e performance",
+   "depois": "invariância, sujeição a regras, simbolismo sagrado e encenação",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/2/0",
+   "antes": "Ritual usa um conjunto",
+   "depois": "O ritual usa um conjunto",
+   "motivo": "artigo"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/2/0",
+   "antes": "Ritual tende a apoiar formas tradicionais de hierarquia social e autoridade, e mantém as suposições sobre as quais a autoridade é baseada a partir do desafio.",
+   "depois": "O ritual tende a apoiar formas tradicionais de hierarquia social e de autoridade, e protege de contestação as premissas em que essa autoridade se baseia.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/3/0",
+   "antes": "O tradicionalismo varia de formalismo, pois o ritual pode não ser formal",
+   "depois": "O tradicionalismo difere do formalismo, pois o ritual pode não ser formal",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/3/0",
+   "antes": "baseado em um evento do assentamento puritano da América",
+   "depois": "baseado num episódio dos primeiros colonos puritanos da América",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/3/0",
+   "antes": "Assim, o apelo à história é importante, em vez de transmissão histórica precisa.",
+   "depois": "O que importa, portanto, é o apelo à história, e não a transmissão histórica exata.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/5/h",
+   "antes": "Governação",
+   "depois": "Regras",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/5/0",
+   "antes": "Os indivíduos são mantidos em costumes aprovados pela comunidade",
+   "depois": "Os indivíduos são levados a seguir costumes aprovados pela comunidade",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/6/0",
+   "antes": " O antropólogo Sherry Ortner escreve que a bandeira:",
+   "depois": "",
+   "motivo": "citação cortada (e gênero trocado)"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/7/h",
+   "antes": "Desempenho",
+   "depois": "Encenação",
+   "motivo": "tradução literal de performance"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/7/0",
+   "antes": "\"não só ver acreditando, fazendo é acreditar.\"",
+   "depois": "\"não só ver é crer; fazer também é crer.\"",
+   "motivo": "citação sem sentido"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/8/0",
+   "antes": "marcados por três etapas: 1. Separação:",
+   "depois": "marcados por três etapas. Separação:",
+   "motivo": "numeração solta"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/8/0",
+   "antes": "os iniciados são \"betwixt e entre\"",
+   "depois": "os iniciados ficam \"entre uma coisa e outra\"",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/8/0",
+   "antes": "\"os atributos da liminaridade ou de personae liminar (\"pessoas de limiar\") são necessariamente ambíguos\". Nesta fase de liminaridade ou \"anti-estrutura\" (veja abaixo), o papel dos iniciados ambiguidade cria",
+   "depois": "\"os atributos da liminaridade ou das personae liminares (\"pessoas do limiar\") são necessariamente ambíguos\". Nessa fase de liminaridade ou \"antiestrutura\", a ambiguidade do papel dos iniciados cria",
+   "motivo": "sintaxe quebrada; remissão inexistente"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/8/0",
+   "antes": "como uma fraternidade.",
+   "depois": "como uma fraternidade estudantil.",
+   "motivo": "clareza"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "l/0",
+   "antes": "O Peloponeso, Peloponeso, ou Morea, é",
+   "depois": "O Peloponeso, ou Moreia, é",
+   "motivo": "repetição"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "l/1",
+   "antes": "com partes menores pertencentes à Grécia Ocidental e às regiões Ática.",
+   "depois": "com partes menores pertencentes às regiões da Grécia Ocidental e da Ática.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "x/0/0",
+   "antes": "(Classificação climática de Köppen-Chá), enquanto o Golfo de Corinto tem um clima semiárido quente (Classificação climática de Köppen-Bhá)",
+   "depois": "(Csa na classificação climática de Köppen), enquanto o golfo de Corinto tem clima semiárido quente (BSh na classificação de Köppen)",
+   "motivo": "códigos corrompidos"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "x/0/0",
+   "antes": "podem chegar a 20,3 graus C, enquanto as máximas de verão atingem mais de 36,0 graus C em Esparta, no Vale Evrotas. Em 27 de junho de 2007, Monemvasia registrou uma temperatura mínima impressionante de 35,9 ° C",
+   "depois": "podem chegar a 20,3 °C, enquanto as máximas de verão passam de 36,0 °C em Esparta, no vale do Eurotas. Em 27 de junho de 2007, Monemvasia registrou uma temperatura mínima impressionante de 35,9 °C",
+   "motivo": "grafia"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "x/0/1",
+   "antes": "Caixa de tempo Monempasia (20072025)",
+   "depois": "",
+   "motivo": "resto de código (caixa de tabela)"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "x/1/0",
+   "antes": "a lenda do herói Pelops, que teria conquistado toda a região. O nome Peloponeso significa Ilha ou Península (significado arcaico da palavra) de Pelops.",
+   "depois": "a lenda do herói Pélope, que teria conquistado toda a região. O nome Peloponeso significa \"ilha (ou península, sentido arcaico da palavra grega nesos) de Pélope\".",
+   "motivo": "nome em inglês; frase confusa [ajustado pelo conferente]"
+  },
+  {
+   "id": "peloponnese",
+   "onde": "f/População",
+   "antes": "1,155,019",
+   "depois": "1.155.019",
+   "motivo": "pontuação numérica"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/0",
+   "antes": "Eles são o único",
+   "depois": "Elas são o único",
+   "motivo": "gênero"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/1",
+   "antes": "As cinco línguas românicas mais faladas em número de falantes nativos são: * Espanhol (519 milhões): oficial na Espanha, América Hispânica e Guiné Equatorial; amplamente falado na província do Grande Rio de Janeiro; Português (267 milhões): oficial em Portugal, Brasil, África de língua portuguesa, Timor-Leste e Macau * Francês (75 milhões): oficial na França, Bélgica, Suíça, Canadá, Haiti e 21 outros países; mas a maioria é nativa em menos de Eslo (67 milhões)",
+   "depois": "As cinco línguas românicas com mais falantes nativos são: o espanhol (519 milhões), oficial na Espanha, na América Hispânica e na Guiné Equatorial e muito falado nos Estados Unidos; o português (267 milhões), oficial em Portugal, no Brasil, na África lusófona, em Timor-Leste e em Macau; o francês (75 milhões), oficial na França, Bélgica, Suíça, Canadá, Haiti e outros 21 países; o italiano (67 milhões), oficial na Itália, no Vaticano, em San Marino e na Suíça; e o romeno (25 milhões), oficial na Romênia, na Moldávia e na província autônoma da Voivodina, na Sérvia.",
+   "motivo": "lista truncada e absurda (\"Grande Rio de Janeiro\"); refeita pela base [ajustado pelo conferente]"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/3",
+   "antes": "O termo Romance deriva do verbo vulgar latino, \"em romano\", derivado de: por exemplo, na expressão, \"falar em romano\" (isto é, o vernáculo latino), contrastado com, \"falar em latim\" (Latim medieval, a versão conservadora da linguagem usada na escrita e contextos formais ou como uma língua franca), e com, \"falar em bárbaro\" (as línguas não-latinas dos povos que vivem fora do Império Romano). A partir deste advérbio, o substantivo romance se originou, que se aplicava inicialmente a qualquer coisa escrita, ou \"no vernáculo romano\".",
+   "depois": "O termo \"românico\" vem do advérbio latino vulgar romanice, \"em romano\", que aparecia por exemplo na expressão romanice loqui, \"falar romano\" (isto é, o latim vernáculo), em contraste com latine loqui, \"falar latim\" (o latim medieval, versão conservadora da língua usada na escrita, em contextos formais ou como língua franca), e com barbarice loqui, \"falar bárbaro\" (as línguas não latinas dos povos que viviam fora do Império Romano). Desse advérbio nasceu o substantivo romance, que se aplicava de início a qualquer coisa escrita romanice, isto é, \"no vernáculo romano\".",
+   "motivo": "palavras latinas apagadas; frase sem sentido [ajustado pelo conferente]"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/4",
+   "antes": "A maior parte da Europa que fala Romance tem sido tradicionalmente um dialeto contínuo",
+   "depois": "A maior parte da Europa de línguas românicas tem sido tradicionalmente um contínuo dialetal",
+   "motivo": "tradução"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/4",
+   "antes": "Isso dificulta o desenho de limites de linguagem",
+   "depois": "Isso dificulta traçar fronteiras entre línguas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "l/5",
+   "antes": "A seguir, uma lista de grupos de línguas românicas, com algumas línguas escolhidas para exemplificar cada agrupamento. Nem todas as línguas estão listadas, e os agrupamentos não devem ser interpretados como clados genéticos bem separados em um modelo de árvore: * Ibero-Romance: Português, Galego, Asturleonese (incluindo asturiano, leonese e mirandese) espanhol, aragonês, judaico-espanhol, moçárabe-andaluz sul (extinto-francês: Valência-centro), * Occitano (incluindo: occitano)",
+   "depois": "",
+   "motivo": "lista despejada e truncada"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/1",
+   "antes": "Espanhol, Português, Francês, Italiano, Romeno e Catalão eram as línguas oficiais da extinta União Latina; e Francês e Espanhol são duas",
+   "depois": "Espanhol, português, francês, italiano, romeno e catalão eram as línguas oficiais da extinta União Latina; francês e espanhol são duas",
+   "motivo": "maiúsculas indevidas"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/1",
+   "antes": "franceses, portugueses e espanhóis são falados",
+   "depois": "o francês, o português e o espanhol são falados",
+   "motivo": "tradução (línguas, não povos)"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/2",
+   "antes": "dando ao espanhol os falantes mais nativos de qualquer língua românica.",
+   "depois": "o que faz do espanhol a língua românica com mais falantes nativos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/3",
+   "antes": "semi-oficial",
+   "depois": "semioficial",
+   "motivo": "grafia"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/5",
+   "antes": "isso representa pouco mais da metade da população da América do Sul.",
+   "depois": "os falantes de português somam pouco mais da metade da população da América do Sul.",
+   "motivo": "sujeito confuso"
+  },
+  {
+   "id": "romance-languages",
+   "onde": "x/0/6",
+   "antes": "Timor Leste e Macau, enquanto a maioria dos falantes de português na Ásia - cerca de 400.000 - estão no Japão devido ao retorno da imigração de brasileiros japoneses.",
+   "depois": "Timor-Leste e Macau, enquanto a maioria dos falantes de português na Ásia (cerca de 400.000) está no Japão, por causa da imigração de retorno de brasileiros descendentes de japoneses.",
+   "motivo": "tradução [ajustado pelo conferente]"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/0",
+   "antes": "A Segunda Guerra Púnica (218-201 a.C.) foi a segunda de uma série de três guerras travadas entre Cartago e a República Romana, que eram na época as duas principais potências no Mediterrâneo ocidental. A guerra prolongada foi travada em toda a região, incorrendo em imenso material e perdas humanas de ambos os lados. O general cartaginês Hannibal Barca liderou seu exército na sua infame travessia dos Alpes e invadiu a Itália, onde liderou uma campanha prolongada. Na Ibéria, as tropas romanas invadiram e eventualmente conquistaram os territórios cartagineses lá. O confronto final da guerra ocorreu com a invasão romana do norte da África. O general romano Cipião Africano e Aníbal enfrentaram na Batalha de Zama, que os romanos venceram, resultando na rendição de Cartago. A guerra também atraiu outros poderes. Macedon aliou-se a Cartago, desencadeando a Primeira Guerra Macedônica, que fez Roma buscar seus próprios aliados no Mediterrâneo Oriental. A cidade siciliana de Siracusa inicialmente se aliou a Cartago, mas mudou de lado para apoiar Roma. Os cartagineses e romanos também fizeram uso de aliados númidas, gauleses e ibéricas.",
+   "depois": "A Segunda Guerra Púnica (218-201 a.C.) foi a segunda de uma série de três guerras travadas entre Cartago e a República Romana, que eram na época as duas principais potências do Mediterrâneo ocidental. A longa guerra foi travada em toda a região e causou imensas perdas materiais e humanas dos dois lados. O general cartaginês Aníbal Barca liderou seu exército na célebre travessia dos Alpes e invadiu a Itália, onde conduziu uma longa campanha. Na Ibéria, as tropas romanas invadiram e acabaram conquistando os territórios cartagineses. O confronto final da guerra ocorreu com a invasão romana do norte da África. O general romano Cipião Africano e Aníbal se enfrentaram na Batalha de Zama, que os romanos venceram, o que levou à rendição de Cartago. A guerra também atraiu outras potências. A Macedônia aliou-se a Cartago, desencadeando a Primeira Guerra Macedônica, o que fez Roma buscar aliados próprios no Mediterrâneo oriental. A cidade siciliana de Siracusa aliou-se de início a Cartago, mas depois mudou de lado e apoiou Roma. Cartagineses e romanos também recorreram a aliados númidas, gauleses e iberos.",
+   "motivo": "tradução literal; nomes em inglês; \"eventualmente\""
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/1",
+   "antes": "um exército cartaginês sob Hannibal sitiou, capturou e demitiu a cidade pró-romana de Saguntum.",
+   "depois": "um exército cartaginês comandado por Aníbal sitiou, tomou e saqueou a cidade pró-romana de Sagunto.",
+   "motivo": "\"demitiu\" por saqueou; nomes"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/1",
+   "antes": "Mais tarde naquele ano, Hannibal surpreendeu os romanos marchando por terra seu exército da Península Ibérica, através da Gália e sobre os Alpes para Cisalpina Gália (atual norte da Itália). Reforçado por aliados gauleses, ele obteve vitórias esmagadoras sobre os romanos nas batalhas de Trebia (218) e Lago Trasimene (217). Mudando-se para o sul da Itália em 216, Hannibal derrotou",
+   "depois": "Mais tarde naquele ano, Aníbal surpreendeu os romanos ao levar seu exército por terra da Península Ibérica, através da Gália e por cima dos Alpes, até a Gália Cisalpina (atual norte da Itália). Reforçado por aliados gauleses, obteve vitórias esmagadoras sobre os romanos nas batalhas do Trébia (218) e do lago Trasimeno (217). Deslocando-se para o sul da Itália em 216, Aníbal derrotou",
+   "motivo": "nomes em inglês; ordem das palavras"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/1",
+   "antes": "nomeadamente Capua, desertaram para Cartago, dando a Hannibal",
+   "depois": "notadamente Cápua, passaram para o lado de Cartago, dando a Aníbal",
+   "motivo": "nomes"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/1",
+   "antes": "matriculando escravos",
+   "depois": "alistando escravos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/2",
+   "antes": "Os romanos estabeleceram um alojamento no nordeste da Ibéria em 218 a.C.; os cartagineses tentaram repetidamente e não conseguiram reduzi-lo.",
+   "depois": "Os romanos estabeleceram uma base no nordeste da Ibéria em 218 a.C.; os cartagineses tentaram repetidamente eliminá-la, sem sucesso.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/2",
+   "antes": "no início de 207 a.C.. Esta",
+   "depois": "no início de 207 a.C. Esta",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/2",
+   "antes": "Cipião permanentemente terminou a presença",
+   "depois": "Cipião pôs fim de vez à presença",
+   "motivo": "tradução"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/3",
+   "antes": "obrigando o Senado cartaginesa a se lembrar do exército de Aníbal da Itália. O confronto final da guerra ocorreu entre os exércitos de Cipião e Aníbal na Batalha de Zama em 202 e resultou na derrota de Aníbal e em Cartago, processando pela paz. O tratado de paz ditado por Roma despojou Cartago de todos os seus territórios ultramarinos e alguns de seus africanos. Uma indenização de 10.000 talentos de prata deveria ser paga por mais de 50 anos. Cartago foi proibido de travar guerra fora da África, e na África só com a permissão expressa de Roma. Daí em diante, ficou claro que Cartago era politicamente subordinado a Roma.",
+   "depois": "obrigando o Senado cartaginês a chamar de volta da Itália o exército de Aníbal. O confronto final da guerra ocorreu entre os exércitos de Cipião e Aníbal na Batalha de Zama, em 202, e terminou com a derrota de Aníbal e com Cartago pedindo a paz. O tratado ditado por Roma tirou de Cartago todos os seus territórios ultramarinos e parte dos africanos. Uma indenização de 10.000 talentos de prata deveria ser paga ao longo de 50 anos. Cartago foi proibida de fazer guerra fora da África, e na África só com permissão expressa de Roma. Daí em diante, ficou claro que Cartago era politicamente subordinada a Roma.",
+   "motivo": "\"se lembrar\" por chamar de volta; \"processando pela paz\"; gênero"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "l/3",
+   "antes": "os romanos invadiram a cidade de Cartago",
+   "depois": "os romanos tomaram de assalto a cidade de Cartago",
+   "motivo": "tradução"
+  },
+  {
+   "id": "second-punic-war",
+   "onde": "f/Data",
+   "antes": "Spring 218 – 201 BC",
+   "depois": "Primavera de 218 – 201 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "thucydides",
+   "onde": "t",
+   "antes": "Thucydides",
+   "depois": "Tucídides",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "thucydides",
+   "onde": "l/0",
+   "antes": "Tucídides (BC) foi",
+   "depois": "Tucídides foi",
+   "motivo": "parêntese vazio com inglês"
+  },
+  {
+   "id": "thucydides",
+   "onde": "l/0",
+   "antes": "que aceitam suas reivindicações de ter aplicado",
+   "depois": "que aceitam sua afirmação de ter aplicado",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "thucydides",
+   "onde": "l/0",
+   "antes": "como descrito em sua introdução ao seu trabalho.",
+   "depois": "como ele explica na introdução de sua obra.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "thucydides",
+   "onde": "l/1",
+   "antes": "em crises como pragas, massacres e guerras",
+   "depois": "em crises como epidemias, massacres e guerras",
+   "motivo": "tradução"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/0/0",
+   "antes": "Ele também pode estar envolvido em reprimir a Revolta Samiana.",
+   "depois": "Ele também pode ter participado da repressão à revolta de Samos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/0",
+   "antes": "ele e seu pai deveriam ter ido para a ágora de Atenas, onde os jovens Tucídides ouviram uma palestra",
+   "depois": "ele e o pai teriam ido à ágora de Atenas, onde o jovem Tucídides ouviu uma palestra",
+   "motivo": "tradução; número"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/0",
+   "antes": "Heródoto falou com a juventude e seu pai",
+   "depois": "Heródoto falou com o rapaz e seu pai",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/1",
+   "antes": "Há uma primeira observação de imunidade adquirida. Ele também registra que ele possuía minas de ouro em Scapte Hyle (literalmente \"Dug Woodland\"), uma área costeira na Trácia, em frente à ilha de Thasos.",
+   "depois": "Seu relato traz a primeira observação conhecida da imunidade adquirida. Ele também registra que possuía minas de ouro em Scapte Hyle (literalmente \"bosque escavado\"), área costeira da Trácia, em frente à ilha de Tasos.",
+   "motivo": "inglês solto; frase obscura"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/2",
+   "antes": "Devido à sua influência na região do Trácio, Tucídides foi enviado como um estratego (general) para Thasos em 424 a.C.. Durante o inverno de 424-423 a.C., o general espartano Brasidas atacou Anfípolis, a meio dia de navegação a oeste de Thasos",
+   "depois": "Devido à sua influência na Trácia, Tucídides foi enviado como estratego (general) a Tasos em 424 a.C. No inverno de 424-423 a.C., o general espartano Brásidas atacou Anfípolis, a meio dia de navegação a oeste de Tasos",
+   "motivo": "nomes; pontuação"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/2",
+   "antes": "enviou a Tucídides para pedir ajuda. Brasidas, consciente da presença de Tucídides em Thasos",
+   "depois": "mandou pedir ajuda a Tucídides. Brásidas, sabendo da presença de Tucídides em Tasos",
+   "motivo": "sintaxe; nomes"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/4",
+   "antes": "entre os aliados do Peloponeso, Tucídides foi capaz de ver a guerra da perspectiva de ambos os lados. Tucídides afirmou que começou a escrever sua história assim que a guerra estourou, porque ele pensou que seria uma das maiores guerras travadas entre os gregos,",
+   "depois": "entre os aliados peloponésios, Tucídides pôde ver a guerra do ponto de vista dos dois lados. Ele afirmou que começou a escrever sua história assim que a guerra estourou, porque achava que ela seria uma das maiores já travadas entre os gregos.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/5",
+   "antes": "general Miltiades e seu filho Cimon",
+   "depois": "general Milcíades e a seu filho Címon",
+   "motivo": "nomes"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/5",
+   "antes": "O nome do avô materno de Cimon",
+   "depois": "O nome do avô materno de Címon",
+   "motivo": "nome"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/6",
+   "antes": "ele foi capaz de se dedicar a tempo inteiro escrita história e pesquisa",
+   "depois": "ele pôde dedicar-se em tempo integral à escrita da história e à pesquisa",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/2/0",
+   "antes": "De acordo com Pausanias, alguém chamado Oenobius tinha uma lei aprovada permitindo",
+   "depois": "De acordo com Pausânias, um certo Enóbio fez aprovar uma lei permitindo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/2/0",
+   "antes": "em 404 a.C.. Pausanias continua",
+   "depois": "em 404 a.C. Pausânias continua",
+   "motivo": "nome; pontuação"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/2/0",
+   "antes": "foi erguido no complô da família de Cimon",
+   "depois": "foi erguido no jazigo da família de Címon",
+   "motivo": "\"complô\" por jazigo (plot)"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/2/0",
+   "antes": "Didymus menciona",
+   "depois": "Dídimo menciona",
+   "motivo": "nome"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/3/0",
+   "antes": "no início da guerra em 431 a.C.. Ele declarou que sua intenção era escrever uma conta que serviria como \"uma posse para todos os tempos\". A História rompe perto do fim do 21o ano da guerra (411 a.C.), na sequência da derrota ateniense em Siracusa, e assim não elabora sobre os últimos sete anos do conflito.",
+   "depois": "no início da guerra, em 431 a.C. Declarou que pretendia escrever um relato que serviria como \"uma aquisição para sempre\". A História se interrompe perto do fim do 21º ano da guerra (411 a.C.), depois da derrota ateniense em Siracusa, e por isso não trata dos últimos sete anos do conflito.",
+   "motivo": "\"conta\" por relato; tradução"
+  },
+  {
+   "id": "thucydides",
+   "onde": "f/Nascimento",
+   "antes": "c. 460 BC",
+   "depois": "c. 460 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "thucydides",
+   "onde": "f/Morte",
+   "antes": "c. 400 BC",
+   "depois": "c. 400 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "babylonia",
+   "onde": "l/0",
+   "antes": "Babilônia () era um antigo estado",
+   "depois": "A Babilônia era um antigo estado",
+   "motivo": "parêntese vazio"
+  },
+  {
+   "id": "babylonia",
+   "onde": "l/0",
+   "antes": "Surgiu como um estado acadiano povoado, mas governado por amoritas. Durante o reinado de Hammurabi e depois, Babilônia foi retrospectivamente chamado de \"o país de Akkad\" (em acadiano), um archaísmo deliberado em referência à glória anterior do Império Acadiano. Muitas vezes, estava envolvido em rivalidade com o estado cultural e linguisticamente relacionado da Assíria na Mesopotâmia Superior, que também era uma civilização acádia povoada e derivada, e com Elam a leste. Babilônia brevemente se tornou a maior potência na região depois de Hammurabi (fl. -1752 a.C. cronologia média, ou -1654 a.C., cronologia curta) criou um império de curta duração, sucedendo o Império Acádio anterior, Terceira Dinastia de Ur, e Império Assírio Antigo. O Império Babilônico rapidamente se desfez após a morte de Hamurabi, e reverteu para um pequeno reino centrado em torno da cidade de Babilônia.",
+   "depois": "Surgiu como um estado de população acadiana, mas governado por amorreus. Durante o reinado de Hamurabi e depois dele, a Babilônia foi chamada retrospectivamente de \"país de Acad\", um arcaísmo deliberado que remetia à glória do antigo Império Acádio. Rivalizou muitas vezes com a Assíria, estado cultural e linguisticamente aparentado na Alta Mesopotâmia, também de população e civilização acadianas, e com Elam, a leste. A Babilônia tornou-se por pouco tempo a maior potência da região depois que Hamurabi (fl. c. 1792–1752 a.C. na cronologia média, ou c. 1696–1654 a.C. na cronologia curta) criou um império de curta duração, sucedendo o antigo Império Acádio, a Terceira Dinastia de Ur e o Império Assírio Antigo. O Império Babilônico desfez-se rapidamente após a morte de Hamurabi e voltou a ser um pequeno reino em torno da cidade de Babilônia.",
+   "motivo": "sintaxe quebrada; datas com sinal negativo; gênero"
+  },
+  {
+   "id": "babylonia",
+   "onde": "l/1",
+   "antes": "sucessores kassitas",
+   "depois": "sucessores cassitas",
+   "motivo": "grafia"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/0",
+   "antes": "é Período pré-babilônico Sumero-acádio A Mesopotâmia",
+   "depois": "A Mesopotâmia",
+   "motivo": "resto de título e lixo"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/0",
+   "antes": "entre os séculos 35 e 30 a.C..",
+   "depois": "entre os séculos 35 e 30 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/1",
+   "antes": "como uma sprachbund. Acádio gradualmente substituiu sumério como a língua falada da Mesopotâmia em algum lugar ao redor da virada do terceiro e segundo milênio aC (o prazo preciso sendo uma questão de debate).",
+   "depois": "como um Sprachbund (área linguística). O acádio substituiu gradualmente o sumério como língua falada da Mesopotâmia por volta da passagem do terceiro para o segundo milênio a.C. (a data exata é discutida).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/1",
+   "antes": "em meados do século XVIII aC. O Império Acádio (2334-2154 a.C.) viu os semitas acádios e sumérios da Mesopotâmia se unirem sob uma regra, e os acádios alcançam plenamente a ascendência sobre os sumérios e, de fato, dominam grande parte do antigo Oriente Próximo. O império acabou se desintegrando devido ao declínio econômico, mudança climática e guerra civil, seguido por ataques da língua que isolava os gutians falantes das montanhas Zagros ao nordeste. Suméria se levantou novamente com a Terceira Dinastia de Ur (Império Neo-Sumeriano) no final do século 22 a.C., e ejetou os gutians do sul da Mesopotâmia em 2161 a.C., como sugerido por tablets sobreviventes e simulações de astronomia.",
+   "depois": "em meados do século XVIII a.C. No Império Acádio (2334-2154 a.C.), os semitas acádios e os sumérios da Mesopotâmia se uniram sob um só governo, e os acádios alcançaram plena ascendência sobre os sumérios e chegaram a dominar grande parte do antigo Oriente Próximo. O império acabou se desintegrando por declínio econômico, mudança climática e guerra civil, seguidos de ataques dos gútios, povo das montanhas Zagros, a nordeste, que falava uma língua isolada. A Suméria ressurgiu com a Terceira Dinastia de Ur (Império Neossumério) no fim do século 22 a.C. e expulsou os gútios do sul da Mesopotâmia em 2161 a.C., como sugerem tabuletas que sobreviveram e simulações astronômicas.",
+   "motivo": "frase sem sentido (\"ataques da língua\"); \"tablets\""
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/2",
+   "antes": "Seguidos pelo colapso",
+   "depois": "Após o colapso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/3",
+   "antes": "O rei Ilu-shuma (c. 2008-75 a.C.) do período assírio antigo (2025-1750 a.C.) em uma inscrição conhecida descreve suas façanhas para o sul da seguinte forma: Os estudiosos passados originalmente extrapolaram deste texto que significa que ele derrotou os amorreus invasores ao sul e Elamitas ao leste, mas não há registro explícito disso, e alguns estudiosos acreditam que os reis assírios estavam apenas dando acordos comerciais preferenciais para o sul.",
+   "depois": "O rei Ilu-shuma (c. 2008–1975 a.C.), do período assírio antigo (2025-1750 a.C.), descreve numa inscrição conhecida suas façanhas no sul. Estudiosos do passado deduziram desse texto que ele derrotou os amorreus invasores ao sul e os elamitas a leste, mas não há registro explícito disso, e alguns estudiosos acreditam que os reis assírios estavam apenas concedendo acordos comerciais preferenciais ao sul.",
+   "motivo": "citação cortada; tradução"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/5",
+   "antes": "No entanto, quando Sargão I (1920-1981 a.C.) conseguiu como rei na Assíria em 1920 a.C., ele finalmente retirou a Assíria da região, preferindo concentrar-se em continuar a vigorosa expansão das colônias assírias na Anatólia, à custa dos hurrianos e Hattians e do Amorita habitado Levante, e, eventualmente, o sul da Mesopotâmia caiu para os amorreus. Durante os primeiros séculos do que é chamado de \"período amorita\"",
+   "depois": "No entanto, quando Sargão I subiu ao trono da Assíria, em 1920 a.C., acabou retirando a Assíria da região, preferindo dar continuidade à vigorosa expansão das colônias assírias na Anatólia, à custa dos hurritas, dos hatianos e do Levante habitado pelos amorreus; por fim, o sul da Mesopotâmia caiu nas mãos dos amorreus. Durante os primeiros séculos do chamado \"período amorreu\"",
+   "motivo": "\"conseguiu\" por sucedeu; datas impossíveis; sintaxe"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/1/h",
+   "antes": "Primeira dinastia babilônica - dinastia amorita, 1894-1595 a.C.",
+   "depois": "Primeira dinastia babilônica (amorreia), 1894-1595 a.C.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/1/0",
+   "antes": "se apropriou de um território que incluía a então relativamente pequena cidade da Babilônia, da cidade-estado menor vizinha de Kazallu, da qual inicialmente tinha sido um território, transformando suas terras recém-adquiridas em um estado por direito próprio. Seu reinado estava preocupado em estabelecer um estado entre o mar de outras cidades-estados menores e reinos na região. No entanto, Sumu-abum parece nunca ter se dado ao título",
+   "depois": "tomou da cidade-estado vizinha de Kazallu, à qual pertencia, um território que incluía a então pequena cidade de Babilônia, e transformou as terras recém-adquiridas num estado independente. Seu reinado dedicou-se a firmar esse estado em meio a muitas outras pequenas cidades-estados e reinos da região. Sumu-abum, porém, parece nunca ter adotado o título",
+   "motivo": "sintaxe quebrada"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/2/0",
+   "antes": "Hammurabi, durante 1792-1750 a.C.",
+   "depois": "Hamurabi, de 1792 a 1750 a.C.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/2/0",
+   "antes": "Hammurabi libertou Babilônia do domínio Elamita, e de fato expulsou os Elamitas do sul da Mesopotâmia completamente, invadindo o próprio Elam.",
+   "depois": "Hamurabi libertou a Babilônia do domínio elamita e chegou a expulsar completamente os elamitas do sul da Mesopotâmia, invadindo o próprio Elam.",
+   "motivo": "grafia; tradução"
+  },
+  {
+   "id": "babylonia",
+   "onde": "f/Capital",
+   "antes": "Babylon",
+   "depois": "Babilônia",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/0",
+   "antes": "12 de dezembro de 1893, 26 de janeiro de 1973) foi um ator americano que foi popular",
+   "depois": "12 de dezembro de 1893 – 26 de janeiro de 1973) foi um ator americano popular",
+   "motivo": "datas; repetição"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/0",
+   "antes": "Depois de fazer sua estréia no palco em 1913, ele subiu ao estrelato com sua performance como o personagem-título",
+   "depois": "Depois de estrear no palco em 1913, chegou ao estrelato no papel-título",
+   "motivo": "grafia; tradução"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/0",
+   "antes": "os biopics Dr. Ehrlich's Magic Bullet e A Dispatch da Reuters (ambos 1940) e os filmes noirs",
+   "depois": "as cinebiografias Dr. Ehrlich's Magic Bullet e A Dispatch from Reuters (ambas de 1940) e os filmes noir",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/1",
+   "antes": "Robinson foi um crítico público franco do fascismo e do nazismo, que estavam crescendo em força na Europa nos anos que levaram à Segunda Guerra Mundial.",
+   "depois": "Robinson foi um crítico declarado do fascismo e do nazismo, que ganhavam força na Europa nos anos que antecederam a Segunda Guerra Mundial.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/1",
+   "antes": "ele ganhou o Prêmio Festival de Cannes de Melhor Ator de House of Strangers (1949).",
+   "depois": "ele ganhou o prêmio de melhor ator do Festival de Cannes por House of Strangers (1949).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/2",
+   "antes": "testemunhar na frente do Comitê de Atividades Antiamericanas da Câmara durante o Assustador Vermelho, mas ele foi inocentado de qualquer envolvimento comunista deliberado. Ele não nomeou nomes, mas renunciou",
+   "depois": "depor perante o Comitê de Atividades Antiamericanas da Câmara durante o \"Pânico Vermelho\" (Red Scare), mas foi inocentado de qualquer envolvimento deliberado com o comunismo. Não delatou ninguém, mas renunciou",
+   "motivo": "\"Assustador Vermelho\"; tradução [ajustado pelo conferente]"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/2",
+   "antes": "ele se viu na lista de Hollywood, pessoas que estavam",
+   "depois": "ele foi parar na \"lista cinzenta\" de Hollywood, de pessoas que estavam",
+   "motivo": "palavra omitida"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/2",
+   "antes": "Ele voltou para a lista A quando Cecil B. DeMille o colocou como Dathan",
+   "depois": "Voltou ao primeiro time quando Cecil B. DeMille o escalou como Datã",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/3",
+   "antes": "foi indicado ao Tony Award de Melhor Ator em uma peça para o Meio da Noite.",
+   "depois": "foi indicado ao prêmio Tony de melhor ator em peça teatral por Middle of the Night.",
+   "motivo": "título traduzido e \"para\""
+  },
+  {
+   "id": "edward-g-robinson",
+   "onde": "l/3",
+   "antes": "um dos melhores atores que nunca recebeu uma indicação ao Oscar. Ele recebeu um Oscar por seu trabalho na indústria cinematográfica, que foi premiado dois meses depois de morrer em 1973.",
+   "depois": "um dos melhores atores que nunca receberam uma indicação ao Oscar. Recebeu um Oscar honorário por seu trabalho no cinema, entregue dois meses depois de sua morte, em 1973.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "heracles",
+   "onde": "l/0",
+   "antes": "Heracles, nascido Alcaeus ou Alcides, foi o maior dos heróis gregos. Ele era considerado o filho de Zeus e Alcmene, e o filho adotivo de Amphitryon. Ele foi pensado para ser um herói e um deus, possuindo força sobre-humana. Nenhum túmulo foi identificado como seu, e em alguns festivais o sacrifício foi oferecido a ele primeiro como um herói e depois como um deus. Ele era amplamente adorado como patrono de jovens e de ginástica.",
+   "depois": "Héracles, nascido Alceu ou Alcides, foi o maior dos heróis gregos. Era considerado filho de Zeus e de Alcmena, e filho adotivo de Anfitrião. Era tido ao mesmo tempo como herói e deus, dotado de força sobre-humana. Nenhum túmulo foi identificado como seu, e em alguns festivais recebia sacrifícios primeiro como herói e depois como deus. Era amplamente cultuado como patrono dos jovens e da ginástica.",
+   "motivo": "nomes em inglês; \"foi pensado para ser\""
+  },
+  {
+   "id": "heracles",
+   "onde": "l/1",
+   "antes": "Heracles aparece em numerosos mitos, que muitas vezes envolvem a inimizade de Hera, a esposa de Zeus. Enlouquecido por Hera, Heracles matou sua esposa Megara e seus filhos. Heracles realizou uma série de trabalhos, convencionalmente numerados doze, sob as ordens de seu primo Euristeu, o rei de Argos. Essas tarefas incluíam a morte do leão de Neméia e da Hidra de Lerna, o roubo das maçãs douradas dos Hespérides e a captura de Cerberus. Episódios fora do ciclo de trabalhos o fazem navegar com os Argonautas, saqueando Tróia na geração anterior à Guerra de Tróia, libertando Prometeu, e servindo a um novo período de escravidão para Omphale, rainha de Lydia.",
+   "depois": "Héracles aparece em numerosos mitos, que muitas vezes envolvem a inimizade de Hera, esposa de Zeus. Enlouquecido por Hera, Héracles matou a esposa, Mégara, e os filhos. Realizou uma série de trabalhos, tradicionalmente em número de doze, por ordem de seu primo Euristeu, rei de Argos. Entre essas tarefas estavam matar o leão de Nemeia e a Hidra de Lerna, roubar os pomos de ouro das Hespérides e capturar Cérbero. Episódios fora do ciclo dos trabalhos mostram-no navegando com os Argonautas, saqueando Troia na geração anterior à Guerra de Troia, libertando Prometeu e cumprindo mais um período de escravidão a serviço de Ônfale, rainha da Lídia.",
+   "motivo": "nomes em inglês; frase quebrada"
+  },
+  {
+   "id": "heracles",
+   "onde": "l/2",
+   "antes": "Heracles casou várias vezes e teve um grande número de filhos; seus descendentes são chamados de Heracleidae. A tradição antiga também registra vários amantes do sexo masculino, incluindo Iolaus e Hylas. De acordo com a história da apoteose de Heracles, sua esposa Deianira (que havia sido enganada pelo centauro moribundo Nessus) lhe deu uma roupa manchada de sangue envenenado. Incapaz de removê-lo, ele se imolou no topo do Monte Oeta, queimando sua parte mortal. Ele subiu ao Olimpo como um deus, e se casou com a deusa Hebe.",
+   "depois": "Héracles casou-se várias vezes e teve muitos filhos; seus descendentes são chamados de Heráclidas. A tradição antiga também registra vários amantes homens, entre eles Iolau e Hilas. Segundo a história da apoteose de Héracles, sua esposa Dejanira (enganada pelo centauro moribundo Nesso) deu-lhe uma túnica manchada de sangue envenenado. Sem conseguir tirá-la, ele se imolou no alto do monte Eta, queimando sua parte mortal. Subiu ao Olimpo como deus e casou-se com a deusa Hebe.",
+   "motivo": "nomes em inglês; gênero"
+  },
+  {
+   "id": "heracles",
+   "onde": "l/3",
+   "antes": "Heracles continua sendo",
+   "depois": "Héracles continua sendo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/0/0",
+   "antes": "Muitas histórias populares foram contadas de sua vida, sendo o mais famoso os doze Trabalhos de Hércules; poetas alexandrinos da era helenística desenharam sua mitologia em uma atmosfera poética e trágica. Sua figura, que inicialmente se baseava em motivos do Oriente Próximo, como a luta dos leões, era amplamente conhecida.",
+   "depois": "Muitas histórias populares foram contadas sobre sua vida, das quais as mais famosas são os doze trabalhos de Hércules; os poetas alexandrinos da era helenística deram à sua mitologia uma atmosfera poética e trágica. Sua figura, de início baseada em motivos do Oriente Próximo, como a luta com leões, era amplamente conhecida.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/0/1",
+   "antes": "Heracles era o maior dos heróis da Chtônica Helênica, mas diferentemente de outros heróis gregos, nenhum túmulo foi identificado como seu. Heracles era tanto herói quanto deus, como diz Pindar heroes theos; no mesmo festival, sacrifício foi feito a ele, primeiro como herói, com uma libação ctônica, e depois como um deus, sobre um altar: assim ele incorpora a aproximação grega mais próxima de um \"demi-deus\".",
+   "depois": "Héracles era o maior dos heróis ctônicos helênicos, mas, diferentemente de outros heróis gregos, nenhum túmulo foi identificado como seu. Era ao mesmo tempo herói e deus, \"herói-deus\" (heros theos), como diz Píndaro; num mesmo festival, recebia sacrifício primeiro como herói, com uma libação ctônica, e depois como deus, sobre um altar. Assim, ele encarna o que mais se aproximava, para os gregos, de um \"semideus\".",
+   "motivo": "tradução sem sentido (\"Chtônica Helênica\")"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/0/2",
+   "antes": "O núcleo da história de Heracles",
+   "depois": "O núcleo da história de Héracles",
+   "motivo": "grafia"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/0/2",
+   "antes": "É possível que os mitos que cercam Heracles foram baseados",
+   "depois": "É possível que os mitos sobre Héracles tenham se baseado",
+   "motivo": "grafia; modo verbal"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/1/h",
+   "antes": "Herói ou deus.",
+   "depois": "Herói ou deus",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/1/0",
+   "antes": "O papel de Heracles como herói cultural, cuja morte poderia ser um assunto mítico, foi aceito no Panteão Olímpico durante os tempos clássicos.",
+   "depois": "O papel de Héracles como herói civilizador, cuja morte podia ser tema de mito, foi aceito no panteão olímpico na época clássica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/0",
+   "antes": "O que se acredita ser um Templo Egípcio de Hércules",
+   "depois": "O que se acredita ser um templo egípcio de Hércules",
+   "motivo": "maiúsculas"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/0",
+   "antes": "com um templo para Heracles",
+   "depois": "com um templo de Héracles",
+   "motivo": "grafia"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/0",
+   "antes": "se chamava Neai (é), de é, que significa \"eu mergulho / nada\", porque Heracles nadou lá.",
+   "depois": "se chamava Neai, de uma palavra grega que significa \"eu mergulho / nado\", porque Héracles nadou ali.",
+   "motivo": "lixo de código [ajustado pelo conferente]"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/1",
+   "antes": "Vários poleis forneceram dois santuários separados para Heracles, um reconhecendo-o como um deus, o outro apenas como um herói. Sacrifício foi feito para ele como um herói e como um deus dentro do mesmo festival. Essa ambiguidade ajudou a criar o culto dos Hércules especialmente quando historiadores (por exemplo, Heródoto) e artistas encorajaram o culto como os pintores durante o tempo dos Peisistratos, que muitas vezes apresentavam os Hércules entrando no Olimpo em suas obras.",
+   "depois": "Várias pólis tinham dois santuários separados para Héracles, um que o reconhecia como deus e outro apenas como herói. No mesmo festival, ele recebia sacrifícios como herói e como deus. Essa ambiguidade ajudou a formar o culto de Héracles, sobretudo quando historiadores (por exemplo, Heródoto) e artistas o estimularam, como os pintores da época de Pisístrato, que muitas vezes representavam Héracles entrando no Olimpo em suas obras.",
+   "motivo": "\"os Hércules\"; sintaxe"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/2",
+   "antes": "deram origem aos rituais de luto e luto",
+   "depois": "deram origem aos rituais de luto e lamentação",
+   "motivo": "repetição"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/2",
+   "antes": "então ele presidiu ginásios e os efebes ou aqueles homens que se submetem a treinamento militar.",
+   "depois": "por isso presidia os ginásios e os efebos, jovens em treinamento militar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/3",
+   "antes": "que alegou descendência linear do herói, principalmente para fins de proteção divina e legitimador de ações.",
+   "depois": "que dizia descender diretamente do herói, sobretudo para garantir proteção divina e legitimar suas ações.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/4",
+   "antes": "foi no século VI aC (121-22 e 160-65) através de uma inscrição antiga de Phaleron. Após o século IV aC, Héracles se identificou com o Deus fenício Melqart.",
+   "depois": "é do século VI a.C., numa inscrição antiga de Falero. Depois do século IV a.C., Héracles passou a ser identificado com o deus fenício Melqart.",
+   "motivo": "restos de citação; tradução"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/5",
+   "antes": "Os oitaeans adoravam Heracles e o chamavam de Cornopio porque ele os ajudava a se livrar de gafanhotos (que eles chamavam de cornopes), enquanto os cidadãos de Erythrae em Mima o chamavam de Ipoctonus (é) porque ele destruiu os ips (é é), uma espécie de vespa de cínipes, lá.",
+   "depois": "Os habitantes do monte Eta cultuavam Héracles e o chamavam de Cornópion porque ele os ajudara a se livrar dos gafanhotos (que chamavam de cornopes), enquanto os cidadãos de Eritras, no monte Mimas, o chamavam de Ipoctono porque ele destruiu ali os ips que devoravam as videiras, uma espécie de vespa-das-galhas.",
+   "motivo": "lixo de código; nomes"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/3/0",
+   "antes": "Heracles usou sua inteligência em várias ocasiões quando sua força não era suficiente, como quando trabalhava para o rei Augéas de Elis, lutando contra o gigante Antaeus, ou enganando Atlas para tomar o céu de volta em seus ombros. Junto com Hermes, ele era o patrono e protetor da ginástica e palaestrae. Seus atributos iconográficos são a pele de leão e o clube. Essas qualidades não o impediram de ser considerado uma figura brincalhona que usava jogos para relaxar de seus trabalhos e brincava muito com crianças. Ao conquistar forças arcaicas perigosas, diz-se que ele \"tornou o mundo seguro para a humanidade\" e que ele é seu benfeitor. Heracles era um indivíduo extremamente apaixonado e emocional, capaz de fazer grandes feitos para seus amigos (como lutar com Thanatos em nome do Príncipe Admetus, que havia honrado Heracles com sua hospitalidade, ou restaurar seu amigo Tyndareus ao trono de Esparta depois que ele foi derrubado) e ser um terrível inimigo que iria causar uma vingança horrível sobre aqueles que o cruzaram, como Augeas, Neleus e Laomedon descobriram. Havia também uma frieza em seu caráter, o que foi demonstrado pela representação de Sófocles do herói em The Trachiniae. Heracles ameaçou seu casamento com o desejo de trazer duas mulheres sob o mesmo teto; uma delas era sua esposa Deianeira.",
+   "depois": "Héracles usou a inteligência em várias ocasiões em que a força não bastava, como quando trabalhou para o rei Áugias de Élida, quando lutou contra o gigante Anteu ou quando enganou Atlas para que voltasse a carregar o céu nos ombros. Junto com Hermes, era o patrono e protetor da ginástica e das palestras (escolas de luta). Seus atributos iconográficos são a pele de leão e a clava. Essas qualidades não impediam que fosse visto como uma figura brincalhona, que usava jogos para descansar de seus trabalhos e brincava muito com crianças. Por vencer forças arcaicas perigosas, diz-se que ele \"tornou o mundo seguro para a humanidade\" e que é seu benfeitor. Héracles era extremamente apaixonado e emotivo, capaz de grandes feitos pelos amigos (como lutar com Tânato em favor de Admeto, que o honrara com sua hospitalidade, ou devolver ao trono de Esparta seu amigo Tíndaro, que havia sido deposto) e de ser um inimigo terrível, que se vingava de modo horrível de quem o contrariasse, como descobriram Áugias, Neleu e Laomedonte. Havia também uma frieza em seu caráter, mostrada na representação do herói por Sófocles em As Traquínias. Héracles pôs seu casamento em risco ao querer reunir duas mulheres sob o mesmo teto; uma delas era sua esposa, Dejanira.",
+   "motivo": "\"clube\" por clava; nomes em inglês [ajustado pelo conferente]"
+  },
+  {
+   "id": "heracles",
+   "onde": "f/Local da morte",
+   "antes": "Monte Oeta, Phocis, Grécia",
+   "depois": "Monte Eta, Fócida, Grécia",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "l/0",
+   "antes": "e era reverenciado na religião romana",
+   "depois": "e era reverenciada na religião romana",
+   "motivo": "gênero"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "l/1",
+   "antes": "de seu homólogo grego Afrodite",
+   "depois": "de sua correspondente grega, Afrodite",
+   "motivo": "gênero"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/0/0",
+   "antes": "O latim theonym Venus e o substantivo comum venus ('amor, charme') derivam de uma forma proto-itálica reconstruída como wenos- ('desejo'), ele próprio de proto-indo-europeu (PIE) wénh1-os ('desejo'; cf. Venas messapic, velho indic vainas 'desejo'). Ao contrário da forma proto-indo-europeia, que teria sido um tronco neutro, o termo latino adquiriu o gênero feminino, talvez como consequência de sua relação com uma divindade feminina. Os cognatos de seu nome geralmente não se referem a deusas em outras culturas indo-europeias, talvez indicando que o termo foi aplicado de forma inovadora a uma divindade especificamente itálica. Venas messapic, no entanto, parece se referir a uma divindade, embora seja provável que este termo foi emprestado de uma fonte itálica. Da mesma forma, o nome da deusa é atestado em Oscan, que também pode ter sido emprestado do latim.",
+   "depois": "O teônimo latino Venus e o substantivo comum venus ('amor, encanto') derivam de uma forma protoitálica reconstruída como *wenos- ('desejo'), por sua vez do protoindo-europeu *wénh₁-os ('desejo'; cf. o messápico Venas e o antigo índico vánas, 'desejo'). Ao contrário da forma protoindo-europeia, que seria um tema neutro, o termo latino adquiriu o gênero feminino, talvez por sua relação com uma divindade feminina. Os cognatos de seu nome em geral não se referem a deusas em outras culturas indo-europeias, o que talvez indique que o termo foi aplicado de modo inovador a uma divindade especificamente itálica. O messápico Venas, no entanto, parece se referir a uma divindade, embora seja provável que o termo tenha sido emprestado de uma fonte itálica. Da mesma forma, o nome da deusa aparece em osco, onde também pode ter sido emprestado do latim.",
+   "motivo": "tradução literal (\"Venas messapic\", \"velho indic\")"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/0/1",
+   "antes": "Derivativos incluem venustus (atraente, charmoso), venustās (carmo, graça), venerius (de Vênus, erótico), venerāre (para adorar, reverenciar, honrar, venerar, adorar), e venerātiō (adoração). Vênus também é cognato com o latim venia ('favor, permissão') e vēnor ('caçar') através da raiz comum é é ('lutar por, desejo, desejo, amor').",
+   "depois": "Entre os derivados estão venustus ('atraente, encantador'), venustās ('encanto, graça'), venerius ('de Vênus, erótico'), venerāre ('adorar, reverenciar, honrar, venerar') e venerātiō ('adoração'). Vênus também é cognato do latim venia ('favor, permissão') e vēnor ('caçar'), pela raiz indo-europeia comum *wenh₁- ('esforçar-se por, desejar, amar').",
+   "motivo": "lixo de código; repetições"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/0",
+   "antes": "Vênus tem sido descrito como",
+   "depois": "Vênus tem sido descrita como",
+   "motivo": "gênero"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/0",
+   "antes": "\"um charme, philtre mágico\"",
+   "depois": "\"um encanto, um filtro mágico\"",
+   "motivo": "grafia"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/1",
+   "antes": "até sua associação com Afrodite grego. Vênus-Afrodite emergiu, já em forma adulta, da espuma do mar (grego é, é) produzida pelos genitais cortados de Caelus-Uranus. A teologia romana apresenta Vênus como o princípio feminino rendido e aquoso",
+   "depois": "até ser associada à Afrodite grega. Vênus-Afrodite emergiu, já adulta, da espuma do mar produzida pelos genitais cortados de Célio-Urano. A teologia romana apresenta Vênus como o princípio feminino, maleável e aquoso",
+   "motivo": "lixo de código; gênero"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/1",
+   "antes": "excesso de um ou de seu antagonismo mútuo, é improdutivo ou destrutivo.",
+   "depois": "o excesso de um deles, ou o antagonismo entre ambos, é improdutivo ou destrutivo.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/2",
+   "antes": "Prospetivas noivas ofereceram a Vênus um presente \"antes do casamento\"",
+   "depois": "As futuras noivas ofereciam a Vênus um presente \"antes do casamento\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/2",
+   "antes": "também são provavelmente \"bandas\" para a cerimônia; Vênus prepara a noiva para \"bem-aventurança conubial\"",
+   "depois": "provavelmente marcam o começo e o fim da cerimônia; Vênus prepara a noiva para a \"felicidade conjugal\"",
+   "motivo": "tradução sem sentido (\"bandas\")"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/2",
+   "antes": "Algumas fontes romanas dizem que as meninas que chegam à maioridade oferecem seus brinquedos a Vênus; não está claro onde a oferta é feita",
+   "depois": "Algumas fontes romanas dizem que as meninas, ao chegar à maioridade, ofereciam seus brinquedos a Vênus; não está claro onde a oferta era feita",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/1/2",
+   "antes": "Nos jogos de dados jogados com os ossos de dedos, um passatempo popular entre os romanos de todas as classes, o melhor e mais sortudo rolo era conhecido como \"Vênus\".",
+   "depois": "No jogo de dados com ossinhos (astrágalos), passatempo popular entre os romanos de todas as classes, o melhor e mais sortudo lance era chamado de \"Vênus\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/h",
+   "antes": "Epitetos",
+   "depois": "Epítetos",
+   "motivo": "acento"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/0",
+   "antes": "pela prevalência da ideia religiosa nomen-men-men que",
+   "depois": "pela difusão da ideia religiosa do nomen omen, que",
+   "motivo": "termo corrompido"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/1",
+   "antes": "Venus Acidalia, em Virgílio Aeneid (1.715-22, como Mater Acidalia). Servius especula que este \"raro\" e \"estranhamente recondite epíteto\" como referência a uma \"fonte de Acidalia\" (fons acidalia) onde as Graças (filhas de Vênus) foram ditas para tomar banho, mas ele também conecta-lo com a palavra grega para \"dardo\", \"agulha\", \"seta\", de onde \"setas do amor\" e amargo amor \"cuidados e dores\". Ovid usa acidália apenas no último sentido. Vênus Acidalia é provavelmente um conceito literário, formado por Virgílio de usos anteriores em que acidalia não tinha nenhuma conexão evidente com Vênus. Quase certamente não era um epíteto cult.",
+   "depois": "Vênus Acidália, na Eneida de Virgílio (1.715-22, como Mater Acidalia). Sérvio supõe que esse epíteto \"raro\" e \"estranhamente recôndito\" se refira a uma \"fonte Acidália\" (fons acidalia), onde as Graças (filhas de Vênus) se banhariam, mas também o liga à palavra grega para \"dardo\", \"agulha\", \"seta\", daí as \"setas do amor\" e os amargos \"cuidados e dores\" do amor. Ovídio usa acidalia apenas neste último sentido. Vênus Acidália é provavelmente um conceito literário, formado por Virgílio a partir de usos anteriores em que acidalia não tinha ligação evidente com Vênus. Quase certamente não era um epíteto de culto.",
+   "motivo": "sintaxe quebrada; inglês"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/2",
+   "antes": "Vênus Anadiômeno (Vênus \"surgindo do mar\"), baseado em uma pintura outrora famosa pelo artista grego Apelles mostrando o nascimento de Afrodite de espuma do mar, totalmente adulto e apoiado por uma concha de vieira mais do que o tamanho da vida. O pintor renascentista italiano Sandro Botticelli usou o tipo em seu O Nascimento de Vênus. Outras versões do nascimento de Vênus mostram ela em pé em terra ou costa, arrancando a água do mar de seu cabelo.",
+   "depois": "Vênus Anadiômena (Vênus \"que surge do mar\"), baseada numa pintura outrora famosa do artista grego Apeles, que mostrava o nascimento de Afrodite da espuma do mar, já adulta e apoiada numa concha de vieira maior que o natural. O pintor renascentista italiano Sandro Botticelli usou esse tipo em seu O Nascimento de Vênus. Outras versões do nascimento de Vênus mostram-na de pé em terra firme ou na praia, torcendo os cabelos para tirar a água do mar.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/3",
+   "antes": "Vênus Barbata (\"Vénus Vigiliano\"), mencionado no comentário de Servius",
+   "depois": "Vênus Barbata (\"Vênus Barbuda\"), mencionada no comentário de Sérvio",
+   "motivo": "tradução errada; gênero"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/3",
+   "antes": "O poeta latino Laevius escreveu sobre adorar \"nutrir Vênus\" seja ela feminina ou masculina (femina sive sive mas).",
+   "depois": "O poeta latino Lévio escreveu sobre adorar a \"Vênus nutriz\", fosse ela feminina ou masculina (sive femina sive mas).",
+   "motivo": "repetição; tradução [ajustado pelo conferente]"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/3",
+   "antes": "\"para puxar as roupas\"",
+   "depois": "\"levantar as roupas\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/h",
+   "antes": "Culto história e templos",
+   "depois": "História do culto e templos",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "foi prometido a Vênus Obsessões por Q. Fabius Gurges",
+   "depois": "foi prometido a Vênus Obsequens por Q. Fábio Gurges",
+   "motivo": "nome deturpado"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "em um local perto da Colina Aventina",
+   "depois": "num local perto do monte Aventino",
+   "motivo": "grafia"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "em toda a Magna Graeca italiana",
+   "depois": "em toda a Magna Grécia, no sul da Itália",
+   "motivo": "grafia"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "na batalha do Lago Trasimene. O oráculo sibilino sugeriu que Cartago poderia ser derrotada se a Vênus de Eryx (Vênus Erycina)",
+   "depois": "na batalha do lago Trasimeno. O oráculo sibilino sugeriu que Cartago poderia ser derrotada se a Vênus de Érice (Vênus Erycina)",
+   "motivo": "nomes"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "Roma cercou Eryx e prometeu a sua deusa",
+   "depois": "Roma cercou Érice e prometeu à sua deusa",
+   "motivo": "nome; crase"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "antes": "como um dos doze dii de Roma. Espinho de suas características cartagineses mais abertamente, este \"Vénus estrangeiro\" tornou-se Vênus Genetrix de Roma (\"Vênus a Mãe\"), tradição romana fez Vênus a mãe e protetor do príncipe troiano Enéias, ancestral dos romanos, no que diz respeito aos romanos, este foi o regresso de uma deusa ancestral ao seu povo.",
+   "depois": "como uma dos doze dii consentes de Roma. Despojada de suas características mais abertamente cartaginesas, essa \"Vênus estrangeira\" tornou-se a Vênus Genetrix (\"Vênus Mãe\") de Roma. A tradição romana fazia de Vênus a mãe e protetora do príncipe troiano Eneias, ancestral dos romanos; para eles, aquilo foi o regresso de uma deusa ancestral a seu povo.",
+   "motivo": "frase sem sentido (\"Espinho de suas características\")"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "military",
+   "onde": "l/0",
+   "antes": "Um militar, também conhecido coletivamente como forças armadas, é uma força fortemente armada, altamente organizada, destinada principalmente à guerra. Militares são normalmente autorizados e mantidos por um Estado soberano, com seus membros identificáveis por um uniforme militar distinto. Eles podem consistir em um ou mais ramos militares, como um exército, marinha, força aérea, força espacial, fuzileiros navais ou guarda costeira. A principal tarefa de um militar é geralmente definida como a defesa de seu estado e seus interesses contra ameaças armadas externas.",
+   "depois": "As forças armadas (os militares, coletivamente) são uma força fortemente armada e altamente organizada, destinada principalmente à guerra. São normalmente autorizadas e mantidas por um Estado soberano, e seus membros se identificam por um uniforme militar próprio. Podem ser formadas por um ou mais ramos, como exército, marinha, força aérea, força espacial, fuzileiros navais ou guarda costeira. Sua principal tarefa costuma ser definida como a defesa do Estado e de seus interesses contra ameaças armadas externas.",
+   "motivo": "\"Um militar\" por forças armadas"
+  },
+  {
+   "id": "military",
+   "onde": "l/2",
+   "antes": "incluindo ameaças de segurança interna, controle de multidões, promoção de agendas políticas, serviços de emergência e reconstrução, protegendo interesses econômicos corporativos, cerimônias sociais e guardas de honra nacionais. Os militares de uma nação podem funcionar como uma discreta subcultura social",
+   "depois": "como o combate a ameaças à segurança interna, o controle de multidões, a promoção de agendas políticas, serviços de emergência e reconstrução, a proteção de interesses econômicos de empresas, cerimônias sociais e guardas de honra nacionais. As forças armadas de um país podem funcionar como uma subcultura social à parte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "l/3",
+   "antes": "A Batalha de Cades em 1274 a.C. do reinado de Ramsés II apresenta em monumentos de baixo-relevo.",
+   "depois": "A Batalha de Cades, em 1274 a.C., no reinado de Ramsés II, aparece em baixos-relevos de monumentos.",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "military",
+   "onde": "l/3",
+   "antes": "escreveram muitos tratados e escritos sobre guerra, bem como muitos arcos triunfais",
+   "depois": "escreveram muitos tratados e textos sobre a guerra e ergueram muitos arcos triunfais",
+   "motivo": "verbo faltando"
+  },
+  {
+   "id": "military",
+   "onde": "x/0/0",
+   "antes": "O primeiro uso registrado da palavra \"militar\" em inglês, escrito militar, foi em 1582. Vem do latim militaris (do latim miles) através do francês, mas é de etimologia incerta, uma sugestão sendo derivada de mil-it--- indo em um corpo ou massa.",
+   "depois": "O primeiro uso registrado da palavra \"military\" em inglês, então grafada militarie, é de 1582. Vem do latim militaris (de miles, \"soldado\"), através do francês, mas sua etimologia é incerta; uma das hipóteses a faz derivar de *mil-it-, \"que anda em grupo ou em massa\".",
+   "motivo": "grafia traduzida sem sentido; frase truncada"
+  },
+  {
+   "id": "military",
+   "onde": "x/0/1",
+   "antes": "Como uma frase de substantivo, \"os militares\"",
+   "depois": "Como substantivo, \"os militares\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "x/0/2",
+   "antes": "Como adjetivo, os militares originalmente se referiam apenas a soldados e soldados, mas se alargava para se aplicar às forças terrestres em geral, e qualquer coisa a ver com sua profissão. Os nomes da Academia Militar Real (1741) e da Academia Militar dos Estados Unidos (1802) refletem isso. No entanto, por volta da época das Guerras Napoleônicas, os militares começaram a ser usados em referência às forças armadas como um todo, como \"serviço militar\", \"inteligência militar\" e \"história militar\". Como tal, agora conota qualquer atividade realizada por pessoal da força armada.",
+   "depois": "Como adjetivo, \"militar\" referia-se originalmente apenas aos soldados e à vida de soldado, mas ampliou-se para as forças terrestres em geral e tudo o que se relaciona com sua profissão. Os nomes da Real Academia Militar (1741) e da Academia Militar dos Estados Unidos (1802) refletem isso. Por volta da época das Guerras Napoleônicas, porém, a palavra passou a ser usada em referência às forças armadas como um todo, como em \"serviço militar\", \"inteligência militar\" e \"história militar\". Hoje designa qualquer atividade exercida por pessoal das forças armadas.",
+   "motivo": "\"soldados e soldados\"; sujeito errado"
+  },
+  {
+   "id": "military",
+   "onde": "x/1/1",
+   "antes": "Ainda assim, outra é aprender",
+   "depois": "Outra ainda é aprender",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "x/1/1",
+   "antes": "é amplamente baseado em ambos os registros e história oral de conflitos militares (guerra)",
+   "depois": "se baseia em grande parte nos registros escritos e na história oral dos conflitos militares",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "x/3/0",
+   "antes": "com fileiras normalmente agrupadas (em ordem decrescente de autoridade) como oficiais (por exemplo, coronel), oficiais não comissionados (por exemplo, sargento) e pessoal no posto mais baixo (por exemplo, privado).",
+   "depois": "com postos normalmente agrupados (em ordem decrescente de autoridade) em oficiais (por exemplo, coronel), graduados (por exemplo, sargento) e praças dos postos mais baixos (por exemplo, soldado raso).",
+   "motivo": "\"privado\" por soldado raso"
+  },
+  {
+   "id": "military",
+   "onde": "x/3/1",
+   "antes": "Além de sua posição, o pessoal ocupa um dos muitos cargos comerciais, que são frequentemente agrupados de acordo com a natureza das tarefas militares do papel em operações de combate:",
+   "depois": "Além do posto, cada militar exerce uma de muitas especialidades, frequentemente agrupadas segundo a natureza de sua função em operações de combate:",
+   "motivo": "\"cargos comerciais\" por especialidades"
+  },
+  {
+   "id": "military",
+   "onde": "x/4/0",
+   "antes": "O pessoal pode ser recrutado ou recrutado, dependendo do sistema escolhido pelo Estado. A maioria dos militares são homens; a minoria do pessoal feminino varia internacionalmente",
+   "depois": "O pessoal pode ser alistado voluntariamente ou convocado, conforme o sistema escolhido pelo Estado. A maioria dos militares é de homens; a parcela feminina, minoritária, varia de país para país",
+   "motivo": "repetição sem sentido"
+  },
+  {
+   "id": "military",
+   "onde": "x/4/0",
+   "antes": "Enquanto dois terços dos estados recrutam ou recrutam apenas adultos",
+   "depois": "Embora dois terços dos Estados alistem ou convoquem apenas adultos",
+   "motivo": "repetição"
+  },
+  {
+   "id": "military",
+   "onde": "x/4/1",
+   "antes": "Enquanto recrutas que se juntam como oficiais tendem a ser ascendentes, a maioria dos recrutas tem um histórico de infância de relativa privação socioeconômica.",
+   "depois": "Embora quem ingressa como oficial tenda a estar em ascensão social, a maioria dos praças vem de uma infância de relativa privação socioeconômica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "x/4/1",
+   "antes": "sugere que eles estão em paridade ou ligeiramente maior do que a população civil em relação a indicadores socioeconômicos, como renda parental, riqueza parental e habilidades cognitivas.",
+   "depois": "sugere que eles estão no mesmo nível da população civil, ou ligeiramente acima, em indicadores socioeconômicos como renda e patrimônio dos pais e habilidades cognitivas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "military",
+   "onde": "x/5/0",
+   "antes": "Algumas forças armadas permitem uma janela de descarga curta, normalmente durante o treinamento, quando os recrutas podem deixar a força armada como de direito.",
+   "depois": "Algumas forças armadas oferecem um curto prazo de desligamento, normalmente durante o treinamento, em que os recrutas podem deixar o serviço por direito.",
+   "motivo": "\"janela de descarga\""
+  },
+  {
+   "id": "military",
+   "onde": "x/5/0",
+   "antes": "ele ou ela pode ser chamado para implantar operações para complementar o complemento de pessoal em tempo integral. Depois de deixar as forças armadas, os recrutas podem permanecer responsáveis pelo retorno obrigatório ao emprego militar em tempo integral, a fim de treinar ou implantar em operações.",
+   "depois": "ele ou ela pode ser convocado para operações, a fim de reforçar o efetivo de tempo integral. Depois de deixar as forças armadas, os ex-militares podem continuar sujeitos a voltar obrigatoriamente ao serviço em tempo integral, para treinar ou ser enviados a operações.",
+   "motivo": "repetição; \"implantar\""
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "t",
+   "antes": "Patrician (Roma antiga)",
+   "depois": "Patrícios (Roma antiga)",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "l/0",
+   "antes": "no Reino Romano e na República primitiva",
+   "depois": "no Reino Romano e nos primeiros tempos da República",
+   "motivo": "tradução"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "l/0",
+   "antes": "Na época da República e do Império, a participação no patrício era de significado nominal.",
+   "depois": "No fim da República e no Império, pertencer ao patriciado tinha importância apenas nominal.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "l/0",
+   "antes": "O status de patrícios lhes deu mais poder",
+   "depois": "O status de patrício lhes dava mais poder",
+   "motivo": "tradução"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "l/1",
+   "antes": "as classes patrícias medievais foram mais uma vez formalmente definidas grupos de famílias de liderança. No Sacro Império Romano, as famílias do Grande Burgher tinham um significado semelhante.",
+   "depois": "as classes patrícias medievais voltaram a ser grupos formalmente definidos de famílias dirigentes. No Sacro Império Romano-Germânico, as famílias da alta burguesia tinham papel semelhante.",
+   "motivo": "sintaxe; inglês"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "x/0/0",
+   "antes": "os patrícios eram melhor representados nas assembléias romanas",
+   "depois": "os patrícios eram mais bem representados nas assembleias romanas",
+   "motivo": "grafia"
+  },
+  {
+   "id": "patrician-ancient-rome",
+   "onde": "x/0/0",
+   "antes": "então eles sozinhos poderiam realizar",
+   "depois": "por isso só eles podiam realizar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "l/0",
+   "antes": "compartilha os mitémicos com",
+   "depois": "compartilha mitemas com",
+   "motivo": "termo deturpado"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/0/0",
+   "antes": "Porque o ritual desempenhou o papel central na religião romana que mito fez para os gregos, às vezes duvida-se que os romanos tinham muito de uma mitologia nativa.",
+   "depois": "Como o ritual tinha na religião romana o papel central que o mito tinha para os gregos, às vezes se duvida de que os romanos tivessem uma mitologia nativa expressiva.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/0/0",
+   "antes": "para a pintura européia",
+   "depois": "para a pintura europeia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/0/2",
+   "antes": "incluem a Eneide de Virgílio e os primeiros livros da história de Lívio, bem como as Antiguidades Romanas de Dionísio. Outras fontes importantes são o Fasti de Ovídio, um poema de seis livros estruturado pelo calendário religioso romano, e o quarto livro de elegias de Propertius. Cenas do mito romano também aparecem na pintura de parede romana",
+   "depois": "incluem a Eneida de Virgílio e os primeiros livros da história de Lívio, bem como as Antiguidades Romanas de Dionísio de Halicarnasso. Outras fontes importantes são os Fastos de Ovídio, poema em seis livros organizado pelo calendário religioso romano, e o quarto livro de elegias de Propércio. Cenas do mito romano também aparecem na pintura mural romana",
+   "motivo": "grafia; nomes"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/1/0",
+   "antes": "A história inicial da Eneida e da Lívio são as melhores fontes existentes para os mitos fundadores de Roma. Material da lenda heroica grega foi enxertado neste estoque nativo em uma data adiantada. O príncipe troiano Enéias foi escolhido como marido de Lavinia, filha do rei Latinus, ancestral patronímico dos latinos, e, portanto, através de uma genealogia revisionista complicada como antepassado de Rômulo e Remo. Por extensão, os troianos foram adotados como ancestrais míticos do povo romano.",
+   "depois": "A Eneida e os primeiros livros de Lívio são as melhores fontes que restam sobre os mitos de fundação de Roma. Elementos da lenda heroica grega foram enxertados cedo nesse fundo nativo. O príncipe troiano Eneias foi escolhido como marido de Lavínia, filha do rei Latino, ancestral epônimo dos latinos, e assim, por uma complicada genealogia revisionista, tornou-se antepassado de Rômulo e Remo. Por extensão, os troianos foram adotados como ancestrais míticos do povo romano.",
+   "motivo": "\"data adiantada\"; nomes"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/0",
+   "antes": "e dos augures",
+   "depois": "e dos áugures",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/0",
+   "antes": "era muitas vezes ocultum gênero litterarum, uma forma arcana de literatura à qual, por definição, apenas os padres tinham acesso. Profecias relativas à história mundial e ao destino de Roma aparecem fortuitamente em conjunturas críticas da história, descobertas de repente nos livros nebulosos de Sibilline, que Tarquin, o Orgulhoso (segundo a lenda) comprou no final do século VI aC da Sibil Cumeana. Alguns aspectos da religião romana arcaica sobreviveram nas obras teológicas perdidas do erudito Varro",
+   "depois": "era muitas vezes occultum genus litterarum, uma forma arcana de literatura à qual, por definição, só os sacerdotes tinham acesso. Profecias sobre a história do mundo e o destino de Roma surgem providencialmente em momentos críticos, descobertas de repente nos obscuros Livros Sibilinos, que Tarquínio, o Soberbo, teria comprado (segundo a lenda) da Sibila de Cumas no fim do século VI a.C. Alguns aspectos da religião romana arcaica sobreviveram nas obras teológicas perdidas do erudito Varrão",
+   "motivo": "latim deturpado; nomes em inglês"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/1",
+   "antes": "O panteão mais antigo incluía Janus, Vesta e a chamada Tríade Arcaica de Júpiter, Marte e Quirino, cujos três flamens patrícios eram da mais alta ordem. Segundo a tradição, Numa Pompilius, o segundo rei sabino de Roma, fundou a religião romana; Acreditava-se que Numa tinha como consorte e conselheiro uma deusa romana ou ninfa de fontes e de profecia, Egeria.",
+   "depois": "O panteão mais antigo incluía Jano, Vesta e a chamada Tríade Arcaica de Júpiter, Marte e Quirino, cujos três flâmines patrícios eram da mais alta ordem. Segundo a tradição, Numa Pompílio, o segundo rei de Roma, de origem sabina, fundou a religião romana; acreditava-se que Numa tinha como consorte e conselheira uma deusa romana ou ninfa das fontes e da profecia, Egéria.",
+   "motivo": "nomes; gênero"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/1",
+   "antes": "formada por duas divindades femininas e apenas um macho.",
+   "depois": "formada por duas divindades femininas e apenas uma masculina.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/1",
+   "antes": "no clássico mitográfico The Golden Bough.",
+   "depois": "no clássico mitográfico O Ramo de Ouro.",
+   "motivo": "título com edição brasileira"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/4/h",
+   "antes": "Deuses estrangeiros.",
+   "depois": "Deuses estrangeiros",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/4/0",
+   "antes": "Além de Castor e Pollux",
+   "depois": "Além de Castor e Pólux",
+   "motivo": "nome"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/4/0",
+   "antes": "o objeto de culto que incorpora Cybele de Pessinus, na Frígia, e deu as boas-vindas à sua chegada com a devida cerimônia. Lucrécio e Catulo, poetas contemporâneos em meados do século I a.C., oferecem vislumbres reprovadores do culto de êxtase de Cybele.",
+   "depois": "o objeto de culto que encarnava Cibele, de Pessinunte, na Frígia, e recebeu sua chegada com a devida cerimônia. Lucrécio e Catulo, poetas contemporâneos de meados do século I a.C., deixam vislumbres desaprovadores do culto extático de Cibele.",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/0",
+   "antes": "e performer de rodeio americano.",
+   "depois": "e artista de rodeio americano.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/1",
+   "antes": "Após o trabalho inicial sob seu nome, primeiro como co-fundador dos Filhos dos Pioneiros e depois como ator, o rebatizado Rogers se tornou uma das estrelas ocidentais mais famosas e populares de sua época.",
+   "depois": "Depois de trabalhar primeiro com o nome de batismo, como cofundador do grupo Sons of the Pioneers e depois como ator, Rogers, já com o novo nome, tornou-se um dos astros do faroeste mais famosos e populares de sua época.",
+   "motivo": "tradução (\"estrelas ocidentais\"); nome do grupo traduzido"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/2",
+   "antes": "em vários episódios de seu programa de rádio auto-intitulado que durou nove anos. De 1951 a 1957, ele apresentou a série de televisão Roy Rogers Show.",
+   "depois": "em muitos episódios de seu programa de rádio, que levava seu nome e ficou nove anos no ar. De 1951 a 1957, apresentou a série de televisão The Roy Rogers Show.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/2",
+   "antes": "Rogers também é lembrado pela música de assinatura Dale Evans, intitulada \"Happy Trails\".",
+   "depois": "Rogers também é lembrado pela canção que se tornou sua marca, \"Happy Trails\", composta por Dale Evans.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/3",
+   "antes": "Seus primeiros papéis eram papéis não creditados em filmes de Gene Autry. Suas produções geralmente apresentavam um ajudante",
+   "depois": "Seus primeiros papéis foram pontas não creditadas em filmes de Gene Autry. Seus filmes geralmente tinham um parceiro cômico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/4",
+   "antes": "a ser introduzido duas vezes no Country Music Hall of Fame. Ele é o destinatário de quatro estrelas na Calçada da Fama de Hollywood, uma das quais é para Filhos dos Pioneiros.",
+   "depois": "a entrar duas vezes no Country Music Hall of Fame. Tem quatro estrelas na Calçada da Fama de Hollywood, uma delas como integrante do Sons of the Pioneers.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "l/5",
+   "antes": "Em seus últimos anos, ele emprestou seu nome para a cadeia de franquias de Roy Rogers Restaurantes.",
+   "depois": "Em seus últimos anos, emprestou o nome à rede de restaurantes Roy Rogers.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "f/Local da morte",
+   "antes": "Vale Apple, Califórnia, EUA",
+   "depois": "Apple Valley, Califórnia, EUA",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "f/Ocupação",
+   "antes": "Cantor, ator, apresentador de TV, performer de rodeio",
+   "depois": "Cantor, ator, apresentador de TV, artista de rodeio",
+   "motivo": "inglês"
+  },
+  {
+   "id": "roy-rogers",
+   "onde": "f/Estilo",
+   "antes": "Ocidental",
+   "depois": "Música western",
+   "motivo": "\"Ocidental\" por western"
+  },
+  {
+   "id": "cosmology",
+   "onde": "l/0",
+   "antes": "na Glossografia de Thomas Blount",
+   "depois": "na Glossographia de Thomas Blount",
+   "motivo": "título"
+  },
+  {
+   "id": "cosmology",
+   "onde": "l/0",
+   "antes": "usou o termo cosmologia em latim (cosmologia) para denotar",
+   "depois": "usou o termo latino cosmologia para designar",
+   "motivo": "redundância"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "l/0",
+   "antes": "A língua egípcia, ou egípcio antigo, é um ramo extinto da família de línguas afro-asiática que foi falada no Egito. É uma das primeiras línguas escritas conhecidas, registradas pela primeira vez no alfabeto hieroglífico no final do 4o milênio aC, e a linguagem humana mais atestada com um registro escrito que abrange mais de 5.000 anos. Sua forma clássica, conhecida como \"Egito Médio\", era a língua vernácula do Reino do Meio do antigo Egito, e permaneceu a língua literária do Egito até sua cristianização durante o período romano. É conhecido hoje de um grande corpus de textos sobreviventes, que foram decifrados no início do século XIX.",
+   "depois": "A língua egípcia, ou egípcio antigo, é um ramo extinto da família de línguas afro-asiáticas, falado no Egito. É uma das primeiras línguas escritas conhecidas, registrada pela primeira vez em escrita hieroglífica no final do 4º milênio a.C., e a língua com o mais longo registro escrito, que abrange mais de 5.000 anos. Sua forma clássica, conhecida como \"egípcio médio\", era a língua vernácula do Médio Império do antigo Egito e continuou a ser a língua literária do Egito até a cristianização, no período romano. É conhecida hoje por um grande conjunto de textos que sobreviveram, decifrados no início do século XIX.",
+   "motivo": "\"Egito Médio\" por egípcio médio; concordância"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "l/1",
+   "antes": "Pelas eras romana e bizantina, a língua mais tarde se diversificou em vários dialetos coptas escritos no alfabeto grego. Estes foram eventualmente suplantados pelo árabe após a conquista árabe do Egito, embora o copta bouárico permaneça em uso como a língua litúrgica das igrejas católicas coptas ortodoxas e coptas.",
+   "depois": "Nas eras romana e bizantina, a língua diversificou-se em vários dialetos coptas escritos com o alfabeto grego. Estes acabaram suplantados pelo árabe depois da conquista árabe do Egito, embora o copta boaírico continue em uso como língua litúrgica da Igreja Ortodoxa Copta e da Igreja Católica Copta.",
+   "motivo": "\"eventualmente\"; nomes das igrejas embaralhados"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/0",
+   "antes": "O ramo da língua egípcia pertence",
+   "depois": "O egípcio pertence",
+   "motivo": "redundância"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/0",
+   "antes": "um sufixo adjetival -- e característicos afixos verbais pessoais",
+   "depois": "um sufixo adjetival -ī e afixos verbais pessoais característicos",
+   "motivo": "caractere apagado"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/1",
+   "antes": "Há duas teorias que procuram estabelecer os conjuntos cognatos entre egípcio e afro-asiático, a teoria tradicional e o neuere Komparatistik, fundada pelo semitalista Otto Rössler. De acordo com o neuere Komparatistik, em egípcio, as consoantes proto-afroasiáticas se desenvolveram em faríngeo: egípcio \"portal\", semítico \"porta\". A teoria tradicional, em vez disso, contesta os valores dados a essas consoantes pelo neuere Komparatistik, em vez disso, conectando é com semitas e. Ambas as escolas concordam que a Afroasiatic se fundiu com o egípcio n, r, é, e j no dialeto em que a linguagem escrita foi baseada, mas foi preservada em outras variedades egípcias. Eles também concordam que palatalise original para é j é em alguns ambientes e são preservados como k g q em outros.",
+   "depois": "",
+   "motivo": "parágrafo com caracteres e palavras apagados, sem conserto"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/2",
+   "antes": "e o semita provavelmente passou",
+   "depois": "e o semítico provavelmente passou",
+   "motivo": "termo"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/3",
+   "antes": "antes de ser gravado; ou a família afroasiática até agora foi estudada com uma abordagem excessivamente semitocêntrica; ou, como G. W. Tsereteli sugere, o afroasiático é uma família de linguagem esparsa, ao invés de uma verdadeira família de linguagem genética.",
+   "depois": "antes de ser registrado; ou a família afro-asiática foi estudada até agora com uma abordagem excessivamente centrada no semítico; ou, como sugere G. W. Tsereteli, o afro-asiático é uma área linguística (Sprachbund), e não uma verdadeira família genética de línguas.",
+   "motivo": "\"família de linguagem esparsa\" por Sprachbund"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/1/0",
+   "antes": "A língua egípcia pode ser agrupada assim:",
+   "depois": "A língua egípcia costuma ser dividida em seis grandes fases: egípcio arcaico (antes de c. 2600 a.C.), egípcio antigo (c. 2600 – c. 2000 a.C.), egípcio médio (c. 2000 – c. 1350 a.C.), egípcio tardio (c. 1350 – c. 700 a.C.), demótico (c. 700 a.C. – c. 400 d.C.) e copta (depois de c. 200 d.C.).",
+   "motivo": "lista seguinte era só repetição; refeita pela base"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/1/1",
+   "antes": "* Egípcio ** Antigo egípcio, egípcio antigo ou egípcio clássico *** Antigo egípcio, egípcio antigo antigo, egípcio arcaico, egípcio antigo, egípcio antigo ou egípcio arcaico *** Antigo egípcio *** Antigo egípcio *** Antigo egípcio *** Mais tarde egípcio *** Antigo egípcio *** Antigo egípcio *** Antigo egípcio egípcio *** Antigo egípcio egípcio *** Antigo egípcio egípcio *** Antigo egípcio egípcio egípcio *** Antigo egípcio egípcio egípcio",
+   "depois": "",
+   "motivo": "lista corrompida (\"Antigo egípcio egípcio\" repetido)"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/1/2",
+   "antes": "Antigo, Médio e Egípcio tardio foram escritos usando os scripts hieroglíficos e hieráticos. Demotic é o nome do roteiro derivado do início hierático no século VII aC.",
+   "depois": "O egípcio antigo, o médio e o tardio eram escritos com as escritas hieroglífica e hierática. Demótico é o nome da escrita derivada do hierático a partir do século VII a.C.",
+   "motivo": "\"scripts\", \"roteiro\""
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/1/3",
+   "antes": "gradualmente substituiu o roteiro demótico em cerca dos séculos IV a 5 da era cristã.",
+   "depois": "substituiu gradualmente a escrita demótica por volta dos séculos IV e V da era cristã.",
+   "motivo": "\"roteiro\" por escrita"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/h",
+   "antes": "Antigo egípcio.",
+   "depois": "Egípcio antigo",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/0",
+   "antes": "O termo \"Egípcio Archaico\" é às vezes reservado para o uso mais antigo de hieróglifos, do final do quarto ao início do terceiro milênio aC.",
+   "depois": "O termo \"egípcio arcaico\" é às vezes reservado ao uso mais antigo dos hieróglifos, do final do quarto ao início do terceiro milênio a.C.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/0",
+   "antes": "estando em um estágio de transição da proto-escrita; ao longo do tempo que antecedeu o século 27 a.C., características gramaticais como a formação de nisba podem ser vistas ocorrer.",
+   "depois": "estando numa fase de transição a partir da protoescrita; no período que antecedeu o século 27 a.C., já se observam características gramaticais como a formação de nisba.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/1",
+   "antes": "O Antigo Egípcio é datado da mais antiga frase completa conhecida, incluindo um verbo finito, que foi encontrado. Descoberto no túmulo de Seth-Peribsen (datado de 2690 a.C.), a impressão do selo diz:",
+   "depois": "O egípcio antigo é datado a partir da mais antiga frase completa conhecida, com um verbo conjugado, já encontrada. Ela foi descoberta numa impressão de selo no túmulo de Seth-Peribsen (datado de 2690 a.C.).",
+   "motivo": "citação cortada (\"diz:\")"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/2",
+   "antes": "Textos extensos aparecem por volta de 2600 a.C.. Um exemplo é o Diário de Merer. Os textos da pirâmide são o maior corpo de literatura escrito nesta fase da linguagem. Uma de suas características distintivas é o triplicar de ideogramas, fonogramas e determinantes para indicar o plural.",
+   "depois": "Textos extensos aparecem por volta de 2600 a.C. Um exemplo é o Diário de Merer. Os Textos das Pirâmides são o maior conjunto de literatura escrito nessa fase da língua. Uma de suas características é a triplicação de ideogramas, fonogramas e determinativos para indicar o plural.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/2/3",
+   "antes": "No período da 3a dinastia (c. 2650), muitos dos princípios da escrita hieroglífica foram regularizados. Desde então, até que o roteiro foi suplantado por uma versão inicial do Copta",
+   "depois": "No período da 3ª dinastia (c. 2650 a.C.), muitos princípios da escrita hieroglífica foram regularizados. Desde então, até ser suplantado por uma versão inicial do copta",
+   "motivo": "\"roteiro\" por escrita [ajustado pelo conferente]"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/3/h",
+   "antes": "Médio egípcio.",
+   "depois": "Egípcio médio",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/3/0",
+   "antes": "e atraiu a maior atenção longe da egiptologia. Enquanto a maioria do egípcio médio é vista escrita em monumentos por hieróglifos, também foi escrita usando uma variante cursiva, e o hierático relacionado.",
+   "depois": "e a que mais atraiu atenção fora da egiptologia. Embora apareça sobretudo em hieróglifos nos monumentos, o egípcio médio também era escrito numa variante cursiva e no hierático, aparentado com ela.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/0",
+   "antes": "Normalmente é nomeado e classificado imediatamente abaixo da realeza. A nobreza tem sido muitas vezes uma propriedade do reino com muitas funções e características exclusivas. As características associadas à nobreza podem constituir vantagens substanciais sobre ou em relação a não-nobres",
+   "depois": "Normalmente ocupa a posição imediatamente abaixo da realeza. A nobreza foi muitas vezes um estamento do reino, com muitas funções e características exclusivas. As características associadas à nobreza podem constituir vantagens substanciais sobre os não nobres",
+   "motivo": "\"propriedade\" por estamento"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/1",
+   "antes": "A participação na nobreza tem sido historicamente",
+   "depois": "A condição de nobre tem sido historicamente",
+   "motivo": "tradução [ajustado pelo conferente]"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/2",
+   "antes": "Muitas vezes há uma variedade de fileiras dentro da classe nobre.",
+   "depois": "Muitas vezes há vários graus dentro da classe nobre.",
+   "motivo": "\"fileiras\""
+  },
+  {
+   "id": "nobility",
+   "onde": "l/2",
+   "antes": "a República de Gênova (1005-15),",
+   "depois": "a República de Gênova,",
+   "motivo": "data truncada"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/2",
+   "antes": "não se sabe que existem descendentes genealógicos bem pesquisados, historicamente documentados, de geração em geração, dos tempos romanos antigos na Europa.",
+   "depois": "não se conhecem na Europa linhagens bem pesquisadas e documentadas, geração após geração, desde a Roma antiga.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/3",
+   "antes": "Títulos e estilos hereditários adicionados a nomes (como \"Príncipe\", \"Senhor\" ou \"Senhora\"), bem como honoríficos, muitas vezes distinguem nobres de não nobres em conversas e discursos escritos.",
+   "depois": "Títulos e tratamentos hereditários acrescentados ao nome (como \"Príncipe\", \"Lorde\" ou \"Lady\"), além de honoríficos, muitas vezes distinguem nobres de não nobres na fala e na escrita.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/3",
+   "antes": "ou colegas de vida no Reino Unido.",
+   "depois": "ou os pares vitalícios do Reino Unido.",
+   "motivo": "\"colegas de vida\" por pares vitalícios"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/0/1",
+   "antes": "muitas vezes terra ou escritório, sob vassalagem, ou seja, em troca de lealdade e vários, principalmente militares, serviços a um suserano",
+   "depois": "muitas vezes terra ou cargo, sob vassalagem, isto é, em troca de lealdade e de serviços diversos, sobretudo militares, a um suserano",
+   "motivo": "\"escritório\" por cargo"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/0/4",
+   "antes": "nem formas diferenciadas de endereço.",
+   "depois": "nem formas de tratamento diferenciadas.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/0/4",
+   "antes": "mas proíbem o apego a qualquer privilégio",
+   "depois": "mas proíbem que se associe a eles qualquer privilégio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/1/0",
+   "antes": "posse de um título, escritório ou propriedade específicos. A riqueza da maioria dos nobres derivada de",
+   "depois": "posse de um título, cargo ou propriedade específicos. A riqueza da maioria dos nobres derivava de",
+   "motivo": "\"escritório\"; verbo faltando"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/1/0",
+   "antes": "Também incluía infra-estrutura como um castelo, bem e moinho",
+   "depois": "Também incluía infraestrutura como castelo, poço e moinho",
+   "motivo": "\"bem\" por poço"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/1/0",
+   "antes": "Trabalho que envolve trabalho manual ou subordinação aos de nível inferior (com exceções específicas, como no serviço militar ou eclesiástico) ou era proibido (como derrogação do status nobre) ou desaprovado socialmente. Por outro lado, a participação na nobreza era geralmente um pré-requisito para a realização de cargos de confiança",
+   "depois": "O trabalho manual ou a subordinação a pessoas de nível inferior (com exceções específicas, como no serviço militar ou eclesiástico) era proibido (por rebaixar o status nobre) ou malvisto socialmente. Por outro lado, pertencer à nobreza era em geral pré-requisito para ocupar cargos de confiança",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/1/1",
+   "antes": "os nobres europeus normalmente comandavam tributos sob a forma de direito a rendas em dinheiro ou impostos de uso, trabalho ou parte do rendimento anual de agricultores ou nobres de nível inferior que viviam ou trabalhavam na mansão do nobre",
+   "depois": "os nobres europeus normalmente cobravam tributos na forma de rendas em dinheiro ou taxas de uso, trabalho ou parte da colheita anual de camponeses ou nobres de nível inferior que viviam ou trabalhavam nas terras senhoriais do nobre",
+   "motivo": "\"mansão\"; tradução"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/1/1",
+   "antes": "pagar o taille, o maior imposto direto.",
+   "depois": "pagar a talha (taille), o maior imposto direto.",
+   "motivo": "termo"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/2/0",
+   "antes": "Na França, um senhorio pode incluir uma ou mais casas senhoriais cercadas por terras e aldeias sujeitas a prerrogativas e disposição de um nobre. Os títulos podem ser comprados, vendidos ou hipotecados. Se erigido pela coroa em, por exemplo, um barão ou condecoração, tornou-se legalmente implicado para uma família específica, que poderia usá-lo como seu título. No entanto, a maioria dos nobres franceses não tinha título (\"senhor de Montagne\" simplesmente significava a posse desse senhorio, mas não, se não fosse nobre, o direito de usar um título de nobreza, como os plebeus muitas vezes compravam senhorios). Só um membro da nobreza que possuía uma contagem foi permitido, ipso fato, para se denominar como seu comte, embora esta restrição veio a ser cada vez mais ignorado como o antigo regime chegou ao seu fim.",
+   "depois": "Na França, um senhorio podia incluir uma ou mais casas senhoriais cercadas por terras e aldeias sujeitas às prerrogativas e à disposição de um nobre. Os senhorios podiam ser comprados, vendidos ou hipotecados. Se fosse elevado pela coroa a, por exemplo, baronato ou condado, ficava legalmente vinculado a uma família específica, que podia usá-lo como título. A maioria dos nobres franceses, porém, não tinha título (\"senhor de Montagne\" indicava apenas a posse desse senhorio, mas não, se a pessoa não fosse nobre, o direito de usar título de nobreza, já que plebeus muitas vezes compravam senhorios). Só um nobre que possuísse um condado podia, ipso facto, intitular-se conde (comte), embora essa restrição tenha sido cada vez mais ignorada à medida que o Antigo Regime chegava ao fim.",
+   "motivo": "\"contagem\" por condado; \"condecoração\" por condado; sintaxe"
+  },
+  {
+   "id": "roman-province",
+   "onde": "l/0",
+   "antes": "Cada província era governada por um romano nomeado governador.",
+   "depois": "Cada província era governada por um governador romano nomeado para o cargo.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "roman-province",
+   "onde": "l/1",
+   "antes": "Durante séculos, foi a maior unidade administrativa dos bens estrangeiros da Roma antiga.",
+   "depois": "Durante séculos, a província foi a maior unidade administrativa das possessões da Roma antiga fora da Itália.",
+   "motivo": "sujeito faltando; tradução"
+  },
+  {
+   "id": "roman-province",
+   "onde": "x/0/0",
+   "antes": "(de 293)",
+   "depois": "(a partir de 293)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-province",
+   "onde": "x/0/1",
+   "antes": "ex-cônsules ou ex-preitos",
+   "depois": "ex-cônsules ou ex-pretores",
+   "motivo": "palavra deturpada"
+  },
+  {
+   "id": "roman-province",
+   "onde": "x/0/1",
+   "antes": "talvez como um desânimo à ambição senatorial. Essa exceção era única, mas não contrária à lei romana, como o Egito era",
+   "depois": "talvez para desencorajar ambições senatoriais. Essa exceção era única, mas não contrariava a lei romana, pois o Egito era",
+   "motivo": "tradução"
+  },
+  {
+   "id": "roman-province",
+   "onde": "x/1/0",
+   "antes": "eparquia (é, eparquia), com um governador chamado eparca (é, epachos).",
+   "depois": "eparquia, e seu governador, eparca.",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "augustus-title",
+   "onde": "l/0",
+   "antes": "(plural Augusti;, \"majestic\", \"grande\", ou \"venerável\")",
+   "depois": "(plural Augusti; \"majestoso\", \"grande\" ou \"venerável\")",
+   "motivo": "inglês; pontuação"
+  },
+  {
+   "id": "augustus-title",
+   "onde": "l/0",
+   "antes": "marcando sua adesão como o primeiro imperador de Roma. Com a sua morte, tornou-se um título oficial de seu sucessor, e foi tão usado por todos os imperadores depois disso.",
+   "depois": "marcando sua ascensão como primeiro imperador de Roma. Com sua morte, tornou-se título oficial de seu sucessor, e assim foi usado por todos os imperadores depois dele.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "augustus-title",
+   "onde": "l/2",
+   "antes": "traduzido como Sebasto, ou helenizado como Augousto",
+   "depois": "traduzido como Sebastos, ou helenizado como Augoustos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "augustus-title",
+   "onde": "l/3",
+   "antes": "seria incorporado ao estilo do Sacro Imperador Romano",
+   "depois": "seria incorporado à titulatura do imperador do Sacro Império Romano-Germânico",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claudius",
+   "onde": "l/0",
+   "antes": "até sua morte em 54 d.C.. O quarto governante da dinastia Júlio-Claudiana, Cláudio nasceu de Druso, o Velho, irmão do imperador Tibério, e Antonia Menor em Lugdunum, na Gália Romana",
+   "depois": "até sua morte, em 54 d.C. Quarto governante da dinastia júlio-claudiana, filho de Druso, o Velho (irmão do imperador Tibério), e de Antônia Menor, Cláudio nasceu em Lugduno (atual Lyon), na Gália romana",
+   "motivo": "sintaxe; nomes [ajustado pelo conferente]"
+  },
+  {
+   "id": "claudius",
+   "onde": "l/1",
+   "antes": "Como ele tinha um mancar, um gaguejar, e um tremor devido a uma doença que sofreu quando jovem, Cláudio foi ostracizado por sua família",
+   "depois": "Como mancava, gaguejava e tinha tremores por causa de uma doença que sofreu quando jovem, Cláudio foi marginalizado pela família",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claudius",
+   "onde": "l/1",
+   "antes": "durante os expurgos durante os reinados de Tibério e Calígula, como inimigos potenciais não o viam como uma séria ameaça. Sua sobrevivência o levou a ser declarado imperador pela Guarda Pretoriana após o assassinato de Calígula, quando ele foi o último homem adulto de sua família.",
+   "depois": "nos expurgos dos reinados de Tibério e Calígula, pois os inimigos potenciais não o viam como ameaça séria. Por ter sobrevivido, foi declarado imperador pela Guarda Pretoriana após o assassinato de Calígula, quando era o último homem adulto da família.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "claudius",
+   "onde": "l/2",
+   "antes": "conquista bem sucedida",
+   "depois": "conquista bem-sucedida",
+   "motivo": "grafia"
+  },
+  {
+   "id": "claudius",
+   "onde": "l/2",
+   "antes": "seu sobrinho-neto e filho-espinho legalmente adotado, Nero",
+   "depois": "seu sobrinho-neto, enteado e filho adotivo, Nero",
+   "motivo": "\"filho-espinho\""
+  },
+  {
+   "id": "roman-province",
+   "onde": "x/1/0",
+   "antes": "tinha um equivalente em partes orientais e de língua grega do mundo greco-romano.",
+   "depois": "tinha um equivalente nas partes orientais, de língua grega, do mundo greco-romano.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "t",
+   "antes": "Henry VIII",
+   "depois": "Henrique VIII",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "l/1",
+   "antes": "Nascido em Greenwich, Henry era o segundo filho de Henrique VII e Elizabeth de York. Isso o colocou em segundo lugar na linha de sucessão ao trono, atrás de seu irmão mais velho Arthur, Príncipe de Gales. A morte súbita de Arthur em 1502 fez Henry o herdeiro aparente, e ele foi criado Príncipe de Gales em 1504. Ele foi treinado em línguas, história, religião, caça e música. Henrique herdou o trono aos 17 anos, após a morte de seu pai. Foi-lhe concedida uma dispensa papal que lhe permitiu casar com a viúva de seu irmão, Catarina de Aragão. Nos primeiros anos de seu reinado, Henry foi descrito como um atraente, educado e rei realizado.",
+   "depois": "Nascido em Greenwich, Henrique era o segundo filho homem de Henrique VII e Isabel de York. Isso o colocava em segundo lugar na linha de sucessão ao trono, atrás do irmão mais velho, Artur, príncipe de Gales. A morte súbita de Artur em 1502 fez de Henrique o herdeiro presuntivo, e ele foi feito príncipe de Gales em 1504. Foi educado em línguas, história, religião, caça e música. Henrique herdou o trono aos 17 anos, após a morte do pai. Recebeu uma dispensa papal que lhe permitiu casar-se com a viúva do irmão, Catarina de Aragão. Nos primeiros anos de seu reinado, Henrique foi descrito como um rei atraente, culto e talentoso.",
+   "motivo": "nomes em inglês; ordem das palavras"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "l/2",
+   "antes": "Henry ficou insatisfeito com o casamento com Catherine, apelando ao Papa Clemente VII para uma anulação para que ele pudesse se casar novamente em busca de um herdeiro masculino. Clemente recusou, e o Arcebispo de Canterbury Thomas Cranmer declarou o casamento nulo aos olhos da Igreja da Inglaterra em 1533. Clement se opôs ao veredicto de Cranmer e excomungou Henry da Igreja Católica. Henrique então passou os Atos da Supremacia, estabelecendo-se como Chefe Supremo da Igreja da Inglaterra e, assim, aliviando seus reinos da obediência ao papa. Ele dissolveu mosteiros católicos e apreendeu sua riqueza, contribuindo para a Reforma Inglesa.",
+   "depois": "Henrique ficou insatisfeito com o casamento com Catarina e pediu ao papa Clemente VII que o anulasse, para poder casar-se de novo em busca de um herdeiro homem. Clemente recusou, e o arcebispo de Cantuária, Thomas Cranmer, declarou o casamento nulo aos olhos da Igreja da Inglaterra em 1533. Clemente rejeitou o veredicto de Cranmer e excomungou Henrique da Igreja Católica. Henrique então fez aprovar os Atos de Supremacia, que o estabeleceram como chefe supremo da Igreja da Inglaterra e assim livraram seus reinos da obediência ao papa. Dissolveu os mosteiros católicos e confiscou suas riquezas, contribuindo para a Reforma Inglesa.",
+   "motivo": "nomes em inglês; \"passou os Atos\""
+  },
+  {
+   "id": "henry-viii",
+   "onde": "l/3",
+   "antes": "Ele ordenou a decapitação de duas de suas esposas, Anne Bolena e Catherine Howard. Considerado um dos maiores monarcas da história inglesa, Henry ficou mais tirânico, egoísta, luxuriante e paranóico até o final de sua vida. Em seus últimos anos, Henry era mórbido, obeso e imóvel, com uma ferida de perna gangrenada contraída de um acidente em 1536. Ele também foi dito ter sofrido de diabetes, edema e falência de órgãos. Ele foi enterrado na Capela de São Jorge no Castelo de Windsor e foi sucedido por seu único filho sobrevivente, Eduardo VI.",
+   "depois": "Mandou decapitar duas de suas esposas, Ana Bolena e Catarina Howard. Embora seja considerado um dos maiores monarcas da história inglesa, Henrique tornou-se mais tirânico, egoísta, lascivo e paranoico no fim da vida. Em seus últimos anos, era obeso mórbido e imóvel, com uma ferida gangrenada na perna decorrente de um acidente em 1536. Diz-se também que sofria de diabetes, edema e falência de órgãos. Foi sepultado na Capela de São Jorge, no Castelo de Windsor, e sucedido por seu único filho homem sobrevivente, Eduardo VI.",
+   "motivo": "\"mórbido, obeso\" por obeso mórbido; nomes [ajustado pelo conferente]"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/0/0",
+   "antes": "Henry nasceu em 28 de junho de 1491 no Palácio de Placentia em Greenwich, Kent, o terceiro filho e segundo filho do rei Henrique VII e Elizabeth de York. Dos seis (ou sete) irmãos do jovem Henry, apenas três - seu irmão Arthur, Príncipe de Gales, e as irmãs Margaret e Mary - sobreviveram à infância. Ele foi batizado por Richard Foxe, o bispo de Exeter, em uma igreja dos Franciscanos Observadores perto do palácio. Em 1493, com a idade de dois anos, Henry foi nomeado Condestável do Castelo de Dover e Lorde Warden dos Portos Cinque. Ele foi nomeado Earl Marshal da Inglaterra e Lorde Tenente da Irlanda aos três anos e foi feito Cavaleiro do Banho logo depois. No dia seguinte à cerimônia, ele foi criado Duque de York e um mês depois foi nomeado Diretor das Marcas Escoceses. Em maio de 1495, foi nomeado para a Ordem da Jarreteira. O Rei deu estes compromissos ao seu filho para que ele pudesse manter o controle pessoal de posições lucrativas e não compartilhá-las com famílias estabelecidas.",
+   "depois": "Henrique nasceu em 28 de junho de 1491 no Palácio de Placentia, em Greenwich, Kent, terceiro filho e segundo filho homem do rei Henrique VII e de Isabel de York. Dos seis (ou sete) irmãos do jovem Henrique, apenas três (o irmão Artur, príncipe de Gales, e as irmãs Margarida e Maria) passaram da infância. Foi batizado por Richard Foxe, bispo de Exeter, numa igreja dos franciscanos observantes perto do palácio. Em 1493, aos dois anos, Henrique foi nomeado condestável do Castelo de Dover e lorde guardião dos Cinco Portos. Aos três anos, foi nomeado conde marechal da Inglaterra e lorde-tenente da Irlanda, e logo depois foi feito cavaleiro da Ordem do Banho. No dia seguinte à cerimônia, recebeu o título de duque de York e, um mês depois, foi nomeado guardião das Marcas Escocesas. Em maio de 1495, entrou para a Ordem da Jarreteira. O rei deu esses cargos ao filho para manter sob seu controle pessoal postos lucrativos, sem dividi-los com famílias estabelecidas.",
+   "motivo": "\"terceiro filho e segundo filho\"; nomes; \"compromissos\" por cargos"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/0/1",
+   "antes": "Quando criança, Henry foi colocado sob os cuidados da \"Senhora Senhora\" ou governanta real Elizabeth, Lady Darcy e sua sucessora Elizabeth Denton. Não se sabe muito sobre o início da vida de Henry, exceto por suas nomeações, porque não era esperado que ele se tornasse rei, mas sabe-se que ele recebeu uma educação de primeira classe dos principais tutores. Ele se tornou fluente em latim e francês e aprendeu pelo menos um pouco de italiano.",
+   "depois": "Quando criança, Henrique ficou aos cuidados da \"Senhora Governanta\", a governanta real Elizabeth, Lady Darcy, e de sua sucessora, Elizabeth Denton. Pouco se sabe da infância de Henrique, além de suas nomeações, porque não se esperava que ele viesse a ser rei, mas sabe-se que recebeu educação de primeira linha dos melhores tutores. Tornou-se fluente em latim e francês e aprendeu pelo menos um pouco de italiano.",
+   "motivo": "\"Senhora Senhora\"; nomes"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/0/2",
+   "antes": "Em novembro de 1501, Henry desempenhou um papel considerável nas cerimônias em torno do casamento de seu irmão Arthur com Catherine, a filha mais nova do rei Fernando II de Aragão e da rainha Isabel I de Castela. Como Duque de York, Henry usou os braços de seu pai como rei, diferenciado por um rótulo de três pontos ermine. Ele foi honrado em 9 de fevereiro de 1506 pelo Sacro Imperador Romano Maximiliano I, que o fez Cavaleiro do Velocino de Ouro.",
+   "depois": "Em novembro de 1501, Henrique teve papel considerável nas cerimônias do casamento de seu irmão Artur com Catarina, filha mais nova do rei Fernando II de Aragão e da rainha Isabel I de Castela. Como duque de York, Henrique usava as armas (brasão) do pai como rei, diferenciadas por um lambel de três pontas de arminho. Em 9 de fevereiro de 1506, foi homenageado pelo imperador do Sacro Império Romano-Germânico Maximiliano I, que o fez cavaleiro do Tosão de Ouro.",
+   "motivo": "\"braços\" por armas; \"rótulo\" por lambel"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/0/3",
+   "antes": "Em 1502, Arthur morreu aos 15 anos, apenas 20 semanas após seu casamento com Catarina de Aragão. A morte de Arthur impôs todos os seus deveres ao irmão mais novo. Henry, de dez anos, tornou-se o novo Duque da Cornualha, e o novo Príncipe de Gales e Conde de Chester em fevereiro de 1504. Henrique VII deu ao segundo filho poucas responsabilidades, mesmo após a morte de Arthur. O jovem Henry era estritamente supervisionado e não aparecia em público. Como resultado, ele subiu ao trono \"despreparado na arte exata da realeza\".",
+   "depois": "Em 1502, Artur morreu aos 15 anos, apenas 20 semanas após o casamento com Catarina de Aragão. A morte de Artur transferiu todos os seus deveres ao irmão mais novo. Henrique, então com dez anos, tornou-se o novo duque da Cornualha, e em fevereiro de 1504 o novo príncipe de Gales e conde de Chester. Henrique VII deu ao segundo filho poucas responsabilidades, mesmo após a morte de Artur. O jovem Henrique era vigiado de perto e não aparecia em público. Por isso, subiu ao trono \"despreparado na exigente arte da realeza\".",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/0/4",
+   "antes": "Henrique VII renovou seus esforços para selar uma aliança conjugal entre a Inglaterra e a Espanha, oferecendo seu filho Henrique em casamento à viúva Catarina. Henrique VII e a Rainha Isabel estavam interessados na ideia, que surgiu logo após a morte de Arthur. Em 23 de junho de 1503, um tratado foi assinado para o casamento deles, e eles foram noivos dois dias depois. Uma dispensa papal só era necessária para o \"impedimento da honestidade pública\" se o casamento não tivesse sido consumado como Catherine e sua duena alegaram. Henrique VII e o embaixador espanhol, em vez disso, partiram para obter uma dispensa para \"afinidade\", que levou em conta a possibilidade de consumação. A convivência não era possível porque Henry era muito jovem. A morte de Isabella em 1504, e os problemas de sucessão em Castela, assuntos complicados. Fernando II preferiu Catarina para ficar na Inglaterra, mas as relações de Henrique VII com Fernando haviam se deteriorado. Catherine foi deixada no limbo por algum tempo, culminando na rejeição do casamento pelo príncipe Henry assim que ele pôde, aos 14 anos. A solução de Ferdinand era fazer sua filha embaixadora, permitindo que ela ficasse na Inglaterra indefinidamente. Devout, ela começou a acreditar que era a vontade de Deus que ela se casasse com Henry apesar de sua oposição.",
+   "depois": "Henrique VII renovou seus esforços para selar uma aliança matrimonial entre a Inglaterra e a Espanha, oferecendo seu filho Henrique em casamento à viúva Catarina. Henrique VII e a rainha Isabel se interessaram pela ideia, que surgiu logo após a morte de Artur. Em 23 de junho de 1503, foi assinado um tratado para o casamento dos dois, que ficaram noivos dois dias depois. Uma dispensa papal só seria necessária para o \"impedimento de honestidade pública\" se o casamento anterior não tivesse sido consumado, como afirmavam Catarina e sua aia. Henrique VII e o embaixador espanhol, porém, trataram de obter uma dispensa por \"afinidade\", que levava em conta a possibilidade de consumação. A coabitação não era possível porque Henrique era muito jovem. A morte de Isabel em 1504 e os problemas de sucessão em Castela complicaram as coisas. Fernando II preferia que Catarina ficasse na Inglaterra, mas as relações de Henrique VII com Fernando tinham se deteriorado. Catarina ficou um bom tempo num limbo, que culminou com o príncipe Henrique rejeitando o casamento assim que pôde, aos 14 anos. A solução de Fernando foi fazer da filha sua embaixadora, o que lhe permitiu ficar na Inglaterra indefinidamente. Devota, ela passou a acreditar que era vontade de Deus que se casasse com Henrique, apesar da oposição dele.",
+   "motivo": "frases quebradas (\"assuntos complicados\"); nomes"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/1/h",
+   "antes": "Primeiro reinado.",
+   "depois": "Primeiro reinado",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "x/1/0",
+   "antes": "Henrique VII morreu em abril de 1509, e Henrique, de 17 anos, o sucedeu como rei. Logo após o enterro de seu pai em 10 de maio, Henry de repente declarou que ele realmente se casaria com Catherine, deixando sem solução várias questões relativas à dispensa papal e uma parte ausente da porção do casamento. O novo rei sustentou que tinha sido o desejo moribundo de seu pai que ele se casasse com Catherine. Se isso era verdade ou não, era conveniente. Maximiliano, eu estava tentando casar com sua neta Eleanor, sobrinha de Catherine, com Henry; ela agora havia sido expulsa. O casamento de Henry com Catherine foi modesto e foi realizado na igreja dos frades em Greenwich em 11 de junho de 1509. Henrique alegou descendência de Constantino, o Grande, e do Rei Arthur, e se viu como seu sucessor.",
+   "depois": "Henrique VII morreu em abril de 1509, e Henrique, aos 17 anos, sucedeu-o como rei. Logo depois do sepultamento do pai, em 10 de maio, Henrique declarou de repente que se casaria mesmo com Catarina, deixando sem solução várias questões ligadas à dispensa papal e uma parte ainda não paga do dote. O novo rei afirmou que esse tinha sido o último desejo do pai. Verdade ou não, era conveniente. O imperador Maximiliano I vinha tentando casar sua neta Leonor, sobrinha de Catarina, com Henrique; agora ela fora preterida. O casamento de Henrique com Catarina foi discreto e realizado na igreja dos frades em Greenwich, em 11 de junho de 1509. Henrique dizia descender de Constantino, o Grande, e do rei Artur, e se via como seu sucessor.",
+   "motivo": "\"Maximiliano, eu estava\"; \"porção do casamento\" por dote"
+  },
+  {
+   "id": "henry-viii",
+   "onde": "f/Morte",
+   "antes": "28 de janeiro de 1547 (aged 55)",
+   "depois": "28 de janeiro de 1547 (55 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "feudalism",
+   "onde": "l/1",
+   "antes": "descreve um conjunto de obrigações legais e militares recíprocas da nobreza guerreira e girava em torno",
+   "depois": "descreve um conjunto de obrigações legais e militares recíprocas da nobreza guerreira, que girava em torno",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "feudalism",
+   "onde": "l/1",
+   "antes": "todas as três propriedades do reino: a nobreza, o clero e o campesinato, todos os quais estavam vinculados por um sistema de manorialismo",
+   "depois": "todas as três ordens do reino: a nobreza, o clero e o campesinato, todos ligados por um sistema senhorial",
+   "motivo": "\"propriedades\" por ordens; anglicismo [ajustado pelo conferente]"
+  },
+  {
+   "id": "feudalism",
+   "onde": "l/2",
+   "antes": "Embora seja derivado da palavra latina ou feudo, que foi usada durante o período medieval",
+   "depois": "Embora derive da palavra latina feodum ou feudum (feudo), usada no período medieval",
+   "motivo": "palavra latina apagada"
+  },
+  {
+   "id": "feudalism",
+   "onde": "l/2",
+   "antes": "Desde a publicação de Elizabeth A. R. Brown, \"A Tirania de um Construto\" (1974) e Susan Reynolds's Fiefs and Vassals (1994)",
+   "depois": "Desde a publicação de \"The Tyranny of a Construct\" (1974), de Elizabeth A. R. Brown, e de Fiefs and Vassals (1994), de Susan Reynolds",
+   "motivo": "título inventado; genitivo inglês"
+  },
+  {
+   "id": "feudalism",
+   "onde": "l/3",
+   "antes": "Etiópia medieval, primavera e outono, China, Egito antigo, Império Parto, Índia até a dinastia Mughal, o Sul Antebellum e leis Jim Crow no Sul americano",
+   "depois": "Etiópia medieval, China do período das Primaveras e Outonos, Egito antigo, Império Parta, Índia até a dinastia mogol, o Sul dos Estados Unidos antes da Guerra Civil e sob as leis Jim Crow",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/0/0",
+   "antes": "O adjetivo feudal estava em uso pelo menos em 1406",
+   "depois": "O adjetivo feudal já era usado pelo menos em 1406",
+   "motivo": "tradução"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/0/2",
+   "antes": "como descrito na Sociedade Feudal de 1939 de Marc Bloch, inclui não apenas as obrigações da nobreza guerreira, mas as obrigações de todas as três propriedades do reino: a nobreza, o clero e aqueles que viviam de seu trabalho, mais diretamente o campesinato, que estava ligado por um sistema de manorialismo.",
+   "depois": "como a de Marc Bloch em La Société féodale (1939), inclui não só as obrigações da nobreza guerreira, mas as das três ordens do reino: a nobreza, o clero e os que viviam de seu trabalho, sobretudo o campesinato, ligado por um sistema senhorial.",
+   "motivo": "\"propriedades\" por ordens; anglicismo"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/0/3",
+   "antes": "(às vezes chamado de \"semifeudal\")",
+   "depois": "(às vezes chamada de \"semifeudal\")",
+   "motivo": "gênero"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/0/3",
+   "antes": "a China do período da primavera e do outono, o antigo Egito, o Império Parto e a Índia até a dinastia Mughal.",
+   "depois": "a China do período das Primaveras e Outonos, o antigo Egito, o Império Parta e a Índia até a dinastia mogol.",
+   "motivo": "nomes"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/0",
+   "antes": "A palavra feudal vem da feudālis latina medieval, a forma adjetiva de feudum \"fee, feud\", atestada pela primeira vez em uma carta de Charles the Fat em 884, que está relacionada com a fé francesa antiga, fé, provençal feo, fé, fieu e fio italiana. A origem final de feudālis não está clara. Pode vir de uma palavra germânica, talvez fehu ou fehôd, mas essas palavras não são atestadas com esse significado em fontes germânicas, ou mesmo no latim das leis francas.",
+   "depois": "A palavra feudal vem do latim medieval feudālis, forma adjetiva de feudum (\"feudo\"), atestada pela primeira vez numa carta de Carlos, o Gordo, de 884, e aparentada com o francês antigo fé, fié, o provençal feo, feu, fieu e o italiano fio. A origem última de feudālis não é clara. Pode vir de uma palavra germânica, talvez fehu ou fehôd, mas essas palavras não estão atestadas com esse sentido em fontes germânicas, nem mesmo no latim das leis francas.",
+   "motivo": "\"fé francesa antiga\"; nomes em inglês [ajustado pelo conferente]"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/1",
+   "antes": "Uma teoria sobre a origem do fehu foi proposta",
+   "depois": "Uma teoria sobre a origem a partir de fehu foi proposta",
+   "motivo": "sentido"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/1",
+   "antes": "Kern deriva a palavra de um termo franco-fehu-ôd, no qual fehu significa \"gavião\"",
+   "depois": "Kern deriva a palavra de um termo franco *fehu-ôd, no qual fehu significa \"gado\"",
+   "motivo": "\"gavião\" por gado"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/1",
+   "antes": "significando exatamente o oposto: \"propriedade aterrada\".",
+   "depois": "significando exatamente o oposto: \"propriedade fundiária\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/2",
+   "antes": "Archibald Ross Lewis propõe que a origem do feudo não é feudo, mas sim foderum, o primeiro uso atestado sendo em Vita Hludovici (840) por Astronomus. Nesse texto, há uma passagem sobre Luís, o Piedoso que diz que annona militaris quas vulgo foderum vocant, que pode ser traduzida como \"Louis proibiu que provender militar (que eles popularmente chamam de \"forragem\") ser fornecido.\"",
+   "depois": "Archibald Ross Lewis propõe que a origem da palavra feudo não está em feudum (ou feodum), mas em foderum, cujo primeiro uso atestado está na Vita Hludovici (840), do autor chamado Astrônomo. Nesse texto, uma passagem sobre Luís, o Piedoso, diz annona militaris quas vulgo foderum vocant, o que pode ser traduzido como \"Luís proibiu que se fornecessem provisões militares (que popularmente chamam de forragem)\".",
+   "motivo": "\"a origem do feudo não é feudo\"; tradução [ajustado pelo conferente]"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/3",
+   "antes": "começou a substituir o benefício nos documentos. O primeiro exemplo atestado disso é de 984, embora formas mais primitivas tenham sido vistas até cem anos antes. A origem do feudo e por que ele substituiu o benefício não foi bem estabelecida, mas existem várias teorias, descritas abaixo.",
+   "depois": "começou a substituir beneficium nos documentos. O primeiro exemplo atestado disso é de 984, embora formas mais primitivas apareçam até cem anos antes. A origem de feudum e o motivo de ter substituído beneficium não estão bem estabelecidos, e há várias teorias a respeito.",
+   "motivo": "remissão inexistente; termo latino"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/1/4",
+   "antes": "e traduzidos para tratados legais ingleses como um adjetivo",
+   "depois": "e passou para tratados jurídicos ingleses como adjetivo",
+   "motivo": "concordância"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/2/0",
+   "antes": "no século IX dC, que não tinha a infra-estrutura burocrática",
+   "depois": "no século IX d.C., que não tinha a infraestrutura burocrática",
+   "motivo": "grafia"
+  },
+  {
+   "id": "feudalism",
+   "onde": "x/2/0",
+   "antes": "Soldados montados começaram a assegurar",
+   "depois": "Os cavaleiros passaram a assegurar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/0",
+   "antes": "e foi a vencedora de vários outros prêmios, como o Globo de Ouro Cecil B. DeMille Award e duas estrelas na Calçada da Fama de Hollywood. Ela ganhou muitas honras, incluindo o Prêmio Mulheres em Cristal de Cinema, uma indução no Hall da Fama da Televisão, uma honra do Kennedy Center, e o Prêmio Governadores da Academia de Artes e Ciências da Televisão. Além disso, ela recebeu postumamente a Medalha Presidencial da Liberdade pelo presidente",
+   "depois": "e recebeu vários outros prêmios, como o Prêmio Cecil B. DeMille do Globo de Ouro, além de duas estrelas na Calçada da Fama de Hollywood. Ganhou muitas honrarias, entre elas o Crystal Award da organização Women in Film, a entrada no Hall da Fama da Televisão, a homenagem do Kennedy Center e o Governors Award da Academia de Artes e Ciências da Televisão. Além disso, recebeu postumamente a Medalha Presidencial da Liberdade, concedida pelo presidente",
+   "motivo": "tradução literal de nomes de prêmios"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/1",
+   "antes": "quando ela conseguiu o emprego como modelo",
+   "depois": "quando conseguiu emprego como modelo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/1",
+   "antes": "como um jogador contratado para a RKO Radio Pictures, sendo escalada como uma garota de coro",
+   "depois": "como atriz contratada da RKO Radio Pictures, escalada como corista",
+   "motivo": "\"jogador\" por atriz contratada"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/2",
+   "antes": "ela conheceu o líder cubano Desi Arnaz, e eles fugiram em novembro de 1940.",
+   "depois": "ela conheceu o líder de banda cubano Desi Arnaz, e os dois fugiram para se casar em novembro de 1940.",
+   "motivo": "\"líder cubano\""
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/3",
+   "antes": "Vivian Vance, co-estrela de I Love Lucy, para o The Lucy Show, que Vance deixou em 1965. O show continuou, com o amigo de longa data de Ball e o regular Gale Gordon, até 1968. Ball imediatamente começou a aparecer em uma nova série, Aqui está Lucy, com Gordon, freq ente show convidado Mary Jane Croft, e Lucie e Desi Jr.; este programa funcionou até 1974.",
+   "depois": "Vivian Vance, sua colega em I Love Lucy, para The Lucy Show, que Vance deixou em 1965. O programa continuou, com Gale Gordon, amigo de longa data de Ball e presença fixa no elenco, até 1968. Logo em seguida, Ball passou a estrelar uma nova série, Here's Lucy, com Gordon, com Mary Jane Croft, convidada frequente, e com Lucie e Desi Jr.; o programa ficou no ar até 1974.",
+   "motivo": "frase quebrada; título traduzido literalmente"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "l/4",
+   "antes": "Após sua morte, o American Comedy Awards foi oficialmente apelidado de \"A Lucy\" depois dela.",
+   "depois": "Após sua morte, o troféu do American Comedy Awards passou a se chamar oficialmente \"Lucy\", em sua homenagem.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lucille-ball",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, comediante, produtor, executivo de estúdio",
+   "depois": "Atriz, comediante, produtora, executiva de estúdio",
+   "motivo": "gênero"
+  },
+  {
+   "id": "hispania",
+   "onde": "t",
+   "antes": "Hispania",
+   "depois": "Hispânia",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "hispania",
+   "onde": "l/0",
+   "antes": "Hispânia era o nome romano para a Península Ibérica. Sob a República Romana, foi dividido em duas províncias: Hispania Citerior e Hispania Ulterior. Durante o Império Romano, sob o Principado, Hispania Ulterior foi subdividida em Baetica e Lusitania, enquanto Hispania Citerior foi reorganizada como Hispania Tarraconensis.",
+   "depois": "Hispânia era o nome romano da Península Ibérica. Sob a República Romana, foi dividida em duas províncias: Hispânia Citerior e Hispânia Ulterior. Durante o Império Romano, sob o Principado, a Hispânia Ulterior foi subdividida em Bética e Lusitânia, enquanto a Hispânia Citerior foi reorganizada como Hispânia Tarraconense.",
+   "motivo": "gênero; grafia"
+  },
+  {
+   "id": "hispania",
+   "onde": "l/1",
+   "antes": "Começando com a Tetrarquia de Diocleciano (293), o território de Tarraconensis foi dividido para criar as províncias de Cartaginensis e Gallaecia (também chamada Callaecia, a origem do nome da Galiza moderna). Todas as províncias hispânicas no continente, juntamente com as Ilhas Baleares e a província norte-africana de Mauretania Tingitana, foram organizadas mais tarde na Diocesis Hispaniarum, governada por um vigário.",
+   "depois": "A partir da Tetrarquia de Diocleciano (293), o território da Tarraconense foi dividido para criar as províncias Cartaginense e Galécia (Gallaecia, também chamada Callaecia, origem do nome da atual Galiza). Todas as províncias hispânicas do continente, junto com as Ilhas Baleares e a província norte-africana da Mauritânia Tingitana, foram depois reunidas na Diocese das Hispânias (Diocesis Hispaniarum), governada por um vigário.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "hispania",
+   "onde": "l/2",
+   "antes": "Os nomes dos lugares modernos da Espanha e Hispaniola são ambos derivados da Hispânia.",
+   "depois": "Os nomes atuais da Espanha e da ilha de Hispaniola derivam ambos de Hispânia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hispania",
+   "onde": "x/0/0",
+   "antes": "provavelmente acidental, e suspeitam de evidências de apoio.",
+   "depois": "provavelmente acidentais, e em indícios de apoio duvidosos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hispania",
+   "onde": "x/1/h",
+   "antes": "Idiomas",
+   "depois": "Línguas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hispania",
+   "onde": "x/1/0",
+   "antes": "a invasão dos visigodos germânicos e Suebi, o latim foi falado",
+   "depois": "a invasão dos visigodos e dos suevos, povos germânicos, o latim era falado",
+   "motivo": "nome em latim"
+  },
+  {
+   "id": "hispania",
+   "onde": "f/Capital",
+   "antes": "Hispania Tarraconensis: Tarraco, Hispania Baetica: Corduba, Hispania Lusitania: Emerita Augusta",
+   "depois": "Tarraconense: Tarraco; Bética: Corduba; Lusitânia: Emerita Augusta",
+   "motivo": "grafia"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "t",
+   "antes": "Pausanias (geógrafo)",
+   "depois": "Pausânias (geógrafo)",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "l/0",
+   "antes": "Pausanias () foi um viajante grego e geógrafo. Ele é famoso por sua descrição da Grécia, um longo trabalho que descreve a Grécia antiga a partir de suas observações em primeira mão. A descrição da Grécia fornece informações cruciais para fazer ligações entre a literatura clássica e a arqueologia moderna, que é fornecer evidências dos locais e detalhes culturais que ele menciona, embora o conhecimento de sua existência possa ter se perdido ou sido relegado a mitos ou lendas.",
+   "depois": "Pausânias foi um viajante e geógrafo grego. É famoso pela Descrição da Grécia, longa obra que descreve a Grécia antiga com base em suas observações pessoais. A Descrição da Grécia traz informações cruciais para ligar a literatura clássica à arqueologia moderna, pois oferece indícios sobre os lugares e detalhes culturais que menciona, ainda que o conhecimento deles pudesse ter se perdido ou sido relegado ao mito e à lenda.",
+   "motivo": "parêntese vazio; frase sem sentido [ajustado pelo conferente]"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "x/0/0",
+   "antes": "Nada se sabe sobre Pausanias além do que os historiadores podem juntar de sua própria escrita. No entanto, é provável que ele tenha nascido em 110 d.C. em uma família grega e provavelmente era nativo de Lídia na Ásia Menor. De 150 a 180, Pausânias viajou pelo continente da Grécia, escrevendo sobre vários monumentos, espaços sagrados e locais geográficos significativos ao longo do caminho. Ao escrever sua descrição da Grécia, Pausanias procurou montar um relato escrito duradouro de \"todas as coisas gregas\", ou panta ta hellenika.",
+   "depois": "Nada se sabe sobre Pausânias além do que os historiadores conseguem deduzir de seus próprios escritos. É provável, porém, que tenha nascido por volta de 110 d.C., numa família grega, e que fosse natural da Lídia, na Ásia Menor. De 150 a 180, Pausânias viajou pela Grécia continental, escrevendo sobre monumentos, espaços sagrados e lugares geográficos importantes pelo caminho. Ao escrever sua Descrição da Grécia, procurou montar um registro escrito duradouro de \"todas as coisas gregas\", ou panta ta hellenika.",
+   "motivo": "grafia; tradução"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "x/1/0",
+   "antes": "Nascendo na Ásia Menor",
+   "depois": "Nascido na Ásia Menor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "x/1/0",
+   "antes": "mesmo que o país estivesse em dívida com Roma como uma força imperial dominante.",
+   "depois": "mesmo que o país estivesse submetido a Roma, a potência imperial dominante.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "f/Nascimento",
+   "antes": "c. 110 AD",
+   "depois": "c. 110 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "f/Local de nascimento",
+   "antes": "Lydia, Ásia Menor (atual Turquia)",
+   "depois": "Lídia, Ásia Menor (atual Turquia)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pausanias-geographer",
+   "onde": "f/Morte",
+   "antes": "c. 180 AD (aged about 70)",
+   "depois": "c. 180 d.C. (cerca de 70 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "thucydides",
+   "onde": "l/0",
+   "antes": "até o ano 411 a.C.. Tucídides",
+   "depois": "até o ano 411 a.C. Tucídides",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/0",
+   "antes": "data de 21 a.C.. Uma",
+   "depois": "data de 21 a.C. Uma",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/2",
+   "antes": "o culto grego de Heracles persistiu",
+   "depois": "o culto grego de Héracles persistiu",
+   "motivo": "grafia"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "thucydides",
+   "onde": "x/1/6",
+   "problema": "anglicismos: 'Tucídides é comumente dito ter tomado residência permanente na propriedade' (= costuma-se dizer que Tucídides se fixou na propriedade); 'ampla renda'"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/2/0",
+   "problema": "'fontes antigas mais tarde e menos confiáveis' (= fontes antigas posteriores); grafia 'Skaptu Hulē' diferente de 'Scapte Hyle' usada antes"
+  },
+  {
+   "id": "thucydides",
+   "onde": "x/1/5",
+   "problema": "frase final truncada/anglicizada: 'fazendo uma conexão familiar entre eles muito provavelmente também'; alternância Olorus/Oloros/Óloros no verbete"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/4/0",
+   "problema": "'que significa moldar disposições e humores' (= destinada a moldar disposições e estados de ânimo)"
+  },
+  {
+   "id": "ritual",
+   "onde": "x/6/h",
+   "problema": "título 'Simbolismo sacral' (melhor 'Simbolismo sagrado', como na lista de Catherine Bell)"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/2/0",
+   "problema": "datas de Hamurabi na cronologia curta (c. 1728-1686 a.C.) não batem com as da introdução (c. 1696–1654 a.C.); a própria base é incoerente, conferir antes de manter as duas"
+  },
+  {
+   "id": "babylonia",
+   "onde": "x/0/1",
+   "problema": "grafia lusitana 'sintáctica' (= sintática)"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/0",
+   "problema": "'o Herculano na Itália' (= a cidade de Herculano, na Itália); 'Heracléia' (= Heracleia)"
+  },
+  {
+   "id": "heracles",
+   "onde": "x/2/2",
+   "problema": "'absorvendo figuras locais de culto, como aqueles que compartilham a mesma natureza' (frase sem sentido claro)"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/2/0",
+   "problema": "'pelo carinho dos romanos pela etimologia popular' (fondness = gosto, predileção)"
+  },
+  {
+   "id": "venus-mythology",
+   "onde": "x/3/0",
+   "problema": "'cultos gregos de Afrodite, que já foram difundidos' (= que já estavam difundidos); 'a boa vontade de Vênus para Roma, suas ligações com seu mítico passado de Tróia' (redação confusa; Troia sem acento)"
+  },
+  {
+   "id": "military",
+   "onde": "t",
+   "problema": "título 'Militares' destoa do texto, que agora trata de 'As forças armadas'; avaliar título 'Forças armadas'"
+  },
+  {
+   "id": "military",
+   "onde": "x/0/1",
+   "problema": "'refere-se à fisicalidade das forças armadas' (anglicismo; = ao aspecto material)"
+  },
+  {
+   "id": "roman-mythology",
+   "onde": "x/3/0",
+   "problema": "'comentarii' (= commentarii); 'obras teológicas perdidas do erudito Varrão, do século I a.C., conhecido por outros autores' (as obras é que são conhecidas por meio de outros autores)"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/3/0",
+   "problema": "'Reino do Meio' (a introdução agora diz 'Médio Império'); uniformizar"
+  },
+  {
+   "id": "egyptian-language",
+   "onde": "x/0/0",
+   "problema": "grafia alternada 'afroasiáticas'/'afro-asiáticas' e 'proto-afroasiático' no verbete; uniformizar 'afro-asiático'"
+  },
+  {
+   "id": "nobility",
+   "onde": "l/0",
+   "problema": "'A pertença à nobreza' (lusitanismo; = O pertencimento à nobreza / A condição de nobre)"
+  },
+  {
+   "id": "nobility",
+   "onde": "x/0/2",
+   "problema": "'Enquanto o status nobre anteriormente conferiu privilégios' (anglicismo; = Embora a condição de nobre conferisse antes privilégios)"
+  }
+ ]
+}
