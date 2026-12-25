@@ -1,0 +1,942 @@
+{
+ "edicoes": [
+  {
+   "id": "george-murphy",
+   "onde": "l/0",
+   "antes": "Murphy era um cantor e dançarino em muitos musicais de Hollywood de 1930 a 1952. Ele foi o presidente da Screen Actors Guild",
+   "depois": "Murphy foi cantor e dançarino em muitos musicais de Hollywood de 1930 a 1952. Foi presidente do Sindicato dos Atores (Screen Actors Guild)",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-murphy",
+   "onde": "l/0",
+   "antes": "Murphy serviu de 1965 a 1971 como senador da Califórnia, o primeiro ator americano notável a ser eleito para um cargo estadual na Califórnia, antecedendo Ronald Reagan e Arnold Schwarzenegger, que cada um serviu dois mandatos como governador. Ele é o único senador dos Estados Unidos representado por uma estrela",
+   "depois": "Murphy foi senador pela Califórnia de 1965 a 1971, o primeiro ator americano de destaque eleito para um cargo estadual na Califórnia, antes de Ronald Reagan e Arnold Schwarzenegger, que foram governadores por dois mandatos cada um. É o único senador dos Estados Unidos homenageado com uma estrela",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-murphy",
+   "onde": "x/0/0",
+   "antes": "filho de Michael Charles \"Mike\" Murphy, treinador e treinador atlético, e a ex-Nora Long. Ele foi educado na Trinity-Pawling School, Peddie School e Yale University em sua terra natal, New Haven.",
+   "depois": "filho de Michael Charles \"Mike\" Murphy, treinador de atletismo e preparador físico, e de Nora Long. Estudou na Trinity-Pawling School, na Peddie School e na Universidade Yale, em sua New Haven natal.",
+   "motivo": "repetição e tradução literal"
+  },
+  {
+   "id": "george-murphy",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "george-murphy",
+   "onde": "x/1/0",
+   "antes": "até sua morte, em 1973.",
+   "depois": "até a morte dela, em 1973.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "george-seaton",
+   "onde": "l/0",
+   "antes": "Seaton liderou várias organizações da indústria, servindo como três vezes presidente da Academia de Artes e Ciências Motion Picture,",
+   "depois": "Seaton dirigiu várias entidades do cinema: presidiu três vezes a Academia de Artes e Ciências Cinematográficas e foi",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-seaton",
+   "onde": "x/0/0",
+   "antes": "Seaton trabalhava em estoque e no rádio. Ele trabalhou como ator",
+   "depois": "Seaton atuou em companhias teatrais de repertório e no rádio. Trabalhou como ator",
+   "motivo": "\"stock\" = teatro de repertório"
+  },
+  {
+   "id": "george-seaton",
+   "onde": "x/0/0",
+   "antes": "interpretou o Lone Ranger",
+   "depois": "interpretou o Cavaleiro Solitário (Lone Ranger)",
+   "motivo": "nome"
+  },
+  {
+   "id": "george-seaton",
+   "onde": "x/0/0",
+   "antes": "Nos últimos anos, ele alegou ter inventado o grito \"Hi-yo, Silver\" porque ele não podia assobiar para o seu cavalo como o roteiro exigia.",
+   "depois": "Anos depois, ele afirmou ter inventado o grito \"Hi-yo, Silver\" porque não sabia assobiar para chamar o cavalo, como o roteiro pedia.",
+   "motivo": "falso cognato e redação"
+  },
+  {
+   "id": "george-seaton",
+   "onde": "f/Ocupação",
+   "antes": "Roteiro, dramaturgo",
+   "depois": "Roteirista, dramaturgo",
+   "motivo": "ficha"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/0",
+   "antes": "(22 de novembro de 1924, 13 de junho de 1987)",
+   "depois": "(22 de novembro de 1924 - 13 de junho de 1987)",
+   "motivo": "datas"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/0",
+   "antes": "um Oscar, um Oscar da Academia Britânica, dois Primetime Emmy Awards e dois Globo de Ouro, além de indicações para quatro Tony Awards.",
+   "depois": "um Oscar, um BAFTA, dois prêmios Emmy e dois Globos de Ouro, além de indicações a quatro prêmios Tony.",
+   "motivo": "redação"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/1",
+   "antes": "Nascido em Kirksville",
+   "depois": "Nascida em Kirksville",
+   "motivo": "gênero"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/1",
+   "antes": "em A Viagem a Bountiful (1985). Ela foi indicada ao Oscar por seu trabalho em Hondo (1953), Verão e Fumaça (1961), Sweet Bird of Youth (1962), Você é um Garoto Grande Agora (1966), Pete 'n' Tillie (1972), Interiors (1978), e O Papa de Greenwich Village (1984). Ela também é conhecida por seus papéis em O que aconteceu com a tia Alice? (1969), The Beguiled (1971) e The Rescuers (1977).",
+   "depois": "em O Regresso para Bountiful (1985). Foi indicada ao Oscar por Caminhos Ásperos (1953), Anjo de Pedra (1961), Doce Pássaro de Juventude (1962), Agora Você É um Homem (1966), Reencontro de Amor (1972), Interiores (1978) e Nos Calcanhares da Máfia (1984). Também é conhecida por seus papéis em A Mansão dos Desaparecidos (1969), O Estranho que Nós Amamos (1971) e Bernardo e Bianca (1977).",
+   "motivo": "títulos brasileiros (pt.wikipedia); tradução literal de títulos"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/2",
+   "antes": "em Sweet Bird of Youth (1959), Marion em Absurdo Pessoa Singular (1974)",
+   "depois": "em Doce Pássaro da Juventude (1959), Marion em *Absurd Person Singular* (1974)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/2",
+   "antes": "ela foi introduzida no American Theater Hall of Fame",
+   "depois": "ela entrou para o American Theater Hall of Fame",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "geraldine-page",
+   "onde": "l/2",
+   "antes": "ela recebeu dois prêmios Emmy Primetime de Melhor Performance Single por uma atriz em um papel principal em um drama por sua atuação nas adaptações",
+   "depois": "ela recebeu dois prêmios Emmy de melhor atriz principal em drama por suas atuações nas adaptações",
+   "motivo": "inglês e redação"
+  },
+  {
+   "id": "gig-young",
+   "onde": "l/0",
+   "antes": "e foi inicialmente conhecido por seus retratos de personagens com \"sofisticação de coração leve\". Ele ganhou o Oscar de Melhor Ator Coadjuvante por sua atuação em Eles Atiram em Cavalos, não é? (1969), com duas indicações anteriores para",
+   "depois": "e ficou conhecido de início por interpretar personagens de \"sofisticação despreocupada\". Ganhou o Oscar de Melhor Ator Coadjuvante por sua atuação em They Shoot Horses, Don't They? (1969), depois de duas indicações, por",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "gig-young",
+   "onde": "l/1",
+   "antes": "Insatisfeito com a qualidade dos papéis, seu alcoolismo piorou, fazendo com que ele perdesse várias partes de alto perfil, prejudicando gravemente suas perspectivas de carreira. Em 1978, Young assassinou sua esposa de 31 anos três semanas após o casamento, antes de virar a arma contra si mesmo e cometer suicídio aos 64 anos.",
+   "depois": "Insatisfeito com a qualidade dos papéis que recebia, ele se afundou no alcoolismo, o que o fez perder vários papéis importantes e prejudicou gravemente sua carreira. Em 1978, três semanas depois do casamento, Young matou a tiros a mulher, de 31 anos, e em seguida se suicidou, aos 64 anos.",
+   "motivo": "frase sem sujeito; redação"
+  },
+  {
+   "id": "gladys-brockwell",
+   "onde": "l/0",
+   "antes": "26 de setembro de 1894 2 de julho de 1929",
+   "depois": "26 de setembro de 1894 - 2 de julho de 1929",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "gladys-brockwell",
+   "onde": "x/0/0",
+   "antes": "Brockwell casou com o ator",
+   "depois": "Brockwell casou-se com o ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "gladys-brockwell",
+   "onde": "x/0/0",
+   "antes": "devido a \"muita briga e desprazer em geral\", como ela disse ao tribunal quando ela procurou o divórcio em março de 1918. \"Nós nunca pareceu concordar com nada\", acrescentou ela. O juiz Jackson de Los Angeles concedeu seu decreto de divórcio em 13 de março de 1918, por causa da deserção.",
+   "depois": "por causa de \"brigas demais e desgosto em geral\", como ela contou ao tribunal ao pedir o divórcio, em março de 1918. \"Nunca parecíamos concordar em nada\", acrescentou. O juiz Jackson, de Los Angeles, concedeu-lhe o divórcio em 13 de março de 1918, por abandono do lar.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gladys-brockwell",
+   "onde": "x/1/1",
+   "antes": "Brennan, um publicitário de Los Angeles, estava dirigindo quando o carro passou por um aterro de 75 pés na estrada Ventura perto de Calabasas. Brockwell foi esmagado sob o carro.",
+   "depois": "Brennan, um publicitário de Los Angeles, dirigia quando o carro caiu de um barranco de 75 pés (cerca de 23 metros) à beira da estrada Ventura. Brockwell ficou esmagada debaixo do carro.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "glenn-strange",
+   "onde": "l/0",
+   "antes": "centenas de filmes ocidentais",
+   "depois": "centenas de faroestes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "glenn-strange",
+   "onde": "x/0/0",
+   "antes": "o quarto filho de William Russell Strange e da ex-Sarah Eliza Byrd. Um neto de oitava geração de Pocahontas e John Rolfe através de seu avô materno, ele também era primo dos atores Rex Allen e Lee \"Lasses\" Branco. De ascendência irlandesa e Cherokee através de seu pai, ele falou Cherokee até os 13 anos de idade, mas em 1972 ele disse, \"desde aquela época eu não tinha ninguém para falar, então eu perdi.\"",
+   "depois": "quarto filho de William Russell Strange e de Sarah Eliza Byrd. Descendente de Pocahontas e John Rolfe em oitava geração, pelo lado do avô materno, era também primo dos atores Rex Allen e Lee \"Lasses\" White. De ascendência irlandesa e cherokee pelo lado paterno, falou cherokee até os 13 anos, mas em 1972 contou: \"Desde então não tive com quem falar, e acabei esquecendo.\"",
+   "motivo": "nome traduzido (White); redação"
+  },
+  {
+   "id": "golden-boy",
+   "onde": "x/0/0",
+   "antes": "quer ser um lutador profissional",
+   "depois": "quer ser pugilista profissional",
+   "motivo": "redação"
+  },
+  {
+   "id": "golden-boy",
+   "onde": "x/0/0",
+   "antes": "Joe traz Tom Moody (Adolphe Menjou), um gerente de luta quase falido, a notícia de que o lutador da Moody's acabou de quebrar sua mão.",
+   "depois": "Joe leva a Tom Moody (Adolphe Menjou), empresário de boxe quase falido, a notícia de que o lutador de Moody acaba de quebrar a mão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "golden-boy",
+   "onde": "x/0/0",
+   "antes": "o equivalente a US$ 115.733,57 em 2026.)",
+   "depois": "o equivalente a cerca de US$ 116 mil em 2026.)",
+   "motivo": "arredondamento"
+  },
+  {
+   "id": "golden-boy",
+   "onde": "x/0/1",
+   "antes": "Joe liga para o pai para dizer que vai chegar tarde hoje. Papai (Lee J. Cobb), quer que seu filho continue desenvolvendo seu talento musical e gastou US$ 1.500 (US$ 34.720,07 em 2026) em um violino Rugieri para o 21o aniversário de Joe.",
+   "depois": "Joe telefona ao pai para avisar que vai chegar tarde. O pai (Lee J. Cobb) quer que o filho continue desenvolvendo o talento musical e gastou US$ 1.500 (cerca de US$ 35 mil em 2026) num violino Rugieri para o 21º aniversário de Joe.",
+   "motivo": "redação"
+  },
+  {
+   "id": "golden-boy",
+   "onde": "f/Fotografia",
+   "antes": "(as Nick Musuraca)",
+   "depois": "(creditado como Nick Musuraca)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gracie-allen",
+   "onde": "l/0",
+   "antes": "foi uma vaudevillian americana, cantora, atriz e comediante que se tornou famosa como a parceira e comediante do marido George Burns, seu homem heterossexual, aparecendo com ele no rádio, televisão e cinema como a dupla Burns e Allen.",
+   "depois": "foi uma artista de vaudeville, cantora, atriz e comediante americana que ficou famosa como a parceira cômica do marido, George Burns, que lhe servia de escada, aparecendo com ele no rádio, na televisão e no cinema na dupla Burns e Allen.",
+   "motivo": "\"straight man\" = escada; inglês"
+  },
+  {
+   "id": "gracie-allen",
+   "onde": "l/1",
+   "antes": "Ela e Burns foram introduzidos no Hall da Fama",
+   "depois": "Ela e Burns entraram para o Hall da Fama",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gracie-allen",
+   "onde": "l/2",
+   "antes": "Costar Bea Benaderet disse de Allen em 1966, \"Ela",
+   "depois": "A colega de elenco Bea Benaderet disse sobre Allen em 1966: \"Ela",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gracie-allen",
+   "onde": "f/Ocupação",
+   "antes": "vaudevillian",
+   "depois": "artista de vaudeville",
+   "motivo": "inglês"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "l/0",
+   "antes": "com contribuições não creditadas de Frankenheimer e reescritas por William Hanley.",
+   "depois": "com contribuições não creditadas de Frankenheimer e revisões de William Hanley.",
+   "motivo": "redação"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "l/1",
+   "antes": "apresentado em 70mm Cinerama em compromissos de estréia. Sua única cinematografia de corrida é um dos principais atrativos do filme.",
+   "depois": "exibido em Cinerama 70 mm nas sessões especiais de lançamento. Suas filmagens de corrida, singulares, são uma das principais atrações do filme.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "l/2",
+   "antes": "o Grande Prêmio ganhou três prêmios da Academia",
+   "depois": "Grand Prix ganhou três Oscars",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "x/0/0",
+   "antes": "\"escolha de fazer um filme do tipo Grand Hotel ou um filme do tipo piloto de testes\"",
+   "depois": "\"escolha de fazer um filme do tipo Grande Hotel ou um filme sobre pilotos de provas\"",
+   "motivo": "redação"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "f/Elenco",
+   "antes": "James Garner Eva Marie Saint Yves Montand Toshiro Mifune Brian Bedford Jessica Walter Antonio Sabàto Françoise Hardy",
+   "depois": "James Garner, Eva Marie Saint, Yves Montand, Toshiro Mifune, Brian Bedford, Jessica Walter, Antonio Sabàto, Françoise Hardy",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "grand-prix",
+   "onde": "f/Estúdio",
+   "antes": "Joel Productions John Frankenheimer Productions Cherokee Productions",
+   "depois": "Joel Productions, John Frankenheimer Productions, Cherokee Productions",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "great-fire-of-rome",
+   "onde": "l/0",
+   "antes": "começou na noite de 18 a 64 de julho. O fogo começou nas lojas de mercadores perto do estádio de carros de Roma, Circus Maximus.",
+   "depois": "começou na noite de 18 para 19 de julho do ano 64. O fogo começou nas lojas de comerciantes junto ao Circo Máximo, o estádio de corridas de bigas de Roma.",
+   "motivo": "data truncada; tradução literal"
+  },
+  {
+   "id": "great-fire-of-rome",
+   "onde": "l/1",
+   "antes": "o Imperador Nero culpou a devastação da comunidade cristã na cidade,",
+   "depois": "o imperador Nero culpou a comunidade cristã da cidade pela devastação,",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "great-fire-of-rome",
+   "onde": "l/1",
+   "antes": "Outros historiadores contemporâneos culparam a incompetência de Nero, mas é comummente aceito",
+   "depois": "Outros historiadores da época culparam a incompetência de Nero, mas hoje é comumente aceito",
+   "motivo": "grafia e redação"
+  },
+  {
+   "id": "great-fire-of-rome",
+   "onde": "l/1",
+   "antes": "pelos historiadores hoje em dia que",
+   "depois": "pelos historiadores que",
+   "motivo": "redação"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "l/0",
+   "antes": "incluindo My Man Godfrey e Stage Door, que lhe valeu indicações",
+   "depois": "incluindo My Man Godfrey e Stage Door, que lhe valeram indicações",
+   "motivo": "concordância"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "x/0/0",
+   "antes": "La Cava se apresentou para o Rochester Evening News e estudou no Instituto de Arte de Chicago. Ele era membro da Liga de Estudantes de Arte.",
+   "depois": "La Cava trabalhou como repórter do Rochester Evening News e estudou no Instituto de Arte de Chicago. Foi membro da Art Students League.",
+   "motivo": "tradução errada (base: \"reported for\")"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "x/1/h",
+   "antes": "Reels de ação ao vivo e recursos",
+   "depois": "Curtas e longas com atores",
+   "motivo": "inglês e tradução literal"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "x/1/0",
+   "antes": "Em 1922, La Cava se tornou um diretor de live-action de comédias de dois rolos, o concorrente direto de filmes de animação.",
+   "depois": "Em 1922, La Cava já era diretor de comédias de dois rolos com atores, concorrentes diretas dos filmes de animação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "gregory-la-cava",
+   "onde": "x/2/0",
+   "antes": "La Cava casou com a Sra. Grace O. Garland, viúva de William J. Garland. Ele morreu em 1 de março de 1952, dormindo em sua casa. Seus restos mortais foram enterrados na Capela dos Pinheiros.",
+   "depois": "La Cava casou-se com Grace O. Garland, viúva de William J. Garland. Morreu em 1 de março de 1952, dormindo, em sua casa. Seus restos mortais foram sepultados no crematório Chapel of the Pines.",
+   "motivo": "nome traduzido; redação"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "l/0",
+   "antes": "Ratner;;",
+   "depois": "Ratner;",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "l/0",
+   "antes": "Como ator, ele era mais conhecido por seu papel como produtor \"Max Fabian\"",
+   "depois": "Como ator, ficou mais conhecido pelo papel do produtor Max Fabian",
+   "motivo": "redação"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "x/0/0",
+   "antes": "Ratoff se juntou ao próspero teatro iídiche em Nova York, produzindo, dirigindo e atuando para os jogadores iídiche, como ele se tornou uma espécie de empresário teatral, mesmo se apresentando em um filme iídiche. Ele se formou na Broadway mais tarde na década, aparecendo em produções de Shubert como ele aprendeu Inglês, embora seu domínio da língua sempre foi fortemente acentuado e isso, de fato, tornou-se seu estoque-no-comércio em sua carreira ocupada futuro como um ator de personagem.",
+   "depois": "Ratoff entrou para o próspero teatro iídiche de Nova York, produzindo, dirigindo e atuando com companhias em iídiche; tornou-se uma espécie de empresário teatral e chegou a atuar num filme em iídiche. Mais adiante naquela década, passou para a Broadway, em produções dos Shubert, enquanto aprendia inglês; seu sotaque, porém, sempre foi carregado e acabou virando sua marca registrada na movimentada carreira posterior como ator de tipos.",
+   "motivo": "frase sem sentido (tradução literal)"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "x/1/0",
+   "antes": "Divorciado de Leontovich desde 1949, ele se casou novamente e foi deixado por sua viúva, Maria Ratoff. Ele foi enterrado sob uma lápide marcada \"Marido Amado\". Sua morte foi relatada nos Relatórios de Mortes de Cidadãos Americanos no Exterior, 1835-1974 (Basileia, Suíça, 16 de dezembro de 1960).",
+   "depois": "Divorciado de Leontovich desde 1949, casara-se de novo e deixou viúva Maria Ratoff. Foi sepultado sob uma lápide com a inscrição \"Marido amado\".",
+   "motivo": "tradução literal; corte de referência de arquivo"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "f/Nascimento",
+   "antes": "April 20, c. 1893",
+   "depois": "20 de abril de 1893",
+   "motivo": "inglês (data do texto)"
+  },
+  {
+   "id": "gregory-ratoff",
+   "onde": "f/Morte",
+   "antes": "1893",
+   "depois": "14 de dezembro de 1960",
+   "motivo": "ficha errada (data do texto)"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "t",
+   "antes": "Guess Who's Coming to Dinner",
+   "depois": "Adivinhe Quem Vem para Jantar",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "l/0",
+   "antes": "Adivinhe quem vem jantar é um filme",
+   "depois": "Adivinhe Quem Vem para Jantar é um filme",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "l/1",
+   "antes": "de uma forma positiva, como tais casamentos historicamente tinha sido ilegal em muitos estados dos Estados Unidos.",
+   "depois": "de forma positiva, numa época em que tais casamentos tinham sido historicamente proibidos em muitos estados dos Estados Unidos.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "l/2",
+   "antes": "O filme foi o nono e último emparelhamento na tela de Tracy e Hepburn.",
+   "depois": "O filme foi o nono e último da dupla Tracy e Hepburn.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "l/2",
+   "antes": "disse que nunca viu o filme completo, dizendo que seria muito doloroso para ela.",
+   "depois": "afirmou nunca ter visto o filme inteiro, pois seria doloroso demais para ela.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "guess-who-s-coming-to-dinner",
+   "onde": "l/3",
+   "antes": "Em 2017, em seu 50o aniversário,",
+   "depois": "Em 2017, no ano de seu 50º aniversário,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gustav-von-seyffertitz",
+   "onde": "l/0",
+   "antes": "(W rs Ín, 4 de agosto de 1862 Berlim, 25 de dezembro de 1943) foi um ator e diretor alemão. Ele se estabeleceu nos Estados Unidos. Ele nasceu em Haimhausen, Baviera,",
+   "depois": "(4 de agosto de 1862 - 25 de dezembro de 1943) foi um ator e diretor alemão que se estabeleceu nos Estados Unidos. Nasceu em Haimhausen, na Baviera,",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "gustav-von-seyffertitz",
+   "onde": "f/Cônjuge",
+   "antes": "Katharina Hoffmann (1886) Toni Creutzburg (1894) Frieda Eugenie von Mink Nelly Thorne",
+   "depois": "Katharina Hoffmann (1886), Toni Creutzburg (1894), Frieda Eugenie von Mink, Nelly Thorne",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/0",
+   "antes": "\"trazia polivalência simbolista ao seu ponto mais alto em Júpiter e Semele\"",
+   "depois": "\"levou a polivalência simbolista ao ponto mais alto em Júpiter e Sêmele\"",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/0",
+   "antes": "deu novo frescor a velhos súditos",
+   "depois": "deu novo frescor a velhos temas",
+   "motivo": "\"subjects\" = temas"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/0",
+   "antes": "As personagens femininas da Bíblia e mitologia que ele tão frequentemente descreveu passaram",
+   "depois": "As personagens femininas da Bíblia e da mitologia que ele tantas vezes retratou passaram",
+   "motivo": "redação"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/0",
+   "antes": "Sua arte (e simbolismo em geral) caiu de favor",
+   "depois": "Sua arte (e o simbolismo em geral) caiu em desfavor",
+   "motivo": "redação"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/1",
+   "antes": "ele desenvolveu uma amizade/mentorship próxima com Théodore Chasseriau e teve algum sucesso modesto exibindo como o Salão de Paris.",
+   "depois": "ele estreitou amizade com Théodore Chassériau, que foi também seu mentor, e teve algum sucesso modesto expondo no Salão de Paris.",
+   "motivo": "inglês; sem sentido"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/1",
+   "antes": "retornando com centenas de cópias e estudos que ele fez de pinturas antigas lá. Em 1864, sua pintura Édipo e a Esfinge receberam",
+   "depois": "voltando com centenas de cópias e estudos de pinturas antigas que fizera lá. Em 1864, sua pintura Édipo e a Esfinge recebeu",
+   "motivo": "concordância"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/2",
+   "antes": "Moreau foi condecorado Oficial de la Légion d'Honneur em 1883. Um pouco misantropo, ele cresceu cada vez mais recluso nos últimos anos, embora ele mantivesse um círculo próximo de amigos. Ele estava muitas vezes relutante em vender seu trabalho, raramente exibido,",
+   "depois": "Moreau foi condecorado oficial da Legião de Honra em 1883. Um tanto misantropo, tornou-se cada vez mais recluso nos últimos anos, embora mantivesse um círculo próximo de amigos. Muitas vezes relutava em vender seu trabalho, raramente expunha",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/2",
+   "antes": "para expor no Salon Les XX em Bruxelas (1887),",
+   "depois": "para expor com o grupo Les XX em Bruxelas (1887),",
+   "motivo": "redação"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "l/2",
+   "antes": "Seus pais compraram uma casa em 1852 na Rue de La Rochefoucauld, convertendo o último andar em um estúdio para Moreau, onde ele viveu e trabalhou, um solteirão, pelo resto de sua vida, seu pai morrendo em 1862, e sua mãe, Adèle-Pauline em 1884. Moreau morreu de câncer em 1898, deixando a casa e o estúdio com quase 1200 pinturas e aquarelas, e mais de 10.000 desenhos para o Estado para serem convertidos em um museu. O Musée Gustave Moreau abriu ao público em 1903, e ainda está aberto hoje.",
+   "depois": "Em 1852, seus pais compraram uma casa na Rue de La Rochefoucauld e transformaram o último andar em ateliê para Moreau, que ali viveu e trabalhou, solteiro, pelo resto da vida; o pai morreu em 1862 e a mãe, Adèle-Pauline, em 1884. Moreau morreu de câncer em 1898 e deixou ao Estado a casa e o ateliê, com quase 1.200 pinturas e aquarelas e mais de 10.000 desenhos, para que fossem transformados em museu. O Musée Gustave Moreau abriu ao público em 1903 e continua aberto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "ficha"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "f/Obras notáveis",
+   "antes": "L'Aparição (1876) Salomé Dançando antes de Herodes (1876) Júpiter e Semele (1894-1895)",
+   "depois": "A Aparição (1876), Salomé dançando diante de Herodes (1876), Júpiter e Sêmele (1894-1895)",
+   "motivo": "mistura de línguas; vírgulas"
+  },
+  {
+   "id": "gustave-moreau",
+   "onde": "f/Obras notáveis",
+   "antes": "Édipo e a Esfinge (1864) ",
+   "depois": "Édipo e a Esfinge (1864), ",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "t",
+   "antes": "Villa de Adriano",
+   "depois": "Vila de Adriano",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "l/0",
+   "antes": "Villa de Adriano era uma vila monumental ou complexo palaciano construído por volta de 120 d.C. pelo imperador Adriano (r.117-38) perto de Tivoli, a cerca de 20 km de Roma. Seus restos mortais estão agora incluídos em um Patrimônio Mundial da UNESCO.",
+   "depois": "A Vila de Adriano (Villa Adriana) é uma vila monumental, ou complexo palaciano, construída por volta de 120 d.C. pelo imperador Adriano (que reinou de 117 a 138) perto de Tivoli, a cerca de 20 km de Roma. Suas ruínas são hoje Patrimônio Mundial da UNESCO.",
+   "motivo": "\"restos mortais\" absurdo; redação"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "l/1",
+   "antes": "mais de 30 edifícios monumentais e cênicas dispostos em uma série de esplanadas artificiais em diferentes alturas e cercados por jardins decorados com bacias de água e ninfoa (fontes).",
+   "depois": "mais de 30 edifícios monumentais e cenográficos, dispostos numa série de terraços artificiais em diferentes alturas e cercados de jardins decorados com tanques e ninfeus (fontes).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "l/1",
+   "antes": "Além do impressionante layout da vila,",
+   "depois": "Além do impressionante traçado da vila,",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "l/1",
+   "antes": "Eles foram engenhosos para a simetria complexa de seus planos de terra e são considerados incomparáveis até a chegada da arquitetura barroca no século XVII, iniciada por Borromini, que usou a Villa de Adriano como inspiração.",
+   "depois": "A simetria complexa de suas plantas é considerada sem paralelo até a chegada da arquitetura barroca, no século XVII, com Borromini, que se inspirou na Vila de Adriano.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "x/0/0",
+   "antes": "possivelmente herdadas por sua esposa Vibia Sabina,",
+   "depois": "possivelmente herdadas pela esposa de Adriano, Víbia Sabina,",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "hadrian-s-villa",
+   "onde": "x/0/0",
+   "antes": "alguns meses após sua chegada a Roma, como a maioria dos primeiros selos de tijolos são datados de 117 e teria sido feito com antecedência.",
+   "depois": "alguns meses depois de chegar a Roma, já que a maioria das marcas de tijolo mais antigas data de 117 e os tijolos teriam sido feitos com antecedência.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "l/0",
+   "antes": "(também escrito Memlinc; - 11 de agosto de 1494)",
+   "depois": "(também grafado Memlinc; c. 1430 - 11 de agosto de 1494)",
+   "motivo": "parêntese incompleto (data da ficha)"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "l/0",
+   "antes": "ele se mudou para a Holanda",
+   "depois": "ele se mudou para os Países Baixos",
+   "motivo": "Holanda ≠ Países Baixos"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "l/0",
+   "antes": "Estes retratos foram construídos sobre os estilos que Memling aprendeu em sua juventude.",
+   "depois": "Esses retratos partiam dos estilos que Memling aprendera na juventude.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "x/0/h",
+   "antes": "Memling tapetes",
+   "depois": "Tapetes Memling",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "x/0/0",
+   "antes": "o tríptico de John Donne (Londres, National Gallery), a Virgem e a Criança Entronizadas com uma grande família (Paris, Louvre) e as Flores em um jarro",
+   "depois": "o tríptico Donne (Londres, National Gallery), a Virgem e o Menino entronizados com uma família numerosa (Paris, Louvre) e Flores num jarro",
+   "motivo": "redação"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "x/0/0",
+   "antes": "São o tríptico com a Virgem e a Criança Entronizadas",
+   "depois": "São o tríptico da Virgem com o Menino entronizados",
+   "motivo": "redação"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "x/0/0",
+   "antes": "Todos eles apresentam um padrão indefinidamente repetido que é representativo de uma arcaica cadeia de ornamentação em tapetes turcomanos",
+   "depois": "Todas mostram um padrão repetido indefinidamente, típico de uma ornamentação arcaica dos tapetes turcomanos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hans-memling",
+   "onde": "x/0/0",
+   "antes": "Este tipo de tapete tem o nome de Memling e é conhecido como tapetes Memling. Eles são caracterizados por guls com linhas \"ganham\" irradiando de um corpo central.",
+   "depois": "Por isso esse tipo de tapete leva o nome do pintor: tapete Memling. Caracteriza-se por medalhões (guls) com linhas em gancho que irradiam de um corpo central.",
+   "motivo": "frase sem sentido (base: \"hooked\")"
+  },
+  {
+   "id": "hearts-in-bondage",
+   "onde": "l/0",
+   "antes": "o filme retrata o afundamento deliberado da Marinha da União, o salvamento e a remodelação da Marinha dos Estados Confederados como o CSS Virginia, o desenvolvimento da Marinha da União para combater a Virgínia, e o subsequente envolvimento dos dois navios na Batalha de Hampton Roads.",
+   "depois": "o filme retrata o afundamento proposital de um navio da Marinha da União, seu resgate e reforma pela Marinha dos Estados Confederados como CSS Virginia, a construção de um navio da Marinha da União para enfrentar o Virginia e o combate entre os dois na Batalha de Hampton Roads.",
+   "motivo": "frase sem sentido (nomes dos navios perdidos)"
+  },
+  {
+   "id": "hearts-in-bondage",
+   "onde": "l/0",
+   "antes": "é notável como um raro exemplo de um filme de Hollywood para retratar as batalhas navais",
+   "depois": "é um raro exemplo de filme de Hollywood que retrata as batalhas navais",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hearts-in-bondage",
+   "onde": "f/Fotografia",
+   "antes": "Jack A. Marta Ernest Miller",
+   "depois": "Jack A. Marta, Ernest Miller",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "henry-levin",
+   "onde": "l/0",
+   "antes": "com seus trabalhos mais conhecidos, incluindo",
+   "depois": "entre eles seus trabalhos mais conhecidos:",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-levin",
+   "onde": "l/0",
+   "antes": "\"um verdadeiro viajante de Hollywood\"",
+   "depois": "\"um verdadeiro operário de Hollywood\"",
+   "motivo": "\"journeyman\" mal traduzido"
+  },
+  {
+   "id": "henry-levin",
+   "onde": "x/0/0",
+   "antes": "dirigiam uma pensão teatral.",
+   "depois": "mantinham uma pensão para artistas de teatro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-levin",
+   "onde": "x/0/0",
+   "antes": "\"Eu era uma criança de música e dança e um ator\", lembrou Levin, tocando em burlesco familiar, vaudeville e muitas produções amadoras beneficentes.",
+   "depois": "\"Eu era um menino de canto e dança, e ator\", lembrou Levin, que se apresentava em espetáculos de burlesco para a família, no vaudeville e em muitas produções amadoras beneficentes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "herbert-heyes",
+   "onde": "l/0",
+   "antes": "no qual ele interpretou um a-histórico \"Sr. Gimbel\", dono da loja de departamentos de Gimbel.",
+   "depois": "no qual interpretou uma versão fictícia do \"Sr. Gimbel\", dono da loja de departamentos Gimbels.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "l/0",
+   "antes": "8 de setembro de 1914 25 de maio de 1999",
+   "depois": "8 de setembro de 1914 - 25 de maio de 1999",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/0/0",
+   "antes": "Uma loira de 5-6 \"do bairro de Astoria, no bairro de Queens, Brooke, que era de ascendência sueca, começou a trabalhar como modelo enquanto frequentava a Universidade de Columbia. Ela passou um ano no Reino Unido, dominando um sotaque RP que ela usou em vários de seus filmes.",
+   "depois": "Loira de 1,68 m, nascida no bairro de Astoria, em Queens, e de ascendência sueca, Brooke começou a trabalhar como modelo enquanto frequentava a Universidade Columbia. Passou um ano no Reino Unido, onde aperfeiçoou a pronúncia britânica padrão que usou em vários filmes.",
+   "motivo": "lixo (5-6\"); sigla"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/0/0",
+   "antes": "e também tinha um papel em seu único filme britânico,",
+   "depois": "e teve um papel em seu único filme britânico,",
+   "motivo": "redação"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/1/0",
+   "antes": "Brooke casou com Alan Shute",
+   "depois": "Brooke casou-se com Alan Shute",
+   "motivo": "redação"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/1/0",
+   "antes": "de 1960 até sua morte em 24 de setembro de 1988.",
+   "depois": "de 1960 até a morte dele, em 24 de setembro de 1988.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/1/1",
+   "antes": "Ela foi cremada com suas cinzas espalhadas no Oceano Pacífico. Ela tinha dois irmãos, um dos quais se chamava Arthur (1912-2008), mas que não era o ator Arthur Peterson Jr. (1918-1996), como tem sido frequentemente reivindicado nos últimos anos. Seu irmão real é mencionado entre parentes sobreviventes em seus obituários.",
+   "depois": "Foi cremada, e suas cinzas foram espalhadas no oceano Pacífico. Tinha dois irmãos; um deles se chamava Arthur (1912-2008), mas não era o ator Arthur Peterson Jr. (1918-1996), como se tem afirmado com frequência nos últimos anos. O irmão verdadeiro aparece entre os parentes citados nos obituários dela.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/2/0",
+   "antes": "Ela se recusou a fazer de loiras burras.",
+   "depois": "Ela se recusava a fazer papéis de loira burra.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hillary-brooke",
+   "onde": "x/2/0",
+   "antes": "está faltando em outra coisa ou então é apenas um furo de choque.\"",
+   "depois": "tem falta de outra coisa ou então é simplesmente um chato de doer.\"",
+   "motivo": "\"crashing bore\" mal traduzido"
+  },
+  {
+   "id": "hippodrome-of-constantinople",
+   "onde": "l/0",
+   "antes": "O Hipódromo de Constantinopla () era um circo que era o centro esportivo e social",
+   "depois": "O Hipódromo de Constantinopla era um circo, centro esportivo e social",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "hippodrome-of-constantinople",
+   "onde": "l/1",
+   "antes": "A palavra hipódromo vem do grego, cavalo, e, caminho ou caminho. Por esta razão, às vezes é também chamado de \"Praça dos Cavalos\" em turco.",
+   "depois": "A palavra hipódromo vem do grego híppos, \"cavalo\", e drómos, \"caminho\" ou \"percurso\". Por isso, em turco, o lugar às vezes é chamado também de \"Praça dos Cavalos\".",
+   "motivo": "palavras gregas perdidas; repetição"
+  },
+  {
+   "id": "hippodrome-of-constantinople",
+   "onde": "l/1",
+   "antes": "e hipódromos eram características comuns das cidades gregas",
+   "depois": "e havia hipódromos em muitas cidades gregas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hippodrome-of-constantinople",
+   "onde": "x/1/0",
+   "antes": "os Blues (Venetoi)",
+   "depois": "os Azuis (Venetoi)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hippodrome-of-constantinople",
+   "onde": "x/1/0",
+   "antes": "(os azuis e verdes)",
+   "depois": "(os Azuis e os Verdes)",
+   "motivo": "redação"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "l/1",
+   "antes": "No Reino Unido, foi lançado com o título de Jornada Effica.",
+   "depois": "No Reino Unido, foi lançado com o título *Eventful Journey*.",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "x/0/0",
+   "antes": "Ele promete que vai mandá-la para quando estabelecer o negócio.",
+   "depois": "Ele promete mandar buscá-la quando o negócio estiver estabelecido.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "x/0/0",
+   "antes": "Sua nave chega em Nova York e quando pergunta como chegar à Califórnia, ela descobre que é uma distância de mais de 3.000 milhas.",
+   "depois": "Seu navio chega a Nova York e, quando ela pergunta como chegar à Califórnia, descobre que fica a mais de 3.000 milhas (cerca de 4.800 km).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "x/1/0",
+   "antes": "Variety descreveu como \"o melhor esforço da República por algum tempo\", e escreveu que tinha \"um enredo intrigante, com uma mistura feliz de humor e rebocadores de coração.\" Alison Skipworth e Mae Clarke foram elogiados por suas performances \"polidas\", com a revisão também comentando: \"Arthur Treacher... é o topo de seu papel\" e \"Jimmy Ellison, jovem recém-chegado na cena de Hollywood, contribui provavelmente com seu melhor esforço até hoje.\"",
+   "depois": "A Variety o descreveu como \"o melhor trabalho da Republic em muito tempo\" e escreveu que tinha \"um enredo intrigante, com uma feliz mistura de humor e emoção\". Alison Skipworth e Mae Clarke foram elogiadas por suas atuações \"refinadas\", e a crítica comentou ainda: \"Arthur Treacher... está ótimo no papel\" e \"Jimmy Ellison, jovem recém-chegado a Hollywood, oferece provavelmente seu melhor trabalho até hoje\".",
+   "motivo": "nome do estúdio traduzido; tradução literal; gênero"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "f/Roteiro",
+   "antes": "Gordon Rigby Lester Cole",
+   "depois": "Gordon Rigby, Lester Cole",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "f/Elenco",
+   "antes": "Alison Skipworth Mae Clarke Arthur Treacher James Ellison Warren Hymer Beryl Mercer",
+   "depois": "Alison Skipworth, Mae Clarke, Arthur Treacher, James Ellison, Warren Hymer, Beryl Mercer",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hitch-hike-lady",
+   "onde": "f/Fotografia",
+   "antes": "Jack A. Marta Ernest Miller",
+   "depois": "Jack A. Marta, Ernest Miller",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "holbrook-blinn",
+   "onde": "x/1/0",
+   "antes": "Blinn estreou no palco como um adulto no início da década de 1890 com uma companhia de viagem no oeste dos Estados Unidos. Em 1892, ele se mudou para o Oriente, atuando por duas temporadas no Novo Sul. Após essa experiência, ele liderou a primeira trupe dramática para uma turnê no Alasca.",
+   "depois": "Blinn estreou no palco, já adulto, no início da década de 1890, com uma companhia itinerante no oeste dos Estados Unidos. Em 1892, mudou-se para o leste do país, onde atuou por duas temporadas. Depois disso, liderou a primeira companhia teatral a excursionar pelo Alasca.",
+   "motivo": "\"East\" ≠ Oriente; corte de trecho obscuro"
+  },
+  {
+   "id": "holbrook-blinn",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "holbrook-blinn",
+   "onde": "x/2/0",
+   "antes": "Blinn morreu de complicações de uma queda de seu cavalo perto de Journey's End,",
+   "depois": "Blinn morreu de complicações de uma queda do cavalo perto de Journey's End,",
+   "motivo": "redação"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/0",
+   "antes": "Ithaca era, na mitologia grega,",
+   "depois": "Ítaca era, na mitologia grega,",
+   "motivo": "inglês"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/0",
+   "antes": "Ítaca moderna tem sido",
+   "depois": "A Ítaca moderna tem sido",
+   "motivo": "redação"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/1",
+   "antes": "como Ulisses, Aquiles, Agamenon e Hector,",
+   "depois": "como Odisseu, Aquiles, Agamenon e Heitor,",
+   "motivo": "nome português; coerência"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/1",
+   "antes": "aspectos da história homérico podem",
+   "depois": "aspectos da história homérica podem",
+   "motivo": "concordância"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/2",
+   "antes": "Heinrich Schliemann acreditava que ele rastreou várias das tradições mais famosas que cercam esses heróis. Muitos locais ao redor do Mediterrâneo foram reivindicados como sendo as casas dos heróis, como as ruínas de Micenas e a pequena colina perto da cidade turca ocidental de Hissarlik.",
+   "depois": "Heinrich Schliemann acreditava ter encontrado a origem de várias das tradições mais famosas sobre esses heróis. Muitos locais ao redor do Mediterrâneo foram apontados como as moradas dos heróis, como as ruínas de Micenas e a pequena colina perto da cidade de Hisarlik, no oeste da Turquia.",
+   "motivo": "tradução literal; grafia"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/2",
+   "antes": "e que o próprio Troy realmente existia em Hisarlik.",
+   "depois": "e que a própria Troia de fato existira em Hisarlik.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/2",
+   "antes": "o palácio de Nestor em Pylos.",
+   "depois": "o palácio de Nestor em Pilos.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "homer-s-ithaca",
+   "onde": "l/3",
+   "antes": "Cada investigador e cada investigação merece interesse, como um indicador tanto do temperamento dos tempos em que uma teoria particular foi desenvolvida, e do interesse perene em Odisseu e os possíveis fatos de sua vida.",
+   "depois": "Cada pesquisador e cada pesquisa merecem interesse, como sinal tanto do espírito da época em que cada teoria surgiu quanto do interesse permanente por Odisseu e pelos possíveis fatos de sua vida.",
+   "motivo": "tradução literal"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "george-murphy",
+  "george-seaton",
+  "geraldine-page",
+  "gig-young",
+  "gladys-brockwell",
+  "glenn-strange",
+  "golden-boy",
+  "gracie-allen",
+  "grand-prix",
+  "great-fire-of-rome",
+  "gregory-la-cava",
+  "gregory-ratoff",
+  "guess-who-s-coming-to-dinner",
+  "gustav-von-seyffertitz",
+  "gustave-moreau",
+  "hadrian-s-villa",
+  "hans-memling",
+  "hearts-in-bondage",
+  "henry-levin",
+  "herbert-heyes",
+  "hillary-brooke",
+  "hippodrome-of-constantinople",
+  "hitch-hike-lady",
+  "holbrook-blinn",
+  "homer-s-ithaca"
+ ]
+}

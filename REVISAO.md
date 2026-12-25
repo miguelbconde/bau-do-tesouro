@@ -66,3 +66,4 @@ Lotes redigidos sem acesso ao original em inglês (cota de consultas esgotada), 
 | 25/12 | 0037–0052 | 399 | 2.559 |
 | 25/12 | 0053–0068 | 398 | 2.326 |
 | 25/12 | 0069–0084 | 400 | 2.383 |
+| 25/12 | 0085–0100 | 400 | 2.389 |

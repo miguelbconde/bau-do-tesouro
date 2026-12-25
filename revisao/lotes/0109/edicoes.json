@@ -1,0 +1,879 @@
+{
+ "edicoes": [
+  {
+   "id": "rochelle-hudson",
+   "onde": "l/0",
+   "antes": "Hudson era uma estrela do bebê WAMPAS em 1931.",
+   "depois": "Em 1931, Hudson foi escolhida uma das WAMPAS Baby Stars, lista anual de jovens atrizes promissoras.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rochelle-hudson",
+   "onde": "x/0/0",
+   "antes": "e completou seu ensino médio em uma escola secundária no Fox Studio Lot.",
+   "depois": "e concluiu o ensino médio numa escola dentro dos estúdios da Fox.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rochelle-hudson",
+   "onde": "x/1/0",
+   "antes": "Hudson foi casado quatro vezes. Todos os sindicatos não tinham filhos. Seu primeiro casamento foi com Harold Thompson, em 1939. Ele era o chefe do Departamento de Histórias no Disney Studios.",
+   "depois": "Hudson casou-se quatro vezes e não teve filhos. O primeiro casamento foi com Harold Thompson, em 1939, chefe do departamento de roteiros dos estúdios Disney.",
+   "motivo": "gênero; \"sindicatos\" (unions = uniões)"
+  },
+  {
+   "id": "rochelle-hudson",
+   "onde": "x/1/1",
+   "antes": "Após o divórcio em 1947 (embora a publicação comercial Billboard informou que eles se divorciaram em 4 de setembro de 1945), ela se casou uma segunda vez no ano seguinte, com o Los Angeles Times Sportswriter Dick Irving Hyland. O casamento durou dois anos antes do casal se divorciar. Hudson casou com seu terceiro marido,",
+   "depois": "Após o divórcio, em 1947 (embora a revista especializada Billboard tenha noticiado o divórcio em 4 de setembro de 1945), ela se casou pela segunda vez no ano seguinte, com Dick Irving Hyland, cronista esportivo do Los Angeles Times. O casamento durou dois anos. Hudson casou-se com o terceiro marido,",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "rochelle-hudson",
+   "onde": "x/1/2",
+   "antes": "Pouco se sabe sobre o casamento além de se divorciarem em junho de 1962 (ele se casou novamente).",
+   "depois": "Pouco se sabe sobre esse casamento, além de que terminou em divórcio em junho de 1962 (ele voltou a se casar).",
+   "motivo": "redação"
+  },
+  {
+   "id": "rochelle-hudson",
+   "onde": "x/1/3",
+   "antes": "mas o estúdio a tornou dois anos mais velha para ela desempenhar uma variedade maior de papéis, incluindo papéis românticos. Em That's My Boy, ela foi escolhida como a mãe de Gil Stratton, que era apenas seis anos mais nova.",
+   "depois": "mas o estúdio a apresentava como dois anos mais velha, para que pudesse fazer papéis mais variados, inclusive românticos. Em That's My Boy, ela interpretou a mãe de Gil Stratton, apenas seis anos mais novo que ela.",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "l/0",
+   "antes": "A produção de vidro romana",
+   "depois": "A produção romana de vidro",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "l/1",
+   "antes": "No entanto, durante o século I dC, a indústria sofreu um rápido crescimento técnico que viu a introdução de sopro de vidro e o domínio de incolores ou óculos 'aqua'. A produção de vidro cru foi realizada em locais geograficamente separados para o trabalho de vidro em vasos acabados, e no final do século I dC, a fabricação em larga escala resultou no estabelecimento de vidro como um material comumente disponível no mundo romano, e que também tinha tecnicamente tipos especializados muito difíceis de vidro de luxo, que deve ter sido muito caro, e competiu com prata e ouro como utensílios de mesa de elite.",
+   "depois": "No entanto, durante o século 1 d.C., a indústria teve um rápido avanço técnico, com a introdução do vidro soprado e o predomínio do vidro incolor ou esverdeado (\"aqua\"). O vidro bruto era produzido em lugares distantes das oficinas que o transformavam em vasos acabados, e, no fim do século 1 d.C., a fabricação em larga escala tornou o vidro um material comum no mundo romano. Havia também vidros de luxo, de técnica muito difícil, que deviam custar caro e competiam com a prata e o ouro na mesa da elite.",
+   "motivo": "\"óculos\" (glasses); frase sem sentido"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "x/0/0",
+   "antes": "Apesar do crescimento do vidro trabalhando no mundo helenístico",
+   "depois": "Apesar do crescimento da vidraria no mundo helenístico",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "x/0/0",
+   "antes": "no início do século I dC ainda não havia nenhuma palavra latina para ele no mundo romano",
+   "depois": "no início do século 1 d.C. ainda não havia uma palavra latina para ele",
+   "motivo": "século; redação"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "x/0/0",
+   "antes": " (ver vidro, história)",
+   "depois": "",
+   "motivo": "resto de link"
+  },
+  {
+   "id": "roman-glass",
+   "onde": "x/0/0",
+   "antes": "A maioria das técnicas de fabricação consumiam tempo, e o produto inicial era um navio de paredes grossas",
+   "depois": "A maioria das técnicas de fabricação era demorada, e o produto inicial era um vaso de paredes grossas",
+   "motivo": "\"navio\" (vessel = vaso)"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/0",
+   "antes": "Um tribus, ou tribo, era uma divisão do povo romano para fins militares, censurais e de voto. Quando constituídas na comitia tributa,",
+   "depois": "A tribo (em latim, tribus) era uma divisão do povo romano para fins militares, de recenseamento e de votação. Reunidas na comitia tributa,",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/1",
+   "antes": "cada uma foi dividida em dez cúrias, ou enfermarias, que eram",
+   "depois": "cada uma foi dividida em dez cúrias, que eram",
+   "motivo": "\"enfermarias\" (wards)"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/1",
+   "antes": "gradualmente desapareceram da história.",
+   "depois": "foram desaparecendo aos poucos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/2",
+   "antes": "bem como o número de trinta alas, Servius Tullius estabeleceu quatro tribos dividindo Roma e várias sobre o campo,",
+   "depois": "bem como pelo número de trinta cúrias, Sérvio Túlio criou quatro tribos que dividiam a cidade de Roma e várias outras no campo,",
+   "motivo": "\"alas\" (wards); nome em português"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/2",
+   "antes": "é medida que a população romana e seu território cresciam, 15 tribos adicionais foram matriculadas, a última em 241 a.C..",
+   "depois": "À medida que a população e o território romanos cresciam, foram criadas mais 15 tribos, a última em 241 a.C.",
+   "motivo": "lixo; redação"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/3",
+   "antes": "Todos os cidadãos romanos estavam matriculados em uma dessas tribos",
+   "depois": "Todos os cidadãos romanos estavam inscritos em uma dessas tribos",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/3",
+   "antes": "pelos tribunos dos plebeus",
+   "depois": "pelos tribunos da plebe",
+   "motivo": "termo"
+  },
+  {
+   "id": "roman-tribe",
+   "onde": "l/3",
+   "antes": "até pelo menos o século III dC.",
+   "depois": "até pelo menos o século 3 d.C.",
+   "motivo": "século"
+  },
+  {
+   "id": "ron-ormond",
+   "onde": "l/0",
+   "antes": "conhecido por produzir e dirigir filmes de terror ocidentais, musicais e de exploração.",
+   "depois": "conhecido por produzir e dirigir faroestes, musicais e filmes de terror de exploração.",
+   "motivo": "\"terror ocidentais\" (Western)"
+  },
+  {
+   "id": "ron-ormond",
+   "onde": "l/1",
+   "antes": "em uma série de B-Westerns. Mais tarde, ele começou a escrever, dirigir e produzir filmes de exploração como Untamed Mistress (1956), que eram populares no estilo de casa de moedura e drive-in da época.",
+   "depois": "em uma série de faroestes B. Mais tarde, passou a escrever, dirigir e produzir filmes de exploração como Untamed Mistress (1956), populares nos cinemas baratos de sessão contínua (grindhouses) e nos drive-ins da época.",
+   "motivo": "\"casa de moedura\" (grindhouse)"
+  },
+  {
+   "id": "ron-ormond",
+   "onde": "l/2",
+   "antes": "Após sua sobrevivência de um acidente de avião em 1968, Ormond abraçou o cristianismo e começou a fazer filmes cristãos. Ele colaborou com Esto Pirkle em Se os Footmen Pneurem Você, O que os cavalos farão? (1971), O Inferno Ardente (1974) e O Ceifador Grim (1976). Frequentemente rotulado como \"Christoitation\", os filmes de Ormond dessa época mantiveram seu estilo de casa de moedura, com representações gráficas de condenação em uma tentativa evangelística de alcançar o público da igreja.",
+   "depois": "Depois de sobreviver a um acidente de avião em 1968, Ormond abraçou o cristianismo e passou a fazer filmes cristãos. Com Estus Pirkle, fez If Footmen Tire You, What Will Horses Do? (1971), The Burning Hell (1974) e The Grim Reaper (1976). Muitas vezes chamados de \"Christploitation\", os filmes de Ormond dessa fase mantinham o estilo dos cinemas baratos, com cenas cruas da danação eterna, numa tentativa evangelizadora de atingir o público das igrejas.",
+   "motivo": "títulos traduzidos absurdos; nome (Estus, conforme base)"
+  },
+  {
+   "id": "ron-ormond",
+   "onde": "l/3",
+   "antes": "Os esforços de Ormond incluíam colaboração familiar, e grande parte de seu trabalho incluía sua esposa Judy e seu filho Tim.",
+   "depois": "Ormond trabalhava em família: grande parte de seus filmes contou com a esposa, Judy, e o filho, Tim.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ron-ormond",
+   "onde": "f/Cônjuge",
+   "antes": "June Carr (m. 1935–1981)",
+   "depois": "June Carr (casados de 1935 a 1981)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "roscoe-karns",
+   "onde": "l/0",
+   "antes": "Ele se especializou em personagens cínicos, espertos (e muitas vezes ticky), e sua entrega rápida animou muitas comédias e thrillers de crime nos anos 1930 e 1940.",
+   "depois": "Especializou-se em personagens cínicos e piadistas (muitas vezes embriagados), e sua fala rápida animou muitas comédias e filmes policiais nas décadas de 1930 e 1940.",
+   "motivo": "\"ticky\" (tipsy, conforme base)"
+  },
+  {
+   "id": "roscoe-karns",
+   "onde": "x/0/0",
+   "antes": "e foi pai de dois filhos - Mary Karns Hart, e Roscoe Todd Karns Jr.",
+   "depois": "e teve dois filhos, Mary Karns Hart e Roscoe Todd Karns Jr.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rossano-brazzi",
+   "onde": "l/1",
+   "antes": "foi um ídolo matinê do cinema italiano",
+   "depois": "foi galã do cinema italiano",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rossano-brazzi",
+   "onde": "l/1",
+   "antes": "Ele foi impulsionado para a fama internacional com seu papel no filme em língua inglesa Three Coins in the Fountain (1954), seguido por papéis principais do sexo masculino em David Lean Summertime (1955), ao lado de Katharine Hepburn, bem como na versão cinematográfica do musical de Rodgers e Hammerstein South Pacific (1958).",
+   "depois": "Ganhou fama internacional com o filme em inglês Three Coins in the Fountain (1954), seguido de papéis de protagonista em Summertime (1955), de David Lean, ao lado de Katharine Hepburn, e na versão para o cinema do musical South Pacific (1958), de Rodgers e Hammerstein.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rossano-brazzi",
+   "onde": "x/0/0",
+   "antes": "Em 1940, Brazzi casou com a baronesa Lidia Bertolini (1921-1981) com quem ele era casado até sua morte por câncer de fígado em 1981.",
+   "depois": "Em 1940, Brazzi casou-se com a baronesa Lidia Bertolini (1921-1981), com quem ficou casado até a morte dela, de câncer no fígado, em 1981.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "rossano-brazzi",
+   "onde": "x/0/0",
+   "antes": "que era a empregada do casal por muitos anos. Originalmente de Düsseldorf, Fischer conheceu Brazzi como um fã apaixonado em Roma com a idade de 24 anos.",
+   "depois": "que por muitos anos fora empregada do casal. Natural de Düsseldorf, Fischer conheceu Brazzi em Roma, aos 24 anos, como fã apaixonada.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "rossano-brazzi",
+   "onde": "x/1/0",
+   "antes": "de um vírus neural.",
+   "depois": "de uma infecção viral do sistema nervoso.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rowland-v-lee",
+   "onde": "x/1/h",
+   "antes": "Carreira de atuação",
+   "depois": "Carreira de ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "rowland-v-lee",
+   "onde": "x/1/0",
+   "antes": "Lee teve aparições iniciais em",
+   "depois": "No início, Lee atuou em",
+   "motivo": "redação"
+  },
+  {
+   "id": "rowland-v-lee",
+   "onde": "x/1/0",
+   "antes": "The Matern Spark",
+   "depois": "The Maternal Spark",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "rowland-v-lee",
+   "onde": "x/1/1",
+   "antes": "Ele apareceu nos filmes A Mulher na Mala, Água, Água, Em Todo Lugar, Sua Própria Lei (apoiando Hobart Bosworth) e O Amigo de Seu Marido (todos 1920).",
+   "depois": "Também apareceu em The Woman in the Suitcase, Water, Water, Everywhere, His Own Law (como coadjuvante de Hobart Bosworth) e Her Husband's Friend (todos de 1920).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "rowland-v-lee",
+   "onde": "x/2/0",
+   "antes": "para Artistas Unidos estrelados por Donat; foi um enorme sucesso e inaugurou um ciclo de filmes de swashbuckling.",
+   "depois": "para a United Artists, estrelada por Robert Donat; foi um enorme sucesso e inaugurou um ciclo de filmes de capa e espada.",
+   "motivo": "inglês solto; concordância"
+  },
+  {
+   "id": "ruth-hussey",
+   "onde": "l/0",
+   "antes": "mais conhecida por seu papel como fotógrafa Elizabeth Imbrie",
+   "depois": "mais conhecida pelo papel da fotógrafa Elizabeth Imbrie",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-hussey",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, ela era conhecida como Ruth Carol O'Rourke, o sobrenome do padrasto.",
+   "depois": "Mais tarde, passou a usar o nome Ruth Carol O'Rourke, sobrenome do padrasto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-hussey",
+   "onde": "x/0/0",
+   "antes": "que havia trabalhado na empresa de prata da família",
+   "depois": "que trabalhara na empresa de prataria da família",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-hussey",
+   "onde": "x/1/0",
+   "antes": "Eles criaram três filhos: George Longenecker (n. 1944), John Longenecker (b. 1947) e Mary Elizabeth Longenecker (n. 1947). 17 de julho de 1953).",
+   "depois": "Tiveram três filhos: George Longenecker (n. 1944), John Longenecker (n. 1947) e Mary Elizabeth Longenecker (n. 17 de julho de 1953).",
+   "motivo": "datas embaralhadas (conforme base)"
+  },
+  {
+   "id": "ruth-hussey",
+   "onde": "x/1/1",
+   "antes": "ela foi introduzida no Rhode Island Heritage Hall of Fame",
+   "depois": "ela foi incluída no Rhode Island Heritage Hall of Fame",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "ruth-warrick",
+   "onde": "l/0",
+   "antes": "Ela fez sua estréia no cinema em Citizen Kane, e anos depois comemorou seu 80o aniversário",
+   "depois": "Estreou no cinema em Citizen Kane e, anos depois, comemorou seus 80 anos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ruth-warrick",
+   "onde": "x/0/0",
+   "antes": "filho de Frederick",
+   "depois": "filha de Frederick",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ruth-warrick",
+   "onde": "x/0/0",
+   "antes": "Ao escrever um ensaio no ensino médio chamado \"Prevenção e Cura da Tuberculose\", Warrick ganhou um concurso para ser a Srta. Jubilesta,",
+   "depois": "Com uma redação escolar intitulada \"Prevenção e Cura da Tuberculose\", Warrick venceu um concurso e se tornou a Srta. Jubilesta,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-warrick",
+   "onde": "f/Local de nascimento",
+   "antes": "São José, Missouri, EUA",
+   "depois": "Saint Joseph, Missouri, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "sagebrush-trail",
+   "onde": "l/0",
+   "antes": "Sagebrush Trail (título britânico An Innocent Man) é um filme americano de 1933 com locações filmadas no Bronson Canyon estrelado por John Wayne e com Lane Chandler e Yakima Canutt (Canutt interpreta o líder da gangue, bem como dobrando para Wayne em várias acrobacias). Foi o segundo filme da Lone Star Productions lançado pela Monogram Pictures. Foi mostrado como um homem inocente no Reino Unido, e esta versão foi lançada mais tarde em uma versão colorida em home vídeo.",
+   "depois": "Sagebrush Trail é um filme americano de 1933, filmado em locações no Bronson Canyon e estrelado por John Wayne, com Lane Chandler e Yakima Canutt (Canutt faz o líder da gangue e também substitui Wayne, como dublê, em várias acrobacias). Foi o segundo filme da Lone Star Productions lançado pela Monogram Pictures. No Reino Unido, foi exibido como An Innocent Man, e essa versão saiu mais tarde em vídeo doméstico, colorizada.",
+   "motivo": "\"mostrado como um homem inocente\"; redação"
+  },
+  {
+   "id": "sagebrush-trail",
+   "onde": "x/0/0",
+   "antes": "Por acaso, a fuga estreita de Brant dos homens da lei é testemunhada por Joseph Conlon, que se chama \"Jones\". Dando a Brant o nome de \"Smith\" Conlon o coloca em sua gangue fora da lei, escondido em uma mina abandonada. Brant tenta interromper os roubos da gangue e se aproxima de encontrar seu homem.",
+   "depois": "Por acaso, Joseph Conlon, que se apresenta como \"Jones\", vê Brant escapar por pouco dos homens da lei. Dando a Brant o nome de \"Smith\", Conlon o leva para sua gangue de foras da lei, escondida numa mina abandonada. Brant tenta atrapalhar os roubos da gangue enquanto se aproxima do verdadeiro assassino.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "l/0",
+   "antes": "O roteiro diz respeito a dois criminosos que se aproveitam de um pintor de meia-idade para roubar sua obra de arte.",
+   "depois": "A história trata de dois criminosos que exploram um pintor de meia-idade para roubar seus quadros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "l/0",
+   "antes": "por André Mou zy-Éon, e cinematicamente como La Chienne (1931) pelo diretor Jean Renoir.",
+   "depois": "por André Mouëzy-Éon e levado ao cinema como La Chienne (1931) pelo diretor Jean Renoir.",
+   "motivo": "nome truncado; redação"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "l/1",
+   "antes": "proibiram a Scarlet Street no início de 1946 por causa de sua trama sombria e temas.",
+   "depois": "proibiram Scarlet Street no início de 1946 por causa da trama e dos temas sombrios.",
+   "motivo": "redação"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "x/0/0",
+   "antes": "um caixa de meia-idade para um varejista de roupas, é criado por seu empregador por 25 anos de serviço.",
+   "depois": "caixa de meia-idade de uma loja de roupas, é homenageado pelo patrão por 25 anos de serviço.",
+   "motivo": "\"é criado\" (honored)"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "x/0/0",
+   "antes": "Chris pensa com um colega sobre seu desejo de ser procurado por uma jovem assim.",
+   "depois": "Chris confessa a um colega que gostaria de ser amado por uma jovem como aquela.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "f/Produção",
+   "antes": "Walter Wanger Fritz Lang",
+   "depois": "Walter Wanger, Fritz Lang",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "f/Elenco",
+   "antes": "Edward G. Robinson Joan Bennett Dan Duryea",
+   "depois": "Edward G. Robinson, Joan Bennett, Dan Duryea",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "scarlet-street",
+   "onde": "f/Estúdio",
+   "antes": "Walter Wanger Productions Fritz Lang Productions Diana Production Company",
+   "depois": "Walter Wanger Productions, Fritz Lang Productions, Diana Production Company",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "science-in-the-medieval-islamic-world",
+   "onde": "l/0",
+   "antes": "os ziyarids e os buyids na Pérsia",
+   "depois": "os ziáridas e os buídas na Pérsia",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "science-in-the-medieval-islamic-world",
+   "onde": "l/1",
+   "antes": "a Qibla, a direção para a qual orar,",
+   "depois": "a Qibla, a direção para onde rezar,",
+   "motivo": "redação"
+  },
+  {
+   "id": "science-in-the-medieval-islamic-world",
+   "onde": "l/1",
+   "antes": "a preparação de centenas de drogas feitas de plantas medicinais",
+   "depois": "a preparação de centenas de medicamentos feitos de plantas medicinais",
+   "motivo": "redação"
+  },
+  {
+   "id": "science-in-the-medieval-islamic-world",
+   "onde": "l/1",
+   "antes": "criticaram a visão de movimento de Aristóteles.",
+   "depois": "criticaram a concepção de movimento de Aristóteles.",
+   "motivo": "redação"
+  },
+  {
+   "id": "scott-brady",
+   "onde": "l/0",
+   "antes": "mais conhecido por seus papéis em filmes ocidentais e como uma presença de televisão onipresente.",
+   "depois": "mais conhecido por seus papéis em faroestes e pela presença constante na televisão.",
+   "motivo": "\"filmes ocidentais\""
+  },
+  {
+   "id": "scott-brady",
+   "onde": "x/0/0",
+   "antes": "Seus irmãos mais velhos e mais jovens eram atores Lawrence e Edward Tierney, respectivamente. Ele pegou o nome da tela do conto de um amigo em que o herói, um boxeador, se chamava Scott Brady.",
+   "depois": "Os atores Lawrence Tierney e Edward Tierney eram, respectivamente, seu irmão mais velho e seu irmão mais novo. Tirou o nome artístico de um conto de um amigo, cujo herói, um boxeador, se chamava Scott Brady.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "scott-brady",
+   "onde": "x/2/0",
+   "antes": "na Motion Picture House e Hospital em Woodland Hills",
+   "depois": "no hospital Motion Picture House, em Woodland Hills",
+   "motivo": "redação"
+  },
+  {
+   "id": "scott-brady",
+   "onde": "f/Cônjuge",
+   "antes": "Mary Lizabeth Tirony (1967–1985) (his death)",
+   "depois": "Mary Lizabeth Tirony (1967–1985, até a morte dele)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "seven-days-in-may",
+   "onde": "l/0",
+   "antes": "É sobre a tomada planejada de uma cabala militar-política do governo dos EUA depois que o presidente negocia um tratado de desarmamento com a União Soviética.",
+   "depois": "Conta a trama de um grupo de militares e políticos que planeja tomar o governo dos EUA depois que o presidente negocia um tratado de desarmamento com a União Soviética.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "seven-days-in-may",
+   "onde": "l/1",
+   "antes": "Sete Dias em Maio foi lançado nos cinemas pela Paramount Pictures em 12 de fevereiro de 1964. O filme recebeu duas indicações no 37o Oscar: Edmond O'Brien de Melhor Ator Coadjuvante, juntamente com Cary Odell e o decorador Edward G. Boyle de Melhor Direção de Arte (Black-and-White).",
+   "depois": "Seven Days in May foi lançado nos cinemas pela Paramount Pictures em 12 de fevereiro de 1964. O filme recebeu duas indicações ao 37º Oscar: Edmond O'Brien, a de Melhor Ator Coadjuvante, e Cary Odell e o decorador Edward G. Boyle, a de Melhor Direção de Arte em preto e branco.",
+   "motivo": "título traduzido literalmente; inglês solto"
+  },
+  {
+   "id": "seven-days-in-may",
+   "onde": "x/0/0",
+   "antes": "Quando a aprovação de Lyman despenca, protestos violentos irrompem fora da Casa Branca.",
+   "depois": "Quando a popularidade de Lyman despenca, protestos violentos irrompem diante da Casa Branca.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seven-days-in-may",
+   "onde": "f/Fotografia",
+   "antes": "Ellsworth Fredricks A.S.C.",
+   "depois": "Ellsworth Fredricks",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "l/0",
+   "antes": "Sexto Pompeu Magno Pio (é 35 a.C.), também conhecido em inglês como Sexto Pompeu, foi um líder militar romano que, ao longo de sua vida, manteve a causa",
+   "depois": "Sexto Pompeu Magno Pio (c. 67 a.C. – 35 a.C.), conhecido simplesmente como Sexto Pompeu, foi um líder militar romano que, ao longo da vida, defendeu a causa",
+   "motivo": "lixo \"(é 35 a.C.)\"; datas da ficha"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "l/1",
+   "antes": "desafiando o qual ele conseguiu estabelecer um estado independente na Sicília por vários anos.",
+   "depois": "e, desafiando-o, conseguiu manter por vários anos um Estado independente na Sicília.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "x/0/0",
+   "antes": "Sexto Pompeu era o filho mais novo de Gnaeus Pompeu Magno (Pompeu, o Grande) por sua terceira esposa, Mucia Tertia. Sua irmã era Pompeia e seu irmão mais velho era Gnaeus Pompeius.",
+   "depois": "Sexto Pompeu era o filho mais novo de Cneu Pompeu Magno (Pompeu, o Grande) com sua terceira esposa, Múcia Tércia. Sua irmã era Pompeia e seu irmão mais velho, Cneu Pompeu.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "x/0/0",
+   "antes": "e um político originalmente não conservador que se desviou para a facção mais tradicional",
+   "depois": "e um político de início não conservador, que se aproximou da facção mais tradicional",
+   "motivo": "redação"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "x/1/0",
+   "antes": "Sexto se casou com Scribonia, um parente distante. Ela era filha de Lúcio Scribonius Libo, cônsul de 34 a.C. e sobrinha de outro Escribonia, a segunda esposa de Otaviano. Sexto e Escribonia tiveram uma filha, sua única filha, chamada Pompeia Magna. Como um afinhado para Sexto e Otávio, Scribonius Libo desempenhou um papel na intermediação da paz entre Sexto e o Triumviri. Ele relutantemente abandonou Sexto em 36/35, em troca do qual ele havia recebido o consulado.",
+   "depois": "Sexto casou-se com Escribônia, parente distante. Ela era filha de Lúcio Escribônio Libão, cônsul em 34 a.C., e sobrinha de outra Escribônia, a segunda esposa de Otaviano. Sexto e Escribônia tiveram uma única filha, Pompeia Magna. Como parente por afinidade de Sexto e de Otaviano, Escribônio Libão ajudou a intermediar a paz entre Sexto e os triúnviros. A contragosto, abandonou Sexto em 36/35 a.C., em troca do consulado.",
+   "motivo": "gênero; nomes; \"afinhado\""
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "x/2/0",
+   "antes": "Onde Plutarco dá a Sexto",
+   "depois": "Enquanto Plutarco dá a Sexto",
+   "motivo": "redação"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "f/Nascimento",
+   "antes": "c. 67 BC",
+   "depois": "c. 67 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "f/Morte",
+   "antes": "35 BC (aged around 32)",
+   "depois": "35 a.C. (cerca de 32 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sextus-pompey",
+   "onde": "f/Cônjuge",
+   "antes": "Scribonia",
+   "depois": "Escribônia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "shabana-azmi",
+   "onde": "l/0",
+   "antes": "embora seu trabalho se estendia a filmes tradicionais, bem como uma série de projetos internacionais.",
+   "depois": "embora tenha trabalhado também em filmes comerciais e em vários projetos internacionais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "shabana-azmi",
+   "onde": "l/0",
+   "antes": "Ela ganhou um recorde de cinco prêmios nacionais de cinema de melhor atriz,",
+   "depois": "Ganhou o número recorde de cinco Prêmios Nacionais de Cinema de melhor atriz,",
+   "motivo": "redação"
+  },
+  {
+   "id": "shabana-azmi",
+   "onde": "l/1",
+   "antes": "ela é uma ex-aluno do Instituto de Cinema e Televisão da Índia de Pune. Azmi fez sua estréia no cinema em 1974 com Ankur e logo se tornou uma das principais atrizes do cinema paralelo, então um movimento de nova onda de filmes de arte conhecidos por seu conteúdo sério e realismo e às vezes recebeu patrocínio do governo. Vários de seus filmes foram citados como uma forma de progressismo e reformismo social que oferecem um retrato realista da sociedade indiana, seus costumes e tradições.",
+   "depois": "é ex-aluna do Instituto de Cinema e Televisão da Índia, em Pune. Estreou no cinema em 1974, com Ankur, e logo se tornou uma das principais atrizes do cinema paralelo, movimento de filmes de arte de conteúdo sério e realista que às vezes recebia patrocínio do governo. Vários de seus filmes são apontados como expressão de progressismo e reformismo social, com um retrato realista da sociedade indiana, de seus costumes e tradições.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "shabana-azmi",
+   "onde": "l/2",
+   "antes": "(UNPFA). Em reconhecimento à vida e às obras de Azmi, o Presidente da Índia lhe deu uma nomeação (não eleita) como membro da Rajya Sabha, a câmara alta do parlamento.",
+   "depois": "(UNFPA). Em reconhecimento à sua vida e obra, o presidente da Índia a nomeou membro da Rajya Sabha, a câmara alta do Parlamento (cargo por indicação, não por eleição).",
+   "motivo": "sigla; redação"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "l/0",
+   "antes": "Tão Orgulhosamente Nós Hail! é um filme",
+   "depois": "So Proudly We Hail! é um filme",
+   "motivo": "título traduzido absurdo"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "l/0",
+   "antes": "baseado no livro Eu Servi em Bataan pela Tenente Coronel Juanita Redmond. Claudette Colbert, Paulette Goddard e Veronica Lake estrelam como enfermeiras",
+   "depois": "baseado no livro I Served on Bataan, da tenente-coronel Juanita Redmond. Claudette Colbert, Paulette Goddard e Veronica Lake interpretam enfermeiras",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "l/0",
+   "antes": "(em sua estréia no cinema), e Mary Servoss também estrelam grandes papéis coadjuvantes.",
+   "depois": "(em sua estreia no cinema) e Mary Servoss têm papéis coadjuvantes importantes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "l/1",
+   "antes": "Produzido pela Paramount Pictures, o filme foi uma das várias peças que retratam a campanha das Filipinas, especificamente os Anjos de Bataan. Na época de sua libertação, as enfermeiras em Bataan ainda estavam sendo mantidas como prisioneiros de guerra. Após a reação à imprecisão de outros projetos com o mesmo tema, a Paramount tomou grandes esforços para garantir que o filme fosse preciso, colaborando com Redmond, o Departamento de Guerra e vários conselheiros. Embora a trama da história de amor seja o impulso principal do filme, as dificuldades e o impacto emocional da guerra também são mostrados.",
+   "depois": "Produzido pela Paramount Pictures, foi um dos vários filmes que retrataram a campanha das Filipinas, especificamente os Anjos de Bataan. Na época do lançamento, as enfermeiras de Bataan ainda eram prisioneiras de guerra. Depois das críticas à imprecisão de outras produções sobre o mesmo tema, a Paramount se esforçou muito para que o filme fosse fiel aos fatos, trabalhando com Redmond, o Departamento de Guerra e vários consultores. Embora a história de amor seja o eixo principal do filme, as dificuldades e o impacto emocional da guerra também são mostrados.",
+   "motivo": "\"libertação\" (release = lançamento); redação"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "l/2",
+   "antes": "O filme recebeu elogios da crítica, com elogios à direção de Sandrich, performances do elenco e precisão ao assunto. O filme recebeu inúmeras indicações ao Oscar, incluindo Goddard de Melhor Atriz Coadjuvante. O filme também foi examinado nos tempos modernos por sua perspectiva de serviço militar feminino durante a Segunda Guerra Mundial.",
+   "depois": "A crítica elogiou a direção de Sandrich, as atuações do elenco e a fidelidade ao tema. O filme recebeu várias indicações ao Oscar, entre elas a de Goddard como Melhor Atriz Coadjuvante. Hoje, também é estudado por sua visão do serviço militar feminino na Segunda Guerra Mundial.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "f/Elenco",
+   "antes": "Claudette Colbert Paulette Goddard Veronica Lake",
+   "depois": "Claudette Colbert, Paulette Goddard, Veronica Lake",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "so-proudly-we-hail",
+   "onde": "f/Música",
+   "antes": "Edward Heyman Miklós Rózsa",
+   "depois": "Edward Heyman, Miklós Rózsa",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "l/0",
+   "antes": "Sonia Delaunay (Paris, 14 de novembro de 1885 Paris, 5 de dezembro de 1979)",
+   "depois": "Sonia Delaunay (14 de novembro de 1885 – 5 de dezembro de 1979)",
+   "motivo": "local de nascimento errado (nasceu no Império Russo)"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "l/0",
+   "antes": "expandir sua prática para incluir têxteis, moda e design de set. Ela fazia parte da Escola de Paris e co-fundou o movimento de arte do Orfismo, conhecido por seu uso de cores fortes e formas geométricas, com seu marido Robert Delaunay e outros.",
+   "depois": "ampliar seu trabalho para tecidos, moda e cenografia. Fez parte da Escola de Paris e fundou, com o marido, Robert Delaunay, e outros, o orfismo, movimento conhecido pelo uso de cores fortes e formas geométricas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "x/0/0",
+   "antes": "matriculou-se na Academia de La Palette em Montparnasse.",
+   "depois": "matriculou-se na Académie de La Palette, em Montparnasse.",
+   "motivo": "nome da escola"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "x/0/0",
+   "antes": "permitindo-lhe acesso ao seu dote, e dando a Uhde cobertura para sua homossexualidade.",
+   "depois": "o que lhe deu acesso ao dote e deu a Uhde um disfarce para sua homossexualidade.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "f/Local de nascimento",
+   "antes": "Hradyzk, ou Odesa, Império Russo",
+   "depois": "Hradyzk ou Odessa, Império Russo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "sonia-delaunay",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "sorry-wrong-number",
+   "onde": "l/0",
+   "antes": "Desculpe, Wrong Number é um filme de 1948, dirigido por Anatole Litvak, baseado em seu roteiro de 1943, baseado em uma peça de rádio de mesmo título.",
+   "depois": "Sorry, Wrong Number é um filme americano de 1948, dirigido por Anatole Litvak, com roteiro de Lucille Fletcher baseado em sua peça radiofônica de 1943, de mesmo título.",
+   "motivo": "título meio traduzido; frase confusa"
+  },
+  {
+   "id": "sorry-wrong-number",
+   "onde": "l/1",
+   "antes": "Segue-se uma mulher acamada que, enquanto em um circuito telefônico, ouve homens planejando o assassinato de um indivíduo desconhecido. Por telefone, ela tenta contatar operadores de quadro, policiais e outros que possam ajudá-la a evitar o crime. Stanwyck foi indicado",
+   "depois": "Conta a história de uma mulher presa à cama que, numa linha telefônica cruzada, ouve homens planejando o assassinato de uma pessoa desconhecida. Pelo telefone, ela tenta falar com telefonistas, policiais e outros que possam ajudá-la a impedir o crime. Stanwyck foi indicada",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "sorry-wrong-number",
+   "onde": "l/2",
+   "antes": "É um dos poucos filmes pré-50 da Paramount Pictures que permaneceram na biblioteca do estúdio (o resto é atualmente de propriedade da NBCUniversal).",
+   "depois": "É um dos poucos filmes da Paramount anteriores a 1950 que continuam no acervo do estúdio (os demais pertencem hoje à NBCUniversal).",
+   "motivo": "redação"
+  },
+  {
+   "id": "sorry-wrong-number",
+   "onde": "x/0/h",
+   "antes": "Jogo de rádio",
+   "depois": "Peça de rádio",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sorry-wrong-number",
+   "onde": "x/0/0",
+   "antes": "essencialmente um show de uma mulher com Agnes Moorehead como a Sra. Stevenson.",
+   "depois": "praticamente um monólogo de Agnes Moorehead no papel da Sra. Stevenson.",
+   "motivo": "redação"
+  },
+  {
+   "id": "spartan-hegemony",
+   "onde": "t",
+   "antes": "Hegemonia espartano",
+   "depois": "Hegemonia espartana",
+   "motivo": "concordância"
+  },
+  {
+   "id": "spartan-hegemony",
+   "onde": "l/0",
+   "antes": "de 404 a 371 a.C.. Mesmo antes",
+   "depois": "de 404 a 371 a.C. Mesmo antes",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "spartan-hegemony",
+   "onde": "l/0",
+   "antes": "A derrota dos atenienses e da Liga Deliana na Guerra do Peloponeso em 431-404 a.C. resultou em um domínio espartano de curta duração do mundo grego do sul de 404 a 371 a.C.. Devido à desconfiança dos outros, os espartanos desencorajaram a criação de registros sobre seus assuntos internos. As únicas histórias de Esparta são dos escritos de Xenofonte, Tucídides, Heródoto e Plutarco, nenhum dos quais eram espartanos. Plutarco estava escrevendo vários séculos depois que o período da hegemonia espartano havia cessado.",
+   "depois": "A derrota dos atenienses e da Liga de Delos na Guerra do Peloponeso (431-404 a.C.) resultou num domínio espartano de curta duração sobre o sul do mundo grego, de 404 a 371 a.C. Por desconfiarem dos outros, os espartanos evitavam registrar seus assuntos internos. Os únicos relatos sobre Esparta vêm de Xenofonte, Tucídides, Heródoto e Plutarco, nenhum deles espartano. Plutarco escreveu vários séculos depois do fim da hegemonia espartana.",
+   "motivo": "nome; concordância; redação"
+  },
+  {
+   "id": "spartan-hegemony",
+   "onde": "x/0/0",
+   "antes": "Lysander era o espartano que, após o fim da Guerra do Peloponeso em 404 a.C., estabeleceu muitos dos governos estrangeiros pró-espartanos em todo o Egeu. Ele também estabeleceu muitas guarnições espartanas. A maioria dos sistemas de governo de polis que ele criou eram oligarquias de dez homens chamadas decarquias. Harmost, governadores militares espartanos, foram deixados como o chefe das decascas. Como os homens nomeados eram leais a Lysander, em vez de Esparta, este sistema tem sido descrito como o império privado de Lysander. Neste estabelecimento de uma nova ordem do mar Egeu, muitos perderam suas vidas ou foram exilados, mas por outro lado, Aegina e Melos foram restaurados aos seus antigos habitantes.",
+   "depois": "Lisandro foi o espartano que, após o fim da Guerra do Peloponeso, em 404 a.C., instalou muitos governos pró-espartanos em todo o mar Egeu. Também estabeleceu muitas guarnições espartanas. A maioria dos governos que criou nas cidades eram oligarquias de dez homens, chamadas decarquias, chefiadas por harmostas, governadores militares espartanos. Como os homens nomeados eram leais a Lisandro, e não a Esparta, esse sistema já foi descrito como o império particular de Lisandro. Na instauração dessa nova ordem no Egeu, muitos morreram ou foram exilados; por outro lado, Egina e Melos foram devolvidas a seus antigos habitantes.",
+   "motivo": "nomes em português; \"decascas\"; redação"
+  },
+  {
+   "id": "stalag-17",
+   "onde": "l/0",
+   "antes": "baseado na peça da Broadway de mesmo nome de Donald Bevan e Edmund Trzcinski, inspirado por suas experiências como prisioneiros em Stalag 17B, na Áustria.",
+   "depois": "baseado na peça homônima da Broadway, de Donald Bevan e Edmund Trzcinski, inspirada em suas experiências como prisioneiros no Stalag 17B, na Áustria.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "stalag-17",
+   "onde": "l/1",
+   "antes": "O filme é estrelado por William Holden, pelo qual ele ganhou um Oscar de Melhor Ator em um papel principal, junto com",
+   "depois": "O filme é estrelado por William Holden, que ganhou com ele o Oscar de Melhor Ator, ao lado de",
+   "motivo": "redação"
+  },
+  {
+   "id": "stalag-17",
+   "onde": "x/0/0",
+   "antes": "como prisioneiros em Stalag 17B na Áustria.",
+   "depois": "como prisioneiros no Stalag 17B, na Áustria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stalag-17",
+   "onde": "x/0/0",
+   "antes": "um panfleto no quartel de prisioneiros de guerra de Trzcinski.",
+   "depois": "um aviador do alojamento de Trzcinski no campo de prisioneiros.",
+   "motivo": "\"panfleto\" (flier = aviador)"
+  },
+  {
+   "id": "steamboat-bill-jr",
+   "onde": "l/0",
+   "antes": "o filme é o produto final da equipe de produção independente de Keaton e um conjunto de escritores de piadas.",
+   "depois": "o filme é o último trabalho da equipe de produção independente de Keaton e de seu grupo de criadores de gags.",
+   "motivo": "redação"
+  },
+  {
+   "id": "steamboat-bill-jr",
+   "onde": "l/1",
+   "antes": "e o escritor de histórias creditado foi Carl Harbaugh. O filme, em homenagem à popular gravação de 1911 de Arthur Collins da canção de 1910 \"Steamboat Bill\", também contou com Ernest Torrence, Marion Byron e Tom Lewis. O filme é conhecido pelo que pode ser o filme mais famoso e imitado de Keaton: a fachada de uma casa cai ao seu redor enquanto ele fica no local exato de uma janela aberta para evitar ser achatado.",
+   "depois": "e o roteiro creditado é de Carl Harbaugh. O título vem da popular gravação de 1911, por Arthur Collins, da canção \"Steamboat Bill\", de 1910. O elenco inclui também Ernest Torrence, Marion Byron e Tom Lewis. O filme é conhecido pelo que talvez seja a acrobacia mais famosa e imitada de Keaton: a fachada de uma casa desaba sobre ele, que escapa ileso por estar exatamente no lugar de uma janela aberta.",
+   "motivo": "\"o filme mais famoso\" (stunt); redação"
+  },
+  {
+   "id": "steamboat-bill-jr",
+   "onde": "l/2",
+   "antes": "Keaton acabou se mudando para Metro-Goldwyn-Mayer, onde fez um último filme em seu estilo de marca registrada, O Cameraman, e Spite Marriage, antes de seu controle criativo ser tirado pelo estúdio.",
+   "depois": "Keaton acabou indo para a Metro-Goldwyn-Mayer, onde fez The Cameraman, o último filme no seu estilo característico, e Spite Marriage, antes de o estúdio lhe tirar o controle criativo.",
+   "motivo": "título meio traduzido; redação"
+  },
+  {
+   "id": "steamboat-bill-jr",
+   "onde": "f/Direção",
+   "antes": "Buster Keaton (uncredited)",
+   "depois": "Buster Keaton (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "steamboat-bill-jr",
+   "onde": "f/Roteiro",
+   "antes": "Carl Harbaugh (uncredited), Buster Keaton (uncredited)",
+   "depois": "Carl Harbaugh (não creditado), Buster Keaton (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sue-carol",
+   "onde": "x/1/0",
+   "antes": "Em 1933, Sue Carol foi inocentado em um caso envolvendo o desaparecimento de um bebê de uma família de Brooklyn, Nova York. A família havia reclamado que o bebê havia sido adotado",
+   "depois": "Em 1933, Sue Carol foi inocentada num caso sobre o desaparecimento de um bebê de uma família do Brooklyn, em Nova York. A família alegava que o bebê fora adotado",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "sue-carol",
+   "onde": "x/1/0",
+   "antes": "Carol casou pela terceira vez com o colega ator William Harold Wilson.",
+   "depois": "Carol casou-se pela terceira vez, com o ator William Harold Wilson.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sue-carol",
+   "onde": "x/1/1",
+   "antes": "Ela era gerente de Alan Ladd até sua morte.",
+   "depois": "Foi empresária de Alan Ladd até a morte dele.",
+   "motivo": "falso cognato; ambiguidade"
+  },
+  {
+   "id": "sue-carol",
+   "onde": "x/2/0",
+   "antes": "de um ataque cardíaco e é enterrada ao lado de Alan Ladd",
+   "depois": "de um ataque cardíaco, e está sepultada ao lado de Alan Ladd",
+   "motivo": "redação"
+  },
+  {
+   "id": "suez",
+   "onde": "l/0",
+   "antes": "O roteiro é tão altamente ficcionalizado que",
+   "depois": "O roteiro é tão ficcionalizado que",
+   "motivo": "redação"
+  },
+  {
+   "id": "suez",
+   "onde": "l/1",
+   "antes": "Peverell Marley foi indicado ao Oscar de Melhor Cinematografia, um não creditado Louis Silvers de Melhor Trilha Sonora Original e um não creditado Edmund H. Hansen de Melhor Gravação Sonora.",
+   "depois": "O filme recebeu indicações ao Oscar de Melhor Fotografia (Peverell Marley), Melhor Trilha Sonora Original (Louis Silvers, não creditado) e Melhor Som (Edmund H. Hansen, não creditado).",
+   "motivo": "redação"
+  },
+  {
+   "id": "suez",
+   "onde": "f/Elenco",
+   "antes": "Tyrone Power Loretta Young Annabella",
+   "depois": "Tyrone Power, Loretta Young, Annabella",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "suez",
+   "onde": "f/Música",
+   "antes": "Louis Silvers (musical direction)",
+   "depois": "Louis Silvers (direção musical)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "suez",
+   "onde": "f/Fotografia",
+   "antes": "Peverell Marley, A.S.C.",
+   "depois": "Peverell Marley",
+   "motivo": "sigla em inglês"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "rochelle-hudson",
+  "roman-glass",
+  "roman-tribe",
+  "ron-ormond",
+  "roscoe-karns",
+  "rossano-brazzi",
+  "rowland-v-lee",
+  "ruth-hussey",
+  "ruth-warrick",
+  "sagebrush-trail",
+  "scarlet-street",
+  "science-in-the-medieval-islamic-world",
+  "scott-brady",
+  "seven-days-in-may",
+  "sextus-pompey",
+  "shabana-azmi",
+  "so-proudly-we-hail",
+  "sonia-delaunay",
+  "sorry-wrong-number",
+  "spartan-hegemony",
+  "stalag-17",
+  "steamboat-bill-jr",
+  "strangers-of-the-evening",
+  "sue-carol",
+  "suez"
+ ]
+}

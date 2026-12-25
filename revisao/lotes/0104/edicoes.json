@@ -1,0 +1,1131 @@
+{
+ "edicoes": [
+  {
+   "id": "johnny-guitar",
+   "onde": "l/0",
+   "antes": "e co-estrelado por",
+   "depois": "e coestrelado por",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "johnny-guitar",
+   "onde": "l/0",
+   "antes": "O roteiro foi adaptado de um romance de mesmo nome de Roy Chanslor.",
+   "depois": "O roteiro foi adaptado do romance homônimo de Roy Chanslor.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-guitar",
+   "onde": "l/2",
+   "antes": "co-escrita e interpretada por Peggy Lee, é vagamente baseada na Dança Espanhola No. 5: Andaluza de Enrique Granados. Escrita por Granados para Piano, embora muitas vezes executada em guitarra clássica, a peça é tocada pelo personagem de Joan Crawford (dublado) sentado no piano de salão em uma das cenas culminantes do filme.",
+   "depois": "coescrita e interpretada por Peggy Lee, são vagamente baseados na Dança Espanhola nº 5, Andaluza, de Enrique Granados. Composta por Granados para piano, embora muitas vezes tocada ao violão, a peça é executada pela personagem de Joan Crawford, sentada ao piano do salão, numa das cenas culminantes do filme (o som foi gravado por outro pianista).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-guitar",
+   "onde": "f/Roteiro",
+   "antes": "Philip Yordan Ben Maddow",
+   "depois": "Philip Yordan, Ben Maddow",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "jonathan-hale",
+   "onde": "x/0/0",
+   "antes": "Hale é mais conhecido como o chefe de Dagwood Bumstead, Julius Caesar Dithers, na série de filmes Blondie na década de 1940. Ele também é notável por interpretar o Inspetor Fernack em várias partes da série de filmes The Saint.",
+   "depois": "Hale é mais conhecido pelo papel de Julius Caesar Dithers, o chefe de Dagwood Bumstead, na série de filmes Blondie, nos anos 1940. Também se destacou como o Inspetor Fernack em vários filmes da série The Saint.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jonathan-hale",
+   "onde": "x/1/0",
+   "antes": "Seu túmulo ficou sem identificação por mais de quatro décadas, até que uma lápide adequada foi erguida por doações do grupo de fãs \"Dearly Departed\" em 2013; ele agora é homenageado com a inscrição \"We Remembered You\".",
+   "depois": "Seu túmulo ficou sem identificação por mais de quatro décadas, até que, em 2013, uma lápide foi colocada graças a doações do grupo de fãs \"Dearly Departed\"; nela se lê \"We Remembered You\" (\"Nós nos lembramos de você\").",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joyce-compton",
+   "onde": "x/0/0",
+   "antes": "Apesar de relatos frequentes em contrário, seu nome não era originalmente \"Eleanor Hunt\"; ela apareceu no filme Good Sport (1931) com Hunt e essa confusão em um artigo de imprensa seguiu Compton ao longo de sua carreira.",
+   "depois": "Ao contrário do que muitas vezes se diz, seu nome original não era \"Eleanor Hunt\": ela atuou com Eleanor Hunt no filme Good Sport (1931), e a confusão feita num artigo de imprensa acompanhou Compton durante toda a carreira.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joyce-compton",
+   "onde": "x/0/0",
+   "antes": "passou dois meses em um estúdio de cinema como um extra.",
+   "depois": "passou dois meses num estúdio de cinema como figurante.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judy-canova",
+   "onde": "l/0",
+   "antes": "foi uma comediante americana, atriz, cantora e personalidade de rádio que apareceu na Broadway e em filmes. Ela organizou seu próprio programa de rádio de rede, uma série popular transmitida de 1943 a 1955.",
+   "depois": "foi uma comediante, atriz, cantora e personalidade de rádio americana que atuou na Broadway e no cinema. Teve seu próprio programa de rádio em rede nacional, uma série popular transmitida de 1943 a 1955.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judy-canova",
+   "onde": "x/0/0",
+   "antes": "é Início de carreira é Canova nasceu em Starke, Flórida, um dos sete irmãos,",
+   "depois": "Canova nasceu em Starke, na Flórida, uma de sete filhos,",
+   "motivo": "lixo; gênero"
+  },
+  {
+   "id": "judy-canova",
+   "onde": "x/0/0",
+   "antes": "Canova alegou que sua família se originou nos Pirineus da Espanha, mas outras fontes indicam que a família pode ter sido da ilha de Menorca.",
+   "depois": "Canova dizia que sua família era originária dos Pirineus espanhóis, mas outras fontes indicam que ela pode ter vindo da ilha de Menorca.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judy-canova",
+   "onde": "x/1/0",
+   "antes": "A fama de Canova começou quando adolescente, quando o líder da banda Rudy Vallée ofereceu a ela um lugar de convidado em seu programa de rádio The Fleischmann Hour.",
+   "depois": "A fama de Canova começou na adolescência, quando o líder de orquestra Rudy Vallée a convidou para se apresentar em seu programa de rádio, The Fleischmann Hour.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judy-canova",
+   "onde": "x/1/0",
+   "antes": "fizeram sua estréia no teatro da Broadway na revista",
+   "depois": "estrearam na Broadway com a revista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-rivero",
+   "onde": "l/0",
+   "antes": "foi um ator americano cuja carreira durou sete décadas. Ele fez sua estréia no cinema em 1923, no melodrama silencioso, The Bright Shawl,",
+   "depois": "foi um ator americano. Estreou no cinema em 1923, no melodrama mudo The Bright Shawl,",
+   "motivo": "contradição (1923–1973 = cinco décadas); tradução"
+  },
+  {
+   "id": "julian-rivero",
+   "onde": "l/0",
+   "antes": "Nos próximos 50 anos, Rivero apareceria",
+   "depois": "Nos 50 anos seguintes, Rivero apareceria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-rivero",
+   "onde": "l/1",
+   "antes": "Ele só fez algumas aparições em filmes mudos. Com o advento dos filmes de som, ele apareceria em ambos os filmes em língua inglesa, bem como versões em espanhol de filmes em inglês, como Así es la vida, que era a versão em espanhol do filme de 1930, What a Man.",
+   "depois": "Fez poucos filmes mudos. Com a chegada do cinema falado, passou a atuar tanto em filmes em inglês quanto em versões em espanhol de filmes americanos, como Así es la vida, versão em espanhol de What a Man (1930).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julian-rivero",
+   "onde": "f/Local de nascimento",
+   "antes": "São Francisco, Califórnia EUA",
+   "depois": "São Francisco, Califórnia, EUA",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "julian-rivero",
+   "onde": "f/Cônjuge",
+   "antes": "Isobel Thomas (m. 19??; d 1948)",
+   "depois": "Isobel Thomas",
+   "motivo": "lixo"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/0",
+   "antes": "para sua província natal da Dalmácia, da qual continuou",
+   "depois": "para sua província natal, a Dalmácia, de onde continuou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/1",
+   "antes": "como ('mestre das tropas') da Dalmácia. Após a morte do imperador ocidental Antêmio, que havia sido nomeado pelo imperador oriental Leão I, bem como sucessor de Antêmio, Olíbrio (472), Leão procurou afirmar sua autoridade no oeste,",
+   "depois": "como magister militum (\"mestre dos soldados\") da Dalmácia. Após a morte, em 472, do imperador ocidental Antêmio, que fora nomeado pelo imperador oriental Leão I, e de seu sucessor, Olíbrio, Leão procurou afirmar sua autoridade no Ocidente,",
+   "motivo": "parêntese vazio; tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/1",
+   "antes": "depor Glicerio, que havia sido proclamado imperador pelo general burgúndio Gundobad. Nepos partiu para a Itália na primavera de 474, apoiado pelo sucessor de Leão, Zeno, e pousou com seu exército",
+   "depois": "depor Glicério, que havia sido proclamado imperador pelo general burgúndio Gundobaldo. Nepos partiu para a Itália na primavera de 474, apoiado pelo sucessor de Leão, Zenão, e desembarcou com seu exército",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/1",
+   "antes": "Nepos rapidamente depôs Glicerio",
+   "depois": "Nepos rapidamente depôs Glicério",
+   "motivo": "nome"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/1",
+   "antes": "até Carlos Magno no século IX. Se a intenção original da invasão era instalar Nepos como imperador ocidental não está claro, mas em todo caso, ele foi rapidamente reconhecido como o legítimo imperador ocidental por Zeno.",
+   "depois": "até Carlos Magno, no século 9. Não está claro se a intenção original da invasão era fazer de Nepos imperador do Ocidente, mas, de todo modo, Zenão logo o reconheceu como legítimo imperador ocidental.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/2",
+   "antes": "Ele pode ter repelido um ataque visigótico na Itália e conseguiu mais uma vez reduzir os burgúndios em inimigos.",
+   "depois": "Talvez tenha repelido um ataque visigodo à Itália e conseguiu mais uma vez reduzir os burgúndios à condição de federados (aliados a serviço de Roma).",
+   "motivo": "sentido invertido (base: foederati)"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/2",
+   "antes": "Em 475, o recém-nomeado magister militum Orestes de Nepos se revoltou e marchou em Ravena, capital do Império Ocidental. Incapaz de lidar com as forças de Orestes, Nepos fugiu de volta para a Dalmácia e dois meses depois, Orestes proclamou seu filho Romulus Augustulus como imperador.",
+   "depois": "Em 475, Orestes, que Nepos acabara de nomear magister militum, revoltou-se e marchou sobre Ravena, capital do Império Ocidental. Incapaz de enfrentar as forças de Orestes, Nepos fugiu de volta para a Dalmácia, e dois meses depois Orestes proclamou imperador seu filho, Rômulo Augusto.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/3",
+   "antes": "Embora não mais no controle da Itália, Nepos nunca renunciou a sua reivindicação ao Império Ocidental",
+   "depois": "Embora já não controlasse a Itália, Nepos nunca renunciou ao seu direito ao trono ocidental",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/3",
+   "antes": "Nepos repetidamente pediu Zeno, que então havia derrotado Basilisco, por ajuda na recuperação do controle da Itália, embora tudo o que ele conseguiu foi o reconhecimento nominal por Odoacer, que cunhava moedas em nome de Nepos, mas de outra forma o ignorava.",
+   "depois": "Nepos pediu repetidas vezes a Zenão, que àquela altura já havia derrotado Basilisco, ajuda para retomar a Itália, mas tudo o que conseguiu foi um reconhecimento nominal de Odoacro, que cunhava moedas em nome de Nepos, mas de resto o ignorava.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "f/Morte",
+   "antes": "9 May 480",
+   "depois": "9 de maio de 480",
+   "motivo": "inglês"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "f/Cônjuge",
+   "antes": "Relation of Verina (possibly niece-in-law of Leo I)",
+   "depois": "Parente de Verina, mulher de Leão I (possivelmente sobrinha dela)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "june-duprez",
+   "onde": "x/1/0",
+   "antes": "e apareceu no Círculo Carmesim em 1936. Seu próximo filme foi O Cardeal (1936), e ela teve um pequeno papel em O Espião de Preto (1939), mas foi a adaptação de A.E.W. Mason As Quatro Penas (1939), que fez dela uma estrela de cinema. Seu pico de sucesso veio com o filme de fantasia O Ladrão de Bagdad (1940), que ela fez para a London Films de Alexander Korda (em locais no Reino Unido, norte da África e o Grand Canyon no Arizona).",
+   "depois": "e atuou em The Crimson Circle (1936). Seu filme seguinte foi The Cardinal (1936), e ela teve um pequeno papel em The Spy in Black (1939), mas foi The Four Feathers (1939), adaptação do romance de A. E. W. Mason, que fez dela uma estrela de cinema. O auge do sucesso veio com o filme de fantasia The Thief of Bagdad (1940), que fez para a London Films, de Alexander Korda, com filmagens no Reino Unido, no norte da África e no Grand Canyon, no Arizona.",
+   "motivo": "títulos traduzidos ao pé da letra; tradução"
+  },
+  {
+   "id": "june-duprez",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "june-duprez",
+   "onde": "x/2/0",
+   "antes": "Venderam ou penhoraram jóias para se manterem financeiramente, e eventualmente Duprez enviou sua mãe para a Austrália, onde ela teve acesso aos fundos britânicos.",
+   "depois": "Venderam ou penhoraram joias para se sustentar, e por fim Duprez mandou a mãe para a Austrália, onde ela tinha acesso a fundos britânicos.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "june-duprez",
+   "onde": "x/2/1",
+   "antes": "Duprez casou-se com Frederick Guy Beauchamp, um rico médico da Harley Street em 1935; eles se divorciaram em 1942 quando seu ciúme por seu estrelato no cinema havia corroído seu casamento.",
+   "depois": "Em 1935, Duprez casou-se com Frederick Guy Beauchamp, um rico médico da Harley Street; divorciaram-se em 1942, depois que o ciúme dele pelo estrelato dela no cinema desgastou o casamento.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "june-duprez",
+   "onde": "x/2/2",
+   "antes": "tendo uma relação próxima com um nobre inglês.",
+   "depois": "onde manteve uma relação próxima com um nobre inglês.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kane-richmond",
+   "onde": "l/0",
+   "antes": "aparecendo principalmente em cliffhangers e seriados. Ele é mais conhecido hoje por sua interpretação do personagem Lamont Cranston em filmes de The Shadow, além de seu papel principal nos seriados",
+   "depois": "que atuou principalmente em seriados de aventura. Hoje é lembrado sobretudo por interpretar Lamont Cranston nos filmes de The Shadow e pelos papéis principais nos seriados",
+   "motivo": "inglês; tradução"
+  },
+  {
+   "id": "kane-richmond",
+   "onde": "x/0/0",
+   "antes": "jogando futebol nas duas escolas.",
+   "depois": "onde jogou futebol americano.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kane-richmond",
+   "onde": "x/1/0",
+   "antes": "Richmond foi casado em 1934 com a atriz Marion Burns. O casamento durou até sua morte.",
+   "depois": "Em 1934, Richmond casou-se com a atriz Marion Burns; ficaram casados até a morte dele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kane-richmond",
+   "onde": "x/1/0",
+   "antes": "no Cemitério da Santa Cruz, Culver City, Califórnia.",
+   "depois": "no Cemitério Holy Cross, em Culver City, Califórnia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kane-richmond",
+   "onde": "f/Cônjuge",
+   "antes": "Marion Burns (1934–1973) (his death)",
+   "depois": "Marion Burns (1934–1973, morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/0",
+   "antes": "Uma prolífica líder do cinema hindi desde 2000, ela é conhecida",
+   "depois": "Protagonista prolífica do cinema hindi desde 2000, é conhecida",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/0",
+   "antes": "Kapoor é o destinatário de vários prêmios, incluindo seis Filmfare Awards, e a partir de 2024, é uma das",
+   "depois": "Kapoor recebeu vários prêmios, entre eles seis Filmfare Awards, e em 2024 era uma das",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/1",
+   "antes": "Depois de fazer sua estréia como atriz em 2000 em Refugee, Kapoor se estabeleceu no ano seguinte com vários papéis, incluindo no drama de maior bilheteria Kabhi Khushi Kabhie Gham. Isto foi seguido por uma série de fracassos comerciais e críticas negativas por seus papéis repetitivos. Uma atuação contra o tipo como trabalhadora do sexo no drama de 2004 Chameli marcou um ponto de virada em sua carreira. Ela ganhou reconhecimento da crítica por sua interpretação de uma vítima de motim no drama de 2004 Dev e um personagem baseado em Desdemona no filme criminal de 2006 Omkara.",
+   "depois": "Depois de estrear como atriz em 2000, em Refugee, Kapoor se firmou no ano seguinte com vários papéis, entre eles o do drama Kabhi Khushi Kabhie Gham, de grande bilheteria. Seguiu-se uma série de fracassos comerciais e de críticas negativas a seus papéis repetitivos. Um papel diferente do habitual, o de uma prostituta no drama Chameli (2004), marcou uma virada em sua carreira. Ela foi elogiada pela crítica ao interpretar uma vítima de distúrbios no drama Dev (2004) e uma personagem inspirada em Desdêmona no filme policial Omkara (2006).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/2",
+   "antes": "Elogiada por suas atuações dramáticas em Kurbaan (2009), Talaash: A Resposta Está Dentro, Heroína (ambos em 2012),",
+   "depois": "Foi elogiada por suas atuações dramáticas em Kurbaan (2009), Talaash: The Answer Lies Within e Heroine (ambos de 2012),",
+   "motivo": "frase cortada; títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/2",
+   "antes": "as comédias femininas Veere Di Wedding",
+   "depois": "as comédias protagonizadas por mulheres Veere Di Wedding",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "l/3",
+   "antes": "Ao lado da atuação no cinema, Kapoor participa de shows, apresenta um programa de rádio e contribuiu como co-autor de duas memórias autobiográficas e dois livros de guias nutricionais. Ela começou sua própria linha de roupas e cosméticos para mulheres, e trabalhou com a UNICEF desde 2014 para defender a educação de meninas e um aumento na educação de qualidade na Índia.",
+   "depois": "Além do cinema, Kapoor se apresenta em espetáculos, comanda um programa de rádio e é coautora de duas autobiografias e de dois guias de nutrição. Criou sua própria linha de roupas e cosméticos para mulheres e trabalha com o UNICEF desde 2014 em defesa da educação de meninas e de um ensino de mais qualidade na Índia.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "x/0/0",
+   "antes": "é Inícios de carreira, avanço e revés (2000-2003) é Enquanto treinava no instituto, Kapoor foi escalado como líder no Kaho Naa de Rakesh Roshan... Pyaar Hai (2000), ao lado de Hrithik Roshan. Vários dias depois das filmagens, no entanto, ela abandonou a produção, já que mais proeminência foi dada ao filho do diretor do que a ela.",
+   "depois": "Ainda durante sua formação de atriz, Kapoor foi escalada como protagonista de Kaho Naa... Pyaar Hai (2000), de Rakesh Roshan, ao lado de Hrithik Roshan. Poucos dias depois do início das filmagens, porém, ela deixou a produção, porque o filho do diretor recebia mais destaque do que ela.",
+   "motivo": "lixo; gênero; título partido"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "x/0/0",
+   "antes": "Ambientado durante a Guerra Indo-Paquistanesa de 1971, Kapoor foi apresentado como Naaz, uma garota de Bangladesh com quem o personagem de Bachchan se apaixona. Dutta a escolheu para a combinação de juventude e inocência que ele encontrou nela,",
+   "depois": "No filme, ambientado durante a guerra indo-paquistanesa de 1971, Kapoor interpretou Naaz, uma moça de Bangladesh por quem o personagem de Bachchan se apaixona. Dutta a escolheu pela combinação de juventude e inocência que via nela,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "x/0/0",
+   "antes": "Taran Adarsh de Bollywood Hungama notou \"a facilidade com que ela emote a mais difícil das cenas\", e India Today informou que ela pertencia a uma nova raça de atores de cinema hindi que se afasta dos estereótipos de caráter.",
+   "depois": "Taran Adarsh, do site Bollywood Hungama, destacou \"a facilidade com que ela interpreta as cenas mais difíceis\", e a revista India Today afirmou que ela pertencia a uma nova geração de atores do cinema hindi que fugia dos estereótipos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kareena-kapoor",
+   "onde": "f/Local de nascimento",
+   "antes": "Bombay, Maharashtra, Índia",
+   "depois": "Bombaim, Maharashtra, Índia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "l/0",
+   "antes": "um papel de apoio em um dos filmes mudos mais bem sucedidos de todos os tempos, The Big Parade (1925), dirigido pelo rei Vidor",
+   "depois": "um papel coadjuvante num dos filmes mudos mais bem-sucedidos de todos os tempos, The Big Parade (1925), dirigido por King Vidor",
+   "motivo": "nome traduzido (King Vidor)"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "l/1",
+   "antes": "a bem sucedida dupla de comédia Dane & Arthur. Eles apareceram em uma série de filmes de comédia silenciosa de sucesso. Quando os filmes chegaram, fizeram comédias curtas e fizeram turnês em vaudeville.",
+   "depois": "a bem-sucedida dupla cômica Dane & Arthur. Os dois fizeram uma série de comédias mudas de sucesso. Com a chegada do cinema falado, fizeram curtas-metragens de comédia e excursionaram pelo vaudeville.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "l/1",
+   "antes": "o sotaque dinamarquês grosso de Dane",
+   "depois": "o forte sotaque dinamarquês de Dane",
+   "motivo": "tradução"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "l/1",
+   "antes": "Partiu e desanimou, morreu de um ferimento de bala auto-infligido em abril de 1934.",
+   "depois": "Sem dinheiro e desanimado, matou-se com um tiro em abril de 1934.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "l/2",
+   "antes": "foram citados como um exemplo extremo do destino que aconteceu com muitas estrelas de cinema mudo que não conseguiram fazer a transição de filmes mudos para filmes sonoros.",
+   "depois": "são citados como exemplo extremo do destino de muitas estrelas do cinema mudo que não conseguiram fazer a transição para o cinema falado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "karl-dane",
+   "onde": "f/Local de nascimento",
+   "antes": "Copenhaga",
+   "depois": "Copenhague",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/0",
+   "antes": "Principalmente conhecida por seus papéis como mulheres teimosas em filmes independentes, particularmente dramas de época, ela recebeu inúmeros elogios, incluindo um Oscar, dois Primetime Emmy Awards, cinco BAFTA Awards e cinco Golden Globe Awards. A revista Time nomeou Winslet uma das 100 pessoas",
+   "depois": "Conhecida sobretudo por interpretar mulheres obstinadas em filmes independentes, em especial dramas de época, recebeu muitos prêmios, entre eles um Oscar, dois Emmys do Primetime, cinco BAFTAs e cinco Globos de Ouro. A revista Time incluiu Winslet entre as 100 pessoas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/1",
+   "antes": "Sensibilidade e Sentido (1995). O estrelato global seguiu com seu papel principal no romance épico Titanic (1997) de James Cameron, que era o filme de maior bilheteria na época. Winslet então evitou peças em blockbusters em favor de peças de época aclamadas pela crítica, incluindo Quills (2000) e Iris (2001).",
+   "depois": "Razão e Sensibilidade (1995). O estrelato mundial veio com o papel principal no épico romântico Titanic (1997), de James Cameron, então o filme de maior bilheteria da história. Depois, Winslet evitou grandes sucessos comerciais e preferiu filmes de época aclamados pela crítica, como Quills (2000) e Iris (2001).",
+   "motivo": "título brasileiro; tradução"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/1",
+   "antes": "Ela fez sua estréia no cinema",
+   "depois": "Estreou no cinema",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/2",
+   "antes": "no qual Winslet foi lançada contra o tipo em um ambiente contemporâneo, provou ser um ponto de virada em sua carreira, e ela ganhou mais reconhecimento por suas performances em",
+   "depois": "em que Winslet fez um papel diferente do habitual, num ambiente contemporâneo, marcou uma virada em sua carreira, e ela obteve ainda mais reconhecimento por suas atuações em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/2",
+   "antes": "Por interpretar uma ex-guarda nazista no último, ela ganhou o Prêmio BAFTA e o Oscar de Melhor Atriz. Winslet já retratou figuras históricas em Steve Jobs (2015) e Lee (2023) e recebeu dois Primetime Emmy Awards por suas performances na minissérie da HBO",
+   "depois": "Pelo papel de uma ex-guarda nazista neste último, ganhou o BAFTA e o Oscar de Melhor Atriz. Winslet interpretou figuras históricas em Steve Jobs (2015) e Lee (2023) e recebeu dois Emmys do Primetime por suas atuações nas minisséries da HBO",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kate-winslet",
+   "onde": "l/3",
+   "antes": "Co-fundador da Fundação Golden Hat, que visa criar consciência do autismo, Winslet também escreveu um livro sobre o assunto. Divorciado dos diretores Jim Threapleton e Sam Mendes, Winslet é casado com o empresário Edward Abel Smith desde 2012. Ela tem um filho de cada casamento, dois dos quais são os atores Mia Threapleton e Joe Anders.",
+   "depois": "Cofundadora da Golden Hat Foundation, que procura conscientizar sobre o autismo, Winslet também escreveu um livro sobre o assunto. Divorciada dos diretores Jim Threapleton e Sam Mendes, é casada com o empresário Edward Abel Smith desde 2012. Tem um filho de cada casamento; dois deles, Mia Threapleton e Joe Anders, são atores.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/0/0",
+   "antes": "Smith era filho do Sr. e da Sra. James E. Smith.",
+   "depois": "Smith era filho do casal James E. Smith.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/1/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/1/0",
+   "antes": "onde fez sua estréia no filme The Garden Murder Case.",
+   "depois": "onde estreou no cinema em The Garden Murder Case.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/2/0",
+   "antes": "Kent Smith interpretou o imperioso Dr. Morton na popular série Peyton Place com sua esposa da vida real (Edith Atwater) como a Sra. Morton.",
+   "depois": "Kent Smith interpretou o autoritário Dr. Morton na popular série Peyton Place, tendo sua mulher na vida real, Edith Atwater, no papel da Sra. Morton.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/2/0",
+   "antes": "e foi um anfitrião para a série de antologia",
+   "depois": "e foi apresentador da série de antologia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/3/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "kent-smith",
+   "onde": "x/3/0",
+   "antes": "Ele foi socorrido pela esposa e pela filha.",
+   "depois": "Deixou a mulher e uma filha.",
+   "motivo": "sentido errado (survived by)"
+  },
+  {
+   "id": "king-of-the-zombies",
+   "onde": "l/0",
+   "antes": "é um filme de comédia zumbi americano de 1941 dirigido por Jean Yarbrough e estrelado por",
+   "depois": "é uma comédia de terror americana de 1941, sobre zumbis, dirigida por Jean Yarbrough e estrelada por",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-the-zombies",
+   "onde": "l/0",
+   "antes": " Junto com cenas voadoras, o uso de personagens zangados e esforços de pastelão foram justapostos com uma história de espião e zumbi.",
+   "depois": "",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "king-of-the-zombies",
+   "onde": "x/0/0",
+   "antes": "voando entre Cuba e Porto Rico está com pouco combustível e é explodido fora do curso por uma tempestade. O piloto, James \"Mac\" McCarthy, não pode pegar nenhuma transmissão de rádio sobre o Caribe, exceto por um sinal fraco. Depois de aterrissar em uma ilha remota, o passageiro Bill Summers e seu manobrista Jefferson Jackson, refugiam-se",
+   "depois": "que voa entre Cuba e Porto Rico, com pouco combustível, é desviado da rota por uma tempestade. O piloto, James \"Mac\" McCarthy, não consegue captar nenhuma transmissão de rádio no Caribe, exceto um sinal fraco. Depois de um pouso numa ilha remota, ele, o passageiro Bill Summers e o criado de Summers, Jefferson Jackson, refugiam-se",
+   "motivo": "tradução; falso sentido (valet)"
+  },
+  {
+   "id": "king-solomon-s-mines",
+   "onde": "l/0",
+   "antes": "O Rei Solomon's Mines é",
+   "depois": "King Solomon's Mines é",
+   "motivo": "título partido"
+  },
+  {
+   "id": "king-solomon-s-mines",
+   "onde": "l/1",
+   "antes": "Foi um sucesso comercial e crítico, ganhando Melhor Fotografia (Cor) e Melhor Edição de Filme no 23o Oscar, com uma indicação adicional para Melhor Filme.",
+   "depois": "Foi um sucesso de público e de crítica e ganhou os Oscars de Melhor Fotografia (em cores) e Melhor Montagem na 23ª cerimônia, além de uma indicação para Melhor Filme.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-solomon-s-mines",
+   "onde": "x/0/0",
+   "antes": "(era colonial Quênia)",
+   "depois": "(atual Quênia, então colônia)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-solomon-s-mines",
+   "onde": "x/0/0",
+   "antes": "Allan não tem utilidade para mulheres em um safári,",
+   "depois": "Allan não quer saber de mulheres num safári,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-solomon-s-mines",
+   "onde": "x/1/0",
+   "antes": "a MGM anunciou que havia comprado direitos de filme para o romance de Gaumont British, que havia produzido a adaptação de 1937.",
+   "depois": "a MGM anunciou ter comprado da Gaumont British, que produzira a adaptação de 1937, os direitos de filmagem do romance.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/0",
+   "antes": "O Reino de Pérgamo, o Reino de Pérgamo ou Reino de Átalo era um estado grego durante o período helenístico que governou grande parte da parte ocidental da Ásia Menor (agora Turquia) de sua capital, Pérgamo. Foi governado pela dinastia Attalid.",
+   "depois": "O Reino de Pérgamo, ou Reino Atálida, foi um Estado grego do período helenístico que governou, a partir de sua capital, Pérgamo, grande parte do oeste da Ásia Menor (atual Turquia). Foi governado pela dinastia atálida.",
+   "motivo": "repetição; tradução"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/1",
+   "antes": "O reino era um estado de amálgama que foi criado a partir do território governado por Lisímaco, um general de Alexandre, o Grande. Philetaerus, um dos tenentes de Lisímaco,",
+   "depois": "O reino foi um Estado remanescente, criado a partir do território governado por Lisímaco, um general de Alexandre, o Grande. Filetero, um dos lugares-tenentes de Lisímaco,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/1",
+   "antes": "O novo reino estava inicialmente em uma relação vassala de fidelidade nominal ao Império Selêucida,",
+   "depois": "No início, o novo reino era vassalo nominal do Império Selêucida,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/1",
+   "antes": "pela família extensa de Philetaerus",
+   "depois": "pela família extensa de Filetero",
+   "motivo": "nome"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/1",
+   "antes": "durante o período de 133 a 29 a.C..",
+   "depois": "entre 133 e 129 a.C.",
+   "motivo": "data errada (base e War of Aristonicus: 133–129 a.C.)"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "l/1",
+   "antes": "em 281 a.C..",
+   "depois": "em 281 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "kingdom-of-pergamon",
+   "onde": "f/Capital",
+   "antes": "Pergamon (modern-day Bergama, İzmir Province, Turkey)",
+   "depois": "Pérgamo (atual Bergama, província de Esmirna, Turquia)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/0/0",
+   "antes": "Originalmente publicado em dez conjuntos entre 1899 e 1904 e coletivamente em dois volumes em 1904, consiste em 100 impressões de vários organismos,",
+   "depois": "Publicado originalmente em dez fascículos entre 1899 e 1904 e reunido em dois volumes em 1904, o livro tem 100 pranchas de vários organismos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/0/0",
+   "antes": "Ao longo de sua carreira, mais de 1000 impressões foram produzidas com base nos esboços e aquarelas de Haeckel; muitas das melhores foram escolhidas para Kunstformen der Natur, traduzidas do esboço para a impressão pelo litógrafo Adolf Giltsch.",
+   "depois": "Ao longo da carreira de Haeckel, mais de mil gravuras foram feitas a partir de seus esboços e aquarelas; muitas das melhores foram escolhidas para Kunstformen der Natur e passadas do esboço para a gravura pelo litógrafo Adolf Giltsch.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/0/1",
+   "antes": "contendo apenas 30 impressões,",
+   "depois": "com apenas 30 pranchas,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/1/0",
+   "antes": "Os temas mais importantes das placas Kunstformen são simetria e nível de organização. Os sujeitos foram selecionados para incorporar estes ao máximo, desde os padrões de escala de peixes-caixa até as espirais de amonites até as simetrias perfeitas de geléias e microorganismos, enquanto as imagens que compõem cada placa são organizadas para o máximo impacto visual.",
+   "depois": "Os temas mais importantes das pranchas são a simetria e o nível de organização. Os seres retratados foram escolhidos para mostrá-los ao máximo, desde o desenho das escamas dos peixes-cofre e as espirais das amonites até as simetrias perfeitas das águas-vivas e dos microrganismos, e as imagens de cada prancha foram dispostas para causar o maior impacto visual.",
+   "motivo": "tradução literal (placas, geléias)"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/2/0",
+   "antes": "preenchendo a lacuna entre ciência e arte",
+   "depois": "aproximando a ciência e a arte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "x/2/0",
+   "antes": "a Bolsa de Commodities de Amsterdã",
+   "depois": "a Bolsa de Mercadorias de Amsterdã",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "f/Gênero",
+   "antes": "Não-ficção",
+   "depois": "Não ficção",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "kunstformen-der-natur",
+   "onde": "f/Publicação",
+   "antes": "Published in sets between 1899 and 1904; collectively in two volumes in 1904",
+   "depois": "Publicado em fascículos entre 1899 e 1904; reunido em dois volumes em 1904",
+   "motivo": "inglês"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "l/0",
+   "antes": "Ele nasceu em Hanover, Alemanha, mas viveu no exílio em 1937.",
+   "depois": "Nasceu em Hanôver, na Alemanha, mas a partir de 1937 viveu no exílio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "l/1",
+   "antes": "incluindo Dadaísmo, construtivismo",
+   "depois": "incluindo dadaísmo, construtivismo",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "l/1",
+   "antes": "Ele é mais famoso por suas colagens, chamado de \"Merz Pictures\".",
+   "depois": "É mais famoso por suas colagens, chamadas de \"quadros Merz\".",
+   "motivo": "inglês; concordância"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/0/h",
+   "antes": "Hanover.",
+   "depois": "Hanôver",
+   "motivo": "grafia; pontuação"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/0/0",
+   "antes": "em Hanover, na Rumannstraße No.2, agora No.8, o único filho de Eduard Schwitters e sua esposa Henriette (née Beckemeyer).",
+   "depois": "em Hanôver, no número 2 da Rumannstraße (hoje número 8), filho único de Eduard Schwitters e de sua mulher, Henriette (nascida Beckemeyer).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/0/0",
+   "antes": "algumas propriedades em Hanover,",
+   "depois": "alguns imóveis em Hanôver,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/0/0",
+   "antes": "mudou-se para Waldstraße",
+   "depois": "mudou-se para a Waldstraße",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/0/0",
+   "antes": "uma condição que o isentaria do serviço militar na Primeira Guerra Mundial até o final da guerra, quando o recrutamento foi afrouxado.",
+   "depois": "doença que o livrou do serviço militar na Primeira Guerra Mundial até perto do fim da guerra, quando as regras de recrutamento foram afrouxadas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/1/0",
+   "antes": "no outono de 1918. \"Lembro-me da noite em que ele se apresentou no Café des Westens. \"Sou pintor\", disse ele, \"e enfio minhas fotos juntas.\"",
+   "depois": "no outono de 1918.",
+   "motivo": "citação solta, sem autor e mal traduzida"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "f/Área",
+   "antes": "Dança, colagem",
+   "depois": "Dadaísmo, colagem",
+   "motivo": "tradução errada (Dada)"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "t",
+   "antes": "Laocoön e seus filhos",
+   "depois": "Laocoonte e seus filhos",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/0",
+   "antes": "A estátua de Laocoön e Seus Filhos, também chamada de Grupo Laocoön,",
+   "depois": "A estátua Laocoonte e seus filhos, também chamada de Grupo de Laocoonte,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/0",
+   "antes": "A estátua é provavelmente a mesma que Plínio, o Velho, o principal escritor romano de arte, atribuiu aos escultores gregos, mas não disse quando foi criada. Os números são quase em tamanho real, com todo o grupo medindo pouco mais de altura. A escultura retrata o padre troiano Laocoön",
+   "depois": "A estátua é muito provavelmente a mesma elogiada por Plínio, o Velho, o principal escritor romano sobre arte, que a atribuiu a escultores gregos, mas não disse quando foi criada. As figuras têm quase o tamanho natural, e o grupo inteiro mede pouco mais de 2 metros de altura. A escultura retrata o sacerdote troiano Laocoonte",
+   "motivo": "frase cortada (medida faltando, base); tradução"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/1",
+   "antes": "O Grupo Laocoön tem sido",
+   "depois": "O Grupo de Laocoonte tem sido",
+   "motivo": "nome"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/1",
+   "antes": "particularmente as sobrancelhas abauladas de Laoco Ín,",
+   "depois": "particularmente as sobrancelhas contraídas de Laocoonte,",
+   "motivo": "lixo"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/1",
+   "antes": "especialmente os de Laoco Ín,",
+   "depois": "especialmente o de Laocoonte,",
+   "motivo": "lixo"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/2",
+   "antes": "Plínio atribuiu o trabalho, então no palácio do imperador Tito,",
+   "depois": "Plínio atribuiu a obra, que na época estava no palácio do imperador Tito,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/2",
+   "antes": "Em grande estilo, é considerado",
+   "depois": "Pelo estilo, é considerado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/2",
+   "antes": "continuando o estilo Pergamene de cerca de dois séculos antes.",
+   "depois": "continuando o estilo de Pérgamo de cerca de dois séculos antes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/2",
+   "antes": "As datas sugeridas para a faixa de estátuas de 200 a.C. a 70 d.C., com uma data Julio-Claudiano (27 a.C. a 68 d.C.) agora sendo a opção preferida.",
+   "depois": "As datas propostas para a estátua vão de 200 a.C. a 70 d.C., e hoje se prefere uma data do período júlio-claudiano (27 a.C. a 68 d.C.).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "laocoon-and-his-sons",
+   "onde": "l/3",
+   "antes": "o grupo está faltando várias partes e sofreu várias modificações antigas, bem como restaurações desde a sua escavação.",
+   "depois": "faltam ao grupo várias partes, e ele sofreu modificações ainda na Antiguidade e restaurações desde a escavação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kurt-schwitters",
+   "onde": "x/1/0",
+   "antes": "Secessão de Hanover",
+   "depois": "Secessão de Hanôver",
+   "motivo": "grafia"
+  },
+  {
+   "id": "julius-nepos",
+   "onde": "l/2",
+   "antes": "reafirmar o controle imperial e autoridade na Gália, mas o Império Ocidental não poderia mais projetar força suficiente para deter conquistas visigóticas na região.",
+   "depois": "reafirmar o controle e a autoridade imperiais na Gália, mas o Império Ocidental já não tinha força suficiente para deter as conquistas visigodas na região.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/0",
+   "antes": "Lares (arcaico, singular) eram divindades guardiães",
+   "depois": "Os Lares (no singular, Lar) eram divindades guardiãs",
+   "motivo": "parêntese vazio; concordância"
+  },
+  {
+   "id": "lares",
+   "onde": "l/1",
+   "antes": "Acreditava-se que Lares observava, protegia e influenciava",
+   "depois": "Acreditava-se que os Lares observavam, protegiam e influenciavam",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/1",
+   "antes": "As estátuas de Lares foram colocadas na mesa durante as refeições da família;",
+   "depois": "Estátuas dos Lares eram colocadas à mesa durante as refeições da família;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/2",
+   "antes": "com divindades ancestrais, Penates domésticos e a lareira.",
+   "depois": "com divindades ancestrais, com os Penates domésticos e com a lareira.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/3",
+   "antes": "Lares é por vezes categorizado como deuses domésticos, mas alguns tinham domínios muito mais amplos. Estradas, estradas, estradas, agricultura, gado, cidades, cidades, o estado, e seus militares estavam todos sob a proteção de seu particular Lar ou Lares. Aqueles que protegiam os bairros locais (vici) estavam alojados nos santuários cruzados (Compitalia),",
+   "depois": "os Lares são às vezes classificados como deuses domésticos, mas alguns tinham domínios muito mais amplos. Estradas, agricultura, gado, cidades, o Estado e seu exército estavam todos sob a proteção de seu Lar ou de seus Lares particulares. Os que protegiam os bairros (vici) ficavam nos santuários das encruzilhadas,",
+   "motivo": "palavras repetidas; tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/3",
+   "antes": "Seus funcionários incluíam libertos e escravos, excluídos por status ou qualificações de propriedade da maioria dos escritórios administrativos e religiosos.",
+   "depois": "Entre seus oficiantes havia libertos e escravos, que, por sua condição ou por falta de bens, estavam excluídos da maioria dos cargos administrativos e religiosos.",
+   "motivo": "falso cognato (escritórios)"
+  },
+  {
+   "id": "lares",
+   "onde": "l/4",
+   "antes": "Lares tinha alcance e potência limitados",
+   "depois": "os Lares tinham alcance e poder limitados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lares",
+   "onde": "l/4",
+   "antes": "Por analogia, um romano de origem pode ser descrito como retornando (para o Lar). Apesar das proibições oficiais de cultos não-cristãos do final do século IV dC em diante, cultos não oficiais a Lares persistiram até pelo menos o início do século V dC.",
+   "depois": "Por analogia, dizia-se que um romano que voltava para casa retornava \"ao Lar\". Apesar das proibições oficiais aos cultos não cristãos a partir do fim do século 4 d.C., cultos não oficiais aos Lares persistiram pelo menos até o início do século 5 d.C.",
+   "motivo": "frase sem sentido; séculos"
+  },
+  {
+   "id": "latifundium",
+   "onde": "l/0",
+   "antes": "(do \"espacioso\" e \"fazenda, propriedade\")",
+   "depois": "(do latim latus, \"espaçoso\", e fundus, \"fazenda, propriedade\")",
+   "motivo": "palavras faltando"
+  },
+  {
+   "id": "latifundium",
+   "onde": "l/0",
+   "antes": "Egito, Noroeste da África e Hispania Baetica.",
+   "depois": "do Egito, do noroeste da África e da Hispânia Bética.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latifundium",
+   "onde": "l/1",
+   "antes": "a palavra foi emprestada em português (latifúndios) e espanhol",
+   "depois": "a palavra foi adotada pelo português (latifúndios) e pelo espanhol",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latifundium",
+   "onde": "l/1",
+   "antes": "conhecidas como fazenda (em português) ou fazenda (em espanhol), em seus impérios.",
+   "depois": "conhecidas como fazendas (em português) ou haciendas (em espanhol), em seus impérios.",
+   "motivo": "repetição errada"
+  },
+  {
+   "id": "latifundium",
+   "onde": "x/0/0",
+   "antes": "(o sul da Itália, incluindo Sicilia) e Hispania, foi o ager publicus (terra estatal) que foi confiscado de pessoas conquistadas a partir do século III aC. Até um terço da terra arável de uma nova província foi tomada para agri publici e depois dividida com pelo menos a ficção de um leilão competitivo para propriedades alugadas em vez de propriedade total.",
+   "depois": "(o sul da Itália, incluindo a Sicília) e na Hispânia, foi o ager publicus (terra do Estado), confiscado dos povos conquistados a partir do século 3 a.C. Até um terço da terra arável de uma nova província era tomado como terra pública e depois repartido, ao menos na aparência por meio de leilão, em propriedades arrendadas, e não vendidas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latifundium",
+   "onde": "x/1/0",
+   "antes": "No século VI, Cassiodoro foi capaz de aplicar sua própria latifúndios para apoiar seu Vivarium de curta duração no calcanhar da Itália.",
+   "depois": "No século 6, Cassiodoro usou seus próprios latifúndios para sustentar o Vivarium, de curta duração, que fundou no \"calcanhar\" da Itália.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "l/0",
+   "antes": "A ingênua loira de olhos azuis e a principal dama apareceram em mais de 50 papéis no cinema e permaneceram como favoritas da imprensa, com inúmeras capas de revistas.",
+   "depois": "Loira de olhos azuis, fez papéis de mocinha ingênua e de protagonista em mais de 50 filmes e foi uma das favoritas da imprensa, com inúmeras capas de revista.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "x/0/0",
+   "antes": "para os artistas de comédia John Hyams e Leila McIntyre, que atuaram como a dupla \"Hyams and McIntyre\" Sua mãe",
+   "depois": "filha dos comediantes John Hyams e Leila McIntyre, que se apresentavam como a dupla \"Hyams and McIntyre\". Sua mãe",
+   "motivo": "tradução"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "x/0/0",
+   "antes": "Eles podem ser vistos juntos em várias fotos de Hollywood,",
+   "depois": "Os dois podem ser vistos juntos em vários filmes de Hollywood,",
+   "motivo": "tradução errada (pictures = filmes)"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "x/1/0",
+   "antes": "depois de 12 anos atuando e atuando em 50 filmes,",
+   "depois": "depois de 12 anos de carreira e 50 filmes,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "f/Anos de atividade",
+   "antes": "1924–1939 (features film), film short (1946)",
+   "depois": "1924–1939 (longas-metragens); um curta-metragem (1946)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "leila-hyams",
+   "onde": "f/Cônjuge",
+   "antes": "Phil Berg (1927–1977, her death)",
+   "depois": "Phil Berg (1927–1977, morte dela)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "l/0",
+   "antes": "foi um ator, vaudevillian, cartunista político e conservacionista americano. Ele foi notável por interpretar",
+   "depois": "foi um ator, artista de vaudeville, cartunista político e conservacionista americano. Ficou conhecido por interpretar",
+   "motivo": "inglês"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "x/0/h",
+   "antes": "História antiga",
+   "depois": "Primeiros anos",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "x/0/0",
+   "antes": "Orgulhoso de sua herança,",
+   "depois": "Orgulhoso de suas origens,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "x/1/0",
+   "antes": "Quando uma equipe de filmagem filmou em Hilo, Havaí, em 1933, a cidade nomeou uma de suas imponentes árvores banyan em honra de Carrillo; a \"árvore Leo Carrillo\" ainda está lá hoje.",
+   "depois": "Quando uma equipe de cinema filmou em Hilo, no Havaí, em 1933, a cidade deu o nome de Carrillo a uma de suas imponentes figueiras-de-bengala; a \"árvore Leo Carrillo\" continua lá.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "f/Local da morte",
+   "antes": "Santa Monica",
+   "depois": "Santa Mônica",
+   "motivo": "grafia"
+  },
+  {
+   "id": "leo-carrillo",
+   "onde": "f/Ocupação",
+   "antes": "Ator, Vaudevillian, cartunista político, conservacionista",
+   "depois": "Ator, artista de vaudeville, cartunista político, conservacionista",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lictor",
+   "onde": "l/0",
+   "antes": "Um litor (possivelmente de Latina ligare, que significa \"ligar\")",
+   "depois": "Um lictor (possivelmente do latim ligare, \"atar\")",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lictor",
+   "onde": "x/0/0",
+   "antes": "Os lictores são ditos nas antigas fontes antiquárias para voltar ao período real.",
+   "depois": "Segundo as antigas fontes antiquárias, os lictores remontam ao período dos reis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lictor",
+   "onde": "x/0/0",
+   "antes": "Ele alegou que os enviados etruscos, numerando doze (um para cada cidade etrusca) presentearam o rei Lucius Tarquinius Priscus fasces - simbolizando a liderança militar das doze comunidades etruscas - em sua adesão. Com a aprovação do Senado, Tarquin então nomeou",
+   "depois": "Segundo ele, doze enviados etruscos (um para cada cidade etrusca) presentearam o rei Lúcio Tarquínio Prisco, quando subiu ao trono, com fasces, que simbolizavam a liderança militar das doze comunidades etruscas. Com a aprovação do Senado, Tarquínio nomeou então",
+   "motivo": "falso cognato (adesão); nomes"
+  },
+  {
+   "id": "lictor",
+   "onde": "x/0/0",
+   "antes": "A segunda é em Lívio, que atribui os primeiros lictores ao rei Rômulo. Livy também se alinha com uma origem etrusca, descartando a história variante que Rômulo nomeou um lítor para cada um dos doze pássaros que apareceram a ele em augúrio na fundação da cidade.",
+   "depois": "A segunda está em Tito Lívio, que atribui os primeiros lictores ao rei Rômulo. Lívio também se inclina para uma origem etrusca e descarta a versão segundo a qual Rômulo nomeou um lictor para cada um dos doze pássaros que lhe apareceram no augúrio da fundação da cidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lictor",
+   "onde": "x/1/0",
+   "antes": "Os litores eram retirados dos plebeus e, na literatura de elite, eram geralmente retratados como sendo retirados de baixo status. Mas eram todos cidadãos.",
+   "depois": "Os lictores eram recrutados entre os plebeus e, na literatura da elite, costumavam ser retratados como gente de condição baixa. Mas todos eram cidadãos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lila-lee",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema proeminente, principalmente uma senhora de destaque, do cinema mudo e eras de filmes de som precoce.",
+   "depois": "foi uma atriz de cinema de destaque, sobretudo como protagonista, na era do cinema mudo e no início do cinema falado.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "lila-lee",
+   "onde": "x/1/0",
+   "antes": "Lee era casado e divorciado três vezes.",
+   "depois": "Lee casou-se e divorciou-se três vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "lila-lee",
+   "onde": "x/1/0",
+   "antes": "Kirkwood pediu o divórcio em maio de 1930 por causa de sua deserção, o divórcio foi finalizado em agosto de 1931.",
+   "depois": "Kirkwood pediu o divórcio em maio de 1930, alegando que ela abandonara o lar; o divórcio saiu em agosto de 1931.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "lila-lee",
+   "onde": "x/1/0",
+   "antes": "um dramaturgo e roteirista altamente considerado,",
+   "depois": "um dramaturgo e roteirista muito respeitado,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "limelight",
+   "onde": "t",
+   "antes": "Limelight",
+   "depois": "Luzes da Ribalta",
+   "motivo": "título brasileiro (AdoroCinema, Filmow)"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/0",
+   "antes": "Limelight é um filme de comédia dramática americano de 1952",
+   "depois": "Luzes da Ribalta (Limelight) é uma comédia dramática americana de 1952,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/0",
+   "antes": "escrito, produzido, dirigido e estrelado por Charlie Chaplin, baseado em uma novela",
+   "depois": "escrita, produzida, dirigida e estrelada por Charlie Chaplin, baseada numa novela",
+   "motivo": "concordância"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/0",
+   "antes": "A partitura foi composta",
+   "depois": "A trilha foi composta",
+   "motivo": "tradução"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/1",
+   "antes": "O filme é estrelado por Chaplin como uma comediante lavada que salva uma dançarina suicida, interpretada por Claire Bloom, de se matar, e ambos tentam passar pela vida. Papéis adicionais são fornecidos por",
+   "depois": "Chaplin faz um comediante decadente que impede uma bailarina, interpretada por Claire Bloom, de se matar, e os dois tentam seguir adiante na vida. O elenco inclui ainda",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/1",
+   "antes": "Nas cenas de dança, Bloom é dobrado por Melissa Hayden.",
+   "depois": "Nas cenas de dança, Bloom é substituída por Melissa Hayden.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/2",
+   "antes": "Após o lançamento do filme, a recepção dos críticos foi dividida; foi fortemente boicotada nos Estados Unidos por causa das supostas simpatias comunistas de Chaplin, e falhou comercialmente. No entanto, o filme foi relançado nos Estados Unidos em 1972, que incluiu sua primeira exibição em Los Angeles. Isso permitiu que o filme de duas décadas estivesse em disputa para o 45o Oscar, onde Chaplin ganhou seu único Oscar competitivo.",
+   "depois": "Quando o filme foi lançado, a crítica se dividiu; nos Estados Unidos, ele sofreu forte boicote por causa das supostas simpatias comunistas de Chaplin e fracassou nas bilheterias. Em 1972, porém, foi relançado nos Estados Unidos, com sua primeira exibição em Los Angeles. Isso permitiu que o filme, feito duas décadas antes, concorresse ao 45º Oscar, no qual Chaplin ganhou seu único Oscar competitivo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "limelight",
+   "onde": "l/2",
+   "antes": "e alcançou um culto de seguidores.",
+   "depois": "e conquistou um público fiel.",
+   "motivo": "tradução"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "johnny-guitar",
+  "jonathan-hale",
+  "joyce-compton",
+  "judy-canova",
+  "julian-rivero",
+  "julius-nepos",
+  "june-duprez",
+  "kane-richmond",
+  "kareena-kapoor",
+  "karl-dane",
+  "kate-winslet",
+  "kent-smith",
+  "king-of-the-zombies",
+  "king-solomon-s-mines",
+  "kingdom-of-pergamon",
+  "kunstformen-der-natur",
+  "kurt-schwitters",
+  "laocoon-and-his-sons",
+  "lares",
+  "latifundium",
+  "leila-hyams",
+  "leo-carrillo",
+  "lictor",
+  "lila-lee",
+  "limelight"
+ ]
+}

@@ -1,0 +1,970 @@
+{
+ "edicoes": [
+  {
+   "id": "city-girl",
+   "onde": "l/0",
+   "antes": "Segue-se uma garçonete em Chicago",
+   "depois": "Conta a história de uma garçonete de Chicago",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/0",
+   "antes": "na peça \"A Tartaruga da Lama\" de Elliot Lester",
+   "depois": "na peça *The Mud Turtle*, de Elliot Lester",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/1",
+   "antes": "lançado em 1930 como um filme sonoro de parte do falante (agora perdido) devido à apatia do público para filmes mudos. Enquanto o filme part-talkie tem algumas sequências de fala, a maioria do filme apresenta uma partitura musical sincronizada com efeitos sonoros usando o processo de som-em-disco e som-em-filme.",
+   "depois": "lançado em 1930 como filme parcialmente falado (versão hoje perdida), por causa do desinteresse do público pelos filmes mudos. Embora a versão parcialmente falada tenha algumas sequências com diálogo, a maior parte do filme tem trilha musical sincronizada e efeitos sonoros, gravados pelos processos de som em disco e som na película.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/2",
+   "antes": "Depois que o local de filmagem foi concluído, filmagens internas foram realizadas em estúdios de som em Los Angeles.",
+   "depois": "Concluídas as filmagens externas, as cenas internas foram rodadas em estúdios de Los Angeles.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/2",
+   "antes": "A versão part-talkie do filme",
+   "depois": "A versão parcialmente falada do filme",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/3",
+   "antes": "os negativos originais da versão part-talkie foram destruídos em um incêndio no cofre da Fox Studios, e o filme foi posteriormente assumido como perdido.",
+   "depois": "os negativos originais da versão parcialmente falada foram destruídos em um incêndio num depósito da Fox, e o filme passou a ser dado como perdido.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/3",
+   "antes": "nas abóbadas da Fox por um arquivista do Museu de Arte Moderna, onde foi posteriormente exibida",
+   "depois": "nos depósitos da Fox por um arquivista do Museu de Arte Moderna de Nova York, onde foi exibida",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "l/4",
+   "antes": "o filme Dias do Céu (1978)",
+   "depois": "o filme *Days of Heaven* (1978)",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "city-girl",
+   "onde": "f/Duração",
+   "antes": "68 minutos (versão part-talkie), 89 minutos (versão silenciosa)",
+   "depois": "68 minutos (versão parcialmente falada), 89 minutos (versão muda)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "city-girl",
+   "onde": "f/Idioma",
+   "antes": "Filme sonoro (part-talkie), Intertítulos em inglês",
+   "depois": "Inglês (falas e intertítulos)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claire-mcdowell",
+   "onde": "l/0",
+   "antes": "atriz americana da era do silêncio",
+   "depois": "atriz americana do cinema mudo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "claire-mcdowell",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "claire-mcdowell",
+   "onde": "x/1/0",
+   "antes": "de 1906 até sua morte em 1937",
+   "depois": "de 1906 até a morte dele, em 1937",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/0",
+   "antes": "(estrategos)",
+   "depois": "(estratego)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/0",
+   "antes": "a obter poder de fora da elite estabelecida",
+   "depois": "a chegar ao poder vindo de fora da elite tradicional",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/1",
+   "antes": "no Debate Mitileneano, e na fracassada",
+   "depois": "no debate sobre Mitilene e na fracassada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/2",
+   "antes": "o historiador e colega geral em Anfípolis Tucídides e o dramaturgo Aristófanes - que",
+   "depois": "o historiador Tucídides, também general ateniense em Anfípolis, e o dramaturgo Aristófanes, que",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/2",
+   "antes": "Continua a haver um debate ativo dentro da bolsa histórica sobre Cleon",
+   "depois": "Ainda há um debate vivo entre os historiadores sobre Cleon",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/2",
+   "antes": "que suas representações dele foram",
+   "depois": "que os retratos que fizeram dele foram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleon",
+   "onde": "l/2",
+   "antes": "a veracidade do retrato de Cleon de Tucídides e Aristófanes",
+   "depois": "a veracidade do retrato de Cleon feito por Tucídides e Aristófanes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleon",
+   "onde": "f/Morte",
+   "antes": "422 BC",
+   "depois": "422 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cliff-edwards",
+   "onde": "l/0",
+   "antes": "foi um cantor, músico e ator pop americano",
+   "depois": "foi um cantor, músico e ator americano de música popular",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cliff-edwards",
+   "onde": "l/0",
+   "antes": "especializando-se em interpretações jazzísticas de padrões pop e músicas novas",
+   "depois": "especializando-se em versões com sabor de jazz de clássicos da canção popular e de canções humorísticas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cliff-edwards",
+   "onde": "l/0",
+   "antes": "Mais tarde em sua carreira, ele apareceu em filmes e fez vozes para desenhos animados, e é bem lembrado como a voz de Jiminy Cricket em Pinóquio de Walt Disney (1940) (apresentando o padrão \"Quando você deseja uma estrela\") e Fun and Fancy Free (1947), e Dandy Crow em Dumbo de Walt Disney (1941).",
+   "depois": "Mais tarde, atuou em filmes e fez vozes para desenhos animados. É lembrado como a voz do Grilo Falante em *Pinóquio* (1940), de Walt Disney, em que canta \"When You Wish Upon a Star\", e em *Fun and Fancy Free* (1947), e como a voz do chefe dos corvos em *Dumbo* (1941), também de Disney.",
+   "motivo": "título de canção inventado; nome do personagem"
+  },
+  {
+   "id": "composite-order",
+   "onde": "t",
+   "antes": "Ordem composta",
+   "depois": "Ordem compósita",
+   "motivo": "termo usual em português"
+  },
+  {
+   "id": "composite-order",
+   "onde": "l/0",
+   "antes": "A ordem composta é uma ordem mista, combinando os volutes da capital da ordem jônica com as folhas de acanto da ordem coríntia. Em muitas versões, os volutes de ordem composta são maiores, no entanto, e geralmente há algum ornamento colocado centralmente entre os volutes. A coluna da ordem composta é tipicamente de dez diâmetros de altura, embora com todas as ordens estes detalhes possam ser ajustados pelo arquiteto para edifícios particulares. A ordem composta é essencialmente tratada como coríntio, exceto pela capital, sem diferenças consistentes com a acima ou abaixo da capital.",
+   "depois": "A ordem compósita é uma ordem mista, que combina as volutas do capitel jônico com as folhas de acanto da ordem coríntia. Em muitas versões, porém, as volutas compósitas são maiores, e costuma haver algum ornamento no centro, entre elas. A coluna compósita tem em geral altura igual a dez vezes o seu diâmetro, embora, como em todas as ordens, o arquiteto possa ajustar esses detalhes em cada edifício. Fora o capitel, a ordem compósita é tratada essencialmente como a coríntia, sem diferenças constantes nas partes acima ou abaixo dele.",
+   "motivo": "capital = capitel; frases sem sentido"
+  },
+  {
+   "id": "composite-order",
+   "onde": "l/1",
+   "antes": "A ordem composta não é encontrada na arquitetura grega antiga e até o Renascimento não foi classificado como uma ordem separada. Em vez disso, era considerado como uma forma imperial romana da ordem coríntia. Embora o Arco de Tito, no fórum em Roma e construído em 82 d.C.,",
+   "depois": "A ordem compósita não existe na arquitetura grega antiga e só no Renascimento passou a ser classificada como ordem à parte. Antes, era considerada uma forma romana imperial da ordem coríntia. Embora o Arco de Tito, no Fórum Romano, construído em 82 d.C.,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "composite-order",
+   "onde": "l/1",
+   "antes": "o mesmo tempo em que a versão romana de Corinto estava sendo estabelecida.\"",
+   "depois": "na mesma época em que se firmava a versão romana do coríntio\".",
+   "motivo": "Corinto = ordem coríntia"
+  },
+  {
+   "id": "composite-order",
+   "onde": "l/2",
+   "antes": "Com a ordem toscana, uma versão simplificada da ordem dórica, também encontrada na arquitetura romana antiga, mas não incluída por Vitruvius em suas três ordens, o Composite foi adicionado por escritores renascentistas para fazer cinco ordens clássicas. Sebastiano Serlio (1475-1554) publicou seu livro I Sette libri dell'architettura em 1537, no qual ele foi o segundo a mencionar a ordem Composite como sua própria ordem e não apenas como uma evolução da ordem coríntia como sugerido anteriormente por Leon Battista Alberti. Leon Battista Alberti em seu De re aedificatoria (Inglês: Sobre a Arte de Construir) menciona a ordem Composite, chamando-a de \"Itálico\".",
+   "depois": "Junto com a ordem toscana, versão simplificada da dórica, também presente na arquitetura romana antiga, mas não incluída por Vitrúvio entre suas três ordens, a compósita foi acrescentada pelos escritores do Renascimento, formando as cinco ordens clássicas. Sebastiano Serlio (1475-1554) publicou em 1537 seu livro *I sette libri dell'architettura*, no qual foi o segundo a tratar a compósita como ordem própria, e não apenas como evolução da coríntia. Antes dele, Leon Battista Alberti, em seu *De re aedificatoria* (Da arte de construir), já mencionava a ordem compósita, chamando-a de \"itálica\".",
+   "motivo": "inglês; frases confusas"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "t",
+   "antes": "Reformas constitucionais de Sulla",
+   "depois": "Reformas constitucionais de Sula",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/0",
+   "antes": "promulgadas por Lúcio Cornélio Sula (o ditador romano)",
+   "depois": "promulgadas pelo ditador romano Lúcio Cornélio Sula",
+   "motivo": "tradução"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/0",
+   "antes": "vitoriosos principalmente devido à sua concessão imediata ao objetivo de guerra dos italianos de obter a cidadania romana. A ditadura de Sulla seguiu mais agitação doméstica após a guerra e foi o ponto culminante dessa tendência de violência, com seu exército liderando Roma pela segunda vez em uma década e purgando seus oponentes do corpo político em proscrições sangrentas.",
+   "depois": "e venceram sobretudo por terem logo concedido aos italianos o que eles buscavam com a guerra: a cidadania romana. A ditadura de Sula veio depois de novas agitações internas no pós-guerra e foi o auge dessa escalada de violência: seu exército marchou sobre Roma pela segunda vez em uma década, e ele eliminou os adversários da vida política em sangrentas proscrições.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/1",
+   "antes": "Após a guerra civil de Sulla",
+   "depois": "Após a guerra civil de Sula",
+   "motivo": "tradução"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/1",
+   "antes": "Sulla tentou resolver essa crise embarcando em um grande programa de reforma inaugurando o que ele via como uma \"nova república\" capacitando magistrados, mantendo-os responsáveis perante a lei imposta por tribunais permanentes (com um senado maior para fornecer júris para esses tribunais).",
+   "depois": "Sula tentou resolver a crise com um amplo programa de reformas, que inaugurava o que ele via como uma \"nova república\": dava mais poder aos magistrados, mas os mantinha sujeitos à lei, aplicada por tribunais permanentes (com um senado ampliado para fornecer os jurados desses tribunais).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/2",
+   "antes": "Sua constituição seria praticamente revogada",
+   "depois": "Sua constituição seria em grande parte revogada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/2",
+   "antes": "As marchas de Sulla sobre Roma",
+   "depois": "As marchas de Sula sobre Roma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/2",
+   "antes": "um conjunto de reformas dadas por um legislador",
+   "depois": "um conjunto de reformas impostas por um legislador",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "l/0",
+   "antes": "Forma uma fonte autorizada para documentar a epigrafia sobrevivente da antiguidade clássica. Inscrições públicas e pessoais iluminam",
+   "depois": "É uma fonte de referência para documentar as inscrições que restaram da Antiguidade clássica. Inscrições públicas e pessoais esclarecem",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "l/1",
+   "antes": "e é a primeira e maior organização visando uma pesquisa abrangente.",
+   "depois": "e foi a primeira e é a maior iniciativa dedicada a um levantamento completo dessas inscrições.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "x/0/h",
+   "antes": "Apontar",
+   "depois": "Objetivo",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "x/0/0",
+   "antes": "Os volumes anteriores coletavam",
+   "depois": "Os primeiros volumes reuniram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "x/0/0",
+   "antes": "A linguagem do CIL é latim.",
+   "depois": "O texto do CIL é escrito em latim.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "x/1/h",
+   "antes": "Indexar",
+   "depois": "",
+   "motivo": "seção vazia: lista não existe"
+  },
+  {
+   "id": "corpus-inscriptionum-latinarum",
+   "onde": "x/1/0",
+   "antes": "Lista de volumes com a data da primeira publicação.",
+   "depois": "",
+   "motivo": "seção vazia: lista não existe"
+  },
+  {
+   "id": "craig-stevens",
+   "onde": "l/0",
+   "antes": "mais conhecido por seu papel de protagonista na televisão como detetive particular Peter Gunn de 1958 a 1961.",
+   "depois": "mais conhecido por ter vivido na televisão o detetive particular Peter Gunn, de 1958 a 1961.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "craig-stevens",
+   "onde": "x/0/0",
+   "antes": "filho de Marie e do pai Gail Shikles, um professor do ensino médio",
+   "depois": "filho de Marie e de Gail Shikles, professor do ensino médio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "craig-stevens",
+   "onde": "x/0/1",
+   "antes": "Stevens inicialmente estudou odontologia na Universidade do Kansas, e depois se formou em teatro na Universidade do Kansas em Lawrence.",
+   "depois": "Stevens estudou primeiro odontologia na Universidade do Kansas, em Lawrence, e depois se formou em teatro na mesma universidade.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "craig-stevens",
+   "onde": "x/1/0",
+   "antes": "ele serviu na Unidade de Filme do Corpo de Ar dos Estados Unidos, com sede em Culver City, Califórnia, atuando em filmes de propaganda e treinamento. Essa unidade veio a ser conhecida como \"Os Comandos da Cidade de Culver\".",
+   "depois": "ele serviu na unidade de cinema da Aviação do Exército dos Estados Unidos, com sede em Culver City, Califórnia, atuando em filmes de propaganda e de treinamento. A unidade ficou conhecida como \"os Comandos de Culver City\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "creighton-hale",
+   "onde": "x/1/1",
+   "antes": "co-estrelando em revivals de Little Old New York de Rida Johnson Young e Just Supply de A.E. Thomas - e co-autor de duas peças nunca produzidas.",
+   "depois": "contracenando em remontagens de *Little Old New York*, de Rida Johnson Young, e *Just Supply*, de A. E. Thomas - e escreveram juntos duas peças que nunca foram montadas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "creighton-hale",
+   "onde": "x/1/2",
+   "antes": "seus restos mortais foram cremados na Capela dos Pinheiros, e suas cinzas foram trazidas para descansar no Cemitério Duncans Mills",
+   "depois": "seu corpo foi cremado no crematório Chapel of the Pines, e as cinzas foram depositadas no Cemitério de Duncans Mills",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "creighton-hale",
+   "onde": "f/Local de nascimento",
+   "antes": "County Cork, Irlanda",
+   "depois": "Condado de Cork, Irlanda",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cullen-landis",
+   "onde": "x/0/0",
+   "antes": "era o meio de três irmãos (dois filhos e uma filha) criados por Lulan e Margaret (nascida Cullen) Landis em Nashville, Tennessee, onde seu pai apoiou sua família como corretor de bolsa. Quando garoto, James era um entusiasta de trem e sonhava em ser engenheiro ferroviário. Embora a ambição tenha desaparecido, seu interesse em ferrovias não, e alguns anos depois ele ajudou a projetar para si mesmo um trem modelo movido a vapor. Cullen começou a trabalhar na indústria cinematográfica aos 18 anos, quando sua irmã mais velha, Margaret Landis, apareceu em seu primeiro filme.",
+   "depois": "era o do meio de três irmãos (dois meninos e uma menina), filhos de Lulan e Margaret (nascida Cullen) Landis, criados em Nashville, Tennessee, onde o pai sustentava a família como corretor da bolsa. Quando garoto, James era apaixonado por trens e sonhava ser maquinista. A ambição passou, mas o interesse por ferrovias ficou, e anos depois ele ajudou a projetar para si um trem em miniatura movido a vapor. Cullen começou a trabalhar no cinema aos 18 anos, quando a irmã mais velha, Margaret Landis, atuou em seu primeiro filme.",
+   "motivo": "falsos cognatos (apoiou, engenheiro ferroviário)"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "t",
+   "antes": "Cyrus, o Jovem",
+   "depois": "Ciro, o Jovem",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "l/0",
+   "antes": "Ele governou como sátrapa de Lydia e Ionia de 408 a 401 a.C.. Filho de Dario II e Parysatis,",
+   "depois": "Foi sátrapa da Lídia e da Jônia de 408 a 401 a.C. Filho de Dario II e Parisátide,",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "l/1",
+   "antes": "A história de Ciro e do retiro de seus mercenários gregos é contada por Xenofonte em sua Anabasis. Outro relato, provavelmente de Sofeneto de Estímulo, foi usado por Éforo. Mais informações estão contidas nos trechos do médico de Artaxerxes II, Ctesias, de Photius; Vidas de Plutarco de Artaxerxes II e Lysander; e História da Guerra do Peloponeso de Tucídides. Estas são as únicas fontes de informação sobre Cyrus, o Jovem.",
+   "depois": "A história de Ciro e da retirada de seus mercenários gregos é contada por Xenofonte na *Anábase*. Outro relato, provavelmente de Sofeneto de Estínfalo, foi usado por Éforo. Há mais informações nos trechos da obra de Ctésias, médico de Artaxerxes II, preservados por Fócio; nas *Vidas* de Artaxerxes II e de Lisandro, de Plutarco; e na *História da Guerra do Peloponeso*, de Tucídides. Essas são as únicas fontes sobre Ciro, o Jovem.",
+   "motivo": "nomes em inglês; Estímulo = Estínfalo"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "x/0/0",
+   "antes": "nasceu após a ascensão de seu pai em 424 a.C.. Ele tinha um irmão mais velho, Arsicas (cujo nome mudou para Artaxerxes II quando subiu ao trono)",
+   "depois": "nasceu depois que o pai subiu ao trono, em 424 a.C. Tinha um irmão mais velho, Arsicas (que adotou o nome de Artaxerxes II ao subir ao trono)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "x/0/0",
+   "antes": "Sobre a infância de Cyrus, Plutarco",
+   "depois": "Sobre a infância de Ciro, Plutarco",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "x/0/0",
+   "antes": "Artaxerxes, do outro lado, era mais gentil em tudo, e de uma natureza mais produtiva e suave em sua ação.\"",
+   "depois": "Artaxerxes, por outro lado, era mais brando em tudo, de natureza mais dócil e suave em suas ações.\"",
+   "motivo": "yielding = dócil"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "f/Nascimento",
+   "antes": "after 424 BC",
+   "depois": "depois de 424 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "f/Morte",
+   "antes": "3 September, 401 BC",
+   "depois": "3 de setembro de 401 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cyrus-the-younger",
+   "onde": "f/Cônjuge",
+   "antes": "Aspasia of Phocaea",
+   "depois": "Aspásia de Foceia",
+   "motivo": "inglês"
+  },
+  {
+   "id": "dale-evans",
+   "onde": "x/0/0",
+   "antes": "em Uvalde, Texas, para Bettie Sue Wood e T. Hillman Smith. Ela foi criada na Itália, Texas.",
+   "depois": "em Uvalde, Texas, filha de Bettie Sue Wood e T. Hillman Smith. Foi criada na cidade de Italy, no Texas.",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "dale-evans",
+   "onde": "x/1/0",
+   "antes": "que levou a um teste de tela e contrato",
+   "depois": "que lhe valeu um teste de cinema e um contrato",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dale-evans",
+   "onde": "x/1/0",
+   "antes": "Ela ganhou exposição no rádio como a cantora por um tempo no show Edgar Bergen / Charlie McCarthy. De 1936 a 1938, ela conseguiu um emprego como cantora para Dallas, Texas, estação de rádio WFAA.",
+   "depois": "Ganhou projeção no rádio como cantora, por um tempo, do programa de Edgar Bergen e Charlie McCarthy. De 1936 a 1938, foi cantora da rádio WFAA, de Dallas, Texas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dale-evans",
+   "onde": "f/Local da morte",
+   "antes": "Vale Apple, Califórnia",
+   "depois": "Apple Valley, Califórnia",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "dale-evans",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, cantora, compositora, artista de gravação",
+   "depois": "Atriz, cantora, compositora",
+   "motivo": "tradução"
+  },
+  {
+   "id": "damnatio-memoriae",
+   "onde": "l/0",
+   "antes": "deve ser excluída das contas oficiais",
+   "depois": "deve ser excluída dos registros oficiais",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "damnatio-memoriae",
+   "onde": "l/0",
+   "antes": "Há e tem havido muitas rotas para incluir a destruição de representações, a remoção de nomes de inscrições e documentos, e até mesmo reescritas em larga escala da história.",
+   "depois": "Isso já foi feito de muitas maneiras, como a destruição de imagens, a remoção de nomes de inscrições e documentos e até a reescrita da história em larga escala.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "damnatio-memoriae",
+   "onde": "x/0/0",
+   "antes": "(lit. \"Uma Dissertação Legal sobre a Condenação da Memória, conhecida pelos Superiores, na Filureia Mais Flaurishing\".",
+   "depois": "(literalmente, \"Dissertação jurídica sobre a condenação da memória, com o conhecimento dos superiores, na floridíssima Filureia\").",
+   "motivo": "inglês e parêntese aberto"
+  },
+  {
+   "id": "damnatio-memoriae",
+   "onde": "x/1/0",
+   "antes": "onde conservavam inscrições relativas a um conflito com outra cidade-estado, Umma, não menciona o governante de Umma, mas o descreve como \"o homem de Umma\".",
+   "depois": "onde as inscrições preservadas sobre um conflito com outra cidade-estado, Umma, não dizem o nome do governante de Umma e o chamam apenas de \"o homem de Umma\".",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "daniel-day-lewis",
+   "onde": "l/0",
+   "antes": "ele é mais conhecido por seu método intenso de atuação retratado com personagens excêntricos em filmes de autor. Ele é o destinatário de inúmeros prêmios, incluindo um recorde de três Oscars de Melhor Ator, bem como quatro BAFTAs, e dois Globo de Ouro. Em 2014, Day-Lewis recebeu um título de cavaleiro por serviços ao drama.",
+   "depois": "é conhecido pela entrega intensa ao método de interpretação, com que dá vida a personagens excêntricos em filmes de autor. Recebeu inúmeros prêmios, entre eles um recorde de três Oscars de melhor ator, quatro BAFTAs e dois Globos de Ouro. Em 2014, foi sagrado cavaleiro por serviços às artes dramáticas.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "daniel-day-lewis",
+   "onde": "l/1",
+   "antes": "conhecido por sua devoção constante e pesquisa de seus papéis.",
+   "depois": "conhecido pela dedicação incansável e pela pesquisa minuciosa de seus papéis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "daniel-day-lewis",
+   "onde": "l/2",
+   "antes": "Day-Lewis mudou entre o teatro e o cinema durante a maior parte dos anos 80, juntando-se à Royal Shakespeare Company e interpretando Romeo Montague em Romeu e Julieta e Flute em Sonho de uma Noite de Verão. Ele interpretou o papel-título em Hamlet no Teatro Nacional em Londres em 1989, ele deixou o palco no meio de uma performance depois de quebrar durante uma cena onde o fantasma do pai de Hamlet aparece diante dele - esta foi sua última aparição no palco. Depois de apoiar papéis no cinema em Gandhi (1982) e The Bounty (1984), ele ganhou elogios por suas performances inovadoras em My Beautiful Laundrette (1985), A Room with a View (1985) e The Unbearable Lightness of Being (1988).",
+   "depois": "Day-Lewis alternou teatro e cinema durante a maior parte dos anos 1980: entrou para a Royal Shakespeare Company e interpretou Romeu em *Romeu e Julieta* e Flauta em *Sonho de uma Noite de Verão*. Fez o papel-título de *Hamlet* no Teatro Nacional, em Londres, em 1989, mas deixou o palco no meio de uma récita depois de desabar emocionalmente na cena em que o fantasma do pai de Hamlet lhe aparece; foi sua última aparição no teatro. Depois de papéis coadjuvantes no cinema em *Gandhi* (1982) e *The Bounty* (1984), foi elogiado por atuações marcantes em *My Beautiful Laundrette* (1985), *A Room with a View* (1985) e *The Unbearable Lightness of Being* (1988).",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "daniel-day-lewis",
+   "onde": "l/3",
+   "antes": "Outros filmes notáveis incluem The Last of the Mohicans (1992), A Era da Inocência (1993), O Crucible (1996) e The Boxer (1997). Ele se aposentou de atuar duas vezes, de 1997 a 2000, quando assumiu uma nova profissão como aprendiz de sapateiro na Itália, e de 2017 a 2024. Em 2025, ele estrelou e co-escreveu Anemone, dirigido por seu filho Ronan.",
+   "depois": "Outros filmes de destaque são *The Last of the Mohicans* (1992), *A Era da Inocência* (1993), *The Crucible* (1996) e *The Boxer* (1997). Afastou-se da atuação duas vezes: de 1997 a 2000, quando foi aprendiz de sapateiro na Itália, e de 2017 a 2024. Em 2025, estrelou *Anemone*, dirigido pelo filho Ronan, e foi coautor do roteiro.",
+   "motivo": "título misto; frase confusa [conferente: sem acrescentar fato sobre coautoria]"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "l/0",
+   "antes": "o \"Mestre da emoção\"",
+   "depois": "o \"Mestre do suspense\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "l/1",
+   "antes": "composta por O Pássaro com a Plumagem de Cristal (1970), O Gato das Nove Caudas (1971) e Quatro Moscas em Veludo Cinzento (1971); sua trilogia \"Três Mães\", composta por Suspiria (1977), Inferno (1980) e A Mãe das Lágrimas (2007); e seus filmes independentes Deep Red (1975), Tenebrae (1982). Ele também co-escreveu o roteiro de Once Upon a Time in the West (1968) de Sergio Leone e co-produziu Dawn of the Dead (1978), de George A. Romero, além de editar e marcar a versão européia do último filme.",
+   "depois": "composta por *O Pássaro das Plumas de Cristal* (1970), *O Gato de Nove Caudas* (1971) e *4 mosche di velluto grigio* (1971); a trilogia \"Três Mães\", composta por *Suspiria* (1977), *Inferno* (1980) e *O Retorno da Maldição: A Mãe das Lágrimas* (2007); e filmes avulsos como *Prelúdio para Matar* (1975) e *Tenebre* (1982). Também escreveu, com outros, o argumento de *Era uma Vez no Oeste* (1968), de Sergio Leone, e coproduziu *Despertar dos Mortos* (1978), de George A. Romero, além de montar e cuidar da trilha sonora da versão europeia deste último.",
+   "motivo": "títulos literais inventados (conferidos na pt.wikipedia); scoring = trilha"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "x/1/0",
+   "antes": "Enquanto ainda trabalhava na Paese Sera,",
+   "depois": "Enquanto ainda trabalhava no jornal *Paese Sera*,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "x/1/0",
+   "antes": "Seu primeiro roteiro produzido foi de 1966, \"Perdão, Você É Para ou Contra?\", uma comédia",
+   "depois": "Seu primeiro roteiro filmado foi *Scusi, lei è favorevole o contrario?* (1966), comédia",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "x/1/0",
+   "antes": "Um de seus trabalhos mais notáveis durante este período foi como o escritor de histórias (com Bernardo Bertolucci) de Sergio Leone Spaghetti épico ocidental Era uma vez no Ocidente (1968).",
+   "depois": "Um de seus trabalhos mais notáveis nesse período foi o argumento, escrito com Bernardo Bertolucci, do épico faroeste italiano *Era uma Vez no Oeste* (1968), de Sergio Leone.",
+   "motivo": "frase sem sentido; título"
+  },
+  {
+   "id": "dario-argento",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, roteirista, produtor de filmes, editor de filmes, compositor, ator",
+   "depois": "Diretor de cinema, roteirista, produtor, montador, compositor, ator",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-wayne",
+   "onde": "l/0",
+   "antes": "Ele recebeu dois prêmios Tony, Melhor Ator em um Musical para o Arco-Íris de Finian e Melhor Ator em uma peça para The Teahouse of the August Moon, com uma terceira indicação para o Happy Time.",
+   "depois": "Recebeu dois prêmios Tony, o de melhor ator em musical por *Finian's Rainbow* e o de melhor ator em peça por *The Teahouse of the August Moon*, além de uma terceira indicação por *The Happy Time*.",
+   "motivo": "título traduzido; 'para' por 'por'"
+  },
+  {
+   "id": "david-wayne",
+   "onde": "x/0/0",
+   "antes": "(née Mason)",
+   "depois": "(nascida Mason)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-wayne",
+   "onde": "x/0/1",
+   "antes": "Wayne frequentou a Universidade de Michigan Ocidental por dois anos antes de trabalhar como estatístico em Cleveland. Começou a atuar no teatro de repertório Shakesperean de Cleveland em 1936.",
+   "depois": "Wayne estudou dois anos na Universidade Western Michigan antes de trabalhar como estatístico em Cleveland. Começou a atuar em 1936 na companhia shakespeariana de repertório de Cleveland.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-wayne",
+   "onde": "x/1/0",
+   "antes": "Wayne era casado com Jane Gordon em 1941 e tinha duas filhas e um filho. Em agosto de 1970, seu filho desapareceu e foi presumido afogado",
+   "depois": "Wayne casou-se com Jane Gordon em 1941; tiveram duas filhas e um filho. Em agosto de 1970, o filho desapareceu e foi dado como afogado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-wayne",
+   "onde": "x/1/0",
+   "antes": "filha da vocalista de ópera Jeanne Gordon",
+   "depois": "filha da cantora de ópera Jeanne Gordon",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "l/0",
+   "antes": "Day the World Ended é um filme",
+   "depois": "*Day the World Ended* é um filme",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "l/0",
+   "antes": "como uma dupla característica com O Fantasma de 10.000 Ligas.",
+   "depois": "em programa duplo com *The Phantom from 10,000 Leagues*.",
+   "motivo": "double feature; título inventado"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "l/1",
+   "antes": "em um cientista heróico que, com um pequeno grupo de outros sobreviventes, enfrenta uma mutação radioativa",
+   "depois": "em um cientista heroico que, com um pequeno grupo de sobreviventes, enfrenta um mutante radioativo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "x/0/0",
+   "antes": "cercado por penhascos de chumbo",
+   "depois": "cercado por penhascos que contêm chumbo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "x/0/0",
+   "antes": "Louise está noiva para se casar, mas o noivo dela está desaparecido.",
+   "depois": "Louise está noiva, mas o noivo desapareceu.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "f/Produção",
+   "antes": "Roger Corman Alex Gordon (exec. prod.)",
+   "depois": "Roger Corman, Alex Gordon (produtor executivo)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "f/Elenco",
+   "antes": "Richard Denning Lori Nelson Adele Jergens Mike Connors Paul Birch Raymond Hatton",
+   "depois": "Richard Denning, Lori Nelson, Adele Jergens, Mike Connors, Paul Birch, Raymond Hatton",
+   "motivo": "tradução"
+  },
+  {
+   "id": "day-the-world-ended",
+   "onde": "f/Fotografia",
+   "antes": "Jockey Arthur Feindel (as Jock Feindel)",
+   "depois": "Jockey Arthur Feindel (creditado como Jock Feindel)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "delta-letter",
+   "onde": "l/0",
+   "antes": "Delta (parte superior é, minúscula é;, délta, ) é a quarta letra do alfabeto grego. No sistema de numerais gregos, tem um valor de quatro. Foi derivado da letra fenícia Dalet é. Cartas que vêm do delta incluem o latim D e o cirílico é.",
+   "depois": "Delta (maiúscula Δ, minúscula δ; em grego, délta) é a quarta letra do alfabeto grego. No sistema grego de numeração, vale quatro. Deriva da letra fenícia dálete. Do delta vieram o D latino e o Д cirílico.",
+   "motivo": "caracteres perdidos; cartas = letras"
+  },
+  {
+   "id": "delta-letter",
+   "onde": "l/1",
+   "antes": "Um delta do rio (originalmente, o delta do rio Nilo) é nomeado assim porque sua forma se aproxima do delta da letra maiúscula triangular.",
+   "depois": "O delta de um rio (originalmente, o delta do Nilo) tem esse nome porque sua forma lembra o triângulo da letra delta maiúscula.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "delta-letter",
+   "onde": "x/0/0",
+   "antes": "delta representava uma plosiva dentária. Em grego moderno, representa uma fricativa dentária, como a \"th\" em \"that\", \"this\", ou \"though\" (enquanto em palavras estrangeiras é transcrito como é, nt).",
+   "depois": "delta representava uma consoante oclusiva dental (som de d). Em grego moderno, representa uma fricativa dental, como o \"th\" do inglês em \"that\", \"this\" ou \"though\" (já o som de d de palavras estrangeiras costuma ser escrito ντ, nt).",
+   "motivo": "caractere perdido [conferente: base diz \"while\", não \"por isso\"]"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/0",
+   "antes": "Seus elogios incluem um Globo de Ouro, um Prêmio de Escolha dos Críticos, e um Prêmio de Ator, e indicações para um Oscar, um Oscar da Academia Britânica, e um Prêmio Emmy Primetime. Em 2025, ela apareceu no Times 100 pessoas mais influentes da lista mundial, e recebeu uma estrela na Calçada da Fama de Hollywood naquele ano.",
+   "depois": "Entre seus prêmios estão um Globo de Ouro, um Critics' Choice e um Actor Award (do sindicato dos atores), além de indicações ao Oscar, ao BAFTA e ao Emmy. Em 2025, entrou na lista das 100 pessoas mais influentes do mundo da revista *Time* e recebeu uma estrela na Calçada da Fama de Hollywood.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/1",
+   "antes": "Depois de deixar o show em 1983",
+   "depois": "Depois de deixar a novela em 1983",
+   "motivo": "tradução"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/1",
+   "antes": "Ela surgiu como uma estrela com seu retrato de uma namorada de luto no filme de romance Ghost (1990)",
+   "depois": "Tornou-se estrela com o papel de uma moça que perde o namorado no romance *Ghost* (1990)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/1",
+   "antes": "e recebeu uma então sem precedentes para estrelar Striptease (1996). Sua produção diminuiu significativamente depois de The Scarlet Letter (1995), The Juror (1996) e G.I. Jane (1997) caiu abaixo das expectativas comerciais.",
+   "depois": "e recebeu um cachê então sem precedentes para estrelar *Striptease* (1996). Seu ritmo de trabalho diminuiu bastante depois que *The Scarlet Letter* (1995), *The Juror* (1996) e *G.I. Jane* (1997) ficaram abaixo das expectativas comerciais.",
+   "motivo": "palavra faltando; frase truncada"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/2",
+   "antes": "Moore tem esporadicamente desempenhado papéis principais em filmes de arte; papéis de apoio em Charlie's Angels: Full Throttle (2003), Bobby (2006), Sr. Brooks (2007), Margin Call (2011), e Rough Night (2017); bem como créditos de televisão em",
+   "depois": "Desde então, Moore tem feito esporadicamente papéis principais em filmes de arte e papéis coadjuvantes em *Charlie's Angels: Full Throttle* (2003), *Bobby* (2006), *Mr. Brooks* (2007), *Margin Call* (2011) e *Rough Night* (2017), além de trabalhos na televisão em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/2",
+   "antes": "Ela ganhou reconhecimento renovado por sua atuação como uma celebridade envelhecida no filme de terror corporal The Substance (2024), pelo qual ela ganhou",
+   "depois": "Voltou a ser reconhecida pelo papel de uma celebridade que envelhece no filme de horror corporal *The Substance* (2024), pelo qual ganhou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/3",
+   "antes": "Moore foi casado três vezes.",
+   "depois": "Moore foi casada três vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "demi-moore",
+   "onde": "l/3",
+   "antes": "O livro de memórias de 2019, Inside Out, alcançou o número um",
+   "depois": "Seu livro de memórias de 2019, *Inside Out*, alcançou o primeiro lugar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/0",
+   "antes": "(Nova York, 14 de março de 1923 Nova York, 26 de julho de 1971)",
+   "depois": "(Nova York, 14 de março de 1923 – Nova York, 26 de julho de 1971)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/0",
+   "antes": "Ela fotografou uma ampla gama de assuntos,",
+   "depois": "Fotografou uma grande variedade de pessoas,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/0",
+   "antes": "Ela fotografou seus assuntos em ambientes familiares: suas casas, na rua, no local de trabalho, no parque. \"Ela é conhecida por expandir noções de assunto aceitável e viola cânones da distância apropriada entre fotógrafo e sujeito. Ao fazer amizade, não objetivando seus súditos, ela foi capaz de capturar em seu trabalho uma rara intensidade psicológica.",
+   "depois": "Fotografava essas pessoas em ambientes familiares a elas: em casa, na rua, no trabalho, no parque. É conhecida por ter ampliado a noção do que era um tema aceitável e por desafiar as regras sobre a distância adequada entre fotógrafo e fotografado. Ao fazer amizade com quem retratava, em vez de tratar as pessoas como objetos, conseguiu captar em seu trabalho uma rara intensidade psicológica.",
+   "motivo": "súditos; aspas soltas"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/1",
+   "antes": "Em seu artigo de 2003 da revista New York Times, \"Arbus Reconsiderado\", Arthur Lubow afirma:",
+   "depois": "Em seu artigo de 2003 na *New York Times Magazine*, \"Arbus Reconsidered\", Arthur Lubow afirma:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/1",
+   "antes": "artistas de sideshow, homens tatuados, as riquezas dos nouveaux,",
+   "depois": "artistas de atrações de circo, homens tatuados, os novos-ricos,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/1",
+   "antes": "Diane Arbus Revelations, que seu trabalho",
+   "depois": "*Diane Arbus Revelations* que seu trabalho",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/2",
+   "antes": "Em sua vida, ela alcançou algum reconhecimento e reconhecimento com a publicação, a partir de 1960, de fotografias em revistas como Esquire, Harper's Bazaar, London's Sunday Times Magazine e Artforum.",
+   "depois": "Em vida, alcançou algum reconhecimento e fama com a publicação de fotografias, a partir de 1960, em revistas como *Esquire*, *Harper's Bazaar*, *Sunday Times Magazine*, de Londres, e *Artforum*.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/2",
+   "antes": "para sua proposta intitulada \"Ritos Americanos, Maneiras e Alfândegas\". Ela foi premiada com a renovação de sua irmandade em 1966.",
+   "depois": "para seu projeto intitulado \"American Rites, Manners and Customs\" (Ritos, maneiras e costumes americanos). A bolsa foi renovada em 1966.",
+   "motivo": "alfândegas = customs; irmandade = fellowship"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/2",
+   "antes": "defendeu seu trabalho e incluiu em sua exposição de 1967 New Documents, juntamente com o trabalho de Lee Friedlander e Garry Winogrand. Suas fotografias também foram incluídas em outros grandes shows de grupo.",
+   "depois": "defendeu seu trabalho e o incluiu na exposição *New Documents*, de 1967, ao lado do trabalho de Lee Friedlander e Garry Winogrand. Suas fotografias também estiveram em outras grandes exposições coletivas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/4",
+   "antes": "organizado por Szarkowski. A retrospectiva obteve a maior audiência de qualquer exposição na história do MoMA até hoje.",
+   "depois": "organizada por Szarkowski, e teve o maior público de qualquer exposição na história do MoMA até hoje.",
+   "motivo": "falso cognato [conferente: base diz \"to date\"]"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/4",
+   "antes": "nunca foi publicado.",
+   "depois": "nunca saiu de catálogo.",
+   "motivo": "sentido invertido (never out of print)"
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "f/Ocupação",
+   "antes": "Fotógrafo",
+   "depois": "Fotógrafa",
+   "motivo": "gênero"
+  },
+  {
+   "id": "digest-roman-law",
+   "onde": "t",
+   "antes": "Digest (lei romana)",
+   "depois": "Digesto (direito romano)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "digest-roman-law",
+   "onde": "l/0",
+   "antes": "O Digest, também conhecido como Pandects (\"Tudo Que Contem\"), era um compêndio ou resumo de escritos jurísticos sobre o direito romano compilados por ordem do imperador bizantino Justiniano I em 530-533 d.C.. É composto por 50 livros.",
+   "depois": "O Digesto, também conhecido como Pandectas (do grego, \"que contém tudo\"), foi um compêndio de escritos de juristas sobre o direito romano, compilado por ordem do imperador bizantino Justiniano I entre 530 e 533 d.C. Tem 50 livros.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "digest-roman-law",
+   "onde": "l/1",
+   "antes": "O Digest fazia parte da redução e codificação de Justiniano de todas as leis romanas até seu tempo. As outras duas partes eram uma coleção de estatutos, o Codex (Código), que sobrevive em uma segunda edição de 534; e um livro introdutório, os Institutos Justinian deu a todas as três partes a força da lei; no século XVI, todo o trabalho veio a ser conhecido como o (. O conjunto foi concebido para ser completo, mas Justiniano aprovou uma legislação adicional, mais tarde coletada separadamente como as (Novas Leis ou, convencionalmente, os Novelos).",
+   "depois": "O Digesto fazia parte da compilação e codificação, feita por Justiniano, de todo o direito romano até sua época. As outras duas partes eram uma coleção de leis imperiais, o *Codex* (Código), que sobrevive em uma segunda edição de 534, e um manual introdutório, as *Institutas*. Justiniano deu às três partes força de lei; no século 16, o conjunto passou a ser conhecido como *Corpus Juris Civilis*. A obra foi concebida para ser completa, mas Justiniano promulgou novas leis, mais tarde reunidas à parte como *Novellae Constitutiones* (Novas Leis, ou, por convenção, as Novelas).",
+   "motivo": "termos latinos perdidos; frases cortadas"
+  },
+  {
+   "id": "digest-roman-law",
+   "onde": "x/0/0",
+   "antes": "foi promulgado em abril de 529 pelo C. \"Summa\". Isso fez dela a única fonte de lei imperial, e revogou todas as codificações anteriores. No entanto, permitiu referência a juristas antigos cujos escritos tinham sido considerados como autoritativos. Sob a Lei de Citações de Teodoso II, os escritos de Papiniano, Paulus, Ulpian, Modestino e Gaius foram feitos as principais autoridades jurisprudenciais que poderiam ser citadas no tribunal. Outros citados por eles também poderiam ser referidos, mas suas opiniões tinham que ser \"informadas por uma comparação de manuscritos\".",
+   "depois": "foi promulgado em abril de 529 pela constituição *Summa*, que o tornou a única fonte de lei imperial e revogou todas as codificações anteriores. Ainda se podia, porém, recorrer aos antigos juristas cujos escritos eram tidos como autoridade. Pela Lei das Citações, de Teodósio II, os escritos de Papiniano, Paulo, Ulpiano, Modestino e Gaio eram as principais autoridades jurídicas que podiam ser citadas nos tribunais. Também se podiam citar outros autores mencionados por eles, mas suas opiniões tinham de ser \"verificadas por comparação de manuscritos\".",
+   "motivo": "nomes em inglês; frase truncada"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/0",
+   "antes": "Creditado com o método pioneiro atuando no cinema hindi, ele dominou o cinema indiano da década de 1950 ao longo da década de 1960 e é amplamente considerado como o maior",
+   "depois": "Considerado pioneiro do método de interpretação no cinema hindi, dominou o cinema indiano nas décadas de 1950 e 1960 e é amplamente tido como o maior",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/1",
+   "antes": "produzido por Bombay Talkies. Após uma série de aventuras mal sucedidas, ele teve seu primeiro sucesso",
+   "depois": "produzido pela Bombay Talkies. Depois de alguns fracassos, teve seu primeiro sucesso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/1",
+   "antes": "Ele estrelou constantemente em filmes indianos de alta bilheteria",
+   "depois": "Estrelou sucessivos filmes indianos de grande bilheteria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/1",
+   "antes": "Algumas de suas performances mais aclamadas, incluem",
+   "depois": "Entre suas atuações mais aclamadas estão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/2",
+   "antes": "Os anos 1970 viram a carreira de Kumar sofrer uma desaceleração, com apenas um grande sucesso, Gopi (1970). Em 1976, ele fez um breve hiato de performances de cinema e retornou",
+   "depois": "Nos anos 1970, a carreira de Kumar desacelerou, com apenas um grande sucesso, *Gopi* (1970). Em 1976, afastou-se do cinema por um tempo e voltou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/2",
+   "antes": "na comercialmente mal sucedida Qila (1998), que o viu em um papel duplo.",
+   "depois": "no fracasso comercial *Qila* (1998), em que fez dois papéis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/3",
+   "antes": "no entanto, ele próprio havia evitado em grande parte os holofotes e endossos da mídia. Ele estava em um relacionamento de longo prazo com a atriz e freq ente co-estrela Madhubala que terminou após o caso Naya Daur tribunal em 1957.",
+   "depois": "embora ele próprio evitasse os holofotes e os contratos publicitários. Teve um longo relacionamento com a atriz Madhubala, sua parceira frequente nas telas, que terminou depois do processo judicial em torno do filme *Naya Daur*, em 1957.",
+   "motivo": "caractere perdido; frase sem sentido"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "l/3",
+   "antes": "o terceiro e segundo maior prêmio civil do país, respectivamente. Ele também foi premiado com o maior prêmio da Índia no campo do cinema, o Dadasaheb Phalke Award em 1994. Em 1998, o governo paquistanês conferiu a Kumar Nishan-e-Imtiaz,",
+   "depois": "a terceira e a segunda maiores condecorações civis do país, respectivamente. Recebeu também o maior prêmio da Índia no cinema, o Prêmio Dadasaheb Phalke, em 1994. Em 1998, o governo paquistanês conferiu a Kumar o Nishan-e-Imtiaz,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dilip-kumar",
+   "onde": "f/Ocupação",
+   "antes": "Ator, escritor, diretor de fantasmas, produtor de cinema",
+   "depois": "Ator, escritor, diretor não creditado, produtor de cinema",
+   "motivo": "ghost director"
+  },
+  {
+   "id": "don-murray",
+   "onde": "l/1",
+   "antes": "Murray também estrelou em várias séries de televisão, nomeadamente como",
+   "depois": "Murray também estrelou várias séries de televisão, como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "don-murray",
+   "onde": "l/1",
+   "antes": "Seus créditos de roteiro incluem O Sacerdote Hoodlum (1961), um filme biográfico do padre jesuíta Dismas Clark, que também estrelou e co-produziu. Em 1970, ele escreveu e dirigiu A Cruz e a Tabuleiro,",
+   "depois": "Entre seus roteiros está *The Hoodlum Priest* (1961), cinebiografia do padre jesuíta Dismas Clark, que ele também estrelou e coproduziu. Em 1970, escreveu e dirigiu *The Cross and the Switchblade*,",
+   "motivo": "títulos inventados"
+  },
+  {
+   "id": "don-murray",
+   "onde": "x/0/0",
+   "antes": "Murray casou com Hope Lange",
+   "depois": "Murray casou-se com Hope Lange",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-malone",
+   "onde": "l/1",
+   "antes": "a última aparição de Malone foi no Basic Instinct em 1992.",
+   "depois": "Malone fez sua última aparição em *Basic Instinct* (1992).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-peterson",
+   "onde": "x/0/0",
+   "antes": "Ela estudou em uma escola dramática, se apresentando",
+   "depois": "Estudou em uma escola de teatro, apresentando-se",
+   "motivo": "tradução"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "claire-mcdowell",
+   "onde": "l/0",
+   "problema": "\"Claire McDowell (MacDowell, 2 de novembro...\": parêntese sem sentido; deve indicar a grafia alternativa (também grafado MacDowell)."
+  },
+  {
+   "id": "diane-arbus",
+   "onde": "l/3",
+   "problema": "\"suas fotografias eram ... 'extremamente poderosa e muito estranha'\": concordância (poderosas, estranhas)."
+  },
+  {
+   "id": "constitutional-reforms-of-sulla",
+   "onde": "l/0",
+   "problema": "\"os romanos lutaram a sangrenta Guerra Social\": regência errada (travaram a sangrenta Guerra Social)."
+  },
+  {
+   "id": "cleon",
+   "onde": "l/0",
+   "problema": "\"Cleaenito\": forma portuguesa usual é Cleêneto (Cleaenetus)."
+  },
+  {
+   "id": "craig-stevens",
+   "onde": "x/1/h",
+   "problema": "Título de seção \"Serviço da Segunda Guerra Mundial\" é tradução literal (Serviço militar na Segunda Guerra Mundial); \"Início da vida\" em x/0/h idem (Primeiros anos)."
+  }
+ ]
+}

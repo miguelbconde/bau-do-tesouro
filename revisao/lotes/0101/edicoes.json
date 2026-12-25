@@ -1,0 +1,977 @@
+{
+ "edicoes": [
+  {
+   "id": "elgin-marbles",
+   "onde": "t",
+   "antes": "Elgin Marbles",
+   "depois": "Mármores de Elgin",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/0",
+   "antes": "Thomas Bruce, 7o Conde de Elgin, e agora realizadas no Museu Britânico em Londres. A maioria das esculturas foram criadas no século V aC sob a direção do escultor e arquiteto Phidias.",
+   "depois": "Thomas Bruce, 7º conde de Elgin, e hoje guardadas no Museu Britânico, em Londres. A maioria das esculturas foi criada no século 5 a.C., sob a direção do escultor e arquiteto Fídias.",
+   "motivo": "\"held\" mal traduzido; aC; nome português"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/1",
+   "antes": "O termo \"Marbles Parthenon\" ou \"Esculturas Parthenon\" refere-se a esculturas - o friso, metopes e pedimentos - do Parthenon realizada em várias coleções, principalmente o Museu Britânico eo Museu da Acrópole em Atenas.",
+   "depois": "A expressão \"Mármores do Partenon\" ou \"Esculturas do Partenon\" designa as esculturas do Partenon (o friso, as métopas e os frontões) hoje guardadas em várias coleções, principalmente no Museu Britânico e no Museu da Acrópole, em Atenas.",
+   "motivo": "termos em inglês; tradução literal"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/2",
+   "antes": "do Erechtheion, do Templo de Athena Nike e do Propylaia, enviando-as para a Grã-Bretanha em esforços para estabelecer um museu privado. Elgin disse que removeu as esculturas com a permissão dos oficiais otomanos",
+   "depois": "do Erecteion, do Templo de Atena Nice e dos Propileus, enviando-as para a Grã-Bretanha com a intenção de formar um museu particular. Elgin afirmou ter retirado as esculturas com permissão das autoridades otomanas",
+   "motivo": "nomes portugueses; redação"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/4",
+   "antes": "obtidos ilegalmente ou antiética,",
+   "depois": "obtidos de forma ilegal ou antiética,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/4",
+   "antes": "poderia minar as coleções dos principais museus da cultura mundial, e que a coleção do Museu Britânico permite que eles sejam melhor visualizados",
+   "depois": "poderia ameaçar as coleções dos grandes museus de cultura universal, e que o acervo do Museu Britânico permite vê-los melhor",
+   "motivo": "redação"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/4",
+   "antes": "Discussões entre oficiais britânicos e gregos estão em andamento.",
+   "depois": "As conversas entre autoridades britânicas e gregas continuam.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "f/Artista",
+   "antes": "Phidias",
+   "depois": "Fídias",
+   "motivo": "nome português"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "f/Ano",
+   "antes": "c. 447–438 BC",
+   "depois": "c. 447–438 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "x/0/0",
+   "antes": "Drew, nascido em Kansas City",
+   "depois": "Drew, nascida em Kansas City",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "x/0/0",
+   "antes": "Ela trabalhou em vários trabalhos e ganhou",
+   "depois": "Teve vários empregos e ganhou",
+   "motivo": "repetição"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "x/0/0",
+   "antes": "Mudando-se para Hollywood na tentativa de se tornar uma estrela, ela foi descoberta enquanto trabalhava em uma sorveteria onde um dos clientes, o ator William Demarest, tomou conhecimento dela e eventualmente a ajudou a entrar em filmes.",
+   "depois": "Mudou-se para Hollywood na esperança de se tornar estrela e foi descoberta quando trabalhava numa sorveteria: um dos fregueses, o ator William Demarest, reparou nela e acabou ajudando-a a entrar no cinema.",
+   "motivo": "falso cognato \"eventualmente\"; redação"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "x/1/0",
+   "antes": "\"Uncle Henry's Rosebush\" em Suspense,",
+   "depois": "\"Uncle Henry's Rosebush\", no programa *Suspense*,",
+   "motivo": "clareza"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "x/1/0",
+   "antes": "Ela também apareceu duas vezes na Hora Kate Smith.",
+   "depois": "Também se apresentou duas vezes no *The Kate Smith Hour*.",
+   "motivo": "nome de programa traduzido ao pé da letra"
+  },
+  {
+   "id": "ellen-drew",
+   "onde": "f/Conhecido por",
+   "antes": "Natal em julho, Ilha dos Mortos",
+   "depois": "*Christmas in July*, *Isle of the Dead*",
+   "motivo": "títulos traduzidos ao pé da letra, sem título brasileiro confirmado"
+  },
+  {
+   "id": "elsie-ferguson",
+   "onde": "l/0",
+   "antes": "Visto por alguns como uma feminista precoce, ela promoveu o sufrágio, que ela discutiu em entrevistas, e apoiou os direitos dos animais.",
+   "depois": "Vista por alguns como uma feminista pioneira, defendeu o voto feminino, tema de que falava em entrevistas, e apoiou os direitos dos animais.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "elsie-ferguson",
+   "onde": "x/0/h",
+   "antes": "Stardom",
+   "depois": "Estrelato",
+   "motivo": "inglês"
+  },
+  {
+   "id": "elsie-ferguson",
+   "onde": "x/0/0",
+   "antes": "o diretor francês Maurice Tourneur, de Nova York, propôs que ela aparecesse no papel principal como patrícia sofisticada em seu filme mudo de 1917 Barbary Sheep. Ela também pode ter consentido em filmes porque ela não tinha mais a proteção de seus empregadores da Broadway, Henry B. Harris, que morreu no Titanic em 1912, e Charles Frohman, que pereceu na Lusitânia em 1915. O produtor e diretor Adolph Zukor assinou um contrato de 18 filmes, três anos e 5.000 dólares por semana.",
+   "depois": "o diretor francês Maurice Tourneur lhe propôs o papel principal, o de uma sofisticada aristocrata, em seu filme mudo de 1917 *Barbary Sheep*. Talvez ela também tenha aceitado o cinema por ter perdido a proteção de seus empresários da Broadway: Henry B. Harris, que morreu no naufrágio do Titanic em 1912, e Charles Frohman, que morreu no naufrágio do Lusitania em 1915. O produtor Adolph Zukor assinou com ela um contrato de 18 filmes, por três anos, a 5.000 dólares por semana.",
+   "motivo": "tradução literal; frase sem sentido"
+  },
+  {
+   "id": "elsie-ferguson",
+   "onde": "f/Local da morte",
+   "antes": "Nova Londres, Connecticut",
+   "depois": "New London, Connecticut",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "ephor",
+   "onde": "t",
+   "antes": "Eforo",
+   "depois": "Éforos",
+   "motivo": "grafia; artigo trata do conselho"
+  },
+  {
+   "id": "ephor",
+   "onde": "l/0",
+   "antes": "e poderiam moldar a casa e os assuntos externos de Esparta.",
+   "depois": "e podiam conduzir os assuntos internos e externos de Esparta.",
+   "motivo": "tradução literal (\"home affairs\")"
+  },
+  {
+   "id": "ephor",
+   "onde": "l/1",
+   "antes": "A palavra \"ephors\" (Grego antigo, forma plural de ) vem do grego antigo, \"on\" ou \"over\", e, \"ver\", ou seja, \"aquele que supervisiona\" ou \"supervisor\". Os éforos eram um conselho de cinco homens espartanos eleitos anualmente que faziam um juramento mensal em nome do estado. Os reis espartanos, no entanto, jurariam em nome de si mesmos.",
+   "depois": "A palavra \"éforo\" vem do grego antigo e quer dizer \"aquele que supervisiona\", \"supervisor\". Os éforos eram cinco espartanos eleitos a cada ano, que faziam todo mês um juramento em nome do Estado. Os reis espartanos, por sua vez, juravam em nome próprio.",
+   "motivo": "restos de código e inglês; redação"
+  },
+  {
+   "id": "ephor",
+   "onde": "l/2",
+   "antes": "por causa do papel sagrado que eles ganharam em suas funções.",
+   "depois": "pelo caráter sagrado que suas funções adquiriram.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ephor",
+   "onde": "l/3",
+   "antes": "Várias outras cidades-estado gregas com ascendência espartano também tinham éforos, como Taras ou Cyrene.",
+   "depois": "Várias outras cidades-estado gregas de origem espartana também tinham éforos, como Tarento e Cirene.",
+   "motivo": "concordância; nomes portugueses"
+  },
+  {
+   "id": "ephor",
+   "onde": "x/0/0",
+   "antes": "As eleições de ephorate ocorreram perto do equinócio de outono, porque o termo do ephors combinava com o ano espartano, que começou com a primeira lua cheia após o equinócio, portanto, no final de setembro ou outubro.",
+   "depois": "A eleição dos éforos ocorria perto do equinócio de outono, porque o mandato deles coincidia com o ano espartano, que começava na primeira lua cheia depois do equinócio, ou seja, no fim de setembro ou em outubro.",
+   "motivo": "inglês; tradução literal"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/0",
+   "antes": "Era uma vez no Ocidente é um filme épico de 1968 dirigido por Sergio Leone a partir de um roteiro que ele co-escreveu com Sergio Donati.",
+   "depois": "*Era uma Vez no Oeste* é um faroeste épico de 1968 dirigido por Sergio Leone, com roteiro dele e de Sergio Donati.",
+   "motivo": "título errado; \"western\""
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/0",
+   "antes": "A cinematografia widescreen foi de Tonino Delli Colli e a trilha sonora do filme foi composta e conduzida por Ennio Morricone.",
+   "depois": "A fotografia, em tela larga, é de Tonino Delli Colli, e a trilha sonora foi composta e regida por Ennio Morricone.",
+   "motivo": "inglês; falso cognato"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/1",
+   "antes": "Depois de dirigir O Bom, o Mau e o Feio, Leone decidiu se aposentar dos Ocidentais e teve como objetivo produzir seu filme baseado no romance The Hoods, que acabou se tornando Era Uma Vez na América. No entanto, Leone aceitou uma oferta da Paramount Pictures, fornecendo Henry Fonda e um orçamento para produzir outro ocidental. Ele recrutou Dario Argento e Bernardo Bertolucci para planejar o enredo, pesquisando outros ocidentais no processo. Depois que Clint Eastwood recusou uma oferta para interpretar o protagonista, Bronson foi oferecido o papel.",
+   "depois": "Depois de dirigir *O Bom, o Mau e o Feio*, Leone decidiu deixar o faroeste e pretendia fazer um filme baseado no romance *The Hoods*, que acabou se tornando *Era uma Vez na América*. No entanto, aceitou uma oferta da Paramount Pictures, que lhe garantia Henry Fonda e verba para mais um faroeste. Chamou Dario Argento e Bernardo Bertolucci para criar o enredo e, para isso, os três estudaram outros faroestes. Clint Eastwood recusou o papel do protagonista, que foi então oferecido a Bronson.",
+   "motivo": "\"western\" traduzido como \"ocidental\"; frases sem sentido"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/1",
+   "antes": "O filme é o primeiro filme da trilogia Once Upon a Time de Leone, seguido por Duck, You Sucker! e Once Upon a Time in America, embora os filmes não compartilhem nenhum personagem.",
+   "depois": "É o primeiro filme da trilogia \"Era uma vez\" de Leone, seguido por *Duck, You Sucker!* e *Era uma Vez na América*, embora os três não tenham personagens em comum.",
+   "motivo": "repetição; título brasileiro"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/2",
+   "antes": "A versão original do diretor foi de 165 minutos",
+   "depois": "A versão original do diretor tinha 165 minutos",
+   "motivo": "redação"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/2",
+   "antes": "Para a liberação dos EUA em 28 de maio de 1969, foi editado para 140 minutos pela Paramount e foi um fracasso financeiro.",
+   "depois": "Para o lançamento nos EUA, em 28 de maio de 1969, a Paramount reduziu-o a 140 minutos, e ali o filme foi um fracasso de bilheteria.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "l/3",
+   "antes": "O filme é considerado um dos maiores ocidentais e um dos maiores filmes da história.",
+   "depois": "É considerado um dos maiores faroestes e um dos maiores filmes da história.",
+   "motivo": "\"western\""
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "f/Duração",
+   "antes": "140 minutos (versão teatral americana)",
+   "depois": "140 minutos (versão lançada nos cinemas dos EUA)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "era-uma-vez-no-oeste-1968",
+   "onde": "f/Idioma",
+   "antes": "Italiano Inglês",
+   "depois": "Italiano, inglês",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ernest-b-schoedsack",
+   "onde": "l/0",
+   "antes": "foi um cineasta, produtor e diretor de cinema americano.",
+   "depois": "foi um diretor de fotografia, produtor e diretor de cinema americano.",
+   "motivo": "\"cinematographer\""
+  },
+  {
+   "id": "ernest-b-schoedsack",
+   "onde": "l/0",
+   "antes": "Ele também colaborou com a roteirista Ruth Rose, com quem se casou mais tarde.",
+   "depois": "Também trabalhou com a roteirista Ruth Rose, com quem mais tarde se casou.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ernest-b-schoedsack",
+   "onde": "x/0/0",
+   "antes": "Ele fugiu de casa aos 14 anos e trabalhou com gangues de rua. Ele foi para São Francisco, onde trabalhou como inspetor. Ele cresceu e seus amigos o chamavam de \"Shorty\".",
+   "depois": "Fugiu de casa aos 14 anos e trabalhou em turmas de construção de estradas. Foi para São Francisco, onde trabalhou como agrimensor. Chegou a 1,96 m de altura, e os amigos o chamavam, por ironia, de \"Shorty\" (\"Baixinho\").",
+   "motivo": "\"road gangs\" e \"surveyor\" mal traduzidos; frase sem sentido (conferido na base)"
+  },
+  {
+   "id": "ernest-b-schoedsack",
+   "onde": "f/Local de nascimento",
+   "antes": "Conselho Bluffs",
+   "depois": "Council Bluffs",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "ernest-b-schoedsack",
+   "onde": "f/Ocupação",
+   "antes": "Produtor, diretor de cinema, diretor de cinema",
+   "depois": "Diretor de fotografia, produtor, diretor de cinema",
+   "motivo": "repetição; \"cinematographer\""
+  },
+  {
+   "id": "estelle-parsons",
+   "onde": "l/1",
+   "antes": "Depois de estudar direito, Parsons se tornou cantor antes de decidir seguir uma carreira de ator. Ela trabalhou para o programa de televisão Today e fez sua estréia no palco em 1961.",
+   "depois": "Depois de estudar direito, Parsons foi cantora antes de decidir seguir a carreira de atriz. Trabalhou no programa de televisão *Today* e estreou no palco em 1961.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "estelle-parsons",
+   "onde": "l/2",
+   "antes": "Mais tarde, o trabalho incluiu talvez seu papel mais conhecido, como Beverly Harris, mãe do personagem-título, na sitcom Roseanne, e, mais tarde, em seu spin-off The Conners. Ela foi indicada cinco vezes para o Tony Award (quatro vezes para a atriz principal de uma peça e uma vez para a atriz em destaque). Em 2004, Parsons foi introduzido no American Theatre Hall of Fame.",
+   "depois": "Mais tarde fez talvez seu papel mais conhecido, Beverly Harris, mãe da protagonista, na série cômica *Roseanne* e, depois, em sua continuação, *The Conners*. Foi indicada cinco vezes ao prêmio Tony (quatro como atriz principal em peça e uma como atriz coadjuvante).",
+   "motivo": "tradução literal; frase repetida na seção Carreira"
+  },
+  {
+   "id": "estelle-parsons",
+   "onde": "x/0/0",
+   "antes": "o mais novo de dois filhos de Elinor Ingeborg (née Mattsson), um nativo da Suécia,",
+   "depois": "a mais nova das duas filhas de Elinor Ingeborg (nascida Mattsson), natural da Suécia,",
+   "motivo": "gênero; francês esquecido"
+  },
+  {
+   "id": "estelle-parsons",
+   "onde": "x/1/0",
+   "antes": "Em 2004, Parsons foi introduzido no American Theatre Hall of Fame.",
+   "depois": "Em 2004, Parsons entrou para o Hall da Fama do Teatro Americano.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "estelle-parsons",
+   "onde": "f/Conhecido por",
+   "antes": "Roseanne Os Conners Bonnie e Clyde",
+   "depois": "*Roseanne*, *The Conners*, *Bonnie e Clyde*",
+   "motivo": "pontuação; título traduzido"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "l/1",
+   "antes": "que pertencia ao \"ocidente\". \"vermelho\", o alfabeto grego ocidental. Vários scripts em itálico antigo",
+   "depois": "do tipo \"ocidental\" ou \"vermelho\" do alfabeto grego. Vários alfabetos itálicos antigos",
+   "motivo": "frase quebrada; \"Old Italic scripts\""
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/0/0",
+   "antes": " Nos alfabetos do Ocidente, X tinha o valor sonoro, é representava; em etrusco: X é, é é ou (Rix 202-209).",
+   "depois": "",
+   "motivo": "lixo de código sem conserto"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/0/0",
+   "antes": "os gregos euboeanos",
+   "depois": "os gregos da Eubeia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/0/0",
+   "antes": "O alfabeto etrusco originou-se como uma adaptação do alfabeto euboeano",
+   "depois": "O alfabeto etrusco nasceu como adaptação do alfabeto eubeu",
+   "motivo": "grafia"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "l/1",
+   "antes": "do alfabeto euboeano usado",
+   "depois": "do alfabeto eubeu usado",
+   "motivo": "grafia"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/0/0",
+   "antes": "a ilha de Pithekoussai e a cidade de Cumae na Campânia.",
+   "depois": "a ilha de Pitecusa e a cidade de Cumas, na Campânia.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/0/1",
+   "antes": "inscrito na moldura de uma tabuleta de cera em marfim, medindo 8,8 é, encontrada",
+   "depois": "inscrito na moldura de uma tabuleta de escrever de marfim, encontrada",
+   "motivo": "medida truncada"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/1/h",
+   "antes": "Cartas",
+   "depois": "Letras",
+   "motivo": "falso cognato (\"letters\")"
+  },
+  {
+   "id": "etruscan-alphabet",
+   "onde": "x/1/0",
+   "antes": " Notavelmente, letras opostas foram usadas para e dependendo da localidade. Além disso, as letras circulares usadas para e podem ser confundidas (veja a inscrição da urna abaixo).",
+   "depois": "",
+   "motivo": "símbolos perdidos; frases sem sentido"
+  },
+  {
+   "id": "etruscan-religion",
+   "onde": "l/0",
+   "antes": "a concepção e adoração etrusca dessas divindades é individual e não uma adoção de práticas de outras culturas. Como não há textos sagrados etruscos sobreviventes, com exceção do Liberto Linteus, é impossível entender completamente sua religião, no entanto, podemos obter alguma visão de evidências arqueológicas. Os etruscos parecem ter tido pessoal religioso específico, e ter se envolvido em uma prática recíproca de oferendas, rituais incluindo adivinhação e ritos funerários.",
+   "depois": "a maneira etrusca de conceber e cultuar essas divindades era própria, e não cópia de outras culturas. Como não restaram textos sagrados etruscos, com exceção do *Liber Linteus*, é impossível entender por completo sua religião; ainda assim, os vestígios arqueológicos permitem conhecê-la em parte. Os etruscos parecem ter tido sacerdotes próprios e praticado oferendas recíprocas e rituais, entre eles a adivinhação e os ritos funerários.",
+   "motivo": "nome errado; redação"
+  },
+  {
+   "id": "etruscan-religion",
+   "onde": "l/0",
+   "antes": "a partir do século IV aC,",
+   "depois": "a partir do século 4 a.C.,",
+   "motivo": "aC"
+  },
+  {
+   "id": "etruscan-religion",
+   "onde": "l/0",
+   "antes": "remontam à cultura Villanovan.",
+   "depois": "remontam à cultura vilanoviana.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "etruscan-religion",
+   "onde": "x/0/0",
+   "antes": "uma figura infantil nascida de terras cultivadas que foi imediatamente dotada de presciência,",
+   "depois": "um menino nascido de um campo arado e dotado, desde o nascimento, do dom de prever o futuro,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "etruscan-religion",
+   "onde": "x/1/0",
+   "antes": "As escrituras etrusca eram um corpus de textos denominados de Etrusca Discilina. Este nome aparece em Valério Máximo, e Marcus Tullius Cicero refere-se a uma disciplina em seus escritos sobre o assunto.",
+   "depois": "As escrituras etruscas formavam um conjunto de textos chamado *Etrusca Disciplina*. O nome aparece em Valério Máximo, e Cícero fala de uma *disciplina* em seus escritos sobre o assunto.",
+   "motivo": "concordância; erro de grafia; nome português"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "l/1",
+   "antes": "em um fragmento do Catálogo Hesíodo de Mulheres, descoberto em Oxyrhynchus. A primeira pintura de vaso identificável como Europa data de meados do século VII aC.",
+   "depois": "num fragmento do *Catálogo de Mulheres*, de Hesíodo, descoberto em Oxirrinco. A primeira pintura em vaso em que se reconhece Europa data de meados do século 7 a.C.",
+   "motivo": "tradução literal; nomes portugueses"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "x/0/0",
+   "antes": "no Hino Homero para Delian Apollo,",
+   "depois": "no *Hino homérico a Apolo Délio*,",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "x/0/0",
+   "antes": "por Anaximandro e Hecataeus.",
+   "depois": "por Anaximandro e Hecateu.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "x/0/0",
+   "antes": "É comum na mitologia grega antiga e geografia identificar terras ou rios com figuras femininas.",
+   "depois": "Na mitologia e na geografia da Grécia antiga, era comum identificar terras ou rios com figuras femininas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "x/1/0",
+   "antes": "e de uma linhagem Argive que finalmente desceu da princesa Io,",
+   "depois": "e de uma linhagem argiva que descendia, em última instância, da princesa Io,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "x/1/0",
+   "antes": "filha de Agenor, o Rei Fenício de Tiro. O poeta sáraco Moschus faz sua mãe, a rainha Telephassa. Em outro lugar, sua mãe é Argiope (\"cara de prata\").",
+   "depois": "filha de Agenor, rei fenício de Tiro. O poeta Mosco, de Siracusa, faz de sua mãe a rainha Telefassa. Em outras fontes, a mãe é Argíope (\"de rosto prateado\").",
+   "motivo": "frase sem sentido; nomes portugueses"
+  },
+  {
+   "id": "europa-consort-of-zeus",
+   "onde": "f/Tipo",
+   "antes": "Grego",
+   "depois": "Mitologia grega",
+   "motivo": "ficha sem sentido"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "t",
+   "antes": "Eutropius (historiador)",
+   "depois": "Eutrópio (historiador)",
+   "motivo": "nome português"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "l/0",
+   "antes": "Flavius Eutropius (387) foi um oficial romano e historiador. Seu livro resume eventos desde a fundação de Roma no século VIII a.C. até a vida do autor. Apreciado pelas gerações posteriores por sua apresentação clara e estilo de escrita, o pode ser usado como um complemento para textos históricos romanos mais abrangentes que sobreviveram em condição fragmentária.",
+   "depois": "Flávio Eutrópio (em atividade entre 363 e 387) foi um funcionário romano e historiador. Seu livro, o *Breviarium Historiae Romanae*, resume os acontecimentos desde a fundação de Roma, no século 8 a.C., até a época do autor. Apreciado pelas gerações seguintes pela exposição clara e pelo estilo, o *Breviarium* pode servir de complemento a obras históricas romanas mais completas que chegaram até nós só em fragmentos.",
+   "motivo": "data truncada e palavra faltando (conferido na base)"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/0/0",
+   "antes": "O fundo exato e o local de nascimento de Eutropius são disputados. Alguns estudiosos afirmam que ele nasceu em Burdigala (Bordeaux) e era um homem de medicina.",
+   "depois": "A origem exata e o local de nascimento de Eutrópio são discutidos. Alguns estudiosos afirmam que ele nasceu em Burdígala (Bordéus) e era médico.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/0/0",
+   "antes": "Eutropius tem sido referido como italiano",
+   "depois": "Eutrópio é chamado de italiano",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/0/0",
+   "antes": "Confusão sobre isso surgiu porque Eutropius era um nome popular",
+   "depois": "A confusão surgiu porque Eutrópio era um nome comum",
+   "motivo": "redação"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/0/0",
+   "antes": "ele se refere ao imperador Julian como um perseguidor \"excessivo\" dos cristãos, mas isso parece muito improvável. Ele era quase certamente um pagão e permaneceu sob o imperador Juliano sucessores cristãos.",
+   "depois": "ele se refere ao imperador Juliano como perseguidor \"excessivo\" dos cristãos, mas isso parece muito improvável. Era quase certamente pagão e continuou pagão sob os sucessores cristãos de Juliano.",
+   "motivo": "frase quebrada (conferido na base)"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/1/0",
+   "antes": "Resumo Eutropius de História Romana (Breviarium Historiae Romanae) ou Resumo da Fundação de Roma (Breviarium ab Urbe Condita) é um compêndio de dez capítulos da história romana desde a sua fundação até o curto reinado de Jovian. Foi compilado com considerável cuidado das autoridades mais acessíveis.",
+   "depois": "O *Breviarium Historiae Romanae* (Resumo da história romana), também chamado *Breviarium ab Urbe Condita* (Resumo desde a fundação de Roma), de Eutrópio, é um compêndio em dez partes da história romana, da fundação da cidade até o curto reinado de Joviano. Foi compilado com bastante cuidado a partir das melhores fontes disponíveis.",
+   "motivo": "tradução literal; nomes portugueses"
+  },
+  {
+   "id": "eutropius-historian",
+   "onde": "x/1/0",
+   "antes": "A mensagem do livro é simples, que os romanos sempre superam seus problemas.",
+   "depois": "A mensagem do livro é simples: os romanos sempre superam suas dificuldades.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "executive-suite",
+   "onde": "t",
+   "antes": "Executive Suite",
+   "depois": "Um Homem e Dez Destinos",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "executive-suite",
+   "onde": "l/0",
+   "antes": "Executive Suite é um filme de 1954,",
+   "depois": "*Um Homem e Dez Destinos* (*Executive Suite*) é um filme de 1954,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "executive-suite",
+   "onde": "l/0",
+   "antes": "Suite Executiva foi indicada para vários Oscars, inclusive pela atuação de Foch, que ganhou uma indicação de Melhor Atriz Coadjuvante. O filme ganhou o Grande Prêmio do Júri no 15o Festival Internacional de Cinema de Veneza.",
+   "depois": "O filme foi indicado a vários Oscars, entre eles o de Melhor Atriz Coadjuvante, para Nina Foch, e ganhou o Grande Prêmio do Júri no 15º Festival de Veneza.",
+   "motivo": "título inventado; redação"
+  },
+  {
+   "id": "executive-suite",
+   "onde": "l/1",
+   "antes": "Este foi o primeiro roteiro de Lehman, e seu enredo se desvia substancialmente do romance. Ele escreveu Sabrina, North by Northwest, West Side Story e outros filmes. O filme é um dos poucos na história de Hollywood sem uma trilha sonora.",
+   "depois": "Foi o primeiro roteiro de Lehman, e o enredo se afasta bastante do romance. Depois ele escreveu *Sabrina*, *North by Northwest*, *West Side Story* e outros filmes. É um dos poucos filmes da história de Hollywood sem trilha musical.",
+   "motivo": "redação"
+  },
+  {
+   "id": "executive-suite",
+   "onde": "x/0/0",
+   "antes": "A carteira dele é roubada por um espectador.",
+   "depois": "Um passante rouba sua carteira.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "exodus",
+   "onde": "l/0",
+   "antes": "O filme é estrelado por um elenco de atores, incluindo",
+   "depois": "O elenco reúne grandes nomes, entre eles",
+   "motivo": "tradução literal (\"ensemble cast\")"
+  },
+  {
+   "id": "exodus",
+   "onde": "l/1",
+   "antes": "forçando-o a trabalhar sob nomes assumidos. (Ele ganhou o Oscar de Melhor Roteiro de 1957 sob o pseudônimo de \"Robert Rich\") Juntamente com Spartacus, também escrito por Trumbo, Exodus é creditado com o fim da prática de lista negra na indústria cinematográfica dos EUA.",
+   "depois": "o que o obrigara a trabalhar sob pseudônimos. (Ele ganhou o Oscar de roteiro de 1957 com o nome falso de \"Robert Rich\".) Junto com *Spartacus*, também escrito por Trumbo, *Exodus* é apontado como responsável pelo fim da lista negra no cinema americano.",
+   "motivo": "tradução literal; pontuação"
+  },
+  {
+   "id": "exodus",
+   "onde": "l/2",
+   "antes": "Lançado em 15 de dezembro de 1960, pela United Artists,",
+   "depois": "Lançado em 15 de dezembro de 1960 pela United Artists,",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "exodus",
+   "onde": "f/Elenco",
+   "antes": "Paul Newman Eva Marie Saint Ralph Richardson Peter Lawford Sal Mineo Jill Haworth Lee J. Cobb John Derek",
+   "depois": "Paul Newman, Eva Marie Saint, Ralph Richardson, Peter Lawford, Sal Mineo, Jill Haworth, Lee J. Cobb, John Derek",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "t",
+   "antes": "Retratos de múmia Fayum",
+   "depois": "Retratos de múmia de Faium",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/0",
+   "antes": "Retratos de múmia ou retratos de múmias de Fayum são um tipo de retrato naturalista e incaustic tipicamente pintado em tábuas de madeira anexadas às múmias de indivíduos de classe alta que vivem no Egito durante o período romano.",
+   "depois": "Os retratos de múmia, ou retratos de Faium, são retratos naturalistas, em geral pintados em tábuas de madeira presas às múmias de pessoas da classe alta que viviam no Egito durante o domínio romano.",
+   "motivo": "inglês esquecido; tradução literal"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/0",
+   "antes": "Os retratos de Fayum são o único grande corpo de arte dessa tradição que sobreviveu.",
+   "depois": "Os retratos de Faium são o único grande conjunto dessa tradição que chegou até nós.",
+   "motivo": "redação"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/1",
+   "antes": "são mais comuns na Bacia do Faiyum, particularmente de Hawara e da cidade romana antianópole. \"Retratos de faiyum\" é geralmente usado como uma descrição estilística, ao invés de geográfica. Enquanto os casos de múmias cartonadas pintadas remontam aos tempos faraônicos, os retratos de múmias Faiyum eram uma inovação que data do tempo do domínio romano no Egito.",
+   "depois": "são mais comuns na região do Faium, sobretudo em Hauara e na cidade romana de Antinoópolis. A expressão \"retratos de Faium\" costuma designar um estilo, e não uma procedência geográfica. Embora os invólucros de múmia de cartonagem pintada venham dos tempos dos faraós, os retratos de Faium foram uma novidade da época do domínio romano no Egito.",
+   "motivo": "nomes deturpados; tradução literal"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/1",
+   "antes": "do final do século I a.C. ou do início do século I d.C. em diante. Não está claro quando a produção terminou, mas algumas pesquisas sugerem que a metade do século III.",
+   "depois": "do fim do século 1 a.C. ou do início do século 1 d.C. em diante. Não se sabe quando a produção terminou, mas algumas pesquisas apontam meados do século 3.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/2",
+   "antes": "Os retratos cobriram os rostos de corpos mumificados para o enterro. Exemplos distantes indicam que eles foram montados nas bandas de pano que foram usadas para envolver os corpos.",
+   "depois": "Os retratos cobriam o rosto dos corpos mumificados para o enterro. Os exemplares conservados mostram que eram presos às faixas de pano que envolviam os corpos.",
+   "motivo": "\"extant\" mal traduzido"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/2",
+   "antes": "Dois grupos de retratos podem ser distinguidos pela técnica: um de pinturas encáusticas, o outro em tempera.",
+   "depois": "Pela técnica, distinguem-se dois grupos: um de pinturas em encáustica, o outro em têmpera.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/3",
+   "antes": "Cerca de 900 retratos de múmias são conhecidos no momento. A maioria foi encontrada na necrópole de Faiyum.",
+   "depois": "Hoje se conhecem cerca de 900 retratos de múmia. A maioria foi encontrada nas necrópoles do Faium.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "fayum-mummy-portraits",
+   "onde": "l/3",
+   "antes": "muitas vezes mantendo suas cores brilhantes aparentemente imperturbáveis pelo tempo.",
+   "depois": "muitas vezes com as cores vivas aparentemente intactas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "x/0/0",
+   "antes": "Ele foi colocado em uma idade muito precoce no estúdio veneziano de seu tio, o antiquário Giovanni Binasco, que esperava treiná-lo como restaurador de pinturas.",
+   "depois": "Ainda muito menino, foi levado para a oficina veneziana do tio, o antiquário Giovanni Binasco, que pretendia fazer dele um restaurador de quadros.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "x/0/1",
+   "antes": "Em 1798, começou a estudar pintura sob Francesco Maggiotto e ganhou sua primeira experiência do estilo neoclássico. Sua educação artística foi concluída, nos anos 1800-1903, por visitas à Galleria Farsetti, Veneza,",
+   "depois": "Em 1798, começou a estudar pintura com Francesco Maggiotto e teve seu primeiro contato com o estilo neoclássico. Sua formação artística completou-se com visitas à Galleria Farsetti, em Veneza,",
+   "motivo": "data impossível cortada; redação"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "x/0/1",
+   "antes": "Em 1803 ele frequentou aulas de desenho de vida na antiga Accademia",
+   "depois": "Em 1803 frequentou aulas de desenho de modelo vivo na antiga Accademia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "x/0/1",
+   "antes": "pelo pintor de Bergamo, Lattanzio Querena,",
+   "depois": "pelo pintor bergamasco Lattanzio Querena,",
+   "motivo": "redação"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "francis-mcdonald",
+   "onde": "x/1/h",
+   "antes": "Palco e filme",
+   "depois": "Teatro e cinema",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "francis-mcdonald",
+   "onde": "x/1/0",
+   "antes": "McDonald's começou a atuar profissionalmente em uma sala de cinema com a Forepaugh Stock Company em Cincinnati. Após oito meses com ele, ele trabalhou uma temporada com uma empresa de ações em Seattle, após o que ele se apresentou por três temporadas com uma trupe em San Diego e Honolulu. Ele concluiu seu mandato no teatro de ações como líder juvenil com a American Stock Company em Spokane, Washington.",
+   "depois": "McDonald começou a atuar profissionalmente no teatro de repertório, com a Forepaugh Stock Company, de Cincinnati. Depois de oito meses nela, passou uma temporada numa companhia de repertório de Seattle e, em seguida, três temporadas com uma trupe em San Diego e Honolulu. Encerrou sua fase no teatro de repertório como galã juvenil da American Stock Company, em Spokane, Washington.",
+   "motivo": "\"stock company\" traduzido como \"empresa de ações\"; nome errado"
+  },
+  {
+   "id": "francis-mcdonald",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "francis-mcdonald",
+   "onde": "x/2/0",
+   "antes": "McDonald casou com a atriz",
+   "depois": "McDonald casou-se com a atriz",
+   "motivo": "redação"
+  },
+  {
+   "id": "francis-mcdonald",
+   "onde": "f/Cônjuge",
+   "antes": "Mae Busch, Bella Roscoe (m. ?–?), Irene Mary Schuck (m. ?–?)",
+   "depois": "Mae Busch, Bella Roscoe, Irene Mary Schuck",
+   "motivo": "lixo"
+  },
+  {
+   "id": "frank-tuttle",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e escritor de Hollywood que dirigiu filmes de 1922",
+   "depois": "foi um diretor de cinema e roteirista de Hollywood, com filmes de 1922",
+   "motivo": "redação"
+  },
+  {
+   "id": "frank-tuttle",
+   "onde": "x/0/1",
+   "antes": "Seus filmes estão em grande parte na comédia, na primeira parte de sua carreira, e gêneros de cinema noir, mais tarde.",
+   "depois": "No início da carreira, dirigiu sobretudo comédias; mais tarde, filmes noir.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "frank-tuttle",
+   "onde": "x/1/0",
+   "antes": "Ele foi socorrido por seus três filhos.",
+   "depois": "Deixou três filhos.",
+   "motivo": "\"survived by\" mal traduzido"
+  },
+  {
+   "id": "fred-allen",
+   "onde": "l/0",
+   "antes": "foi um editor de cinema americano, e ocasionalmente diretor e escritor.",
+   "depois": "foi um montador de cinema americano e, às vezes, diretor e roteirista.",
+   "motivo": "termo usual no Brasil"
+  },
+  {
+   "id": "fred-allen",
+   "onde": "l/1",
+   "antes": "e é creditado com a edição de mais de 100 filmes. Em filmes mudos, ele trabalhou com Mack Sennett e Thomas H. Ince, e parece ser mais ativo na Republic Pictures e RKO Radio Pictures. Seus sete créditos de direção são todos ocidentais.",
+   "depois": "e montou mais de 100 filmes. No cinema mudo, trabalhou com Mack Sennett e Thomas H. Ince; depois, parece ter atuado sobretudo na Republic Pictures e na RKO Radio Pictures. Os sete filmes que dirigiu são todos faroestes.",
+   "motivo": "\"westerns\" traduzido como \"ocidentais\""
+  },
+  {
+   "id": "fred-allen",
+   "onde": "f/Ocupação",
+   "antes": "Editor de cinema Diretor de cinema Escritor",
+   "depois": "Montador, diretor de cinema, roteirista",
+   "motivo": "pontuação; termo usual"
+  },
+  {
+   "id": "frederic-remington",
+   "onde": "l/0",
+   "antes": "especializado no gênero da Arte da América Ocidental. Seus trabalhos são conhecidos por retratar o oeste dos Estados Unidos no último quarto do século XIX e com imagens como cowboys, nativos americanos e a cavalaria dos EUA.",
+   "depois": "especializado em temas do Velho Oeste americano. Suas obras retratam o oeste dos Estados Unidos no último quarto do século 19, com caubóis, indígenas e a cavalaria americana.",
+   "motivo": "tradução literal; frase quebrada"
+  },
+  {
+   "id": "frederic-remington",
+   "onde": "x/0/1",
+   "antes": "Os Remington eram cavaleiros. Um dos bisavós de Remington, Samuel Bascom, era um fabricante de sela por profissão. Os ancestrais de Remington também lutaram na Guerra Francesa e Indiana,",
+   "depois": "Os Remington eram cavaleiros. Um dos bisavós de Remington, Samuel Bascom, era seleiro. Seus antepassados também lutaram na Guerra Franco-Indígena,",
+   "motivo": "nome da guerra; redação"
+  },
+  {
+   "id": "frederic-remington",
+   "onde": "x/0/2",
+   "antes": "fundador da Remington Arms Company, que é considerada a arma mais antiga da América. Ele também era parente de três famosos homens da montanha:",
+   "depois": "fundador da Remington Arms Company, considerada a mais antiga fabricante de armas dos EUA. Era também parente de três famosos desbravadores das Montanhas Rochosas (os \"mountain men\"):",
+   "motivo": "frase absurda; tradução literal"
+  },
+  {
+   "id": "frederic-remington",
+   "onde": "f/Local de nascimento",
+   "antes": "Cantão, Nova York",
+   "depois": "Canton, Nova York",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "gale-sondergaard",
+   "onde": "l/0",
+   "antes": "(nascido Edith Holm Sondergaard;",
+   "depois": "(nascida Edith Holm Sondergaard;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gale-sondergaard",
+   "onde": "l/1",
+   "antes": "Ela foi a primeira ganhadora do Oscar de Melhor Atriz Coadjuvante por sua estréia no cinema em Anthony Adverse (1936). Ela regularmente tinha papéis coadjuvantes em filmes durante o final dos anos 1930 e 1940, incluindo O Gato e a Canário (1939), A Marca de Zorro (1940) e A Carta (1940). Por seu papel em Anna e no Rei do Sião (1946), ela foi nomeada para seu segundo prêmio de Melhor Atriz Coadjuvante.",
+   "depois": "Foi a primeira ganhadora do Oscar de Melhor Atriz Coadjuvante, por sua estreia no cinema, em *Anthony Adverse* (1936). No fim dos anos 1930 e nos anos 1940 fez muitos papéis coadjuvantes, como em *O Gato e o Canário* (1939), *A Marca do Zorro* (1940) e *A Carta* (1940). Por *Anna e o Rei do Sião* (1946), foi indicada pela segunda vez ao prêmio de Melhor Atriz Coadjuvante.",
+   "motivo": "títulos deturpados; falso cognato"
+  },
+  {
+   "id": "gale-sondergaard",
+   "onde": "l/2",
+   "antes": "Casado com o diretor Herbert Biberman, Sondergaard o apoiou quando foi acusado de comunismo e preso como um dos dez de Hollywood no início dos anos 1950.",
+   "depois": "Casada com o diretor Herbert Biberman, Sondergaard o apoiou quando ele foi acusado de comunismo e preso como um dos \"Dez de Hollywood\", no início dos anos 1950.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gale-sondergaard",
+   "onde": "l/2",
+   "antes": "Ela só voltou a atuar ocasionalmente no cinema e na televisão, começando em 1969, quando ela se mudou de volta para Los Angeles.",
+   "depois": "Só voltou a atuar, de vez em quando, no cinema e na televisão a partir de 1969, quando retornou a Los Angeles.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gale-sondergaard",
+   "onde": "x/0/0",
+   "antes": "também foi atriz que apareceu em",
+   "depois": "também foi atriz e trabalhou em",
+   "motivo": "redação"
+  },
+  {
+   "id": "gene-evans",
+   "onde": "x/0/0",
+   "antes": "ele começou a se apresentar no verão no Penthouse Theatre",
+   "depois": "começou a atuar em temporadas de verão no Penthouse Theatre",
+   "motivo": "redação"
+  },
+  {
+   "id": "gene-evans",
+   "onde": "x/1/0",
+   "antes": "Evans fez sua estréia no cinema em 1947, no filme Under Colorado Skies como Henchman Red, e apareceu em dezenas de filmes e programas de televisão. Ele se especializou em fazer de durões, como soldados e homens da lei.",
+   "depois": "Evans estreou no cinema em 1947, no filme *Under Colorado Skies*, no papel do capanga Red, e depois apareceu em dezenas de filmes e programas de televisão. Especializou-se em papéis de durões, como soldados e homens da lei.",
+   "motivo": "inglês esquecido; frase quebrada"
+  },
+  {
+   "id": "gene-evans",
+   "onde": "f/Cônjuge",
+   "antes": "Mary Elaine Hert Patricia Ann Willis (14 de janeiro de 1956 - ?) (divorced)",
+   "depois": "Mary Elaine Hert; Patricia Ann Willis (casamento em 14 de janeiro de 1956; divorciaram-se)",
+   "motivo": "inglês; pontuação"
+  },
+  {
+   "id": "gene-fowler-jr",
+   "onde": "l/0",
+   "antes": "foi um proeminente editor de filmes de Hollywood.",
+   "depois": "foi um destacado montador de cinema de Hollywood.",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "gene-fowler-jr",
+   "onde": "x/0/0",
+   "antes": "Seu trabalho incluiu filmes de Fritz Lang e Samuel Fuller e filmes como Stanley Kramer's It's a Mad, Mad, Mad, Mad World (1963), John Cassavetes' A Child Is Waiting (1963) e Hang'Em High (1968).",
+   "depois": "Montou filmes de Fritz Lang e Samuel Fuller e também *It's a Mad, Mad, Mad, Mad World* (1963), de Stanley Kramer, *A Child Is Waiting* (1963), de John Cassavetes, e *Hang 'Em High* (1968).",
+   "motivo": "genitivo inglês; repetição"
+  },
+  {
+   "id": "gene-fowler-jr",
+   "onde": "f/Ocupação",
+   "antes": "Editor de filmes",
+   "depois": "Montador",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "l/0",
+   "antes": "Ele veio da família principal de pintores de Veneza, e, pelo menos no início de sua carreira, era mais altamente considerado do que seu irmão mais novo Giovanni Bellini - uma reversão da situação hoje. Em 1474, ele foi o artista oficial dos Doges de Veneza.",
+   "depois": "Vinha da principal família de pintores de Veneza e, pelo menos no início da carreira, era mais admirado que o irmão mais novo, Giovanni Bellini, o inverso do que acontece hoje. Em 1474, era o pintor oficial dos doges de Veneza.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "l/0",
+   "antes": "especialmente para o Scuole Grandi de Veneza,",
+   "depois": "especialmente para as Scuole Grandi de Veneza,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "l/1",
+   "antes": "quando o sultão otomano Mehmed II pediu um artista; ele retornou no ano seguinte. Depois disso, vários de seus súditos foram colocados no Oriente, e ele é um dos fundadores da tradição orientalista na pintura européia.",
+   "depois": "quando o sultão otomano Maomé II pediu um artista; voltou no ano seguinte. Depois disso, vários de seus quadros tiveram o Oriente como cenário, e ele é um dos fundadores da tradição orientalista na pintura europeia.",
+   "motivo": "\"subjects\" traduzido como \"súditos\"; nome português"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "x/0/0",
+   "antes": "Gentile nasceu na família principal de pintores em Veneza.",
+   "depois": "Gentile nasceu na principal família de pintores de Veneza.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "x/0/0",
+   "antes": "Embora hoje Gentile seja visto frequentemente na sombra de seus membros mais famosos da família, em seu próprio tempo ele foi considerado um dos maiores pintores vivos de Veneza e não tinha falta de comissões;",
+   "depois": "Embora hoje Gentile fique muitas vezes à sombra de parentes mais famosos, em seu tempo foi considerado um dos maiores pintores vivos de Veneza, e não lhe faltavam encomendas;",
+   "motivo": "tradução literal; falso cognato"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "f/Conhecido por",
+   "antes": "Pintor, conhecido por retratos e pinturas de cenas do Oriente Médio",
+   "depois": "Retratos e cenas do Oriente Médio",
+   "motivo": "repetição"
+  },
+  {
+   "id": "gentile-bellini",
+   "onde": "f/Obras notáveis",
+   "antes": "Sultão Mehmed II e outros",
+   "depois": "Retrato do sultão Maomé II",
+   "motivo": "nome português"
+  },
+  {
+   "id": "george-loane-tucker",
+   "onde": "x/0/0",
+   "antes": "Ele era o chefe de manutenção do caminho. Tucker foi mais tarde o homem mais jovem a ser promovido a Agente de Carga Contratante.",
+   "depois": "Foi chefe da manutenção da via e, mais tarde, o homem mais jovem a ser promovido a agente de contratação de cargas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-loane-tucker",
+   "onde": "x/1/0",
+   "antes": "Tucker morreu depois de um ano de doença em sua casa em Los Angeles, aos 49 anos. Ele foi deixado por sua esposa, a atriz Elisabeth Risdon.",
+   "depois": "Tucker morreu em sua casa em Los Angeles, depois de um ano doente. Deixou a viúva, a atriz Elisabeth Risdon.",
+   "motivo": "\"survived by\" mal traduzido; idade incompatível com as datas, cortada"
+  },
+  {
+   "id": "elgin-marbles",
+   "onde": "l/0",
+   "antes": "no início do século XIX",
+   "depois": "no início do século 19",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "l/0",
+   "antes": "em meados do século XIX em Milão",
+   "depois": "em meados do século 19, em Milão",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "francesco-hayez",
+   "onde": "l/0",
+   "antes": "do estilo acadêmico do século XIX.",
+   "depois": "do estilo acadêmico do século 19.",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "frederic-remington",
+   "onde": "x/0/1",
+   "antes": "no início do século XVIII.",
+   "depois": "no início do século 18.",
+   "motivo": "século em algarismos arábicos"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "elgin-marbles",
+  "ellen-drew",
+  "elsie-ferguson",
+  "ephor",
+  "era-uma-vez-no-oeste-1968",
+  "ernest-b-schoedsack",
+  "estelle-parsons",
+  "etruscan-alphabet",
+  "etruscan-religion",
+  "europa-consort-of-zeus",
+  "eutropius-historian",
+  "executive-suite",
+  "exodus",
+  "fayum-mummy-portraits",
+  "francesco-hayez",
+  "francis-mcdonald",
+  "frank-tuttle",
+  "fred-allen",
+  "frederic-remington",
+  "gale-sondergaard",
+  "gene-evans",
+  "gene-fowler-jr",
+  "gentile-bellini",
+  "george-chesebro",
+  "george-loane-tucker"
+ ]
+}

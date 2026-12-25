@@ -1,0 +1,1159 @@
+{
+ "edicoes": [
+  {
+   "id": "body-art",
+   "onde": "x/1/h",
+   "antes": "Fundo",
+   "depois": "Origens",
+   "motivo": "tradução literal de Background"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/1/1",
+   "antes": "Milkhail Larionov",
+   "depois": "Mikhail Larionov",
+   "motivo": "grafia"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/1/2",
+   "antes": "O Grupo de Ação de Viena foi formado",
+   "depois": "O grupo dos Acionistas Vienenses foi formado",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/1/2",
+   "antes": "sua rotina diária de exercícios de pisar e sair de uma cadeira pelo maior tempo possível",
+   "depois": "sua rotina diária de exercício de subir e descer de uma cadeira pelo maior tempo possível",
+   "motivo": "tradução"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/1/2",
+   "antes": "Acconci também cantou \"Seguindo Peça\", no qual ele seguiu aleatoriamente os nova-iorquinos escolhidos.",
+   "depois": "Acconci também realizou *Following Piece*, na qual seguia nova-iorquinos escolhidos ao acaso.",
+   "motivo": "tradução absurda e título inventado"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/2/0",
+   "antes": "Pesquisas científicas nesta área, por exemplo, que por Stelarc, pode ser considerado nesta veia artística.",
+   "depois": "Pesquisas científicas nesta área, como as de Stelarc, podem ser consideradas parte dessa vertente artística.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "body-art",
+   "onde": "x/2/0",
+   "antes": "Alguns artistas que realizaram a \"ausência\"",
+   "depois": "Alguns artistas que trabalharam a \"ausência\"",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "l/0",
+   "antes": "é um filme de 1947 da RKO Pictures noir americano estrelado",
+   "depois": "é um filme noir americano de 1947, da RKO Pictures, estrelado",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "l/0",
+   "antes": "O filme foi a primeira produção do diretor Robert Wise noir, precedendo seu trabalho posterior em",
+   "depois": "O filme foi o primeiro noir do diretor Robert Wise, antes de seus trabalhos posteriores",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "x/0/0",
+   "antes": "está hospedada em um internato de propriedade da feuda Sra. Kraft. Helen conhece Laury Palmer, uma vizinha próxima, e a melhor amiga da Sra. Kraft, que confidencia que ela aceitou um encontro com um homem chamado Danny para incitar ciúmes em seu novo namorado, Sam Wilde.",
+   "depois": "está hospedada em uma pensão de propriedade da Sra. Kraft. Helen conhece Laury Palmer, vizinha e melhor amiga da Sra. Kraft, que lhe confidencia ter aceitado sair com um homem chamado Danny para provocar ciúmes no novo namorado, Sam Wilde.",
+   "motivo": "boarding house = pensão; palavra sem sentido"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "x/1/0",
+   "antes": "RKO contratou o autor Steve Fisher",
+   "depois": "A RKO contratou o autor Steve Fisher",
+   "motivo": "artigo"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "x/1/0",
+   "antes": "alistou os roteiristas Eve Greene e Richard Macaulay para compor o roteiro como uma equipe e gerenciá-lo através da produção.",
+   "depois": "contratou os roteiristas Eve Greene e Richard Macaulay para escrever o roteiro em dupla e acompanhá-lo durante a produção.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "f/Roteiro",
+   "antes": "Eve Greene Richard Macaulay",
+   "depois": "Eve Greene, Richard Macaulay",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "born-to-kill",
+   "onde": "f/Elenco",
+   "antes": "Lawrence Tierney Claire Trevor Walter Slezak Phillip Terry Audrey Long",
+   "depois": "Lawrence Tierney, Claire Trevor, Walter Slezak, Phillip Terry, Audrey Long",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "bride-of-the-monster",
+   "onde": "l/0",
+   "antes": "em seu papel de orador final), um cientista fugitivo conduzindo experimentos com radiação atômica para criar super-homens aprimorados em um laboratório isolado da ilha. Os papéis de apoio incluem Tor Johnson como assistente mudo de Vornoff Lobo, Tony McCoy como repórter investigativo Dick Craig, e Loretta King como a noiva de Craig Janet Lawton.",
+   "depois": "em seu último papel falado), um cientista fugitivo que faz experimentos com radiação atômica para criar super-homens num laboratório isolado. No elenco de apoio estão Tor Johnson como Lobo, o assistente mudo de Vornoff, Tony McCoy como Dick Craig e Loretta King como Janet Lawton, noiva de Craig.",
+   "motivo": "tradução literal; papéis trocados"
+  },
+  {
+   "id": "bride-of-the-monster",
+   "onde": "l/1",
+   "antes": "O filme é considerado o maior orçamento de Wood em US$ 70.000.",
+   "depois": "O filme é considerado o de maior orçamento de Wood, com US$ 70.000.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "bride-of-the-monster",
+   "onde": "l/1",
+   "antes": "inicialmente em uma conta dupla com Macumba. Em fevereiro de 1956, ele tocou (reintitulado Bride of the Monster) em drive-ins em um duplo recurso com The Beast with a Million Eyes.",
+   "depois": "inicialmente em sessão dupla com Macumba. Em fevereiro de 1956, já com o novo título Bride of the Monster, foi exibido em drive-ins em sessão dupla com The Beast with a Million Eyes.",
+   "motivo": "double bill traduzido ao pé da letra"
+  },
+  {
+   "id": "bride-of-the-monster",
+   "onde": "f/Produção",
+   "antes": "Samuel Z. ArkoffLyman C. Abbott Don Nagel",
+   "depois": "Samuel Z. Arkoff, Lyman C. Abbott, Don Nagel",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "brilliant-marriage",
+   "onde": "l/0",
+   "antes": "Casamento Brilhante é um filme de 1936",
+   "depois": "Brilliant Marriage é um filme americano de 1936",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "brilliant-marriage",
+   "onde": "x/0/0",
+   "antes": "O repórter do jornal de Nova York Garry Dane tenta se acalmar e se envolver em uma festa na Park Avenue, onde vive uma família abastada, a Allisons, mas é escoltada pelo mordomo. Dick Taylor, um aspirante a engenheiro civil, tem uma propensão para fazer propostas de casamento repetitivas para seu amigo de longa data Madge, o único filho de Rodney e Madeleine Allison. Enquanto estava sozinho na festa, ele pergunta novamente, e Madge o rejeita mais uma vez, pois ela procura romance, cor e aventura. Ela brincava de dizer a Dick que o amava como amigo, mas ele era muito firme, confiável e adequado ao seu gosto romântico.",
+   "depois": "O repórter de jornal nova-iorquino Garry Dane tenta entrar de penetra numa festa na Park Avenue, na casa de uma família abastada, os Allison, mas é posto para fora pelo mordomo. Dick Taylor, um aspirante a engenheiro civil, tem o hábito de pedir em casamento, repetidas vezes, sua amiga de longa data Madge, filha única de Rodney e Madeleine Allison. Num momento a sós na festa, ele volta a pedir, e Madge o rejeita mais uma vez, pois quer romance, cor e aventura. Ela diz a Dick, brincando, que o ama como amigo, mas que ele é sério, confiável e certinho demais para o seu gosto romântico.",
+   "motivo": "tradução literal; gênero trocado"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "t",
+   "antes": "Caelian Hill",
+   "depois": "Monte Célio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "l/0",
+   "antes": "O Monte Caelian é",
+   "depois": "O Monte Célio é",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/0/0",
+   "antes": "O Monte Caeliano é um promontório de 2 km de comprimento, 400 m a 500 m de largura, e 50 m de altura no parque perto do Templo de Cláudio. A colina tem vista para um planalto do qual as colinas Esquilina, Viminal e Quirinal também surgem.",
+   "depois": "O Célio é um promontório de 2 km de comprimento, 400 m a 500 m de largura e 50 m de altura, medidos no parque perto do Templo de Cláudio. A colina dá para um planalto do qual também se erguem o Esquilino, o Viminal e o Quirinal.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/0/1",
+   "antes": "ou aquele agora ocupado pela Basílica dei Santi Quattro Coronati.",
+   "depois": "ou à parte hoje ocupada pela Basílica dos Santos Quatro Coroados.",
+   "motivo": "redação"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/1/0",
+   "antes": "Sob o reinado de Tullus Hostilius, toda a população de Alba Longa foi reassentada à força na Colina da Caeliana. De acordo com uma tradição contada por Varro,",
+   "depois": "Sob o reinado de Túlio Hostílio, toda a população de Alba Longa foi reassentada à força no Célio. De acordo com uma tradição contada por Varrão,",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/1/0",
+   "antes": "por seu amigo Servius Tullius.",
+   "depois": "por seu amigo Sérvio Túlio.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/1/0",
+   "antes": "Bolsas de estudo sugerem que existia o nome étnico Querquetulani como uma designação dos habitantes anteriores de Caelius, em tempos pré-etruscos.",
+   "depois": "Estudiosos sugerem que existia o nome étnico Querquetulani, que designava os antigos habitantes do Célio em tempos pré-etruscos.",
+   "motivo": "scholarship = estudiosos"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/2/h",
+   "antes": "Idade Imperial",
+   "depois": "Época imperial",
+   "motivo": "redação"
+  },
+  {
+   "id": "caelian-hill",
+   "onde": "x/2/0",
+   "antes": "Sob Augusto, a Colina da Caelian era uma das 14 divisões da cidade, chamada Caelimontium. A área entre o Latrão e Porta Maggiore foi incluída no v Regio (Esquiliae)",
+   "depois": "Sob Augusto, o Célio formava uma das 14 regiões da cidade, chamada Caelimontium. A área entre o Latrão e a Porta Maggiore foi incluída na Região V (Esquiliae)",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "l/0",
+   "antes": "Uma \"estratina\" temporária nos anos 1960 identificando-a como a \"cidade mais antiga registrada na Grã-Bretanha\" tornou-se popular entre os moradores e ainda é usada em sinais de estrada históricos em abordagens de estradas de tronco. Originalmente o local do oppidum Brythonic-Celtic de Camulodunon (que significa \"fortaleza de Camulos\"), capital dos Trinovantes e mais tarde as tribos de Catuvellauni, foi mencionado pela primeira vez pelo nome em cunhagem cunhada pelo chefe Tasciovanus algum tempo entre 20 e 10 a.C..",
+   "depois": "Um slogan provisório dos anos 1960, que a apresentava como a \"cidade mais antiga registrada da Grã-Bretanha\", caiu no gosto dos moradores e ainda aparece em placas históricas nas estradas de acesso. O local era originalmente o oppidum britônico-celta de Camulodunon (\"fortaleza de Camulos\"), capital dos trinovantes e mais tarde dos catuvelaunos, mencionado pela primeira vez pelo nome em moedas cunhadas pelo chefe Tasciovanus em algum momento entre 20 e 10 a.C.",
+   "motivo": "palavra inexistente; tradução literal"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "l/1",
+   "antes": "começou a vida como uma base legionária",
+   "depois": "começou como uma base legionária",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "l/1",
+   "antes": "durante a rebelião Iceni em 60/61 d.C., foi reconstruída, atingindo seu auge nos séculos II e 3. Durante esse tempo, era conhecido",
+   "depois": "durante a rebelião dos icenos em 60/61 d.C., foi reconstruída e atingiu seu auge nos séculos 2 e 3. Nessa época, era conhecida",
+   "motivo": "gênero; séculos"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "l/1",
+   "antes": "de seu nome original Brythonic.",
+   "depois": "de seu nome original britônico.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "l/2",
+   "antes": "vários templos Romano-britânicos, o único circo de carros conhecido da Grã-Bretanha, as primeiras muralhas da Grã-Bretanha",
+   "depois": "vários templos romano-britânicos, o único circo de corridas de bigas conhecido da Grã-Bretanha, as primeiras muralhas urbanas da Grã-Bretanha",
+   "motivo": "tradução"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "f/Região",
+   "antes": "Britannia",
+   "depois": "Britânia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "f/Tipo",
+   "antes": "Colonia",
+   "depois": "Colônia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "camulodunum",
+   "onde": "f/Construção",
+   "antes": "Fim do século I a.C",
+   "depois": "Fim do século 1 a.C.",
+   "motivo": "século em algarismo"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "t",
+   "antes": "Lobo Capitolino",
+   "depois": "Loba Capitolina",
+   "motivo": "forma usual em português"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/0",
+   "antes": "O Lobo Capitolino (em latim: Lupa Capitolina)",
+   "depois": "A Loba Capitolina (em latim: Lupa Capitolina)",
+   "motivo": "forma usual"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/0",
+   "antes": "por seu irmão Amulius em Alba Longa",
+   "depois": "por seu irmão Amúlio em Alba Longa",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/0",
+   "antes": "um pastor, Faustulus, os encontrou",
+   "depois": "um pastor, Fáustulo, os encontrou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/1",
+   "antes": "A idade e origem do lobo Capitolino são controversas. A estátua foi pensada para ser uma obra etrusca do século V aC, com os gêmeos adicionados no final do século XV dC,",
+   "depois": "A idade e a origem da Loba Capitolina são controversas. Por muito tempo se pensou que a estátua fosse uma obra etrusca do século 5 a.C., com os gêmeos acrescentados no fim do século 15 d.C.,",
+   "motivo": "tradução literal; séculos"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/1",
+   "antes": "No entanto, radiocarbono e termoluminescência datando do século XXI indicam que a porção de lobo da estátua pode ter sido lançada entre 1021 e 1153.",
+   "depois": "No entanto, datações por radiocarbono e termoluminescência feitas no século 21 indicam que a parte da loba pode ter sido fundida entre 1021 e 1153.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/1",
+   "antes": "ainda não há consenso para um namoro revisado.",
+   "depois": "ainda não há consenso sobre uma nova datação.",
+   "motivo": "dating = datação, não namoro"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/2",
+   "antes": "A imagem da loba chupando Romulus e Remo",
+   "depois": "A imagem da loba amamentando Rômulo e Remo",
+   "motivo": "tradução; forma portuguesa"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "l/2",
+   "antes": "A escultura está alojada desde 1471",
+   "depois": "A escultura está abrigada desde 1471",
+   "motivo": "redação"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "f/Artista",
+   "antes": "Unknown (wolf) Antonio del Pollaiuolo (twins)",
+   "depois": "Desconhecido (loba); Antonio del Pollaiuolo (gêmeos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "capitoline-wolf",
+   "onde": "f/Ano",
+   "antes": "Etruscan, 5th century BC or 11th–12th centuries AD (wolf) Late 15th century AD (twins)",
+   "depois": "Etrusca, século 5 a.C., ou séculos 11–12 d.C. (loba); fim do século 15 d.C. (gêmeos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "l/0",
+   "antes": "Capitão de Castela é um filme de aventura",
+   "depois": "Captain from Castile é um filme de aventura",
+   "motivo": "título brasileiro não confirmado"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "l/0",
+   "antes": "Capitão de Castela foi o filme de estreia",
+   "depois": "Captain from Castile foi o filme de estreia",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "l/0",
+   "antes": "e do ator Mohawk Jay Silverheels, que mais tarde interpretou Tonto na série de televisão The Lone Ranger.",
+   "depois": "e do ator mohawk Jay Silverheels, que mais tarde interpretou Tonto na série de televisão O Cavaleiro Solitário.",
+   "motivo": "minúscula; título brasileiro usual"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "l/1",
+   "antes": "best-seller de 1945 Capitão de Castela, de Samuel Shellabarger",
+   "depois": "best-seller de 1945 Captain from Castile, de Samuel Shellabarger",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "x/0/0",
+   "antes": "mas depois que ele foi serializado em Cosmopolitan.",
+   "depois": "mas depois de ter saído em capítulos na revista Cosmopolitan.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "x/1/h",
+   "antes": "Casting",
+   "depois": "Escolha do elenco",
+   "motivo": "inglês"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "x/1/0",
+   "antes": "sobre a produção do Capitão de Castille, recomendou uma reunião de Tyrone Power e Linda Darnell",
+   "depois": "sobre a produção de Captain from Castile, recomendou reunir Tyrone Power e Linda Darnell",
+   "motivo": "título; tradução literal"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "f/Produção",
+   "antes": "Lamar Trotti Darryl F. Zanuck (executive producer)",
+   "depois": "Lamar Trotti, Darryl F. Zanuck (produtor executivo)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "f/Elenco",
+   "antes": "Tyrone Power Jean Peters Cesar Romero",
+   "depois": "Tyrone Power, Jean Peters, Cesar Romero",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "captain-from-castile",
+   "onde": "f/Fotografia",
+   "antes": "Charles G. Clarke Arthur E. Arling Joseph LaShelle (uncredited)",
+   "depois": "Charles G. Clarke, Arthur E. Arling, Joseph LaShelle (sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "l/0",
+   "antes": "foi um dos atores de Hollywood mais antigos, com uma carreira",
+   "depois": "foi um dos atores mais veteranos de Hollywood, com uma carreira",
+   "motivo": "redação"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "l/0",
+   "antes": "de filmes mudos para talkies.",
+   "depois": "do cinema mudo para o falado.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "l/2",
+   "antes": "Stockdale era um homem de propriedade com uma companhia",
+   "depois": "Stockdale era contrarregra numa companhia",
+   "motivo": "property man = contrarregra"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "l/3",
+   "antes": "Stockdale estava em Hollywood em 1913 com um pequeno papel no Último Ato de Gilbert M. Anderson. Ele trabalhou com a franquia por dois anos",
+   "depois": "Stockdale já estava em Hollywood em 1913, com um pequeno papel em Broncho Billy's Last Deed, de Gilbert M. Anderson. Trabalhou na série de filmes de Broncho Billy por dois anos",
+   "motivo": "título inventado; conferido na base"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "x/0/0",
+   "antes": "nos Alisky e nos Grand Theaters em Sacramento",
+   "depois": "nos teatros Alisky e Grand, em Sacramento",
+   "motivo": "inglês"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "x/0/0",
+   "antes": "ela o processou por divórcio.",
+   "depois": "ela pediu o divórcio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carl-stockdale",
+   "onde": "f/Local da morte",
+   "antes": "Woodland Hill,",
+   "depois": "Woodland Hills,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/0",
+   "antes": "o Renascimento carolíngiano.",
+   "depois": "o Renascimento carolíngio.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/0",
+   "antes": "sobrevivências de fora deste círculo encantado mostram",
+   "depois": "as obras remanescentes de fora desse círculo restrito mostram",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/0",
+   "antes": "bem como um número de artistas bizantinos",
+   "depois": "bem como de vários artistas bizantinos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/1",
+   "antes": "Houve pela primeira vez uma tentativa profunda no norte da Europa para reviver e imitar",
+   "depois": "Foi a primeira tentativa séria, no norte da Europa, de reviver e imitar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/1",
+   "antes": "introduzindo ao Norte confiança em representar a figura humana, e preparando o palco para a ascensão da arte românica e, eventualmente, arte gótica no Ocidente.",
+   "depois": "dando ao Norte segurança na representação da figura humana e preparando o terreno para a ascensão da arte românica e, mais tarde, da arte gótica no Ocidente.",
+   "motivo": "falso cognato; tradução"
+  },
+  {
+   "id": "carolingian-art",
+   "onde": "l/1",
+   "antes": "reviveu a arte imperial de cerca de 950,",
+   "depois": "reviveu a arte imperial a partir de cerca de 950,",
+   "motivo": "sentido"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/0",
+   "antes": "três prêmios de ator, quatro BAFTAs",
+   "depois": "três prêmios do Sindicato dos Atores (SAG), quatro BAFTAs",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/0",
+   "antes": "um Laurence Olivier e um Tony.",
+   "depois": "um Prêmio Laurence Olivier e um Tony.",
+   "motivo": "redação"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/1",
+   "antes": "no filme biográfico The Aviator (2004)",
+   "depois": "no filme biográfico O Aviador (2004)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/1",
+   "antes": "sua prequela A trilogia Hobbit (2012-2014)",
+   "depois": "a trilogia que a antecede na história, O Hobbit (2012-2014)",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/1",
+   "antes": "Ocean's 8 (2018), e Don't Look Up (2021).",
+   "depois": "Oito Mulheres e um Segredo (2018) e Não Olhe para Cima (2021).",
+   "motivo": "títulos brasileiros"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/2",
+   "antes": "revivals de um bonde chamado Desire, tio Vanya, Big and Little e as empregadas domésticas.",
+   "depois": "remontagens de Um Bonde Chamado Desejo, Tio Vânia, Big and Little e As Criadas.",
+   "motivo": "títulos mal traduzidos"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/2",
+   "antes": "na minissérie do Hulu, Sra. América (2020) e uma jornalista na minissérie da Apple TV + Disclaimer (2024)",
+   "depois": "na minissérie Mrs. America (2020), do Hulu, e uma jornalista na minissérie Disclaimer (2024), da Apple TV+",
+   "motivo": "título; pontuação"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/3",
+   "antes": "Blanchett é o destinatário de vários prêmios honorários.",
+   "depois": "Blanchett recebeu vários prêmios honorários.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/3",
+   "antes": "nomeada Companion da Ordem da Austrália",
+   "depois": "nomeada Companheira da Ordem da Austrália",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "l/3",
+   "antes": "Blanchett foi homenageado pelo Museu de Arte Moderna e recebeu a bolsa do British Film Institute em 2015.",
+   "depois": "Blanchett foi homenageada pelo Museu de Arte Moderna e recebeu o título honorário de Fellow do British Film Institute em 2015.",
+   "motivo": "gênero; fellowship não é bolsa"
+  },
+  {
+   "id": "cate-blanchett",
+   "onde": "f/Ocupação",
+   "antes": "Ator, produtor",
+   "depois": "Atriz, produtora",
+   "motivo": "gênero"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/1",
+   "antes": "nas Escolas de Artes Educativas de Londres, e fez seu avanço no palco com um papel de liderança",
+   "depois": "na Arts Educational Schools, em Londres, e teve sua grande chance no palco com um papel principal",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/1",
+   "antes": "como um regular na série",
+   "depois": "como integrante do elenco fixo da série",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/1",
+   "antes": "Desanimada por ser a garota mais bonita dos filmes britânicos, Zeta-Jones se mudou",
+   "depois": "Desanimada por ficar presa ao papel de \"moça bonita\" nos filmes britânicos, Zeta-Jones se mudou",
+   "motivo": "sentido; conferido na base"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/1",
+   "antes": "no filme de ação The Mask of Zorro (1998) e no filme de assalto Entrapment (1999).",
+   "depois": "no filme de ação A Máscara do Zorro (1998) e no filme de assalto Armadilha (1999).",
+   "motivo": "títulos brasileiros"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/2",
+   "antes": "a comédia negra Intolerable Cruelty (2003), o filme de assalto Ocean's Twelve (2004), a comédia The Terminal (2004), e a comédia romântica No Reservations (2007). Partes em pequenos traços foram seguidas por uma diminuição na carga de trabalho,",
+   "depois": "a comédia de humor negro O Amor Custa Caro (2003), o filme de assalto Doze Homens e Outro Segredo (2004), a comédia O Terminal (2004) e a comédia romântica Sem Reservas (2007). Papéis em filmes menores foram seguidos por uma diminuição no ritmo de trabalho,",
+   "motivo": "títulos brasileiros; tradução sem sentido, conferida na base"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/2",
+   "antes": "estrelando os filmes Efeitos colaterais (2013), Vermelho 2 (2013) e Exército do pai (2016).",
+   "depois": "estrelando os filmes Terapia de Risco (2013), RED 2: Aposentados e Ainda Mais Perigosos (2013) e Dad's Army (2016).",
+   "motivo": "títulos inventados"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/2",
+   "antes": "e Morticia Addams na quarta-feira (2022-presente).",
+   "depois": "e Morticia Addams em Wandinha (2022-presente).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "catherine-zeta-jones",
+   "onde": "l/3",
+   "antes": "é uma endossadora de marca e apoia",
+   "depois": "é garota-propaganda de marcas e apoia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-k-french",
+   "onde": "x/0/0",
+   "antes": "Francês nasceu em Columbus",
+   "depois": "French nasceu em Columbus",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "charles-k-french",
+   "onde": "x/0/1",
+   "antes": "A estreia do filme francês veio em Davey Crockett (1906).",
+   "depois": "A estreia de French no cinema foi em Davey Crockett.",
+   "motivo": "sobrenome traduzido; ano contradiz a carreira (1909-1945)"
+  },
+  {
+   "id": "charles-marquis-warren",
+   "onde": "x/0/0",
+   "antes": "e era filho de um corretor de imóveis e o afilhado do famoso escritor americano e colega Baltimorean F. Scott Fitzgerald.",
+   "depois": "filho de um corretor de imóveis e afilhado do famoso escritor americano F. Scott Fitzgerald, que também morava em Baltimore.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "charles-marquis-warren",
+   "onde": "x/1/0",
+   "antes": "quando Metro-Goldwyn-Mayer tomou uma opção na peça. Com a ajuda de seu padrinho, Warren conseguiu um cargo como escritor de pessoal para o estúdio.",
+   "depois": "quando a Metro-Goldwyn-Mayer comprou uma opção sobre os direitos da peça. Com a ajuda do padrinho, conseguiu um emprego de roteirista contratado do estúdio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-marquis-warren",
+   "onde": "f/Ocupação",
+   "antes": "Filme e escritor de televisão, produtor e diretor",
+   "depois": "Roteirista, produtor e diretor de cinema e televisão",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "l/0",
+   "antes": "(27 de agosto de 1894, 28 de novembro de 1964)",
+   "depois": "(27 de agosto de 1894 - 28 de novembro de 1964)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "l/0",
+   "antes": "e ensinou em departamentos de teatro da faculdade.",
+   "depois": "e deu aulas em departamentos de teatro de universidades.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "l/0",
+   "antes": "como um homem líder para filmes mudos no início dos anos 1920",
+   "depois": "como galã de filmes mudos no início dos anos 1920",
+   "motivo": "leading man = galã"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "l/0",
+   "antes": "Ele era um regular da série em programas de televisão Rocky Jones",
+   "depois": "Fez parte do elenco fixo das séries de televisão Rocky Jones",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "x/0/0",
+   "antes": "um professor da escola, e sua esposa Rosabel Fleming, uma filha de imigrantes ingleses.",
+   "depois": "professor, e de sua esposa Rosabel Fleming, filha de imigrantes ingleses.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-meredith",
+   "onde": "x/0/0",
+   "antes": "onde ele correu e se formou no currículo acadêmico em junho de 1912.",
+   "depois": "onde praticou corrida e concluiu o curso acadêmico em junho de 1912.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "l/0",
+   "antes": "Nascido na Filadélfia, Greenwood começou em vaudeville e estrelou na Broadway, nos filmes e nas rádios. Com quase 1,80m de altura (algumas fontes dizem 5'10\"), ela",
+   "depois": "Nascida na Filadélfia, Greenwood começou no vaudeville e foi estrela na Broadway, no cinema e no rádio. Com quase 1,80 m de altura (algumas fontes dizem 1,78 m), ela",
+   "motivo": "gênero; medida em pés"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/0/h",
+   "antes": "Teatro.",
+   "depois": "Teatro",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/0/0",
+   "antes": "como parte de um ato de irmã, \"Burnam e Greenwood\". O ato terminou quando Greenwood foi contratado",
+   "depois": "numa dupla de \"irmãs\", \"Burnam e Greenwood\". A dupla terminou quando Greenwood foi contratada",
+   "motivo": "sister act; gênero"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/1/0",
+   "antes": "Greenwood primeiro casou com",
+   "depois": "Greenwood casou-se primeiro com",
+   "motivo": "redação"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/1/0",
+   "antes": "Ambos os sindicatos não tinham filhos.",
+   "depois": "Nenhum dos dois casamentos teve filhos.",
+   "motivo": "unions = uniões, não sindicatos"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/1/1",
+   "antes": "Em seus anos de pós-aposentadoria, Greenwood sofreu severamente de artrite. Ela e Broones eram cientistas cristãos. Ele era um praticante de ciências humanas e professor de Ciência Cristã por mais de duas décadas, e ele consultou Doris Day nessa capacidade.",
+   "depois": "Depois de se aposentar, Greenwood sofreu muito com artrite. Ela e Broones eram adeptos da Ciência Cristã. Ele foi praticante e professor da Ciência Cristã por mais de duas décadas e, nessa condição, orientou Doris Day.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "charlotte-greenwood",
+   "onde": "x/1/2",
+   "antes": "Ela estava fora dos olhos do público há décadas, e foi meses antes que o mundo percebesse sua morte.",
+   "depois": "Estava longe do público havia décadas, e só meses depois sua morte se tornou conhecida.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "l/0",
+   "antes": "O Chi Rho ou Chi-Rho (é, pronúncia inglesa?, também conhecido como crismon?) é uma das primeiras formas do crisograma, formado pela superposição das duas primeiras letras (capital) chi e rho (é) do grego (rom: Christos) de tal forma que o traço vertical do rho cruza o centro do chi.",
+   "depois": "O Chi Rho ou Chi-Rho, também chamado crismon, é uma das primeiras formas do cristograma, formado pela sobreposição das duas primeiras letras maiúsculas, chi e rho, da palavra grega Christos (Cristo), de tal forma que o traço vertical do rho cruza o centro do chi.",
+   "motivo": "lixo de código; tradução"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "l/1",
+   "antes": "como parte de um padrão militar (vexillum). O padrão de Constantino era conhecido como o Labarum. Símbolos antigos, semelhantes ao Chi Rho, eram o estaurograma (é) e o monograma IX.",
+   "depois": "como parte de um estandarte militar (vexilo). O estandarte de Constantino era conhecido como lábaro. Símbolos mais antigos, semelhantes ao Chi Rho, eram o estaurograma e o monograma IX.",
+   "motivo": "standard = estandarte; lixo"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "l/2",
+   "antes": "Embora formado de caracteres gregos, o dispositivo (ou suas partes separadas) é freq entemente encontrado servindo como uma abreviação em texto latino, com finais adicionados apropriados a um substantivo latino, assim XPo, significando Christo, \"para Cristo\", a forma dativa de Christus, ou icola, significando Christicola, \"cristã\", na letra latina de Suméria é icúmen em.",
+   "depois": "Embora formado de caracteres gregos, o símbolo (ou suas partes) aparece com frequência como abreviatura em textos latinos, com terminações latinas acrescentadas: por exemplo, XPo, por Christo (\"a Cristo\"), forma dativa de Christus.",
+   "motivo": "lixo e trecho sem sentido cortado"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "x/0/0",
+   "antes": "é Uso antes do cristianismo é Nos tempos pré-cristãos, o símbolo Chi-Rho foi usado para marcar uma passagem particularmente valiosa ou relevante na margem de uma página, ab-reviando chrēston (bom). Algumas moedas de Ptolomeu III Euergetes (r. 246-222 a.C.) foram marcados com um Chi-Rho.",
+   "depois": "Nos tempos pré-cristãos, o símbolo Chi-Rho era usado na margem de uma página para marcar uma passagem particularmente valiosa ou relevante, como abreviatura da palavra grega chrēston (bom). Algumas moedas de Ptolomeu III Evérgeta (r. 246-222 a.C.) foram marcadas com um Chi-Rho.",
+   "motivo": "lixo; concordância"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "x/1/0",
+   "antes": "sarcófagos cristãos pré-contantinos",
+   "depois": "sarcófagos cristãos anteriores a Constantino",
+   "motivo": "grafia"
+  },
+  {
+   "id": "chi-rho",
+   "onde": "x/2/0",
+   "antes": "Uma representação visual inicial da conexão entre a crucificação de Jesus e sua ressurreição, vista no sarcófago de Domitila do século IV em Roma, o uso de uma coroa de flores em torno do Chi-Rho simboliza",
+   "depois": "Numa das primeiras representações visuais da ligação entre a crucificação de Jesus e sua ressurreição, vista no sarcófago de Domitila, do século 4, em Roma, a coroa de flores em torno do Chi-Rho simboliza",
+   "motivo": "frase quebrada; século"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "l/0",
+   "antes": "Chǔ Su liáng (596658), nome cortesia Dengshan,",
+   "depois": "Chu Suiliang (596–658), nome de cortesia Dengshan,",
+   "motivo": "grafia; datas grudadas"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "l/0",
+   "antes": "Ele tornou-se cada vez mais confiável pelo Imperador Taizong no final de seu reinado e foi encarregado das responsabilidades de servir como historiador imperial e fornecer conselhos honestos.",
+   "depois": "Ganhou cada vez mais a confiança do imperador Taizong no fim do reinado deste e foi encarregado de servir como historiador imperial e de dar conselhos francos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "l/0",
+   "antes": "Zhangsun Wuji e no início do reinado do jovem imperador,",
+   "depois": "Zhangsun Wuji, e, no início do reinado do jovem imperador,",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "l/0",
+   "antes": "devido à sua oposição á remoção do Imperador Gaozong de sua primeira esposa, a Imperatriz Wang, e substituindo-a pela Imperatriz Wu (mais tarde conhecida como Wu Zetian), Chu foi rebaixada, e isso começou uma série de demoções, que foi lançada com sucesso pela Imperatriz Wu. Eventualmente, ele foi nomeado como prefeito da Prefeitura de Ai (é, mais ou menos moderna província de Thanh Hoa, Vietnã).",
+   "depois": "por se opor a que o imperador Gaozong afastasse sua primeira esposa, a imperatriz Wang, e a substituísse pela imperatriz Wu (mais tarde conhecida como Wu Zetian), Chu foi rebaixado, o que deu início a uma série de rebaixamentos promovidos pela imperatriz Wu. Por fim, foi nomeado prefeito da prefeitura de Ai (mais ou menos a atual província de Thanh Hoa, no Vietnã).",
+   "motivo": "gênero; falso cognato; lixo"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origens",
+   "motivo": "tradução literal de Background"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "x/0/0",
+   "antes": "Chu Suilang nasceu em Hangzhou",
+   "depois": "Chu Suiliang nasceu em Hangzhou",
+   "motivo": "grafia"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "x/0/0",
+   "antes": "Seu pai, Chu Liang (é), tinha sido",
+   "depois": "Seu pai, Chu Liang, tinha sido",
+   "motivo": "lixo"
+  },
+  {
+   "id": "chu-suiliang",
+   "onde": "x/0/0",
+   "antes": "ele acusou Chu Liang de ser amigável com Yang Xuangan e rebaixou-o para ser o funcionário do censo para o distante Xihai Commandery (é, na moderna província autônoma de Haibei, Qing). Chu Suilang seguiu o pai dele até lá.",
+   "depois": "o imperador acusou Chu Liang de ser amigo de Yang Xuangan e o rebaixou a funcionário do censo na distante comanderia de Xihai (na atual prefeitura autônoma de Haibei, em Qinghai). Chu Suiliang acompanhou o pai até lá.",
+   "motivo": "lixo; nome cortado; inglês"
+  },
+  {
+   "id": "cimabue",
+   "onde": "l/0",
+   "antes": "Giovanni Cimabue (- 1302),",
+   "depois": "Giovanni Cimabue (c. 1240 - 1302),",
+   "motivo": "data ausente (ficha)"
+  },
+  {
+   "id": "cimabue",
+   "onde": "l/0",
+   "antes": "pintor italiano e designer de mosaicos de Florença.",
+   "depois": "pintor e criador de mosaicos italiano, de Florença.",
+   "motivo": "redação"
+  },
+  {
+   "id": "cimabue",
+   "onde": "l/1",
+   "antes": "tendem a descontar a alegação de Vasari",
+   "depois": "tendem a descartar a afirmação de Vasari",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cimabue",
+   "onde": "x/0/0",
+   "antes": "Uma fonte que relata sua carreira é Vasari Vidas dos Pintores Mais Excelentes, Escultores e Arquitetos, mas sua precisão é incerta.",
+   "depois": "Uma fonte que relata sua carreira são as Vidas dos mais excelentes pintores, escultores e arquitetos, de Vasari, mas sua precisão é incerta.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "cimabue",
+   "onde": "x/0/1",
+   "antes": "datada de 1270, tornando-se o mais antigo trabalho atribuído conhecido que se afasta do estilo bizantino. O Cristo de Cimabue está dobrado, e as roupas têm as estrias douradas que foram introduzidas",
+   "depois": "datada de 1270, o que faz dela a mais antiga obra conhecida atribuída a ele que se afasta do estilo bizantino. O Cristo de Cimabue aparece curvado, e as vestes têm os estriados dourados introduzidos",
+   "motivo": "redação"
+  },
+  {
+   "id": "cimabue",
+   "onde": "x/1/h",
+   "antes": "Personagem",
+   "depois": "Temperamento",
+   "motivo": "character = caráter, não personagem"
+  },
+  {
+   "id": "cimabue",
+   "onde": "x/1/0",
+   "antes": "um homem mais nobre do que ninguém sabia, mas ele era como resultado tão arrogante",
+   "depois": "um homem mais nobre do que se podia imaginar, mas, por isso mesmo, tão arrogante",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cimabue",
+   "onde": "f/Obras notáveis",
+   "antes": "Santa Trinita Maestà,",
+   "depois": "Maestà de Santa Trinita,",
+   "motivo": "ordem"
+  },
+  {
+   "id": "claes-oldenburg",
+   "onde": "l/0",
+   "antes": "Outro tema em seu trabalho são as versões de escultura macias de objetos cotidianos.",
+   "depois": "Outro tema de sua obra são as esculturas moles que reproduzem objetos do cotidiano.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claes-oldenburg",
+   "onde": "l/0",
+   "antes": "que morreu em 2009; eles estavam casados há 32 anos. Oldenburg morava e trabalhava em Nova York.",
+   "depois": "que morreu em 2009; foram casados por 32 anos. Oldenburg morou e trabalhou em Nova York.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "claes-oldenburg",
+   "onde": "x/0/0",
+   "antes": "um diplomata sueco estacionado em Nova York",
+   "depois": "um diplomata sueco servindo em Nova York",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "clarence-hudson-white",
+   "onde": "l/0",
+   "antes": "Exposição Mundial de Columbia",
+   "depois": "Exposição Mundial Colombiana",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "clarence-hudson-white",
+   "onde": "l/0",
+   "antes": "por suas fotografias pictóricas",
+   "depois": "por suas fotografias pictorialistas",
+   "motivo": "termo técnico"
+  },
+  {
+   "id": "clarence-hudson-white",
+   "onde": "l/0",
+   "antes": "Como ele se tornou bem conhecido por suas imagens, White foi procurado",
+   "depois": "À medida que ficava conhecido por suas imagens, White passou a ser procurado",
+   "motivo": "redação"
+  },
+  {
+   "id": "clarence-hudson-white",
+   "onde": "l/0",
+   "antes": "a primeira instituição educacional na América a ensinar",
+   "depois": "a primeira instituição de ensino dos Estados Unidos a ensinar",
+   "motivo": "redação"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "l/0",
+   "antes": "Cláudio \"Goticus\" (em latim: Marcus Aurelius Claudius; 10 de maio de 214 - agosto / setembro de 270)",
+   "depois": "Cláudio Gótico (em latim: Marcus Aurelius Claudius; 10 de maio de 214 - agosto ou setembro de 270)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "l/0",
+   "antes": "contra os Alemanni e derrotou decisivamente os godos na Batalha de Naissus.",
+   "depois": "contra os alamanos e derrotou decisivamente os godos na Batalha de Naísso.",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "x/0/0",
+   "antes": "No século IV, Cláudio foi declarado",
+   "depois": "No século 4, Cláudio foi declarado",
+   "motivo": "século"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "x/0/0",
+   "antes": "Joanas Zonaras",
+   "depois": "João Zonaras",
+   "motivo": "grafia"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "x/1/h",
+   "antes": "Queda de Galienus",
+   "depois": "Queda de Galiano",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "x/1/0",
+   "antes": "derrotar Postumus no Ocidente, e sua aceitação de Odaenathus governando",
+   "depois": "derrotar Póstumo no Ocidente e por ter aceitado que Odenato governasse",
+   "motivo": "forma portuguesa; sintaxe"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "x/1/0",
+   "antes": "Em 268, essa situação havia mudado, como Odaenathus foi assassinado, provavelmente devido a intrigas judiciais, e Gallienus foi vítima de um motim em suas próprias fileiras. Após a morte de Odaenathus,",
+   "depois": "Em 268, essa situação mudou: Odenato foi assassinado, provavelmente por intrigas da corte, e Galiano foi vítima de um motim em suas próprias fileiras. Após a morte de Odenato,",
+   "motivo": "court = corte; formas portuguesas"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "f/Nascimento",
+   "antes": "10 May 214",
+   "depois": "10 de maio de 214",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "claudius-gothicus",
+   "onde": "f/Morte",
+   "antes": "August/September 270 (aged 55)",
+   "depois": "Agosto ou setembro de 270 (aos 55 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "clayton-moore",
+   "onde": "l/0",
+   "antes": "o personagem ocidental fictício, o Cavaleiro Solitário,",
+   "depois": "o personagem fictício de faroeste Cavaleiro Solitário,",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "clayton-moore",
+   "onde": "x/0/0",
+   "antes": "(nascida Fisher, 1883-1868)",
+   "depois": "(nascida Fisher)",
+   "motivo": "datas impossíveis"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "l/0",
+   "antes": "(em grego: é é; verão 40 a.C. - A numeração é moderna), era uma princesa ptolemaica, rainha nominal de Cirenaica",
+   "depois": "(verão de 40 a.C. - c. 5 a.C.), era uma princesa ptolemaica, rainha nominal da Cirenaica",
+   "motivo": "lixo; data de morte trocada por nota"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "l/0",
+   "antes": "como co-governadora ao lado de seu marido Juba II. Ela era uma mulher real importante no início da era Augustan.",
+   "depois": "como cogovernante ao lado do marido, Juba II. Foi uma figura real importante no início da era de Augusto.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "l/1",
+   "antes": "e do romano Triumvir Marco Antônio.",
+   "depois": "e do triúnviro romano Marco Antônio.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "l/2",
+   "antes": "Através de sua provável neta Drusilla, a linha ptolemaica se casou com a nobreza romana por muitas gerações.",
+   "depois": "Por meio de sua provável neta Drusila, a linhagem ptolemaica uniu-se por casamento à nobreza romana ao longo de muitas gerações.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "x/0/0",
+   "antes": "Quando Otávio voltou a Roma, trouxe a Cleópatra Selene",
+   "depois": "Quando Otaviano voltou a Roma, trouxe Cleópatra Selene",
+   "motivo": "nome usual"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "x/0/0",
+   "antes": "segurando uma asp em seu braço.",
+   "depois": "com uma áspide no braço.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "f/Nascimento",
+   "antes": "40 BC",
+   "depois": "40 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "cleopatra-selene-ii",
+   "onde": "f/Morte",
+   "antes": "c. 5 BC (aged 34–35)",
+   "depois": "c. 5 a.C. (aos 34–35 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "clint-walker",
+   "onde": "l/0",
+   "antes": "na série ocidental Cheyenne",
+   "depois": "na série de faroeste Cheyenne",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "clint-walker",
+   "onde": "l/1",
+   "antes": "Ele estrelou em vários filmes ocidentais,",
+   "depois": "Estrelou vários faroestes,",
+   "motivo": "western"
+  },
+  {
+   "id": "clint-walker",
+   "onde": "l/1",
+   "antes": "estrelando filmes de guerra como None, de Frank Sinatra, mas o Valente (1965) e The Dirty Dozen (1967) de Robert Aldrich.",
+   "depois": "estrelando filmes de guerra como None but the Brave (1965), de Frank Sinatra, e Os Doze Condenados (1967), de Robert Aldrich.",
+   "motivo": "título picado"
+  },
+  {
+   "id": "clint-walker",
+   "onde": "l/2",
+   "antes": "Walker se aventurou em música, apresentando seu canto em um episódio de 1957 de Cheyenne. Mais tarde, ele lançou um álbum intitulado Inspiração em 1959, realizada no Programa Jack Benny em 1963, e cantou em A Noite do Grizzly (1966).",
+   "depois": "Walker se aventurou na música, cantando em um episódio de 1957 de Cheyenne. Mais tarde, lançou o álbum Inspiration (1959), cantou no programa de Jack Benny em 1963 e também em The Night of the Grizzly (1966).",
+   "motivo": "sintaxe quebrada"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "body-art",
+  "born-to-kill",
+  "bride-of-the-monster",
+  "brilliant-marriage",
+  "caelian-hill",
+  "camulodunum",
+  "capitoline-wolf",
+  "captain-from-castile",
+  "carl-stockdale",
+  "carolingian-art",
+  "cate-blanchett",
+  "catherine-zeta-jones",
+  "charles-k-french",
+  "charles-marquis-warren",
+  "charles-meredith",
+  "charlotte-greenwood",
+  "chi-rho",
+  "chu-suiliang",
+  "cimabue",
+  "claes-oldenburg",
+  "clarence-hudson-white",
+  "claudius-gothicus",
+  "clayton-moore",
+  "cleopatra-selene-ii",
+  "clint-walker"
+ ]
+}

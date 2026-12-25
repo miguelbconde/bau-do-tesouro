@@ -1,0 +1,1001 @@
+{
+ "edicoes": [
+  {
+   "id": "ted-tetzlaff",
+   "onde": "l/0",
+   "antes": "indicado ao American Academy Award",
+   "depois": "indicado ao Oscar",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ted-tetzlaff",
+   "onde": "x/0/0",
+   "antes": "Tetzlaff foi particularmente favorecido pela atriz Carole Lombard, que ele fotografou em 10 filmes.",
+   "depois": "A atriz Carole Lombard tinha especial preferência por Tetzlaff, que a fotografou em dez filmes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ted-tetzlaff",
+   "onde": "x/0/1",
+   "antes": "Após o serviço da Segunda Guerra Mundial como major do Exército dos EUA, ele se tornou diretor de cinema, e dirigiu cerca de uma dúzia de filmes de 1947 a 1957, incluindo o clássico filme noir The Window (1949).",
+   "depois": "Depois de servir na Segunda Guerra Mundial como major do Exército dos EUA, tornou-se diretor e dirigiu cerca de uma dúzia de filmes de 1947 a 1957, entre eles o clássico filme noir *The Window* (1949).",
+   "motivo": "redação"
+  },
+  {
+   "id": "ted-tetzlaff",
+   "onde": "x/1/0",
+   "antes": "* Riffraff (1947) * Lutando contra o padre Dunne (1948) * A Janela (1949) * Johnny Allegro (1949) * Uma Profissão Perigosa (1949) * A Torre Branca (1950) * A Casa dos Jogos (1951) * O Tesouro do Canyon Perdido (1952) * Terror em um Trem (1953) (também conhecido como Bomba do Tempo) * Filho de Sinbad (1955) * A Terra Jovem (1959)",
+   "depois": "* Riffraff (1947) * Fighting Father Dunne (1948) * The Window (1949) * Johnny Allegro (1949) * A Dangerous Profession (1949) * The White Tower (1950) * Gambling House (1951) * The Treasure of Lost Canyon (1952) * Terror on a Train (1953) (também conhecido como Time Bomb) * Son of Sinbad (1955) * The Young Land (1959)",
+   "motivo": "títulos traduzidos ao pé da letra; volta ao original"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "t",
+   "antes": "Templo de Artemis",
+   "depois": "Templo de Ártemis",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "l/0",
+   "antes": "O Templo de Artemis ou Artemision",
+   "depois": "O Templo de Ártemis, ou Artemision",
+   "motivo": "grafia"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "l/0",
+   "antes": "deusa Artemis (equipada com a deusa romana Diana)",
+   "depois": "deusa Ártemis (identificada com a deusa romana Diana)",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "l/0",
+   "antes": "a última encarnação do templo foi destruída em 262 d.C., embora Artemis continuou a ser adorado no local até por volta de 401 d.C..",
+   "depois": "a última versão do templo foi destruída em 262 d.C., embora Ártemis tenha continuado a ser cultuada no local até por volta de 401 d.C.",
+   "motivo": "gênero, concordância, ponto duplo"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "l/1",
+   "antes": "no século VII aC. Uma reconstrução mais elaborada do templo começou por volta de 550 a.C., sob a liderança do arquiteto grego de Creta Chersiphron, financiado por Croesus de Lydia. Esta versão do templo durou até 356 a.C., quando foi incendiada por um incendiário, popularmente identificado como Herostratus.",
+   "depois": "no século 7 a.C. Uma reconstrução mais elaborada começou por volta de 550 a.C., sob a direção do arquiteto cretense Chersiphron, financiada por Creso da Lídia. Esta versão do templo durou até 356 a.C., quando foi incendiada por um homem que a tradição identifica como Heróstrato.",
+   "motivo": "nomes portugueses, século, redação"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "l/2",
+   "antes": "A Artemis Efésia, que era considerada separada da versão helénica do deus,",
+   "depois": "A Ártemis Efésia, considerada distinta da versão helênica da deusa,",
+   "motivo": "gênero, grafia"
+  },
+  {
+   "id": "temple-of-artemis",
+   "onde": "f/Estado",
+   "antes": "Fundações e uma única coluna reconstruída permanecem in situ. Elementos escultóricos estão alojados no Museu Britânico",
+   "depois": "Restam no local as fundações e uma única coluna reconstruída; peças de escultura estão no Museu Britânico",
+   "motivo": "redação"
+  },
+  {
+   "id": "terence-young",
+   "onde": "l/0",
+   "antes": "Seus outros filmes incluem os thrillers de Audrey Hepburn Wait Until Dark (1967) e Bloodline (1979), o drama histórico Mayerling (1968), o infame épico da Guerra da Coreia Inchon (1981), e os filmes de Charles Bronson Cold Sweat (1970), Red Sun (1971), e The Valachi Papers (1972).",
+   "depois": "Entre seus outros filmes estão os suspenses com Audrey Hepburn *Wait Until Dark* (1967) e *Bloodline* (1979), o drama histórico *Mayerling* (1968), o malfadado épico sobre a Guerra da Coreia *Inchon* (1981) e os filmes com Charles Bronson *Cold Sweat* (1970), *Red Sun* (1971) e *The Valachi Papers* (1972).",
+   "motivo": "redação"
+  },
+  {
+   "id": "terence-young",
+   "onde": "x/0/0",
+   "antes": "Young nasceu no assentamento internacional, de Xangai, China, de pais britânicos, seus documentos de registro civil dá seu nome como Stewart Terence Herbert Young, embora ele também usou o nome Shaun Terence Young, e é listado como tal pelo banco de dados Screenonline do British Film Institute.",
+   "depois": "Young nasceu no Assentamento Internacional de Xangai, na China, filho de pais britânicos. Seus documentos de registro civil dão seu nome como Stewart Terence Herbert Young, embora ele também tenha usado o nome Shaun Terence Young, com o qual aparece no banco de dados Screenonline do British Film Institute.",
+   "motivo": "frase corrida, concordância"
+  },
+  {
+   "id": "terence-young",
+   "onde": "f/Local de nascimento",
+   "antes": "Shanghai International Settlement, China",
+   "depois": "Assentamento Internacional de Xangai, China",
+   "motivo": "inglês"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "l/0",
+   "antes": "(nascido Helen Luella Koford;",
+   "depois": "(nascida Helen Luella Koford;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "l/0",
+   "antes": "Ela começou sua carreira como uma artista infantil em partes pequenas, notavelmente aparecendo sem créditos como a versão de 14 anos do personagem de Ingrid Bergman em Gaslight (1944). Depois de assinar com a Columbia Pictures, Moore foi emprestado à RKO por Mighty Joe Young (1949), o que lhe trouxe reconhecimento generalizado.",
+   "depois": "Começou a carreira como atriz mirim, em papéis pequenos; um deles, sem crédito, foi a personagem de Ingrid Bergman aos 14 anos em *Gaslight* (1944). Depois de assinar com a Columbia Pictures, Moore foi emprestada à RKO para *Mighty Joe Young* (1949), que lhe trouxe amplo reconhecimento.",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "l/0",
+   "antes": "por sua atuação em Come Back, Little Sheba (1952). Começando com o Homem de Elia Kazan em uma Tightrope (1953), Moore",
+   "depois": "por sua atuação em *Come Back, Little Sheba* (1952). A partir de *Man on a Tightrope* (1953), de Elia Kazan, Moore",
+   "motivo": "título picado na tradução"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "l/1",
+   "antes": "um papel regular na série ocidental Empire (1962-1963)",
+   "depois": "um papel fixo na série de faroeste *Empire* (1962-1963)",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "l/1",
+   "antes": "Moore ganhou notoriedade quando ela alegou que ela e o bilionário",
+   "depois": "Moore ganhou notoriedade ao afirmar que ela e o bilionário",
+   "motivo": "redação"
+  },
+  {
+   "id": "terry-moore",
+   "onde": "f/Conhecido por",
+   "antes": "Volte, pequeno Sheba poderoso Joe jovem O grande Rupert",
+   "depois": "Come Back, Little Sheba; Mighty Joe Young; The Great Rupert",
+   "motivo": "títulos picados"
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "l/1",
+   "antes": "O filme original foi cortado para 53 minutos devido ao seu faturamento de filmes B e mais tarde para a televisão. O filme foi baseado na peça de 1910, Alias Jimmy Valentine, de Paul Armstrong.",
+   "depois": "O filme original foi reduzido para 53 minutos por ser exibido como filme B e, mais tarde, para a televisão. Foi baseado na peça *Alias Jimmy Valentine* (1910), de Paul Armstrong.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "x/0/0",
+   "antes": "Para aumentar a audiência, o radiopersonal Mike Jason encoraja patrocinadores, de seu programa de rádio de mistério de assassinato, a oferecer uma recompensa a qualquer um que possa localizar o cracker Jimmy Valentine, que está aposentado. A recompensa para quem encontrar o lendário ladrão de cavalheiros é de US$ 10.000.",
+   "depois": "Para aumentar a audiência, o radialista Mike Jason convence os patrocinadores de seu programa de rádio de mistério a oferecer uma recompensa a quem localizar o arrombador de cofres aposentado Jimmy Valentine. A recompensa para quem encontrar o lendário ladrão cavalheiro é de US$ 10.000.",
+   "motivo": "termos absurdos"
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "x/0/1",
+   "antes": "Há o pequeno e durão Mousey, que se torna zeloso demais com a possibilidade de ganhar a recompensa. Há rumores de que Valentine jogou o chapéu em uma pequena cidade pitoresca chamada Fernville em Illinois. Jason e o colega de trabalho Cleo Arden lideram a caçada, junto com Mousey, e os leva para a cidade pequena e anteriormente tranquila.",
+   "depois": "Entre os caçadores está o pequeno e durão Mousey, que se anima demais com a chance de ganhar a recompensa. Corre o boato de que Valentine se estabeleceu numa pitoresca cidadezinha de Illinois chamada Fernville. Jason e sua colega Cleo Arden lideram a caçada, com Mousey, e a busca os leva à cidadezinha, até então tranquila.",
+   "motivo": "tradução literal, gênero"
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "f/Produção",
+   "antes": "Leonard Fields (associate producer)",
+   "depois": "Leonard Fields (produtor associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "f/Duração",
+   "antes": "72 minutos 53 minutos (versão editada)",
+   "depois": "72 minutos; 53 minutos (versão editada)",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "l/0",
+   "antes": "A História de Babe Ruth é um filme biográfico americano de 1948 dirigido por Roy Del Ruth. O filme é uma representação fictícia do jogador de beisebol profissional Babe Ruth, que alcançou fama como um camponês desleixado para os New York Yankees.",
+   "depois": "*The Babe Ruth Story* é um filme biográfico americano de 1948 dirigido por Roy Del Ruth. O filme é uma versão romanceada da vida do jogador profissional de beisebol Babe Ruth, que ficou famoso como grande rebatedor dos New York Yankees.",
+   "motivo": "absurdo (slugger = rebatedor)"
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "l/1",
+   "antes": "Um filme sobre a vida de Ruth esteve em negociações por anos após seu sucesso na vida real. No entanto, o projeto passou por um inferno de produção, com acordos com vários estúdios.",
+   "depois": "Um filme sobre a vida de Ruth foi negociado durante anos, desde o auge de seu sucesso. O projeto teve uma produção conturbada, passando por acordos com vários estúdios.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "l/1",
+   "antes": "O elenco de Bendix como Babe Ruth recebeu reação devido à sua falta de semelhança com Ruth, um movimento que foi defendido pelos produtores do filme. O filme foi apressado devido à saúde em declínio da vida real de Babe Ruth,",
+   "depois": "A escolha de Bendix para o papel foi criticada por sua falta de semelhança com Ruth, mas os produtores a defenderam. A produção foi apressada por causa da saúde em declínio de Ruth,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "l/1",
+   "antes": "em agosto de 1948 para câncer de esôfago.",
+   "depois": "em agosto de 1948, de câncer de esôfago.",
+   "motivo": "preposição"
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "l/2",
+   "antes": "Foi distribuído nos Estados Unidos por artistas aliados em 26 de julho de 1948. Durante seu lançamento inicial, o filme recebeu críticas positivas dos críticos. No entanto, críticas retrospectivas foram negativas, com sua escrita, a performance de Bendix, imprecisões históricas, falta de cenas de beisebol e a direção de Ruth provocando críticas, agora sendo considerada um dos piores filmes já feitos e um dos piores filmes biográficos de todos os tempos. O filme recebeu 2,4 milhões de dólares através de aluguel nos EUA.",
+   "depois": "Foi distribuído nos Estados Unidos pela Allied Artists em 26 de julho de 1948. No lançamento, recebeu críticas positivas. Avaliações posteriores, porém, foram negativas, atacando o roteiro, a atuação de Bendix, as imprecisões históricas, a falta de cenas de beisebol e a direção de Del Ruth; hoje o filme é considerado um dos piores já feitos e uma das piores cinebiografias de todos os tempos. Rendeu 2,4 milhões de dólares em aluguéis nos EUA.",
+   "motivo": "nome de empresa traduzido, Del Ruth, redação"
+  },
+  {
+   "id": "the-bells-of-st-mary-s",
+   "onde": "l/0",
+   "antes": "apesar de sua rivalidade de boa-natureza,",
+   "depois": "apesar de uma rivalidade bem-humorada,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-bells-of-st-mary-s",
+   "onde": "l/0",
+   "antes": "no filme Going My Way de 1944,",
+   "depois": "no filme *Going My Way* (1944),",
+   "motivo": "título"
+  },
+  {
+   "id": "the-bells-of-st-mary-s",
+   "onde": "x/0/0",
+   "antes": "O Padre Charles \"Chuck\" não convencional. O'Malley assume",
+   "depois": "O pouco convencional padre Charles \"Chuck\" O'Malley assume",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "the-bells-of-st-mary-s",
+   "onde": "x/0/0",
+   "antes": "Ela explica ao padre O'Malley que St. Mary teve que vender o parque escolar para o mal-humorado Horace P. Bogardus,",
+   "depois": "Ela explica ao padre O'Malley que a paróquia teve de vender o pátio da escola ao mal-humorado Horace P. Bogardus,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-bells-of-st-mary-s",
+   "onde": "x/0/0",
+   "antes": "O local de seu antigo playground é agora um edifício moderno em construção ao lado da escola,",
+   "depois": "No terreno do antigo pátio, ao lado da escola, ergue-se agora um edifício moderno em construção,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-big-country",
+   "onde": "l/0",
+   "antes": "o filme foi baseado no romance da revista em série Ambush at Blanco Canyon de Donald Hamilton e foi co-produzido por Wyler e Peck. A sequência de abertura foi criada por Saul Bass. Este também foi o último papel do filme para Alfonso Bedoya.",
+   "depois": "o filme foi baseado no romance *Ambush at Blanco Canyon*, de Donald Hamilton, publicado em capítulos numa revista, e foi coproduzido por Wyler e Peck. Os créditos de abertura foram criados por Saul Bass. Foi também o último papel de Alfonso Bedoya no cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-big-country",
+   "onde": "l/1",
+   "antes": "O filme é um dos poucos em que Heston desempenha um papel de apoio maior do que a liderança.",
+   "depois": "É um dos poucos filmes em que Heston faz um papel coadjuvante, e não o principal.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/0",
+   "antes": "estrelado por Barbara Stanwyck, e estrelado por Nils Asther e Walter Connolly.",
+   "depois": "estrelado por Barbara Stanwyck, Nils Asther e Walter Connolly.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/0",
+   "antes": "o filme é sobre um missionário americano em Xangai",
+   "depois": "o filme é sobre uma missionária americana em Xangai",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/0",
+   "antes": "mas permanece ao seu lado quando sua fortuna se transforma.",
+   "depois": "mas permanece ao lado dele quando a sorte dele muda.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/1",
+   "antes": "O chá amargo do General Yen foi o primeiro filme a tocar no Radio City Music Hall",
+   "depois": "*O Último Chá do General Yen* foi o primeiro filme exibido no Radio City Music Hall",
+   "motivo": "tradução literal; título brasileiro confirmado (pt.wikipedia, bra)"
+  },
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/1",
+   "antes": "O filme foi uma falha de bilheteria após seu lançamento e desde então tem sido ofuscado pelos esforços posteriores de Capra. Nos últimos anos, o filme cresceu em opinião crítica. Em 2000, o filme foi escolhido pelo crítico de cinema Derek Malcolm como um dos cem melhores filmes de O Século dos Filmes.",
+   "depois": "O filme foi um fracasso de bilheteria e desde então ficou à sombra dos trabalhos posteriores de Capra. Nos últimos anos, ganhou prestígio entre os críticos. Em 2000, o crítico Derek Malcolm o incluiu entre os cem melhores filmes de sua série *The Century of Films*.",
+   "motivo": "falso cognato, redação"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/0",
+   "antes": "é um filme de 1926 de aventura em cores silenciosas dirigido por",
+   "depois": "é um filme mudo de aventura, em cores, de 1926, dirigido por",
+   "motivo": "absurdo"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/1",
+   "antes": "No entanto, ele esperou para começar a produção até 1925. Uma vez que a Technicolor melhorou sua capacidade de filmagem e impressão, Fairbanks assumiu riscos financeiros devido aos custos adicionais e fragilidade do processo de filmagem. Ele também hesitou porque havia rumores de que a cor distraia os olhos dos espectadores.",
+   "depois": "No entanto, só começou a produção em 1925, depois que a Technicolor aprimorou sua capacidade de filmagem e de cópia. Fairbanks correu riscos financeiros por causa dos custos adicionais e da fragilidade do processo. Também hesitou porque se dizia que a cor distraía da história e cansava os olhos dos espectadores.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/2",
+   "antes": "Fairbanks continuou a entregar suas acrobacias acrobáticas.",
+   "depois": "Fairbanks manteve suas famosas acrobacias.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/3",
+   "antes": "mas sofreu com a fragilidade de seu filme laminado de duas tiras. Essa questão levou a Technicolor a abandonar o processo e desenvolver um filme de tira única mais durável, que mais tarde foi usado para algumas impressões.",
+   "depois": "mas sofreu com a fragilidade das cópias, feitas de duas películas coladas. O problema levou a Technicolor a abandonar o processo e desenvolver uma película única, mais durável, usada mais tarde em algumas cópias.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/4",
+   "antes": "para o qual o filme de Fairbanks serviria como um modelo oculto. Outros filmes de sucesso, incluindo O Cisne Negro (1942) com Tyrone Power, e O Pirata Carmesim (1952) com Burt Lancaster exploraria",
+   "depois": "para o qual o filme de Fairbanks serviu de modelo não declarado. Outros filmes de sucesso, como *O Cisne Negro* (1942), com Tyrone Power, e *O Pirata Carmesim* (1952), com Burt Lancaster, explorariam",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "l/5",
+   "antes": "Em 1993, o Pirata Negro foi",
+   "depois": "Em 1993, *O Pirata Negro* foi",
+   "motivo": "título"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "f/Fotografia",
+   "antes": "Henry Sharp (overall cinematography; b&w camera) Arthur Ball (Technicolor camera) George Cave (Technicolor camera)",
+   "depois": "Henry Sharp (fotografia geral; câmera em preto e branco), Arthur Ball (câmera Technicolor), George Cave (câmera Technicolor)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-blue-dahlia",
+   "onde": "l/0",
+   "antes": "é um filme de 1946, do gênero crime americano, e filme noir, com roteiro",
+   "depois": "é um filme noir policial americano de 1946, com roteiro",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-blue-dahlia",
+   "onde": "x/0/0",
+   "antes": "Buzz tem choque de concha e uma placa de metal na cabeça acima da orelha. Ele é acionado pelo jazz, que ele chama de \"música de macaco\".",
+   "depois": "Buzz sofre de neurose de guerra e tem uma placa de metal na cabeça, acima da orelha. O jazz, que ele chama de \"música de macaco\", o deixa transtornado.",
+   "motivo": "tradução literal absurda"
+  },
+  {
+   "id": "the-blue-dahlia",
+   "onde": "x/1/0",
+   "antes": "antes de ser dispensado honrosamente devido a doença, no entanto, ele tinha sido recentemente reclassificado 1-A para o esboço militar, e ele poderia ter que voltar para o Exército.",
+   "depois": "antes de ser dispensado com honra por doença; no entanto, fora reclassificado havia pouco como 1-A (apto) para o serviço militar e poderia ter de voltar ao Exército.",
+   "motivo": "esboço = draft (alistamento)"
+  },
+  {
+   "id": "the-blue-dahlia",
+   "onde": "x/1/0",
+   "antes": "mas Ladd deveria ser induzido em maio de 1945.",
+   "depois": "mas Ladd deveria ser convocado em maio de 1945.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/0",
+   "antes": "o primeiro filme de som a ganhar um Oscar de Melhor Filme. Foi um dos primeiros musicais a apresentar uma sequência Technicolor, que provocou a tendência de cores sendo usadas em uma enxurrada de musicais que chegariam às telas em 1929-1930.",
+   "depois": "o primeiro filme sonoro a ganhar o Oscar de Melhor Filme. Foi um dos primeiros musicais com uma sequência em Technicolor, o que deu início à moda das cores na enxurrada de musicais que chegaram às telas em 1929-1930.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/1",
+   "antes": "A melodia da Broadway foi escrita por Norman Houston e James Gleason de uma história de Edmund Goulding",
+   "depois": "O filme foi escrito por Norman Houston e James Gleason a partir de uma história de Edmund Goulding",
+   "motivo": "redação; sem título literal não confirmado"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/1",
+   "antes": "e dirigida por Harry Beaumont",
+   "depois": "e dirigido por Harry Beaumont",
+   "motivo": "concordância com o ajuste anterior"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/1",
+   "antes": "é usado sob a abertura estabelecendo fotos de Nova York, sua estréia no cinema.",
+   "depois": "acompanha as imagens de Nova York na abertura, em sua estreia no cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/1",
+   "antes": "O filme foi o primeiro musical lançado pela Metro-Goldwyn-Mayer e foi o primeiro musical de Hollywood.",
+   "depois": "O filme foi o primeiro musical lançado pela Metro-Goldwyn-Mayer.",
+   "motivo": "afirmação falsa (primeiro musical de Hollywood) cortada"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/2",
+   "antes": "Tendo sido publicado em 1929, entrou em domínio público em 1o de janeiro de 2025.",
+   "depois": "Lançado em 1929, o filme entrou em domínio público em 1º de janeiro de 2025.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "f/Música",
+   "antes": "(see article)",
+   "depois": "Nacio Herb Brown, Arthur Freed",
+   "motivo": "inglês; dados do próprio texto"
+  },
+  {
+   "id": "the-caine-mutiny",
+   "onde": "l/0",
+   "antes": "O Mutiny Caine é um filme de 1954,",
+   "depois": "*The Caine Mutiny* é um filme de 1954,",
+   "motivo": "título picado"
+  },
+  {
+   "id": "the-caine-mutiny",
+   "onde": "l/0",
+   "antes": "Situado no teatro do Pacífico da Segunda Guerra Mundial, o filme retrata os eventos a bordo de um destróier-minerador da Marinha dos EUA e o subsequente corte marcial de seu executivo para motim.",
+   "depois": "Passado no teatro de operações do Pacífico na Segunda Guerra Mundial, o filme retrata os acontecimentos a bordo de um contratorpedeiro caça-minas da Marinha dos EUA e a posterior corte marcial de seu imediato por motim.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-caine-mutiny",
+   "onde": "l/1",
+   "antes": "No 27o Oscar, o filme foi indicado a sete Oscars,",
+   "depois": "Na 27ª cerimônia do Oscar, o filme recebeu sete indicações,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-caine-mutiny",
+   "onde": "x/0/0",
+   "antes": "o recém-comandado alferes Willis Seward \"Willie\" Keith se reporta ao minesweeper USS Caine, onde ele conhece o oficial de carreira Tenente Stephen Maryk, o oficial executivo do navio,",
+   "depois": "o recém-nomeado guarda-marinha Willis Seward \"Willie\" Keith apresenta-se no caça-minas USS Caine, onde conhece o oficial de carreira tenente Stephen Maryk, imediato do navio,",
+   "motivo": "inglês, tradução literal"
+  },
+  {
+   "id": "the-caine-mutiny",
+   "onde": "x/0/0",
+   "antes": "O excêntrico Queeg impõe disciplina rigorosa à equipe frouxa, tornando-o impopular com eles, mas inicialmente admirado por Keith.",
+   "depois": "O excêntrico Queeg impõe disciplina rigorosa à tripulação relaxada, o que o torna impopular entre os marinheiros, embora de início Keith o admire.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-champ",
+   "onde": "l/0",
+   "antes": "dirigido pelo Rei Vidor,",
+   "depois": "dirigido por King Vidor,",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "the-champ",
+   "onde": "l/0",
+   "antes": "A foto conta a história de um boxeador alcoólico lavado (Beery) tentando colocar sua vida de volta em conjunto pelo bem de seu filho (Cooper).",
+   "depois": "O filme conta a história de um boxeador alcoólatra e decadente (Beery) que tenta pôr a vida em ordem pelo bem do filho (Cooper).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-champ",
+   "onde": "l/0",
+   "antes": "(compartilhando o prêmio com Fredric March para Dr. Jekyll e Sr. Hyde)",
+   "depois": "(dividindo o prêmio com Fredric March, por *Dr. Jekyll and Mr. Hyde*)",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-champ",
+   "onde": "l/0",
+   "antes": "no 70o Festival Internacional de Cinema de Berlim, como parte de uma retrospectiva dedicada à carreira do Rei Vidor.",
+   "depois": "no 70º Festival Internacional de Cinema de Berlim, numa retrospectiva dedicada à carreira de King Vidor.",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "the-champ",
+   "onde": "x/0/0",
+   "antes": "agora com a sorte e vivendo em condições precárias",
+   "depois": "agora sem sorte e vivendo em condições precárias",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "the-champ",
+   "onde": "x/0/0",
+   "antes": "Champ tenta convencer promotores a lutar por ele,",
+   "depois": "Champ tenta convencer empresários a lhe arranjar lutas,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-champ",
+   "onde": "f/Produção",
+   "antes": "King Vidor Harry Rapf(uncredited) Irving Thalberg(uncredited)",
+   "depois": "King Vidor, Harry Rapf (sem crédito), Irving Thalberg (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "l/0",
+   "antes": "por Walter Wanger, que não é creditado,",
+   "depois": "por Walter Wanger, que não aparece nos créditos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "l/1",
+   "antes": "Em 1o de janeiro de 2025, os Cocoanuts entraram no domínio público.",
+   "depois": "Em 1º de janeiro de 2025, *The Cocoanuts* entrou em domínio público.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "x/0/0",
+   "antes": "Os Irmãos Marx atiraram suas contribuições durante o dia. é noite, eles viajaram para o 44th Street Theatre, onde estavam simultaneamente tocando o musical da Broadway de 1928 Animal Crackers.",
+   "depois": "Os Irmãos Marx filmavam suas cenas durante o dia; à noite, iam para o 44th Street Theatre, onde ao mesmo tempo apresentavam o musical da Broadway de 1928 *Animal Crackers*.",
+   "motivo": "absurdo (shot = filmaram), lixo"
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "f/Produção",
+   "antes": "Monta Bell Walter Wanger (uncr.)",
+   "depois": "Monta Bell, Walter Wanger (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "f/Música",
+   "antes": "Irving Berlin Victor Herbert (uncr.) Frank Tours (uncr.) Georges Bizet (uncr.)",
+   "depois": "Irving Berlin, Victor Herbert (sem crédito), Frank Tours (sem crédito), Georges Bizet (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-corsican-brothers",
+   "onde": "l/0",
+   "antes": "Ambos têm sede de vingança contra o homem que matou seus pais (interpretado por Akim Tamiroff), ambos se apaixonam pela mesma mulher (interpretada por Ruth Warrick). A história é muito vagamente baseada na novela Les frères Corses (1844), do escritor francês Alexandre Dumas, père.",
+   "depois": "Os dois têm sede de vingança contra o homem que matou seus pais (Akim Tamiroff) e se apaixonam pela mesma mulher (Ruth Warrick). A história é muito livremente baseada na novela *Les Frères corses* (1844), do escritor francês Alexandre Dumas (pai).",
+   "motivo": "redação, francês"
+  },
+  {
+   "id": "the-corsican-brothers",
+   "onde": "l/1",
+   "antes": "Dimitri Tiomkin foi indicado ao Oscar de Melhor Trilha Sonora Original (Score of a Dramatic or Comedy Picture).",
+   "depois": "Dimitri Tiomkin foi indicado ao Oscar de Melhor Trilha Sonora de Filme Dramático ou de Comédia.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-corsican-brothers",
+   "onde": "x/0/0",
+   "antes": "informa a contagem que sua esposa deu à luz gêmeos siameses. O conde Franchi insiste que tente separá-los cirurgicamente,",
+   "depois": "informa ao conde que sua esposa deu à luz gêmeos siameses. O conde Franchi insiste que o médico tente separá-los cirurgicamente,",
+   "motivo": "count = conde"
+  },
+  {
+   "id": "the-corsican-brothers",
+   "onde": "x/0/0",
+   "antes": "pelo fiel retentor Lorenzo",
+   "depois": "pelo fiel criado Lorenzo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "l/0",
+   "antes": "um cineasta de Hollywood que já esteve envolvido com a captura de evidências de campos de concentração durante a guerra,",
+   "depois": "cineasta de Hollywood que, durante a guerra, havia participado do registro em filme de provas dos campos de concentração,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "l/1",
+   "antes": "Muitos dos escritos de Frank para o diário dela foram endereçados como \"Querida Kitty\". Foi publicado após o fim da guerra por seu pai, Otto Frank (interpretado no filme por Joseph Schildkraut, que também era judeu). Toda a sua família foi assassinada no Holocausto. Os interiores foram filmados em Los Angeles em um palco de som duplicado da fábrica de Amsterdã, com exteriores filmados no prédio real.",
+   "depois": "Muitas anotações do diário de Anne eram dirigidas a \"Querida Kitty\". O diário foi publicado depois da guerra por seu pai, Otto Frank (interpretado no filme por Joseph Schildkraut, também judeu), o único sobrevivente da família; os demais foram mortos no Holocausto. Os interiores foram filmados em Los Angeles, num estúdio com uma réplica da fábrica de Amsterdã, e os exteriores no próprio prédio.",
+   "motivo": "contradição (Otto sobreviveu), tradução literal"
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "l/2",
+   "antes": "atualmente com 81% de críticas em Rotten Tomatoes.",
+   "depois": "e hoje tem 81% de críticas positivas no site Rotten Tomatoes.",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "l/2",
+   "antes": "Shelley Winters mais tarde doou seu Oscar para o museu da Casa Anne Frank. Em 2006, foi homenageado como o décimo oitavo filme americano mais inspirador da lista 100 Anos da AFI... 100 Felicidades.",
+   "depois": "Winters mais tarde doou seu Oscar ao museu da Casa de Anne Frank. Em 2006, o filme ficou em 18º lugar na lista dos filmes americanos mais inspiradores do American Film Institute (*AFI's 100 Years...100 Cheers*).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "f/Idioma",
+   "antes": "Inglês Alemão",
+   "depois": "Inglês, alemão",
+   "motivo": "separação"
+  },
+  {
+   "id": "the-docks-of-new-york",
+   "onde": "l/0",
+   "antes": "da história de John Monk Saunders, The Dock Walloper.",
+   "depois": "do conto *The Dock Walloper*, de John Monk Saunders.",
+   "motivo": "título"
+  },
+  {
+   "id": "the-docks-of-new-york",
+   "onde": "x/0/0",
+   "antes": "Um navio-vapor americano atraca no porto de Nova York nos primeiros anos do século XX antes da proibição. Nos intestinos do navio, os atiçadores de carvão estão fechando as fornalhas na expectativa de licença para a costa durante a noite. O terceiro engenheiro de bullying, Andy (Mitchell Lewis), avisa a tripulação exausta que eles serão punidos se voltarem bêbados quando o navio navegar na manhã seguinte. Os aficionados se reúnem para ver grafite pornográfico bruto rabiscado na parede da sala de máquinas antes de desbaratar para fazer carícias nos gim-mills locais.",
+   "depois": "Um navio a vapor americano atraca no porto de Nova York no início do século 20, antes da Lei Seca. No fundo do navio, os foguistas abafam as fornalhas, à espera da licença para passar a noite em terra. O tirânico terceiro maquinista, Andy (Mitchell Lewis), avisa a tripulação exausta que quem voltar bêbado será punido quando o navio zarpar na manhã seguinte. Os foguistas se juntam para ver um grafite obsceno rabiscado na parede da casa de máquinas antes de desembarcarem para farrear nos bares baratos do porto.",
+   "motivo": "tradução literal absurda"
+  },
+  {
+   "id": "the-docks-of-new-york",
+   "onde": "x/1/0",
+   "antes": "com Josef von Sternberg convocado para dirigir",
+   "depois": "com Josef von Sternberg escalado para dirigir",
+   "motivo": "termo"
+  },
+  {
+   "id": "the-docks-of-new-york",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-ghost-and-mrs-muir",
+   "onde": "l/0",
+   "antes": "o filme segue uma viúva em 1900 Whitecliff, Inglaterra, que desenvolve uma relação única com o fantasma de um capitão do mar assombrando sua casa à beira-mar.",
+   "depois": "o filme acompanha uma viúva que, em 1900, em Whitecliff, na Inglaterra, cria uma relação singular com o fantasma do capitão de navio que assombra sua casa à beira-mar.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-ghost-and-mrs-muir",
+   "onde": "l/1",
+   "antes": "Foi baleado inteiramente na Califórnia.",
+   "depois": "Foi filmado inteiramente na Califórnia.",
+   "motivo": "absurdo (shot = filmado)"
+  },
+  {
+   "id": "the-ghost-and-mrs-muir",
+   "onde": "x/0/0",
+   "antes": "A Sra. Lucy Muir, recentemente viúva por Edwin, um arquiteto, se muda para Whitecliff à beira-mar, apesar da desaprovação aguda de sua cunhada Eva, e da tristeza de sua sogra Angelica por Lucy ter tirado sua filha Anna, e sua leal governanta Martha Huggins. O agente imobiliário local, Sr. Coombe, mostra relutantemente sua casa de campo, na qual ela vê o retrato do antigo dono, o capitão do mar roguês Daniel Gregg. Eles ouvem uma risada fantasmagórica, Lucy, sem medo, comenta:",
+   "depois": "A Sra. Lucy Muir, que acaba de perder o marido, Edwin, um arquiteto, muda-se para Whitecliff, à beira-mar, com a filha pequena, Anna, e a fiel governanta, Martha Huggins, apesar da forte desaprovação da cunhada, Eva, e da tristeza da sogra, Angelica, por ver a neta partir. O corretor local, Sr. Coombe, mostra-lhe a contragosto um chalé, onde ela vê o retrato do antigo dono, o rude capitão de navio Daniel Gregg. Os dois ouvem uma risada fantasmagórica; Lucy, sem medo, comenta:",
+   "motivo": "frase truncada e confusa"
+  },
+  {
+   "id": "the-great-gatsby-2",
+   "onde": "l/0",
+   "antes": "Famous PlayersLasky,",
+   "depois": "Famous Players-Lasky,",
+   "motivo": "hífen perdido"
+  },
+  {
+   "id": "the-great-gatsby-2",
+   "onde": "x/0/0",
+   "antes": "Midwestner Nick Carraway é atraído para o mundo luxuoso de seu misterioso vizinho de Long Island, Jay Gatsby. Logo, no entanto, Carraway vê através das rachaduras da existência rica de Gatsby, onde a obsessão, loucura e tragédia esperam.",
+   "depois": "Nick Carraway, rapaz do Meio-Oeste americano, é atraído para o mundo luxuoso de seu misterioso vizinho em Long Island, Jay Gatsby. Logo, porém, percebe as rachaduras na vida opulenta de Gatsby, por trás das quais esperam a obsessão, a loucura e a tragédia.",
+   "motivo": "inglês, tradução literal"
+  },
+  {
+   "id": "the-great-gatsby-2",
+   "onde": "x/1/0",
+   "antes": "foi baseado no tratamento de Owen Davis para a peça de teatro The Great Gatsby.",
+   "depois": "foi baseado na adaptação teatral de Owen Davis, *The Great Gatsby*.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-great-gatsby-2",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/0",
+   "antes": "A Maior História Já Contada é um filme épico",
+   "depois": "*The Greatest Story Ever Told* é um filme épico",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/0",
+   "antes": "o filme apresenta um elenco e inclui as performances finais",
+   "depois": "o filme reúne um grande elenco e traz as últimas atuações",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/1",
+   "antes": "As origens da Maior História já contada remontam",
+   "depois": "As origens do filme remontam",
+   "motivo": "título"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/1",
+   "antes": "A série foi adaptada em 1949 por Fulton Oursler.",
+   "depois": "A série foi transformada em romance em 1949 por Fulton Oursler.",
+   "motivo": "coerência com a frase seguinte"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/1",
+   "antes": "No entanto, em setembro de 1961, Fox se retirou devido a preocupações sobre o custo projetado do filme e suas semelhanças temáticas com King of Kings (1961),",
+   "depois": "No entanto, em setembro de 1961, a Fox desistiu, preocupada com o custo previsto do filme e com sua semelhança temática com *King of Kings* (1961),",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "l/3",
+   "antes": "ganhando 15,5 milhões contra um orçamento de 20 milhões.",
+   "depois": "arrecadando 15,5 milhões de dólares, para um orçamento de 20 milhões.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "f/Duração",
+   "antes": "199 minutos (veja abaixo)",
+   "depois": "199 minutos",
+   "motivo": "remissão inexistente"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/0",
+   "antes": "O Incrível Homem Encolhimento é um filme de ficção científica americano de 1957 dirigido por Jack Arnold, baseado no romance de Richard Matheson de 1956, O Homem Encolhido.",
+   "depois": "*The Incredible Shrinking Man* é um filme de ficção científica americano de 1957 dirigido por Jack Arnold, baseado no romance *The Shrinking Man* (1956), de Richard Matheson.",
+   "motivo": "título absurdo"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/0",
+   "antes": "Enquanto relaxa em um barco, Scott está envolvido por uma névoa estranha.",
+   "depois": "Enquanto descansa num barco, Scott é envolvido por uma névoa estranha.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/0",
+   "antes": "Quando Scott chega ao auge de um menino, sua condição se torna conhecida do público. Quando ele descobre que não há cura para sua condição, ele ataca sua esposa. Enquanto Scott encolhe até o ponto em que pode se encaixar em uma casa de bonecas, ele tem uma batalha com seu gato da família, deixando-o perdido e sozinho em seu porão, onde agora é menor que o inseto comum.",
+   "depois": "Quando Scott fica da altura de um menino, seu caso se torna público. Ao saber que não há cura, ele se volta com raiva contra a esposa. Quando já cabe numa casa de bonecas, enfrenta o gato da família e acaba perdido e sozinho no porão, menor que um inseto comum.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/1",
+   "antes": "levando a Universal a assinar com Williams como líder.",
+   "depois": "e a Universal contratou Williams como protagonista.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/1",
+   "antes": "enquanto outras usaram os grandes conjuntos do backlot da Universal.",
+   "depois": "enquanto outras usaram os grandes cenários externos da Universal.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/1",
+   "antes": "Williams estava constantemente sendo ferido no set.",
+   "depois": "Williams se machucava com frequência no set.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/2",
+   "antes": "seu final foi primeiramente para testar o público que achava que o destino do personagem deveria ser mudado. O final original do diretor permaneceu no filme.",
+   "depois": "seu final foi mostrado a plateias de teste, que acharam que o destino do personagem deveria ser mudado; ainda assim, o final original do diretor foi mantido.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "the-incredible-shrinking-man",
+   "onde": "l/2",
+   "antes": "Uma sequência, A Garota Fantástico, originalmente escrita por Matheson, nunca entrou em produção. Um remake foi desenvolvido anos depois, eventualmente se tornando a comédia A Incrível Mulher Encolhimento (1981). Outros remakes foram planejados no início dos anos 2000, um dos quais foi estrelar Eddie Murphy em uma variação mais cômica do filme.",
+   "depois": "Uma continuação, *The Fantastic Little Girl*, escrita por Matheson, nunca foi produzida. Anos depois, uma refilmagem acabou se tornando a comédia *The Incredible Shrinking Woman* (1981). Outras refilmagens foram planejadas no início dos anos 2000, uma delas com Eddie Murphy, numa versão mais cômica.",
+   "motivo": "títulos absurdos, falso cognato"
+  },
+  {
+   "id": "the-lady-from-shanghai",
+   "onde": "l/0",
+   "antes": "baseado no romance Se eu Morrer Antes de Acordar, de Sherwood King.",
+   "depois": "baseado no romance *If I Die Before I Wake*, de Sherwood King.",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-lady-from-shanghai",
+   "onde": "x/0/0",
+   "antes": "quando os hooligans colocam seu treinador puxado por cavalos no Central Park.",
+   "depois": "quando arruaceiros atacam sua charrete no Central Park.",
+   "motivo": "absurdo (coach = carruagem)"
+  },
+  {
+   "id": "the-lady-from-shanghai",
+   "onde": "x/0/0",
+   "antes": "concorda em assinar como um marinheiro capaz a bordo do iate de Bannister.",
+   "depois": "aceita embarcar como marinheiro no iate de Bannister.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-last-days-of-pompeii",
+   "onde": "l/0",
+   "antes": "criadores do King Kong original.",
+   "depois": "criadores do *King Kong* original.",
+   "motivo": "título"
+  },
+  {
+   "id": "the-last-days-of-pompeii",
+   "onde": "x/0/0",
+   "antes": "bela esposa Julia e seu filho de seis meses, Flavius.",
+   "depois": "a bela esposa, Julia, e o filho de seis meses.",
+   "motivo": "nome repetido do menino adotado depois confundia o leitor"
+  },
+  {
+   "id": "the-last-days-of-pompeii",
+   "onde": "x/0/0",
+   "antes": "Precisando de mais, em desespero, ele se torna um gladiador. Ele vence a luta, mas a esposa e o filho ainda morrem. Culpando sua pobreza,",
+   "depois": "Precisando de mais, desesperado, ele luta como gladiador. Vence a luta, mas a esposa e o filho morrem mesmo assim. Culpando a pobreza,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "l/0",
+   "antes": "baseado em sua peça de 1939 The Little Foxes.",
+   "depois": "baseado em sua peça de 1939 *The Little Foxes*.",
+   "motivo": "título"
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "l/1",
+   "antes": "do capítulo 2, versículo 15 do Cântico de Salomão na versão King James da Bíblia, que diz: \"Pegue-nos as raposas, as raposas pequenas, que estragam as videiras, pois nossas videiras têm uvas macias.\"",
+   "depois": "do capítulo 2, versículo 15, do Cântico dos Cânticos, na versão King James da Bíblia: \"Apanhai-nos as raposas, as raposinhas, que estragam as vinhas, pois as nossas vinhas têm uvas tenras.\"",
+   "motivo": "nome do livro bíblico, tradução"
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "x/0/0",
+   "antes": "em uma empresa para construir uma fábrica de algodão",
+   "depois": "num empreendimento para construir uma tecelagem de algodão",
+   "motivo": "termo"
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "x/0/0",
+   "antes": "Marshall olha favoravelmente para o plano e convida Regina Giddens para deixá-lo mostrar a ela Chicago.",
+   "depois": "Marshall vê o plano com bons olhos e convida Regina Giddens a visitar Chicago, onde ele lhe mostraria a cidade.",
+   "motivo": "tradução literal"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "the-bitter-tea-of-general-yen",
+   "onde": "l/0",
+   "problema": "Começa com o título traduzido ao pé da letra 'O Chá Amargo do General Yen'; o título brasileiro confirmado (pt.wikipedia, bra) é 'O Último Chá do General Yen'."
+  },
+  {
+   "id": "the-broadway-melody",
+   "onde": "l/0",
+   "problema": "'A Melodia da Broadway, também conhecida como Melodia da Broadway de 1929' apresenta tradução literal como título, sem confirmação brasileira."
+  },
+  {
+   "id": "the-ghost-and-mrs-muir",
+   "onde": "l/0",
+   "problema": "'O Fantasma e a Sra. Muir' é tradução literal apresentada como título, sem confirmação brasileira."
+  },
+  {
+   "id": "the-last-days-of-pompeii",
+   "onde": "f/Fotografia",
+   "problema": "Inglês esquecido: 'Jack Cardiff (uncredited)'; nomes sem vírgula."
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "x/0/0",
+   "problema": "'Os Hubbards' (plural de sobrenome: os Hubbard); 'estão entretendo um convidado de jantar' (tradução literal: recebem para jantar); 'chamada Paltou' parece nome deturpado — conferir na base."
+  },
+  {
+   "id": "the-lady-from-shanghai",
+   "onde": "x/0/0",
+   "problema": "'advogado de defesa criminal' (advogado criminalista); 'Escoltando-a para o carro' (tradução literal)."
+  },
+  {
+   "id": "the-big-country",
+   "onde": "l/0",
+   "problema": "'O elenco de apoio apresenta Burl Ives e Chuck Connors' (tradução literal)."
+  },
+  {
+   "id": "the-affairs-of-jimmy-valentine",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Música)."
+  },
+  {
+   "id": "the-babe-ruth-story",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Roteiro)."
+  },
+  {
+   "id": "the-black-pirate",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Estúdio)."
+  },
+  {
+   "id": "the-blue-dahlia",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-champ",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-cocoanuts",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Direção e f/Fotografia)."
+  },
+  {
+   "id": "the-corsican-brothers",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-diary-of-anne-frank",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-docks-of-new-york",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-great-gatsby-2",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Produção)."
+  },
+  {
+   "id": "the-greatest-story-ever-told",
+   "onde": "f/Roteiro",
+   "problema": "Nomes sem vírgula na ficha (também f/Fotografia)."
+  },
+  {
+   "id": "the-last-days-of-pompeii",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha (também f/Direção)."
+  },
+  {
+   "id": "the-little-foxes",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  },
+  {
+   "id": "the-ghost-and-mrs-muir",
+   "onde": "f/Elenco",
+   "problema": "Nomes sem vírgula na ficha."
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "ted-tetzlaff",
+  "temple-of-artemis",
+  "terence-young",
+  "terry-moore",
+  "the-affairs-of-jimmy-valentine",
+  "the-babe-ruth-story",
+  "the-bells-of-st-mary-s",
+  "the-big-country",
+  "the-bitter-tea-of-general-yen",
+  "the-black-pirate",
+  "the-blue-dahlia",
+  "the-broadway-melody",
+  "the-caine-mutiny",
+  "the-champ",
+  "the-cocoanuts",
+  "the-corsican-brothers",
+  "the-diary-of-anne-frank",
+  "the-docks-of-new-york",
+  "the-ghost-and-mrs-muir",
+  "the-great-gatsby-2",
+  "the-greatest-story-ever-told",
+  "the-incredible-shrinking-man",
+  "the-lady-from-shanghai",
+  "the-last-days-of-pompeii",
+  "the-little-foxes"
+ ]
+}

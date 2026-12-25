@@ -1,0 +1,977 @@
+{
+ "edicoes": [
+  {
+   "id": "tom-ewell",
+   "onde": "l/0",
+   "antes": "Seu papel mais bem sucedido e mais identificável foi",
+   "depois": "Seu papel de maior sucesso e mais lembrado foi",
+   "motivo": "redação"
+  },
+  {
+   "id": "tom-ewell",
+   "onde": "l/0",
+   "antes": "Embora Ewell preferiu atuar no palco, ele aceitou vários outros papéis de tela em comédias de luz da década de 1950, mais notavelmente The Girl Can't Help It (1956). Ele apareceu na versão cinematográfica da Feira do Estado musical (1962) e em um pequeno número de outros lançados entre o início dos anos 1960 e 1980.",
+   "depois": "Embora preferisse o palco, Ewell aceitou vários outros papéis no cinema em comédias leves da década de 1950, sobretudo The Girl Can't Help It (1956). Apareceu na versão cinematográfica do musical State Fair (1962) e em alguns outros filmes lançados entre o início dos anos 1960 e os anos 1980.",
+   "motivo": "tradução literal (light comedies; State Fair)"
+  },
+  {
+   "id": "tom-ewell",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "l/0",
+   "antes": "Entre 1932 e 1934, ele era um boxeador amador que lutou em muitas lutas.",
+   "depois": "Entre 1932 e 1934, disputou muitas lutas como boxeador amador.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "l/0",
+   "antes": "e mais tarde foi condenado e preso por homicídio culposo involuntário. Após a libertação, ele morreu",
+   "depois": "e mais tarde ele foi condenado e preso por homicídio culposo. Depois de libertado, morreu",
+   "motivo": "redação"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/0/0",
+   "antes": "Neal saiu do noroeste depois de um ano e voltou para Chicago. Ele apareceu em várias produções de palco em estoque de verão antes de fazer o seu caminho para Nova York em 1933.",
+   "depois": "Neal atuou em várias produções de companhias de teatro de verão antes de seguir para Nova York, em 1933.",
+   "motivo": "frase sem contexto ('noroeste'); summer stock"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/0/0",
+   "antes": "Em 1938, ele apareceu pela primeira vez em filme em Out West com os Hardys, parte da série de filmes \"Família Harry\" de Mickey Rooney.",
+   "depois": "Em 1938, apareceu pela primeira vez no cinema em Out West with the Hardys, da série de filmes da família Hardy, estrelada por Mickey Rooney.",
+   "motivo": "título e nome da série errados"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/1/1",
+   "antes": "Neal fez manchetes por anunciar seu noivado para se casar com Inez Norton, de 32 anos, a ex-garota dos Follies",
+   "depois": "Neal virou manchete ao anunciar o noivado com Inez Norton, de 32 anos, ex-corista das Follies",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/1/2",
+   "antes": "Payton terminou o relacionamento depois de se conhecer e se envolver com o ator Franchot Tone. Apesar do noivado, Payton começou a ver Neal de novo.",
+   "depois": "Payton terminou o relacionamento depois de conhecer o ator Franchot Tone e se envolver com ele. Apesar de estar noiva de Tone, Payton voltou a se encontrar com Neal.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/1/2",
+   "antes": "Neal, Payton e Tone fizeram manchetes depois que Neal entrou em uma briga física com Tone sobre Payton em seu quintal. Neal bateu Tone severamente enquanto Payton supostamente assistia a luta.",
+   "depois": "Neal, Payton e Tone viraram manchete depois que Neal brigou com Tone por causa de Payton, no quintal da casa dela. Neal espancou Tone enquanto Payton, segundo se diz, assistia à luta.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/1/2",
+   "antes": "e uma concussão cerebral, para a qual foi hospitalizado.",
+   "depois": "e uma concussão cerebral, e foi hospitalizado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tom-tryon",
+   "onde": "l/0",
+   "antes": "Como ator, ele foi anunciado como Tom Tryon e é mais conhecido por interpretar o papel-título no filme The Cardinal (1963), papéis nos filmes de guerra The Longest Day (1962) e In Harm's Way (1965), atuando com John Wayne em ambos os filmes, e especialmente o personagem de televisão Walt Disney Texas John Slaughter (1958-1961). Tryon mais tarde se voltou para a escrita de ficção em prosa e roteiros, e escreveu vários romances de ficção científica de sucesso, horror e mistério como Thomas Tryon.",
+   "depois": "Como ator, foi creditado como Tom Tryon e é mais conhecido pelo papel-título do filme The Cardinal (1963), pelos papéis nos filmes de guerra The Longest Day (1962) e In Harm's Way (1965), ambos com John Wayne, e sobretudo pelo personagem Texas John Slaughter, da série de televisão de Walt Disney (1958-1961). Mais tarde, Tryon passou a escrever ficção e roteiros e, assinando Thomas Tryon, publicou vários romances de sucesso de ficção científica, terror e mistério.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/0",
+   "antes": "Topper Returns é um filme de 1941 de comédia sobrenatural dirigido",
+   "depois": "Topper Returns é uma comédia sobrenatural americana de 1941, dirigida",
+   "motivo": "redação"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/0",
+   "antes": "A terceira e última parte da série inicial de filmes de comédia sobrenatural inspirados nos romances de Thorne Smith, sucede",
+   "depois": "Terceiro e último filme da série original de comédias sobrenaturais inspiradas nos romances de Thorne Smith, sucede",
+   "motivo": "redação"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/1",
+   "antes": "Blondell retrata uma mulher morta que procura o relutante Topper",
+   "depois": "Blondell interpreta uma mulher assassinada que procura o relutante Topper",
+   "motivo": "sentido"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/2",
+   "antes": "O filme foi indicado para o Oscar de Melhor Efeitos Especiais",
+   "depois": "O filme foi indicado ao Oscar de Melhores Efeitos Especiais",
+   "motivo": "concordância"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/2",
+   "antes": "Um piloto chamado Topper Returns (1973) foi feito para uma série de TV proposta.",
+   "depois": "Em 1973, foi feito um episódio-piloto, Topper Returns, para uma nova série de TV planejada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "l/3",
+   "antes": "porque os reclamantes não renovaram seu registro de direitos autorais no 28o ano após a publicação.",
+   "depois": "porque os detentores dos direitos não renovaram o registro no 28º ano após o lançamento.",
+   "motivo": "tradução literal (claimants)"
+  },
+  {
+   "id": "topper-returns",
+   "onde": "f/Elenco",
+   "antes": "Joan Blondell Roland Young Carole Landis Billie Burke",
+   "depois": "Joan Blondell, Roland Young, Carole Landis, Billie Burke",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "totem-pole",
+   "onde": "t",
+   "antes": "Pólo totem",
+   "depois": "Totem",
+   "motivo": "título em tradução literal"
+  },
+  {
+   "id": "totem-pole",
+   "onde": "l/0",
+   "antes": "São um tipo de arte indígena da Costa Noroeste, composta de postes, postes ou pilares, esculpidos com símbolos ou figuras. Eles são geralmente feitos de grandes árvores, principalmente cedro vermelho ocidental, por Primeiras Nações e povos indígenas da Costa Noroeste do Pacífico, incluindo o norte da costa noroeste de Haida, Tlingit, e as comunidades Tsimshian no sudeste do Alasca e Colúmbia Britânica, Kwakwakawakw e Nuu-chah-nulth comunidades no sul da Colúmbia Britânica, e as comunidades da costa Salish em Washington e British Columbia.",
+   "depois": "São uma forma de arte indígena da Costa Noroeste: postes ou pilares esculpidos com símbolos ou figuras. Em geral são feitos de grandes árvores, sobretudo o cedro-vermelho-ocidental, pelas Primeiras Nações e outros povos indígenas da Costa Noroeste do Pacífico, entre eles os haidas, tlingits e tsimshians, no norte da costa, no sudeste do Alasca e na Colúmbia Britânica; os kwakwaka'wakw e nuu-chah-nulth, no sul da Colúmbia Britânica; e os salish da costa, em Washington e na Colúmbia Britânica.",
+   "motivo": "repetição, inglês, sintaxe"
+  },
+  {
+   "id": "totem-pole",
+   "onde": "l/1",
+   "antes": "A palavra totem deriva do significado algonquiano. As esculturas podem simbolizar ou comemorar ancestrais, crenças culturais que contam lendas familiares, linhagens de clãs ou eventos notáveis. Os pólos também podem servir como características arquitetônicas funcionais, sinais de boas-vindas para os visitantes da aldeia, navios funerários para os restos de antepassados falecidos, ou como um meio de ridicularizar publicamente alguém. Eles podem incorporar uma narrativa histórica de significado para as pessoas que esculpiram e instalaram o poste. Dada a complexidade e significados simbólicos dessas várias esculturas, sua colocação e importância reside no conhecimento e conexão do observador com os significados das figuras e da cultura em que estão inseridas. Ao contrário do que se pensa, não são adorados ou objeto de prática espiritual, nem foram usados por todos os povos indígenas das Américas.",
+   "depois": "A palavra totem vem de uma língua algonquina. As esculturas podem simbolizar ou homenagear antepassados, crenças culturais, lendas de família, linhagens de clãs ou acontecimentos notáveis. Os totens também podem servir de elementos arquitetônicos, de sinal de boas-vindas aos visitantes da aldeia, de receptáculo funerário para os restos de antepassados ou de meio de ridicularizar alguém publicamente. Podem contar uma história importante para o povo que esculpiu e ergueu o poste. Dada a complexidade e o simbolismo dessas esculturas, seu sentido depende de o observador conhecer as figuras e a cultura em que estão inseridas. Ao contrário do que se pensa, os totens não são adorados nem objeto de culto, e não foram usados por todos os povos indígenas das Américas.",
+   "motivo": "frase cortada; 'pólos', 'navios funerários'; sintaxe"
+  },
+  {
+   "id": "trident",
+   "onde": "l/0",
+   "antes": "É usado para pescar lança e historicamente como arma de fogo. Em comparação com uma lança comum, os três tinos aumentam a chance de um peixe ser atingido e diminuem a chance de um peixe ser capaz de se desalojar se for atingido mal. Por outro lado, eles não são tão numerosos quanto para reduzir excessivamente a concentração de força da lança para perfurar.",
+   "depois": "É usado na pesca e, historicamente, como arma de haste. Em comparação com uma lança comum, as três pontas aumentam a chance de atingir o peixe e dificultam que ele se solte se for mal atingido. Por outro lado, não são tantas a ponto de dispersar demais a força da lança e prejudicar a perfuração.",
+   "motivo": "absurdo ('arma de fogo'), tradução literal"
+  },
+  {
+   "id": "trident",
+   "onde": "l/1",
+   "antes": "O tridente é a ferramenta de Poseidon (grego) ou Netuno (romano) usada para a proteção dos reinos do mar pelo deus do mar na mitologia clássica. Outras divindades do mar, como Amphitrite ou Triton,",
+   "depois": "Na mitologia clássica, o tridente é o instrumento de Poseidon (para os gregos) ou Netuno (para os romanos), o deus do mar, que o usa para proteger os domínios marinhos. Outras divindades do mar, como Anfitrite ou Tritão,",
+   "motivo": "redação; nomes em português"
+  },
+  {
+   "id": "trident",
+   "onde": "l/1",
+   "antes": "às vezes realizada por um merman ou triton.",
+   "depois": "às vezes empunhados por um tritão.",
+   "motivo": "inglês; 'realizada'"
+  },
+  {
+   "id": "trident",
+   "onde": "l/1",
+   "antes": "(sânscrito para \"triplo-espear\")",
+   "depois": "(em sânscrito, \"lança tripla\")",
+   "motivo": "inglês"
+  },
+  {
+   "id": "trident",
+   "onde": "l/1",
+   "antes": "como um elemento para forças como a Marinha Helênica",
+   "depois": "e aparece nos emblemas de forças como a Marinha Helênica",
+   "motivo": "redação"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "l/0",
+   "antes": "Foi baseado em uma peça de sucesso da Broadway com o mesmo nome de Elliott Lester.",
+   "depois": "Baseia-se na peça homônima de Elliott Lester, sucesso na Broadway.",
+   "motivo": "redação"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "l/0",
+   "antes": "depois que o carrasco joga o interruptor.",
+   "depois": "depois que o carrasco aciona a chave.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "x/0/0",
+   "antes": "Como John Allen, um assassino condenado, é levado para a cadeira elétrica, uma testemunha pergunta ao diretor da prisão quanto tempo leva para a pessoa condenada morrer.",
+   "depois": "Enquanto John Allen, um assassino condenado, é levado para a cadeira elétrica, uma testemunha pergunta ao diretor da prisão quanto tempo o condenado leva para morrer.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "x/0/0",
+   "antes": "Quando o carrasco joga a chave,",
+   "depois": "Quando o carrasco aciona a chave,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "x/1/0",
+   "antes": "A clareza do som é por causa do som Vitaphone na tecnologia de disco.",
+   "depois": "A clareza do som se deve ao Vitaphone, sistema de som gravado em disco.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "two-seconds",
+   "onde": "f/Elenco",
+   "antes": "Edward G. Robinson Vivienne Osborne Preston Foster",
+   "depois": "Edward G. Robinson, Vivienne Osborne, Preston Foster",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "t",
+   "antes": "Valerian (imperador)",
+   "depois": "Valeriano (imperador)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "l/0",
+   "antes": "Valerian (- 260 ou 264) foi imperador romano de 253 a 260 d.C.. Ele subiu ao poder durante um período particularmente instável durante a Crise do Terceiro Século e nomeou seu filho Galienus como co-imperador.",
+   "depois": "Valeriano (c. 199 – 260 ou 264) foi imperador romano de 253 a 260 d.C. Chegou ao poder num período particularmente instável, a Crise do Terceiro Século, e nomeou seu filho Galieno coimperador.",
+   "motivo": "nome; parêntese vazio; repetição"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "l/1",
+   "antes": "Valeriana é conhecida como o primeiro imperador romano a ser levado cativo em batalha, capturado pelo imperador persa Shapur I",
+   "depois": "Valeriano é conhecido como o primeiro imperador romano feito prisioneiro em batalha, capturado pelo imperador persa Sapor I",
+   "motivo": "gênero; nome"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "x/0/h",
+   "antes": "Regra e queda",
+   "depois": "Reinado e queda",
+   "motivo": "tradução literal (rule)"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "x/0/0",
+   "antes": "O primeiro ato de Valeriano como imperador foi nomear seu filho Galienus Augustus, tornando-o co-imperador. No início de seu reinado, os assuntos na Europa passaram de mal a pior",
+   "depois": "O primeiro ato de Valeriano como imperador foi dar a seu filho Galieno o título de augusto, tornando-o coimperador. No início de seu reinado, a situação na Europa foi de mal a pior",
+   "motivo": "nome; tradução literal"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "x/0/0",
+   "antes": "a Armênia foi ocupada por Shapur I (Sapor). Valerian e Gallienus dividiram",
+   "depois": "a Armênia foi ocupada por Sapor I. Valeriano e Galieno dividiram",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "valerian-emperor",
+   "onde": "f/Morte",
+   "antes": "After 260 AD",
+   "depois": "Depois de 260 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "l/0",
+   "antes": "Ela é conhecida por seus papéis em On the Town",
+   "depois": "Destacam-se seus papéis em On the Town",
+   "motivo": "repetição"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/0/0",
+   "antes": "filho de Martin F. Rohe, um negociante de piano,",
+   "depois": "filha de Martin F. Rohe, comerciante de pianos,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/0/0",
+   "antes": "teria uma garota chamada",
+   "depois": "teria uma menina chamada",
+   "motivo": "redação"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/1/0",
+   "antes": "Vera-Ellen era uma convidada frequente na programação de variedades dos EUA em meados dos anos 1950. Suas últimas apresentações foram em 22 de novembro de 1958, episódio de televisão de The Perry Como Show e 14 de fevereiro de 1959, transmissão de The Dinah Shore Show. Depois disso, Vera-Ellen se aposentou da performance.",
+   "depois": "Vera-Ellen era convidada frequente dos programas de variedades da TV americana em meados dos anos 1950. Suas últimas apresentações foram no episódio de 22 de novembro de 1958 de The Perry Como Show e na transmissão de 14 de fevereiro de 1959 de The Dinah Shore Show. Depois disso, abandonou a carreira artística.",
+   "motivo": "sintaxe; tradução literal"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/2/0",
+   "antes": "durante as filmagens de Natal Branco",
+   "depois": "durante as filmagens de White Christmas",
+   "motivo": "título coerente com a introdução"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/2/1",
+   "antes": "Sua sobrinha por casamento,",
+   "depois": "Sua sobrinha por afinidade,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vera-ellen",
+   "onde": "x/2/1",
+   "antes": "uma \"nadadora viva\", que usou",
+   "depois": "uma \"nadadora entusiasmada\", que usou",
+   "motivo": "tradução literal (avid)"
+  },
+  {
+   "id": "vera-miles",
+   "onde": "l/0",
+   "antes": "nos filmes ocidentais de John Ford",
+   "depois": "nos faroestes de John Ford",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vera-miles",
+   "onde": "l/1",
+   "antes": "A Selva Oculta de Tarzan (1955), O Homem Errado (1956), Um Toque de Larcênia (1959), Sigam-me, Rapazes! (1966), Hellfighters (1968), Sargento Ryker (1968), e Molly e Lawless John (1972).",
+   "depois": "Tarzan's Hidden Jungle (1955), O Homem Errado (1956), A Touch of Larceny (1959), Follow Me, Boys! (1966), Hellfighters (1968), Sergeant Ryker (1968) e Molly and Lawless John (1972).",
+   "motivo": "títulos traduzidos ao pé da letra ('Larcênia')"
+  },
+  {
+   "id": "vera-miles",
+   "onde": "x/0/0",
+   "antes": "onde trabalhou noites como operador-tipista da Western Union",
+   "depois": "onde trabalhava à noite como teletipista da Western Union",
+   "motivo": "redação"
+  },
+  {
+   "id": "vera-miles",
+   "onde": "x/1/0",
+   "antes": "Miles foi casado quatro vezes.",
+   "depois": "Miles foi casada quatro vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "vera-miles",
+   "onde": "x/1/0",
+   "antes": "e dobrou Landon quando o ator atlético não estava fazendo suas próprias cenas de luta. Seu segundo marido foi o ator e fisiculturista Gordon Scott, seu co-estrela em",
+   "depois": "e substituiu Landon nas cenas de luta que o ator, atlético, não fazia ele mesmo. Seu segundo marido foi o ator e fisiculturista Gordon Scott, seu colega de elenco em",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-gilmore",
+   "onde": "x/0/0",
+   "antes": "Gilmore se esforçou para se aproximar de Samuel Goldwyn em sua casa. Como resultado da reunião, ele prometeu a ela um teste de tela.",
+   "depois": "Gilmore deu um jeito de abordar Samuel Goldwyn na casa dele. Depois do encontro, ele lhe prometeu um teste de câmera.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "virginia-gilmore",
+   "onde": "x/2/0",
+   "antes": "Após sua morte, ela foi cremada pela Sociedade Neptuno e suas cinzas espalhadas no mar.",
+   "depois": "Ela foi cremada, e suas cinzas foram espalhadas no mar.",
+   "motivo": "nome de empresa traduzido"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "l/0",
+   "antes": "Leonardo da Vinci, datado de. Inspirado pelo arquiteto romano Vitruvius,",
+   "depois": "Leonardo da Vinci, datado de cerca de 1490. Inspirado no arquiteto romano Vitrúvio,",
+   "motivo": "data faltando (ficha); nome"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "l/0",
+   "antes": "inspirado em Vitruvius,",
+   "depois": "inspirado em Vitrúvio,",
+   "motivo": "nome"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "l/1",
+   "antes": "derivadas de Vitruvius,",
+   "depois": "derivadas de Vitrúvio,",
+   "motivo": "nome"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "l/1",
+   "antes": "incentivou o gravador Carlo Giuseppe Gerli a publicar uma gravura dela,",
+   "depois": "incentivou o gravurista Carlo Giuseppe Gerli a publicar uma gravura do desenho,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "l/1",
+   "antes": "pelo 500o aniversário",
+   "depois": "para o 500º aniversário",
+   "motivo": "preposição"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "x/0/0",
+   "antes": "traduzido como as proporções da figura humana após Vitruvius, ou Estudo proporcional de um homem na mansão de Vitruvius. É muito mais conhecido como o Homem Vitruviano. O historiador de arte Carlo Pedretti lista como Homo Vitruvius, estudo de proporções com a figura humana inscrita em um círculo e um quadrado, e mais tarde como simplesmente Homo Vitruvius.",
+   "depois": "isto é, \"as proporções do corpo humano segundo Vitrúvio\". É muito mais conhecido como Homem Vitruviano. O historiador de arte Carlo Pedretti o registra como \"Homo Vitruvius, estudo de proporções com a figura humana inscrita num círculo e num quadrado\" e, mais tarde, simplesmente como \"Homo Vitruvius\".",
+   "motivo": "absurdo ('mansão de Vitruvius'); redação"
+  },
+  {
+   "id": "vitruvian-man",
+   "onde": "f/Tipo",
+   "antes": "Caneta, tinta marrom e aquarela sobre metal no papel",
+   "depois": "Pena, tinta marrom e aquarela sobre ponta de metal em papel",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "x/0/0",
+   "antes": "A Blaine de cabelos loiros apareceu nos palcos locais",
+   "depois": "Loira, Blaine apareceu nos palcos locais",
+   "motivo": "redação"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "x/1/h",
+   "antes": "Aparições pessoais",
+   "depois": "Apresentações ao vivo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "x/1/0",
+   "antes": "Blaine era uma cantora de turnês com bandas de dança começando em 1937.",
+   "depois": "A partir de 1937, Blaine fez turnês como cantora de orquestras de baile.",
+   "motivo": "redação"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "x/2/0",
+   "antes": "Guys and Dolls; a Hatful of Rain;",
+   "depois": "Guys and Dolls; A Hatful of Rain;",
+   "motivo": "título"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "x/3/0",
+   "antes": "então flandgling Projeto AIDS",
+   "depois": "então recém-criado Projeto AIDS",
+   "motivo": "inglês deformado"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "f/Conhecido por",
+   "antes": "Gente e bonecas, algo para a Feira de Boys",
+   "depois": "Guys and Dolls, Something for the Boys",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "vivian-blaine",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, Cantora",
+   "depois": "Atriz, cantora",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "wallace-macdonald",
+   "onde": "l/0",
+   "antes": "foi um ator e produtor canadense de cinema mudo.",
+   "depois": "foi um ator canadense do cinema mudo e produtor de cinema.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "wallace-macdonald",
+   "onde": "x/0/1",
+   "antes": "antes de transferi-lo para Vancouver",
+   "depois": "antes de ser transferido para Vancouver",
+   "motivo": "sentido"
+  },
+  {
+   "id": "wallace-macdonald",
+   "onde": "x/0/1",
+   "antes": "Ele ganhou outra experiência de atuação com empresas de ações no Texas e Arizona.",
+   "depois": "Ganhou mais experiência como ator em companhias teatrais de repertório no Texas e no Arizona.",
+   "motivo": "absurdo (stock companies)"
+  },
+  {
+   "id": "wallace-macdonald",
+   "onde": "f/Ocupação",
+   "antes": "Ator Produtor de cinema",
+   "depois": "Ator, produtor de cinema",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "wallace-macdonald",
+   "onde": "f/Cônjuge",
+   "antes": "Doris May (1921-1978, his death)",
+   "depois": "Doris May (1921–1978, até a morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/0",
+   "antes": "O pólo aquático é um esporte",
+   "depois": "O polo aquático é um esporte",
+   "motivo": "grafia"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/0",
+   "antes": "É jogado em uma piscina toda profunda onde os jogadores não podem tocar o fundo.",
+   "depois": "É jogado numa piscina funda em toda a extensão, onde os jogadores não conseguem tocar o fundo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/1",
+   "antes": "pisando água (principalmente usando o chute do batedor de ovos), passando a bola e atirando no gol. Trabalho em equipe, pensamento tático e consciência também",
+   "depois": "mantendo-se no lugar na água (sobretudo com a pernada conhecida como \"batedeira\"), passando a bola e arremessando ao gol. Trabalho em equipe, pensamento tático e leitura do jogo também",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/1",
+   "antes": "O pólo aquático é um esporte altamente",
+   "depois": "O polo aquático é um esporte altamente",
+   "motivo": "grafia"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/2",
+   "antes": "Equipamento especial para polo aquático inclui uma bola de pólo aquático, uma bola de cores variadas que flutua na água; bonés numerados e coloridos; e dois objetivos, que flutuam na água ou estão ligados aos lados da piscina.",
+   "depois": "O equipamento do polo aquático inclui a bola, de cores variadas, que flutua na água; toucas numeradas e coloridas; e dois gols, que flutuam na água ou ficam presos às bordas da piscina.",
+   "motivo": "absurdo ('bonés', 'objetivos')"
+  },
+  {
+   "id": "water-polo",
+   "onde": "l/3",
+   "antes": "em meados do século XIX; especificamente, William Wilson é pensado para ter desenvolvido na década de 1870",
+   "depois": "em meados do século 19; mais precisamente, atribui-se a William Wilson tê-lo criado na década de 1870",
+   "motivo": "tradução literal; século"
+  },
+  {
+   "id": "water-polo",
+   "onde": "f/Estreia",
+   "antes": "19th century, Scotland",
+   "depois": "Século 19, Escócia",
+   "motivo": "inglês"
+  },
+  {
+   "id": "wheeler-oakman",
+   "onde": "x/1/0",
+   "antes": "Antes de atuar em filmes, Oakman era ativo em cinema no leste dos Estados Unidos.",
+   "depois": "Antes de atuar em filmes, Oakman trabalhou em companhias teatrais de repertório no leste dos Estados Unidos.",
+   "motivo": "erro de tradução (stock theater) conferido na base"
+  },
+  {
+   "id": "wheeler-oakman",
+   "onde": "x/2/h",
+   "antes": "Anos mais tarde.",
+   "depois": "Últimos anos",
+   "motivo": "ponto; redação"
+  },
+  {
+   "id": "wheeler-oakman",
+   "onde": "x/3/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "wheeler-oakman",
+   "onde": "f/Cônjuge",
+   "antes": "Priscilla Dean (m.1920–div.1926) Virginia Jennings (m.1927–div.1930?) Frances Jones (m.1932–div.?)",
+   "depois": "Priscilla Dean (cas. 1920, div. 1926), Virginia Jennings (cas. 1927), Frances Jones (cas. 1932)",
+   "motivo": "abreviações em inglês, interrogações"
+  },
+  {
+   "id": "when-worlds-collide",
+   "onde": "l/0",
+   "antes": "Quando Worlds Collide é um filme",
+   "depois": "When Worlds Collide é um filme",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "when-worlds-collide",
+   "onde": "x/0/1",
+   "antes": "O piloto David Randall voa fotografias secretas",
+   "depois": "O piloto David Randall leva de avião fotografias secretas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "when-worlds-collide",
+   "onde": "x/0/1",
+   "antes": "confirma seus piores medos: Bronson descobriu uma estrela malvada chamada Bellus",
+   "depois": "confirma os piores temores de Bronson: ele descobriu uma estrela errante chamada Bellus",
+   "motivo": "absurdo ('estrela malvada', rogue star)"
+  },
+  {
+   "id": "when-worlds-collide",
+   "onde": "f/Elenco",
+   "antes": "Richard Derr Barbara Rush Peter Hansen John Hoyt",
+   "depois": "Richard Derr, Barbara Rush, Peter Hansen, John Hoyt",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/0",
+   "antes": "Ele recebeu o Oscar de Melhor Roteiro Original e Melhor Roteiro dos BAFTA e Globo de Ouro por seu primeiro roteiro original,",
+   "depois": "Recebeu o Oscar de Melhor Roteiro Original e o BAFTA e o Globo de Ouro de Melhor Roteiro por seu primeiro roteiro original,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/0",
+   "antes": "junto com A Princesa Noiva (1987)",
+   "depois": "junto com The Princess Bride (1987)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/0",
+   "antes": "das 101 Maiores Roteiros",
+   "depois": "dos 101 maiores roteiros",
+   "motivo": "concordância"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "Goldman colaborou duas vezes cada um com George Roy Hill, Peter Yates, Rob Reiner e Simon West, e três vezes com Richard Attenborough.",
+   "depois": "Goldman trabalhou duas vezes com cada um destes diretores: George Roy Hill, Peter Yates, Rob Reiner e Simon West; e três vezes com Richard Attenborough.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "(1985, filmado em 1986 e como Wild Card em 2015.)",
+   "depois": "(1985, filmado em 1986 e, como Wild Card, em 2015).",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "Blood, Sweat e Stanley Poole (1961)",
+   "depois": "Blood, Sweat and Stanley Poole (1961)",
+   "motivo": "título"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "e ele era um médico de roteiro não creditado em Twins (1988)",
+   "depois": "e ele revisou, sem crédito, os roteiros de Twins (1988)",
+   "motivo": "absurdo ('médico de roteiro')"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "Seus livros de não-ficção incluem A Temporada: Um Olhar Candido na Broadway (1969), as memórias Aventuras no Comércio de Tela (1983) e Que Mentira Eu Contei? (2000)",
+   "depois": "Seus livros de não ficção incluem The Season: A Candid Look at Broadway (1969), as memórias Adventures in the Screen Trade (1983) e Which Lie Did I Tell? (2000)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/2",
+   "antes": "Embora Goldman tenha se auto-revelado de seu próprio trabalho, Sean Egan disse que suas conquistas foram feitas sem nunca ter que lutar pelo menor denominador comum. Embora seu trabalho tenha sido consumido por milhões, ele nunca deixou seu populismo dominar uma inteligência brilhante e uma propensão para expectativas indescritíveis.",
+   "depois": "Embora Goldman falasse com modéstia do próprio trabalho, Sean Egan afirmou que ele alcançou o sucesso sem nunca se rebaixar ao gosto mais fácil. Embora sua obra tenha chegado a milhões, ele nunca deixou o apelo popular sufocar sua inteligência brilhante.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/0",
+   "antes": "e recebeu o Oscar de Melhor Roteiro Adaptado para Todos os Homens do Presidente (1976). Ambos os filmes foram introduzidos no Registro Nacional de Filmes pela Biblioteca do Congresso,",
+   "depois": "e o Oscar de Melhor Roteiro Adaptado por Todos os Homens do Presidente (1976). Ambos os filmes foram incluídos no Registro Nacional de Filmes da Biblioteca do Congresso,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/0",
+   "antes": "na lista de 2006 pela Writers Guild of America",
+   "depois": "na lista de 2006 da Writers Guild of America",
+   "motivo": "preposição"
+  },
+  {
+   "id": "william-goldman",
+   "onde": "l/1",
+   "antes": "e A Family Affair (1962) foram colaborações",
+   "depois": "e A Family Affair (1962), foram colaborações",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "tom-neal",
+   "onde": "x/0/0",
+   "antes": "Neal fez sua estréia na Broadway",
+   "depois": "Neal estreou na Broadway",
+   "motivo": "grafia"
+  },
+  {
+   "id": "william-henry",
+   "onde": "x/0/0",
+   "antes": "então foi um herói em filmes B (principalmente westerns), e terminou sua carreira como ator de personagens.",
+   "depois": "depois foi protagonista de filmes B (sobretudo faroestes) e terminou a carreira como ator coadjuvante.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-henry",
+   "onde": "x/0/0",
+   "antes": "Ele era membro da John Ford Stock Company e apareceu doze vezes para a Ford. Ele também apareceu em John Wayne's The Alamo (1960).",
+   "depois": "Fazia parte do grupo fixo de atores de John Ford e atuou em doze filmes dele. Também apareceu em The Alamo (1960), de John Wayne.",
+   "motivo": "inglês; 'a Ford'"
+  },
+  {
+   "id": "william-henry",
+   "onde": "f/Cônjuge",
+   "antes": "Grace Durkin (m. 1936; div. 19??), Barbara Knudson",
+   "depois": "Grace Durkin (cas. 1936), Barbara Knudson",
+   "motivo": "lixo '19??'"
+  },
+  {
+   "id": "william-holman-hunt",
+   "onde": "l/0",
+   "antes": "De todos os membros da Irmandade Pré-Rafaelita, Hunt permaneceu fiel aos seus ideais ao longo de sua carreira. Ele sempre quis maximizar o apelo popular e a visibilidade pública de suas obras.",
+   "depois": "De todos os membros da Irmandade Pré-Rafaelita, Hunt foi o que se manteve mais fiel a seus ideais ao longo da carreira. Sempre procurou ampliar o apelo popular e a visibilidade pública de suas obras.",
+   "motivo": "frase sem sentido (faltava 'o mais')"
+  },
+  {
+   "id": "william-holman-hunt",
+   "onde": "x/0/0",
+   "antes": "nasceu em Cheapside, cidade de Londres, para o gerente de armazém William Hunt (1800-1856) e Sarah (c. 1798-1884), filha de William Hobman, de Rotherhithe. Hunt adotou o nome \"Holman\" em vez de \"Hobman\" quando descobriu que um funcionário tinha escrito errado o nome assim após seu batismo na igreja anglicana de Santa Maria, a Virgem, Ewell. A família Hobman era rica, e pensava-se que Sarah tinha feito um casamento desigual. Depois de entrar na escola de arte da Academia Real, tendo sido inicialmente rejeitada,",
+   "depois": "nasceu em Cheapside, na City de Londres, filho do gerente de armazém William Hunt (1800-1856) e de Sarah (c. 1798-1884), filha de William Hobman, de Rotherhithe. Hunt adotou o nome \"Holman\" em vez de \"Hobman\" ao descobrir que um funcionário o registrara assim, por engano, em seu batismo na igreja anglicana de Santa Maria Virgem, em Ewell. A família Hobman era rica, e considerava-se que Sarah tinha se casado abaixo de sua condição. Depois de entrar na escola de arte da Academia Real, onde de início fora recusado,",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "william-holman-hunt",
+   "onde": "x/0/0",
+   "antes": "Ele formou o movimento pré-rafaelita em 1848,",
+   "depois": "Fundou o movimento pré-rafaelita em 1848,",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-holman-hunt",
+   "onde": "f/Movimento",
+   "antes": "Pré-Rafaelita Irmandade Orientalismo",
+   "depois": "Irmandade Pré-Rafaelita, orientalismo",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "william-k-howard",
+   "onde": "l/0",
+   "antes": "Considerado um dos principais diretores de Hollywood em um ponto, ele dirigiu",
+   "depois": "Considerado em certa época um dos principais diretores de Hollywood, dirigiu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-k-howard",
+   "onde": "x/1/0",
+   "antes": "Howard casou com sua esposa, Margaret Howard, em Las Vegas em 1949. Ele sofria de uma malignidade na garganta, que começou em 1953, e morreu",
+   "depois": "Howard casou-se com Margaret Howard em Las Vegas, em 1949. Sofria de um câncer na garganta, surgido em 1953, e morreu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-k-howard",
+   "onde": "x/1/1",
+   "antes": "ele foi premiado com a honra póstuma de uma estrela na Calçada da Fama de Hollywood, na Rua Vine 1500.",
+   "depois": "ele recebeu, postumamente, uma estrela na Calçada da Fama de Hollywood, no número 1500 da Vine Street.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-v-mong",
+   "onde": "l/0",
+   "antes": "Sua direção (1911-1918) e roteiro (1911-1922) foram principalmente para curtas-metragens.",
+   "depois": "Os filmes que dirigiu (1911-1918) e escreveu (1911-1922) eram, em sua maioria, curtas-metragens.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-v-mong",
+   "onde": "l/2",
+   "antes": "Ele permaneceu dois anos, e morreu",
+   "depois": "Viveu mais dois anos e morreu",
+   "motivo": "sentido (lingered)"
+  },
+  {
+   "id": "william-v-mong",
+   "onde": "f/Local de nascimento",
+   "antes": "Chambersburg, Pensilvânia Estados Unidos",
+   "depois": "Chambersburg, Pensilvânia, EUA",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "william-v-mong",
+   "onde": "f/Local da morte",
+   "antes": "Studio City, Califórnia Estados Unidos",
+   "depois": "Studio City, Califórnia, EUA",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "william-worthington",
+   "onde": "x/0/0",
+   "antes": "um de seus filmes mais notáveis foi Damon e Pythias em 1914. De 1917 a 1925, William se concentrou na direção de filmes",
+   "depois": "um de seus filmes mais notáveis foi Damon and Pythias, de 1914. De 1917 a 1925, Worthington se dedicou à direção de filmes",
+   "motivo": "título; nome"
+  },
+  {
+   "id": "william-worthington",
+   "onde": "x/0/0",
+   "antes": "Ele era ativo em filmes até sua morte em 1941.",
+   "depois": "Trabalhou no cinema até morrer, em 1941.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-worthington",
+   "onde": "f/Ocupação",
+   "antes": "Ator e diretor de cinema silencioso",
+   "depois": "Ator e diretor de cinema mudo",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/0",
+   "antes": "Winchester '73 é um filme americano de 1950 noir estrelado",
+   "depois": "Winchester '73 é um faroeste noir americano de 1950, estrelado",
+   "motivo": "gênero omitido (base: Western film noir)"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/0",
+   "antes": "o filme se passa em 1876 e segue a passagem turbulenta de um premiado rifle Winchester 1873, repetindo de um proprietário malfadado para outro entrelaçado com a busca de um cowboy por um fugitivo assassino.",
+   "depois": "o filme se passa em 1876 e acompanha a trajetória turbulenta de um cobiçado rifle de repetição Winchester 1873, que passa de um dono azarado a outro, entrelaçada com a busca de um caubói por um fugitivo assassino.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/1",
+   "antes": "recebeu uma porcentagem dos recibos,",
+   "depois": "recebeu uma porcentagem da bilheteria,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/2",
+   "antes": "Junto com Millard Mitchell e Charles Drake em apoio, Rock Hudson retrata um líder tribal nativo americano, e Tony Curtis aparece como um soldado de cavalaria sitiada,",
+   "depois": "Com Millard Mitchell e Charles Drake no elenco de apoio, Rock Hudson interpreta um chefe indígena e Tony Curtis aparece como um soldado da cavalaria sitiado,",
+   "motivo": "redação; concordância"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/3",
+   "antes": "Melhor Escrito Americano Ocidental",
+   "depois": "Melhor Roteiro de Faroeste Americano",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "l/3",
+   "antes": "achando-o \"cultural",
+   "depois": "por considerá-lo \"cultural",
+   "motivo": "redação"
+  },
+  {
+   "id": "winchester-73",
+   "onde": "f/Música",
+   "antes": "Joseph Gershenson (musical director)",
+   "depois": "Joseph Gershenson (diretor musical)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "l/0",
+   "antes": "cerca de 190 a.C.. É composto",
+   "depois": "cerca de 190 a.C. É composto",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "l/0",
+   "antes": "na forma de um arco de navio.",
+   "depois": "na forma de proa de navio.",
+   "motivo": "tradução literal (bow)"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "l/1",
+   "antes": "A altura total do monumento é incluindo o sótão; a estátua sozinha mede.",
+   "depois": "A altura total do monumento é de 5,57 metros, incluindo o pedestal; só a estátua mede 2,75 metros.",
+   "motivo": "números faltando (base); 'sótão'"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "l/1",
+   "antes": "ao invés de cópias romanas.",
+   "depois": "e não em cópias romanas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "l/2",
+   "antes": "Vitória alada foi exibida no Louvre em Paris, no topo da escada principal, desde 1884.",
+   "depois": "A Vitória Alada está exposta no Louvre, em Paris, no alto da escadaria principal, desde 1884.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "x/0/0",
+   "antes": "chefe interino do Consulado da França",
+   "depois": "cônsul interino da França",
+   "motivo": "redação"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "x/0/0",
+   "antes": "numerosos fragmentos de cortinas e penas.",
+   "depois": "numerosos fragmentos do drapeado e das penas.",
+   "motivo": "absurdo ('cortinas')"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "x/0/0",
+   "antes": "Ele reconheceu isso como a deusa Nike",
+   "depois": "Ele a identificou como a deusa Nike",
+   "motivo": "redação"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "x/0/0",
+   "antes": "No mesmo lugar havia uma mistura de cerca de quinze",
+   "depois": "No mesmo lugar havia um amontoado de cerca de quinze",
+   "motivo": "redação"
+  },
+  {
+   "id": "winged-victory-of-samothrace",
+   "onde": "f/Ano",
+   "antes": "c. 200–190 BC",
+   "depois": "c. 200–190 a.C.",
+   "motivo": "inglês"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "tom-ewell",
+  "tom-neal",
+  "tom-tryon",
+  "topper-returns",
+  "totem-pole",
+  "trident",
+  "two-seconds",
+  "valerian-emperor",
+  "vera-ellen",
+  "vera-miles",
+  "virginia-gilmore",
+  "vitruvian-man",
+  "vivian-blaine",
+  "wallace-macdonald",
+  "water-polo",
+  "wheeler-oakman",
+  "when-worlds-collide",
+  "william-goldman",
+  "william-henry",
+  "william-holman-hunt",
+  "william-k-howard",
+  "william-v-mong",
+  "william-worthington",
+  "winchester-73",
+  "winged-victory-of-samothrace"
+ ]
+}

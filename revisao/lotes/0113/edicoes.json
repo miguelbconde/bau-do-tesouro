@@ -1,0 +1,1117 @@
+{
+ "edicoes": [
+  {
+   "id": "witness-for-the-prosecution",
+   "onde": "t",
+   "antes": "Witness for the Prosecution",
+   "depois": "Testemunha de Acusação",
+   "motivo": "título brasileiro (AdoroCinema, Filmow, JustWatch BR)"
+  },
+  {
+   "id": "witness-for-the-prosecution",
+   "onde": "l/0",
+   "antes": "Testemunha para a acusação é um filme americano de 1957 de mistério legal dirigido",
+   "depois": "*Testemunha de Acusação* é um filme americano de mistério de tribunal, de 1957, dirigido",
+   "motivo": "título brasileiro; tradução"
+  },
+  {
+   "id": "witness-for-the-prosecution",
+   "onde": "l/0",
+   "antes": "tem elementos de comédia negra sombria e filme noir",
+   "depois": "tem elementos de humor negro e de filme noir",
+   "motivo": "tradução"
+  },
+  {
+   "id": "witness-for-the-prosecution",
+   "onde": "l/0",
+   "antes": "é baseado na peça de 1953 do mesmo título de Agatha Christie. A primeira adaptação cinematográfica da história de Christie, Testemunha de acusação foi escrita para a tela por Wilder e Harry Kurnitz e adaptada por Larry Marcus.",
+   "depois": "é baseado na peça homônima de Agatha Christie, de 1953. Primeira adaptação da história de Christie para o cinema, o filme teve roteiro de Wilder e Harry Kurnitz, com adaptação de Larry Marcus.",
+   "motivo": "redação"
+  },
+  {
+   "id": "witness-for-the-prosecution",
+   "onde": "l/1",
+   "antes": "pelo American Film Institute para a lista dos 10 melhores filmes da AFI.",
+   "depois": "pelo American Film Institute, na lista AFI's 10 Top 10.",
+   "motivo": "redação"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "t",
+   "antes": "Woman of the Year",
+   "depois": "A Mulher do Dia",
+   "motivo": "título brasileiro (AdoroCinema, Filmow)"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "l/0",
+   "antes": "Mulher do Ano é um filme de comédia romântica",
+   "depois": "*A Mulher do Dia* é um filme de comédia romântica",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "l/0",
+   "antes": "(com trabalho não creditado sobre o final reescrito por John Lee Mahin)",
+   "depois": "(com o final reescrito, sem crédito, por John Lee Mahin)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "l/0",
+   "antes": "Sam Craig, um escritor esportivo, que se encontram, se casam e encontram problemas como resultado de seu compromisso inabalável com seu trabalho. Em 1999, a Mulher do Ano foi considerada",
+   "depois": "Sam Craig, cronista esportivo, que se conhecem, se casam e enfrentam problemas por causa da dedicação inabalável ao trabalho. Em 1999, o filme foi considerado",
+   "motivo": "tradução; concordância"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "x/0/0",
+   "antes": "Sam é um escritor esportivo bem informado.",
+   "depois": "Sam é um cronista esportivo bem informado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "f/Roteiro",
+   "antes": "Ring Lardner Jr. Michael Kanin",
+   "depois": "Ring Lardner Jr., Michael Kanin",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "woman-of-the-year",
+   "onde": "f/Elenco",
+   "antes": "Spencer Tracy Katharine Hepburn Fay Bainter Reginald Owen",
+   "depois": "Spencer Tracy, Katharine Hepburn, Fay Bainter, Reginald Owen",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/0",
+   "antes": "(Nova York, 1 de setembro de 1922 – Nova York, 8 de janeiro de 2007)",
+   "depois": "(Vancouver, 1 de setembro de 1922 – Los Angeles, 8 de janeiro de 2007)",
+   "motivo": "locais errados; ficha e l/1 dizem Vancouver e Los Angeles"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/1",
+   "antes": "Sua primeira pista foi para o produtor E.B. Derr em 1943 James Fenimore Cooper, Deerslayer.",
+   "depois": "Seu primeiro papel principal foi em *Deerslayer* (1943), adaptação de James Fenimore Cooper produzida por E.B. Derr.",
+   "motivo": "frase sem sentido (\"lead\" = papel principal)"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/2",
+   "antes": "Ela conseguiu seu papel em Salome, Onde ela dançava (1945), um lançamento",
+   "depois": "Seu papel de destaque veio em *Salome, Where She Danced* (1945), lançamento",
+   "motivo": "tradução; título inventado"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/2",
+   "antes": "Universal estrelou-a em suas produções pródigas Technicolor, como",
+   "depois": "A Universal deu-lhe papéis principais em suas suntuosas produções em Technicolor, como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/2",
+   "antes": "Os cameramen votaram sua \"Rainha da Technicolor\" três anos seguidos. Cansada de ser modelo de mulheres exóticas, ela fez suas primeiras apresentações dramáticas em dois filmes noirs,",
+   "depois": "Os cinegrafistas a elegeram \"Rainha do Technicolor\" três anos seguidos. Cansada de ser escalada como mulher exótica, ela teve seus primeiros papéis dramáticos em dois filmes noir,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/3",
+   "antes": "a esposa midianita de Moisés, Sephora, em seu épico bíblico",
+   "depois": "a esposa midianita de Moisés, Séfora, em seu épico bíblico",
+   "motivo": "nome português"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/3",
+   "antes": "Por esse papel, ela ganhou um prêmio Laurel de Topliner Atriz Coadjuvante. Seu sucesso continuou com outros papéis notáveis em Chama das Ilhas (1956), Morte de um Scoundrel (1956), Raw Edge (1956), Banda dos Anjos (1957), e A Espada e a Cruz (1958), em que ela retratou Maria Madalena.",
+   "depois": "Por esse papel, recebeu um prêmio Laurel como atriz coadjuvante. O sucesso continuou com outros papéis de destaque em *Flame of the Islands* (1956), *Death of a Scoundrel* (1956), *Raw Edge* (1956), *Band of Angels* (1957) e *The Sword and the Cross* (1958), em que interpretou Maria Madalena.",
+   "motivo": "títulos traduzidos ao pé da letra; inglês solto"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/4",
+   "antes": "Em 1971, ela tocou Carlotta Campion e apresentou a popular canção",
+   "depois": "Em 1971, interpretou Carlotta Campion e cantou a popular canção",
+   "motivo": "falso sentido (\"played\")"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "l/4",
+   "antes": "Sobrevivente de derrame, De Carlo morreu",
+   "depois": "Depois de sofrer um derrame, De Carlo morreu",
+   "motivo": "redação"
+  },
+  {
+   "id": "yvonne-de-carlo",
+   "onde": "f/Obras notáveis",
+   "antes": "Sephora em Cecil B. DeMille Os Dez Mandamentos (1956)",
+   "depois": "Séfora em Os Dez Mandamentos (1956), de Cecil B. DeMille",
+   "motivo": "redação"
+  },
+  {
+   "id": "zachary-scott",
+   "onde": "x/0/1",
+   "antes": "ele abandonou aos 19 anos e trabalhou como marinheiro em um cargueiro na Inglaterra.",
+   "depois": "abandonou os estudos aos 19 anos e foi para a Inglaterra como marinheiro de um cargueiro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "zachary-scott",
+   "onde": "x/1/0",
+   "antes": "em Aqueles Endearing Young Charms e assinou com ele seu primeiro contrato de filme, o que levou à sua estréia na tela em The Mask of Dimitrios (1944).",
+   "depois": "em *Those Endearing Young Charms* e lhe deu seu primeiro contrato no cinema, o que levou à sua estreia na tela em *The Mask of Dimitrios* (1944).",
+   "motivo": "título meio traduzido; grafia"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "t",
+   "antes": "Zeno (imperador)",
+   "depois": "Zenão (imperador)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/0",
+   "antes": "Zeno (Latim:; - 9 de abril de 491) foi imperador",
+   "depois": "Zenão (c. 425 – 9 de abril de 491) foi imperador",
+   "motivo": "parênteses com lixo; forma portuguesa"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/1",
+   "antes": "Nascido na Isauria, Zeno era conhecido",
+   "depois": "Nascido na Isáuria, Zenão era conhecido",
+   "motivo": "grafia"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/1",
+   "antes": "com quem teve um filho, Leo.",
+   "depois": "com quem teve um filho, Leão.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/1",
+   "antes": "Leo II morreu de uma doença no final daquele ano, deixando Zeno como o único imperador.",
+   "depois": "Leão II morreu de doença no fim daquele ano, deixando Zenão como único imperador.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/2",
+   "antes": "Zeno era um imperador impopular",
+   "depois": "Zenão era um imperador impopular",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/2",
+   "antes": "que concluiu com o cunhado de Leão I, Basilisco, se instalando como imperador. Buscando refúgio em sua Isauria natal, Zeno mais tarde aproveitou a popularidade de Basiliscus, convenceu os generais Illus e Armatus a desertar,",
+   "depois": "que terminou com o cunhado de Leão I, Basilisco, proclamando-se imperador. Refugiado em sua Isáuria natal, Zenão mais tarde aproveitou o declínio da popularidade de Basilisco, convenceu os generais Ilo e Armato a desertar,",
+   "motivo": "tradução invertia o sentido (base: \"flagging popularity\"); nomes"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/2",
+   "antes": "a suserania de Zeno sobre o Ocidente, fazendo de Zeno o governante",
+   "depois": "a suserania de Zenão sobre o Ocidente, fazendo dele o governante",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/2",
+   "antes": "Em troca, Zeno reconheceu o reinado de fato de Odoacer na Itália.",
+   "depois": "Em troca, Zenão reconheceu o domínio de fato de Odoacro na Itália.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/3",
+   "antes": "No final dos anos 470 e 480 Zeno enfrentou",
+   "depois": "No fim da década de 470 e na de 480, Zenão enfrentou",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/3",
+   "antes": "Teodorico, o Amal (Teodorico, o Grande) e Teodorico Estrabão, jogando-os uns contra os outros.",
+   "depois": "Teodorico, o Amal (Teodorico, o Grande), e Teodorico Estrabão, jogando um contra o outro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/3",
+   "antes": "estabeleceu o Reino Ostrogothic.",
+   "depois": "estabeleceu o Reino Ostrogodo.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/4",
+   "antes": "Em questões religiosas, Zeno emitiu",
+   "depois": "Em questões religiosas, Zenão emitiu",
+   "motivo": "nome português"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/4",
+   "antes": "iniciando o cisma acácio que durou até 519.",
+   "depois": "iniciando o cisma acaciano, que durou até 519.",
+   "motivo": "termo"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "f/Local de nascimento",
+   "antes": "Isauria, Cilícia",
+   "depois": "Isáuria, Cilícia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "f/Morte",
+   "antes": "9 April 491 (aged c. 65)",
+   "depois": "9 de abril de 491 (cerca de 65 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "f/Cônjuge",
+   "antes": "Arcadia Ariadne",
+   "depois": "Arcádia, Ariadne",
+   "motivo": "duas esposas; vírgula"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/1",
+   "antes": "o filho de Zenão de sete anos assumiu o trono",
+   "depois": "o filho de sete anos de Zenão assumiu o trono",
+   "motivo": "ordem"
+  },
+  {
+   "id": "zeno-emperor",
+   "onde": "l/3",
+   "antes": "e outra de Illus, ambas as quais ele acabou reprimindo.",
+   "depois": "e outra de Ilo, e acabou reprimindo ambas.",
+   "motivo": "nome português; redação"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/0",
+   "antes": "Zhao Mengfu (nome cortesão Zi'ang (é); pseudônimos Songxue (é, \"Pine Snow\"), Oubo (é, \"Ondas de Gull\") e Shuijing-gong Dao-ren (é, \"Mestre do Palácio dos Espíritos da Água\"); 1254-322), foi um calígrafo chinês, pintor e estudioso durante a dinastia Yuan.",
+   "depois": "Zhao Mengfu (1254–1322; nome de cortesia Zi'ang; pseudônimos Songxue, \"Neve dos Pinheiros\", Oubo, \"Ondas das Gaivotas\", e Shuijing-gong Dao-ren, \"Mestre do Palácio dos Espíritos da Água\") foi um calígrafo, pintor e estudioso chinês da dinastia Yuan.",
+   "motivo": "lixo \"(é)\", inglês solto, data truncada"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/1",
+   "antes": "Ele foi recomendado pelo Censor-chefe para pagar uma audiência com Kublai Khan em 1286 na capital Yuan de Dadu, mas não foi premiado com um cargo importante no cargo. Seu trabalho foi, no entanto, muito apreciado mais tarde pelo imperador Yuan Renzong, inspirado no Confúcio.",
+   "depois": "Recomendado pelo censor-chefe, foi recebido em audiência por Kublai Khan em 1286, em Dadu, a capital Yuan, mas não recebeu nenhum cargo importante. Seu trabalho, no entanto, foi muito apreciado mais tarde pelo imperador Renzong, de inspiração confuciana.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/2",
+   "antes": "Ele era casado com Guan Daosheng, que também era um poeta, pintor e calígrafo.",
+   "depois": "Era casado com Guan Daosheng, que também era poeta, pintora e calígrafa.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/2",
+   "antes": "em favor do estilo mais grosseiro do século VIII é considerada",
+   "depois": "em favor do estilo mais rústico do século 8 é considerada",
+   "motivo": "tradução; século"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/2",
+   "antes": "Suas paisagens também são consideradas como sendo feitas em um estilo que se concentra mais em uma colocação literal de terreno. Em vez de organizá-los em primeiro plano, meio termo, e padrão de fundo, ele coloca o meio terreno em várias alturas para criar um senso de profundidade.",
+   "depois": "Suas paisagens também seguem um estilo que se concentra mais na disposição real do terreno. Em vez de organizá-las em primeiro plano, plano intermediário e fundo, ele coloca o plano intermediário em várias alturas para criar a sensação de profundidade.",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/3",
+   "antes": "\"A Paisagem da Mente de Xie Youyu\" (é), uma alusão",
+   "depois": "\"A Paisagem da Mente de Xie Youyu\", uma alusão",
+   "motivo": "lixo \"(é)\""
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/3",
+   "antes": "Du Daojian (1237-318)",
+   "depois": "Du Daojian (1237–1318)",
+   "motivo": "data truncada"
+  },
+  {
+   "id": "zhao-mengfu",
+   "onde": "l/4",
+   "antes": "Zhao Mengfu era parente da figura literária da dinastia Ming, Zhao Yiguang, e seu filho, Zhao Jun.",
+   "depois": "Zhao Mengfu era parente do literato da dinastia Ming Zhao Yiguang e do filho deste, Zhao Jun.",
+   "motivo": "redação"
+  },
+  {
+   "id": "zosimus-historian",
+   "onde": "t",
+   "antes": "Zosimus (historiador)",
+   "depois": "Zósimo (historiador)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "zosimus-historian",
+   "onde": "l/0",
+   "antes": "Zosimus (490-510) foi um historiador bizantino grego que viveu",
+   "depois": "Zósimo (ativo entre as décadas de 490 e 510) foi um historiador grego bizantino que viveu",
+   "motivo": "datas são de atividade; nome"
+  },
+  {
+   "id": "zosimus-historian",
+   "onde": "l/0",
+   "antes": "De acordo com Photius, ele era um \"veio\", e ocupou o cargo de \"advogado\" do tesouro imperial. Zosimus também foi conhecido",
+   "depois": "De acordo com Fócio, ele era um comes (conde) e ocupou o cargo de \"advogado\" do tesouro imperial. Zósimo também é conhecido",
+   "motivo": "tradução sem sentido (\"comes\"); nomes"
+  },
+  {
+   "id": "zosimus-historian",
+   "onde": "x/0/0",
+   "antes": "A Historia Nova de Zosimus (é é, \"Nova História\") está escrita em grego em seis livros e cobre o período de 238 a 410 d.C. Foi escrita no final do século V. Para o período de 238 a 270, ele aparentemente usa Dexippus; para o período de 270 a 404, Eunapius; e depois de 407, Olympiodorus.",
+   "depois": "A *Historia Nova* (\"Nova História\") de Zósimo foi escrita em grego, em seis livros, e cobre o período de 238 a 410 d.C. Foi composta no fim do século 5. Para o período de 238 a 270, ele aparentemente usa Déxipo; para o de 270 a 404, Eunápio; e, depois de 407, Olimpiodoro.",
+   "motivo": "lixo \"(é é)\"; nomes portugueses; século"
+  },
+  {
+   "id": "zosimus-historian",
+   "onde": "x/0/1",
+   "antes": "Sua dependência de suas fontes está clara da mudança de tom e estilo entre as seções Eunapia e Olympiodoran, e pela lacuna deixada entre elas. Na seção eunapiana, por exemplo, ele critica Stilicho; na seção olimpiodorana, ele oferece figuras precisas e transliterações do latim, e aprova Stilicho.",
+   "depois": "Sua dependência das fontes fica clara pela mudança de tom e estilo entre as partes baseadas em Eunápio e em Olimpiodoro, e pela lacuna deixada entre elas. Na parte de Eunápio, por exemplo, ele critica Estilicão; na de Olimpiodoro, apresenta números precisos e transliterações do latim, e aprova Estilicão.",
+   "motivo": "inglês solto; \"figures\" = números"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "t",
+   "antes": "Gráficos de computador 2D",
+   "depois": "Computação gráfica 2D",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "l/0",
+   "antes": "2D computação gráfica é a geração baseada em computador de imagens digitais - principalmente",
+   "depois": "A computação gráfica 2D é a geração de imagens digitais por computador — principalmente",
+   "motivo": "ordem inglesa"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "l/2",
+   "antes": "como editoração de desktop, engenharia",
+   "depois": "como editoração eletrônica, engenharia",
+   "motivo": "termo"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "l/3",
+   "antes": "Estes foram em grande parte suplantados por dispositivos baseados em raster nas décadas seguintes.",
+   "depois": "Nas décadas seguintes, estes foram em grande parte substituídos por dispositivos de varredura (raster).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "l/4",
+   "antes": "texto para ser typeset (definido",
+   "depois": "texto a ser composto tipograficamente (definido",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "2d-computer-graphics",
+   "onde": "l/4",
+   "antes": "como tradução, rotação e escala.",
+   "depois": "como translação, rotação e mudança de escala.",
+   "motivo": "falso cognato (translation = translação)"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/0",
+   "antes": "A Bucket of Blood é um filme de terror de comédia americano de 1959",
+   "depois": "*A Bucket of Blood* é uma comédia de terror americana de 1959",
+   "motivo": "ordem inglesa"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/0",
+   "antes": "compartilha muitas das estéticas de baixo orçamento",
+   "depois": "compartilha muito da estética de baixo orçamento",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/0",
+   "antes": "cobre seu corpo em barro",
+   "depois": "cobre o corpo dele com barro",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/1",
+   "antes": "Um balde de sangue foi o primeiro de um trio de colaborações entre Corman e Griffith no gênero de comédia, que inclui A Pequena Loja de Horror (que foi filmado nos mesmos sets de A Bucket of Blood) e Criatura do Mar Assombrado.",
+   "depois": "*A Bucket of Blood* foi o primeiro de um trio de colaborações entre Corman e Griffith no gênero da comédia, que inclui *The Little Shop of Horrors* (filmado nos mesmos cenários) e *Creature from the Haunted Sea*.",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/1",
+   "antes": "O enredo tem semelhanças com o Mistério do Museu de Cera (1933). No entanto, ao definir a história no ambiente Beat do sul da Califórnia dos anos 50, Corman cria um humor totalmente diferente do filme anterior.",
+   "depois": "O enredo tem semelhanças com *Mystery of the Wax Museum* (1933). No entanto, ao situar a história no ambiente beat do sul da Califórnia dos anos 1950, Corman cria um clima totalmente diferente do filme anterior.",
+   "motivo": "título inventado; tradução"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "onde": "l/2",
+   "antes": "Um balde de sangue foi lançado em 1 de outubro de 1959, pela American International Pictures em uma conta dupla com Attack of the Giant Leeches (1959). Mais tarde, em 1960, o filme foi exibido em uma dupla conta com Circus of Horrors (1960) em Los Angeles.",
+   "depois": "*A Bucket of Blood* foi lançado em 1º de outubro de 1959 pela American International Pictures, em sessão dupla com *Attack of the Giant Leeches* (1959). Mais tarde, em 1960, o filme foi exibido em sessão dupla com *Circus of Horrors* (1960) em Los Angeles.",
+   "motivo": "\"double bill\" = sessão dupla"
+  },
+  {
+   "id": "a-foreign-affair",
+   "onde": "l/0",
+   "antes": "A Foreign Affair é um filme de comédia dramática",
+   "depois": "*A Foreign Affair* é um filme de comédia dramática",
+   "motivo": "título"
+  },
+  {
+   "id": "a-foreign-affair",
+   "onde": "l/1",
+   "antes": "que está dividido entre uma ex-cantora de café nazista e a congressista americana investigando-a. Embora uma comédia, o filme tem um tom político sério e cínico, atestando o fascínio de ambos os públicos Wilder e americano com os múltiplos legados de Berlim.",
+   "depois": "que se divide entre uma ex-cantora de cabaré nazista e a congressista americana que a investiga. Embora seja uma comédia, o filme tem um tom político sério e cínico, que mostra o fascínio de Wilder e do público americano pelos múltiplos legados de Berlim.",
+   "motivo": "frase truncada/ordem inglesa"
+  },
+  {
+   "id": "a-foreign-affair",
+   "onde": "x/0/0",
+   "antes": "Em 1947, no pós-Segunda Guerra Mundial de Berlim, a congressista Phoebe Frost chega com um comitê do Congresso em uma missão de investigação de fatos para investigar o moral das tropas de ocupação americanas",
+   "depois": "Em 1947, na Berlim do pós-guerra, a congressista Phoebe Frost chega com um comitê do Congresso em missão de inspeção para investigar o moral das tropas de ocupação americanas",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-foreign-affair",
+   "onde": "x/0/0",
+   "antes": "com tropas aproveitando a escassez de oferta para obter lucro, bem como privilégios de mulheres locais.",
+   "depois": "com soldados aproveitando a escassez para lucrar e para obter favores de mulheres locais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-foreign-affair",
+   "onde": "f/Roteiro",
+   "antes": "Robert Harari (adaptation)",
+   "depois": "Robert Harari (adaptação)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "l/0",
+   "antes": "Kiss Me Deadly é um filme americano de 1955,",
+   "depois": "*A Morte num Beijo* (*Kiss Me Deadly*) é um filme americano de 1955,",
+   "motivo": "título igual ao do app"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "l/0",
+   "antes": "depois de pegar uma carona.",
+   "depois": "depois de dar carona a uma pessoa na estrada.",
+   "motivo": "sentido invertido (\"picking up a hitchhiker\")"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "l/0",
+   "antes": "baseado no romance policial Kiss Me, Deadly, de 1952, de Mickey Spillane.",
+   "depois": "baseado no romance policial *Kiss Me, Deadly*, de Mickey Spillane, de 1952.",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "l/1",
+   "antes": "O Kiss Me Deadly arrecadou",
+   "depois": "*A Morte num Beijo* arrecadou",
+   "motivo": "título"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "l/2",
+   "antes": "Em 1999, Kiss Me Deadly foi selecionado",
+   "depois": "Em 1999, o filme foi selecionado",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-morte-num-beijo-1955",
+   "onde": "f/Roteiro",
+   "antes": "A.I. Bezzerides Robert Aldrich (uncredited)",
+   "depois": "A.I. Bezzerides, Robert Aldrich (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "a-successful-failure",
+   "onde": "l/0",
+   "antes": "Um fracasso bem sucedido é um filme americano de 1934.",
+   "depois": "*A Successful Failure* é um filme americano de 1934.",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "a-successful-failure",
+   "onde": "x/0/1",
+   "antes": "Juntos, eles trabalham em um banco de parque, até Phil conseguir um teste para Ellery, em um rádio, como \"Tio Dudley\". Suas perspicácias fazem do personagem um grande sucesso.",
+   "depois": "Os dois passam os dias num banco de praça, até que Phil consegue para Ellery um teste numa rádio, como \"Tio Dudley\". Seus comentários espirituosos fazem do personagem um grande sucesso.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "a-successful-failure",
+   "onde": "x/0/2",
+   "antes": "tem as mãos cheias com a filha, Ruth (Gloria Shea), que rejeitou as atenções de Phil por um Lothario envelhecido, Jerry (Jameson Thomas). Enquanto seu filho mais velho, Robert (William Janney), depois de recusar um emprego, se misturou com alguns \"vermelhos\" no parque.",
+   "depois": "tem trabalho de sobra com a filha, Ruth (Gloria Shea), que trocou as atenções de Phil pelas de um conquistador já maduro, Jerry (Jameson Thomas). Já o filho mais velho, Robert (William Janney), depois de recusar um emprego, se envolveu com alguns \"vermelhos\" no parque.",
+   "motivo": "tradução literal; frase truncada"
+  },
+  {
+   "id": "abbott-and-costello-meet-frankenstein",
+   "onde": "l/0",
+   "antes": "Abbott e Costello Meet Frankenstein é um filme de comédia de terror americano",
+   "depois": "*Abbott and Costello Meet Frankenstein* é uma comédia de terror americana",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "abbott-and-costello-meet-frankenstein",
+   "onde": "l/0",
+   "antes": "que fez parceria com a Dra. Sandra Mornay (Lenore Aubert), a fim de encontrar um cérebro para reativar o monstro de Frankenstein (Glenn Strange), e eles encontram Wilbur Grey (Lou Costello), o candidato ideal.",
+   "depois": "que se aliou à Dra. Sandra Mornay (Lenore Aubert) para encontrar um cérebro e reativar o monstro de Frankenstein (Glenn Strange); os dois encontram em Wilbur Grey (Lou Costello) o candidato ideal.",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbott-and-costello-meet-frankenstein",
+   "onde": "l/1",
+   "antes": "O filme foi desenvolvido e a produção começou com receios de Bud Abbott e Lou Costello, que não gostavam do roteiro.",
+   "depois": "O projeto avançou e as filmagens começaram apesar das reservas de Bud Abbott e Lou Costello, que não gostavam do roteiro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "abbott-and-costello-meet-frankenstein",
+   "onde": "l/1",
+   "antes": "se tornou um dos melhores filmes da Universal do ano. Vários filmes de continuação se seguiram envolvendo Abbott e Costello conhecendo outros atores de filmes de terror e monstros.",
+   "depois": "se tornou um dos maiores sucessos da Universal naquele ano. Seguiram-se vários filmes em que Abbott e Costello encontram outros astros e monstros do cinema de terror.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "abbott-and-costello-meet-frankenstein",
+   "onde": "l/1",
+   "antes": "ficou em 56o lugar",
+   "depois": "ficou em 56º lugar",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "l/0",
+   "antes": "Adele Farrington (1867-19 de dezembro de 1936) foi uma atriz americana do palco e da era do cinema mudo.",
+   "depois": "Adele Farrington (1867 – 19 de dezembro de 1936) foi uma atriz americana de teatro e do cinema mudo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "x/0/0",
+   "antes": "Nascido em Brooklyn, Nova York, Farrington tinha a liderança em This Is the Life (1915)",
+   "depois": "Nascida no Brooklyn, em Nova York, Farrington foi a protagonista de *This Is the Life* (1915),",
+   "motivo": "gênero; \"lead\" = protagonista"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "x/1/0",
+   "antes": "Farrington era casado e divorciado do ator Hobart Bosworth. Seu relacionamento com Bosworth levou ao divórcio de uma esposa anterior em 1903. No processo de divórcio, o guarda de um internato testemunhou que Bosworth e Farrington se tinham representado a ela como marido e mulher quando se alojaram lá. Bosworth não ofereceu defesa nesse terno.",
+   "depois": "Farrington foi casada com o ator Hobart Bosworth, de quem se divorciou. O relacionamento dos dois levou ao divórcio de Bosworth de uma esposa anterior, em 1903. No processo, a dona de uma pensão testemunhou que Bosworth e Farrington tinham se apresentado a ela como marido e mulher quando se hospedaram lá. Bosworth não se defendeu nesse processo.",
+   "motivo": "gênero; \"suit\" = processo; \"boarding house\" = pensão"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "f/Morte",
+   "antes": "December, 19",
+   "depois": "19 de dezembro de 1936",
+   "motivo": "inglês solto; texto diz 19/12/1936"
+  },
+  {
+   "id": "adele-farrington",
+   "onde": "f/Local da morte",
+   "antes": "Los Angeles, Califórnia., EUA",
+   "depois": "Los Angeles, Califórnia, EUA",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "l/0",
+   "antes": "e redesenhou o clarinete de baixo de uma forma ainda usada no século XXI.",
+   "depois": "e redesenhou o clarone (clarinete baixo) de uma forma ainda usada no século 21.",
+   "motivo": "termo; século"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "x/0/0",
+   "antes": "em Dinant, em uma política pós-napoleônica do que é hoje a Bélgica, de Charles-Joseph Sax",
+   "depois": "em Dinant, no território da atual Bélgica, filho de Charles-Joseph Sax",
+   "motivo": "falso cognato (\"polity\")"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "x/0/0",
+   "antes": "dos quais apenas três sobreviveram após os treze anos.",
+   "depois": "dos quais apenas três viveram além dos treze anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "x/1/0",
+   "antes": "uma melhoria no design de clarinete de baixo, que ele patenteou aos 24 anos.",
+   "depois": "um aperfeiçoamento do clarone, que ele patenteou aos 24 anos.",
+   "motivo": "termo"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "x/1/0",
+   "antes": "começou a trabalhar em um novo conjunto de escutas valvuladas.",
+   "depois": "começou a trabalhar numa nova família de cornetas de pistões.",
+   "motivo": "tradução sem sentido (\"valved bugles\")"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "x/1/0",
+   "antes": "Hector Berlioz estava tão apaixonado por isso que arranjou em fevereiro de 1844 uma de suas peças para ser tocada inteiramente em saxhorns.",
+   "depois": "Hector Berlioz ficou tão entusiasmado com eles que, em fevereiro de 1844, arranjou uma de suas peças para ser tocada só por saxhorns.",
+   "motivo": "redação"
+  },
+  {
+   "id": "adolphe-sax",
+   "onde": "f/Ocupação",
+   "antes": "Músico, designer de instrumentos musicais",
+   "depois": "Músico, construtor de instrumentos musicais",
+   "motivo": "termo"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "l/0",
+   "antes": "Adventures of Sir Galahad é o 41o seriado lançado em 1949 pela Columbia Pictures.",
+   "depois": "*Adventures of Sir Galahad* é o 41º seriado da Columbia Pictures, lançado em 1949.",
+   "motivo": "ordinal; redação"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "l/0",
+   "antes": "Foi baseado na lenda arturiana, uma das poucas séries da época com um período que não era um western.",
+   "depois": "Baseado na lenda arturiana, foi um dos poucos seriados da época ambientados no passado que não eram faroestes.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "x/0/0",
+   "antes": "o Rei Arthur concorda com o título de cavaleiro, mas só se",
+   "depois": "o Rei Artur aceita armá-lo cavaleiro, mas só se",
+   "motivo": "tradução; nome português"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "f/Elenco",
+   "antes": "George Reeves Nelson Leigh William Fawcett Hugh Prosser Lois Hall",
+   "depois": "George Reeves, Nelson Leigh, William Fawcett, Hugh Prosser, Lois Hall",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "f/Música",
+   "antes": "Mischa Bakaleinikoff Musical director Marlin Skiles Stock music (composer)",
+   "depois": "Mischa Bakaleinikoff (direção musical), Marlin Skiles (música de arquivo)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "adventures-of-sir-galahad",
+   "onde": "f/Duração",
+   "antes": "252 minutos 15 episódios",
+   "depois": "252 minutos (15 episódios)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "alan-crosland",
+   "onde": "l/0",
+   "antes": "o primeiro filme usando diálogo falado, The Jazz Singer (1927) e o primeiro filme com trilha sonora de sincronização, Don Juan (1926).",
+   "depois": "o primeiro filme com diálogo falado, *O Cantor de Jazz* (1927), e o primeiro com trilha sonora sincronizada, *Don Juan* (1926).",
+   "motivo": "título brasileiro consagrado; tradução"
+  },
+  {
+   "id": "alan-crosland",
+   "onde": "x/0/0",
+   "antes": "ele aceitou um emprego como escritor na revista New York Globe.",
+   "depois": "foi trabalhar como redator no New York Globe.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alan-crosland",
+   "onde": "x/1/1",
+   "antes": "Seu filho, Alan Crosland Jr. (1918-2001), também teria uma carreira de sucesso como diretor de televisão. Juanita Fletcher era sua mãe.",
+   "depois": "Seu filho com Juanita Fletcher, Alan Crosland Jr. (1918–2001), também teve uma carreira de sucesso como diretor de televisão.",
+   "motivo": "frase ambígua (Juanita era a esposa, mãe do filho)"
+  },
+  {
+   "id": "alan-crosland",
+   "onde": "f/Cônjuge",
+   "antes": "Juanita Fletcher Natalie Moorhead",
+   "depois": "Juanita Fletcher, Natalie Moorhead",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "albert-capellani",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema francês e roteirista da era silenciosa.",
+   "depois": "foi um diretor de cinema e roteirista francês do cinema mudo.",
+   "motivo": "tradução (\"silent era\")"
+  },
+  {
+   "id": "albert-capellani",
+   "onde": "l/0",
+   "antes": "e seu filho era um diretor de cinema Roger Capellani.",
+   "depois": "e seu filho, Roger Capellani, também foi diretor de cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "albert-capellani",
+   "onde": "x/0/0",
+   "antes": "estudou atuação sob Charles le Bargy",
+   "depois": "estudou interpretação com Charles Le Bargy",
+   "motivo": "tradução"
+  },
+  {
+   "id": "albert-capellani",
+   "onde": "x/0/0",
+   "antes": "ele se tornou o chefe do salão de música Alhambra em Paris.",
+   "depois": "tornou-se diretor da casa de espetáculos Alhambra, em Paris.",
+   "motivo": "\"music hall\""
+  },
+  {
+   "id": "alfred-e-green",
+   "onde": "x/0/0",
+   "antes": "antes de fazer a transição para filmes em 1917.",
+   "depois": "antes de passar aos longas-metragens em 1917.",
+   "motivo": "\"features\" = longas"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "x/0/0",
+   "antes": "Allison Hayes nasceu de William F. Hayes, engenheiro-chefe do Departamento de Ordenança da Marinha e Charlotte Gibson Hayes em Charleston, Virgínia Ocidental.",
+   "depois": "Allison Hayes nasceu em Charleston, na Virgínia Ocidental, filha de William F. Hayes, engenheiro-chefe do Departamento de Material Bélico da Marinha, e de Charlotte Gibson Hayes.",
+   "motivo": "redação; \"ordnance\""
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "x/0/0",
+   "antes": "Ela representou a DC no concurso",
+   "depois": "Ela representou o Distrito de Columbia no concurso",
+   "motivo": "sigla inglesa"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "x/2/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "ordem inglesa"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "x/2/0",
+   "antes": "Quando ela empregou um toxicologista",
+   "depois": "Quando contratou um toxicologista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "x/2/0",
+   "antes": "Hayes montou uma campanha para que a FDA proíba a importação ou venda do suplemento alimentar.",
+   "depois": "Hayes fez campanha para que a FDA proibisse a importação e a venda do suplemento.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, modelo, advogada",
+   "depois": "Atriz, modelo, ativista",
+   "motivo": "falso cognato (\"advocate\")"
+  },
+  {
+   "id": "allison-hayes",
+   "onde": "f/Conhecido por",
+   "antes": "Contagem Três e Oração, Gunslinger, Ataque da Mulher de 50 Pés, Mohawk, Os Mortos-Vivos, A Selva de Aço",
+   "depois": "*Count Three and Pray*, *Gunslinger*, *Attack of the 50 Foot Woman*, *Mohawk*, *The Undead*, *The Steel Jungle*",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "l/0",
+   "antes": "Lotment Wives é um filme americano de 1945",
+   "depois": "*Allotment Wives* é um filme americano de 1945",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "l/0",
+   "antes": "A trama é sobre um investigador do exército que tenta fechar uma farsa que ataca soldados, e sem saber se apaixona pela mulher por trás disso.",
+   "depois": "A trama é sobre um investigador do Exército que tenta desmontar um golpe contra soldados e, sem saber, se apaixona pela mulher por trás dele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "x/0/0",
+   "antes": "O Escritório de Benefícios de Dependência, ODB, é uma agência",
+   "depois": "O Escritório de Benefícios a Dependentes (ODB) é uma agência",
+   "motivo": "tradução"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "x/0/1",
+   "antes": "Coronel Pete Martin da Inteligência do Exército é designado para investigar uma série de alegações incorretas de apoio que foi descoberto na ODB Entre outras coisas, há evidências",
+   "depois": "O coronel Pete Martin, da Inteligência do Exército, é designado para investigar uma série de pedidos fraudulentos de auxílio descobertos no ODB. Entre outras coisas, há indícios",
+   "motivo": "frase truncada; tradução"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "x/0/1",
+   "antes": "Pete se disfarça como repórter de jornal",
+   "depois": "Pete se disfarça de repórter de jornal",
+   "motivo": "redação"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "f/Produção",
+   "antes": "Jeffrey Bernerd Kay Francis (co-producer)",
+   "depois": "Jeffrey Bernerd, Kay Francis (coprodutora)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "allotment-wives",
+   "onde": "f/Elenco",
+   "antes": "Kay Francis Paul Kelly",
+   "depois": "Kay Francis, Paul Kelly",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "alma-rubens",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema e performer de palco americana.",
+   "depois": "foi uma atriz americana de cinema e de teatro.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alma-rubens",
+   "onde": "l/1",
+   "antes": "ela apareceu em papéis de apoio em comédias e dramas.",
+   "depois": "fez papéis coadjuvantes em comédias e dramas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alma-rubens",
+   "onde": "x/0/0",
+   "antes": "foram criadas na fé de sua mãe e participaram do Convento do Sagrado Coração em São Francisco.",
+   "depois": "foram criadas na fé da mãe e estudaram no Convento do Sagrado Coração, em São Francisco.",
+   "motivo": "\"attended\" = estudaram"
+  },
+  {
+   "id": "alma-rubens",
+   "onde": "x/1/0",
+   "antes": "Farnum abusou dela fisicamente e uma vez deslocou o maxilar.",
+   "depois": "Farnum a agrediu fisicamente e chegou a deslocar o maxilar dela.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "t",
+   "antes": "Anaximenes of Miletus",
+   "depois": "Anaxímenes de Mileto",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/0",
+   "antes": "Anaximenes de Mileto () foi um filósofo",
+   "depois": "Anaxímenes de Mileto (c. 586/585 – c. 526/525 a.C.) foi um filósofo",
+   "motivo": "parênteses vazios; datas da ficha"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/0",
+   "antes": "depois de Thales e Anaximandro.",
+   "depois": "depois de Tales e Anaximandro.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/0",
+   "antes": "Pouco se sabe da vida e do trabalho de Anaximenes,",
+   "depois": "Pouco se sabe da vida e da obra de Anaxímenes,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/0",
+   "antes": "reconstruíram informações sobre Anaximenes interpretando",
+   "depois": "reconstruíram informações sobre Anaxímenes interpretando",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/1",
+   "antes": "Anaximenes é conhecido por sua crença de que o ar é o arco, ou o elemento básico do universo a partir do qual todas as coisas são criadas. Todos os três filósofos Milesianos eram monistas que acreditavam em uma única fonte fundamental de tudo: Anaximenes acreditava que era ar, enquanto Thales acreditava que era água e Anaximander acreditava que era apeiron, um infinito indefinido. É geralmente aceito que Anaximenes foi instruído por Anaximander, e muitas de suas idéias filosóficas são semelhantes. Enquanto Anaximenes era o proeminente filósofo milesiano na Grécia Antiga, muitas vezes é dada menor importância do que os outros nos dias modernos.",
+   "depois": "Anaxímenes é conhecido pela crença de que o ar é o arché, o elemento básico do universo a partir do qual todas as coisas são criadas. Os três filósofos milesianos eram monistas, que acreditavam numa única fonte fundamental de tudo: para Anaxímenes era o ar; para Tales, a água; e para Anaximandro, o ápeiron, um infinito indefinido. É geralmente aceito que Anaxímenes foi discípulo de Anaximandro, e muitas de suas ideias filosóficas são semelhantes. Embora Anaxímenes tenha sido o mais proeminente filósofo milesiano na Grécia Antiga, hoje costuma receber menos atenção do que os outros dois.",
+   "motivo": "\"arche\" virou \"arco\"; nomes; redação"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/2",
+   "antes": "Anaximenes sustentava que o ar",
+   "depois": "Anaxímenes sustentava que o ar",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/2",
+   "antes": "Anaximenes também desenvolveu um modelo da Terra, descrevendo-o como um disco plano flutuando no ar, enquanto o Sol e as estrelas também estão planas e flutuando ao lado dele. Ele descreveu o Sol como girando em torno da Terra, fazendo com que ele seja obscurecida por terras mais altas durante a noite. Como um dos filósofos Milesianos, Anaximenes foi",
+   "depois": "Anaxímenes também desenvolveu um modelo da Terra, descrevendo-a como um disco plano flutuando no ar, enquanto o Sol e as estrelas também seriam planos e flutuariam ao lado dela. Ele descreveu o Sol girando em torno da Terra e ficando oculto, durante a noite, por terras mais altas. Como um dos filósofos milesianos, Anaxímenes foi",
+   "motivo": "concordância; frase sem sentido"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "l/2",
+   "antes": "Diógenes de Apolonia",
+   "depois": "Diógenes de Apolônia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "f/Nascimento",
+   "antes": "c. 586/585 BC",
+   "depois": "c. 586/585 a.C.",
+   "motivo": "BC"
+  },
+  {
+   "id": "anaximenes-of-miletus",
+   "onde": "f/Morte",
+   "antes": "c. 526/525 BC (aged c. 60)",
+   "depois": "c. 526/525 a.C. (cerca de 60 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "and-then-there-were-none",
+   "onde": "l/0",
+   "antes": "E então não houve nenhum é uma adaptação cinematográfica de 1945 de Agatha Christie 1939 romance de mistério de mesmo nome, dirigido por René Clair. Foi lançado no Reino Unido como Dez Pequenos Índios, de acordo com o terceiro título do romance de Christie. O filme foi lançado pela 20th Century Fox e devido aos direitos autorais caducos, agora está no domínio público.",
+   "depois": "*And Then There Were None* é a adaptação para o cinema, de 1945, do romance policial homônimo de Agatha Christie, de 1939, dirigida por René Clair. No Reino Unido, foi lançado como *Ten Little Indians*, de acordo com o terceiro título britânico do romance. O filme foi lançado pela 20th Century Fox e, como seus direitos autorais caducaram, hoje está em domínio público.",
+   "motivo": "título inventado; ordem inglesa; base conferida"
+  },
+  {
+   "id": "and-then-there-were-none",
+   "onde": "x/0/0",
+   "antes": "Rene Clair disse",
+   "depois": "René Clair disse",
+   "motivo": "acento"
+  },
+  {
+   "id": "and-then-there-were-none",
+   "onde": "x/0/0",
+   "antes": "A história misteriosa está cheia",
+   "depois": "A história de mistério está cheia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/0/h",
+   "antes": "Biografia antiga",
+   "depois": "Primeiros anos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/0/0",
+   "antes": "formou-se Maitre d'Arms e serviu com os Hussardos Dinamarqueses Reais, ganhando uma reputação como um espadachim de classe mundial.",
+   "depois": "formou-se mestre de armas e serviu nos Hussardos Reais Dinamarqueses, ganhando fama de espadachim de primeira linha.",
+   "motivo": "redação"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/0/1",
+   "antes": "servindo com a 17a Infantaria dos EUA.",
+   "depois": "servindo no 17º Regimento de Infantaria.",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/1/0",
+   "antes": "Aproveitando uma paixão ao longo da vida pelo teatro, Randolf se apresentou com uma trupe de atores em Columbus, Ohio, antes de se juntar a várias empresas de turismo, incluindo William Farnum All-Star Company e Vaughan Glaser Company. Ele co-estrelou em uma produção altamente considerada de As You Like It (1599) ao lado de Henrietta Crosman.",
+   "depois": "Movido por uma paixão de toda a vida pelo teatro, Randolf atuou com uma trupe em Columbus, Ohio, antes de entrar para várias companhias itinerantes, entre elas a William Farnum All-Star Company e a Vaughan Glaser Company. Atuou ao lado de Henrietta Crosman numa elogiada montagem de *Como Gostais*, de Shakespeare.",
+   "motivo": "\"touring companies\" ≠ empresas de turismo"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/2/h",
+   "antes": "Carreira e morte tardias.",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/2/0",
+   "antes": "Sua transição para filmes de som em várias produções da Warner Bros. em 1929 e 1930 foram imperturbáveis, como Randolf carregava pouco traço de um sotaque dinamarquês. Suas aparições posteriores no cinema foram em curtas de comédia: Charley Chase's The Snappy Sneezer (1929), Laurel and Hardy's The Night Owls (1930) e Joe E. Brown's Maybe It's Love (1930). Seus filmes finais, Going Wild (1931) e West of the Rockies (1931), foram lançados postumamente.",
+   "depois": "Sua passagem para o cinema falado, em várias produções da Warner Bros. em 1929 e 1930, foi tranquila, pois Randolf tinha pouco sotaque dinamarquês. Suas últimas aparições foram em curtas de comédia: *The Snappy Sneezer* (1929), com Charley Chase; *Night Owls* (1930), com O Gordo e o Magro; e *Maybe It's Love* (1930), com Joe E. Brown. Seus últimos filmes, *Going Wild* (1931) e *West of the Rockies* (1931), foram lançados depois de sua morte.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "x/2/1",
+   "antes": "Randolf morreu em 3 de julho de 1930, após uma recaída após uma operação renal.",
+   "depois": "Randolf morreu em julho de 1930, após uma recaída depois de uma cirurgia nos rins.",
+   "motivo": "data conflita com l/0 e ficha (2/7); na dúvida, só o mês"
+  },
+  {
+   "id": "anders-randolf",
+   "onde": "f/Cônjuge",
+   "antes": "Dorthea Jorgensen (m. ?–1930)",
+   "depois": "Dorthea Jorgensen (até 1930)",
+   "motivo": "abreviação inglesa"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "witness-for-the-prosecution",
+  "woman-of-the-year",
+  "yvonne-de-carlo",
+  "zachary-scott",
+  "zeno-emperor",
+  "zhao-mengfu",
+  "zosimus-historian",
+  "2d-computer-graphics",
+  "a-bucket-of-blood",
+  "a-foreign-affair",
+  "a-morte-num-beijo-1955",
+  "a-successful-failure",
+  "abbott-and-costello-meet-frankenstein",
+  "adele-farrington",
+  "adolphe-sax",
+  "adventures-of-sir-galahad",
+  "alan-crosland",
+  "albert-capellani",
+  "alfred-e-green",
+  "allison-hayes",
+  "allotment-wives",
+  "alma-rubens",
+  "anaximenes-of-miletus",
+  "and-then-there-were-none",
+  "anders-randolf"
+ ]
+}

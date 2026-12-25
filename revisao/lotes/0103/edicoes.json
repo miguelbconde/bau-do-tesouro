@@ -1,0 +1,976 @@
+{
+ "edicoes": [
+  {
+   "id": "house-of-dracula",
+   "onde": "l/0",
+   "antes": "o filme apresenta várias propriedades do horror universal reunidas como fizeram no filme House of Frankenstein de 1944. O filme é baseado em torno do Dr. Franz Edelmann, que é visitado pelo Conde Drácula e Larry Talbot, que estão tentando curar seu vampirismo e licantropia, respectivamente.",
+   "depois": "o filme reúne vários monstros dos filmes de terror da Universal, como já fizera *House of Frankenstein* (1944). A história gira em torno do Dr. Franz Edelmann, que recebe a visita do Conde Drácula e de Larry Talbot, que buscam a cura do vampirismo e da licantropia, respectivamente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "house-of-dracula",
+   "onde": "l/1",
+   "antes": "Depois que o ator Boris Karloff voltou para um acordo de dois filmes com a Universal e vários pedidos do conselho de censura, o filme foi suspenso por quase seis meses.",
+   "depois": "Depois da volta do ator Boris Karloff à Universal, com contrato para dois filmes, e de várias exigências da censura, o projeto ficou parado por quase seis meses.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "house-of-dracula",
+   "onde": "l/1",
+   "antes": "enquanto adicionava o monstro de Frankenstein (de Frankenstein) ao enredo. Muitos membros do elenco e da equipe retornaram da Casa de Frankenstein,",
+   "depois": "e acrescentou ao enredo o monstro de Frankenstein. Muitos membros do elenco e da equipe vieram de *House of Frankenstein*,",
+   "motivo": "parêntese redundante; título traduzido"
+  },
+  {
+   "id": "house-of-dracula",
+   "onde": "l/1",
+   "antes": "O filme entrou em produção em 17 de setembro de 1945, e terminou em 24 de outubro. O filme usa grandes seções de música de filmes e filmagens anteriores da Universal, cenários e adereços de outros filmes de terror da Universal.",
+   "depois": "As filmagens começaram em 17 de setembro de 1945 e terminaram em 24 de outubro. O filme reaproveita longos trechos de música e de imagens de filmes anteriores da Universal, além de cenários e adereços de outros filmes de terror do estúdio.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "house-of-dracula",
+   "onde": "l/1",
+   "antes": "\"a entrada final séria da saga Frankenstein da Universal\". Recebeu críticas predominantemente negativas em suas primeiras exibições em Nova York, enquanto revisões retrospectivas foram predominantemente mornas.",
+   "depois": "\"o último filme sério da saga Frankenstein da Universal\". Recebeu críticas em geral negativas nas primeiras exibições em Nova York; as avaliações posteriores foram em geral mornas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "house-of-dracula",
+   "onde": "f/Música",
+   "antes": "(music director)",
+   "depois": "(direção musical)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "l/0",
+   "antes": "Como Fazer um Biquíni Selvagem é um filme de 1965 da American International Pictures. O sexto filme de uma série de sete filmes, o filme foi dirigido por William Asher e apresenta Mickey Rooney,",
+   "depois": "*How to Stuff a Wild Bikini* é um filme de 1965 da American International Pictures. Sexto de uma série de sete filmes, foi dirigido por William Asher e tem no elenco Mickey Rooney,",
+   "motivo": "título traduzido ao pé da letra; redação"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "l/0",
+   "antes": "O filme apresenta uma breve aparição",
+   "depois": "O filme tem uma breve aparição",
+   "motivo": "redação"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "x/0/0",
+   "antes": "Frankie vai para Tahiti em serviço de reserva naval. Enquanto conversava com garotas locais, Frankie percebeu que Dee Dee poderia ser infiel a ele. Quando Frankie procura ajuda de um feiticeiro, o feiticeiro envia uma beleza marinha, Cassandra,",
+   "depois": "Frankie vai para o Taiti servir na reserva naval. Enquanto se diverte com moças do lugar, percebe que Dee Dee pode estar lhe sendo infiel. Frankie pede ajuda a um feiticeiro, que envia uma beldade vinda do mar, Cassandra,",
+   "motivo": "redação; Taiti"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "x/0/1",
+   "antes": "Após a chegada de Cassandra, a praia vira de cabeça para baixo, enquanto todos os surfistas se apaixonam por ela,",
+   "depois": "A chegada de Cassandra vira a praia de cabeça para baixo: todos os surfistas se apaixonam por ela,",
+   "motivo": "redação"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "x/0/1",
+   "antes": "sua gangue de motos aumentam o problema",
+   "depois": "sua gangue de motoqueiros aumentam a confusão",
+   "motivo": "redação"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "x/1/0",
+   "antes": "Como Fazer um Biquíni Selvagem foi o último filme",
+   "depois": "*How to Stuff a Wild Bikini* foi o último filme",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "how-to-stuff-a-wild-bikini",
+   "onde": "x/1/0",
+   "antes": "Seu pequeno papel foi atribuído ao fato de que ele estava filmando outra produção da AIP, o Sargento Deadhead de 1965.",
+   "depois": "O papel pequeno se deveu ao fato de ele estar filmando outra produção da AIP, *Sergeant Deadhead* (1965).",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "l/0",
+   "antes": "Eu acuso meus pais é um filme de exploração americano de 1944 lidando com delinquência juvenil. Produzido pela RPC, o filme foi usado para ensinar moral, especificamente que os pais devem se interessar pela vida de seus filhos, bem como as consequências (tanto emocional quanto psicologicamente) da negligência infantil. Estreou em 4 de novembro de 1944 e foi lançado em 27 de outubro de 1945.",
+   "depois": "*I Accuse My Parents* é um filme americano de exploração, de 1944, sobre delinquência juvenil. Produzido pela PRC (Producers Releasing Corporation), o filme foi usado para ensinar lições de moral, especialmente a de que os pais devem se interessar pela vida dos filhos, e para mostrar as consequências emocionais e psicológicas da negligência com as crianças. Estreou em 4 de novembro de 1944 e teve lançamento geral em 27 de outubro de 1945.",
+   "motivo": "título traduzido; sigla PRC; redação"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "x/0/0",
+   "antes": "Adolescente educado James \"Jimmy\" Wilson (Robert Lowell) aparece diante de um juiz sob acusação de homicídio culposo. Quando lhe pediram para falar em sua própria defesa, ele parou e refletiu para dizer: \"Eu acuso meus pais\" por não lhe dar a vida em casa que ele deveria ter tido.",
+   "depois": "O adolescente bem-comportado James \"Jimmy\" Wilson (Robert Lowell) comparece diante de um juiz, acusado de homicídio culposo. Chamado a falar em sua própria defesa, ele reflete e diz: \"Eu acuso meus pais\", por não lhe terem dado a vida em família que ele deveria ter tido.",
+   "motivo": "redação"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "x/1/h",
+   "antes": "Teatro de Ciência Misteriosa 3000",
+   "depois": "Mystery Science Theater 3000",
+   "motivo": "nome de programa traduzido"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "x/1/0",
+   "antes": "Eu acuso meus pais foi destaque no episódio #507 do Mystery Science Theater 3000 em 1993, juntamente com a Encyclopædia Britannica curta-metragem O Caminhão Agricultor.",
+   "depois": "*I Accuse My Parents* foi exibido em 1993 no episódio 507 do programa de TV *Mystery Science Theater 3000*, junto com o curta-metragem *The Truck Farmer*, da Encyclopædia Britannica.",
+   "motivo": "título traduzido ao pé da letra; ordem"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "f/Roteiro",
+   "antes": "Harry L. Fraser Marjorie Dudley",
+   "depois": "Harry L. Fraser, Marjorie Dudley",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "i-accuse-my-parents",
+   "onde": "f/Música",
+   "antes": "Songs: Ray Evans Jay Livingston Score: Lee Zahler",
+   "depois": "Canções: Ray Evans, Jay Livingston; trilha: Lee Zahler",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "t",
+   "antes": "Ides de Março",
+   "depois": "Idos de Março",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "l/0",
+   "antes": "O Ides de Março é o dia no calendário romano marcado como o, aproximadamente no meio de um mês, de Martius, correspondendo a 15 de março no calendário gregoriano.",
+   "depois": "Os Idos de Março (em latim, Idus Martiae) são o dia do calendário romano que marcava, aproximadamente, o meio do mês de Martius (março), correspondente a 15 de março no calendário gregoriano.",
+   "motivo": "frase truncada; Idos"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "l/0",
+   "antes": "Foi marcado por várias observâncias religiosas.",
+   "depois": "Era dia de várias celebrações religiosas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "l/0",
+   "antes": "o que fez dos des de março um ponto de virada",
+   "depois": "o que fez dos Idos de Março um ponto de virada",
+   "motivo": "palavra mutilada"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "x/0/h",
+   "antes": "Ides",
+   "depois": "Idos",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "x/0/0",
+   "antes": "Em vez disso, eles contaram de três pontos fixos do mês: os Nones (o 5o ou 7o, oito dias antes dos Ides), os Ides (o 13o para a maioria dos meses, mas o 15o em março, maio, julho e outubro), e os Kalends (1o do mês seguinte).",
+   "depois": "Em vez disso, contavam a partir de três pontos fixos: as Nonas (dia 5 ou 7, oito dias antes dos Idos), os Idos (dia 13 na maioria dos meses, mas dia 15 em março, maio, julho e outubro) e as Calendas (dia 1º do mês seguinte).",
+   "motivo": "nomes latinos em português; ordinais"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "x/1/h",
+   "antes": "Religiosos",
+   "depois": "Religião",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "ides-of-march",
+   "onde": "x/1/0",
+   "antes": "cujo \"aniversário\" foi celebrado no primeiro, mas os des de cada mês eram sagrados para Júpiter, a divindade suprema dos romanos. O Flamen Dialis, sumo sacerdote de Júpiter, liderou as \"Ovelhas Ides\" (Ovis Idulis) em procissão ao longo da Via Sacra para o arx, onde foi sacrificado.",
+   "depois": "cujo \"aniversário\" era celebrado no dia 1º, mas os Idos de cada mês eram sagrados para Júpiter, a divindade suprema dos romanos. O Flamen Dialis, sumo sacerdote de Júpiter, conduzia a \"ovelha dos Idos\" (Ovis Idulis) em procissão pela Via Sacra até a Arx (a cidadela), onde ela era sacrificada.",
+   "motivo": "palavra mutilada; sentido"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/0",
+   "antes": "Em um lugar solitário é um filme americano de 1950 noir do diretor Nicholas Ray e estrelado por Humphrey Bogart e Gloria Grahame, produzido para a própria Santana Productions de Bogart. O roteiro foi escrito por Andrew P. Solt da adaptação de Edmund H. North do romance de Dorothy B. Hughes de 1947 com o mesmo título.",
+   "depois": "*In a Lonely Place* é um filme noir americano de 1950, dirigido por Nicholas Ray e estrelado por Humphrey Bogart e Gloria Grahame, produzido pela Santana Productions, empresa do próprio Bogart. O roteiro, de Andrew P. Solt, partiu de uma adaptação feita por Edmund H. North do romance homônimo de Dorothy B. Hughes, de 1947.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/1",
+   "antes": "Grahame co-estrela como Laurel Gray, uma vizinha solitária que cai sob seu feitiço. Além de sua trama superficial de identidade confusa e amor atormentado, a história é um comentário mordaz sobre costumes de Hollywood",
+   "depois": "Grahame faz Laurel Gray, uma vizinha solitária que se deixa encantar por ele. Por trás da trama aparente, de suspeita equivocada e amor atormentado, a história é um comentário mordaz sobre os costumes de Hollywood",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/1",
+   "antes": "semelhante a outros dois filmes americanos lançados naquele mesmo ano, Sunset Boulevard de Billy Wilder e o vencedor de Melhor Filme, All About Eve de Joseph L. Mankiewicz.",
+   "depois": "como outros dois filmes americanos lançados no mesmo ano: *Crepúsculo dos Deuses* (Sunset Boulevard), de Billy Wilder, e *A Malvada* (All About Eve), de Joseph L. Mankiewicz, vencedor do Oscar de melhor filme.",
+   "motivo": "títulos brasileiros consagrados; redação"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/2",
+   "antes": "Embora menos famoso do que seu outro trabalho, a performance de Bogart é considerada por muitos críticos como uma das melhores",
+   "depois": "Embora menos famosa que outros trabalhos do ator, a atuação de Bogart é considerada por muitos críticos uma das melhores de sua carreira,",
+   "motivo": "concordância; sentido"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/2",
+   "antes": "pela sua inclusão na lista Time \"All-Time 100 Movies\" e Slant Magazines \"100 Essential Films\", e é classificado como número um em \"The 100 Best Film Noirs of All Time\" de Slant.",
+   "depois": "por sua inclusão na lista \"All-Time 100 Movies\", da revista Time, e na \"100 Essential Films\", da Slant Magazine, que também o pôs em primeiro lugar em \"The 100 Best Film Noirs of All Time\".",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/2",
+   "antes": "In a Lonely Place foi selecionado",
+   "depois": "*In a Lonely Place* foi selecionado",
+   "motivo": "itálico"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/2",
+   "antes": "pela Biblioteca do Congresso como sendo \"cultural",
+   "depois": "pela Biblioteca do Congresso por ser \"cultural",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "l/2",
+   "antes": "em 89o lugar",
+   "depois": "em 89º lugar",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "in-a-lonely-place",
+   "onde": "f/Roteiro",
+   "antes": "(adaptation)",
+   "depois": "(adaptação)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "l/0",
+   "antes": "Em Old Santa Fe é um filme americano de 1934",
+   "depois": "*In Old Santa Fe* é um filme americano de 1934",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "l/0",
+   "antes": "cantando uma versão de \"Wyoming Waltz\" acompanhada por sua própria guitarra acústica com Smiley Burnette no acordeão. Autry e Burnette não foram creditados, mas a cena serviu como um teste de tela para a dupla para filmes de cowboys, começando com O Império Fantasma (1935), em que Autry teve seu primeiro papel principal.",
+   "depois": "cantando \"Wyoming Waltz\" ao violão, com Smiley Burnette no acordeão. Autry e Burnette não tiveram crédito, mas a cena serviu de teste para a dupla em filmes de caubói, a começar por *The Phantom Empire* (1935), em que Autry teve seu primeiro papel principal.",
+   "motivo": "guitarra acústica = violão; título; redação"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "l/1",
+   "antes": "é enquadrado pelo assassinato de um piloto de diligência. O filme foi filmado em Kentucky e Keystone Studios, na Califórnia.",
+   "depois": "é acusado injustamente do assassinato do condutor de uma diligência. Foi filmado em locações no Kentucky e nos Keystone Studios, na Califórnia.",
+   "motivo": "framed = acusado injustamente"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "f/Direção",
+   "antes": "(uncredited)",
+   "depois": "(sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "f/Produção",
+   "antes": "(uncredited)",
+   "depois": "(sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "in-old-santa-fe",
+   "onde": "f/Elenco",
+   "antes": "Gene Autry (unbilled), Smiley Burnette (unbilled)",
+   "depois": "Gene Autry (sem crédito), Smiley Burnette (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "indigenous-australian-art",
+   "onde": "l/0",
+   "antes": "pintura em folhas, pintura de casca, escultura em madeira",
+   "depois": "pintura em folhas, pintura em casca de árvore, entalhe em madeira",
+   "motivo": "tradução"
+  },
+  {
+   "id": "indigenous-australian-art",
+   "onde": "x/0/0",
+   "antes": "incluindo pintura de pedra, pintura de pontos, gravuras de rocha, pintura de casca, esculturas, esculturas, tecelagem e arte de cordas.",
+   "depois": "como a pintura rupestre, a pintura de pontos, as gravuras em rocha, a pintura em casca de árvore, os entalhes, as esculturas, a tecelagem e a arte com cordões.",
+   "motivo": "repetição; tradução"
+  },
+  {
+   "id": "indigenous-australian-art",
+   "onde": "x/1/h",
+   "antes": "Arte de pedra",
+   "depois": "Arte rupestre",
+   "motivo": "tradução"
+  },
+  {
+   "id": "indigenous-australian-art",
+   "onde": "x/1/0",
+   "antes": "Exemplos de arte rupestre foram encontrados que se acredita representar megafauna extinta, como Genyornis e Thylacoleo na era do Pleistoceno, bem como eventos históricos mais recentes,",
+   "depois": "Foram encontrados exemplos de arte rupestre que, acredita-se, representam animais da megafauna extinta do Pleistoceno, como o Genyornis e o Thylacoleo, além de acontecimentos históricos mais recentes,",
+   "motivo": "ordem da frase"
+  },
+  {
+   "id": "indigenous-australian-art",
+   "onde": "x/2/0",
+   "antes": "Escultura em madeira tem sido uma parte essencial da cultura aborígene, exigindo madeira, pedra afiada para esculpir, arame e fogo. O fio e o fogo foram usados para criar padrões no objeto aquecendo o fio com o fogo e colocando-o na escultura em madeira.",
+   "depois": "O entalhe em madeira sempre foi parte essencial da cultura aborígene. Para ele eram necessários madeira, pedra afiada para entalhar, arame e fogo: aquecia-se o arame no fogo e encostava-se o arame quente na peça para gravar desenhos.",
+   "motivo": "redação; arame/fio"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "l/1",
+   "antes": "Quando seu pai investiga, ele retorna um homem mudado; logo a mãe de David, seus vizinhos e outros começam a agir da mesma maneira. A história de David em pânico é ouvida pelo Dr. Pat Blake, que o leva ao astrônomo Dr. Stuart Kelston. David convence Kelston que esta é uma vanguarda invasora de Marte.",
+   "depois": "O pai vai investigar e volta transformado; logo a mãe de David, os vizinhos e outras pessoas começam a agir da mesma maneira. O relato apavorado de David é ouvido pela Dra. Pat Blake, que o leva ao astrônomo Dr. Stuart Kelston. David convence Kelston de que se trata da vanguarda de uma invasão vinda de Marte.",
+   "motivo": "redação; Pat Blake é mulher"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "l/2",
+   "antes": "Invasores de Marte contam sua história do ponto de vista de uma criança mais velha em um mundo adulto em crise. Foi desenvolvido a partir de um cenário de Richard Blake e baseado em um tratamento de história de John Tucker Battle, que foi inspirado por um sonho contado a ele por sua esposa. O filme foi levado às pressas para ser lançado antes da Guerra dos Mundos de George Pal (também lançada em 1953), tornando-se o primeiro longa-metragem a mostrar alienígenas e suas naves espaciais em cores.",
+   "depois": "*Invaders from Mars* conta sua história do ponto de vista de uma criança num mundo adulto em crise. Partiu de um roteiro de Richard Blake, baseado num argumento de John Tucker Battle, inspirado por um sonho que a esposa lhe contou. O lançamento foi apressado para sair antes de *A Guerra dos Mundos*, de George Pal (também de 1953), e assim o filme se tornou o primeiro longa-metragem a mostrar alienígenas e suas naves espaciais em cores.",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "l/3",
+   "antes": "O filme desenvolveu um culto seguindo os anos seguintes ao seu lançamento inicial, e foi defendido por diretores como Steven Spielberg, Martin Scorsese e Joe Dante como um favorito da infância.",
+   "depois": "Nos anos seguintes ao lançamento, o filme ganhou um público fiel (virou filme cult) e foi elogiado por diretores como Steven Spielberg, Martin Scorsese e Joe Dante, que o tinham como um dos favoritos da infância.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "l/3",
+   "antes": "como sendo \"cultural",
+   "depois": "por ser \"cultural",
+   "motivo": "redação"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "f/Produção",
+   "antes": "Edward L. Alperson Jr. Edward L. Alperson",
+   "depois": "Edward L. Alperson Jr., Edward L. Alperson",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "invaders-from-mars",
+   "onde": "f/Elenco",
+   "antes": "Helena Carter Arthur Franz Jimmy Hunt",
+   "depois": "Helena Carter, Arthur Franz, Jimmy Hunt",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "islamic-calligraphy",
+   "onde": "l/0",
+   "antes": "é a prática artística da caligrafia e da caligrafia, nas línguas",
+   "depois": "é a prática artística da escrita à mão e da caligrafia nas línguas",
+   "motivo": "repetição"
+  },
+  {
+   "id": "islamic-calligraphy",
+   "onde": "l/0",
+   "antes": "É conhecido em árabe como, literalmente, significando \"linha\", \"design\", ou \"construção\".",
+   "depois": "Em árabe é chamada khatt, palavra que significa literalmente \"linha\", \"desenho\" ou \"construção\".",
+   "motivo": "termo faltando"
+  },
+  {
+   "id": "islamic-calligraphy",
+   "onde": "l/1",
+   "antes": "está fortemente ligado ao Alcorão, como capítulos e versículos do Alcorão são um texto comum e quase universal sobre o qual a caligrafia islâmica é baseada.",
+   "depois": "está fortemente ligado ao Alcorão, já que seus capítulos e versículos são o texto comum, quase universal, em que essa caligrafia se baseia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "islamic-calligraphy",
+   "onde": "l/1",
+   "antes": "Alguns estudiosos argumentam que o roteiro de Kufic foi desenvolvido no final do século VII em Kufa, no Iraque, do qual leva o nome. Este estilo inicial evoluiu mais tarde em várias formas, incluindo floral, foliada, entrelaçada ou entrelaçada, bordada e quadrada Kufic. No mundo antigo, porém, os artistas às vezes contornavam proibições anicônicas criando composições caligráficas complexas que formavam formas e figuras usando um roteiro minúsculo.",
+   "depois": "Alguns estudiosos afirmam que a escrita cúfica foi desenvolvida no fim do século 7 em Kufa, no Iraque, cidade da qual tira o nome. Esse estilo antigo deu origem mais tarde a várias formas: cúfica floral, foliada, entrelaçada, bordada e quadrada. No passado, porém, os artistas às vezes contornavam a proibição de imagens criando composições caligráficas complexas, em letra miúda, que formavam contornos e figuras.",
+   "motivo": "script = escrita; repetição; século"
+  },
+  {
+   "id": "islamic-calligraphy",
+   "onde": "l/2",
+   "antes": "evoluiu principalmente de dois estilos principais: Kufic e Naskh,",
+   "depois": "evoluiu sobretudo de dois estilos principais, o cúfico e o naskh,",
+   "motivo": "redação"
+  },
+  {
+   "id": "it-conquered-the-world",
+   "onde": "l/0",
+   "antes": "foi lançado teatralmente pela American International Pictures (AIP) como um duplo recurso com The She-Creature.",
+   "depois": "foi lançado nos cinemas pela American International Pictures (AIP) em sessão dupla com *The She-Creature*.",
+   "motivo": "double feature"
+  },
+  {
+   "id": "it-conquered-the-world",
+   "onde": "l/1",
+   "antes": "Ele conquistou o mundo diz respeito a uma criatura",
+   "depois": "*It Conquered the World* trata de uma criatura",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "it-conquered-the-world",
+   "onde": "x/0/0",
+   "antes": "Dr. Tom Anderson, um cientista amargurado, fez contato com uma criatura venusiana, enquanto usava seu transmissor de rádio.",
+   "depois": "O Dr. Tom Anderson, um cientista amargurado, faz contato com uma criatura venusiana por meio de seu transmissor de rádio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "it-conquered-the-world",
+   "onde": "x/0/0",
+   "antes": "o alienígena afirma que ele meramente deseja trazer paz ao mundo eliminando todas as emoções. Anderson concorda em ajudar a criatura e até mesmo pretende permitir que assimilem sua esposa Claire e seu amigo Dr. Paul Nelson. O Venusiano interrompe toda a energia elétrica na Terra, incluindo veículos a motor, deixando o Dr. Nelson para recorrer a andar de bicicleta.",
+   "depois": "o alienígena diz querer apenas trazer paz ao mundo, eliminando todas as emoções. Anderson concorda em ajudar a criatura e chega a pretender deixar que ela domine sua esposa, Claire, e seu amigo, o Dr. Paul Nelson. O venusiano corta toda a energia elétrica da Terra, até a dos veículos a motor, e o Dr. Nelson é obrigado a andar de bicicleta.",
+   "motivo": "redação"
+  },
+  {
+   "id": "italica",
+   "onde": "t",
+   "antes": "Italica",
+   "depois": "Itálica",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "italica",
+   "onde": "l/0",
+   "antes": "Italica era uma antiga cidade romana na Hispânia; seu local é perto da cidade",
+   "depois": "Itálica era uma antiga cidade romana na Hispânia; suas ruínas ficam perto da cidade",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "italica",
+   "onde": "l/0",
+   "antes": "Italica mais tarde cresceu atraindo novos migrantes da península italiana e também com os filhos de soldados romanos e mulheres nativas. Entre os colonos italic eram um ramo da gens Ulpia da cidade Úmbria de Tuder e um ramo da gens Aelia da cidade de Hadria, ou co-fundadores da cidade ou migrantes posteriores que chegaram em um momento desconhecido; os Ulpi Traiani e os Aelii Hadriani foram os respectivos stirpes dos imperadores romanos Trajan e Hadrian, ambos nascidos em Italica.",
+   "depois": "Mais tarde, Itálica cresceu com a chegada de novos migrantes da península Itálica e com os filhos de soldados romanos e mulheres nativas. Entre os colonos itálicos havia um ramo da gens Úlpia, da cidade úmbria de Tuder, e um ramo da gens Élia, da cidade de Hadria, fossem eles cofundadores da cidade ou migrantes chegados depois, em data desconhecida; os Úlpios Trajanos e os Élios Adrianos foram as linhagens dos imperadores romanos Trajano e Adriano, ambos nascidos em Itálica.",
+   "motivo": "inglês/latim solto; nomes em português"
+  },
+  {
+   "id": "italica",
+   "onde": "l/1",
+   "antes": "Segundo alguns autores, Italica",
+   "depois": "Segundo alguns autores, Itálica",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "italica",
+   "onde": "x/0/0",
+   "antes": "Italica foi o primeiro assentamento romano na Espanha. Foi fundada em 206 a.C. por Publius Cornelius Scipio durante a Segunda Guerra Púnica, perto de uma cidade ibérica nativa dos Turdetani (datada pelo menos até 4 a.C.) como um assentamento para seus veteranos itálicos, uma mistura de socii e cidadãos romanos, e, portanto, chamado Italica em homenagem aos seus habitantes. A cidade romana e nativa de Hispalis (Sevilha) era e continuaria sendo uma cidade maior, mas a importância de Italica derivava",
+   "depois": "Itálica foi o primeiro assentamento romano na Espanha. Foi fundada em 206 a.C. por Públio Cornélio Cipião, durante a Segunda Guerra Púnica, perto de uma cidade ibérica dos turdetanos, como assentamento para seus veteranos itálicos, uma mistura de aliados (socii) e cidadãos romanos; por isso recebeu o nome de Itálica, em homenagem aos habitantes. A cidade ao mesmo tempo romana e nativa de Híspalis (Sevilha) era, e continuaria sendo, maior, mas a importância de Itálica vinha",
+   "motivo": "nomes em português; datação duvidosa cortada"
+  },
+  {
+   "id": "italica",
+   "onde": "f/Região",
+   "antes": "Hispania Baetica",
+   "depois": "Hispânia Bética",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "italica",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoado",
+   "motivo": "settlement = povoado"
+  },
+  {
+   "id": "italica",
+   "onde": "f/Culturas",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês"
+  },
+  {
+   "id": "italica",
+   "onde": "f/Construção",
+   "antes": "206 a.C",
+   "depois": "206 a.C.",
+   "motivo": "ponto"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "l/0",
+   "antes": "Eneias MacKenzie",
+   "depois": "Aeneas MacKenzie",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "l/2",
+   "antes": "Em 1951, Roberts, um ex-comunista, foi supostamente colocado na lista negra depois de se recusar a testemunhar perante o Comitê de Atividades Antiamericanas da Câmara. A MGM recebeu permissão da Screen Writers Guild para remover o crédito do filme, que foi restaurado.",
+   "depois": "Em 1951, Marguerite Roberts, ex-comunista, teria sido posta na lista negra depois de se recusar a depor perante o Comitê de Atividades Antiamericanas da Câmara dos Representantes. A MGM obteve permissão do Screen Writers Guild para tirar o nome dela dos créditos do filme; o crédito foi restaurado depois.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "x/0/0",
+   "antes": "procura por ele, finalmente o acha preso por Leopoldo da Áustria por um enorme resgate. O irmão traiçoeiro de Richard, o príncipe John,",
+   "depois": "procura por ele e por fim o encontra prisioneiro de Leopoldo da Áustria, que exige um enorme resgate. O irmão traiçoeiro de Ricardo, o príncipe João,",
+   "motivo": "nomes em português; redação"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "f/Roteiro",
+   "antes": "Aeneas MacKenzie Noel Langley Marguerite Roberts",
+   "depois": "Aeneas MacKenzie, Noel Langley, Marguerite Roberts",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "f/Elenco",
+   "antes": "Robert Taylor Elizabeth Taylor Joan Fontaine George Sanders Emlyn Williams",
+   "depois": "Robert Taylor, Elizabeth Taylor, Joan Fontaine, George Sanders, Emlyn Williams",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ivanhoe-2",
+   "onde": "f/País",
+   "antes": "Reino Unido Estados Unidos",
+   "depois": "Reino Unido, Estados Unidos",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "j-lee-thompson",
+   "onde": "l/0",
+   "antes": "diretor de thrillers, ação e filmes de aventura.",
+   "depois": "diretor de filmes de suspense, ação e aventura.",
+   "motivo": "redação"
+  },
+  {
+   "id": "j-lee-thompson",
+   "onde": "l/1",
+   "antes": "Ele também dirigiu clássicos de culto como as sequências de Planeta dos Macacos, O Búfalo Branco (1977), Happy Birthday to Me (1981), King Solomon's Mines (1985) e vários veículos de Charles Bronson para Cannon Films nos anos 80.",
+   "depois": "Também dirigiu filmes cult, como continuações de *Planeta dos Macacos*, *The White Buffalo* (1977), *Happy Birthday to Me* (1981) e *King Solomon's Mines* (1985), além de vários filmes estrelados por Charles Bronson para a Cannon Films nos anos 1980.",
+   "motivo": "veículos; título traduzido ao pé da letra"
+  },
+  {
+   "id": "j-lee-thompson",
+   "onde": "l/2",
+   "antes": "por As Armas de Navarone.",
+   "depois": "por *Os Canhões de Navarone*.",
+   "motivo": "título brasileiro consagrado"
+  },
+  {
+   "id": "j-lee-thompson",
+   "onde": "l/2",
+   "antes": "Ele também recebeu elogios do Festival",
+   "depois": "Também recebeu distinções do Festival",
+   "motivo": "accolades"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e produtor de cinema americano, bem como um ator de muitos filmes na primeira metade do século XX.",
+   "depois": "foi um diretor e produtor de cinema americano, que também atuou em muitos filmes na primeira metade do século 20.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "l/1",
+   "antes": "dividem a distinção de dirigir os filmes mais indicados a Melhor Filme sem nunca serem indicados a Melhor Diretor, com três cada. Os filmes indicados de Conway eram Viva Villa!, Um Conto de Duas Cidades e Lady Libeled.",
+   "depois": "dividem a marca de ter dirigido o maior número de filmes indicados ao Oscar de melhor filme sem nunca terem sido indicados ao de melhor diretor: três cada um. Os filmes de Conway indicados foram *Viva Villa!*, *Um Conto de Duas Cidades* e *Libeled Lady*.",
+   "motivo": "redação; título trocado"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "x/0/0",
+   "antes": "em 1911, tornou-se membro da sociedade acionária de D.W. Griffith,",
+   "depois": "em 1911, entrou para a companhia de atores de D. W. Griffith,",
+   "motivo": "stock company"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "x/1/0",
+   "antes": "Juntos, eles tiveram dois filhos,",
+   "depois": "Tiveram dois filhos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "x/1/0",
+   "antes": "Ele se aposentou de filmes em 1948 e morreu quatro anos depois em sua casa de doença pulmonar.",
+   "depois": "Deixou o cinema em 1948 e morreu quatro anos depois, em casa, de uma doença pulmonar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "jack-conway",
+   "onde": "f/Cônjuge",
+   "antes": "Viola Barry (1911–1918) (divorced) 2 children Virginia Bushman (1926–1952) (his death) 2 children",
+   "depois": "Viola Barry (1911–1918; divorciados; 2 filhos), Virginia Bushman (1926–1952, até a morte dele; 2 filhos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "james-b-clark",
+   "onde": "l/0",
+   "antes": "ele foi nomeado para o Oscar de Melhor Edição de Cinema em 1941 por How Green Was My Valley.",
+   "depois": "foi indicado ao Oscar de melhor montagem por *Como Era Verde o Meu Vale* (1941).",
+   "motivo": "redação; título brasileiro"
+  },
+  {
+   "id": "james-b-clark",
+   "onde": "l/0",
+   "antes": "Ele tendia a se concentrar em trabalhos envolvendo as relações das pessoas com os animais.",
+   "depois": "Dedicou-se sobretudo a trabalhos sobre a relação das pessoas com os animais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/0",
+   "antes": "co-criou as sitcoms The Mary Tyler Moore Show e Taxi, bem como co-desenvolvido Os Simpsons. Ele também dirigiu os filmes Termos de Atendimento (1983), Broadcast News (1987) e As Good as It Gets (1997).",
+   "depois": "criou, com parceiros, as comédias de TV *The Mary Tyler Moore Show* e *Taxi*, além de ter participado da criação de *Os Simpsons*. Dirigiu os filmes *Laços de Ternura* (1983), *Nos Bastidores da Notícia* (1987) e *Melhor É Impossível* (1997).",
+   "motivo": "título absurdo; títulos brasileiros; concordância"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/1",
+   "antes": "Brooks começou sua carreira como um dos primeiros na CBS, escrevendo para as transmissões da CBS News.",
+   "depois": "Brooks começou a carreira como lanterninha na CBS e depois passou a escrever para os noticiários da CBS News.",
+   "motivo": "usher = lanterninha"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/1",
+   "antes": "A série foi bem sucedida, correu por sete temporadas",
+   "depois": "A série fez sucesso, durou sete temporadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/2",
+   "antes": "Brooks se mudou para o cinema quando escreveu e co-produziu Starting Over (1979). Seu próximo filme foi o aclamado Terms of Endearment, que ele produziu, dirigiu e escreveu, ganhando o Oscar (de Melhor Filme, Melhor Diretor e Melhor Roteiro Adaptado) para todos os três papéis. Ele ganhou elogios por seus filmes Broadcast News e As Good as It Gets. Ele recebeu críticas mistas",
+   "depois": "Brooks passou para o cinema ao escrever e coproduzir *Starting Over* (1979). Seu filme seguinte foi o aclamado *Laços de Ternura*, que ele produziu, dirigiu e escreveu, ganhando o Oscar nas três funções (melhor filme, melhor diretor e melhor roteiro adaptado). Foi elogiado por *Nos Bastidores da Notícia* e *Melhor É Impossível*. Recebeu críticas divididas",
+   "motivo": "redação; títulos brasileiros"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/2",
+   "antes": "Brooks também produziu as estreias de Cameron Crowe - Say Anything... E Wes Anderson, Foguete de Garrafa (1996).",
+   "depois": "Brooks também produziu os filmes de estreia de Cameron Crowe, *Say Anything...*, e de Wes Anderson, *Bottle Rocket* (1996).",
+   "motivo": "frase quebrada; título traduzido"
+  },
+  {
+   "id": "james-l-brooks",
+   "onde": "l/3",
+   "antes": "Embora não tenha a intenção de fazê-lo, Brooks voltou à televisão em 1987 como produtor do The Tracey Ullman Show. Ele contratou o cartunista Matt Groening para criar uma série de curtas para o programa de televisão, que levou em 1989 para Os Simpsons. Ganhou inúmeros prêmios e ainda está em cartaz depois de mais de 37 anos, tornando-se a série de televisão americana de horário nobre e a série animada e comédia americana de longa data. Brooks também co-produziu e co-escreveu Os Simpsons (2007).",
+   "depois": "Sem ter planejado, Brooks voltou à televisão em 1987 como produtor de *The Tracey Ullman Show*. Contratou o cartunista Matt Groening para criar uma série de curtas para o programa, o que levou, em 1989, à série *Os Simpsons*. A série ganhou inúmeros prêmios e continua no ar depois de mais de 37 anos, o que faz dela a série americana de horário nobre, a animação americana e a comédia americana de mais longa duração. Brooks também coproduziu e coescreveu *Os Simpsons: O Filme* (2007).",
+   "motivo": "frase truncada; redação"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/0",
+   "antes": "desenhista e impressor americano.",
+   "depois": "desenhista e gravador americano.",
+   "motivo": "printmaker = gravador"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/0",
+   "antes": "ele tem sido associado com o expressionismo abstrato, Neo-Dada, e movimentos de arte pop.",
+   "depois": "tem sido associado ao expressionismo abstrato, ao neodadaísmo e à pop art.",
+   "motivo": "redação"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/1",
+   "antes": "Johns nasceu em Augusta, Georgia, e cresceu na Carolina do Sul. Ele se formou como orador da Escola de Ensino Médio Edmunds em 1947",
+   "depois": "Johns nasceu em Augusta, na Geórgia, e cresceu na Carolina do Sul. Formou-se em 1947 na Edmunds High School, como orador da turma,",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/1",
+   "antes": "e começou associações com figuras-chave no mundo da arte,",
+   "depois": "e se aproximou de figuras-chave do mundo da arte,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/2",
+   "antes": "jogou na ambiguidade dos símbolos,",
+   "depois": "explorava a ambiguidade dos símbolos,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jasper-johns",
+   "onde": "l/3",
+   "antes": "para a coleção impressa da Galeria Nacional de Arte.",
+   "depois": "para a coleção de gravuras da National Gallery of Art.",
+   "motivo": "prints = gravuras"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "l/0",
+   "antes": "na tradição franco-belga de bandas dessinées (BD).",
+   "depois": "na tradição franco-belga das bandes dessinées (BD), os quadrinhos.",
+   "motivo": "grafia francesa"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "l/0",
+   "antes": "e em menor grau como Gir, que ele usou para seu trabalho com temas ocidentais. Ele foi descrito por Federico Fellini, Stan Lee e Hayao Miyazaki, entre outros, como o artista mais influente de bandas após Hergé.",
+   "depois": "e, em menor grau, como Gir, nome que usou em seus quadrinhos de faroeste. Federico Fellini, Stan Lee e Hayao Miyazaki, entre outros, o consideraram o artista de quadrinhos mais influente depois de Hergé.",
+   "motivo": "western = faroeste; redação"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "l/1",
+   "antes": "um dos primeiros anti-heróis dos quadrinhos ocidentais.",
+   "depois": "um dos primeiros anti-heróis dos quadrinhos de faroeste.",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "l/1",
+   "antes": "Estes trabalhos incluem Arzach e a Garagem Protegida. Ele também colaborou com o cineasta Alejandro Jodorowsky para uma adaptação não produzida de Dune e da série de quadrinhos The Incal.",
+   "depois": "Entre esses trabalhos estão *Arzach* e *Le Garage hermétique*. Também colaborou com o cineasta Alejandro Jodorowsky numa adaptação de *Duna* que nunca chegou a ser filmada e na série de quadrinhos *L'Incal*.",
+   "motivo": "título traduzido ao pé da letra; redação"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "x/0/0",
+   "antes": "uma série de humorísticas curtas de humor de Morris para a revista Far West",
+   "depois": "uma série de histórias curtas humorísticas de faroeste, inspiradas em Morris, para a revista Far West",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "x/0/0",
+   "antes": "suas primeiras vendas comerciais freelance.",
+   "depois": "seus primeiros trabalhos vendidos como freelancer.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jean-giraud",
+   "onde": "x/0/0",
+   "antes": "O editor da revista Marijac achou que Giraud tinha talento para quadrinhos humorísticos, mas nenhum para quadrinhos realisticamente desenhados,",
+   "depois": "Marijac, editor da revista, achou que Giraud tinha jeito para quadrinhos humorísticos, mas nenhum para quadrinhos de desenho realista,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jeff-chandler-2",
+   "onde": "l/0",
+   "antes": "Seus outros créditos incluem Espada no Deserto (1948), Deportado (1950), Mulher na Praia (1955) e Fora de Todos os Barcos (1956).",
+   "depois": "Entre seus outros filmes estão *Sword in the Desert* (1948), *Deported* (1950), *Female on the Beach* (1955) e *Away All Boats* (1956).",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "jeff-chandler-2",
+   "onde": "l/0",
+   "antes": "nos anos 50.",
+   "depois": "nos anos 1950.",
+   "motivo": "década"
+  },
+  {
+   "id": "jeff-chandler-2",
+   "onde": "x/0/0",
+   "antes": "filho único de pais judeus Anna (nascida Herman) e Phillip Grossel.",
+   "depois": "filho único de Anna (nascida Herman) e Phillip Grossel, judeus.",
+   "motivo": "redação"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "l/0",
+   "antes": "um dos últimos cowboys cantores.",
+   "depois": "um dos últimos caubóis cantores.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "l/0",
+   "antes": "Seus singles de dueto com Margaret Whiting de 1949 até 1951, produziram uma série de sete hits, incluindo o hit número um de 1949 na parada country dos EUA e na parada de música pop, \"Slippin' Around\". Wakely era dono de duas editoras de música nos últimos anos,",
+   "depois": "Os duetos que gravou com Margaret Whiting de 1949 a 1951 renderam sete sucessos, entre eles \"Slippin' Around\", primeiro lugar em 1949 nas paradas country e pop dos EUA. Nos últimos anos, Wakely foi dono de duas editoras musicais",
+   "motivo": "redação"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "x/0/0",
+   "antes": "Quando adolescente, mudou o sobrenome para Wakely, deixando cair o segundo \"e\".",
+   "depois": "Na adolescência, mudou a grafia do sobrenome, de Wakeley para Wakely, tirando o segundo \"e\".",
+   "motivo": "sentido"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "x/1/0",
+   "antes": "O casamento durou até sua morte em 1982.",
+   "depois": "O casamento durou até a morte dele, em 1982.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "f/Gênero",
+   "antes": "País, filmes ocidentais",
+   "depois": "Música country, música de faroeste",
+   "motivo": "country = país (absurdo)"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "f/Anos de atividade",
+   "antes": "1939–1970s",
+   "depois": "1939–anos 1970",
+   "motivo": "inglês"
+  },
+  {
+   "id": "jimmy-wakely",
+   "onde": "f/Instrumentos",
+   "antes": "Vocais, guitarra",
+   "depois": "Voz, violão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-boles",
+   "onde": "x/0/0",
+   "antes": "Ele voltou para Greenville, onde foi selecionado por um produtor fora da cidade para atuar em uma ópera na Ópera do Rei. Essa experiência convenceu John que ele preferia música e palco à preferência de seus pais, que queriam que ele fizesse um curso de medicina.",
+   "depois": "Voltou para Greenville, onde um produtor de fora da cidade o escolheu para atuar numa ópera no King Opera House. A experiência convenceu Boles de que preferia a música e o palco à medicina, curso que os pais queriam que ele fizesse.",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-boles",
+   "onde": "x/1/h",
+   "antes": "Anos mais tarde e popularidade após a morte",
+   "depois": "Últimos anos",
+   "motivo": "título não corresponde ao conteúdo"
+  },
+  {
+   "id": "john-boles",
+   "onde": "x/1/0",
+   "antes": "Babes, em Bagdá.",
+   "depois": "*Babes in Bagdad*.",
+   "motivo": "título partido"
+  },
+  {
+   "id": "john-boles",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "john-boles",
+   "onde": "x/2/0",
+   "antes": "permanecendo casado até sua morte.",
+   "depois": "permanecendo casado com ela até morrer.",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-boles",
+   "onde": "f/Cônjuge",
+   "antes": "Marcelite Dobbs (m.1917–1969; his death)",
+   "depois": "Marcelite Dobbs (1917–1969, até a morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "john-carroll",
+   "onde": "x/0/0",
+   "antes": "Ele era o protagonista masculino na comédia ocidental dos Irmãos Marx, Go West, em 1940.",
+   "depois": "Foi o galã da comédia de faroeste dos Irmãos Marx *Go West* (1940).",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "john-carroll",
+   "onde": "x/0/0",
+   "antes": "Ele também foi notável como um soldado Cajun, apropriadamente apelidado de Wolf,",
+   "depois": "Também se destacou como um soldado cajun apelidado, com razão, de Wolf (\"Lobo\"),",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-carroll",
+   "onde": "x/1/0",
+   "antes": "(até sua morte)",
+   "depois": "(até a morte dele)",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "john-loder",
+   "onde": "l/0",
+   "antes": "foi estabelecido como um ator de cinema britânico na Alemanha e Grã-Bretanha, antes de migrar para os Estados Unidos em 1928 para trabalhar nos novos talkies.",
+   "depois": "foi um ator de cinema britânico que se firmou na Alemanha e na Grã-Bretanha antes de se mudar para os Estados Unidos, em 1928, para trabalhar nos novos filmes falados.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "john-loder",
+   "onde": "x/0/0",
+   "antes": "Ambos estavam presentes na rendição.",
+   "depois": "Pai e filho estavam presentes na rendição.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "john-loder",
+   "onde": "x/1/0",
+   "antes": "sendo contratado para o 15o Hussardos como segundo tenente em 17 de março de 1915,",
+   "depois": "sendo nomeado segundo-tenente do 15º Regimento de Hussardos em 17 de março de 1915,",
+   "motivo": "commissioned"
+  },
+  {
+   "id": "john-loder",
+   "onde": "f/Cônjuge",
+   "antes": "Sophie Kabel (m. 1925; div. 19??)",
+   "depois": "Sophie Kabel (casados em 1925; divorciados)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "john-sutton",
+   "onde": "x/0/0",
+   "antes": "em Rawalpindi, Índia (agora Rawalpindi, Punjab, Paquistão). Ele era filho do tenente-coronel Arthur Congdon (1861-1924) dos Fusiliers Munster reais e sua esposa",
+   "depois": "em Rawalpindi, na Índia Britânica (hoje no Punjab, Paquistão). Era filho do tenente-coronel Arthur Congdon (1861-1924), dos Royal Munster Fusiliers, e de sua esposa,",
+   "motivo": "nome de regimento; redação"
+  },
+  {
+   "id": "john-sutton",
+   "onde": "x/0/0",
+   "antes": "Antes de se mudar para Hollywood como ator, ele era um plantador de chá em Assam, Índia, e, na falta disso, ele cultivou por um tempo na África do Sul.",
+   "depois": "Antes de ir para Hollywood ser ator, foi plantador de chá em Assam, na Índia, e, quando isso não deu certo, foi fazendeiro por um tempo na África do Sul.",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-sutton",
+   "onde": "x/0/1",
+   "antes": "mas recebeu uma anulação em 1960, quando foi mostrado que ela ainda era legalmente a nona esposa de Tommy Manville, casado com 11 mulheres.",
+   "depois": "mas o casamento foi anulado em 1960, quando se comprovou que ela ainda era legalmente a nona esposa de Tommy Manville, homem que se casou com 11 mulheres.",
+   "motivo": "redação"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "jeff-chandler-2",
+   "tipo": "duplicado",
+   "motivo": "mesma base (Jeff Chandler) que o verbete jeff-chandler; manter um só"
+  }
+ ],
+ "lidos": [
+  "house-of-dracula",
+  "how-to-stuff-a-wild-bikini",
+  "i-accuse-my-parents",
+  "ides-of-march",
+  "in-a-lonely-place",
+  "in-old-santa-fe",
+  "indigenous-australian-art",
+  "invaders-from-mars",
+  "islamic-calligraphy",
+  "it-conquered-the-world",
+  "italica",
+  "ivanhoe-2",
+  "j-lee-thompson",
+  "jack-conway",
+  "james-b-clark",
+  "james-l-brooks",
+  "jasper-johns",
+  "jean-giraud",
+  "jeff-chandler-2",
+  "jimmy-wakely",
+  "john-boles",
+  "john-carroll",
+  "john-davidson",
+  "john-loder",
+  "john-sutton"
+ ]
+}

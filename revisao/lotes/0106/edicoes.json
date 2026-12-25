@@ -1,0 +1,1138 @@
+{
+ "edicoes": [
+  {
+   "id": "memorial",
+   "onde": "l/0",
+   "antes": "incluem objetos de referência, como casas",
+   "depois": "incluem marcos, como casas",
+   "motivo": "tradução literal (landmark)"
+  },
+  {
+   "id": "memorial",
+   "onde": "x/0/0",
+   "antes": "Memorials em forma de cruz são chamados de cruzes com intenção.",
+   "depois": "Os memoriais em forma de cruz são chamados de cruzes memoriais.",
+   "motivo": "inglês solto e tradução errada"
+  },
+  {
+   "id": "memorial",
+   "onde": "x/0/2",
+   "antes": "pedir que um presente memorial (geralmente dinheiro) seja dado",
+   "depois": "pedir que uma doação em memória (geralmente em dinheiro) seja feita",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "memorial",
+   "onde": "x/0/2",
+   "antes": "Esses memoriais temporários ou improvisados também são chamados de memoriais de base.",
+   "depois": "Memoriais temporários ou improvisados também são chamados de memoriais populares.",
+   "motivo": "frase ligada ao contexto errado; tradução literal (grassroots)"
+  },
+  {
+   "id": "memorial",
+   "onde": "x/0/3",
+   "antes": "os memoriais são colocados na forma de uma bolsa de estudos, para serem concedidos a estudantes de alto desempenho nos próximos anos.",
+   "depois": "a homenagem toma a forma de uma bolsa de estudos, concedida nos anos seguintes a estudantes de alto desempenho.",
+   "motivo": "redação"
+  },
+  {
+   "id": "memorial",
+   "onde": "x/0/4",
+   "antes": "Memorials a pessoas",
+   "depois": "Memoriais a pessoas",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "merida-spain",
+   "onde": "l/0",
+   "antes": "comunidade autônoma de Extremadura",
+   "depois": "comunidade autônoma da Estremadura",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "merida-spain",
+   "onde": "l/1",
+   "antes": "para alocar soldados liberados, eventualmente prosperando como uma das maiores cidades",
+   "depois": "para assentar soldados dispensados, e acabou prosperando como uma das maiores cidades",
+   "motivo": "falso cognato e tradução literal"
+  },
+  {
+   "id": "merida-spain",
+   "onde": "l/1",
+   "antes": "Sua sede eclesiástica metropolitana foi tirada pela Arquidiocese de Santiago de Compostela em 1119. Conquistado pelo",
+   "depois": "Sua condição de sé metropolitana foi transferida para a Arquidiocese de Santiago de Compostela em 1119. Conquistada pelo",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "merida-spain",
+   "onde": "x/1/0",
+   "antes": "como demonstrado por um prestigioso tesouro de jóias de ouro escavado do túmulo de uma menina em 1870. Composta por duas pulseiras de penas, uma armlet e uma corrente de seis anéis de arame espiral, o tesouro",
+   "depois": "como mostra um valioso tesouro de joias de ouro escavado do túmulo de uma menina em 1870. Composto por duas pulseiras com motivo de penas, uma braçadeira e uma corrente de seis anéis de arame em espiral, o tesouro",
+   "motivo": "inglês solto, concordância, grafia"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "t",
+   "antes": "Messenia (região antiga)",
+   "depois": "Messênia (região antiga)",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "l/0",
+   "antes": "Messenia era um antigo distrito do sudoeste do Peloponeso, mais ou menos sobrepondo a moderna região da Messenia da Grécia. Ocupava a região peninsular geralmente chamada pelo mesmo nome, juntamente com alguns do continente. Ao norte, tinha uma fronteira com Elis ao longo do rio Neda. De lá, a fronteira com Arcadia correu ao longo dos topos do Monte Elaeum e do Monte Nomia e depois através dos sopés de Taygetus. A fronteira leste com Laconia foi ao longo da cordilheira Taygetus até o rio Koskaraka, e depois ao longo desse rio até o mar, perto da cidade de Abia. O Mar Jônico forma a fronteira ocidental da península, e as seções da península e do continente envolvem o Golfo da Messenia ao sul.",
+   "depois": "A Messênia era um antigo distrito do sudoeste do Peloponeso, que corresponde mais ou menos à atual região grega da Messênia. Ocupava a península geralmente chamada pelo mesmo nome, além de parte do continente. Ao norte, fazia fronteira com a Élida ao longo do rio Neda. Dali, a fronteira com a Arcádia seguia pelos cumes do monte Elaeum e do monte Nomia e depois pelos contrafortes do Taigeto. A fronteira leste, com a Lacônia, seguia a cordilheira do Taigeto até o rio Koskaraka e depois esse rio até o mar, perto da cidade de Abia. O mar Jônico forma a fronteira ocidental da península, e a península e a parte continental cercam o golfo da Messênia, ao sul.",
+   "motivo": "tradução literal; formas portuguesas"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "l/1",
+   "antes": "A antiga Messênia existiu continuamente sem mudança de nome e com pouca mudança de território para a moderna Unidade Regional da Grécia de mesmo nome.",
+   "depois": "A antiga Messênia continuou existindo sem interrupção, sem mudar de nome e com poucas mudanças de território, até a atual unidade regional grega de mesmo nome.",
+   "motivo": "redação"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "x/0/0",
+   "antes": "Os messenianos se revoltaram novamente em 464 a.C., depois de um terremoto severo destruiu Esparta",
+   "depois": "Os messênios se revoltaram novamente em 464 a.C., depois que um forte terremoto destruiu Esparta",
+   "motivo": "gentílico; sintaxe"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "x/0/0",
+   "antes": "na cidadela de Ithome, como fizeram na primeira Guerra Messeniana. Os espartanos não conseguiram expulsá-los de sua fortaleza no Monte Ithome",
+   "depois": "na cidadela de Itome, como tinham feito na Primeira Guerra Messênia. Os espartanos não conseguiram expulsá-los de sua fortaleza no monte Itome",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "messenia-ancient-region",
+   "onde": "x/0/0",
+   "antes": "em Naupactus no território de Locris Ozalian.",
+   "depois": "em Naupacto, no território da Lócrida Ozólia.",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "metic",
+   "onde": "t",
+   "antes": "Metic",
+   "depois": "Meteco",
+   "motivo": "termo português usual"
+  },
+  {
+   "id": "metic",
+   "onde": "l/0",
+   "antes": "um metic (grego antigo:,, de, indicando mudança, e, 'morando') era um residente de Atenas e algumas outras cidades que era um cidadão de outra polis. Eles tinham um status amplamente análogo à residência permanente moderna, sendo permitida a residência indefinida sem direitos políticos.",
+   "depois": "um meteco (do grego antigo métoikos, de metá, que indica mudança, e oîkos, 'morada') era um morador de Atenas e de algumas outras cidades que era cidadão de outra pólis. Tinha uma condição semelhante, em linhas gerais, à da residência permanente moderna: podia morar ali por tempo indefinido, mas sem direitos políticos.",
+   "motivo": "parênteses vazios; inglês solto; redação"
+  },
+  {
+   "id": "metic",
+   "onde": "x/0/0",
+   "antes": "Solon teria oferecido cidadania ateniense a estrangeiros que se mudariam para sua cidade para praticar um ofício. No entanto, o status metic não existia durante o tempo de Solon.",
+   "depois": "Sólon teria oferecido a cidadania ateniense a estrangeiros que se mudassem para a cidade para exercer um ofício. No entanto, a condição de meteco ainda não existia no tempo de Sólon.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "metic",
+   "onde": "x/1/h",
+   "antes": "Métricas em Atenas clássica",
+   "depois": "Metecos na Atenas clássica",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "metic",
+   "onde": "x/1/0",
+   "antes": "Uma estimativa da população de Ática no início da Guerra do Peloponeso em 431 a.C. encontrou a população masculina de 25,000, aproximadamente um terço do total. A maioria dos metics",
+   "depois": "Uma estimativa da população da Ática no início da Guerra do Peloponeso, em 431 a.C., calculou em cerca de 25.000 o número de metecos do sexo masculino, aproximadamente um terço do total. A maioria dos metecos",
+   "motivo": "fato truncado (conferido na base); inglês solto"
+  },
+  {
+   "id": "metic",
+   "onde": "x/2/0",
+   "antes": "Em francês, Mét Éque foi revivido como um termo xenófobo para imigrantes para a França.",
+   "depois": "Em francês, a palavra métèque foi retomada como termo xenófobo para designar imigrantes na França.",
+   "motivo": "grafia corrompida; redação"
+  },
+  {
+   "id": "metic",
+   "onde": "x/2/0",
+   "antes": "que identificou os metics como",
+   "depois": "que apontou os metecos como",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "metic",
+   "onde": "x/2/0",
+   "antes": "gravou uma canção, \"Le Mét Éque\", que desde então tem sido coberta por vários artistas",
+   "depois": "gravou a canção \"Le Métèque\", que desde então foi regravada por vários artistas",
+   "motivo": "grafia corrompida; anglicismo"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/0",
+   "antes": "que serviu como presidente e diretor executivo (CEO)",
+   "depois": "que foi presidente do conselho e diretor executivo (CEO)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/1",
+   "antes": "viu a revitalização dos estúdios de animação de baixa performance da empresa com filmes de sucesso",
+   "depois": "assistiu à recuperação do estúdio de animação da empresa, que andava em baixa, com filmes de sucesso",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/1",
+   "antes": "uma participação majoritária da ESPN",
+   "depois": "o controle majoritário da ESPN",
+   "motivo": "redação"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/1",
+   "antes": "tanto nacional como globalmente",
+   "depois": "tanto nos Estados Unidos como no exterior",
+   "motivo": "redação"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/2",
+   "antes": "uma série de bombas de bilheteria no início dos anos 2000",
+   "depois": "uma série de fracassos de bilheteria no início dos anos 2000",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/2",
+   "antes": "de Eisner culminou na campanha",
+   "depois": "de Eisner culminaram na campanha",
+   "motivo": "concordância"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/2",
+   "antes": "entregando deveres diários a Bob Iger",
+   "depois": "passando a direção do dia a dia a Bob Iger",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "l/2",
+   "antes": "Ele criou a sitcom animada em stop-motion Glenn Martin, DDS em 2009.",
+   "depois": "Em 2009, criou a série cômica animada em stop-motion Glenn Martin, DDS.",
+   "motivo": "redação"
+  },
+  {
+   "id": "michael-eisner",
+   "onde": "f/Ocupação",
+   "antes": "Empresário, proprietário da mídia, autor",
+   "depois": "Empresário, proprietário de empresas de mídia, autor",
+   "motivo": "redação"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "t",
+   "antes": "Militares da Roma Antiga",
+   "depois": "Forças armadas da Roma Antiga",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/0",
+   "antes": "Os militares da Roma antiga eram um dos maiores exércitos",
+   "depois": "As forças armadas da Roma antiga formavam um dos maiores exércitos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/0",
+   "antes": "e consistindo em mais de 400.000 legionários",
+   "depois": "e com mais de 400.000 legionários",
+   "motivo": "redação"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/0",
+   "antes": "os militares foram um elemento chave na ascensão de Roma ao longo de \"acima de setecentos anos\" de um pequeno assentamento em Lácio para a capital de um império que governa uma ampla região ao redor das margens do Mediterrâneo, ou, como os próprios romanos disseram, égua nostrum, \"nosso mar\". Livy afirma:",
+   "depois": "as forças armadas foram um elemento-chave na ascensão de Roma, ao longo de \"mais de setecentos anos\", de pequeno povoado no Lácio a capital de um império que governava uma ampla região em torno do Mediterrâneo, ou, como diziam os próprios romanos, mare nostrum, \"nosso mar\".",
+   "motivo": "\"égua nostrum\"; citação cortada"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/1",
+   "antes": "Titus Flavius Josephus, um historiador contemporâneo, um oficial de alto escalão no exército romano, e comandante dos rebeldes na revolta judaica descreve o povo romano como se eles fossem \"nascidos prontamente armados\". Na época dos dois historiadores, a sociedade romana já havia evoluído um efetivo exército e tinha usado para se defender contra os etruscos, os itálicos, os gregos, os gauleses, o império marítimo de Cartago e os reinos macedônios. Em cada guerra, adquiriu mais território até que, quando a guerra civil terminou a República Romana, nada foi deixado para o primeiro imperador, Augusto, fazer a não ser declará-lo um império e defendê-lo.",
+   "depois": "Flávio Josefo, historiador contemporâneo, oficial de alto escalão do exército romano e comandante dos rebeldes na revolta judaica, descreve o povo romano como se tivesse \"nascido já armado\". Na época dos dois historiadores, a sociedade romana já tinha formado um exército eficaz e o usara para se defender dos etruscos, dos itálicos, dos gregos, dos gauleses, do império marítimo de Cartago e dos reinos macedônios. A cada guerra, ganhava mais território, até que, quando a guerra civil pôs fim à República Romana, nada restou ao primeiro imperador, Augusto, senão declará-lo um império e defendê-lo.",
+   "motivo": "forma portuguesa; tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/2",
+   "antes": "O papel e a estrutura dos militares foram então alterados durante o império. Tornou-se menos romano, os deveres de proteção de fronteiras e administração territorial sendo cada vez mais tomados por mercenários estrangeiros oficiais pelos romanos. Quando finalmente se dividiram em facções guerreiras, o império caiu, incapaz de manter os exércitos invasores.",
+   "depois": "O papel e a estrutura das forças armadas mudaram durante o império. O exército tornou-se menos romano: as tarefas de proteger as fronteiras e administrar o território passaram cada vez mais a mercenários estrangeiros comandados por oficiais romanos. Quando por fim se dividiu em facções em guerra, o império caiu, incapaz de conter os exércitos invasores.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/3",
+   "antes": "a função dos militares foi definida como serviço ao \"\" - uma agência designada pela SPQR em inscrições públicas. Seu corpo principal era o Senado, que se reuniu em um prédio ainda existente no fórum de Roma. Seus decretos foram entregues aos dois principais oficiais do estado, os cônsules. Eles poderiam cobrar dos cidadãos qualquer força militar que julgassem ser necessária para executar tal decreto. Este recrutamento foi executado por um projeto de cidadãos do sexo masculino reunidos por classe etária. Os oficiais da legião foram encarregados de selecionar homens para as fileiras. A vontade da SPQR era obrigatória para os cônsules e os homens, com a pena de morte muitas vezes atribuída por desobediência ou fracasso. Os homens estavam sob um código rigoroso, conhecido agora por sua crucificação punitiva.",
+   "depois": "a função das forças armadas era definida como serviço ao Senado e ao Povo de Roma, entidade indicada pela sigla SPQR nas inscrições públicas. Seu órgão principal era o Senado, que se reunia num edifício ainda existente no fórum de Roma. Seus decretos eram entregues aos dois principais magistrados do Estado, os cônsules, que podiam convocar entre os cidadãos as forças militares que julgassem necessárias para executá-los. O recrutamento era feito por convocação de cidadãos do sexo masculino, reunidos por faixa etária. Os oficiais da legião eram encarregados de escolher os homens para as fileiras. A vontade da SPQR era obrigatória para os cônsules e para os soldados, e a desobediência ou o fracasso eram muitas vezes punidos com a morte. Os soldados seguiam um código rigoroso, hoje lembrado pela crucificação como castigo.",
+   "motivo": "aspas vazias; tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/4",
+   "antes": "Os deveres consulares eram de qualquer tipo: defesa militar, trabalho policial, higiene pública, assistência em um desastre civil, trabalho de saúde, agricultura, e especialmente a construção de estradas públicas, pontes, aquedutos, edifícios e manutenção de tais. Os soldados estavam ocupados fazendo o serviço que precisava ser feito: soldados, navios de carga, carpintaria, ferraria, etc. Eles eram treinados conforme necessário, mas também habilidades anteriores, como um comércio, eram exploradas. Eles foram levados para a tarefa e foram protegidos pela autoridade do Estado.",
+   "depois": "As tarefas dos cônsules podiam ser de qualquer tipo: defesa militar, policiamento, higiene pública, socorro em desastres, saúde, agricultura e, sobretudo, construção e manutenção de estradas públicas, pontes, aquedutos e edifícios. Os soldados faziam o serviço que fosse preciso: combate, tripulação de navios, carpintaria, ferraria etc. Recebiam treinamento conforme a necessidade, mas também se aproveitavam habilidades anteriores, como um ofício. Eram designados para a tarefa e protegidos pela autoridade do Estado.",
+   "motivo": "frase absurda (conferida na base); tradução literal"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/5",
+   "antes": "A história da campanha militar se estendeu por mais de 1.300 anos e viu exércitos romanos fazendo campanha até o leste da Pártia (atual Irã), até o sul da África (atual Tunísia) e Aegyptus (atual Egito) e até o norte da Britânia",
+   "depois": "A história militar romana se estendeu por mais de 1.300 anos e viu exércitos romanos em campanha a leste até a Pártia (atual Irã), ao sul até a África (atual Tunísia) e o Egito, e ao norte até a Britânia",
+   "motivo": "tradução literal; forma portuguesa"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/5",
+   "antes": "uma milícia cidadã não-salariada",
+   "depois": "uma milícia de cidadãos não remunerada",
+   "motivo": "redação"
+  },
+  {
+   "id": "military-of-ancient-rome",
+   "onde": "l/5",
+   "antes": "embora houvesse muito poucas melhorias tecnológicas na fabricação de armas, em comum com o resto do mundo clássico. Durante grande parte de sua história, a grande maioria das forças de Roma foram mantidas dentro ou fora dos limites de seu território",
+   "depois": "embora, como no resto do mundo clássico, houvesse pouquíssimos avanços técnicos na fabricação de armas. Durante grande parte de sua história, a grande maioria das forças de Roma ficou estacionada nos limites de seu território ou além deles",
+   "motivo": "redação"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "t",
+   "antes": "Arte minóica",
+   "depois": "Arte minoica",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/0",
+   "antes": "Arte minóica é a arte produzida pela civilização minóica do Egeu da Idade do Bronze de cerca de 3000 a 1100 a.C., embora as mais extensas e melhores sobrevivências venham de aproximadamente 2300 a 1400 a.C.. Faz parte do agrupamento mais amplo da arte do mar Egeu, e em períodos posteriores veio por um tempo para ter uma influência dominante sobre a arte das Cíclades.",
+   "depois": "Arte minoica é a arte produzida pela civilização minoica do Egeu, na Idade do Bronze, de cerca de 3000 a 1100 a.C., embora os exemplos mais numerosos e melhores que sobreviveram sejam de cerca de 2300 a 1400 a.C. Faz parte do conjunto mais amplo da arte do mar Egeu e, em períodos posteriores, chegou a exercer por algum tempo influência dominante sobre a arte das Cíclades.",
+   "motivo": "tradução literal; ortografia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/0",
+   "antes": "exemplos sobreviventes mais bem preservados (e mais instrutivos) da arte minóica",
+   "depois": "exemplos mais bem preservados (e mais instrutivos) da arte minoica",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/1",
+   "antes": "Foi influenciado pelas culturas",
+   "depois": "Foi influenciada pelas culturas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/1",
+   "antes": "o caráter das pequenas, mas ricas cidades minoicas mercantis era muito diferente",
+   "depois": "o caráter das cidades mercantis minoicas, pequenas mas ricas, era muito diferente",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/1",
+   "antes": "da melhor arte minóica",
+   "depois": "da melhor arte minoica",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/2",
+   "antes": "A maior e melhor coleção de arte minóica está no Museu Arqueológico de Heraklion (\"AMH\") perto de Knossos, na costa norte de Creta. Arte minóica e outros remanescentes da cultura material, especialmente a sequência de estilos cerâmicos, têm sido usados pelos arqueólogos para definir as três fases principais da cultura minóica (EM, MM, LM), e suas muitas subfases. As datas a serem anexadas a estes permanecem muito discutidas, embora dentro de intervalos de estreitamento.",
+   "depois": "A maior e melhor coleção de arte minoica está no Museu Arqueológico de Heraklion, perto de Cnossos, na costa norte de Creta. A arte minoica e outros vestígios da cultura material, especialmente a sequência de estilos de cerâmica, têm sido usados pelos arqueólogos para definir as três fases principais da cultura minoica (Minoico Antigo, Médio e Recente) e suas muitas subfases. As datas dessas fases continuam muito discutidas, embora dentro de margens cada vez mais estreitas.",
+   "motivo": "siglas em inglês; tradução literal; ortografia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/3",
+   "antes": "A relação da arte minóica com a de outras culturas contemporâneas e mais tarde com a arte grega antiga",
+   "depois": "A relação da arte minoica com a de outras culturas contemporâneas e com a arte grega antiga posterior",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "mitchell-leisen",
+   "onde": "l/0",
+   "antes": "foi um diretor americano, diretor de arte e figurinista.",
+   "depois": "foi um diretor de cinema, diretor de arte e figurinista americano.",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "mitchell-leisen",
+   "onde": "x/0/0",
+   "antes": "Dirigiu seu primeiro filme em 1933 com Cradle Song e ficou conhecido por seu senso de estética nos brilhantes melodramas e comédias de Hollywood que ele acabou.",
+   "depois": "Dirigiu seu primeiro filme, Cradle Song, em 1933, e ficou conhecido pelo apuro estético dos elegantes melodramas e comédias malucas de Hollywood que realizou.",
+   "motivo": "frase cortada (conferida na base)"
+  },
+  {
+   "id": "mitchell-leisen",
+   "onde": "x/1/0",
+   "antes": "Embora casado, Leisen foi relatado para ser gay ou bissexual. De acordo com Carolyn Roos, filha de Leisen, ele teve",
+   "depois": "Embora casado, Leisen era, segundo relatos, gay ou bissexual. De acordo com Carolyn Roos, filha do empresário de longa data de Leisen, ele teve",
+   "motivo": "tradução literal; erro de fato corrigido pela base"
+  },
+  {
+   "id": "mitchell-leisen",
+   "onde": "x/1/0",
+   "antes": "e a dançarina/atriz Mary Parker",
+   "depois": "e a dançarina e atriz Mary Parker",
+   "motivo": "redação"
+  },
+  {
+   "id": "mitchell-leisen",
+   "onde": "x/1/0",
+   "antes": "O túmulo dele está localizado na Capela dos Pinheiros.",
+   "depois": "Seu túmulo fica no crematório Chapel of the Pines.",
+   "motivo": "tradução de nome próprio"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/0",
+   "antes": "as Mithras romanas estavam ligadas a uma nova e distinta imagem",
+   "depois": "o Mitra romano estava ligado a uma iconografia nova e distinta",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/0",
+   "antes": "do século I ao IV dC.",
+   "depois": "do século 1 ao 4 d.C.",
+   "motivo": "abreviatura; algarismos"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/1",
+   "antes": "Iniciados se chamavam Syndexioi, aqueles \"unidos pelo aperto de mão\". Eles se encontraram em mitraea dedicado (mithraeum singular), templos subterrâneos, em cavernas, que sobrevivem em grande número.",
+   "depois": "Os iniciados se chamavam syndexioi, \"os unidos pelo aperto de mão\". Reuniam-se em templos próprios, os mitreus (mithraea; no singular, mithraeum), subterrâneos ou em cavernas, que sobrevivem em grande número.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/1",
+   "antes": "até o sul da África Romana e da Numídia, até o leste da Dácia Romana, até o norte da Grã-Bretanha Romana",
+   "depois": "ao sul até a África Romana e a Numídia, a leste até a Dácia Romana, ao norte até a Britânia Romana",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/2",
+   "antes": "é visto como um rival do cristianismo primitivo. No século IV,",
+   "depois": "é visto como rival do cristianismo primitivo. No século 4,",
+   "motivo": "redação; algarismos"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/2",
+   "antes": "foi posteriormente suprimida e eliminada no Império Romano até o final do século.",
+   "depois": "acabou suprimida e eliminada do Império Romano até o fim do século.",
+   "motivo": "redação"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/3",
+   "antes": "As cenas icônicas de Mitra mostram ele nascendo de uma rocha, matando um touro, e compartilhando um banquete com o deus Sol (o Sol). Cerca de 420 locais renderam materiais",
+   "depois": "As cenas típicas de Mitra mostram-no nascendo de uma rocha, matando um touro e partilhando um banquete com o deus Sol. Cerca de 420 locais forneceram materiais",
+   "motivo": "redação; repetição"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/3",
+   "antes": "pelo menos 680 mitraea na cidade",
+   "depois": "pelo menos 680 mitreus na cidade",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "mithraism",
+   "onde": "l/3",
+   "antes": "referências breves ou passageiras",
+   "depois": "referências breves ou de passagem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/0",
+   "antes": "cantor de reprodução que trabalha predominantemente no cinema malaiala e também ocasionalmente apareceu em filmes tâmeis, hindi, telugu e cananese.",
+   "depois": "cantor de playback que trabalha sobretudo no cinema malaiala e também apareceu ocasionalmente em filmes em tâmil, híndi, telugo e canarês.",
+   "motivo": "tradução literal; nomes de línguas"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/0",
+   "antes": "O governo da Índia o honrou com Padma Shri em 2001 e Padma Bhushan em 2019",
+   "depois": "O governo da Índia o honrou com o Padma Shri em 2001 e o Padma Bhushan em 2019",
+   "motivo": "redação"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/1",
+   "antes": "Mohanlal fez sua estréia como ator",
+   "depois": "Mohanlal fez sua estreia como ator",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/1",
+   "antes": "Ele continuou a fazer papéis vilões e subiu para papéis secundários nos anos seguintes. Em meados dos anos 80, ele se estabeleceu como um ator líder e alcançou o estrelato depois de estrelar vários filmes de sucesso em 1986; o drama criminal Rajavinte Makan lançado naquele ano aumentou seu estrelato. Mohanlal prefere trabalhar em filmes malaialam, mas ele também apareceu em outros filmes de idiomas. Alguns de seus filmes mais conhecidos não-Malayalam incluem o drama político Tamil Iruvar (1997), a empresa de drama criminal Hindi (2002) e o filme Telugu Janatha Garage (2016).",
+   "depois": "Continuou a fazer vilões e passou a papéis secundários nos anos seguintes. Em meados dos anos 1980, firmou-se como protagonista e alcançou o estrelato depois de vários filmes de sucesso em 1986; o drama policial Rajavinte Makan, lançado naquele ano, consolidou sua fama. Mohanlal prefere trabalhar no cinema malaiala, mas também atuou em filmes em outras línguas. Entre os mais conhecidos estão o drama político em tâmil Iruvar (1997), o drama policial em híndi Company (2002) e o filme em telugo Janatha Garage (2016).",
+   "motivo": "título traduzido como palavra (Company); tradução literal"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/2",
+   "antes": "2 de melhor ator, uma menção especial ao júri e um prêmio especial ao júri por atuar, e um prêmio de melhor filme (como produtor), também nove prêmios Kerala State Film e Filmfare Awards South e vários outros prêmios.",
+   "depois": "dois de melhor ator, uma menção especial do júri e um prêmio especial do júri por atuação, e um de melhor filme (como produtor), além de nove Kerala State Film Awards, Filmfare Awards South e vários outros prêmios.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "l/3",
+   "antes": "para criar e entregar programas de alto impacto e focados para as seções carentes da sociedade nas áreas de saúde e educação.",
+   "depois": "para criar e executar programas de grande impacto voltados às camadas carentes da sociedade, nas áreas de saúde e educação.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mohanlal",
+   "onde": "f/Ocupação",
+   "antes": "cantor de reprodução",
+   "depois": "cantor de playback",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mona-freeman",
+   "onde": "x/0/0",
+   "antes": "filho de Stuart Freeman",
+   "depois": "filha de Stuart Freeman",
+   "motivo": "gênero"
+  },
+  {
+   "id": "mona-freeman",
+   "onde": "x/0/0",
+   "antes": "Filha de um lenhador, ela era modelo no ensino médio, e foi selecionada",
+   "depois": "Filha de um madeireiro, foi modelo no ensino médio e foi escolhida",
+   "motivo": "tradução errada (lumberman, conferido na base)"
+  },
+  {
+   "id": "mona-freeman",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema, produtor, escritor e editor americano. Hellman começou sua carreira como aprendiz de editor na ABC TV",
+   "depois": "foi um diretor de cinema, produtor, roteirista e montador americano. Hellman começou a carreira como aprendiz de montador na ABC TV",
+   "motivo": "falso cognato (editor = montador)"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "l/1",
+   "antes": "Mais tarde, ele ganharia reconhecimento da crítica para os Westerns The Shooting and Ride in the Whirlwind (ambos 1966), estrelado por Jack Nicholson, o filme de estrada Two-Lane Blacktop (1971)",
+   "depois": "Mais tarde, ganharia o reconhecimento da crítica com os faroestes The Shooting e Ride in the Whirlwind (ambos de 1966), estrelados por Jack Nicholson, o road movie Two-Lane Blacktop (1971)",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "l/1",
+   "antes": "Hellman também atuou como produtor executivo em Quentin Tarantino's Reservoir Dogs (1992).",
+   "depois": "Hellman também foi produtor executivo de Reservoir Dogs (1992), de Quentin Tarantino.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, escritor, produtor, editor",
+   "depois": "Diretor de cinema, roteirista, produtor, montador",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "f/Conhecido por",
+   "antes": "Blacktop de duas camadas, cães de reserva",
+   "depois": "Two-Lane Blacktop, Reservoir Dogs",
+   "motivo": "títulos traduzidos de forma absurda"
+  },
+  {
+   "id": "morocco",
+   "onde": "l/0",
+   "antes": "Marrocos é um filme de drama romântico pré-Code americano de 1930",
+   "depois": "Marrocos é um drama romântico americano de 1930, da era pré-Código,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "morocco",
+   "onde": "l/0",
+   "antes": "Baseado no romance de 1927 Amy Jolly (os créditos na tela afirmam: da peça 'Amy Jolly') de Benno Vigny e adaptado por Jules Furthman",
+   "depois": "Baseado no romance Amy Jolly (1927), de Benno Vigny (os créditos o apresentam como peça), e adaptado por Jules Furthman",
+   "motivo": "redação"
+  },
+  {
+   "id": "morocco",
+   "onde": "l/0",
+   "antes": "cuja relação é complicada por sua mulherengo e a aparência de um homem rico que também está apaixonado por ela. O filme é famoso por uma cena em que Dietrich executa uma música vestida com o casaco de cauda de um homem e beija outra mulher (para o constrangimento deste último), ambos considerados",
+   "depois": "cuja relação é complicada pelo jeito mulherengo dele e pelo aparecimento de um homem rico que também está apaixonado por ela. O filme é famoso por uma cena em que Dietrich canta vestida de fraque masculino e beija outra mulher (para constrangimento desta), atos considerados",
+   "motivo": "frase sem sentido; tradução literal"
+  },
+  {
+   "id": "morocco",
+   "onde": "l/1",
+   "antes": "Dietrich foi indicado ao Oscar de Melhor Atriz em um papel principal",
+   "depois": "Dietrich foi indicada ao Oscar de melhor atriz",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "morocco",
+   "onde": "f/Produção",
+   "antes": "Hector Turnbull (uncredited)",
+   "depois": "Hector Turnbull (sem crédito)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "morocco",
+   "onde": "f/Roteiro",
+   "antes": "Jules Furthman (adapted by)",
+   "depois": "Jules Furthman (adaptação)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "morocco",
+   "onde": "f/Música",
+   "antes": "Karl Hajos (uncredited)",
+   "depois": "Karl Hajos (sem crédito)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "my-favorite-wife",
+   "onde": "l/0",
+   "antes": "É Irene Dunne como uma mulher que, depois de naufragar em uma ilha tropical por vários anos e declarada legalmente morta, retorna ao seu ex-marido (Cary Grant) e filhos.",
+   "depois": "Irene Dunne vive uma mulher que, depois de naufragar e passar vários anos numa ilha tropical, sendo declarada legalmente morta, volta para o marido (Cary Grant) e os filhos.",
+   "motivo": "frase sem verbo; redação"
+  },
+  {
+   "id": "my-favorite-wife",
+   "onde": "l/2",
+   "antes": "como a mulher que Arden acaba de se casar quando sua primeira esposa retorna, e Randolph Scott como o homem com quem sua esposa foi abandonada. Minha esposa favorita foi o segundo filme mais bem sucedido de 1940.",
+   "depois": "como a mulher com quem Arden acaba de se casar quando a primeira esposa volta, e Randolph Scott como o homem que ficou isolado na ilha com ela. My Favorite Wife foi o segundo filme de maior sucesso de 1940.",
+   "motivo": "regência; título traduzido"
+  },
+  {
+   "id": "my-favorite-wife",
+   "onde": "x/0/0",
+   "antes": "desaparecida desde que a nave dela foi perdida, declarada legalmente morta para que ele possa se casar com Bianca. Ele tem o mesmo juiz primeiro fazer a declaração e depois realizar a cerimônia de casamento.",
+   "depois": "desaparecida desde o naufrágio de seu navio, declarada legalmente morta para poder se casar com Bianca. Ele faz o mesmo juiz primeiro declarar a morte e depois celebrar o casamento.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "my-favorite-wife",
+   "onde": "f/Roteiro",
+   "antes": "Bella Spewack Samuel Spewack",
+   "depois": "Bella Spewack, Samuel Spewack",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "my-favorite-wife",
+   "onde": "f/Elenco",
+   "antes": "Irene Dunne Cary Grant Randolph Scott Gail Patrick",
+   "depois": "Irene Dunne, Cary Grant, Randolph Scott, Gail Patrick",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "naucratis",
+   "onde": "t",
+   "antes": "Naucratis",
+   "depois": "Náucratis",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "naucratis",
+   "onde": "l/0",
+   "antes": "Naucratis ou Naukratis (\"Comando Naval\"; egípcio:,,;) era uma cidade e posto comercial no antigo Egito, localizado no ramo Canopic (oeste-mais) do rio Nilo, sudeste do Mar Mediterrâneo e da cidade de Alexandria. Naucratis foi o primeiro",
+   "depois": "Náucratis ou Naukratis (\"Comando Naval\") era uma cidade e entreposto comercial do antigo Egito, situada no braço canópico (o mais ocidental) do rio Nilo, a sudeste do mar Mediterrâneo e da cidade de Alexandria. Náucratis foi o primeiro",
+   "motivo": "parênteses vazios; inglês solto"
+  },
+  {
+   "id": "naucratis",
+   "onde": "l/0",
+   "antes": "servindo como um nexo simbiótico para o intercâmbio de arte e cultura grega e egípcia.",
+   "depois": "e serviu de ponto de encontro para o intercâmbio de arte e cultura gregas e egípcias.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "naucratis",
+   "onde": "l/1",
+   "antes": "cobrem o sítio arqueológico, o que é de grande importância. É a fonte de numerosos objetos",
+   "depois": "cobrem o sítio arqueológico, que é de grande importância: dele vieram numerosos objetos",
+   "motivo": "redação"
+  },
+  {
+   "id": "naucratis",
+   "onde": "l/2",
+   "antes": "O porto irmão de Naucratis era a cidade portuária de Heracleion, que foi descoberta em 2000.",
+   "depois": "O porto-irmão de Náucratis era a cidade portuária de Heracleion, descoberta em 2000.",
+   "motivo": "redação"
+  },
+  {
+   "id": "naucratis",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "naucratis",
+   "onde": "x/0/0",
+   "antes": "pelo menos aos tempos micênicos (1600-100 a.C.) e mais provavelmente ainda mais de volta à era proto-grego-minoica. Esta história é estritamente de comércio, pois nenhum assentamento grego permanente foi encontrado dessas culturas até hoje.",
+   "depois": "pelo menos aos tempos micênicos e, provavelmente, ainda mais atrás, à época minoica. Essa história é apenas de comércio, pois até hoje não se encontrou nenhum assentamento grego permanente dessas culturas.",
+   "motivo": "data errada cortada; tradução literal"
+  },
+  {
+   "id": "naucratis",
+   "onde": "x/1/0",
+   "antes": "contra um ex-general que se tornou rebelde pelo nome de Amasis. Embora lutando valentemente, os mercenários sofreram derrota e Amasis II tornou-se Faraó (reinou 570-526 a.C.). Amasis fechou os \"campos\" e mudou os soldados gregos para Memphis",
+   "depois": "contra um antigo general que se rebelara, chamado Amásis. Embora tenham lutado com bravura, os mercenários foram derrotados e Amásis II tornou-se faraó (reinou de 570 a 526 a.C.). Amásis fechou os \"acampamentos\" e transferiu os soldados gregos para Mênfis",
+   "motivo": "tradução literal; formas portuguesas"
+  },
+  {
+   "id": "naucratis",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoado",
+   "motivo": "tradução errada (settlement)"
+  },
+  {
+   "id": "needlework",
+   "onde": "t",
+   "antes": "Needlework",
+   "depois": "Trabalhos de agulha",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "needlework",
+   "onde": "l/0",
+   "antes": "Agulhas referem-se a costura decorativa e outros artesanatos têxteis que envolvem o uso de uma agulha. Agulhas também podem incluir artesanato têxtil relacionado como crochê (que usa um gancho), ou tatting (que usa um ônibus).",
+   "depois": "Trabalhos de agulha são a costura decorativa e outros artesanatos têxteis feitos com agulha. Podem incluir também artesanatos relacionados, como o crochê (que usa uma agulha de gancho) ou o frivolité (que usa uma navete).",
+   "motivo": "absurdo (\"agulhas\", \"ônibus\" por shuttle)"
+  },
+  {
+   "id": "needlework",
+   "onde": "l/1",
+   "antes": "Habilidades semelhantes muitas vezes se transferem bem entre diferentes variedades de bordados, como habilidade motora fina e conhecimento de fibras têxteis. Algumas das mesmas ferramentas podem ser usadas em várias variedades diferentes de bordados.",
+   "depois": "Certas habilidades, como a coordenação motora fina e o conhecimento das fibras têxteis, servem bem para diferentes tipos de trabalho de agulha. Algumas ferramentas também podem ser usadas em vários deles.",
+   "motivo": "tradução literal; repetição"
+  },
+  {
+   "id": "needlework",
+   "onde": "x/0/0",
+   "antes": "produtos de bordados foram usados para demonstrar o ideal feminino dentro da esfera doméstica. Jovens de todas as classes aprenderam vários tipos de bordados, costuras, tecelagem e colchas para seus respectivos propósitos.",
+   "depois": "os trabalhos de agulha serviam para demonstrar o ideal feminino na esfera doméstica. Moças de todas as classes aprendiam vários tipos de bordado, costura, tecelagem e acolchoado, para seus respectivos fins.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "needlework",
+   "onde": "x/0/0",
+   "antes": "Seus nós entrelaçados e formas de folhagem foram usados entre os trabalhadores da agulha e pintores, espalhados por países através de livros padrão. Arabescos islâmicos particularmente encontraram um mercado através de sua implementação em renda veneziana.",
+   "depois": "Seus nós entrelaçados e motivos de folhagem eram usados por bordadeiras e pintores e se espalharam por vários países por meio de livros de modelos. Os arabescos islâmicos encontraram mercado sobretudo na renda veneziana.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "needlework",
+   "onde": "x/0/0",
+   "antes": "Notável desta época foi o uso de samplers banda, em que longas fileiras de pontos foram praticados. Os dois pontos mais comuns eram tendas e pontos cruzados.",
+   "depois": "Destaca-se nessa época o uso de dechados em faixa, nos quais se praticavam longas fileiras de pontos. Os dois pontos mais comuns eram o ponto tenda e o ponto-cruz.",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "l/0",
+   "antes": "comumente conhecido em inglês como Druso, o Velho, foi um general e político romano. Ele era um patrício Claudian, mas sua mãe era de uma família plebeia. Ele era filho de Livia Drusilla e enteado de seu segundo marido, o imperador Augusto. Ele também era o irmão",
+   "depois": "comumente conhecido como Druso, o Velho, foi um general e político romano. Era um patrício da gente Cláudia, mas sua mãe era de família plebeia. Era filho de Lívia Drusila e enteado do segundo marido dela, o imperador Augusto. Era também irmão",
+   "motivo": "inglês solto; formas portuguesas"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "l/0",
+   "antes": "subjugando os Sicambri. Mais tarde naquele ano, ele liderou uma expedição naval contra tribos germânicas ao longo da costa do Mar do Norte, conquistando os Batavi e os Frisii, e derrotando os Chauci perto da boca do Weser. Em 11 a.C., ele conquistou os Usípetes e os Marsi, estendendo o controle romano ao Weser Superior. Em 10 a.C., ele lançou uma campanha contra os Chatti e os Sicambri, subjugando ambos. No ano seguinte, enquanto servia como cônsul, ele conquistou os Mattiaci e derrotou os Marcomanni e os Cherusci, este último perto do Elba. Suas campanhas germânicas foram interrompidas no verão de 9 a.C. por sua morte após um acidente de equitação.",
+   "depois": "subjugando os sicambros. Mais tarde naquele ano, liderou uma expedição naval contra tribos germânicas ao longo da costa do mar do Norte, conquistando os batavos e os frísios e derrotando os caúcos perto da foz do Weser. Em 11 a.C., conquistou os usípetes e os marsos, estendendo o controle romano ao alto Weser. Em 10 a.C., lançou uma campanha contra os catos e os sicambros, subjugando ambos. No ano seguinte, como cônsul, conquistou os matíacos e derrotou os marcomanos e os queruscos, estes perto do Elba. Suas campanhas germânicas foram interrompidas no verão de 9 a.C. por sua morte, depois de uma queda de cavalo.",
+   "motivo": "nomes latinos e ingleses; \"boca\" por foz"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "l/1",
+   "antes": "Sua morte desacelerou a expansão para o norte do Império Romano, e prenunciava a desastrosa Batalha da Floresta de Teutoburg.",
+   "depois": "Sua morte freou a expansão do Império Romano para o norte e prenunciou a desastrosa Batalha da Floresta de Teutoburgo.",
+   "motivo": "redação; forma portuguesa"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "l/1",
+   "antes": "As realizações de Drusus na batalha foram consideráveis. Ele lutou contra numerosos chefes germânicos em combate único, e foi provavelmente o quarto e último romano a alcançar a espólio opima (por tomar a armadura e as armas de um rei inimigo depois de derrotá-lo em combate único), embora ele morreu antes que ele pudesse ser homenageado por isso.",
+   "depois": "As façanhas de Druso em batalha foram consideráveis. Enfrentou numerosos chefes germânicos em combate singular e foi provavelmente o quarto e último romano a conquistar os spolia opima (a honra de tomar a armadura e as armas de um rei inimigo vencido em combate singular), embora tenha morrido antes de ser homenageado por isso.",
+   "motivo": "inglês solto; tradução literal; sintaxe"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "f/Nascimento",
+   "antes": "38 BC",
+   "depois": "38 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "f/Morte",
+   "antes": "9 BC (aged 29)",
+   "depois": "9 a.C. (29 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nero-claudius-drusus",
+   "onde": "f/Cônjuge",
+   "antes": "Antonia the Younger",
+   "depois": "Antônia Menor",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/0",
+   "antes": "Ele é o destinatário de vários prêmios",
+   "depois": "Recebeu vários prêmios",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/0",
+   "antes": "Conhecido por sua versatilidade como ator, o trabalho de Cage em diversos gêneros de filmes lhe rendeu um grande número de seguidores.",
+   "depois": "Conhecido pela versatilidade, Cage conquistou um grande número de fãs com trabalhos em diversos gêneros.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/1",
+   "antes": "Fast Times em Ridgemont High (1982)",
+   "depois": "Fast Times at Ridgemont High (1982)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/1",
+   "antes": "Ele recebeu sucesso crítico por seus papéis",
+   "depois": "Teve sucesso de crítica com seus papéis",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/2",
+   "antes": "Trazendo os Mortos (1999), O Homem de Família (2000)",
+   "depois": "Bringing Out the Dead (1999), The Family Man (2000)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/2",
+   "antes": "personagens dublados em The Ant Bully (2006)",
+   "depois": "dublou personagens em The Ant Bully (2006)",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/2",
+   "antes": "em Homem-Aranha: No Verso-Aranha (2018)",
+   "depois": "em Spider-Man: Into the Spider-Verse (2018)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/2",
+   "antes": "O Peso Insuportável do Talento Massivo (2022), Cenário dos Sonhos (2023)",
+   "depois": "The Unbearable Weight of Massive Talent (2022), Dream Scenario (2023)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/3",
+   "antes": "Cage é proprietária da produtora",
+   "depois": "Cage é proprietário da produtora",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "l/3",
+   "antes": "ele foi introduzido na Calçada da Fama de Hollywood em 1998. Cage também foi votada como uma das 50 maiores atrizes de todos os tempos",
+   "depois": "ganhou uma estrela na Calçada da Fama de Hollywood em 1998. Cage também foi eleito um dos 50 maiores atores de todos os tempos",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "x/0/0",
+   "antes": "em Long Beach, Califórnia, para August Coppola,",
+   "depois": "em Long Beach, Califórnia, filho de August Coppola,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "x/0/0",
+   "antes": "com alguns ingleses e escoceses do lado de seu pai",
+   "depois": "com alguma ascendência inglesa e escocesa pelo lado do pai dela",
+   "motivo": "sentido"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "x/0/0",
+   "antes": "Através de seu pai, ele é sobrinho",
+   "depois": "Por parte de pai, é sobrinho",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nicolas-cage",
+   "onde": "x/0/0",
+   "antes": "Roman Coppola e Sofia Coppola, produtor de cinema Gian-Carlo Coppola",
+   "depois": "Roman Coppola e Sofia Coppola, do produtor Gian-Carlo Coppola",
+   "motivo": "regência"
+  },
+  {
+   "id": "nightmare-alley",
+   "onde": "l/0",
+   "antes": "para que pudesse estrelar como o líder desagradável \"O Grande Stanton\", um lancho de carnaval.",
+   "depois": "para poder viver o antipático protagonista, \"O Grande Stanton\", um trapaceiro de parque de diversões.",
+   "motivo": "frase sem sentido (\"lancho\")"
+  },
+  {
+   "id": "nightmare-alley",
+   "onde": "l/1",
+   "antes": "depois foi lançado em 28 de outubro de 1947, mais tarde tendo mais seis lançamentos europeus",
+   "depois": "foi lançado em 28 de outubro de 1947 e depois teve mais seis lançamentos na Europa",
+   "motivo": "redação"
+  },
+  {
+   "id": "nightmare-alley",
+   "onde": "l/2",
+   "antes": "Como observado na faixa de comentários em DVD de Alain Silver e James Ursini, Nightmare Alley era um pouco incomum entre os filmes noir em ter estrelas de topo, equipe de produção e um orçamento relativamente grande.",
+   "depois": "Como observam Alain Silver e James Ursini no comentário em áudio do DVD, Nightmare Alley era um tanto incomum entre os filmes noir por ter grandes estrelas, uma equipe de produção de primeira e um orçamento relativamente grande.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nightmare-alley",
+   "onde": "f/Elenco",
+   "antes": "Tyrone Power Joan Blondell Coleen Gray Helen Walker",
+   "depois": "Tyrone Power, Joan Blondell, Coleen Gray, Helen Walker",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "nils-asther",
+   "onde": "l/0",
+   "antes": "conhecido como \"o macho Greta Garbo\"",
+   "depois": "conhecido como \"a Greta Garbo masculina\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nils-asther",
+   "onde": "l/0",
+   "antes": "foram produzidos na era silenciosa",
+   "depois": "foram produzidos na era do cinema mudo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nils-asther",
+   "onde": "l/0",
+   "antes": "que ele fez com o colega sueco Greta Garbo, e sua interpretação do personagem-título no controverso filme pré-Código Frank Capra, The Bitter Tea of General Yen.",
+   "depois": "que fez com a compatriota Greta Garbo, e por sua interpretação do personagem-título em The Bitter Tea of General Yen, polêmico filme de Frank Capra da era pré-Código.",
+   "motivo": "gênero; ordem das palavras"
+  },
+  {
+   "id": "nils-asther",
+   "onde": "f/Local de nascimento",
+   "antes": "Copenhaga, Dinamarca",
+   "depois": "Copenhague, Dinamarca",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "nita-naldi",
+   "onde": "l/0",
+   "antes": "como um vampiro, um tipo de personagem",
+   "depois": "como vamp, tipo de personagem",
+   "motivo": "tradução errada (vamp)"
+  },
+  {
+   "id": "nita-naldi",
+   "onde": "x/0/0",
+   "antes": "nasceu em um apartamento em Nova York para os pais irlandeses da classe trabalhadora, Julia (née Cronin) e Patrick Dooley, em 1894. Quatro de seus irmãos morreram na infância, com apenas seu irmão mais novo, Daniel Aloysius, sobrevivendo até a idade adulta.",
+   "depois": "nasceu em 1894 num apartamento em Nova York, filha de Julia (nascida Cronin) e Patrick Dooley, irlandeses de classe operária. Quatro de seus irmãos morreram na infância; só o irmão mais novo, Daniel Aloysius, chegou à idade adulta.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nita-naldi",
+   "onde": "x/1/0",
+   "antes": "Naldi foi nomeado como parte do processo de divórcio entre o milionário J. Searle Barclay, de 54 anos, e sua esposa de 16 anos. Barclay e Naldi se conheceram durante sua carreira no palco uma década antes e viveram juntos com sua irmã em Nova York desde 1920.",
+   "depois": "Naldi foi citada no processo de divórcio entre o milionário J. Searle Barclay, de 54 anos, e a mulher com quem ele era casado havia 16 anos. Barclay e Naldi tinham se conhecido uma década antes, quando ela atuava no teatro, e moravam juntos, com a irmã dela, em Nova York desde 1920.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "nita-naldi",
+   "onde": "x/1/0",
+   "antes": "Naldi, sozinho, retornou aos Estados Unidos dois anos depois e depois entrou com pedido de falência em 1934. Naldi não falou publicamente sobre Barclay até depois de sua morte em 1945.",
+   "depois": "Naldi voltou sozinha aos Estados Unidos dois anos depois e pediu falência em 1934. Só falou publicamente sobre Barclay depois da morte dele, em 1945.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "noel-neill",
+   "onde": "l/0",
+   "antes": "Homem Átomo vs. Superman (1950)",
+   "depois": "Atom Man vs. Superman (1950)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "noel-neill",
+   "onde": "l/1",
+   "antes": "Após a formatura do ensino médio em Minneapolis, Minnesota, Neill assumiu a atuação profissional e modelagem no início dos anos 1940 antes de assumir o papel de Lois Lane. Mais tarde, ela apareceu em várias produções da franquia Superman. Ela foi escalada como a mãe ou outro parente do personagem principal: Neill apareceu brevemente no filme de 1978 do Superman, na série de TV dos anos 1980 Superboy e uma participação especial no filme de 2006 Superman Returns.",
+   "depois": "Depois de concluir o ensino médio em Minneapolis, Minnesota, Neill começou a trabalhar como atriz e modelo profissional no início dos anos 1940, antes de assumir o papel de Lois Lane. Mais tarde, apareceu em várias produções da franquia Superman, nas quais foi escalada como mãe ou outra parente de personagens principais: teve uma breve aparição no filme Superman de 1978, atuou na série de TV Superboy, dos anos 1980, e fez uma participação especial em Superman Returns (2006).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "noel-neill",
+   "onde": "x/0/0",
+   "antes": "Neill se tornou uma dona de casa, depois trabalhando no departamento",
+   "depois": "Neill tornou-se dona de casa e depois trabalhou no departamento",
+   "motivo": "redação"
+  },
+  {
+   "id": "noel-neill",
+   "onde": "f/Conhecido por",
+   "antes": "Homem Átomo vs. Superman (1950) e Aventuras do Superman",
+   "depois": "Atom Man vs. Superman (1950) e Adventures of Superman",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "norman-foster",
+   "onde": "l/0",
+   "antes": "Como ator, ele era um líder em Talkies e também",
+   "depois": "Como ator, foi galã nos primeiros filmes falados e também",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "norman-foster",
+   "onde": "x/1/1",
+   "antes": "Gretchen (nome de Loretta Young, cujo nome de nascimento era Gretchen)",
+   "depois": "Gretchen (em homenagem a Loretta Young, cujo nome de batismo era Gretchen)",
+   "motivo": "redação"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "l/0",
+   "antes": "Voyager é um filme de drama americano de 1942",
+   "depois": "Now, Voyager é um drama americano de 1942",
+   "motivo": "título cortado"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "l/0",
+   "antes": "Prouty pegou emprestado o título do poema de Walt Whitman \"The Untold Want\", que diz na íntegra:",
+   "depois": "Prouty tirou o título de um poema de Walt Whitman, \"The Untold Want\".",
+   "motivo": "citação cortada"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "l/1",
+   "antes": "Em 2007, a Voyager foi selecionada para preservação no Registro Nacional de Cinema dos Estados Unidos pela Biblioteca do Congresso como sendo \"cultural, histórica ou esteticamente significativa\". O filme é o número 23 nos 100 anos da AFI... 100 paixões, uma lista das principais histórias de amor no cinema americano.",
+   "depois": "Em 2007, Now, Voyager foi selecionado pela Biblioteca do Congresso para preservação no Registro Nacional de Cinema dos Estados Unidos, por ser \"cultural, histórica ou esteticamente significativo\". O filme é o número 23 da lista 100 Years... 100 Passions, do American Film Institute (AFI), com as maiores histórias de amor do cinema americano.",
+   "motivo": "título cortado; título de lista traduzido"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "x/0/h",
+   "antes": "Recepção crítica",
+   "depois": "",
+   "motivo": "seção vazia"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "x/2/h",
+   "antes": "Home media",
+   "depois": "Lançamento em vídeo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "x/2/0",
+   "antes": "Agora, Voyager foi lançado em DVD e Blu-Ray 26 de novembro de 2019 (sob licença da Warner Bros.) pela Criterion Collection, com um lançamento anterior de DVD da Warner Bros em 29 de agosto de 2006.",
+   "depois": "Now, Voyager foi lançado em DVD e Blu-ray em 26 de novembro de 2019 pela Criterion Collection (sob licença da Warner Bros.), depois de uma edição anterior em DVD da Warner Bros., de 29 de agosto de 2006.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "now-voyager",
+   "onde": "f/Elenco",
+   "antes": "Bette Davis Paul Henreid Claude Rains Gladys Cooper",
+   "depois": "Bette Davis, Paul Henreid, Claude Rains, Gladys Cooper",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "nuremberg-chronicle",
+   "onde": "l/0",
+   "antes": "Terminado em 1493, foi originalmente escrito em latim por Hartmann Schedel, e uma versão em alemão foi traduzida por Georg Alt. É um dos livros mais bem documentados, um incunábulo, e um dos primeiros a integrar com sucesso ilustrações e textos.",
+   "depois": "Concluída em 1493, foi escrita originalmente em latim por Hartmann Schedel, e Georg Alt fez a versão em alemão. É um dos primeiros livros impressos (incunábulos) mais bem documentados e um dos primeiros a integrar com sucesso ilustrações e texto.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "nuremberg-chronicle",
+   "onde": "l/1",
+   "antes": "Estudiosos latinos referem-se a ele como o Liber Chronicarum ('Livro das Crônicas'), como esta frase aparece no índice de introdução da edição latina. Os falantes de inglês há muito se referem a ele como a Crônica de Nuremberga depois da cidade em que foi publicado. Os falantes de alemão se referem a ele como Schedelsche Weltchronic (\"A crônica do mundo de Schedel\") em homenagem ao seu autor.",
+   "depois": "Os estudiosos de latim referem-se a ela como Liber Chronicarum ('Livro das Crônicas'), expressão que aparece no índice introdutório da edição latina. Os falantes de inglês há muito a chamam de Crônica de Nuremberg, por causa da cidade em que foi publicada. Os falantes de alemão a chamam de Schedelsche Weltchronik (\"A crônica do mundo de Schedel\"), em homenagem ao autor.",
+   "motivo": "gênero; tradução literal; grafia"
+  },
+  {
+   "id": "minoan-art",
+   "onde": "l/0",
+   "antes": "jóias, vasos metálicos",
+   "depois": "joias, vasos metálicos",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "monte-hellman",
+   "onde": "l/0",
+   "antes": "e fez sua estréia na direção",
+   "depois": "e estreou na direção",
+   "motivo": "ortografia; redação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "memorial",
+  "merida-spain",
+  "messenia-ancient-region",
+  "metic",
+  "michael-eisner",
+  "military-of-ancient-rome",
+  "minoan-art",
+  "mitchell-leisen",
+  "mithraism",
+  "mohanlal",
+  "mona-freeman",
+  "monte-hellman",
+  "morocco",
+  "my-favorite-wife",
+  "naucratis",
+  "needlework",
+  "nero-claudius-drusus",
+  "nicolas-cage",
+  "nightmare-alley",
+  "nils-asther",
+  "nita-naldi",
+  "noel-neill",
+  "norman-foster",
+  "now-voyager",
+  "nuremberg-chronicle"
+ ]
+}

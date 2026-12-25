@@ -1,0 +1,947 @@
+{
+ "edicoes": [
+  {
+   "id": "holiday",
+   "onde": "l/0",
+   "antes": "é um filme de 1938 de comédia romântica de bolinho americano dirigido por George Cukor, um remake do filme de 1930 com o mesmo nome.",
+   "depois": "é uma comédia romântica maluca americana de 1938, dirigida por George Cukor, refilmagem do filme de 1930 de mesmo nome.",
+   "motivo": "termo absurdo"
+  },
+  {
+   "id": "holiday",
+   "onde": "l/1",
+   "antes": "O filme fala de um homem que se levantou de origens humildes apenas para ser dividido entre seu estilo de vida de livre pensamento e a tradição da família de sua noiva rica.",
+   "depois": "O filme conta a história de um homem de origem humilde que subiu na vida e se vê dividido entre seu modo de viver livre e as tradições da família rica de sua noiva.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "holiday",
+   "onde": "l/2",
+   "antes": "é estrelado por Katharine Hepburn e Cary Grant e apresenta Doris Nolan, Lew Ayres e Edward Everett Horton. Horton reprisou seu papel como Professor Nick Potter da versão de 1930.",
+   "depois": "é estrelado por Katharine Hepburn e Cary Grant, com Doris Nolan, Lew Ayres e Edward Everett Horton. Horton repetiu o papel do professor Nick Potter, que já fizera na versão de 1930.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "holiday",
+   "onde": "l/3",
+   "antes": "Embora Hepburn tenha sido substituta de Hope Williams na produção original da peça na Broadway, ela desempenhou o papel para apenas uma performance.",
+   "depois": "Hepburn foi substituta de Hope Williams na montagem original da peça na Broadway, mas fez o papel em apenas uma apresentação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "holiday",
+   "onde": "x/0/0",
+   "antes": "é um banqueiro de investimentos e um homem feito por si mesmo. Ele trabalhou toda a sua vida e está prestes",
+   "depois": "é um banqueiro de investimentos que se fez sozinho. Trabalhou a vida inteira e está prestes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "holiday",
+   "onde": "f/Roteiro",
+   "antes": "Donald Ogden Stewart Sidney Buchman",
+   "depois": "Donald Ogden Stewart, Sidney Buchman",
+   "motivo": "ficha"
+  },
+  {
+   "id": "holiday",
+   "onde": "f/Elenco",
+   "antes": "Katharine Hepburn Cary Grant Doris Nolan Lew Ayres Edward Everett Horton Henry Kolker Binnie Barnes Jean Dixon Henry Daniell",
+   "depois": "Katharine Hepburn, Cary Grant, Doris Nolan, Lew Ayres, Edward Everett Horton, Henry Kolker, Binnie Barnes, Jean Dixon, Henry Daniell",
+   "motivo": "ficha"
+  },
+  {
+   "id": "honky-tonk",
+   "onde": "l/0",
+   "antes": "O elenco de apoio apresenta",
+   "depois": "O elenco de apoio inclui",
+   "motivo": "tradução"
+  },
+  {
+   "id": "honky-tonk",
+   "onde": "l/0",
+   "antes": "O filme segue um corrupto e vigarista que se eleva ao poder sobre uma pequena cidade de Nevada.",
+   "depois": "O filme acompanha um vigarista que conquista o poder numa pequena cidade de Nevada.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "honky-tonk",
+   "onde": "x/0/0",
+   "antes": "Con-homem \"Candy\" Johnson e seu amigo \"Sniper\" fogem da cidade usando inteligência rápida e truques de mágica. Pegam um trem para Yellow Creek, Nevada, onde uma corrida de ouro está em andamento. A bordo, ele conhece Elizabeth Cotton, ela tem um desgosto instantâneo com ele. Quando eles chegam, Candy se diverte ao descobrir que ela é a filha de \"Juiz\" Algodão, um velho conhecido dele. Elizabeth não sabe do passado e do presente tortos do pai.",
+   "depois": "O vigarista \"Candy\" Johnson e seu amigo \"Sniper\" escapam da cidade graças à esperteza e a truques de prestidigitação. Pegam um trem para Yellow Creek, em Nevada, onde está em curso uma corrida do ouro. A bordo, Candy conhece Elizabeth Cotton, que antipatiza com ele de imediato. Ao chegarem, Candy se diverte ao descobrir que ela é filha do \"Juiz\" Cotton, um velho conhecido seu. Elizabeth não sabe do passado e do presente desonestos do pai.",
+   "motivo": "tradução literal; nome traduzido"
+  },
+  {
+   "id": "honky-tonk",
+   "onde": "x/1/0",
+   "antes": "Honky Tonk marcou o primeiro de quatro pares de Clark Gable e Lana Turner. Gable e Turner foram emparelhados novamente em algum lugar que eu vou encontrá-lo (1942). Eles fizeram dois outros filmes juntos, Homecoming (1948) e Traição (1954).",
+   "depois": "Honky Tonk foi o primeiro de quatro filmes da dupla Clark Gable e Lana Turner. Os dois voltaram a contracenar em Somewhere I'll Find You (1942) e fizeram ainda outros dois filmes juntos, Homecoming (1948) e Betrayed (1954).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "house-of-usher",
+   "onde": "l/0",
+   "antes": "O filme foi o primeiro de oito filmes de Corman/Poe e estrela Vincent Price, Myrna Fahey em seu último filme, Mark Damon e Harry Ellerbe.",
+   "depois": "Foi o primeiro de oito filmes de Corman baseados em Poe e é estrelado por Vincent Price, Myrna Fahey (em seu último filme), Mark Damon e Harry Ellerbe.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "house-of-usher",
+   "onde": "l/1",
+   "antes": "como sendo considerado \"cultural, histórico ou esteticamente significativo\"",
+   "depois": "por ser considerado \"cultural, histórica ou esteticamente significativo\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "house-of-usher",
+   "onde": "x/0/0",
+   "antes": "dizendo ao jovem que a família Usher está afligida por uma linhagem amaldiçoada que levou todos os seus antepassados à loucura e até afetou a própria mansão, fazendo com que a paisagem circundante se tornasse desolada. Roderick prevê que os males da família sejam propagados para as gerações futuras com um casamento com Madeline e desencoraja veementemente a união. Philip fica cada vez mais desesperado para levar Madeline embora; desesperado para fugir de seu irmão, ela concorda em sair com ele.",
+   "depois": "dizendo ao jovem que a família Usher carrega uma maldição hereditária que levou todos os seus antepassados à loucura e afetou até a própria mansão, tornando desolada a paisagem em volta. Roderick teme que um casamento de Madeline transmita os males da família às gerações futuras e se opõe com veemência à união. Philip está cada vez mais decidido a levar Madeline embora; ansiosa por fugir do irmão, ela concorda em partir com ele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "howard-duff",
+   "onde": "l/0",
+   "antes": "(24 de novembro de 1913, 8 de julho de 1990)",
+   "depois": "(24 de novembro de 1913 - 8 de julho de 1990)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "howard-duff",
+   "onde": "l/0",
+   "antes": "Ele também dirigiu para a televisão. Sua carreira foi marcada por acusações de deslealdade durante o susto vermelho dos anos 50.",
+   "depois": "Também dirigiu programas de televisão. Sua carreira foi prejudicada por acusações de deslealdade durante o Pânico Vermelho (a caça aos comunistas) dos anos 1950.",
+   "motivo": "termo literal"
+  },
+  {
+   "id": "howard-duff",
+   "onde": "x/1/h",
+   "antes": "Ator freelancer.",
+   "depois": "Ator independente",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "howard-duff",
+   "onde": "x/1/0",
+   "antes": "(ambos 1953), este último para Monogram Pictures, que finalmente fez Jennifer (também 1953), o segundo filme em que ele estrelou ao lado de sua esposa.",
+   "depois": "(ambos de 1953), este último pela Monogram Pictures, que depois produziu Jennifer (também de 1953), o segundo filme em que ele atuou ao lado da esposa.",
+   "motivo": "tradução (ajustado pelo conferente)"
+  },
+  {
+   "id": "hud",
+   "onde": "l/0",
+   "antes": "Com seu personagem principal um anti-herói, Hud foi mais tarde descrito como um ocidental revisionista.",
+   "depois": "Por ter um anti-herói como protagonista, Hud foi depois descrito como um faroeste revisionista.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "hud",
+   "onde": "l/1",
+   "antes": "Hud foi baleado no Texas Panhandle, incluindo Claude, Texas.",
+   "depois": "Hud foi filmado no Panhandle do Texas, inclusive na cidade de Claude.",
+   "motivo": "tradução absurda (shot = filmado)"
+  },
+  {
+   "id": "hud",
+   "onde": "l/1",
+   "antes": "um fazendeiro de gado idoso e de princípios",
+   "depois": "um velho criador de gado, homem de princípios",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hud",
+   "onde": "l/1",
+   "antes": "forçado a escolher qual personagem seguir",
+   "depois": "obrigado a escolher qual dos dois seguir como exemplo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hud",
+   "onde": "l/2",
+   "antes": "Foi indicado para sete Oscars, vencendo três;",
+   "depois": "Foi indicado a sete Oscars e ganhou três:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hud",
+   "onde": "l/2",
+   "antes": "O uso de contraste de Howe para criar espaço e sua seleção de preto e branco foi aclamado pelos críticos. Em revisões posteriores, o filme recebeu elogios adicionais.",
+   "depois": "O uso do contraste por Howe para criar a sensação de espaço e sua opção pelo preto e branco foram aclamados pela crítica. Em avaliações posteriores, o filme recebeu ainda mais elogios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hud",
+   "onde": "f/Produção",
+   "antes": "Irving Ravetch Martin Ritt",
+   "depois": "Irving Ravetch, Martin Ritt",
+   "motivo": "ficha"
+  },
+  {
+   "id": "hud",
+   "onde": "f/Roteiro",
+   "antes": "Irving Ravetch Harriet Frank Jr.",
+   "depois": "Irving Ravetch, Harriet Frank Jr.",
+   "motivo": "ficha"
+  },
+  {
+   "id": "hud",
+   "onde": "f/Elenco",
+   "antes": "Paul Newman Melvyn Douglas Patricia Neal Brandon deWilde",
+   "depois": "Paul Newman, Melvyn Douglas, Patricia Neal, Brandon deWilde",
+   "motivo": "ficha"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "l/0",
+   "antes": "é um filme de fantasia de comédia romântica de 1942",
+   "depois": "é um filme de comédia romântica e fantasia de 1942",
+   "motivo": "tradução (ajustado pelo conferente)"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "l/0",
+   "antes": "como a bruxa titular cujo plano de vingança dá errado, com Fredric March como seu papel.",
+   "depois": "no papel da bruxa do título, cujo plano de vingança dá errado, e Fredric March como seu par.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "l/0",
+   "antes": "O roteiro de Robert Pirosh e Marc Connelly e outros escritores não creditados, incluindo Dalton Trumbo, é baseado no romance A Feiticeira Apaixonada de Thorne Smith, que morreu antes que ele pudesse terminá-lo; foi concluído por Norman H. Matson e publicado em 1941.",
+   "depois": "O roteiro, de Robert Pirosh e Marc Connelly e de outros autores não creditados, entre eles Dalton Trumbo, baseia-se no romance The Passionate Witch, de Thorne Smith, que morreu antes de terminá-lo; o livro foi concluído por Norman H. Matson e publicado em 1941.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "x/0/0",
+   "antes": "Suas cinzas estão enterradas sob uma árvore",
+   "depois": "Suas cinzas são enterradas sob uma árvore",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "x/0/0",
+   "antes": "condenando-os sempre a se casar",
+   "depois": "condenando-os a sempre se casar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-married-a-witch",
+   "onde": "x/1/0",
+   "antes": "Seus papéis incluíam um romance inacabado intitulado A Feiticeira Apaixonada. Então três quartos completos, sua resolução foi escrita por seu amigo Norman Matson e foi publicada em julho de 1941.",
+   "depois": "Entre os manuscritos que deixou havia um romance inacabado, The Passionate Witch. Com três quartos já escritos, o livro foi concluído por seu amigo Norman Matson e publicado em julho de 1941.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "l/0",
+   "antes": "(em sua estréia na direção)",
+   "depois": "(em sua estreia na direção)",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "l/0",
+   "antes": "Co-escrito e produzido pelo produtor de filmes cult Herman Cohen,",
+   "depois": "Coescrito e produzido por Herman Cohen, produtor de filmes cult,",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "l/1",
+   "antes": "como um duplo filme com Invasion of the Saucer Men. O lançamento incluiu o slogan, \"Nós te damos para ver a imagem mais incrível do nosso tempo!\"",
+   "depois": "em sessão dupla com Invasion of the Saucer Men. A divulgação trazia o slogan \"Desafiamos você a ver o filme mais incrível do nosso tempo!\"",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "x/0/0",
+   "antes": "um adolescente problemático no Rockdale High, tem um temperamento curto que o coloca em inúmeras lutas.",
+   "depois": "um adolescente problemático do colégio Rockdale High, tem pavio curto, o que o leva a inúmeras brigas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "x/0/0",
+   "antes": "que trabalha na fábrica de aviões,",
+   "depois": "que trabalha na fábrica de aviões local,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "x/0/0",
+   "antes": "uma velha casa onde adolescentes saem,",
+   "depois": "uma velha casa onde os adolescentes se reúnem,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "f/Elenco",
+   "antes": "Michael Landon Whit Bissell Yvonne Lime",
+   "depois": "Michael Landon, Whit Bissell, Yvonne Lime",
+   "motivo": "ficha"
+  },
+  {
+   "id": "in-old-california",
+   "onde": "l/0",
+   "antes": "Em Old California é um filme americano de 1942 dirigido por William C. McGann estrelado por",
+   "depois": "In Old California é um filme americano de 1942, dirigido por William C. McGann e estrelado por",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "in-old-california",
+   "onde": "x/0/0",
+   "antes": "e visita um barquinho enquanto espera por um barco fluvial. Os moradores zombam de seu traje oriental e de suas maneiras educadas",
+   "depois": "e entra num bar enquanto espera por um barco fluvial. Os frequentadores zombam de suas roupas de gente da Costa Leste e de suas maneiras educadas",
+   "motivo": "termo absurdo (ajustado pelo conferente)"
+  },
+  {
+   "id": "in-old-california",
+   "onde": "x/0/0",
+   "antes": "Quando Kegs McKeever vem em fúria por causa da dor de dente, Tom consegue tratá-lo para o alívio daqueles no bar. A caminho do barco, ele leva a cantora Lacey Miller através de uma poça de lama irritando seu noivo Britt Dawson que bate em Tom. Tom não retalia, mas dobra outra moeda antes de dar a um garoto que recuperou seu chapéu. Britt decide não levar a briga mais longe. Kegs se junta a Craig no barco do rio.",
+   "depois": "Quando Kegs McKeever chega furioso por causa de uma dor de dente, Tom consegue tratá-lo, para alívio dos presentes. A caminho do barco, ele carrega a cantora Lacey Miller por cima de uma poça de lama, irritando o noivo dela, Britt Dawson, que dá um soco em Tom. Tom não revida, mas dobra outra moeda antes de dá-la a um garoto que tinha recuperado seu chapéu. Britt decide não levar a briga adiante. Kegs acompanha Craig no barco fluvial.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "in-old-california",
+   "onde": "f/Elenco",
+   "antes": "John Wayne Binnie Barnes Albert Dekker Helen Parrish Patsy Kelly Edgar Kennedy Dick Purcell",
+   "depois": "John Wayne, Binnie Barnes, Albert Dekker, Helen Parrish, Patsy Kelly, Edgar Kennedy, Dick Purcell",
+   "motivo": "ficha"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "l/0",
+   "antes": "Invasão dos Homens do Sabre (título britânico: Invasão das Criaturas do Inferno; título provisório: Spacemen Saturday Night), é um filme de ficção científica/comédia de 1957,",
+   "depois": "Invasion of the Saucer Men (no Reino Unido, Invasion of the Hell Creatures; título provisório: Spacemen Saturday Night) é um filme de comédia e ficção científica de 1957,",
+   "motivo": "título traduzido de forma absurda (ajustado pelo conferente)"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "l/0",
+   "antes": "Efeitos especiais foram feitos por Howard A. Anderson e Alex Weldon, e Don Ament foi diretor de arte.",
+   "depois": "Os efeitos especiais ficaram a cargo de Howard A. Anderson e Alex Weldon, e Don Ament foi o diretor de arte.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "l/1",
+   "antes": "Invasão dos Homens Sacerdotais foi lançada como um duplo recurso com",
+   "depois": "Invasion of the Saucer Men foi lançado em sessão dupla com",
+   "motivo": "título absurdo"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "x/0/0",
+   "antes": "Um casal adolescente, Johnny Carter e Joan Hayden, enquanto dirigem para a pista de seu amante local sem os faróis, acidentalmente atropelam um dos homenzinhos verdes do disco.",
+   "depois": "Um casal de adolescentes, Johnny Carter e Joan Hayden, dirigindo de faróis apagados rumo ao recanto dos namorados da cidade, atropela por acidente um dos homenzinhos verdes do disco.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "f/Produção",
+   "antes": "Robert J. Gurney Jr. James H. Nicholson Samuel Z. Arkoff",
+   "depois": "Robert J. Gurney Jr., James H. Nicholson, Samuel Z. Arkoff",
+   "motivo": "ficha"
+  },
+  {
+   "id": "invasion-of-the-saucer-men",
+   "onde": "f/Elenco",
+   "antes": "Stephen Terrell Gloria Castillo Frank Gorshin Raymond Hatton Lyn Osborn",
+   "depois": "Stephen Terrell, Gloria Castillo, Frank Gorshin, Raymond Hatton, Lyn Osborn",
+   "motivo": "ficha"
+  },
+  {
+   "id": "ischia",
+   "onde": "l/0",
+   "antes": "É a maior das Ilhas Phlegrean. Embora habitada desde a Idade do Bronze, como um empório grego foi fundada no século VIII ou 9 a.C., e conhecido como é, Pithekoūsai.",
+   "depois": "É a maior das Ilhas Flégreas. Habitada desde a Idade do Bronze, foi fundada como entreposto comercial grego no século 8 ou 9 a.C., com o nome de Pithekoūsai.",
+   "motivo": "lixo e grafia"
+  },
+  {
+   "id": "ischia",
+   "onde": "l/1",
+   "antes": "Com uma forma trapezoidal, mede aproximadamente de leste a oeste e de norte a sul e tem cerca de costa e uma área de superfície de. É quase inteiramente montanhoso, o pico mais alto é o Monte Epomeo, em.",
+   "depois": "De forma aproximadamente trapezoidal, mede cerca de 10 km de leste a oeste e 7 km de norte a sul, tem cerca de 34 km de costa e uma área de 47 km². É quase toda montanhosa; o ponto mais alto é o Monte Epomeo, com 788 metros.",
+   "motivo": "números perdidos (conferido na base); números confirmados na base pelo conferente"
+  },
+  {
+   "id": "ischia",
+   "onde": "l/2",
+   "antes": "com 61,727 habitantes a partir de 2026,",
+   "depois": "com 61.727 habitantes em 2026,",
+   "motivo": "número e tradução"
+  },
+  {
+   "id": "ischia",
+   "onde": "x/0/0",
+   "antes": "Os gregos chamavam sua colônia na ilha Pithekoussai (é), da qual",
+   "depois": "Os gregos chamavam sua colônia na ilha de Pithekoussai, de onde",
+   "motivo": "lixo"
+  },
+  {
+   "id": "ischia",
+   "onde": "x/0/0",
+   "antes": "habitantes das ilhas Phlegraean transformadas por Zeus em macacos",
+   "depois": "habitantes das Ilhas Flégreas transformados por Zeus em macacos",
+   "motivo": "grafia e concordância"
+  },
+  {
+   "id": "ischia",
+   "onde": "x/0/0",
+   "antes": "deriva o nome da palavra é (amphora), uma teoria apoiada por achados arqueológicos que testemunham a produção greco-italica",
+   "depois": "deriva o nome da palavra grega pithos (ânfora), teoria apoiada por achados arqueológicos que atestam a produção greco-itálica",
+   "motivo": "lixo (conferido na base)"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/0",
+   "antes": "Island of Lost Souls é um filme de terror americano de ficção científica de 1932",
+   "depois": "Island of Lost Souls (no Brasil, A Ilha do Dr. Moreau) é um filme americano de terror e ficção científica de 1932",
+   "motivo": "título brasileiro (pt.wikipedia); confirmado pelo conferente na pt.wikipedia"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/0",
+   "antes": "Ilha das Almas Perdidas é sobre Edward Parker (Arlen)",
+   "depois": "O filme conta a história de Edward Parker (Arlen)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/0",
+   "antes": "Moreau o apresenta a Lota (Burke), que desconhece Parker, é parte-pantera. É revelado que todos os habitantes da ilha são os resultados das experiências de Moreau para criar humanos a partir de animais. Moreau tenta convencer Lota a transar com Parker para que ele possa continuar seus experimentos.",
+   "depois": "Moreau o apresenta a Lota (Burke), que, sem que Parker saiba, é meio pantera. Descobre-se que todos os habitantes da ilha são resultado das experiências de Moreau para criar humanos a partir de animais. Moreau tenta fazer com que Lota e Parker se unam, para levar adiante seus experimentos.",
+   "motivo": "frase sem sentido; registro"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/1",
+   "antes": "O filme é o seguimento da Paramount ao filme de terror de sucesso Dr. Jekyll e Sr. Hyde (1931).",
+   "depois": "O filme foi a aposta seguinte da Paramount depois do sucesso de terror Dr. Jekyll and Mr. Hyde (1931).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/1",
+   "antes": "Enquanto a Paramount convidou o ator Charles Laughton para Hollywood, eles não tinham o filme preparado para ele, levando-o a trabalhar em outros projetos em 1932. Para o papel de Lota, a Mulher-Pantera, um concurso foi realizado nos Estados Unidos para lançar um ator desconhecido para o filme. De milhares de candidatos, o grupo final foi Lona Andre, Gail Patrick, Verna Hillie, e a vencedora Kathleen Burke. A Ilha das Almas Perdidas começou a ser produzida em 1 de outubro de 1932.",
+   "depois": "Embora a Paramount tivesse levado Charles Laughton para Hollywood, o estúdio não tinha o filme pronto para ele, e o ator fez outros trabalhos em 1932. Para o papel de Lota, a Mulher-Pantera, foi realizado um concurso nos Estados Unidos para escolher uma atriz desconhecida. Entre milhares de candidatas, as finalistas foram Lona Andre, Gail Patrick, Verna Hillie e a vencedora, Kathleen Burke. As filmagens começaram em 1º de outubro de 1932.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/1",
+   "antes": "Durante a produção, Bela Lugosi se juntou ao elenco, tendo declarado falência durante o mesmo mês.",
+   "depois": "Durante a produção, Bela Lugosi entrou no elenco; naquele mesmo mês, ele havia declarado falência.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/2",
+   "antes": "Ilha das Almas Perdidas foi lançado em dezembro de 1932. Desde então, várias formas editadas foram liberadas com várias edições para remover diálogos e cenas envolvendo o Dr. Moreau.",
+   "depois": "O filme foi lançado em dezembro de 1932. Desde então, circularam várias versões com cortes de diálogos e cenas do Dr. Moreau.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "island-of-lost-souls",
+   "onde": "l/2",
+   "antes": "Os lançamentos de teatro, televisão e home video foram muitas vezes truncados até o lançamento de 2011 pela Criterion Collection, que foi descrita pelo presidente da empresa como uma das restaurações mais difíceis que eles fizeram. A recepção crítica contemporânea foi mista, observando a natureza horrível do filme. Revisões retrospectivas têm sido positivas e muitas vezes elogiaram a performance de Laughton; algumas críticas elogiaram a cinematografia, enquanto outras notaram os temas perturbadores do filme.",
+   "depois": "As exibições em cinema e televisão e as edições em vídeo doméstico muitas vezes saíam cortadas, até a edição de 2011 da Criterion Collection, que o presidente da empresa descreveu como uma das restaurações mais difíceis que já haviam feito. Na época do lançamento, a crítica se dividiu e destacou o caráter horripilante do filme. As avaliações posteriores têm sido positivas e muitas vezes elogiam a atuação de Laughton; algumas destacam a fotografia, e outras, os temas perturbadores do filme.",
+   "motivo": "falsos cognatos"
+  },
+  {
+   "id": "j-gordon-edwards",
+   "onde": "l/0",
+   "antes": "foi um canadense nascido diretor de cinema, produtor e escritor que começou sua carreira como ator e diretor de palco.",
+   "depois": "foi um diretor de cinema, produtor e roteirista nascido no Canadá, que começou a carreira como ator e diretor de teatro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "j-gordon-edwards",
+   "onde": "x/0/0",
+   "antes": "filho de pais de ascendência escocesa-francesa. Ele fez sua estréia na direção com o filme de 1914 St. Elmo.",
+   "depois": "filho de pais de ascendência escocesa e francesa. Estreou como diretor de cinema com o filme St. Elmo, de 1914.",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "l/0",
+   "antes": "(é, enterrado em 3 de fevereiro de 1679)",
+   "depois": "(c. 1626 - sepultado em 3 de fevereiro de 1679)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "x/0/0",
+   "antes": "Steen nasceu em Leiden, uma cidade no sul da Holanda, onde sua família católica abastada era cervejeira que dirigia a taberna The Red Halbert por duas gerações. O pai de Steen até mesmo lhe arrendou uma cervejaria em Delft, dos anos 1654 até 1657.",
+   "depois": "Steen nasceu em Leiden, cidade da província da Holanda do Sul, onde sua abastada família católica, de cervejeiros, mantinha havia duas gerações a taberna Alabarda Vermelha. O pai chegou a arrendar para ele uma cervejaria em Delft, de 1654 a 1657.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "x/0/0",
+   "antes": "frequentou a escola latina e se tornou um estudante em Leiden.",
+   "depois": "frequentou a escola latina e depois foi estudante em Leiden.",
+   "motivo": "tradução (ajustado pelo conferente)"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "x/0/0",
+   "antes": "fontes contemporâneas nos dizem que ele recebeu",
+   "depois": "fontes da época indicam que ele recebeu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "x/0/0",
+   "antes": "Influências de Knupfer podem ser encontradas no uso de composição e cor de Steen.",
+   "depois": "A influência de Knupfer aparece na composição e no uso da cor de Steen.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "x/1/0",
+   "antes": "escreveu Os Comediantes no trabalho de Jan Steen e seus Contemporâneos, que revelaram que uma grande influência no trabalho de Jan Steen foi a guilda dos Retóricos ou Rederijkers e seus empreendimentos teatrais.",
+   "depois": "escreveu um estudo sobre os comediantes na obra de Jan Steen e de seus contemporâneos, o qual mostrou que uma grande influência na obra do pintor foram as sociedades de retóricos (rederijkers) e suas atividades teatrais.",
+   "motivo": "título inventado; tradução"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "f/Morte",
+   "antes": "buried 3 de fevereiro de 1679 (aged 52–53)",
+   "depois": "Sepultado em 3 de fevereiro de 1679 (52 ou 53 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jan-steen",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "ficha"
+  },
+  {
+   "id": "jane-frazee",
+   "onde": "l/0",
+   "antes": "Mary Jane Frehse (18 de julho de 1915",
+   "depois": "Jane Frazee (nascida Mary Jane Frehse; 18 de julho de 1915",
+   "motivo": "nome artístico"
+  },
+  {
+   "id": "jane-frazee",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "jane-frazee",
+   "onde": "x/0/0",
+   "antes": "Frazee casou com Whitey Christensen, um duplo de Roy Rogers,",
+   "depois": "Frazee casou-se com Whitey Christensen, dublê de Roy Rogers,",
+   "motivo": "termo"
+  },
+  {
+   "id": "jane-frazee",
+   "onde": "f/Local de nascimento",
+   "antes": "São Paulo, Minnesota, EUA",
+   "depois": "Saint Paul, Minnesota, EUA",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "jane-frazee",
+   "onde": "f/Cônjuge",
+   "antes": "Glenn Tryon, Whitey Christensen (m. 1948; div. 19??), David Hugh Leatherman (m. 1957; div. 19??)",
+   "depois": "Glenn Tryon, Whitey Christensen, David Hugh Leatherman",
+   "motivo": "lixo"
+  },
+  {
+   "id": "jane-powell",
+   "onde": "l/0",
+   "antes": "Com sua voz soprano e imagem de garota ao lado, Powell apareceu em filmes, televisão e no palco, atuando nos musicais A Date with Judy (1948), Casamento Real (1951),",
+   "depois": "Com sua voz de soprano e sua imagem de \"moça da casa ao lado\", Powell atuou no cinema, na televisão e no teatro, e estrelou os musicais A Date with Judy (1948), Royal Wedding (1951),",
+   "motivo": "tradução; título traduzido literalmente"
+  },
+  {
+   "id": "jane-powell",
+   "onde": "l/1",
+   "antes": "e aparições na televisão em papéis de convidado em The Love Boat (1981-1982) e a sitcom Growing Pains (1988-1992). Ela era uma veterana da Era de Ouro de Hollywood.",
+   "depois": "e participações especiais na televisão em The Love Boat (1981-1982) e na sitcom Growing Pains (1988-1992). Foi uma das veteranas da Era de Ouro de Hollywood.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-powell",
+   "onde": "l/2",
+   "antes": "Powell estrelou em produções off-Broadway de Avow e Bounce em 2000.",
+   "depois": "Em 2000, Powell atuou nas montagens off-Broadway de Avow e Bounce.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-powell",
+   "onde": "l/3",
+   "antes": "atuando como vocalista com eles em sua cidade natal compartilhada de Portland. Ela apareceu em produções teatrais locais em Wilton, Connecticut, antes de sua morte.",
+   "depois": "cantando com ele em Portland, cidade natal dela e do grupo. Antes de morrer, atuou em montagens teatrais locais em Wilton, Connecticut.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-powell",
+   "onde": "f/Conhecido por",
+   "antes": "Sete Noivas para Sete Irmãos, Um Encontro com Judy, Casamento Real, Bater no Deck",
+   "depois": "Sete Noivas para Sete Irmãos, A Date with Judy, Royal Wedding, Hit the Deck",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "janis-paige",
+   "onde": "l/1",
+   "antes": "onde se tornou cantora na Cantina de Hollywood durante a Segunda Guerra Mundial, além de se passar por modelo.",
+   "depois": "onde se tornou cantora da Hollywood Canteen durante a Segunda Guerra Mundial, além de trabalhar como modelo.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "janis-paige",
+   "onde": "l/2",
+   "antes": "embora ela mais tarde deixou o estúdio para prosseguir com o trabalho de teatro ao vivo, aparecendo em uma série de shows da Broadway.",
+   "depois": "embora mais tarde tenha deixado o estúdio para se dedicar ao teatro, atuando em vários espetáculos da Broadway.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "janis-paige",
+   "onde": "l/2",
+   "antes": "bem como estrelando em sua própria sitcom It's Always Jan.",
+   "depois": "e estrelou sua própria sitcom, It's Always Jan.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "janis-paige",
+   "onde": "f/Conhecido por",
+   "antes": "Jogo de pijama, é sempre Jan",
+   "depois": "The Pajama Game, It's Always Jan",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "jean-baptiste-camille-corot",
+   "onde": "l/0",
+   "antes": "foi uma pintora francesa de paisagens e retratos, bem como uma gráfica em gravura. Uma figura fundamental na pintura de paisagem, sua vasta produção simultaneamente referenciava a tradição neoclássica e antecipou as inovações do impressionismo.",
+   "depois": "foi um pintor francês de paisagens e retratos, além de gravador. Figura fundamental da pintura de paisagem, sua vasta produção remete à tradição neoclássica e, ao mesmo tempo, antecipa as inovações do impressionismo.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "jean-baptiste-camille-corot",
+   "onde": "x/0/0",
+   "antes": "Jean-Baptiste-Camille Corot nasceu em Paris em 16 de julho de 1796 em uma casa na 125 Rue du Bac, agora demolida. Sua família era burguesa, seu pai era um fabricante de perucas e sua mãe, Marie-Françoise Corot, um milionário, e ao contrário da experiência de alguns de seus colegas artísticos, ao longo de sua vida ele nunca sentiu a falta de dinheiro, como seus pais fizeram bons investimentos e administraram bem seus negócios. Depois que seus pais se casaram, compraram a loja de produtos de mineração onde sua mãe trabalhava e seu pai desistiu de sua carreira como fabricante de perucas para administrar o lado comercial da loja. A loja era um destino famoso para os parisienses da moda e dava à família uma excelente renda. Corot foi o segundo de três filhos nascidos da família, que viveram acima de sua loja durante esses anos.",
+   "depois": "Jean-Baptiste-Camille Corot nasceu em Paris em 16 de julho de 1796, numa casa do número 125 da Rue du Bac, hoje demolida. Sua família era burguesa: o pai era fabricante de perucas e a mãe, Marie-Françoise Corot, modista (chapeleira). Ao contrário de alguns colegas artistas, ele nunca passou falta de dinheiro na vida, pois os pais fizeram bons investimentos e administraram bem seus negócios. Depois de se casarem, os pais compraram a loja de chapéus onde a mãe trabalhava, e o pai deixou o ofício de fabricante de perucas para cuidar da parte comercial. A loja era muito procurada pelos parisienses elegantes e dava à família uma excelente renda. Corot foi o segundo dos três filhos do casal, que nesses anos morava em cima da loja.",
+   "motivo": "falso cognato absurdo (milliner = modista) (ajustado pelo conferente)"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "l/0",
+   "antes": "Fouquet (é 481) foi um pintor",
+   "depois": "Fouquet (c. 1420 - 1481) foi um pintor",
+   "motivo": "lixo (datas conferidas na base)"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "l/0",
+   "antes": "Mestre em pintura de painéis e iluminação de manuscritos, e aparente inventor da miniatura do retrato,",
+   "depois": "Mestre da pintura sobre painel e da iluminura de manuscritos, e aparentemente o inventor do retrato em miniatura,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "l/1",
+   "antes": "Embora tenha sido há muito tempo considerado um aprendiz do chamado Mestre Bedford de Paris, agora é sugerido que ele possa ter estudado sob o Mestre Juvenal em Nantes, cujas obras foram anteriormente assumidas como sendo as primeiras obras de Fouquet.",
+   "depois": "Embora por muito tempo tenha sido considerado aprendiz do chamado Mestre de Bedford, em Paris, hoje se sugere que ele possa ter estudado com o Mestre de Jouvenel, em Nantes, cujas obras antes eram tidas como as primeiras de Fouquet.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "l/1",
+   "antes": "onde ele contou os reis Carlos VII e seu sucessor Luís XI entre seus muitos patronos.",
+   "depois": "onde teve entre seus muitos patronos os reis Carlos VII e seu sucessor, Luís XI.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "x/0/0",
+   "antes": "O retrato sobrevive apenas em cópias de muito mais tarde.",
+   "depois": "O retrato só sobrevive em cópias muito posteriores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "l/0",
+   "antes": "(nascido Jean Shirley Verhagen;",
+   "depois": "(nascida Jean Shirley Verhagen;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "l/0",
+   "antes": "e por três Primetime Emmy Awards por interpretar Margaret Williams nas três primeiras temporadas (1953-1956) da sitcom de televisão The Danny Thomas Show (quando intitulado como Make Room for Daddy). Ela também era conhecida por seu papel como Doll Conovan no filme clássico noir The Asphalt Jungle (1950).",
+   "depois": "e a três prêmios Emmy por interpretar Margaret Williams nas três primeiras temporadas (1953-1956) da sitcom The Danny Thomas Show (que então se chamava Make Room for Daddy). Também ficou conhecida pelo papel de Doll Conovan no clássico filme noir The Asphalt Jungle (1950).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "x/0/0",
+   "antes": "em Chicago, Illinois, de Christian Verhagen, um imigrante holandês, e Marie, sua esposa nascida em Chicago.",
+   "depois": "em Chicago, Illinois, filha de Christian Verhagen, imigrante holandês, e de sua mulher, Marie, nascida em Chicago.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "x/1/0",
+   "antes": "Jean Hagen casou com o ator Tom Seidel",
+   "depois": "Jean Hagen casou-se com o ator Tom Seidel",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "x/1/0",
+   "antes": "Ele originou o papel do Dr. Sanderson na peça Harvey.",
+   "depois": "Ele criou o papel do Dr. Sanderson na montagem original da peça Harvey.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hagen",
+   "onde": "x/1/0",
+   "antes": "ganhou a custódia de seus filhos para dissuadi-la de beber. O alcoolismo de Hagen, em vez disso, se tornou mais grave.",
+   "depois": "ganhou a guarda dos filhos, na tentativa de fazê-la parar de beber. Em vez disso, o alcoolismo de Hagen se agravou.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jerome-cowan",
+   "onde": "x/1/0",
+   "antes": "A estréia de Cowan",
+   "depois": "A estreia de Cowan",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "jerome-cowan",
+   "onde": "x/1/0",
+   "antes": "Frankie e Johnnie (1930)",
+   "depois": "Frankie and Johnnie (1930)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "jerome-cowan",
+   "onde": "x/2/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "jerome-cowan",
+   "onde": "x/2/0",
+   "antes": "Cowan foi visto por Samuel Goldwyn e recebeu um contrato de filme, seu primeiro filme foi Amado Inimigo.",
+   "depois": "Cowan foi descoberto por Samuel Goldwyn e ganhou um contrato no cinema; seu primeiro filme foi Beloved Enemy.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "jerome-cowan",
+   "onde": "f/Anos de atividade",
+   "antes": "1923–1959 (stage) 1936–1971 (film)",
+   "depois": "1923–1959 (teatro), 1936–1971 (cinema)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jock-mahoney",
+   "onde": "l/0",
+   "antes": "Ele estrelou em duas séries de ação e aventura",
+   "depois": "Estrelou duas séries de ação e aventura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jock-mahoney",
+   "onde": "l/0",
+   "antes": "e foi associado em várias capacidades com várias outras produções de Tarzan.",
+   "depois": "e participou, em diversas funções, de várias outras produções de Tarzan.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jock-mahoney",
+   "onde": "x/0/0",
+   "antes": "mas desistiu de se alistar no Corpo de Fuzileiros Navais dos Estados Unidos quando a Segunda Guerra Mundial começou.",
+   "depois": "mas abandonou os estudos para se alistar no Corpo de Fuzileiros Navais dos Estados Unidos quando a Segunda Guerra Mundial começou.",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/0",
+   "antes": "(nascido em 19 de novembro de 1962)",
+   "depois": "(nascida em 19 de novembro de 1962)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/0",
+   "antes": "três BAFTA Awards, quatro Globos de Ouro, um Emmy Primetime, o Cecil B. DeMille Award, e a Palme d'Or Honorária.",
+   "depois": "três prêmios BAFTA, quatro Globos de Ouro, um Emmy, o prêmio Cecil B. DeMille e a Palma de Ouro honorária.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/1",
+   "antes": "Ela apareceu no drama de comédia de Martin Scorsese, Alice Doesn't Live Here Anymore (1974) e foi indicada ao Oscar de Melhor Atriz Coadjuvante por seu papel como uma prostituta de 12 anos em seu Taxi Driver (1976).",
+   "depois": "Atuou na comédia dramática de Martin Scorsese Alice Doesn't Live Here Anymore (1974) e foi indicada ao Oscar de Melhor Atriz Coadjuvante pelo papel de uma prostituta de 12 anos em Taxi Driver (1976), também de Scorsese.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/2",
+   "antes": "Outros filmes iniciais incluem Tom Sawyer (1973) e Bugsy Malone (1976). Depois de frequentar a Universidade de Yale, Foster fez a transição para papéis principais maduros",
+   "depois": "Entre seus primeiros filmes estão também Tom Sawyer (1973) e Bugsy Malone (1976). Depois de estudar na Universidade de Yale, Foster passou a papéis adultos de protagonista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/2",
+   "antes": "Ela também foi indicada para Nell (1994) e Nyad (2023).",
+   "depois": "Também foi indicada ao Oscar por Nell (1994) e Nyad (2023).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/2",
+   "antes": "pela qual ela ganhou um Primetime Emmy Award e Globo de Ouro Award.",
+   "depois": "pela qual ganhou um Emmy e um Globo de Ouro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "l/3",
+   "antes": "\"Lesbian Request Negado\"",
+   "depois": "\"Lesbian Request Denied\"",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "jodie-foster",
+   "onde": "f/Altura",
+   "antes": "5'3\"",
+   "depois": "1,60 m",
+   "motivo": "medida inglesa"
+  },
+  {
+   "id": "john-emerson",
+   "onde": "l/0",
+   "antes": "Emerson foi casado com Anita Loos de 15 de junho de 1919, até sua morte, e antes disso o casal havia trabalhado juntos como uma equipe de roteiristas para filmes. Eles continuariam a ser creditados em conjunto, mesmo quando Loos buscasse projetos independentes.",
+   "depois": "Foi casado com Anita Loos de 15 de junho de 1919 até morrer; antes disso, os dois já trabalhavam juntos como dupla de roteiristas de cinema. Continuaram a ser creditados em conjunto mesmo quando Loos se dedicava a projetos próprios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-lund",
+   "onde": "l/1",
+   "antes": "De acordo com um obituário, sua carreira cinematográfica foi cortada a um padrão familiar: o jovem ator importado para Hollywood depois de um grande sucesso na Broadway começa interpretando o cara bonito que pega a garota, depois desce gradualmente para ser o líder masculino em westerns menores e, ocasionalmente, em grandes filmes, sendo o cara bonito que não recebe a garota porque ele não tem a centelha do herói que faz.",
+   "depois": "Segundo um obituário, sua carreira no cinema seguiu um padrão conhecido: o jovem ator levado a Hollywood depois de um grande sucesso na Broadway começa como o galã que fica com a mocinha e depois desce aos poucos a protagonista de faroestes menores e, de vez em quando, aparece em grandes filmes como o bonitão que não fica com a mocinha, por lhe faltar a centelha do herói.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "john-lund",
+   "onde": "x/0/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/0",
+   "antes": "Começou a atuar na televisão antes de se tornar um líder em filmes. Seus prêmios incluem um Emmy Primetime, três Globos de Ouro e uma Palma de Ouro Honorária, além de indicações para dois Oscars, um Oscar da Academia Britânica e três Ator Awards.",
+   "depois": "Começou a atuar na televisão antes de se tornar astro do cinema. Entre seus prêmios estão um Emmy, três Globos de Ouro e uma Palma de Ouro honorária, além de indicações a dois Oscars, a um BAFTA e a três Actor Awards (o prêmio do Sindicato dos Atores).",
+   "motivo": "termo literal"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/1",
+   "antes": "seguido por uma performance de apoio em Carrie (1976) e, em seguida, papéis principais em",
+   "depois": "seguida de um papel coadjuvante em Carrie (1976) e de papéis principais em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/1",
+   "antes": "Ele ganhou indicações para o Oscar de Melhor Ator",
+   "depois": "Foi indicado ao Oscar de Melhor Ator",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/2",
+   "antes": "Travolta voltou para a televisão retratando o advogado Robert Shapiro na série The People v. O. J. Simpson: História do Crime Americano. Ele recebeu um Emmy Award como produtor, bem como indicações para um Primetime Emmy Award de Melhor Ator Coadjuvante em Série Limitada ou Filme.",
+   "depois": "Travolta voltou à televisão no papel do advogado Robert Shapiro na série The People v. O. J. Simpson: American Crime Story. Ganhou um Emmy como produtor da série, além de uma indicação ao Emmy de Melhor Ator Coadjuvante em Série Limitada ou Filme.",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/3",
+   "antes": "Fora da atuação, Travolta lançou nove álbuns, incluindo quatro singles que foram para o Top 40 da Billboard Hot 100. Seus álbuns normalmente acompanham filmes que ele estrelou,",
+   "depois": "Fora da atuação, Travolta lançou nove álbuns e teve quatro singles entre os 40 mais da parada Billboard Hot 100. Seus álbuns em geral acompanham filmes que ele estrelou,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/3",
+   "antes": "que liderou a Billboard 200. Travolta também é piloto particular.",
+   "depois": "que chegou ao topo da parada Billboard 200. Travolta também é piloto de avião.",
+   "motivo": "tradução"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "howard-duff",
+   "onde": "x/1/0",
+   "problema": "'e também apareceu em Spaceways, e Roar of the Crowd': vírgula sobrando e repetição de 'apareceu'"
+  },
+  {
+   "id": "i-was-a-teenage-werewolf",
+   "onde": "l/0",
+   "problema": "'estrelado por Michael Landon como um adolescente problemático, Yvonne Lime, e Whit Bissell': sintaxe confusa"
+  },
+  {
+   "id": "house-of-usher",
+   "onde": "t",
+   "problema": "título em inglês; verificar se há título brasileiro confirmado (pt.wikipedia)"
+  },
+  {
+   "id": "john-lund",
+   "onde": "l/0",
+   "problema": "'ator de cinema, palco e rádio': 'palco' por 'teatro'"
+  },
+  {
+   "id": "john-travolta",
+   "onde": "l/1",
+   "problema": "'estrelando na sitcom' por 'estrelando a sitcom'"
+  },
+  {
+   "id": "jean-fouquet",
+   "onde": "l/1",
+   "problema": "'artistas romanos do Quattrocento, como Fra Angelico e Filarete': conferir na base se é 'romanos' ou 'italianos'"
+  }
+ ],
+ "lidos": [
+  "holiday",
+  "honky-tonk",
+  "house-of-usher",
+  "howard-duff",
+  "hud",
+  "i-married-a-witch",
+  "i-was-a-teenage-werewolf",
+  "in-old-california",
+  "invasion-of-the-saucer-men",
+  "ischia",
+  "island-of-lost-souls",
+  "j-gordon-edwards",
+  "jan-steen",
+  "jane-frazee",
+  "jane-powell",
+  "janis-paige",
+  "jean-baptiste-camille-corot",
+  "jean-fouquet",
+  "jean-hagen",
+  "jerome-cowan",
+  "jock-mahoney",
+  "jodie-foster",
+  "john-emerson",
+  "john-lund",
+  "john-travolta"
+ ]
+}
