@@ -1,0 +1,1397 @@
+{
+ "edicoes": [
+  {
+   "id": "sarcophagus",
+   "onde": "l/0",
+   "antes": "Um sarcófago (: sarcófagos ou sarcófagos) é um caixão",
+   "depois": "Um sarcófago é um caixão",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "sarcophagus",
+   "onde": "l/0",
+   "antes": "A palavra sarcófago vem do grego é sarx que significa \"carne\", e é fagein que significa \"comer\"; portanto sarcófago significa \"carne-comer\", da frase lithos sarkophagos (é é), \"carne-comer pedra\". A palavra também veio a se referir a um tipo particular de calcário que se pensava facilitar rapidamente a decomposição da carne de cadáveres contidos dentro dela devido às propriedades químicas do próprio calcário.",
+   "depois": "A palavra sarcófago vem do grego sarx, que significa \"carne\", e phagein, que significa \"comer\"; portanto, sarcófago significa \"que come carne\", da expressão lithos sarkophagos, \"pedra que come carne\". A palavra passou também a designar um tipo de calcário que, segundo se pensava, acelerava a decomposição dos cadáveres nele colocados, por causa das propriedades químicas da própria pedra.",
+   "motivo": "lixo 'é', tradução literal"
+  },
+  {
+   "id": "sarcophagus",
+   "onde": "x/0/0",
+   "antes": "faraós egípcios da 3a dinastia, que reinou de cerca de 2686 a 2613 a.C.. \"Os antigos egípcios acreditavam em uma vida após a morte, e o sarcófago era para ser a morada eterna daqueles dentro dele.\"",
+   "depois": "faraós egípcios da Terceira Dinastia, que reinou de cerca de 2686 a 2613 a.C. Os antigos egípcios acreditavam numa vida após a morte, e o sarcófago devia ser a morada eterna de quem nele repousava.",
+   "motivo": "ordinal, ponto duplo, redação"
+  },
+  {
+   "id": "sarcophagus",
+   "onde": "x/1/0",
+   "antes": "é comum as famílias se envolverem em sarcófagos perto de suas casas, permitindo assim acesso imediato para visitas como parte da tradição indígena de adoração aos ancestrais.",
+   "depois": "é comum as famílias sepultarem seus parentes em sarcófagos perto de casa, o que permite visitá-los a qualquer momento, como parte da tradição local de culto aos antepassados.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "sarcophagus",
+   "onde": "x/2/0",
+   "antes": "descobriu um sarcófago das colinas de Pallavaram em Tamil Nadu, um artefato idêntico que remonta a mais de 2.000 anos foi descoberto na mesma localidade.",
+   "depois": "descobriu um sarcófago nas colinas de Pallavaram, em Tamil Nadu, um artefato idêntico, com mais de 2.000 anos, foi encontrado no mesmo local.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sarcophagus",
+   "onde": "x/3/0",
+   "antes": "paleocristos",
+   "depois": "paleocristãos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/0",
+   "antes": "artesãos, chefs,",
+   "depois": "artesãos, cozinheiros,",
+   "motivo": "estrangeirismo"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/0",
+   "antes": "e poderiam esperar obter liberdade através de um dos vários caminhos bem definidos com proteções sob a lei.",
+   "depois": "e podiam ter esperança de obter a liberdade por um dos vários caminhos bem definidos e protegidos pela lei.",
+   "motivo": "redação"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/1",
+   "antes": "Os romanos de elite, cuja riqueza veio da propriedade, viram pouca diferença entre a escravidão e a dependência de ganhar salários com o trabalho. Os escravos eram considerados propriedade sob a lei romana e não tinham direitos de personalidade legal. Ao contrário dos cidadãos romanos, por lei, eles poderiam ser submetidos",
+   "depois": "Os romanos da elite, cuja riqueza vinha da propriedade, viam pouca diferença entre a escravidão e a dependência de um salário. Pela lei romana, os escravos eram considerados propriedade e não tinham personalidade jurídica. Ao contrário dos cidadãos romanos, podiam por lei ser submetidos",
+   "motivo": "tempos verbais, termo jurídico"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/1",
+   "antes": "cujos impulsos podem ser cruéis ou situacionalmente humanos.",
+   "depois": "cujos impulsos podiam ser cruéis ou, conforme a situação, humanos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/2",
+   "antes": "Outros se tornaram escravos.",
+   "depois": "Outras foram reduzidas à escravidão.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/2",
+   "antes": "o sequestro e a pirataria colocam pessoas nascidas livres",
+   "depois": "o sequestro e a pirataria punham pessoas nascidas livres",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/2",
+   "antes": "algumas pessoas se venderam como escravidão contratual para escapar da pobreza",
+   "depois": "algumas pessoas se venderam como escravas, por contrato, para escapar da pobreza",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/3",
+   "antes": "Mesmo famílias modestas podem esperar ter",
+   "depois": "Mesmo famílias modestas podiam esperar ter",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/4",
+   "antes": "Spartacus em 71 a.C.; revoltas de escravos tornou-se raro na era imperial",
+   "depois": "Espártaco em 71 a.C.; as revoltas de escravos tornaram-se raras na era imperial",
+   "motivo": "nome português, concordância"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/4",
+   "antes": "A caça de escravos era a forma mais concertada de policiamento",
+   "depois": "A captura de escravos fugitivos era a forma mais organizada de policiamento",
+   "motivo": "redação"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/5",
+   "antes": "nenhum retrato do \"típico\" Escravo romano emerge da ampla gama de trabalhos realizados por escravos e libertos e as distinções complexas entre seus status social e legal.",
+   "depois": "nenhum retrato do escravo romano \"típico\" emerge, dada a grande variedade de trabalhos feitos por escravos e libertos e as complexas distinções entre sua condição social e jurídica.",
+   "motivo": "redação"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "l/0",
+   "antes": "é um estilo de arte realista idealizada que foi desenvolvida na União Soviética e foi a doutrina cultural oficial, bem como em outros países socialistas após a Segunda Guerra Mundial. O movimento, em contraste com formas de vanguarda não-representacional, estilizado, ou arte simbólica, foi baseado em torno de uma recriação idealizada fotorrealista de eventos históricos, com o objetivo de promover a missão socialista através de imagens inspiradoras.",
+   "depois": "é um estilo de arte realista e idealizada desenvolvido na União Soviética, onde foi a doutrina cultural oficial, e adotado também em outros países socialistas após a Segunda Guerra Mundial. Ao contrário da arte de vanguarda, não figurativa, estilizada ou simbólica, o movimento se baseava na recriação idealizada, quase fotográfica, de acontecimentos históricos, com o objetivo de promover a causa socialista por meio de imagens inspiradoras.",
+   "motivo": "redação confusa"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "l/1",
+   "antes": "ideologia Marxista-Leninista",
+   "depois": "ideologia marxista-leninista",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "l/1",
+   "antes": "O realismo socialista era geralmente desprovido de significado artístico complexo ou interpretação, mas fontes contrárias podem fornecer interpretações diferentes.",
+   "depois": "Em geral, o realismo socialista não oferecia significados artísticos complexos nem abertos à interpretação, embora outras fontes proponham leituras diferentes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "l/2",
+   "antes": "Maxim Gorky",
+   "depois": "Máximo Gorki",
+   "motivo": "nome português"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "l/2",
+   "antes": "em 1934, como aprovada como o único método aceitável para a produção cultural soviética em todos os meios de comunicação.",
+   "depois": "em 1934 e aprovada como o único método aceitável para a produção cultural soviética em todas as artes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "socialist-realism",
+   "onde": "x/0/0",
+   "antes": "o trabalho dos Peredvizhnikis e Ilya Yefimovich Repin. Embora essas obras não tenham a mesma conotação política, elas exibem as técnicas exercidas por seus sucessores.",
+   "depois": "o trabalho dos Peredvijniki (os Ambulantes) e de Ilia Repin. Embora essas obras não tenham a mesma conotação política, empregam as técnicas que seus sucessores usariam.",
+   "motivo": "grafia, redação"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "l/0",
+   "antes": "Um homem de liderança durante a maior parte de sua carreira, ele se especializou em Westerns e cinema noir durante a década de 1950, em filmes como John Huston 's The Asphalt Jungle (1950), Nicholas Ray 's Johnny Guitar (1954), e Stanley Kubrick 's The Killing (1956). Na década de 1960, ele se tornou conhecido por papéis coadjuvantes, talvez mais memoráveis como o general Jack D. Ripper em Dr. Strangelove de Kubrick ou: Como eu aprendi a parar de me preocupar e amar a bomba (1964).",
+   "depois": "Protagonista durante a maior parte da carreira, especializou-se em faroestes e filmes noir na década de 1950, em filmes como *The Asphalt Jungle* (1950), de John Huston, *Johnny Guitar* (1954), de Nicholas Ray, e *The Killing* (1956), de Stanley Kubrick. Na década de 1960, tornou-se conhecido por papéis coadjuvantes; o mais memorável talvez seja o do general Jack D. Ripper em *Dr. Strangelove* (1964), de Kubrick.",
+   "motivo": "tradução literal, título picado"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "l/1",
+   "antes": "O sucesso de Hayden continuou na era New Hollywood, com papéis como o policial irlandês-americano Capitão McCluskey em Francis Ford Coppola O Poderoso Chefão (1972), romancista alcoólatra Roger Wade em Robert Altman O Longo Adeus (1973), o idoso camponês Leo Dalcò em 1900 de Bernardo Bertolucci (1976), e presidente do conselho Russell Tinsworthy em 9 a 5 (1980). Com uma voz distinta de \"barítono de fogo rápido\" e uma estatura imponente,",
+   "depois": "O sucesso de Hayden continuou na época da chamada Nova Hollywood, com papéis como o do capitão McCluskey, policial de origem irlandesa, em O Poderoso Chefão (1972), de Francis Ford Coppola; o do romancista alcoólatra Roger Wade em *The Long Goodbye* (1973), de Robert Altman; o do velho camponês Leo Dalcò em *1900* (1976), de Bernardo Bertolucci; e o do presidente do conselho Russell Tinsworthy em *Nine to Five* (1980). Com uma inconfundível voz de barítono, de fala rápida, e uma estatura imponente,",
+   "motivo": "título inventado, redação"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "l/2",
+   "antes": "Hayden muitas vezes professava desgosto por atuar e usava seus ganhos para financiar suas numerosas viagens como marinheiro. Ele também era um oficial condecorado do Corpo de Fuzileiros Navais e um agente do Escritório de Serviços Estratégicos durante a Segunda Guerra Mundial.",
+   "depois": "Hayden dizia muitas vezes que detestava atuar e usava o que ganhava para financiar suas muitas viagens como marinheiro. Durante a Segunda Guerra Mundial, foi oficial condecorado do Corpo de Fuzileiros Navais e agente do Escritório de Serviços Estratégicos (OSS).",
+   "motivo": "redação"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "f/Local de nascimento",
+   "antes": "Alto Montclair",
+   "depois": "Upper Montclair",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "f/Ocupação",
+   "antes": "agente OSS",
+   "depois": "agente do OSS",
+   "motivo": "redação"
+  },
+  {
+   "id": "sterling-hayden",
+   "onde": "f/Altura",
+   "antes": "6 ft",
+   "depois": "1,83 m",
+   "motivo": "unidade inglesa"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/0",
+   "antes": "que tiveram que fazer o filme aceitável para o Código de Produção para ser lançado.",
+   "depois": "que tiveram de tornar o roteiro aceitável para o Código de Produção (as regras de censura de Hollywood) para que o filme pudesse ser lançado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/2",
+   "antes": "O filme continuou a tradição feminina da peça. Todo o elenco de mais de 130 papéis de fala era feminino. Situado nos glamourosos apartamentos de Manhattan da alta sociedade evocados por Cedric Gibbons",
+   "depois": "O filme manteve a característica da peça: todos os mais de 130 papéis com falas eram femininos. Ambientado nos glamourosos apartamentos da alta sociedade de Manhattan, criados por Cedric Gibbons,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/3",
+   "antes": "filmado em três faixas Technicolor, com a mais outrédesigns de Adrian. Muitas vezes cortado em exibições modernas, foi restaurado pela Turner Classic Movies. Em DVD, o desfile original em preto e branco, que é uma tomada diferente, está disponível pela primeira vez.",
+   "depois": "filmado em Technicolor de três cores, com os modelos mais extravagantes de Adrian. Muitas vezes cortado em exibições modernas, o desfile foi restaurado pela Turner Classic Movies. No DVD, pode-se ver pela primeira vez a versão original do desfile em preto e branco, filmada separadamente.",
+   "motivo": "palavra truncada, redação"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/4",
+   "antes": "uma estatueta na mesa da noite de Mary, e um anúncio na parte de trás da revista Peggy lê na casa de Mary antes do almoço que contém uma fotografia de Douglas Fairbanks, Jr.",
+   "depois": "uma estatueta na mesa de cabeceira de Mary e um anúncio, na contracapa da revista que Peggy lê na casa de Mary antes do almoço, com uma fotografia de Douglas Fairbanks Jr.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/5",
+   "antes": "The Women foi selecionada",
+   "depois": "The Women foi selecionado",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-women",
+   "onde": "f/Roteiro",
+   "antes": "Anita Loos Jane Murfin",
+   "depois": "Anita Loos, Jane Murfin",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "the-women",
+   "onde": "f/Elenco",
+   "antes": "Norma Shearer Joan Crawford Rosalind Russell",
+   "depois": "Norma Shearer, Joan Crawford, Rosalind Russell",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "the-women",
+   "onde": "f/Música",
+   "antes": "David Snell Edward Ward",
+   "depois": "David Snell, Edward Ward",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "the-women",
+   "onde": "f/Fotografia",
+   "antes": "Joseph Ruttenberg Oliver T. Marsh",
+   "depois": "Joseph Ruttenberg, Oliver T. Marsh",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "the-women",
+   "onde": "f/Idioma",
+   "antes": "Inglês Italiano",
+   "depois": "Inglês, italiano",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "titus",
+   "onde": "t",
+   "antes": "Titus",
+   "depois": "Tito",
+   "motivo": "nome português"
+  },
+  {
+   "id": "titus",
+   "onde": "l/0",
+   "antes": "Titus Flavius Vespasianus (30 de dezembro de 39 - 13 de setembro de 81) foi um imperador romano de 79 a 81. Um membro da dinastia Flaviana,",
+   "depois": "Tito Flávio Vespasiano (em latim, Titus Flavius Vespasianus; 30 de dezembro de 39 - 13 de setembro de 81) foi imperador romano de 79 a 81. Membro da dinastia flaviana,",
+   "motivo": "nome português"
+  },
+  {
+   "id": "titus",
+   "onde": "l/1",
+   "antes": "A campanha teve um breve fim com a morte do imperador Nero em 68 d.C., lançando a candidatura de Vespasiano ao trono",
+   "depois": "A campanha foi interrompida por pouco tempo com a morte do imperador Nero, em 68 d.C., que abriu caminho à candidatura de Vespasiano ao trono",
+   "motivo": "sentido errado (brief halt)"
+  },
+  {
+   "id": "titus",
+   "onde": "l/1",
+   "antes": "Em 70 d.C., sitiou e capturou Jerusalém, durante a qual destruiu a cidade e o Segundo Templo. Por isso, ele foi premiado com um triunfo;",
+   "depois": "Em 70 d.C., sitiou e tomou Jerusalém, destruindo a cidade e o Segundo Templo. Por isso, recebeu um triunfo;",
+   "motivo": "redação"
+  },
+  {
+   "id": "titus",
+   "onde": "l/3",
+   "antes": "Titus morreu de febre",
+   "depois": "Tito morreu de febre",
+   "motivo": "nome português"
+  },
+  {
+   "id": "titus",
+   "onde": "f/Nascimento",
+   "antes": "30 December 39",
+   "depois": "30 de dezembro de 39",
+   "motivo": "inglês"
+  },
+  {
+   "id": "titus",
+   "onde": "f/Local de nascimento",
+   "antes": "Roma, Itália",
+   "depois": "Roma",
+   "motivo": "anacronismo"
+  },
+  {
+   "id": "titus",
+   "onde": "f/Local da morte",
+   "antes": "Nápoles, Itália",
+   "depois": "",
+   "motivo": "fontes divergem (en: Nápoles; pt: Roma/território sabino); na dúvida, cortado"
+  },
+  {
+   "id": "tom-conway",
+   "onde": "l/0",
+   "antes": "Ele é lembrado por interpretar o aventureiro The Falcon em uma série de filmes dos anos 1940; e suas aparições em três filmes de terror produzidos por Val Lewton, Cat People (1942), I Walked with a Zombie (1943) e The Seventh Victim (1943). Ele também era conhecido",
+   "depois": "É lembrado por interpretar o aventureiro conhecido como Falcão (The Falcon) numa série de filmes dos anos 1940 e por suas atuações em três filmes de terror produzidos por Val Lewton: *Cat People* (1942), *A Morta-Viva* (1943) e *A Sétima Vítima* (1943). Também ficou conhecido",
+   "motivo": "inglês solto; títulos bra (pt.wikipedia)"
+  },
+  {
+   "id": "tom-conway",
+   "onde": "x/0/0",
+   "antes": "trabalhou como vendedor de vidro, e depois se interessou por atuar.",
+   "depois": "trabalhou como vendedor de vidros e depois se interessou pela atuação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "l/0",
+   "antes": "Lake era mais conhecida por seus papéis femininos fatais em filmes noir com Alan Ladd durante a década de 1940, seu penteado peek-a-boo, e filmes como Sullivan's Travels (1941) e I Married a Witch (1942).",
+   "depois": "Lake ficou mais conhecida por seus papéis de mulher fatal em filmes noir com Alan Ladd na década de 1940, pelo penteado com uma mecha de cabelo caindo sobre um olho (o chamado peek-a-boo) e por filmes como *Sullivan's Travels* (1941) e *I Married a Witch* (1942).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "l/0",
+   "antes": "Ela voltou para a tela grande no filme Passos na Neve (1966)",
+   "depois": "Ela voltou ao cinema no filme *Footsteps in the Snow* (1966)",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "l/1",
+   "antes": "O livro de memórias de Lake, Veronica: A Autobiografia de Veronica Lake, foi publicado em 1970. Seu último papel na tela foi em um filme de terror de baixo orçamento, Flesh Feast (1970). Depois de anos de bebedeira,",
+   "depois": "O livro de memórias de Lake, *Veronica: The Autobiography of Veronica Lake*, foi publicado em 1970. Seu último papel no cinema foi num filme de terror de baixo orçamento, *Flesh Feast* (1970). Depois de anos de alcoolismo,",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "x/0/0",
+   "antes": "Lake nasceu Constance Frances Marie Ockelman no bairro de Nova York, Brooklyn.",
+   "depois": "Lake nasceu Constance Frances Marie Ockelman no Brooklyn, bairro de Nova York.",
+   "motivo": "redação"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "x/0/0",
+   "antes": "Anthony Keane, um artista de jornal também de ascendência irlandesa, e Lake começou a usar seu sobrenome.",
+   "depois": "Anthony Keane, ilustrador de jornal também de ascendência irlandesa, e Lake passou a usar o sobrenome dele.",
+   "motivo": "redação"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "x/1/0",
+   "antes": "Depois de seu papel na Srta. Susie Slagle, o produtor John Houseman lançou Lake no filme noir The Blue Dahlia (1946). O filme a reuniu com Alan Ladd, que se tornou uma das principais estrelas da Paramount desde a última vez que se juntaram em The Glass Key. Lake ficou satisfeito com o papel,",
+   "depois": "Depois de seu papel em *Miss Susie Slagle's*, o produtor John Houseman escalou Lake para o filme noir *The Blue Dahlia* (1946). O filme a reuniu com Alan Ladd, que se tornara uma das principais estrelas da Paramount desde a última vez que haviam trabalhado juntos, em *The Glass Key*. Lake ficou satisfeita com o papel,",
+   "motivo": "título inventado, falso cognato, gênero"
+  },
+  {
+   "id": "veronica-lake",
+   "onde": "x/1/0",
+   "antes": "No entanto, tornou-se seu primeiro sucesso desde tão orgulhoso que nós aclamamos! e o maior de sua carreira.",
+   "depois": "Ainda assim, o filme foi seu primeiro sucesso desde *So Proudly We Hail!* e o maior de sua carreira.",
+   "motivo": "título traduzido sem sentido"
+  },
+  {
+   "id": "william-frawley",
+   "onde": "l/0",
+   "antes": "foi um vaudevillian americano e ator mais conhecido",
+   "depois": "foi um artista de vaudeville e ator americano, mais conhecido",
+   "motivo": "inglês"
+  },
+  {
+   "id": "william-frawley",
+   "onde": "l/0",
+   "antes": "Frawley também jogou \"Bub\" O'Casey durante as primeiras cinco temporadas da série Meus Três Filhos e o conselheiro político do Hon. Henry X. Harper (Gene Lockhart) no filme Milagre na Rua 34.",
+   "depois": "Frawley também interpretou \"Bub\" O'Casey nas cinco primeiras temporadas da série *My Three Sons* e o conselheiro político do juiz Henry X. Harper (Gene Lockhart) no filme *Miracle on 34th Street* (1947).",
+   "motivo": "falso cognato (played), título"
+  },
+  {
+   "id": "william-frawley",
+   "onde": "l/1",
+   "antes": "Frawley começou sua carreira em Vaudeville em 1914",
+   "depois": "Frawley começou a carreira no vaudeville em 1914",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "william-frawley",
+   "onde": "l/1",
+   "antes": "Em 1916, ele assinou com a Paramount Studios e apareceu em mais de 100 filmes nos próximos 35 anos.",
+   "depois": "Ao longo da carreira, apareceu em mais de 100 filmes.",
+   "motivo": "base se contradiz sobre o ano do contrato com a Paramount (1916 x 1933); na dúvida, cortado"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "l/0",
+   "antes": "é uma técnica para imprimir texto, imagens ou padrões amplamente utilizados em todo o leste da Ásia e originários da China na antiguidade como um método de impressão em têxteis e depois no papel. Cada página ou imagem é criada esculpindo um bloco de madeira para deixar apenas algumas áreas e linhas no nível original; são estas que são coloridas e mostradas na impressão, em um processo de impressão de relevo. Esculpir os blocos é um trabalho hábil e trabalhoso, mas um grande número de impressões pode ser impresso.",
+   "depois": "é uma técnica de impressão de textos, imagens ou padrões, amplamente usada em todo o Leste Asiático e surgida na China, na Antiguidade, como método para estampar tecidos e, depois, papel. Cada página ou imagem é feita entalhando-se um bloco de madeira de modo a deixar apenas algumas áreas e linhas no nível original; são essas partes que recebem a tinta e aparecem na impressão, num processo de impressão em relevo. Entalhar os blocos exige habilidade e muito trabalho, mas permite imprimir um grande número de cópias.",
+   "motivo": "redação"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "l/1",
+   "antes": "A maioria dos usos europeus da técnica de impressão de imagens em papel são cobertos pelo termo de arte xilogravura, exceto pelos livros de blocos produzidos principalmente no século XV.",
+   "depois": "Na Europa, o uso da técnica para imprimir imagens em papel costuma ser chamado de xilogravura; a exceção são os livros xilográficos, produzidos sobretudo no século XV.",
+   "motivo": "redação"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "x/0/h",
+   "antes": "Espalhar",
+   "depois": "Difusão",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "x/0/0",
+   "antes": "O Grande Sutra Dharani (é/é) foi descoberto em Bulguksa, Coréia do Sul, em 1966 e datado entre 704 e 751 na era de Silla posterior. O documento está impresso em um pergaminho de papel de amoreira de 8 x.",
+   "depois": "O Grande Sutra Dharani foi descoberto em Bulguksa, na Coreia do Sul, em 1966, e datado de entre 704 e 751, no período de Silla Unificado. O documento está impresso num rolo de papel de amoreira de 8 cm por 630 cm.",
+   "motivo": "lixo, medida truncada (base)"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "x/0/0",
+   "antes": "Imperatriz Shotoku. Como cada cópia era então armazenada em um pequeno pagode de madeira, as cópias são conhecidas juntas como Hyakumantō Darani (é, \"1.000.000 torres/pagodas Darani\").",
+   "depois": "imperatriz Shōtoku. Como cada cópia era guardada num pequeno pagode de madeira, o conjunto é conhecido como Hyakumantō Darani (\"Darani do milhão de pagodes\").",
+   "motivo": "lixo"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "x/0/0",
+   "antes": "Evidências de impressão em blocos de madeira apareceram na Coréia",
+   "depois": "Indícios de impressão em blocos de madeira apareceram na Coreia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/0",
+   "antes": "Yoko Ono (geralmente escrito em katakana como; nascido em 18 de fevereiro de 1933) é um artista aposentado japonês, músico e ativista da paz.",
+   "depois": "Yoko Ono (nascida em 18 de fevereiro de 1933) é uma artista, musicista e ativista pela paz japonesa, hoje aposentada.",
+   "motivo": "lixo, gênero"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/1",
+   "antes": "para se juntar à família dela. Ela se envolveu com a cena de artistas do centro da cidade de Nova York",
+   "depois": "para se juntar à família. Envolveu-se com a cena artística de Downtown Manhattan",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/1",
+   "antes": "com o que eles chamaram de cama. Ela e Lennon permaneceram casados até que ele foi assassinado em frente ao prédio do casal, The Dakota,",
+   "depois": "com o que chamaram de bed-in (um protesto feito na cama). Ela e Lennon ficaram casados até ele ser assassinado em frente ao edifício onde moravam, o Dakota,",
+   "motivo": "termo truncado"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/2",
+   "antes": "a 11a artista",
+   "depois": "a 11ª artista",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/2",
+   "antes": "incluindo os B-52, Sonic Youth e Meredith Monk.",
+   "depois": "entre eles os B-52's, o Sonic Youth e Meredith Monk.",
+   "motivo": "nome da banda"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/3",
+   "antes": "Em 2002, ela inaugurou uma bienal $50.000 LennonOno Grant for Peace. Em 2012, ela recebeu o Prêmio Dr. Rainer Hildebrandt de Direitos Humanos e co-fundou o grupo Artistas Contra Fracking.",
+   "depois": "Em 2002, criou o LennonOno Grant for Peace, prêmio bienal de 50 mil dólares. Em 2012, recebeu o Prêmio Dr. Rainer Hildebrandt de Direitos Humanos e cofundou o grupo Artists Against Fracking (Artistas contra o Fraturamento Hidráulico).",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/0",
+   "antes": "é Biografia é Ono nasceu em Tóquio em 18 de fevereiro de 1933, filho de Eisuke Ono e da mãe Isoko Ono (1911-1999). Eisuke era um banqueiro rico e ex-pianista clássico que veio de uma longa linhagem de samurais guerreiros-escolásticos. Isoko era neta de Zenjiro Yasuda, um afiliado do clã Yasuda e zaibatsu.",
+   "depois": "Ono nasceu em Tóquio em 18 de fevereiro de 1933, filha de Eisuke Ono e Isoko Ono (1911-1999). Eisuke era um banqueiro rico, ex-pianista clássico, descendente de uma longa linhagem de samurais eruditos. Isoko era neta de Zenjiro Yasuda, ligado ao clã Yasuda e ao conglomerado (zaibatsu) de mesmo nome.",
+   "motivo": "lixo, gênero"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/0",
+   "antes": "que estava presente na assinatura do Instrumento de Rendição Japonês, que terminou a Segunda Guerra Mundial.",
+   "depois": "que esteve presente à assinatura da rendição do Japão, que pôs fim à Segunda Guerra Mundial.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/1",
+   "antes": "Os personagens kanji",
+   "depois": "Os caracteres kanji",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/1",
+   "antes": "O resto da família seguiu logo depois, com Ono primeiro encontro com seu pai quando ela tinha dois anos de idade.",
+   "depois": "O resto da família foi logo depois, e Ono só conheceu o pai quando tinha dois anos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/2",
+   "antes": "Ono se matriculou na elite de Tóquio Gakushūin (também conhecida como a Escola dos Pares), uma das escolas mais exclusivas do Japão. Ono foi matriculado em aulas de piano desde os 4 anos de idade até os 12 ou 13 anos. Ela participou de apresentações kabuki com sua mãe,",
+   "depois": "Ono foi matriculada na Gakushūin, escola de elite de Tóquio (também conhecida como Escola dos Nobres), uma das mais exclusivas do Japão. Teve aulas de piano dos 4 aos 12 ou 13 anos. Ia a espetáculos de kabuki com a mãe,",
+   "motivo": "gênero, redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/3",
+   "antes": "Ono foi matriculado em Keimei Gakuen",
+   "depois": "Ono foi matriculada na Keimei Gakuen",
+   "motivo": "gênero"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/3",
+   "antes": "durante o qual ela foi abrigada com outros membros da família em um bunker especial no distrito de Azabu, em Tóquio, longe do bombardeio pesado. Ono foi mais tarde ao resort de Karuizawa com membros de sua família.",
+   "depois": "durante o qual se abrigou com outros membros da família num abrigo especial no distrito de Azabu, em Tóquio, longe dos bombardeios mais pesados. Mais tarde, foi com a família para a estância de Karuizawa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/4",
+   "antes": "A fome foi desenfreada na destruição que se seguiu aos bombardeios de Tóquio.",
+   "depois": "A fome se alastrou em meio à destruição que se seguiu aos bombardeios de Tóquio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/4",
+   "antes": "Histórias falam da mãe trazendo um grande número de mercadorias para o campo, onde foram trocadas por comida.",
+   "depois": "Conta-se que a mãe levou grande quantidade de bens para o campo, onde os trocou por comida.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/4",
+   "antes": "o pai de Ono, que estava em Hanói, acreditava-se estar em um campo de prisioneiros de guerra na China.",
+   "depois": "acreditava-se que o pai de Ono, que estava em Hanói, estivesse num campo de prisioneiros de guerra na China.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/5",
+   "antes": "uma cidade afluente a 25 milhas ao norte de Manhattan. Em abril de 1946, Gakushūin foi reaberto e Ono reinscrito.",
+   "depois": "uma cidade rica a cerca de 40 km ao norte de Manhattan. Em abril de 1946, a Gakushūin reabriu e Ono voltou a se matricular.",
+   "motivo": "unidade inglesa, gênero"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/0/5",
+   "antes": "e Ono encontrou-se um colega de classe do príncipe Akihito, o futuro imperador do Japão. Aos 14 anos, ela começou a treinar vocalmente em cantar para os mentirosos.",
+   "depois": "e Ono se viu colega de classe do príncipe Akihito, o futuro imperador do Japão. Aos 14 anos, começou a estudar canto lírico de lieder (canções eruditas alemãs).",
+   "motivo": "absurdo de tradução (lieder)"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/1/h",
+   "antes": "Início da faculdade e do centro",
+   "depois": "Faculdade e início na cena artística",
+   "motivo": "título sem sentido"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/1/1",
+   "antes": "matriculando-se na vizinha Sarah Lawrence College. Os pais de Ono aprovaram a escolha da faculdade, mas desaprovaram seu estilo de vida e a castigaram por fazer amizade com pessoas que sentiam que estavam abaixo dela.",
+   "depois": "matriculando-se no vizinho Sarah Lawrence College. Os pais aprovaram a escolha da faculdade, mas reprovavam seu estilo de vida e a repreendiam por fazer amizade com pessoas que consideravam inferiores a ela.",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/1/2",
+   "antes": "então minha música entrou em uma área que meu professor sentiu que estava um pouco fora da pista, e... ele disse: ‘Bem, olha, há pessoas que estão fazendo coisas como o que você faz, e elas são chamadas de vanguarda. Singer",
+   "depois": "então minha música entrou numa área que meu professor achou um pouco fora dos trilhos, e... ele disse: ‘Bem, olhe, há pessoas fazendo coisas como as que você faz, e elas são chamadas de vanguarda’.\" Singer",
+   "motivo": "aspas não fechadas, redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/2/0",
+   "antes": "que tinha sido fundamental para garantir sua libertação da instituição mental. O segundo casamento de Ono foi anulado em 1o de março de 1963, porque ela havia deixado de finalizar seu divórcio de Ichiyanagi.",
+   "depois": "que tivera papel decisivo para tirá-la da instituição psiquiátrica onde estava internada. Esse segundo casamento de Ono foi anulado em 1º de março de 1963, porque ela não havia concluído o divórcio do primeiro marido, o compositor japonês Toshi Ichiyanagi.",
+   "motivo": "redação; Ichiyanagi identificado conforme a base"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "x/2/0",
+   "antes": "Ela deu à luz a filha deles Kyoko Chan Cox",
+   "depois": "Ela deu à luz a filha do casal, Kyoko Chan Cox,",
+   "motivo": "redação"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "f/Ocupação",
+   "antes": "Artista, cantor, compositor, músico, ativista da paz",
+   "depois": "Artista, cantora, compositora, musicista, ativista pela paz",
+   "motivo": "gênero"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/0",
+   "antes": "também conhecido como dialeto lesbico ou lésbico, é o conjunto de dialetos do grego antigo na ling ística grega, que foi falado principalmente na Beócia;",
+   "depois": "também chamado de dialeto lésbio, é o conjunto de dialetos do grego antigo falados principalmente na Beócia;",
+   "motivo": "grafia, palavra quebrada"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/0",
+   "antes": "nas colônias gregas de Eolis na Anatólia",
+   "depois": "nas colônias gregas da Eólida, na Anatólia,",
+   "motivo": "nome português"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/1",
+   "antes": "(Arcadocypriot, Ático, Iônico e dórico), bem como muitas inovações; é, consequentemente, considerado para o leitor moderno talvez o mais difícil dos dialetos.",
+   "depois": "(arcado-cipriota, ático, jônico e dórico), além de muitas inovações; por isso, é considerado talvez o mais difícil dos dialetos para o leitor moderno.",
+   "motivo": "inglês, redação"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/2",
+   "antes": "e de Alcaeus de Mitilene. Poesia eólica, que é exemplificada nas obras de Safo, usa principalmente quatro metros clássicos conhecidos como os eólicos: Glicônico (a forma mais básica de linha eólica), verso hendecasyllábico, estrofe safico e estrofe alcaico (os dois últimos são respectivamente nomeados em homenagem a Safo e Alcaeus).",
+   "depois": "e de Alceu de Mitilene. A poesia eólica, de que as obras de Safo são exemplo, usa principalmente quatro metros clássicos conhecidos como eólicos: o glicônico (a forma mais básica do verso eólico), o hendecassílabo, a estrofe sáfica e a estrofe alcaica (as duas últimas assim chamadas em homenagem a Safo e Alceu).",
+   "motivo": "nomes portugueses, concordância"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/3",
+   "antes": "como o tablete de maldição Pela,",
+   "depois": "como a tábua de maldição de Pela,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/3",
+   "antes": "era um dialeto do Noroeste dórico, que compartilhava isoglosses",
+   "depois": "era um dialeto do dórico do noroeste, que compartilhava isoglossas",
+   "motivo": "grafia"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/3",
+   "antes": "Hellanicus de Lesbos considerou Makedon um filho de Eolus (filho de Hellen).",
+   "depois": "Helânico de Lesbos considerava Macedão filho de Éolo (filho de Heleno).",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "f/Região",
+   "antes": "Aeolis, Lesbos",
+   "depois": "Eólida, Lesbos",
+   "motivo": "nome português"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/0",
+   "antes": "ele é o destinatário de vários prêmios",
+   "depois": "recebeu vários prêmios",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/1",
+   "antes": "Embora sua tentativa inicial de romance em Yeh Dillagi (1994) tenha sido recebida positivamente,",
+   "depois": "Embora sua primeira incursão no gênero romântico, em Yeh Dillagi (1994), tenha sido bem recebida,",
+   "motivo": "redação"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/1",
+   "antes": "e por suas performances em quadrinhos em vários filmes,",
+   "depois": "e por suas atuações cômicas em vários filmes,",
+   "motivo": "tradução literal (comic)"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/1",
+   "antes": "Kumar ganhou o Filmfare Awards por seu papel negativo em Ajnabee (2001) e sua performance cômica em Garam Masala (2005).",
+   "depois": "Kumar ganhou os prêmios Filmfare por seu papel de vilão em Ajnabee (2001) e por sua atuação cômica em Garam Masala (2005).",
+   "motivo": "redação"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/2",
+   "antes": "Enquanto sua carreira tinha flutuado comercialmente, seu sucesso mainstream disparou em 2007 com quatro sucessos consecutivos de bilheteria; foi consistente até um curto período de declínio.",
+   "depois": "Depois de altos e baixos comerciais, seu sucesso de público disparou em 2007, com quatro sucessos de bilheteria consecutivos, e se manteve até um curto período de declínio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/2",
+   "antes": "seu trabalho em OMG - Oh, meu Deus! (2012), Especial 26 (2013), Bebê (2015),",
+   "depois": "seu trabalho em OMG – Oh My God! (2012), Special 26 (2013), Baby (2015),",
+   "motivo": "títulos traduzidos inventados"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/2",
+   "antes": "Ele ganhou mais um aviso por seus filmes sociais auto-produzidos Toilet: Ek Prem Katha (2017) e Pad Man (2018), e estabeleceu recordes de bilheteria em 2019 com Kesari, Mission Mangal, Housefull 4, Good Newwz e o filme de ação de 2021 Sooryavanshi. Kumar sofreu um declínio na carreira com muitos de seus filmes pós-Sooryavanshi falhando nas bilheterias, com grandes exceções sendo OMG 2 (2023) e Bhooth Bangla (2026).",
+   "depois": "Recebeu ainda mais atenção por filmes de temática social que ele mesmo produziu, Toilet: Ek Prem Katha (2017) e Pad Man (2018), e bateu recordes de bilheteria com Kesari, Mission Mangal, Housefull 4 e Good Newwz, em 2019, e com o filme de ação Sooryavanshi, em 2021. Depois disso, sua carreira entrou em declínio, com muitos fracassos de bilheteria; as grandes exceções foram OMG 2 (2023) e Bhooth Bangla (2026).",
+   "motivo": "falso cognato (notice), redação"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/3",
+   "antes": "Kumar trabalhou como ator de dublê. Em 2008, ele começou a hospedar Fear Factor: Khatron Ke Khiladi, que ele fez por quatro temporadas.",
+   "depois": "Kumar trabalhou como dublê. Em 2008, começou a apresentar Fear Factor: Khatron Ke Khiladi, que comandou por quatro temporadas.",
+   "motivo": "tradução literal (host)"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/3",
+   "antes": "seu trabalho fora da tela inclui a propriedade da equipe Khalsa Warriors",
+   "depois": "fora das telas, foi dono da equipe Khalsa Warriors",
+   "motivo": "redação"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/3",
+   "antes": "Ele é uma celebridade endossante de marca na Índia. De 2011 a 2023, ele era cidadão do Canadá. Em 2021, Kumar foi premiado com o maior contribuinte \"Sanman Patra\" por pagar consecutivamente o maior imposto como indivíduo nos últimos cinco anos.",
+   "depois": "É garoto-propaganda de muitas marcas na Índia. De 2011 a 2023, teve cidadania canadense. Em 2021, recebeu o certificado \"Sanman Patra\" de maior contribuinte, por ter pago o maior imposto como pessoa física nos cinco anos anteriores.",
+   "motivo": "redação"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "t",
+   "antes": "Art of Europe",
+   "depois": "Arte da Europa",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/0",
+   "antes": "A arte pré-histórica europeia começou como pedra paleolítica superior móvel e pintura de cavernas e arte de petroglifos e foi característica do período entre o Paleolítico e a Idade do Ferro. Histórias escritas de arte européia muitas vezes começam com as civilizações do Egeu, que datam do terceiro milênio aC.",
+   "depois": "A arte pré-histórica europeia começou com a arte móvel em pedra e a pintura rupestre do Paleolítico Superior, além dos petróglifos, e caracterizou o período entre o Paleolítico e a Idade do Ferro. As histórias da arte europeia muitas vezes começam pelas civilizações do Egeu, do terceiro milênio a.C.",
+   "motivo": "frase sem sentido, aC"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/0",
+   "antes": "e, com o Império Romano, foi realizada em grande parte da Europa,",
+   "depois": "e, com o Império Romano, levada a grande parte da Europa,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/1",
+   "antes": "parecendo escorregar para uma memória distante em partes do período medieval, para ressurgir no Renascimento, sofrer um período do que alguns historiadores da arte primitiva visto como \"decaimento\" durante o período barroco, para reaparecer em uma forma refinada no neo-classicismo e renascer no pós-modernismo.",
+   "depois": "parecendo cair no esquecimento em partes do período medieval, ressurgir no Renascimento, sofrer no Barroco o que alguns dos primeiros historiadores da arte viram como \"decadência\", reaparecer de forma refinada no neoclassicismo e renascer no pós-modernismo.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/2",
+   "antes": "e as comissões da igreja forneciam",
+   "depois": "e as encomendas da Igreja forneciam",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/2",
+   "antes": "A maioria das artes dos últimos 200 anos",
+   "depois": "A maior parte da arte dos últimos 200 anos",
+   "motivo": "redação"
+  },
+  {
+   "id": "art-of-europe",
+   "onde": "l/3",
+   "antes": "A arte européia é organizada em muitos períodos estilísticos, que, historicamente, se sobrepõem enquanto estilos diferentes florescem em diferentes áreas.",
+   "depois": "A arte europeia é dividida em muitos períodos estilísticos, que se sobrepõem, pois estilos diferentes floresceram em diferentes regiões.",
+   "motivo": "redação"
+  },
+  {
+   "id": "arthur-lubin",
+   "onde": "l/0",
+   "antes": "vários filmes da Abbott & Costello, Phantom of the Opera (1943), a série de filmes Francis the Talking Mule e criou a série de TV Mister Ed.",
+   "depois": "vários filmes da dupla Abbott e Costello, *Phantom of the Opera* (1943) e a série de filmes da mula falante Francis, e criou a série de TV *Mister Ed*.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "arthur-lubin",
+   "onde": "x/0/0",
+   "antes": "Ele originalmente morava em Willsborough, Pensilvânia, e depois se mudou para a Califórnia. Lubovsky mudou seu nome para Lubin",
+   "depois": "Ele morou primeiro em Willsborough, Pensilvânia, e depois se mudou para a Califórnia. O pai mudou o sobrenome para Lubin",
+   "motivo": "ambiguidade (quem mudou o nome)"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "t",
+   "antes": "Aventine Hill",
+   "depois": "Monte Aventino",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "l/0",
+   "antes": "Pertence a Ripa, a moderna 12a ala de Roma.",
+   "depois": "Pertence a Ripa, o 12º rione (bairro histórico) da Roma atual.",
+   "motivo": "falso cognato (ward)"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "x/0/0",
+   "antes": "dividida por uma fenda íngreme que fornece a base para uma estrada antiga entre as alturas.",
+   "depois": "separadas por um vale íngreme por onde passava uma estrada antiga.",
+   "motivo": "redação"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "x/0/1",
+   "antes": "As reformas agostinianas dos bairros urbanos de Roma (vici)",
+   "depois": "As reformas de Augusto nos bairros urbanos de Roma (vici)",
+   "motivo": "falso adjetivo"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "x/0/1",
+   "antes": "que absorveu Aventinus Maior,",
+   "depois": "que absorveu o Aventinus Major,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "aventine-hill",
+   "onde": "x/1/0",
+   "antes": "A maioria das fontes romanas traça o nome da colina para um lendário rei Aventino. Servius identifica dois reis com esse nome, um antigo itálico, e um alban, ambos disse ter sido enterrado na colina na antiguidade remota. Servius acredita que a colina foi nomeada em homenagem ao antigo rei itálico Aventinus. Ele rejeita a proposição de Varro de que os Sabinos nomearam a colina após o rio Avens (atual Velino); da mesma forma, ele acredita que o Aventino, que foi criado por Hércules em Rhea Silvia, provavelmente recebeu o nome do Monte Aventino.",
+   "depois": "A maioria das fontes romanas atribui o nome da colina a um lendário rei Aventino. Sérvio identifica dois reis com esse nome, um itálico antigo e um albano, ambos supostamente sepultados na colina em tempos remotos. Sérvio acredita que a colina recebeu o nome do antigo rei itálico Aventino. Rejeita a hipótese de Varrão de que os sabinos teriam dado à colina o nome do rio Avens, próximo dali (atual Velino); da mesma forma, acredita que o Aventino filho de Hércules e Reia Sílvia provavelmente recebeu seu nome do monte.",
+   "motivo": "frase sem sentido, nomes portugueses"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/0",
+   "antes": "Na Grécia antiga, o termo designado não-gregos, enquanto",
+   "depois": "Na Grécia antiga, o termo designava os não gregos, enquanto",
+   "motivo": "verbo"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/0",
+   "antes": "que persistem no inglês moderno, onde comumente significa",
+   "depois": "que persistem no uso moderno, em que a palavra costuma significar",
+   "motivo": "adaptação (inglês)"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/1",
+   "antes": "O termo tem origem no. Na Grécia antiga,",
+   "depois": "O termo vem do grego antigo bárbaros. Na Grécia antiga,",
+   "motivo": "frase cortada (base)"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/1",
+   "antes": "como os hunos, alemães, celtas, ibéricos, Helvetii, trácios, ilírios e sarmatianos.",
+   "depois": "como os hunos, germanos, celtas, iberos, helvécios, trácios, ilírios e sármatas.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/2",
+   "antes": "A palavra grega foi emprestada para o árabe também, sob a forma, e usada como um exonônimo pelos invasores árabes para se referir aos povos indígenas do norte da África, conhecidos em inglês como Amazigh ou berberes,",
+   "depois": "A palavra grega passou também ao árabe, sob a forma barbar, usada como exônimo pelos invasores árabes para designar os povos nativos do norte da África, conhecidos como amazigues ou berberes,",
+   "motivo": "palavra faltando (base), grafia"
+  },
+  {
+   "id": "barbarian",
+   "onde": "x/0/0",
+   "antes": "O antigo nome grego \"bárbaro\" era um antônimo para \"cidadão\", de \"cidade\". A forma mais antiga atestada da palavra é o grego micênico é, escrito em escrita silábica linear B.",
+   "depois": "Em grego antigo, bárbaros era o oposto de polítēs, \"cidadão\" (de pólis, \"cidade\"). A forma mais antiga atestada da palavra é a do grego micênico, pa-pa-ro, registrada na escrita silábica Linear B.",
+   "motivo": "palavras faltando (base)"
+  },
+  {
+   "id": "betty-hutton",
+   "onde": "l/1",
+   "antes": "por uma mãe solteira que trabalhava como contrabandista, Hutton começou a se apresentar como cantora desde tenra idade, entretendo patronos da fala fácil de sua mãe. Enquanto se apresentava em boates locais, ela foi descoberta pelo líder da orquestra Vincent Lopez,",
+   "depois": "por uma mãe solteira que vendia bebida ilegalmente, Hutton começou a cantar desde pequena, para os fregueses do bar clandestino da mãe. Quando se apresentava em boates locais, foi descoberta pelo líder de orquestra Vincent Lopez,",
+   "motivo": "tradução literal (speakeasy, patrons)"
+  },
+  {
+   "id": "betty-hutton",
+   "onde": "l/2",
+   "antes": "Hutton foi escalada para as produções da Broadway Two for the Show e Panama Hattie, e atraiu atenção por suas performances ao vivo estridentes e animadas. Ela se mudou para Los Angeles em 1941, depois de ser assinada pela Paramount Pictures,",
+   "depois": "Hutton foi escalada para as produções da Broadway *Two for the Show* e *Panama Hattie*, e chamou atenção por suas apresentações barulhentas e animadas. Mudou-se para Los Angeles em 1941, depois de assinar contrato com a Paramount Pictures,",
+   "motivo": "redação"
+  },
+  {
+   "id": "betty-hutton",
+   "onde": "l/2",
+   "antes": "Seu papel inovador veio em Preston Sturges, O Milagre de Morgan's Creek (1943), e ela passou a receber mais aviso por seu papel principal como Annie Oakley no musical Annie Get Your Gun (1950), e para Cecil B. DeMille épico The Greatest Show on Earth (1952). Ela fez sua última aparição no cinema em Spring Reunion (1956).",
+   "depois": "O papel que a consagrou veio em *The Miracle of Morgan's Creek* (1943), de Preston Sturges, e ela recebeu ainda mais atenção pelo papel principal de Annie Oakley no musical *Annie Get Your Gun* (1950) e pelo épico *The Greatest Show on Earth* (1952), de Cecil B. DeMille. Sua última aparição no cinema foi em *Spring Reunion* (1956).",
+   "motivo": "falso cognato (notice), título meio traduzido"
+  },
+  {
+   "id": "betty-hutton",
+   "onde": "l/3",
+   "antes": "encontrou emprego em uma reitoria de Rhode Island depois de se tornar quase destituída.",
+   "depois": "foi trabalhar numa casa paroquial em Rhode Island, depois de ficar quase na miséria.",
+   "motivo": "falso cognato (rectory, destitute)"
+  },
+  {
+   "id": "betty-hutton",
+   "onde": "l/4",
+   "antes": "Em sua vida posterior, Hutton",
+   "depois": "Mais tarde, Hutton",
+   "motivo": "redação"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "l/1",
+   "antes": "Para ligar um livro, grupos de páginas são unidos, muitas vezes por fio ou adesivo, mas existem outras opções, como anéis de folhas soltas, postes de ligação, bobinas de coluna de laço duplo, bobinas espiral de plástico e pentes de coluna de plástico.",
+   "depois": "Para encadernar um livro, grupos de páginas são unidos, muitas vezes com linha ou cola, mas há outras opções, como argolas de fichário, parafusos de encadernação, espirais duplas de arame, espirais de plástico e garras de plástico.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "l/1",
+   "antes": "uma elaborada construção de placas cobertas de pano, couro, pergaminho, etc. com muitos tipos de decoração.",
+   "depois": "uma elaborada estrutura de pastas revestidas de tecido, couro, pergaminho etc., com muitos tipos de decoração.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "l/2",
+   "antes": "varia significativamente pelo período de tempo e geografia/cultura. A encadernação mecanizada foi introduzida no século XIX com a revolução industrial, ao lado da fabricação de papel de máquina,",
+   "depois": "varia muito conforme a época, a região e a cultura. A encadernação mecanizada surgiu no século XIX com a Revolução Industrial, junto com a fabricação mecânica de papel,",
+   "motivo": "redação"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "l/3",
+   "antes": "Estes incluem livros contábeis, livros de visitas, diários de bordo, cadernos, livros de livros, diários e cadernos. Livros impressos são produzidos através de impressão de impressão de impressão, litografia offset, ou outras técnicas de impressão e suas práticas de vinculação incluem encadernação fina, encadernação de edição, encadernação de editoras e encadernação de bibliotecas.",
+   "depois": "Entre eles estão livros contábeis, livros de visitas, diários de bordo, cadernos, livros de cópias, livros diários, diários pessoais e cadernos de desenho. Os livros impressos são produzidos por tipografia, offset ou outras técnicas de impressão, e sua encadernação pode ser artística, de edição, editorial ou de biblioteca.",
+   "motivo": "palavras repetidas, frase sem sentido"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "x/0/0",
+   "antes": "escreveram textos mais longos como pergaminhos; estes foram armazenados em caixas ou prateleiras com pequenos cubículos, semelhantes a uma moderna prateleira de vinho. Registros e anotações foram escritos em comprimidos de cera,",
+   "depois": "escreviam os textos mais longos em rolos, guardados em caixas ou em estantes com pequenos nichos, parecidas com as adegas modernas. Registros e anotações eram feitos em tabuinhas de cera,",
+   "motivo": "falso cognato (tablets = tabuinhas)"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "x/0/0",
+   "antes": "A palavra moderna em inglês \"livro\" vem do boquiz protogermânico, referindo-se à madeira de faia",
+   "depois": "A palavra inglesa book (\"livro\") vem do protogermânico *bokiz, que designava a madeira de faia",
+   "motivo": "forma mal transcrita"
+  },
+  {
+   "id": "bureaucracy",
+   "onde": "l/1",
+   "antes": "perante seus senhores políticos.",
+   "depois": "perante seus superiores políticos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bureaucracy",
+   "onde": "l/1",
+   "antes": "para circunstâncias que não são contabilizadas com antecedência.",
+   "depois": "para circunstâncias não previstas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bureaucracy",
+   "onde": "x/0/0",
+   "antes": "combina a palavra bureau francesa - ou - com a palavra grega é (kratos) - ou \"poder político\".",
+   "depois": "combina a palavra francesa bureau (escrivaninha ou escritório) com a palavra grega kratos (governo ou poder político).",
+   "motivo": "palavras faltando, lixo"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/0",
+   "antes": "Carroll Baker (nascido em 28 de maio de 1931)",
+   "depois": "Carroll Baker (nascida em 28 de maio de 1931)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/0",
+   "antes": "ela foi recrutada pela diretora Elia Kazan para interpretar a protagonista na adaptação de duas peças do Tennessee Williams no filme Baby Doll em 1956. Seu papel no filme como uma noiva coquete, mas sexualmente ingênua, do sul,",
+   "depois": "foi escolhida pelo diretor Elia Kazan para interpretar a protagonista de *Baby Doll* (1956), adaptação de duas peças de Tennessee Williams. Seu papel de jovem noiva sulista, coquete mas sexualmente ingênua,",
+   "motivo": "gênero (Kazan), redação"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/1",
+   "antes": "Ela passou a estrelar em vários ocidentais aclamados pela crítica",
+   "depois": "Estrelou também vários faroestes aclamados pela crítica",
+   "motivo": "falso cognato (westerns)"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "como um jogador contratado para a Paramount Pictures, Baker tornou-se um símbolo sexual",
+   "depois": "como atriz contratada da Paramount Pictures, Baker tornou-se símbolo sexual",
+   "motivo": "tradução literal (contract player)"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "na biopic Harlow (1965). Apesar da significativa pré-publicidade,",
+   "depois": "na cinebiografia *Harlow* (1965). Apesar da grande publicidade prévia,",
+   "motivo": "estrangeirismo"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "incluindo O Corpo Doce de Deborah (1968), de Romolo Guerrieri,",
+   "depois": "incluindo *Il dolce corpo di Deborah* (1968), de Romolo Guerrieri,",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "e terminando com Faca de Gelo (1972),",
+   "depois": "e terminando com *Coltello di ghiaccio* (1972),",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "Ela ressurgiu para o público americano como atriz de personagem na comédia de Andy Warhol, Bad (1977).",
+   "depois": "Reapareceu para o público americano como atriz coadjuvante na comédia *Bad* (1977), de Andy Warhol.",
+   "motivo": "tradução literal (character actress)"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/3",
+   "antes": "o drama do crime verdadeiro Star 80 (1983)",
+   "depois": "o drama *Star 80* (1983), baseado num crime real,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/3",
+   "antes": "Em 1987, ela teve uma participação de apoio em Ironweed (1987).",
+   "depois": "Em 1987, teve um papel coadjuvante em *Ironweed*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/3",
+   "antes": "Baker também é autor de duas autobiografias",
+   "depois": "Baker também é autora de duas autobiografias",
+   "motivo": "gênero"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "l/0",
+   "antes": "entre Ática, Aetolia-Acarnania como parte da Grécia Ocidental, e a região administrativa homônima da Grécia Central, que inclui Phthiotis, Beócia, Focis, Evrytania e a ilha de Eubeia.",
+   "depois": "entre a Ática, a Etólia-Acarnânia (parte da Grécia Ocidental) e a região administrativa de mesmo nome, Grécia Central, que inclui a Ftiótida, a Beócia, a Fócida, a Evritânia e a ilha de Eubeia.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "x/0/0",
+   "antes": "A região tem sido tradicionalmente conhecida como (é), um nome derivado",
+   "depois": "A região é tradicionalmente conhecida como Roumeli, nome derivado",
+   "motivo": "lixo"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "x/0/0",
+   "antes": "O nome oficial grego \"Continental\" ou \"continente\" A Grécia deriva da justaposição com a península do Peloponeso através do Golfo de Corinto, e o fato de que esses dois territórios formaram a Primeira República Helénica",
+   "depois": "O nome oficial grego, \"Grécia Continental\", vem da contraposição com a península do Peloponeso, do outro lado do Golfo de Corinto, e do fato de esses dois territórios terem formado a Primeira República Helênica",
+   "motivo": "frase quebrada, grafia"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "x/0/1",
+   "antes": "Anteriormente, Roumeli também era chamado de é é, em grego. Os termos equivalentes é é, em grego, e Grécia Continental em inglês raramente são usados.",
+   "depois": "",
+   "motivo": "lixo sem conserto"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "x/1/0",
+   "antes": "tornando-se a segunda maior do país, depois da Macedônia grega. Está localizado ao norte do Peloponeso e ao sul da Tessália e do Épiro, na fronteira com o Mar Egeu a leste,",
+   "depois": "o que a torna a segunda maior do país, depois da Macedônia grega. Fica ao norte do Peloponeso e ao sul da Tessália e do Épiro, e é banhada pelo mar Egeu a leste,",
+   "motivo": "redação"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "f/População",
+   "antes": "4,591,568 (2001 census)",
+   "depois": "4.591.568 (censo de 2001)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cesar-romero",
+   "onde": "l/0",
+   "antes": "cuja carreira durou mais de 6 décadas. Ele era ativo em filmes, rádio e televisão. Seus papéis na tela incluíam amantes latinos, figuras históricas em dramas de fantasia, personagens em comédias domésticas leves, e o Coringa na série de televisão Batman em ação ao vivo em meados dos anos 1960, que foi incluída na lista dos 60 vilões mais desagradáveis de todos os tempos.",
+   "depois": "cuja carreira durou mais de seis décadas, no cinema, no rádio e na televisão. Seus papéis incluíram galãs latinos, figuras históricas em dramas de época, personagens de comédias leves e o Coringa da série de televisão *Batman*, em meados dos anos 1960, papel incluído numa lista dos 60 vilões mais malvados de todos os tempos.",
+   "motivo": "tradução literal (costume dramas, live-action)"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "l/0",
+   "antes": "foi um ator de cinema americano (cuja altura foi na década de 1920 e 1930) e mais tarde prefeito",
+   "depois": "foi um ator de cinema americano, no auge nas décadas de 1920 e 1930, e mais tarde prefeito",
+   "motivo": "falso sentido (heyday)"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "l/0",
+   "antes": "Mais tarde na vida, ele estrelou na TV nas comédias dos anos 1950 My Little Margie e se apresentou no The Charles Farrell Show. Ele também estava entre os primeiros desenvolvedores de Palm Springs.",
+   "depois": "Mais tarde, estrelou na TV a comédia *My Little Margie*, dos anos 1950, e o *The Charles Farrell Show*. Foi também um dos primeiros empreendedores imobiliários de Palm Springs.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "x/0/0",
+   "antes": "Carmelita Geraghy, Greta Nissen, Virginia Valli e Janet Gaynor como suas \"melhores amigas\" e \"pals\"",
+   "depois": "Carmelita Geraghty, Greta Nissen, Virginia Valli e Janet Gaynor como suas \"melhores amigas\" e \"companheiras\"",
+   "motivo": "grafia (base), inglês"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "x/0/0",
+   "antes": "Farrell esteve romanticamente envolvida com Janet Gaynor entre 1926 e 1929, quando se casou com o empresário Lydell Peck, de São Francisco.",
+   "depois": "Farrell teve um romance com Janet Gaynor entre 1926 e 1929, quando ela se casou com o empresário Lydell Peck, de São Francisco.",
+   "motivo": "gênero, sujeito ambíguo"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "f/Conhecido por",
+   "antes": "7o Céu, Anjo de Rua, Estrela da Sorte, Liliom",
+   "depois": "7th Heaven, Street Angel, Lucky Star, Liliom",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "t",
+   "antes": "Constantius II",
+   "depois": "Constâncio II",
+   "motivo": "nome português"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/1",
+   "antes": "deixando o antigo morto em 340 e o último como único governante do oeste. Os dois irmãos restantes mantiveram uma paz inquieta uns com os outros",
+   "depois": "o que deixou o primeiro morto em 340 e o segundo como único governante do Ocidente. Os dois irmãos restantes mantiveram entre si uma paz tensa",
+   "motivo": "tradução literal (former/latter)"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/2",
+   "antes": "Indeciso em aceitar Magnêncio",
+   "depois": "Não disposto a aceitar Magnêncio",
+   "motivo": "sentido (unwilling)"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/2",
+   "antes": "mas o executou três anos depois depois, depois de receber relatos mordazes de sua natureza violenta e corrupta. Pouco tempo depois, em 355, Constâncio promoveu seu último primo sobrevivente, o meio-irmão mais novo de Galo, Julian, para a patente de César.",
+   "depois": "mas mandou executá-lo três anos depois, ao receber relatos alarmantes de sua natureza violenta e corrupta. Pouco depois, em 355, Constâncio elevou seu último primo sobrevivente, Juliano, meio-irmão mais novo de Galo, à posição de César.",
+   "motivo": "palavras repetidas, nome português"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/3",
+   "antes": "ele derrotou os Alamanni em 354 e fez campanha através do Danúbio contra os Quadi e os Sarmatianos em 357.",
+   "depois": "derrotou os alamanos em 354 e fez campanha além do Danúbio contra os quados e os sármatas em 357.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/3",
+   "antes": "No entanto, Julian reivindicou o posto de Augusto em 360, levando à guerra entre os dois depois que as tentativas de Constâncio de persuadir Julian a recuar falharam. Nenhuma batalha foi travada, como Constâncio ficou doente e morreu",
+   "depois": "No entanto, Juliano reivindicou o título de Augusto em 360, o que levou à guerra entre os dois depois que Constâncio não conseguiu convencê-lo a recuar. Nenhuma batalha chegou a ser travada, pois Constâncio adoeceu e morreu",
+   "motivo": "nome português, redação"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/3",
+   "antes": "nomeando Julian como seu sucessor",
+   "depois": "nomeando Juliano como seu sucessor",
+   "motivo": "nome português"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "f/Nascimento",
+   "antes": "7 August 317",
+   "depois": "7 de agosto de 317",
+   "motivo": "inglês"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "f/Local de nascimento",
+   "antes": "Sirmio,",
+   "depois": "Sírmio,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "f/Morte",
+   "antes": "3 November 361 (aged 44)",
+   "depois": "3 de novembro de 361 (44 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "f/Cônjuge",
+   "antes": "Daughter of Julius Constantius Eusebia Faustina",
+   "depois": "Filha de Júlio Constâncio; Eusébia; Faustina",
+   "motivo": "inglês"
+  },
+  {
+   "id": "titus",
+   "onde": "l/3",
+   "antes": "incêndio em Roma em 80 d.C.. Depois",
+   "depois": "incêndio em Roma em 80 d.C. Depois",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "l/1",
+   "antes": "antes de 220 d.C.. A impressão",
+   "depois": "antes de 220 d.C. A impressão",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "yoko-ono",
+   "onde": "l/2",
+   "antes": "uma colaboração com Lennon que foi lançado três semanas antes de seu assassinato, ganhando o Grammy de Álbum do Ano.",
+   "depois": "feito em parceria com Lennon e lançado três semanas antes do assassinato dele, que ganhou o Grammy de Álbum do Ano.",
+   "motivo": "concordância, ambiguidade"
+  },
+  {
+   "id": "carroll-baker",
+   "onde": "l/2",
+   "antes": "ela passou os próximos 10 anos estrelando em giallo e filmes de terror,",
+   "depois": "ela passou os dez anos seguintes estrelando filmes de suspense italianos (o chamado giallo) e de terror,",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/1",
+   "antes": "levou a maior parte do tempo e atenção de Constâncio. Enquanto isso, seus irmãos Constantino e Constante guerrearam sobre as províncias",
+   "depois": "ocupou a maior parte do tempo e da atenção de Constâncio. Enquanto isso, seus irmãos Constantino e Constante guerrearam pelas províncias",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "constantius-ii",
+   "onde": "l/2",
+   "antes": "como co-governante",
+   "depois": "como cogovernante",
+   "motivo": "grafia"
+  },
+  {
+   "id": "barbarian",
+   "onde": "l/1",
+   "antes": "aos não-romanos tribais,",
+   "depois": "aos povos tribais não romanos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "bookbinding",
+   "onde": "x/0/0",
+   "antes": "enquanto documentos importantes foram escritos em papiro",
+   "depois": "enquanto documentos importantes eram escritos em papiro",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "central-greece-geographic-region",
+   "onde": "x/0/0",
+   "antes": "os gregos bizantinos]\" e originalmente abrangendo todas",
+   "depois": "os gregos bizantinos]\", e que originalmente abrangia todas",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-farrell",
+   "onde": "x/0/0",
+   "antes": "Em 1927, Farrell nomeou Carmelita",
+   "depois": "Em 1927, Farrell apontou Carmelita",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "aeolic-greek",
+   "onde": "l/3",
+   "antes": "Outros estudiosos sugeriram uma classificação grega eólica com forte influência do noroeste grego para o antigo dialeto macedônio.",
+   "depois": "Outros estudiosos propuseram classificar o antigo macedônio como dialeto eólico, com forte influência do grego do noroeste.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/2",
+   "antes": "seu trabalho em OMG",
+   "depois": "seus trabalhos em OMG",
+   "motivo": "concordância"
+  },
+  {
+   "id": "akshay-kumar",
+   "onde": "l/3",
+   "antes": "Ele também lançou o reality show Dare 2 Dance em 2014 e fora das telas, foi dono",
+   "depois": "Em 2014, lançou também o reality show Dare 2 Dance; fora das telas, foi dono",
+   "motivo": "redação"
+  },
+  {
+   "id": "slavery-in-ancient-rome",
+   "onde": "l/2",
+   "antes": "Algumas pessoas nasceram escravas como filhos de uma mãe escravizada.",
+   "depois": "Algumas pessoas nasciam escravas, por serem filhas de mãe escravizada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "x/0/0",
+   "antes": "Um milhão de cópias do sutra, juntamente com outras orações, foram ordenadas para serem produzidas pela imperatriz Shōtoku.",
+   "depois": "A imperatriz Shōtoku mandou fazer um milhão de cópias do sutra, junto com outras orações.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "woodblock-printing",
+   "onde": "l/1",
+   "antes": "Como um método de impressão em tecido, os primeiros exemplos sobreviventes da China datam",
+   "depois": "Como método de estampar tecidos, os exemplos mais antigos que se conservaram, vindos da China, datam",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "titus",
+   "onde": "l/1",
+   "antes": "Quando Vespasiano foi declarado Imperador em 1 de julho de 69, Tito foi deixado encarregado de acabar",
+   "depois": "Quando Vespasiano foi declarado imperador, em 1º de julho de 69, Tito ficou encarregado de acabar",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-women",
+   "onde": "l/2",
+   "antes": "onde as mulheres obtêm seus divórcios,",
+   "depois": "aonde as mulheres iam para se divorciar,",
+   "motivo": "redação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "sarcophagus",
+  "slavery-in-ancient-rome",
+  "socialist-realism",
+  "sterling-hayden",
+  "the-women",
+  "titus",
+  "tom-conway",
+  "veronica-lake",
+  "william-frawley",
+  "woodblock-printing",
+  "yoko-ono",
+  "aeolic-greek",
+  "akshay-kumar",
+  "art-of-europe",
+  "arthur-lubin",
+  "aventine-hill",
+  "barbarian",
+  "betty-hutton",
+  "bookbinding",
+  "bureaucracy",
+  "carroll-baker",
+  "central-greece-geographic-region",
+  "cesar-romero",
+  "charles-farrell",
+  "constantius-ii"
+ ]
+}

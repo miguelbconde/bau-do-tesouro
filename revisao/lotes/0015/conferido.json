@@ -1,0 +1,2065 @@
+{
+ "edicoes": [
+  {
+   "id": "alphabet",
+   "onde": "t",
+   "antes": "Alphabet",
+   "depois": "Alfabeto",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/0",
+   "antes": "mais comumente conhecidos como letras para representar mais ou menos sons particulares em uma língua falada",
+   "depois": "mais conhecidos como letras, para representar sons de uma língua falada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/1",
+   "antes": "Este sistema foi usado até o século V dC, e fundamentalmente diferiu adicionando dicas de pronúncia aos hieróglifos existentes que anteriormente não carregavam informações de pronúncia.",
+   "depois": "Esse sistema foi usado até o século 5 d.C. e se distinguia por acrescentar indicações de pronúncia a hieróglifos que antes não as tinham.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/1",
+   "antes": "O primeiro roteiro totalmente fonêmico foi o Proto-Sinaitic, também descendente de hieróglifos egípcios, que mais tarde foi modificado",
+   "depois": "A primeira escrita inteiramente fonêmica foi a protossinaítica, também derivada dos hieróglifos egípcios, que mais tarde foi modificada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/1",
+   "antes": "é o ancestral final de muitos scripts modernos, incluindo árabe, cirílico, grego, hebraico, latim e possivelmente brâmane.",
+   "depois": "é o ancestral de muitas escritas modernas, entre elas a árabe, a cirílica, a grega, a hebraica, a latina e, possivelmente, a brâmi.",
+   "motivo": "tradução; brâmane = brâmi (escrita)"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/2",
+   "antes": "Abugidas os representam com diacríticos",
+   "depois": "Os abugidas representam as vogais com diacríticos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/3",
+   "antes": "Alfabetos geralmente têm um pedido padrão para suas cartas. Isso faz dos alfabetos uma ferramenta útil na agrupamento,",
+   "depois": "Os alfabetos geralmente têm uma ordem padrão para suas letras. Isso faz deles uma ferramenta útil para ordenar,",
+   "motivo": "tradução literal (order/letters)"
+  },
+  {
+   "id": "alphabet",
+   "onde": "l/3",
+   "antes": "Alguns sistemas demonstram acrofonia, um fenômeno onde cartas receberam nomes distintos de suas pronúncias.",
+   "depois": "Alguns sistemas apresentam acrofonia, fenômeno em que as letras recebem nomes distintos de sua pronúncia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/0/0",
+   "antes": "A palavra inglesa alfabeto veio para o inglês médio da palavra latina alfabeto, que por sua vez se originou no grego é; foi feita a partir das duas primeiras letras do alfabeto grego, alfa (é) e beta (é).",
+   "depois": "A palavra alfabeto vem do latim tardio alphabetum, que por sua vez se originou do grego; foi formada pelas duas primeiras letras do alfabeto grego, alfa e beta.",
+   "motivo": "lixo (é) e tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/0/0",
+   "antes": "e aposto, a palavra para casa.",
+   "depois": "e bet, a palavra para casa.",
+   "motivo": "bet traduzido como 'aposto'"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "O roteiro foi usado em uma quantidade razoável no século IV dC.",
+   "depois": "Essa escrita ainda era bastante usada no século 4 d.C.",
+   "motivo": "roteiro = escrita (script)"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "incluindo sumérios. O último uso conhecido de cuneiforme foi em 75 d.C., após o qual o roteiro caiu fora de uso. Na Idade do Bronze Médio, um sistema aparentemente alfabético conhecido como o script proto-sinaítico apareceu",
+   "depois": "incluindo o sumério. O último uso conhecido do cuneiforme foi em 75 d.C.; depois disso, a escrita caiu em desuso. Na Idade do Bronze Média, um sistema aparentemente alfabético, conhecido como escrita protossinaítica, apareceu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "Orly Goldwasser conectou a teoria do grafite de mineradores de turquesa analfabetos com a origem do alfabeto.",
+   "depois": "Orly Goldwasser associou a origem do alfabeto à hipótese dos grafites deixados por mineiros de turquesa analfabetos.",
+   "motivo": "tradução; conferente: ordem das palavras"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "O roteiro datado de 1800 a.C. e mostra",
+   "depois": "Essa escrita data de 1800 a.C. e mostra",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "O roteiro era baseado em letras e nomes, que se acredita serem baseados em hieróglifos egípcios. Este roteiro não tinha caracteres representando vogais. Originalmente, provavelmente era um silabário - um script onde sílabas são representadas com caracteres - com símbolos que não precisavam ser removidos.",
+   "depois": "Ela se baseava na aparência e no nome das letras, que se acredita virem de hieróglifos egípcios. Não tinha caracteres para vogais. Originalmente, provavelmente era um silabário (escrita em que cada sílaba é representada por um caractere), do qual foram removidos os símbolos desnecessários.",
+   "motivo": "frase sem sentido; conferido na base"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "antes do século XV aC. Este foi um alfabeto cuneiforme com 30 sinais, incluindo três que indicam a seguinte vogal. Este roteiro não foi usado após a destruição de Ugarit em 1178 a.C.. O alfabeto proto-sinaítico eventualmente se desenvolveu no alfabeto fenício, convencionalmente chamado de proto-cananita, antes de 1050 a.C.. O texto mais antigo em escrita fenícia é uma inscrição no sarcófago do rei Ahiram c. 1000 a.C.. Este script é o roteiro principal de todos os alfabetos ocidentais. No século X aC, duas outras formas se distinguem, Cananeu e Aramaico.",
+   "depois": "antes do século 15 a.C. Era um alfabeto cuneiforme com 30 sinais, incluindo três que indicam a vogal seguinte. Essa escrita deixou de ser usada após a destruição de Ugarit, em 1178 a.C. O alfabeto protossinaítico acabou dando origem ao alfabeto fenício, convencionalmente chamado de protocananeu antes de 1050 a.C. O texto mais antigo em escrita fenícia é uma inscrição no sarcófago do rei Ahiram, de cerca de 1000 a.C. Essa escrita é a matriz de todos os alfabetos ocidentais. No século 10 a.C., distinguem-se duas outras formas, o cananeu e o aramaico.",
+   "motivo": "tradução, pontuação dupla, séculos"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/1",
+   "antes": "é o script do qual o script de Geʽez foi descendente. Abugidas são sistemas de escrita com caracteres que compõem sequências consoante-voga.",
+   "depois": "deu origem à escrita do gueʽez. Abugidas são sistemas de escrita com caracteres que representam sequências de consoante e vogal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/1",
+   "antes": "Consonas fracas",
+   "depois": "Consoantes fracas",
+   "motivo": "erro de grafia"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/2",
+   "antes": "O script proto-sinaítico e o script ugarítico foram os primeiros scripts com um número limitado de sinais em vez de usar muitos sinais diferentes para palavras, em contraste com os hieróglifos cuneiformes, egípcios e Linear B. O script fenício foi provavelmente o primeiro script fonêmico, e continha apenas cerca de duas dúzias de letras distintas, tornando-se um script simples",
+   "depois": "A escrita protossinaítica e a ugarítica foram as primeiras com um número limitado de sinais, em vez de muitos sinais diferentes para palavras, em contraste com o cuneiforme, os hieróglifos egípcios e o Linear B. A escrita fenícia foi provavelmente a primeira escrita fonêmica e tinha apenas cerca de duas dezenas de letras, o que a tornava simples",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/3",
+   "antes": "O roteiro fenício foi espalhado",
+   "depois": "A escrita fenícia foi espalhada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/3",
+   "antes": "do século XVI aC,",
+   "depois": "do século 16 a.C.,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/2/0",
+   "antes": "Veio a ser usado para as línguas românicas que descendiam do latim e da maioria das outras línguas da Europa Ocidental e Central. Hoje, é o roteiro mais usado no mundo.",
+   "depois": "Passou a ser usado nas línguas românicas, descendentes do latim, e na maioria das outras línguas da Europa Ocidental e Central. Hoje, é a escrita mais usada no mundo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantine-art",
+   "onde": "l/0",
+   "antes": "assim como as nações e estados que herdaram culturalmente do império",
+   "depois": "assim como das nações e estados que herdaram a cultura do império",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantine-art",
+   "onde": "l/0",
+   "antes": "do que na história política, se ainda imprecisa.",
+   "depois": "do que na história política, embora ainda imprecisa.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantine-art",
+   "onde": "l/1",
+   "antes": "Vários estados contemporâneos com o Império Bizantino",
+   "depois": "Vários estados contemporâneos do Império Bizantino",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantine-art",
+   "onde": "l/1",
+   "antes": "que se separou do Império Bizantino no século X, e o Reino da Sicília, que tinha laços estreitos com o Império Bizantino e também tinha sido um território bizantino até o século X com uma grande população de língua grega persistindo no século XII. Outros estados que tinham uma tradição artística bizantina, tinham oscilado",
+   "depois": "que se separou do Império Bizantino no século 10, e o Reino da Sicília, que tinha laços estreitos com o Império Bizantino e fora território bizantino até o século 10, com uma grande população de língua grega que persistiu até o século 12. Outros estados de tradição artística bizantina tinham oscilado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantine-art",
+   "onde": "l/1",
+   "antes": "pintura de ícones e arquitetura da igreja",
+   "depois": "pintura de ícones e à arquitetura religiosa",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-boyer",
+   "onde": "l/0",
+   "antes": "Depois de receber uma educação em teatro, Boyer começou no palco, mas ele encontrou seu sucesso em filmes americanos durante a década de 1930. Suas performances memoráveis foram entre as mais elogiadas da época,",
+   "depois": "Depois de estudar arte dramática, Boyer começou no teatro, mas foi no cinema americano dos anos 1930 que fez sucesso. Suas atuações memoráveis estiveram entre as mais elogiadas da época,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-boyer",
+   "onde": "l/0",
+   "antes": "Ele também apareceu como ele mesmo na sitcom da CBS, I Love Lucy.",
+   "depois": "Também apareceu como ele mesmo na série cômica I Love Lucy, da CBS.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-boyer",
+   "onde": "x/0/0",
+   "antes": "descobriu os filmes e teatro aos onze anos",
+   "depois": "descobriu o cinema e o teatro aos onze anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-boyer",
+   "onde": "x/1/0",
+   "antes": "enquanto trabalhava como hospital durante a Primeira Guerra Mundial. Ele começou os estudos brevemente na Sorbonne, e estava esperando",
+   "depois": "enquanto trabalhava como auxiliar de enfermagem num hospital durante a Primeira Guerra Mundial. Estudou brevemente na Sorbonne e esperava",
+   "motivo": "'hospital orderly'"
+  },
+  {
+   "id": "charles-boyer",
+   "onde": "f/Conhecido por",
+   "antes": "Caso de Amor",
+   "depois": "Love Affair",
+   "motivo": "título traduzido literalmente; o texto usa o original"
+  },
+  {
+   "id": "colonia-roman",
+   "onde": "t",
+   "antes": "Colonia (romano)",
+   "depois": "Colônia romana",
+   "motivo": "título"
+  },
+  {
+   "id": "colonia-roman",
+   "onde": "l/0",
+   "antes": "estabelecendo um posto romano em território federado ou conquistado, com o objetivo de preservá-lo. Eventualmente, no entanto, o termo passou a denotar o status mais alto de uma cidade romana.",
+   "depois": "que formava um posto avançado romano em território aliado ou conquistado, para assegurar seu domínio. Com o tempo, porém, o termo passou a designar a categoria mais alta de cidade romana.",
+   "motivo": "falso cognato 'eventualmente'"
+  },
+  {
+   "id": "colonia-roman",
+   "onde": "x/0/0",
+   "antes": "seus próprios cidadãos foram plantados em cidades conquistadas como uma espécie de guarnição. Havia dois tipos:",
+   "depois": "seus próprios cidadãos eram instalados em cidades conquistadas como uma espécie de guarnição. Havia dois tipos: as colônias romanas (coloniae civium Romanorum, ou colônias marítimas) e as colônias latinas (coloniae Latinae).",
+   "motivo": "lista perdida; completado pela base"
+  },
+  {
+   "id": "colonia-roman",
+   "onde": "x/0/2",
+   "antes": "os tribunos introduziram reformas para apoiar os pobres urbanos a se tornarem agricultores novamente em novas colônias como assentamentos agrícolas (como Tarentum em 122 a.C.).",
+   "depois": "os tribunos introduziram reformas para ajudar os pobres das cidades a voltar a ser agricultores em novas colônias, criadas como assentamentos agrícolas (como Tarento, em 122 a.C.).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "colonia-roman",
+   "onde": "x/1/0",
+   "antes": "Antemnae e Crustúmerium, ambas em Lácio.",
+   "depois": "Antemnas e Crustumério, ambas no Lácio.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "computer-generated-imagery",
+   "onde": "l/0",
+   "antes": "CGI (Computer-Generated Image) é uma aplicação específica de computação gráfica para criar ou melhorar imagens em arte, mídia impressa, simuladores, vídeos e videogames. Estas imagens são estáticas (ou seja, imagens estáticas) ou dinâmicas (ou seja, imagens em movimento). CGI refere-se tanto a computação gráfica 2D e (mais frequentemente) computação gráfica 3D com o objetivo de projetar personagens, mundos virtuais, ou cenas e efeitos especiais",
+   "depois": "As imagens geradas por computador (CGI, na sigla em inglês) são uma aplicação específica da computação gráfica para criar ou melhorar imagens em arte, mídia impressa, simuladores, vídeos e videogames. Essas imagens podem ser estáticas ou em movimento. O termo se refere tanto à computação gráfica 2D quanto (com mais frequência) à 3D, usada para criar personagens, mundos virtuais, cenas e efeitos especiais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "computer-generated-imagery",
+   "onde": "x/0/0",
+   "antes": "Imagens animadas não só fazem parte de imagens geradas por computador; paisagens de aparência natural (como paisagens fractais) também são geradas através de algoritmos de computador. Uma maneira simples de gerar superfícies fractais é usar uma extensão do método de malha triangular, contando com a construção de algum caso especial de uma curva de Rham, por exemplo, deslocamento de ponto médio. Por exemplo, o algoritmo pode começar com um triângulo grande, então recursivamente zoom, dividindo-o em quatro triângulos Sierpinski menores, em seguida, interpolar a altura de cada ponto de seus vizinhos mais próximos. A criação de uma superfície browniano pode ser alcançado não só adicionando ruído como novos nós são criados, mas adicionando ruído adicional em vários níveis da malha. Assim, um mapa topográfico com níveis variados de altura pode ser criado usando algoritmos fractais relativamente simples. Alguns fractais típicos, fáceis de programar usados em CGI são o fractal plasmático e o fractal de falha mais dramático.",
+   "depois": "Não só as imagens animadas fazem parte das imagens geradas por computador: paisagens de aparência natural (como as paisagens fractais) também são criadas por algoritmos. Uma maneira simples de gerar superfícies fractais é estender o método da malha triangular, recorrendo a um caso especial da curva de De Rham, como o deslocamento do ponto médio. O algoritmo pode, por exemplo, começar com um grande triângulo e subdividi-lo sucessivamente em quatro triângulos de Sierpinski menores, calculando a altura de cada ponto a partir de seus vizinhos mais próximos. Uma superfície browniana pode ser criada não só acrescentando ruído à medida que surgem novos pontos, mas também acrescentando ruído em vários níveis da malha. Assim, um mapa topográfico com alturas variadas pode ser criado com algoritmos fractais relativamente simples. Entre os fractais típicos, fáceis de programar, usados em CGI estão o fractal de plasma e o fractal de falha, de efeito mais dramático.",
+   "motivo": "parágrafo com frases sem sentido; reescrito pela base"
+  },
+  {
+   "id": "coptic-language",
+   "onde": "l/0",
+   "antes": "Copta é uma língua afro-asiática adormecida. É um grupo de dialetos egípcios intimamente relacionados, representando os desenvolvimentos mais recentes da língua egípcia, e historicamente falados pelos egípcios, a partir do século III dC no Egito romano. Copta foi suplantada pelo árabe como a principal língua falada do Egito após a conquista árabe do Egito e foi lentamente substituída ao longo dos séculos.",
+   "depois": "O copta é uma língua afro-asiática que hoje sobrevive apenas na liturgia. É um grupo de dialetos egípcios intimamente relacionados, que representam a fase mais recente da língua egípcia, falado pelos egípcios a partir do século 3 d.C., no Egito romano. Após a conquista árabe do Egito, o copta foi suplantado pelo árabe como principal língua falada do país, num processo lento que durou séculos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-language",
+   "onde": "l/1",
+   "antes": "Copta não tem falantes nativos modernos, e não falantes fluentes, além de um número de sacerdotes, embora permaneça em uso diário como a linguagem litúrgica da Igreja Ortodoxa Copta e da Igreja Católica Copta. Está escrito com o alfabeto copta, uma forma unicial modificada do alfabeto grego com sete letras adicionais emprestadas do alfabeto egípcio demótico.",
+   "depois": "O copta não tem hoje falantes nativos nem falantes fluentes, exceto alguns sacerdotes, mas continua em uso diário como língua litúrgica da Igreja Ortodoxa Copta e da Igreja Católica Copta. É escrito com o alfabeto copta, uma forma uncial modificada do alfabeto grego, com sete letras a mais tiradas da escrita demótica egípcia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-language",
+   "onde": "l/2",
+   "antes": "Os principais dialetos coptas são saédico, bohairico, akhmimic, fayyumic, lycopolitano (asyútico) e oxirrinchita. Sahidic Copta foi falado entre as cidades de Asyut e Oxyrhynchus e floresceu como uma língua literária em todo o Egito no período AD. Os textos gnósticos na biblioteca de Nag Hammadi são escritos principalmente no dialeto saédico. No entanto, alguns textos também contêm elementos do dialeto Subakhmimic (Lycopolitan), que também foi usado no Alto Egito. Bohairic, o dialeto do Baixo Egito, ganhou destaque no século IX e é o dialeto usado pela Igreja Copta liturgicamente.",
+   "depois": "Os principais dialetos coptas são o saídico, o boaírico, o acmímico, o faiúmico, o licopolitano (assiútico) e o oxirrinquita. O copta saídico era falado entre as cidades de Assiut e Oxirrinco e floresceu como língua literária em todo o Egito entre cerca de 325 e 800 d.C. Os textos gnósticos da biblioteca de Nag Hammadi foram escritos principalmente no dialeto saídico. Alguns textos, porém, também contêm elementos do dialeto subacmímico (licopolitano), também usado no Alto Egito. O boaírico, dialeto do Baixo Egito, ganhou destaque no século 9 e é o usado na liturgia da Igreja Copta.",
+   "motivo": "inglês solto, 'período AD' completado pela base"
+  },
+  {
+   "id": "coptic-language",
+   "onde": "x/0/0",
+   "antes": "Copta também possuía o termo \"egípcio\", derivado do grego. Isto foi emprestado para o árabe como, e de lá para as línguas da Europa, dando origem a palavras como francês copte, de onde o Copta Inglês.",
+   "depois": "O copta também tinha o termo gyptios, \"egípcio\", derivado do grego Aigýptios. Ele passou ao árabe como qibṭ e, daí, às línguas europeias, dando origem a palavras como o francês copte e o inglês Copt.",
+   "motivo": "frase truncada; completado pela base"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/0",
+   "antes": "iniciadas pelo profeta islâmico Muhammad, e continuadas pelos primeiros muçulmanos. Em 622, ele estabeleceu o primeiro Estado islâmico em Medina, com exércitos muçulmanos expandindo rapidamente para fora da Arábia sob o sucessor Califado Rashidun e, em seguida, o Califado Omíada, culminando com o domínio muçulmano sendo estabelecido em toda a maior parte do Oriente Médio e Norte da África, partes do Sul da Ásia e Ásia Central, e partes do sul da Europa ao longo do século seguinte.",
+   "depois": "iniciadas pelo profeta do islã, Maomé, e continuadas pelos primeiros muçulmanos. Em 622, ele fundou o primeiro Estado islâmico em Medina. Os exércitos muçulmanos logo se expandiram para fora da Arábia sob o califado que o sucedeu, o Rashidun, e depois sob o Califado Omíada, até que, ao longo do século seguinte, o domínio muçulmano se estabeleceu na maior parte do Oriente Médio e do Norte da África, em partes do Sul da Ásia e da Ásia Central e em partes do sul da Europa.",
+   "motivo": "Muhammad = Maomé; frase confusa"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/0",
+   "antes": "foram combinadas apenas pelas de Alexandre, o Grande,",
+   "depois": "só foram igualadas pelas de Alexandre, o Grande,",
+   "motivo": "tradução literal (matched)"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/0",
+   "antes": "No auge da expansão, estima-se que o território governado pelos muçulmanos sob os califados tenha coberto, estendendo-se do subcontinente indiano (em Sind) no leste até a Península Ibérica (até Septimania) no oeste.",
+   "depois": "No auge da expansão, o território governado pelos califados muçulmanos se estendia do subcontinente indiano (o Sind), a leste, até a Península Ibérica (e a Septimânia), a oeste.",
+   "motivo": "frase truncada (faltava a área)"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/1",
+   "antes": "exércitos muçulmanos invadiram os sassânidas e confinaram os bizantinos, que ficaram com parte da Anatólia e do sudeste da Europa. Explicações detalhadas para o sucesso das campanhas muçulmanas têm sido difíceis de descobrir,",
+   "depois": "os exércitos muçulmanos invadiram o território sassânida e encurralaram os bizantinos, que ficaram reduzidos a parte da Anatólia e do sudeste da Europa. Explicações detalhadas para o sucesso das campanhas muçulmanas têm sido difíceis de encontrar,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/1",
+   "antes": "sugere que o estabelecimento de Muhammad do primeiro Estado islâmico, juntamente com a coerência ideológica e mobilização, constituiu",
+   "depois": "sugere que a fundação do primeiro Estado islâmico por Maomé, somada à coerência ideológica e à mobilização, constituiu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/1",
+   "antes": "os sassânidas e os bizantinos foram tornados militar e economicamente exaustos de décadas de guerra uns contra os outros,",
+   "depois": "os sassânidas e os bizantinos estavam exaustos, militar e economicamente, depois de décadas de guerra entre si,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/2",
+   "antes": "alguns cristãos em ambos os territórios sassânidas e bizantinos podem ter ficado insatisfeitos com o estado dos dois impérios e ou bem-vindos ou indiferentes às tropas muçulmanas invasoras.",
+   "depois": "alguns cristãos, tanto em território sassânida quanto bizantino, estivessem insatisfeitos com os dois impérios e tenham acolhido as tropas muçulmanas invasoras ou se mostrado indiferentes a elas.",
+   "motivo": "tradução; conferente: incorporada a vírgula da edição 282, cujo 'antes' não existia no texto original"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/2",
+   "antes": "Houve também casos de alianças de trabalho sendo estabelecidas entre os sassânidas e os bizantinos, apesar de suas hostilidades anteriores, como quando eles combinaram forças contra o exército Rashidun durante a Batalha de Firaz em 633/634. Uma parte significativa das terras que os bizantinos perderam para ofensivas muçulmanas na Síria e no Egito foram retiradas da ocupação sassânida apenas alguns anos antes.",
+   "depois": "Houve também casos de alianças práticas entre os sassânidas e os bizantinos, apesar da hostilidade anterior, como quando uniram forças contra o exército Rashidun na Batalha de Firaz, em 633/634. Boa parte das terras que os bizantinos perderam para as ofensivas muçulmanas na Síria e no Egito tinha sido retomada da ocupação sassânida apenas alguns anos antes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/0/0",
+   "antes": "algumas urbanas e outras nômades beduínos.",
+   "depois": "algumas urbanas, outras de beduínos nômades.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/0/0",
+   "antes": "Ambos os impérios bizantino e sassânida competiram pela influência na Arábia patrocinando clientes; por sua vez, tribos árabes buscaram o patrocínio dos dois impérios rivais para reforçar suas próprias ambições. O reino Lakhmid, que cobria partes do que é agora o sul do Iraque e norte da Arábia Saudita era um cliente da Pérsia, e em 602 os persas depuseram os Lakhmids para assumir a defesa da fronteira sul.",
+   "depois": "Os impérios bizantino e sassânida disputavam influência na Arábia patrocinando aliados locais; por sua vez, tribos árabes buscavam o apoio dos dois impérios rivais para reforçar suas próprias ambições. O reino lacmida, que cobria partes do atual sul do Iraque e do norte da Arábia Saudita, era vassalo da Pérsia, e em 602 os persas depuseram os lacmidas para assumir eles mesmos a defesa da fronteira sul.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/0/1",
+   "antes": "proeminentemente incluindo o comércio de especiarias, ligando a Eurásia, África, Europa, Oriente Médio, Índia e até mesmo de tão longe quanto a China.",
+   "depois": "que incluía, com destaque, o comércio de especiarias e ligava a Eurásia, a África, a Europa, o Oriente Médio, a Índia e até a distante China.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/0/1",
+   "antes": "os vales do Iêmen foram cultivados por um sistema de irrigação que havia sido recuado quando a represa de Marib foi destruída por um terremoto em cerca de 450 d.C.. O incenso e a mirra foram muito valorizados",
+   "depois": "os vales do Iêmen eram cultivados graças a um sistema de irrigação que sofrera um grande retrocesso quando a represa de Marib foi destruída por um terremoto, por volta de 450 d.C. O incenso e a mirra eram muito valorizados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/0/1",
+   "antes": "a demanda por essas commodities,",
+   "depois": "a procura por esses produtos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/1/0",
+   "antes": "dos séculos VI e 7 e os recorrentes surtos de peste bubônica (Plaga de Justiniano) deixou ambos",
+   "depois": "dos séculos 6 e 7 e os repetidos surtos de peste bubônica (a Peste de Justiniano) deixaram ambos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/1/0",
+   "antes": "restaurou a Verdadeira Cruz para Jerusalém em 629. A guerra contra a Pérsia Zoroastriana, cujo povo reverenciava o fogo como um símbolo do poder divino, tinha sido retratada por Heráclio como uma guerra santa em defesa da fé cristã e da madeira da Santa Cruz, como talas de madeira ditas ser da Cruz Verdadeira eram conhecidas, tinha sido usada para inspirar o zelo de combate cristão. A ideia de uma guerra santa contra os \"cultores do fogo\",",
+   "depois": "devolveu a Vera Cruz a Jerusalém em 629. A guerra contra a Pérsia zoroastriana, cujo povo reverenciava o fogo como símbolo do poder divino, fora apresentada por Heráclio como uma guerra santa em defesa da fé cristã, e a \"madeira da Santa Cruz\", como eram chamadas as lascas tidas como da Vera Cruz, fora usada para inflamar o zelo dos combatentes cristãos. A ideia de uma guerra santa contra os \"adoradores do fogo\",",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/1/1",
+   "antes": "eles foram invadidos pelos avanços dos árabes",
+   "depois": "foram atingidos pelo avanço dos árabes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/2/0",
+   "antes": "Depois de entrar em conflito e perseguição pela elite de Meca,",
+   "depois": "Depois de entrar em conflito com a elite de Meca e ser perseguido por ela,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/2/0",
+   "antes": "Já, no final da vida de Muhammad, as primeiras escaramuças muçulmano-bizantinas ocorreram, como durante a Batalha de Mu'tah em 629. Em 632, Muhammad morreu",
+   "depois": "Ainda no fim da vida de Maomé, ocorreram as primeiras escaramuças entre muçulmanos e bizantinos, como a Batalha de Mu'tah, em 629. Em 632, Maomé morreu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/2/0",
+   "antes": "após as Guerras Ridda.",
+   "depois": "após as Guerras da Ridda.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/h",
+   "antes": "Fatores que promovem o sucesso das conquistas",
+   "depois": "Fatores do sucesso das conquistas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/0",
+   "antes": "ao longo do sexto e início do sétimo século,",
+   "depois": "ao longo do século 6 e no início do século 7,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/0",
+   "antes": "Para os impérios bizantino e persa, cada um deles projetava poder na península Arábica através de alianças com dois grandes reinos árabes, os Ghassânidas e os Lakhmids. A principal função desses reinos, para os impérios, era servir como estados tampão protegendo os impérios de incursões militares por nômades árabes, e para travar guerras por procuração uns contra os outros.",
+   "depois": "Os impérios bizantino e persa projetavam poder na Península Arábica por meio de alianças com dois grandes reinos árabes, os gassânidas e os lacmidas. A principal função desses reinos, para os impérios, era servir de estados-tampão contra incursões de nômades árabes e travar guerras por procuração de um contra o outro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/0",
+   "antes": "guerras bizantino-sanas",
+   "depois": "guerras bizantino-sassânidas",
+   "motivo": "palavra cortada"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "f/Data",
+   "antes": "622–750 CE",
+   "depois": "622–750 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "george-sanders",
+   "onde": "l/0",
+   "antes": "Seu sotaque inglês pesado e de classe alta e sua voz baixa suave o levaram a ser escalado como personagens sofisticados, mas vilões. Ele é lembrado por seus papéis como o perverso Jack Favell em Rebecca (1940), Scott Ffolliott em Foreign Correspondent (1940, uma parte heróica rara), O Rei de Gaza em Sansão e Delilah (1949, o filme mais popular do ano), crítico de teatro Addison DeWitt em All About Eve (1950, pelo qual ele ganhou o Oscar de Melhor Ator Coadjuvante), Sir Brian De BoisGuil. Ele também estrelou como Simon Templar, em cinco dos oito filmes da série The Saint (1939-1941), e como um combatente do crime semelhante ao Saint nos primeiros quatro dos dezesseis filmes The Falcon (1941-1942).",
+   "depois": "Seu sotaque inglês de classe alta e sua voz grave e suave fizeram com que fosse escalado muitas vezes para personagens sofisticados, mas vilões. É lembrado pelos papéis do perverso Jack Favell em Rebecca (1940), de Scott Ffolliott em Foreign Correspondent (1940, um raro papel de herói), do governante de Gaza em Sansão e Dalila (1949, o filme mais popular do ano), do crítico de teatro Addison DeWitt em All About Eve (1950, que lhe deu o Oscar de Melhor Ator Coadjuvante) e de Sir Brian de Bois-Guilbert em Ivanhoe (1952). Também interpretou Simon Templar em cinco dos oito filmes da série The Saint (1939–1941) e um elegante combatente do crime, ao estilo do Santo, nos quatro primeiros dos dezesseis filmes da série The Falcon (1941–1942).",
+   "motivo": "frase truncada; tradução; conferente: base diz 'Saran of Gaza' (governante), não rei"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "l/0",
+   "antes": "foi um ator americano de cinema que foi proeminente em ambos os filmes mudos e sonoros, particularmente os ocidentais.",
+   "depois": "foi um ator de cinema americano que se destacou tanto no cinema mudo quanto no falado, sobretudo em faroestes.",
+   "motivo": "'westerns' = faroestes"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "x/0/h",
+   "antes": "Início da vida",
+   "depois": "Juventude",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "x/0/0",
+   "antes": "filho de um padre episcopal na Igreja de St. James. Quando em Manhattan, ele frequentou a Trinity School. Ele foi aceito no Instituto Militar da Virgínia em 1909, mas expulso por mau comportamento em seu segundo semestre lá.",
+   "depois": "filho de um sacerdote episcopal da Igreja de St. James. Quando morava em Manhattan, frequentou a Trinity School. Foi aceito no Instituto Militar da Virgínia em 1909, mas acabou expulso por mau comportamento no segundo semestre.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "x/0/1",
+   "antes": "moravam com sua irmã casada, Frances.",
+   "depois": "moravam com Frances, a irmã casada de Jack.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "x/1/0",
+   "antes": "por causa de \"problemas crônicos nos pés\" de congelamento quando ele estava no Alasca. Em 28 de janeiro de 1943, Holt se apresentou para o serviço com o posto de capitão no Corpo de Mestres do Quartel-General do Exército.",
+   "depois": "por \"problemas crônicos nos pés\", consequência de um congelamento sofrido no Alasca. Em 28 de janeiro de 1943, Holt se apresentou para o serviço com o posto de capitão no Corpo de Intendência do Exército.",
+   "motivo": "Quartermaster Corps = Intendência"
+  },
+  {
+   "id": "jack-holt",
+   "onde": "x/2/0",
+   "antes": "ambos se tornaram atores em filmes ocidentais.",
+   "depois": "ambos se tornaram atores de faroestes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "t",
+   "antes": "Dinastia Julio-Claudiana",
+   "depois": "Dinastia Júlio-Claudiana",
+   "motivo": "acento"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "l/1",
+   "antes": "até o último da linha, o Imperador Nero, cometeu suicídio (em 68 d.C.).",
+   "depois": "até que o último deles, o imperador Nero, se suicidou (em 68 d.C.).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "l/2",
+   "antes": "O nome Julio-Claudiano é um termo historiográfico, derivado das duas famílias que compõem a dinastia imperial: os Júlio César e Cláudio Nerones.",
+   "depois": "O nome júlio-claudiano é um termo historiográfico, derivado das duas famílias que formavam a dinastia imperial: os Júlios Césares e os Cláudios Neros.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/0",
+   "antes": "no latim clássico, eles ficaram em segundo lugar.",
+   "depois": "no latim clássico, vinham em segundo lugar no nome completo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/0",
+   "antes": "a adoção de Júlio César de seu sobrinho-neto, Gaius Octavius.",
+   "depois": "a adoção, por Júlio César, de seu sobrinho-neto Caio Otávio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/1",
+   "antes": "Primogenitura está notavelmente ausente na história da dinastia Julio-Claudiana. Augustus, Calígula e Nero não conseguiram gerar filhos biológicos e legítimos. O filho de Tibério, Druso, morreu antes dele. Só Cláudio sobreviveu ao seu filho, Britannicus, embora ele tenha optado por promover seu filho adotivo Nero como seu sucessor ao trono. A adoção acabou se tornando uma ferramenta que a maioria dos imperadores Julio-Claudianos usou",
+   "depois": "A primogenitura está notavelmente ausente na história da dinastia júlio-claudiana. Augusto, Calígula e Nero não tiveram filhos homens biológicos e legítimos. O filho de Tibério, Druso, morreu antes do pai. Só Cláudio deixou um filho vivo, Britânico, mas preferiu promover o filho adotivo, Nero, como sucessor ao trono. A adoção acabou se tornando uma ferramenta que a maioria dos imperadores júlio-claudianos usou",
+   "motivo": "sentido invertido: Britânico sobreviveu a Cláudio (base; pt.wikipedia: Cláudio m. 54, Britânico m. 55)"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/1",
+   "antes": "seu sobrinho Germanicus, o pai de Calígula e irmão de Cláudio. Calígula adotou seu primo Tibério Gemellus",
+   "depois": "seu sobrinho Germânico, pai de Calígula e irmão de Cláudio. Calígula adotou seu primo Tibério Gemelo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/2",
+   "antes": "Augustus (Imperador César Divi Filius Augustus), como filho adotivo de César e herdeiro, descartou o nome de família de seu pai natural e inicialmente renomeou-se \"Gaius Júlio César\" após seu pai adotivo.",
+   "depois": "Augusto (Imperator Caesar Divi Filius Augustus), como filho adotivo e herdeiro de César, abandonou o nome de família do pai biológico e passou a se chamar \"Caio Júlio César\", como o pai adotivo.",
+   "motivo": "nomes misturados latim/português"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/3",
+   "antes": "os Julio-Claudians seguiram",
+   "depois": "os júlio-claudianos seguiram",
+   "motivo": "inglês"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/3",
+   "antes": "combinação de relação de sangue, casamento e adoção.",
+   "depois": "combinação de laços de sangue, casamento e adoção.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/4",
+   "antes": "Tibério (Tibério César Divi Augusti Filius Augustus), um Claudiano de nascimento,",
+   "depois": "Tibério (Tiberius Caesar Divi Augusti Filius Augustus), cláudio de nascimento,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/4",
+   "antes": "se aproximou quando ele se casou com a única filha de Augusto, Julia, a Anciã. Ele finalmente sucedeu",
+   "depois": "se estreitou quando ele se casou com a única filha de Augusto, Júlia, a Velha. Por fim, sucedeu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/5",
+   "antes": "Calígula (Gaius Júlio César Augusto Germanicus) nasceu nos ramos Juliano e Cláudio da família Imperial, tornando-o o primeiro imperador \"Julio-Claudiano\" real. Seu pai, Germanicus, era filho de Nero Cláudio Druso e Antonia Menor, filho de Lívia e filha de Otávia Menor, respectivamente. Germanicus também era sobrinho-neto de Augusto do lado de sua mãe e sobrinho de Tibério do lado de seu pai. Sua esposa, Agripina, a Anciã, era neta de Augusto. Através de Agripina, os filhos de Germanicus, incluindo Calígula, eram bisnetos de Augusto. Quando Augusto adotou Tibério, este último foi obrigado a adotar o filho mais velho de seu irmão, permitindo assim que o lado de Germanicus da família imperial herdasse os nomes de Júlio.",
+   "depois": "Calígula (Gaius Julius Caesar Augustus Germanicus) descendia dos ramos juliano e cláudio da família imperial, o que fez dele o primeiro imperador verdadeiramente \"júlio-claudiano\". Seu pai, Germânico, era filho de Nero Cláudio Druso, filho de Lívia, e de Antônia Menor, filha de Otávia Menor. Germânico era também sobrinho-neto de Augusto pelo lado materno e sobrinho de Tibério pelo lado paterno. Sua mulher, Agripina, a Velha, era neta de Augusto. Por meio de Agripina, os filhos de Germânico, entre eles Calígula, eram bisnetos de Augusto. Quando Augusto adotou Tibério, este foi obrigado a adotar o filho mais velho de seu irmão, o que permitiu ao ramo de Germânico herdar o nome dos Júlios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/6",
+   "antes": "Cláudio (Tiberius Cláudio César Augusto Germânico), o irmão mais novo de Germânico, era um Claudiano ao lado de seu pai, Nero Cláudio Druso, irmão mais novo de Tibério. No entanto, ele também era parente do ramo Juliano da família Imperial através de sua mãe, Antonia Minor. Como filho de Antonia, Cláudio era sobrinho de Augusto. Além disso, ele também era o bisneto de Augustus, devido ao fato de que seu pai era um enteado de Augustus. Ao contrário de Tibério e Germânico, ambos nascidos como Claudianos e adotados Julianos, Cláudio não foi adotado na família Juliana. Ao se tornar imperador, no entanto, ele acrescentou o cognome filiado a Julian César ao seu nome completo.",
+   "depois": "Cláudio (Tiberius Claudius Caesar Augustus Germanicus), irmão mais novo de Germânico, era cláudio pelo lado do pai, Nero Cláudio Druso, irmão mais novo de Tibério. Mas também era parente do ramo juliano da família imperial pela mãe, Antônia Menor. Como filho de Antônia, Cláudio era sobrinho-neto de Augusto. Além disso, era neto por afinidade de Augusto, já que seu pai era enteado dele. Ao contrário de Tibério e Germânico, ambos cláudios de nascimento e julianos por adoção, Cláudio não foi adotado pela família juliana. Ao se tornar imperador, porém, acrescentou ao nome completo o cognome juliano César.",
+   "motivo": "parentesco errado (base: great-nephew, step-grandson)"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/7",
+   "antes": "Nero (Nero Cláudio César Augusto Germânico) foi um trineto de Augusto e Lívia através de sua mãe, Agripina, o Jovem. O mais novo Agripina era filha de Germanicus e Agripina, o Velho, assim como a irmã de Calígula. Através de sua mãe, Nero era parente de sangue dos ramos Juliano e Claudiano da família Imperial. No entanto, ele nasceu no Domitii Ahenobarbi do lado de seu pai. Nero tornou-se um Claudiano no nome como resultado do casamento de Agripina com seu tio, Cláudio, que finalmente adotou seu filho como seu.",
+   "depois": "Nero (Nero Claudius Caesar Augustus Germanicus) era trineto de Augusto e de Lívia pela mãe, Agripina, a Jovem. Agripina, a Jovem, era filha de Germânico e de Agripina, a Velha, e irmã de Calígula. Pela mãe, Nero era parente de sangue dos ramos juliano e cláudio da família imperial. Pelo pai, porém, pertencia à família dos Domícios Enobarbos. Nero tornou-se cláudio no nome graças ao casamento de Agripina com o tio dela, Cláudio, que acabou por adotá-lo.",
+   "motivo": "gênero trocado; tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/0/7",
+   "antes": "Em um ano do suicídio de Nero em 68 d.C., a dinastia Júlio-Claudiana foi suplantada pelos imperadores flavianos após uma breve guerra civil sobre o trono imperial vago.",
+   "depois": "Menos de um ano após o suicídio de Nero, em 68 d.C., a dinastia júlio-claudiana foi sucedida pelos imperadores flavianos, depois de uma breve guerra civil pelo trono vago.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/1/h",
+   "antes": "Augustus.",
+   "depois": "Augusto",
+   "motivo": "inglês; ponto final em título"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/1/0",
+   "antes": "Sem nenhum filho e herdeiro, Augustus casou com sua única filha, Julia, com seu sobrinho Marcus Cláudio Marcellus. Marcellus, no entanto, morreu de intoxicação alimentar em 23 a.C.. Augustus então casou sua filha viúva com seu amigo leal, Marcus Vipsanius Agrippa, anteriormente casado com a sobrinha de Augustus, a irmã de Marcellus. Este casamento produziu cinco filhos, três filhos e duas filhas:",
+   "depois": "Sem filho homem que o herdasse, Augusto casou sua única filha, Júlia, com o sobrinho Marco Cláudio Marcelo. Marcelo, porém, morreu de intoxicação alimentar em 23 a.C. Augusto casou então a filha viúva com seu fiel amigo Marco Vipsânio Agripa, que antes fora casado com uma sobrinha de Augusto, irmã de Marcelo. Desse casamento nasceram cinco filhos, três meninos e duas meninas:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/1/0",
+   "antes": "Agripina, a Anciã, e Agripa Póstumo.",
+   "depois": "Agripina, a Velha, e Agripa Póstumo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/1/1",
+   "antes": "Gaius e Lucius, os dois primeiros filhos de Julia e Agrippa,",
+   "depois": "Caio e Lúcio, os dois primeiros filhos de Júlia e Agripa,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/1/1",
+   "antes": "também mostrou grande favor para os dois filhos",
+   "depois": "também demonstrou grande favor pelos dois filhos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/2/h",
+   "antes": "Tibério.",
+   "depois": "Tibério",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/2/0",
+   "antes": "Em 19 de agosto de 14, Augusto morreu. Tibério já havia sido estabelecido como Príncipe em todos os nomes,",
+   "depois": "Augusto morreu em 19 de agosto de 14 d.C. Tibério já era príncipe (princeps) em tudo, menos no nome,",
+   "motivo": "tradução literal de 'in all but name'"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/3/0",
+   "antes": "tenham sido arruinados devido à morte de mais de vários membros da família,",
+   "depois": "tenham sido praticamente arruinados pela morte de vários membros da família,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "x/3/0",
+   "antes": "O novo imperador era neto de Augusto através de sua mãe Agripina, o Velho, tornando-o um Juliano, mas também era um Claudiano através de seu pai Germanicus, sendo filho do filho mais novo de Lívia, Druso, o Velho. Mais comumente lembrado na história por seu apelido de infância Calígula, ele foi o terceiro imperador romano a governar de 37 a 41 d.C..",
+   "depois": "O novo imperador era bisneto de Augusto pela mãe, Agripina, a Velha, o que fazia dele um juliano, mas era também cláudio pelo pai, Germânico, filho de Druso, o Velho, o filho mais novo de Lívia. Mais lembrado pelo apelido de infância, Calígula, foi o terceiro imperador romano e governou de 37 a 41 d.C.",
+   "motivo": "base: great-grandson; gênero trocado"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "f/Fundação",
+   "antes": "27 BC",
+   "depois": "27 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "julio-claudian-dynasty",
+   "onde": "f/Fundador",
+   "antes": "Augustus",
+   "depois": "Augusto",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "l/0",
+   "antes": "O Reino da Sicília () foi um estado que existiu na Sicília e no sul da península italiana, bem como, por um tempo, no norte da África, desde a sua fundação por Roger II da Sicília em 1130 até 1816. Foi um estado sucessor do Condado da Sicília, que tinha sido fundada em 1071 durante a conquista normanda da península sul. A ilha foi dividida",
+   "depois": "O Reino da Sicília (em latim, Regnum Siciliae) foi um estado que existiu na Sicília e no sul da península italiana, bem como, por um tempo, no norte da África, desde sua fundação por Rogério II da Sicília, em 1130, até 1816. Sucedeu ao Condado da Sicília, fundado em 1071 durante a conquista normanda do sul da península. A ilha era dividida",
+   "motivo": "parênteses vazios; Roger = Rogério"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "l/1",
+   "antes": "Depois de uma breve regra de Carlos de Anjou, uma revolta em 1282 conhecida como Vésperas da Sicília jogou fora o domínio de Angevin na ilha da Sicília. Os Angevins conseguiram",
+   "depois": "Depois de um breve governo de Carlos de Anjou, uma revolta em 1282, conhecida como Vésperas Sicilianas, derrubou o domínio angevino na ilha da Sicília. Os angevinos conseguiram",
+   "motivo": "tradução literal (rule = regra)"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "l/1",
+   "antes": "a ilha foi tomada pela Casa de Sabóia. Em 1720, Savoy o deu à Áustria em troca da Sardenha.",
+   "depois": "a ilha foi tomada pela Casa de Saboia. Em 1720, a Casa de Saboia cedeu-a à Áustria em troca da Sardenha.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/0",
+   "antes": "No século XI, as potências do sul da Lombardia e do Império Bizantino contratavam mercenários normandos, descendentes de vikings no norte da França. Foram os normandos sob Roger I que conquistaram",
+   "depois": "No século 11, as potências lombardas do sul e o Império Bizantino contratavam mercenários normandos, descendentes de vikings do norte da França. Foram os normandos de Rogério I que conquistaram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/0",
+   "antes": "Roger ocupou Messina",
+   "depois": "Rogério ocupou Messina",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/0",
+   "antes": "Em 1068, Roger I da Sicília",
+   "depois": "Em 1068, Rogério I da Sicília",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/1",
+   "antes": "Em 1130, Roger II convocou as Curiae Generales no Palácio Real em Palermo para proclamar o primeiro rei da Sicília, que poderia ser considerado o primeiro parlamento no sentido moderno. Assim, o Reino da Sicília foi criado e nascido.",
+   "depois": "Em 1130, Rogério II convocou as Curiae Generales no Palácio Real de Palermo para proclamar o primeiro rei da Sicília; essa assembleia pode ser considerada o primeiro parlamento no sentido moderno. Assim nasceu o Reino da Sicília.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/1",
+   "antes": "este evento impôs a regra - embora não codificada - que todos os soberanos subsequentes do Reino da Sicília que conseguiram o trono tiveram que obter o consentimento (em vez da aprovação) do Parlamento.",
+   "depois": "esse fato impôs a regra, embora não escrita, de que todos os soberanos que subissem depois ao trono da Sicília tinham de obter o assentimento (e não a aprovação) do Parlamento.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/2",
+   "antes": "O Reino Normando foi sancionado no dia de Natal, 1130, por Roger II da Sicília, com o acordo do Antipapa Anacletus II. Roger II uniu",
+   "depois": "O reino normando foi instituído no dia de Natal de 1130 por Rogério II da Sicília, com a concordância do antipapa Anacleto II. Rogério II uniu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/2",
+   "antes": "de seu pai, Roger I da Sicília.",
+   "depois": "de seu pai, Rogério I da Sicília.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/2",
+   "antes": "dos árabes dos Emirados da Sicília;",
+   "depois": "dos árabes do Emirado da Sicília;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/2",
+   "antes": "Roger declarou seu apoio ao Antipapa Anacletus II,",
+   "depois": "Rogério declarou seu apoio ao antipapa Anacleto II,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/3",
+   "antes": "convenceu Lotário III, Sacro Imperador Romano a atacar",
+   "depois": "convenceu Lotário III, imperador do Sacro Império, a atacar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/3",
+   "antes": "Isto foi seguido pelo Conde Hugh II de Molise.",
+   "depois": "O conde Hugo II de Molise fez o mesmo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/3",
+   "antes": "Roger ofereceu-se para dar Apulia como um feudo ao Império, que Lothair recusou depois de ser pressionado por Inocêncio. No mesmo período, o exército de Lothair se revoltou.",
+   "depois": "Rogério ofereceu a Apúlia como feudo ao Império, mas Lotário recusou, pressionado por Inocêncio. No mesmo período, o exército de Lotário se revoltou.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/4",
+   "antes": "então deu Capua e Apúlia do Reino da Sicília aos inimigos de Roger. Inocente protestou, alegando que Apulia caiu sob reivindicações papais. Lotário virou para o norte,",
+   "depois": "entregou então Cápua e a Apúlia, tiradas do Reino da Sicília, aos inimigos de Rogério. Inocêncio protestou, alegando que a Apúlia estava sob reivindicação papal. Lotário voltou para o norte,",
+   "motivo": "'Inocente' por Inocêncio"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/4",
+   "antes": "Inocêncio excomungou Roger",
+   "depois": "Inocêncio excomungou Rogério",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/4",
+   "antes": "o filho de Roger, Roger III, Duque de Apulia,",
+   "depois": "o filho de Rogério, Rogério III, duque da Apúlia,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/4",
+   "antes": "realeza e posses de Roger",
+   "depois": "realeza e as posses de Rogério",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/5",
+   "antes": "Roger conquistou o litoral de Ifriqiya dos Zirids,",
+   "depois": "Rogério conquistou dos ziridas o litoral de Ifríquia,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/5",
+   "antes": "a frota de Roger",
+   "depois": "a frota de Rogério",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/1/h",
+   "antes": "Período Hohenstaufen (11981266)",
+   "depois": "Período Hohenstaufen (1198–1266)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/1/0",
+   "antes": "a idade do rei causou",
+   "depois": "a pouca idade do rei causou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/1/0",
+   "antes": "Seu tio Filipe da Suábia se mudou para garantir",
+   "depois": "Seu tio Filipe da Suábia agiu para garantir",
+   "motivo": "'moved' = agiu"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/1/0",
+   "antes": "O papa deveria ver o poder papal diminuir constantemente na próxima década e não tinha certeza sobre qual lado apoiar em muitas conjunturas.",
+   "depois": "O papa veria o poder papal diminuir constantemente na década seguinte e, em muitos momentos, hesitou sobre que lado apoiar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/0",
+   "antes": "Educado em um convento religioso, Davies deixou a escola para seguir carreira como coroeira.",
+   "depois": "Educada num convento, Davies deixou a escola para seguir carreira como corista.",
+   "motivo": "gênero; 'coroeira'"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/1",
+   "antes": "Hearst financiou as fotos de Davies e promoveu sua carreira extensivamente em seus jornais e jornais Hearst.",
+   "depois": "Hearst financiou os filmes de Davies e promoveu intensamente sua carreira em seus jornais.",
+   "motivo": "pictures = filmes"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/1",
+   "antes": "Davies tornou-se conhecido como a anfitriã de suspiras pródigas para atores de Hollywood e elites políticas.",
+   "depois": "Davies tornou-se famosa como anfitriã de festas suntuosas para atores de Hollywood e figuras da elite política.",
+   "motivo": "frase sem sentido (soirées)"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/1",
+   "antes": "seu nome ficou ligado a escândalo",
+   "depois": "seu nome ficou ligado a um escândalo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/2",
+   "antes": "Ela se aposentou da tela em 1937 para se dedicar a um Hearst doente e trabalho de caridade. Nos anos de declínio de Hearst, Davies permaneceu seu companheiro firme até sua morte em 1951. Onze semanas após a morte de Hearst, ela se casou com o capitão do mar Horace Brown.",
+   "depois": "Ela deixou o cinema em 1937 para se dedicar a Hearst, já doente, e a obras de caridade. Nos anos de declínio de Hearst, Davies permaneceu sua companheira fiel até a morte dele, em 1951. Onze semanas depois, casou-se com o capitão de navio Horace Brown.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/3",
+   "antes": "defenderam o registro de Davies como uma atriz talentosa e comediante",
+   "depois": "defenderam a reputação de Davies como atriz talentosa e comediante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/0",
+   "antes": "que se tornou bem sucedida em Hollywood desde a década de 1940 até a década de 1960. Ela era uma ruiva natural que era conhecida por interpretar heroínas apaixonadas, mas sensatas,",
+   "depois": "que fez sucesso em Hollywood da década de 1940 à de 1960. Ruiva natural, era conhecida por interpretar heroínas apaixonadas, mas sensatas,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/1",
+   "antes": "Ela foi submetida a um teste de tela, que foi considerado insatisfatório, mas Charles Laughton viu potencial nela e arranjou para ela co-estrelar com ele na Jamaica Inn de Alfred Hitchcock em 1939. Laughton insistiu que ela mudasse o sobrenome de FitzSimons contra seus desejos, e ela se tornou \"O'Hara\".",
+   "depois": "Fez um teste de câmera considerado insatisfatório, mas Charles Laughton viu potencial nela e conseguiu que contracenasse com ele em Jamaica Inn, de Alfred Hitchcock, em 1939. Laughton insistiu, contra a vontade dela, que trocasse o sobrenome FitzSimons, e ela passou a ser \"O'Hara\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/1",
+   "antes": "\"a rainha de Technicolor\"",
+   "depois": "\"a rainha do Technicolor\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/2",
+   "antes": "As Asas das Águias (1957)",
+   "depois": "The Wings of Eagles (1957)",
+   "motivo": "título traduzido sem confirmação; os demais estão no original"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/2",
+   "antes": "Tal era sua forte química com Wayne que muitos assumiram que eram casados ou em um relacionamento. Na década de 1960, O'Hara cada vez mais se voltou para papéis mais maternais como ela envelhecida,",
+   "depois": "Sua sintonia com Wayne era tamanha que muitos supunham que fossem casados ou namorados. Na década de 1960, à medida que envelhecia, O'Hara passou cada vez mais a papéis maternais,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/3",
+   "antes": "ajudou a administrar o negócio de voo de seu terceiro marido, Charles F. Blair Jr., em Saint Croix, nas Ilhas Virgens dos Estados Unidos, e editou uma revista, mas depois vendeu-os",
+   "depois": "ajudou a administrar a empresa de aviação de seu terceiro marido, Charles F. Blair Jr., em Saint Croix, nas Ilhas Virgens Americanas, e editou uma revista, mas depois vendeu as duas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/3",
+   "antes": "Tis Herself,",
+   "depois": "'Tis Herself,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/3",
+   "antes": "uma das melhores atrizes que nunca recebeu uma indicação ao Oscar.",
+   "depois": "uma das melhores atrizes que nunca receberam uma indicação ao Oscar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maureen-o-hara",
+   "onde": "l/3",
+   "antes": "Em 2020, ela foi classificada como número um na lista dos maiores atores de cinema da Irlanda.",
+   "depois": "Em 2020, ficou em primeiro lugar na lista do jornal The Irish Times dos maiores atores de cinema da Irlanda.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "t",
+   "antes": "Nome",
+   "depois": "Substantivo",
+   "motivo": "título: o verbete trata do substantivo"
+  },
+  {
+   "id": "noun",
+   "onde": "l/0",
+   "antes": "Para resumir isso, substantivos significam um objeto ou ideia. Um substantivo pode servir como objeto ou sujeito dentro de uma frase, cláusula ou sentença.",
+   "depois": "Em resumo, os substantivos designam um objeto ou uma ideia. Um substantivo pode servir de sujeito ou de objeto numa oração ou frase.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "l/1",
+   "antes": "categoria lexical (parte do discurso)",
+   "depois": "categoria lexical (classe de palavras)",
+   "motivo": "parte do discurso = classe de palavras"
+  },
+  {
+   "id": "noun",
+   "onde": "l/2",
+   "antes": "podem funcionar como a cabeça de uma frase de substantivo.",
+   "depois": "podem funcionar como núcleo de um sintagma nominal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "l/2",
+   "antes": "mas em muita teoria moderna",
+   "depois": "mas em muitas teorias modernas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "l/3",
+   "antes": "As aulas de palavras (partes do discurso) foram descritas por gramáticos sânscritos pelo menos do século V a.C.. Em Y ska Nirukta,",
+   "depois": "As classes de palavras foram descritas por gramáticos do sânscrito pelo menos desde o século 5 a.C. No Nirukta de Yāska,",
+   "motivo": "'aulas' = classes; nome corrompido"
+  },
+  {
+   "id": "noun",
+   "onde": "l/4",
+   "antes": "O equivalente grego antigo era ónoma (é), referido por Platão no Cratilo, e mais tarde listado como uma das oito partes do discurso em A Arte da Gramática, atribuída a Dionísio Thrax (2o século aC).",
+   "depois": "O equivalente em grego antigo era ónoma, termo citado por Platão no Crátilo e mais tarde listado como uma das oito classes de palavras na Arte da Gramática, atribuída a Dionísio da Trácia (século 2 a.C.).",
+   "motivo": "lixo (é)"
+  },
+  {
+   "id": "noun",
+   "onde": "l/4",
+   "antes": "A palavra substantivo é derivada do termo latino, através do nome anglo-normando (outras formas incluem nomme, e o próprio substantivo).",
+   "depois": "A palavra inglesa noun deriva do termo latino, por meio do anglo-normando nom (outras formas incluem nomme e o próprio noun).",
+   "motivo": "tradução trocou a palavra inglesa"
+  },
+  {
+   "id": "noun",
+   "onde": "l/5",
+   "antes": "substantivos são categorizados por gênero e inflexíveis para caso e número. Porque adjetivos compartilham",
+   "depois": "os substantivos se classificam por gênero e se flexionam em caso e número. Como os adjetivos compartilham",
+   "motivo": "'inflexíveis' = flexionados"
+  },
+  {
+   "id": "noun",
+   "onde": "l/6",
+   "antes": "Da mesma forma, o termo latino nōmen inclui substantivos (substantivos) e adjetivos, como originalmente fez a palavra em inglês substantivo, os dois tipos sendo distinguidos como substantivo substantivo e substantivos adjetivo (ou substantivos substantivos e adjetivos substantivos, ou simplesmente substantivos e adjetivos).",
+   "depois": "Da mesma forma, o termo latino nōmen abrange substantivos e adjetivos, como acontecia originalmente com a palavra inglesa noun; os dois tipos eram distinguidos como nomes substantivos e nomes adjetivos (ou, simplesmente, substantivos e adjetivos).",
+   "motivo": "palavras repetidas"
+  },
+  {
+   "id": "noun",
+   "onde": "l/7",
+   "antes": "(por exemplo, sustantivo espanhol, \"nome\"). Os substantivos nos dicionários de tais línguas são marcados pela abreviatura s. ou sb. em vez de n., que pode ser usado para substantivos apropriados ou substantivos neutros. Em inglês, alguns autores modernos usam a palavra substantivo para se referir a uma classe que inclui substantivos (palavras simples) e frases de substantivos (unidades de palavras múltiplas que às vezes são chamadas de equivalentes de substantivos). Também pode ser usado como contrapartida ao atributivo ao distinguir entre um substantivo sendo usado como a cabeça (palavra principal) de uma frase de substantivo e um substantivo sendo usado como um adjunto de substantivo. Por exemplo, o substantivo joelho pode ser usado substancialmente em minhas dores de joelho, mas atributivamente no paciente precisava de substituição do joelho.",
+   "depois": "(por exemplo, o espanhol sustantivo). Nos dicionários dessas línguas, os substantivos são marcados pela abreviatura s. ou sb., e não n., que pode indicar nomes próprios ou substantivos neutros. Em inglês, alguns autores modernos usam a palavra substantive para se referir a uma classe que inclui os substantivos (palavras simples) e os sintagmas nominais (unidades de várias palavras, às vezes chamadas de equivalentes de substantivo).",
+   "motivo": "tradução; exemplo em inglês intraduzível cortado"
+  },
+  {
+   "id": "noun",
+   "onde": "x/0/0",
+   "antes": "Um substantivo pode co-ocorrer com um artigo ou um adjetivo atributivo. Verbos e adjetivos não podem. A seguir, um asterisco (*) na frente de um exemplo significa que este exemplo é não gramatical.",
+   "depois": "Um substantivo pode vir acompanhado de um artigo ou de um adjetivo atributivo. Verbos e adjetivos não podem.",
+   "motivo": "remete a exemplos que não existem"
+  },
+  {
+   "id": "noun",
+   "onde": "x/1/0",
+   "antes": "Tais definições tendem a ser específicas de linguagem, já que diferentes idiomas podem aplicar diferentes categorias.",
+   "depois": "Tais definições tendem a valer só para cada língua, já que línguas diferentes podem ter categorias diferentes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/1/2",
+   "antes": "Vários substantivos ingleses não têm um referente intrínseco próprio: em nome (como em nome de), gent (por unt de) e sake (por causa de). Além disso, outras partes da fala podem ter propriedades de referência: os verbos para chover ou para a mãe, ou adjetivos como vermelho; e há pouca diferença entre o advérbio alegremente e a frase preposicional com alegria.",
+   "depois": "Vários substantivos ingleses não têm referente próprio: behalf (em on behalf of, \"em nome de\"), dint (em by dint of, \"à força de\") e sake (em for the sake of, \"por causa de\"). Além disso, outras classes de palavras podem ter propriedades de referência: verbos como chover ou o inglês to mother (\"cuidar como mãe\"), ou adjetivos como vermelho; e há pouca diferença entre o advérbio alegremente e a locução com alegria.",
+   "motivo": "exemplos ingleses traduzidos sem sentido"
+  },
+  {
+   "id": "noun",
+   "onde": "x/1/3",
+   "antes": "a cabeça de uma frase nominal, ou seja, uma frase com função referencial,",
+   "depois": "o núcleo de um sintagma nominal, ou seja, de uma expressão com função referencial,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/2/0",
+   "antes": "são frequentemente sub-categorizados com base em vários desses critérios, dependendo da sua ocorrência em um idioma.",
+   "depois": "são frequentemente subdivididos com base em vários critérios, conforme a língua.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/2/1",
+   "antes": "Muitas dessas classificações são específicas da linguagem,",
+   "depois": "Muitas dessas classificações valem só para determinada língua,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/2/1",
+   "antes": "substantivos são palavras que podem co-ocorrer com artigos definidos (como declarado no início deste artigo),",
+   "depois": "substantivos são palavras que podem vir acompanhadas de artigos definidos (como dito no início deste verbete),",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/3/h",
+   "antes": "Sexo",
+   "depois": "Gênero",
+   "motivo": "tradução errada de 'Gender'"
+  },
+  {
+   "id": "noun",
+   "onde": "x/3/0",
+   "antes": "Gênero gramatical muitas vezes se correlaciona com a forma do substantivo e o padrão de inflexão que segue;",
+   "depois": "O gênero gramatical muitas vezes se relaciona com a forma do substantivo e com o padrão de flexão que ele segue;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/3/0",
+   "antes": "O gênero também pode se correlacionar com o sexo ou gênero social do substantivo, particularmente no caso de substantivos que denotam pessoas (e às vezes animais), embora com exceções (o substantivo francês feminino pode se referir a um homem ou uma pessoa feminina).",
+   "depois": "O gênero também pode corresponder ao sexo do ser designado, sobretudo no caso de substantivos que denotam pessoas (e às vezes animais), embora haja exceções (o substantivo feminino francês personne pode se referir a um homem ou a uma mulher).",
+   "motivo": "exemplo perdido; completado pela base"
+  },
+  {
+   "id": "noun",
+   "onde": "x/3/1",
+   "antes": "até mesmo substantivos comuns como galinha e princesa e substantivos próprios como Alicia não têm gênero gramatical",
+   "depois": "até mesmo substantivos comuns como hen (galinha) e princess (princesa) e próprios como Alicia não têm gênero gramatical",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/3/1",
+   "antes": "O gênero de um pronome deve ser apropriado para o item referido: \"A garota disse que o anel era do novo namorado dela, mas ele negou que fosse dele\" (três substantivos, e três pronomes de gênero, ou quatro, se isso for contado como um pronome possessivo).",
+   "depois": "O gênero de um pronome, porém, deve corresponder ao ser a que se refere.",
+   "motivo": "exemplo inglês traduzido perdeu o sentido"
+  },
+  {
+   "id": "noun",
+   "onde": "x/4/h",
+   "antes": "Nomes apropriados e comuns.",
+   "depois": "Substantivos próprios e comuns",
+   "motivo": "'apropriados' = próprios"
+  },
+  {
+   "id": "noun",
+   "onde": "x/4/0",
+   "antes": "(Índia, Pegasus, Júpiter, Confúcio, Pequod)",
+   "depois": "(Índia, Pégaso, Júpiter, Confúcio, Pequod)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "noun",
+   "onde": "x/4/0",
+   "antes": "No inglês moderno, os substantivos mais próprios - ao contrário da maioria dos substantivos comuns - são capitalizados independentemente do contexto (Albania, Newton, Pasteur, América), assim como muitas das formas que são derivadas deles (o substantivo comum em \"ele é um albanês\"; as formas adjetivas em \"ele é de herança albanesa\" e \"física newtoniana\", mas não em \"leite pasteurizado\"; o segundo verbo em \"eles para nos procurar\").",
+   "depois": "No inglês moderno, a maioria dos substantivos próprios, ao contrário da maioria dos comuns, é escrita com inicial maiúscula em qualquer contexto (Albania, Newton, Pasteur, America), assim como muitas das formas derivadas deles (escreve-se an Albanian, \"um albanês\", Newtonian physics, \"física newtoniana\", e Americanize, \"americanizar\", mas pasteurized milk, \"leite pasteurizado\").",
+   "motivo": "exemplos traduzidos perderam o sentido"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/0",
+   "antes": "O Script Fenício é um abjad (alfabeto consonantal) que foi usado em toda a civilização mediterrânea da Fenícia durante a maior parte do primeiro milênio aC. Foi um dos primeiros alfabetos, atestado em inscrições cananeus e aramaicas",
+   "depois": "A escrita fenícia é um abjad (alfabeto consonantal) usado em toda a civilização mediterrânea da Fenícia durante a maior parte do primeiro milênio a.C. Foi um dos primeiros alfabetos, atestado em inscrições cananeias e aramaicas",
+   "motivo": "script = escrita"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/0",
+   "antes": "o script fenício também foi o primeiro a ter uma direção de escrita fixa - enquanto os sistemas anteriores eram multidirecionais, o fenício foi escrito horizontalmente, da direita para a esquerda. Ele se desenvolveu diretamente a partir do script proto-sinaítico usado durante a Idade do Bronze, que foi derivado de hieróglifos egípcios.",
+   "depois": "a escrita fenícia também foi a primeira a ter uma direção fixa: enquanto os sistemas anteriores eram multidirecionais, o fenício era escrito horizontalmente, da direita para a esquerda. Desenvolveu-se diretamente a partir da escrita protossinaítica da Idade do Bronze, derivada dos hieróglifos egípcios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/1",
+   "antes": "línguas cananéias faladas durante a Idade do Ferro, sub-categorizadas por historiadores",
+   "depois": "línguas cananeias faladas durante a Idade do Ferro, classificadas pelos historiadores",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/1",
+   "antes": "fora da esfera cananéia",
+   "depois": "fora da esfera cananeia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/1",
+   "antes": "O alfabeto fenício foi usado na Cartago Antiga até o século II a.C., quando foi usado para escrever a língua púnica. Seus escritos descendentes diretos incluem",
+   "depois": "Em Cartago, o alfabeto fenício foi usado até o século 2 a.C. para escrever a língua púnica. Entre seus descendentes diretos estão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "l/2",
+   "antes": "O script fenício usa 22 letras consoantes - como um abjad usado para escrever uma língua semítica, deixa sons de vogais implícitos - embora variedades tardias às vezes usadas para denotar algumas vogais. Como suas letras foram originalmente incised usando uma caneta, suas formas são angulares e retas, embora cursive formas aumentaram em uso ao longo do tempo, culminando com o alfabeto Neo-Punic usado no norte da África romana.",
+   "depois": "A escrita fenícia usa 22 letras, todas consoantes: como abjad usado para escrever uma língua semítica, deixa as vogais implícitas, embora variedades tardias às vezes usassem matres lectionis (consoantes que indicam vogais) para marcar algumas delas. Como as letras eram originalmente gravadas com estilete, suas formas são angulosas e retas, embora formas cursivas tenham se tornado mais comuns com o tempo, culminando no alfabeto neopúnico usado no norte da África romana.",
+   "motivo": "inglês solto; frase truncada"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/0/0",
+   "antes": "o roteiro proto-sinaítico esporadicamente atestado na Península do Sinai e em Canaã no final da Idade Média e do Bronze. O roteiro não foi amplamente utilizado até a ascensão dos estados siro-hititas nos séculos XIII e 12 a.C..",
+   "depois": "a escrita protossinaítica, atestada esporadicamente na Península do Sinai e em Canaã no fim da Idade do Bronze Média e na Idade do Bronze Final. Essa escrita só passou a ser amplamente usada com a ascensão dos estados siro-hititas, nos séculos 13 e 12 a.C.",
+   "motivo": "'Idade Média' errado (base: Middle and Late Bronze Age)"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/0/1",
+   "antes": "O roteiro fenício é uma continuação direta do roteiro \"Proto-Cananita\" do período de colapso da Idade do Bronze. As inscrições encontradas nas pontas de flechas fenícias em al-Khader, perto de Belém e datada de 1100 a.C., ofereciam aos epígrafes o \"elo perdido\" entre os dois.",
+   "depois": "A escrita fenícia é continuação direta da escrita \"protocananeia\" do período do colapso da Idade do Bronze. As inscrições encontradas em pontas de flecha fenícias em al-Khader, perto de Belém, datadas de 1100 a.C., ofereceram aos epigrafistas o \"elo perdido\" entre as duas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/0/1",
+   "antes": "uma das cinco inscrições reais conhecidas de Biblian, mostra essencialmente o script fenício totalmente desenvolvido, embora o nome \"Phoenician\" seja por convenção dado a inscrições que começam em meados do século XI aC.",
+   "depois": "uma das cinco inscrições reais conhecidas de Biblos, mostra a escrita fenícia já plenamente desenvolvida, embora o nome \"fenício\" seja dado, por convenção, às inscrições a partir de meados do século 11 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/h",
+   "antes": "Spread e adaptações",
+   "depois": "Difusão e adaptações",
+   "motivo": "inglês"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/0",
+   "antes": "A partir do século IX a.C., adaptações do alfabeto fenício prosperou, incluindo grego, itálico antigo e anatólia scripts. A atraente inovação do alfabeto era sua natureza fonética, em que um som era representado por um símbolo, o que significava apenas algumas dúzias de símbolos para aprender. Os outros roteiros da época, hieróglifos cuneiformes e egípcios, empregavam muitos personagens complexos e exigiam treinamento profissional longo para alcançar proficiência; que restringia a alfabetização a uma pequena elite.",
+   "depois": "A partir do século 9 a.C., prosperaram adaptações do alfabeto fenício, entre elas as escritas grega, itálica antiga e anatólias. A inovação atraente do alfabeto era sua natureza fonética: cada som era representado por um símbolo, o que significava apenas algumas dezenas de símbolos a aprender. As outras escritas da época, o cuneiforme e os hieróglifos egípcios, empregavam muitos caracteres complexos e exigiam longa formação profissional, o que restringia a alfabetização a uma pequena elite.",
+   "motivo": "'personagens' = caracteres"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/2",
+   "antes": "uma conquista exclusiva das elites reais e religiosas, escribas que usaram seu monopólio",
+   "depois": "uma conquista exclusiva das elites reais e religiosas e dos escribas, que usavam seu monopólio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/2",
+   "antes": "O aparecimento dos fenícios desintegrou muitas dessas divisões de classe, embora muitos reinos do Oriente Médio, como Assíria, Babilônia e Adiabene, continuassem a usar cuneiformes",
+   "depois": "O aparecimento da escrita fenícia desfez muitas dessas divisões de classe, embora muitos reinos do Oriente Médio, como a Assíria, a Babilônia e Adiabena, continuassem a usar o cuneiforme",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/3",
+   "antes": "o príncipe fenício Cadmus foi acreditado com a introdução do alfabeto fenício - \"cartas fenícias\" - para os gregos,",
+   "depois": "atribuía-se ao príncipe fenício Cadmo a introdução do alfabeto fenício (as \"letras fenícias\") entre os gregos,",
+   "motivo": "'cartas' = letras; Cadmo"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/3",
+   "antes": "antes de Cadmus. Ele estima que Cadmus viveu",
+   "depois": "antes de Cadmo. Ele calcula que Cadmo viveu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/4",
+   "antes": "que o chamavam de \"Old Hebrew\" (Paleo-hebraico) roteiro.",
+   "depois": "que o chamavam de escrita do \"hebraico antigo\" (paleo-hebraico).",
+   "motivo": "inglês"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/2/0",
+   "antes": "acreditava-se que o roteiro era uma variação direta",
+   "depois": "acreditava-se que a escrita era uma variação direta",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/2/1",
+   "antes": "nem hierática ou cuneiforme. As teorias da criação independente variaram da ideia de um único indivíduo concebendo-o, até o povo hicsos formando-o de egípcio corrupto. Descobriu-se que o alfabeto proto-sinaítico foi inspirado pelo modelo de hieróglifos.",
+   "depois": "nem com o hierático ou o cuneiforme. As teorias de criação independente iam da ideia de que um único indivíduo a teria concebido até a de que os hicsos a teriam formado a partir de um egípcio corrompido. Por fim, descobriu-se que o alfabeto protossinaítico se inspirou nos hieróglifos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/3/0",
+   "antes": "As cartas mostram a evolução gráfica das letras fenícias em outros scripts. Os valores sonoros também mudaram significativamente, tanto na criação inicial de novos scripts quanto nas mudanças de pronúncia gradual que não levaram imediatamente a mudanças ortográficas. As formas de letras fenícias mostradas são idealizadas:",
+   "depois": "As letras fenícias evoluíram graficamente nas escritas derivadas delas. Os valores sonoros também mudaram bastante, tanto na criação das novas escritas quanto por mudanças graduais de pronúncia que não levaram de imediato a mudanças na ortografia. As formas das letras fenícias costumam ser mostradas de modo idealizado:",
+   "motivo": "remetia a tabela que não existe no verbete"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/4/0",
+   "antes": "uma palavra foi escolhida com cada som inicial consoante, e tornou-se o nome da letra para esse som.",
+   "depois": "escolhia-se uma palavra que começasse por cada som consonantal, e ela se tornava o nome da letra para esse som.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/4/0",
+   "antes": "esta palavra foi traduzida em fenício (ou uma linguagem semítica intimamente relacionada),",
+   "depois": "essa palavra foi traduzida para o fenício (ou uma língua semítica muito próxima),",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/4/0",
+   "antes": "para \"casa\" A palavra semítica para \"casa\" foi apostada, daí a letra fenícia foi chamada de \"aposta\" e tinha o valor sonoro b.",
+   "depois": "para \"casa\". A palavra semítica para \"casa\" era bet; daí a letra fenícia se chamar \"bet\" e ter o valor sonoro b.",
+   "motivo": "'bet' traduzido como 'aposta'"
+  },
+  {
+   "id": "principate",
+   "onde": "t",
+   "antes": "Principe",
+   "depois": "Principado",
+   "motivo": "título errado"
+  },
+  {
+   "id": "principate",
+   "onde": "l/0",
+   "antes": "O Principado como termo é inspirado pela posição que existia durante a República Romana anterior. Augusto remodelou o conceito de um ('cidadão líder' ou 'primeiro cidadão')",
+   "depois": "O termo vem do cargo de princeps senatus, que existia na República Romana. Augusto remodelou o conceito de princeps ('cidadão líder' ou 'primeiro cidadão')",
+   "motivo": "palavra latina perdida"
+  },
+  {
+   "id": "principate",
+   "onde": "l/0",
+   "antes": "contribuíram para definir o papel do na sociedade romana.",
+   "depois": "contribuíram para definir o papel do princeps na sociedade romana.",
+   "motivo": "palavra perdida"
+  },
+  {
+   "id": "principate",
+   "onde": "l/1",
+   "antes": "Proposto no século XIX pelo estudioso alemão Theodor Mommsen, ele via o Principado como um sistema constitucional no qual a autoridade imperial era formalmente incorporada dentro das instituições republicanas antes de sua ruptura com o Dominado. Desde o início do século XX, os estudiosos têm cada vez mais rejeitado esta visão, chamando o Principado de uma variante da monarquia e colocando mais ênfase no Principado de Augusto sobre o Dominado. Principado continua a ser usado como um esquema de periodização do domínio romano.",
+   "depois": "No século 19, o estudioso alemão Theodor Mommsen via o Principado como um sistema constitucional em que a autoridade imperial estava formalmente inserida nas instituições republicanas, até a ruptura representada pelo Dominato. Desde o início do século 20, os estudiosos rejeitam cada vez mais essa visão: consideram o Principado uma variante da monarquia e dão mais ênfase ao Principado de Augusto do que ao Dominato. O termo continua a ser usado para dividir em períodos a história do domínio romano.",
+   "motivo": "frase sem sujeito; Dominado = Dominato; conferente: restaurado 'do que ao Dominato' (base: over the Dominate)"
+  },
+  {
+   "id": "principate",
+   "onde": "x/0/0",
+   "antes": "o príncipe senatus era o membro mais influente do Senado Romano. Foi abolida por Sula e revivida por Augusto em 28 a.C.. Com o tempo, Augusto evoluiu a posição, como princeps ('cidadão líder' ou 'primeiro cidadão'), de modo que este, o \"primeiro ou chefe do estado\", tinha hierarquia sobre outras posições republicanas.",
+   "depois": "o princeps senatus era o membro mais influente do Senado Romano. O cargo foi abolido por Sula e restabelecido por Augusto em 28 a.C. Com o tempo, Augusto transformou o cargo de princeps ('cidadão líder' ou 'primeiro cidadão'), de modo que esse \"primeiro\" ou \"chefe do Estado\" passou a ter precedência sobre os demais cargos republicanos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/0",
+   "antes": "dos anos 1099-1797 na Ligúria",
+   "depois": "que existiu de 1099 a 1797 na Ligúria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/0",
+   "antes": "Entre os séculos XVI e 17,",
+   "depois": "Entre os séculos 16 e 17,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/1",
+   "antes": "a República Genovês estabeleceu",
+   "depois": "a República Genovesa estabeleceu",
+   "motivo": "concordância"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/1",
+   "antes": "as ilhas de Lesbos e Chios do século XIV a 1462 e 1566, respectivamente. Com a chegada do início do período moderno, a República perdeu muitas de suas colônias, e mudou seu foco para o setor bancário. Isto foi bem sucedido para Gênova, que permaneceu",
+   "depois": "as ilhas de Lesbos e Quios, do século 14 a 1462 e 1566, respectivamente. Com o início da Idade Moderna, a república perdeu muitas de suas colônias e voltou-se para as finanças, com sucesso: Gênova permaneceu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/2",
+   "antes": "Gênova era conhecida como \"O Supremo\", \"O Dominante\", \"O Dominante dos Mares\" e \"A República dos Magníficos\". Do século XI a 1528, era oficialmente conhecida como a República mais serena de Gênova e de 1580 como a \"República mais serena de Gênova\". De 1339 até a extinção do estado em 1797, o governante da república era o doge, originalmente eleito para a vida, depois de 1528 eleito para mandatos de dois anos;",
+   "depois": "Gênova era conhecida como \"A Soberba\", \"A Dominante\", \"A Dominante dos Mares\" e \"A República dos Magníficos\". Do século 11 a 1528, era oficialmente chamada de Compagna Communis Ianuensis e, a partir de 1580, de \"Sereníssima República de Gênova\". De 1339 até a extinção do estado, em 1797, o governante da república era o doge, de início vitalício e, depois de 1528, eleito para mandatos de dois anos;",
+   "motivo": "nome oficial repetido e errado (base); La Superba"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/2",
+   "antes": "famílias mercantes,",
+   "depois": "famílias mercantis,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/3",
+   "antes": "A marinha genovês desempenhou",
+   "depois": "A marinha genovesa desempenhou",
+   "motivo": "concordância"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/3",
+   "antes": "no triunfo da República Genovês ainda",
+   "depois": "no triunfo da República Genovesa ainda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/3",
+   "antes": "Em 1284, Genoa lutou vitoriosamente contra a República de Pisa na Batalha de Meloria pelo domínio sobre o Mar Tirreno, e foi um eterno rival",
+   "depois": "Em 1284, Gênova venceu a República de Pisa na Batalha de Meloria, pelo domínio do Mar Tirreno, e foi eterna rival",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/0/0",
+   "antes": "Do século XI a 1528,",
+   "depois": "Do século 11 a 1528,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/0/0",
+   "antes": "Foi apelidado por Petrarca",
+   "depois": "Foi apelidada por Petrarca",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/0/0",
+   "antes": "la Dominante ('O Dominante'), la Dominante dei mari ('O Dominante dos Mares')",
+   "depois": "la Dominante ('A Dominante'), la Dominante dei mari ('A Dominante dos Mares')",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/1/0",
+   "antes": "Cerca de 643, Génova",
+   "depois": "Por volta de 643, Gênova",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/1/0",
+   "antes": "pretofectus civitatis Genuensis",
+   "depois": "praefectus civitatis Genuensis",
+   "motivo": "grafia (base)"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/1/0",
+   "antes": "Em 93435 a cidade",
+   "depois": "Em 934–935, a cidade",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/1/0",
+   "antes": "Isso levou a discussão sobre se Gênova do início do século X era",
+   "depois": "Isso levou à discussão sobre se a Gênova do início do século 10 era",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/h",
+   "antes": "Levante-se.",
+   "depois": "Ascensão",
+   "motivo": "tradução absurda de 'Rise'"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/0",
+   "antes": "Antes de 1100, Génova",
+   "depois": "Antes de 1100, Gênova",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/0",
+   "antes": "um número de \"consules\" eleitos",
+   "depois": "alguns \"cônsules\" eleitos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/0",
+   "antes": "Muçulmanos invadiram Pisa em 1000, e em 1015 eles escalaram seus ataques, invadindo Luni. Mujahid al-Siqlabi, o Emir da Taifa de Denia atacou",
+   "depois": "Os muçulmanos atacaram Pisa em 1000 e, em 1015, intensificaram os ataques, invadindo Luni. Mujahid al-Siqlabi, emir da taifa de Dénia, atacou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/0",
+   "antes": "as tropas aliadas de Génova e Pisa",
+   "depois": "as tropas aliadas de Gênova e Pisa",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/0",
+   "antes": "entre Génova e Pisa,",
+   "depois": "entre Gênova e Pisa,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/2",
+   "antes": "apoiada pelo Papa Victor III, as forças italianas lideradas por Hugh de Pisa",
+   "depois": "apoiada pelo papa Vítor III, as forças italianas lideradas por Hugo de Pisa",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/2",
+   "antes": "Frotas genoveses e Pisanas, acompanhadas por tropas de Amalfi, Salerno e Gaeta, capturaram a capital zirid,",
+   "depois": "Frotas genovesas e pisanas, acompanhadas por tropas de Amalfi, Salerno e Gaeta, capturaram a capital zirida,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/2",
+   "antes": "Os genoveses e Pisanos queimaram",
+   "depois": "Os genoveses e pisanos queimaram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/2",
+   "antes": "a Génova, Veneza e Pisa. Isso permitiu que a Europa Ocidental fornecesse as tropas da Primeira Cruzada de 1096-1099 por mar.",
+   "depois": "a Gênova, Veneza e Pisa. Isso permitiu à Europa Ocidental abastecer por mar as tropas da Primeira Cruzada, de 1096–1099.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/3",
+   "antes": "Alfonso VI de Leão e Castela",
+   "depois": "Afonso VI de Leão e Castela",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/2/3",
+   "antes": "Eles também sem sucesso sitiaram Tortosa",
+   "depois": "Também sitiaram Tortosa, sem sucesso,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/3/0",
+   "antes": "entre Génova e Veneza se estendeu ao longo do século XIII.",
+   "depois": "entre Gênova e Veneza se estendeu ao longo do século 13.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "f/Capital",
+   "antes": "Genoa",
+   "depois": "Gênova",
+   "motivo": "inglês"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "f/Maior cidade",
+   "antes": "Genoa",
+   "depois": "Gênova",
+   "motivo": "inglês"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "f/Línguas oficiais",
+   "antes": "Genoveses, latim, italiano",
+   "depois": "Genovês, latim, italiano",
+   "motivo": "tradução"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "f/População",
+   "antes": "650,000 in the early 17th century",
+   "depois": "650.000 no início do século 17",
+   "motivo": "inglês"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "l/0",
+   "antes": "30 de junho de 1917 14 de março de 1975) foi uma atriz americana mais conhecida por seus retratos de mulheres que foram baseados em histórias verdadeiras.",
+   "depois": "30 de junho de 1917 – 14 de março de 1975) foi uma atriz americana conhecida sobretudo por interpretar no cinema mulheres de histórias verdadeiras.",
+   "motivo": "datas sem separador"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "l/1",
+   "antes": "Ela conseguiu um contrato de filme e desempenhou vários pequenos papéis de apoio nos próximos anos.",
+   "depois": "Conseguiu um contrato com um estúdio e fez vários pequenos papéis coadjuvantes nos anos seguintes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "l/2",
+   "antes": "Smash-Up, The Story of a Woman (1947). O sucesso de Hayward continuou até a década de 1950,",
+   "depois": "Smash-Up: The Story of a Woman (1947). O sucesso de Hayward continuou na década de 1950,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "l/2",
+   "antes": "Por sua atuação em \"I'll Cry Tomorrow\", ela ganhou o prêmio de melhor atriz do Festival de Cannes.",
+   "depois": "Por sua atuação em I'll Cry Tomorrow, ganhou o prêmio de melhor atriz do Festival de Cannes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "l/3",
+   "antes": "embora ela continuou atuando no cinema",
+   "depois": "embora tenha continuado a atuar no cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "susan-hayward",
+   "onde": "f/Obras notáveis",
+   "antes": "Lista completa",
+   "depois": "I Want to Live! (1958), I'll Cry Tomorrow (1955), With a Song in My Heart (1952)",
+   "motivo": "resto de ficha sem sentido; títulos do próprio verbete"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "t",
+   "antes": "The King of Kings",
+   "depois": "O Rei dos Reis",
+   "motivo": "título brasileiro (pt.wikipedia: Brasil: O Rei dos Reis)"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "l/1",
+   "antes": "foram filmadas em duas cores Technicolor, outras sequências foram coloridas sépia ou amarelo, e as chamas da tocha na cena azulada da prisão de Jesus foram coloridas à mão.",
+   "depois": "foram filmadas em Technicolor de duas cores; outras sequências receberam tingimento sépia ou amarelo, e as chamas das tochas na cena da prisão de Jesus, tingida de azul, foram coloridas à mão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "f/Elenco",
+   "antes": "H. B. Warner Dorothy Cumming Ernest Torrence Joseph Schildkraut Jacqueline Logan Rudolph Schildkraut Victor Varconi",
+   "depois": "H. B. Warner, Dorothy Cumming, Ernest Torrence, Joseph Schildkraut, Jacqueline Logan, Rudolph Schildkraut, Victor Varconi",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "f/Música",
+   "antes": "Hugo Riesenfeld (1927) Josiah Zuro (1928)",
+   "depois": "Hugo Riesenfeld (1927), Josiah Zuro (1928)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "f/Fotografia",
+   "antes": "J. Peverell Marley F.J. Westerberg",
+   "depois": "J. Peverell Marley, F. J. Westerberg",
+   "motivo": "tradução"
+  },
+  {
+   "id": "the-king-of-kings",
+   "onde": "f/Idioma",
+   "antes": "Intertítulos em inglês silenciosos",
+   "depois": "Filme mudo, com intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tony-curtis",
+   "onde": "l/0",
+   "antes": "3 de junho de 1925, 29 de setembro de 2010)",
+   "depois": "3 de junho de 1925 – 29 de setembro de 2010)",
+   "motivo": "separador de datas"
+  },
+  {
+   "id": "tony-curtis",
+   "onde": "l/1",
+   "antes": "em Sweet Smell of Success (1957) com a co-estrela Burt Lancaster. No ano seguinte, ele foi indicado para o Oscar de Melhor Ator por The Defiant Ones (1958) ao lado de Sidney Poitier (que também foi nomeado na mesma categoria). Isto foi seguido pelas comédias Some Like It Hot e Operação Petticoat em 1959.",
+   "depois": "em Sweet Smell of Success (1957), ao lado de Burt Lancaster. No ano seguinte, foi indicado ao Oscar de Melhor Ator por The Defiant Ones (1958), em que contracenou com Sidney Poitier (também indicado na mesma categoria). Vieram depois as comédias Some Like It Hot e Operation Petticoat, em 1959.",
+   "motivo": "título meio traduzido; tradução"
+  },
+  {
+   "id": "tony-curtis",
+   "onde": "l/2",
+   "antes": "Posteriormente, sua parte dramática mais significativa veio em 1968, quando ele estrelou o drama da vida real The Boston Strangler.",
+   "depois": "Seu papel dramático mais importante dessa fase veio em 1968, quando estrelou The Boston Strangler, drama baseado em fatos reais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "tony-curtis",
+   "onde": "l/3",
+   "antes": "Ele é o pai das atrizes Kelly Curtis e Jamie Lee Curtis com sua primeira esposa, a atriz Janet Leigh, e dois filhos, incluindo a atriz Allegra Curtis com sua segunda esposa, a atriz Christine Kaufmann. Ele teve dois filhos com sua terceira esposa, Leslie Allen, um dos quais o prefaiseou.",
+   "depois": "Com a primeira mulher, a atriz Janet Leigh, teve as atrizes Kelly Curtis e Jamie Lee Curtis; com a segunda, a atriz Christine Kaufmann, teve dois filhos, entre eles a atriz Allegra Curtis. Teve dois filhos com a terceira mulher, Leslie Allen, um dos quais morreu antes dele.",
+   "motivo": "palavra inexistente ('prefaiseou' = predeceased)"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/0",
+   "antes": "Ele era uma grande estrela em Metro-Goldwyn-Mayer durante e após a Segunda Guerra Mundial, conhecido por sua personalidade de tela otimista e \"all-American\", muitas vezes tocando jovens militares, ou em musicais.",
+   "depois": "Foi uma grande estrela da Metro-Goldwyn-Mayer durante e após a Segunda Guerra Mundial, conhecido pela imagem otimista de americano típico, muitas vezes no papel de jovens militares ou em musicais.",
+   "motivo": "'tocando' = interpretando"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/1",
+   "antes": "Johnson conseguiu seu avanço interpretando um piloto de bombardeiro novato",
+   "depois": "Johnson teve sua grande chance ao interpretar um piloto de bombardeiro novato",
+   "motivo": "tradução"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/1",
+   "antes": "como a personificação da \"saudabilidade do garoto ao lado\" interpretando \"o soldado ruivo, sardas, marinheiro, ou piloto de bombardeiro que costumava viver na rua\"",
+   "depois": "personificando a \"pureza do rapaz da casa ao lado\" no papel do \"soldado, marinheiro ou piloto de bombardeiro ruivo e sardento que morava na mesma rua\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/1",
+   "antes": "ele continuou a interpretar personagens militares e de coração semelhantes, partes iguais em dramas sérios como The Caine Mutiny (1954), e em musicais leves como Brigadoon (1954).",
+   "depois": "continuou a interpretar galãs e militares semelhantes, tanto em dramas sérios como The Caine Mutiny (1954) quanto em musicais leves como Brigadoon (1954).",
+   "motivo": "'heartthrob' traduzido como 'de coração'"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/2",
+   "antes": "embora ele continuasse a fazer aparições regulares no cinema em destaque e partes de apoio,",
+   "depois": "embora continuasse a aparecer com regularidade no cinema, em papéis principais e coadjuvantes,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/2",
+   "antes": "principalmente como Professor Harold Hill, o Homem da Música no West End,",
+   "depois": "sobretudo como o professor Harold Hill de The Music Man, no West End de Londres,",
+   "motivo": "título traduzido como se fosse apelido"
+  },
+  {
+   "id": "van-johnson",
+   "onde": "l/2",
+   "antes": "antes de se aposentar de atuar no início dos anos 1990. Na época de sua morte em 2008, ele era um dos últimos sobreviventes ídolos matinê da Era de Ouro de Hollywood.",
+   "depois": "antes de se aposentar, no início dos anos 1990. Quando morreu, em 2008, era um dos últimos galãs ainda vivos da Era de Ouro de Hollywood.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "buck-jones",
+   "onde": "l/0",
+   "antes": "conhecido por seu trabalho em muitos filmes ocidentais populares.",
+   "depois": "conhecido por seu trabalho em muitos faroestes populares.",
+   "motivo": "'western' = faroeste"
+  },
+  {
+   "id": "buck-jones",
+   "onde": "x/0/h",
+   "antes": "Início da vida, serviço militar",
+   "depois": "Juventude e serviço militar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "buck-jones",
+   "onde": "x/0/0",
+   "antes": "ele se juntou ao Exército dos Estados Unidos um mês após seu 16o aniversário: sua mãe assinou um termo de consentimento que deu sua idade de 18 anos. Ele foi designado para a Tropa G, 6o Regimento de Cavalaria,",
+   "depois": "alistou-se no Exército dos Estados Unidos um mês depois de completar 16 anos: a mãe assinou uma autorização que declarava que ele tinha 18. Foi designado para a Tropa G do 6º Regimento de Cavalaria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "buck-jones",
+   "onde": "x/0/0",
+   "antes": "ele foi dispensado em Fort McDowell",
+   "depois": "recebeu baixa honrosa em Fort McDowell",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantium",
+   "onde": "l/0",
+   "antes": "Bizâncio ou Bizâncio era uma antiga cidade grega",
+   "depois": "Bizâncio (em grego, Byzántion) era uma antiga cidade grega",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "byzantium",
+   "onde": "l/0",
+   "antes": "O nome grego Bizâncio e sua latinização Bizâncio continuou a ser usado como um nome de Constantinopla esporadicamente e em graus variados durante a existência milenar do Império Romano do Oriente, que também se tornou conhecido pelo antigo nome da cidade como o Império Bizantino. Bizâncio foi colonizado pelos gregos de Megara no século VII aC",
+   "depois": "O nome grego Byzántion e sua forma latina, Byzantium, continuaram a ser usados para Constantinopla, esporadicamente e em graus variados, durante a existência milenar do Império Romano do Oriente, que, pelo antigo nome da cidade, também ficou conhecido como Império Bizantino. Bizâncio foi colonizada por gregos de Mégara no século 7 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantium",
+   "onde": "x/0/0",
+   "antes": "Tem sido sugerido que o nome é de origem trácio. Pode ser derivado do nome pessoal trácio Byzas que significa \"cabra-cabeça\".",
+   "depois": "Já se sugeriu que o nome seja de origem trácia. Pode derivar do nome pessoal trácio Byzas, que significa \"bode\".",
+   "motivo": "'he-goat' = bode"
+  },
+  {
+   "id": "byzantium",
+   "onde": "x/1/0",
+   "antes": "(1o século aC), o motivo estrela e crescente foi associado a algum grau com Bizâncio; mesmo que se tornou mais amplamente utilizado como o emblema real de Mithradates VI Eupator",
+   "depois": "(século 1 a.C.), o motivo da estrela e do crescente passou a ser associado, em certa medida, a Bizâncio, embora tenha se tornado mais conhecido como emblema real de Mitrídates VI Eupátor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "byzantium",
+   "onde": "f/Construção",
+   "antes": "667 a.C",
+   "depois": "667 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/0",
+   "antes": "foi uma soprano lírica canadense-americana e atriz, que se mudou",
+   "depois": "foi uma soprano lírica e atriz canadense-americana que se mudou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/0",
+   "antes": "Além disso, ela realizou principalmente concertos clássicos e recitais, bem como concertos com música semi-clássica e popular. Ela se especializou em óperas, música de arte e canções semi-clássicas, que hoje é conhecida como crossover clássico.",
+   "depois": "Além disso, apresentou sobretudo concertos e recitais de música clássica, bem como concertos de música semiclássica e popular. Especializou-se em árias de ópera, canções de câmara e canções semiclássicas, repertório hoje conhecido como crossover clássico.",
+   "motivo": "'música de arte' = art song"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/1",
+   "antes": "Ela alcançou o sucesso como a filha ideal adolescente em filmes como Three Smart Girls (1936) e Cem Homens e uma Garota (1937).",
+   "depois": "Fez sucesso como a filha adolescente ideal em filmes como Three Smart Girls (1936) e One Hundred Men and a Girl (1937).",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/1",
+   "antes": "e levou Durbin a ser premiado com o Prêmio Juvenil da Academia em 1938.",
+   "depois": "e valeu a Durbin o Oscar juvenil em 1938.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/2",
+   "antes": "Enquanto ela amadureceu, Durbin ficou insatisfeita com os papéis de garota ao lado atribuídos a ela e tentou se mudar para papéis sofisticados não musicais com o filme noir Christmas Holiday (1944) e a mulher de quem ela estava em um trem (1945). Esses filmes, produzidos por colaborador frequente e segundo marido Felix Jackson,",
+   "depois": "À medida que amadurecia, Durbin ficou insatisfeita com os papéis de mocinha comum que lhe davam e tentou passar a papéis sofisticados, não musicais, com o filme noir Christmas Holiday (1944) e o policial Lady on a Train (1945). Esses filmes, produzidos por seu colaborador frequente e segundo marido, Felix Jackson,",
+   "motivo": "título traduzido como frase sem sentido"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/2",
+   "antes": "concedendo apenas uma entrevista em sua carreira em 1983.",
+   "depois": "concedendo uma única entrevista sobre sua carreira, em 1983.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/0",
+   "antes": "A pintura da Idade de Ouro holandesa é a pintura da Idade de Ouro holandesa, um período na história holandesa que abrange aproximadamente o século XVII, durante e após a última parte da Guerra dos Oitenta Anos (1568-1648)",
+   "depois": "A pintura holandesa da Idade de Ouro é a pintura feita durante a Idade de Ouro holandesa, período da história da Holanda que abrange aproximadamente o século 17, durante e após a fase final da Guerra dos Oitenta Anos (1568–1648)",
+   "motivo": "definição circular"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/1",
+   "antes": "As revoltas e transferências em larga escala da população da guerra,",
+   "depois": "As convulsões e os grandes deslocamentos de população causados pela guerra,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/1",
+   "antes": "A pintura de assuntos religiosos diminuiu muito acentuadamente, mas um grande mercado novo para todos os tipos de assuntos seculares cresceu.",
+   "depois": "A pintura de temas religiosos diminuiu muito, mas surgiu um grande mercado novo para todo tipo de tema profano.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/2",
+   "antes": "a maioria não tem a idealização e o amor pelo esplendor típico de muito trabalho barroco,",
+   "depois": "a maior parte dela não tem a idealização e o gosto pelo esplendor típicos de grande parte da obra barroca,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/2",
+   "antes": "com a maioria dos artistas produzindo a maior parte de seu trabalho dentro de um desses.",
+   "depois": "e a maioria dos artistas produzia a maior parte de sua obra dentro de um deles.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/2",
+   "antes": "paisagens, paisagens e navios,",
+   "depois": "paisagens, marinhas e navios,",
+   "motivo": "palavra repetida (seascapes = marinhas)"
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/2",
+   "antes": "Muitos desses tipos de assuntos eram novos",
+   "depois": "Muitos desses temas eram novos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "foi esquecido no século V até",
+   "depois": "foi esquecida no século 5, até",
+   "motivo": "século em algarismos; concordância (escrita)"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/0",
+   "antes": "no final do século VI, ambos",
+   "depois": "no final do século 6, ambos",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "x/3/0",
+   "antes": "em meados do século VI,",
+   "depois": "em meados do século 6,",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/2/0",
+   "antes": "permaneceu desconhecida até o século XIX.",
+   "depois": "permaneceu desconhecida até o século 19.",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/2/0",
+   "antes": "no início do século XIX.",
+   "depois": "no início do século 19.",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "l/4",
+   "antes": "no século XI e terminou",
+   "depois": "no século 11 e terminou",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "republic-of-genoa",
+   "onde": "x/1/1",
+   "antes": "No final do século XI,",
+   "depois": "No final do século 11,",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "mostra evidências de ter sido adaptado de formas",
+   "depois": "mostra evidências de ter sido adaptada de formas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "alphabet",
+   "onde": "x/1/0",
+   "antes": "Também havia cuneiformes, usados principalmente",
+   "depois": "Também havia o cuneiforme, usado principalmente",
+   "motivo": "concordância"
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "l/1",
+   "antes": "Reino da Sicília do outro lado do Farol",
+   "depois": "Reino da Sicília além do Farol",
+   "motivo": "tradução"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/0/1",
+   "antes": "rei Ahiram em Byblos, Líbano,",
+   "depois": "rei Ahiram em Biblos, no Líbano,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "phoenician-alphabet",
+   "onde": "x/1/1",
+   "antes": "como Byblos (no atual Líbano)",
+   "depois": "como Biblos (no atual Líbano)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "deanna-durbin",
+   "onde": "l/2",
+   "antes": "não foram tão bem sucedidos; e ela continuou em papéis musicais.",
+   "depois": "não fizeram tanto sucesso, e ela voltou aos papéis musicais.",
+   "motivo": "tradução"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "jack-holt",
+   "onde": "f/Cônjuge",
+   "problema": "Ficha diz 'Margaret Woods' e o texto (x/2/0) diz 'Margaret Wood'; uniformizar conforme a base."
+  },
+  {
+   "id": "kingdom-of-sicily",
+   "onde": "x/0/4",
+   "problema": "Cronologia estranha: concílio em abril de 1139 e depois emboscada de Galluccio em 22 de março e Tratado de Mignano em 25 de março de 1139. A base diz março, mas as fontes históricas usuais dão 22 e 25 de julho de 1139; conferir em segunda fonte e corrigir."
+  },
+  {
+   "id": "noun",
+   "onde": "l/4",
+   "problema": "'Todos esses termos para \"nome\" também eram palavras que significavam \"nome\"' é tautologia; a base diz termos para 'substantivo' (noun) que também significavam 'nome'."
+  },
+  {
+   "id": "noun",
+   "onde": "l/7",
+   "problema": "'um cognato da palavra substantivo como o termo básico para substantivo': a base fala de cognato da palavra inglesa substantive; frase circular."
+  },
+  {
+   "id": "dutch-golden-age-painting",
+   "onde": "l/2",
+   "problema": "'incluindo o da vizinha Flandres' — concordância (a obra/a pintura de Flandres)."
+  },
+  {
+   "id": "early-muslim-conquests",
+   "onde": "l/1",
+   "problema": "'sócio-políticas' deve ser 'sociopolíticas'."
+  },
+  {
+   "id": "marion-davies",
+   "onde": "l/1",
+   "problema": "'Davies se classificou como a principal estrela de bilheteria feminina' é decalque; e 'magnata do jornal' (l/0) = magnata da imprensa."
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "alphabet",
+  "byzantine-art",
+  "charles-boyer",
+  "colonia-roman",
+  "computer-generated-imagery",
+  "coptic-language",
+  "early-muslim-conquests",
+  "george-sanders",
+  "jack-holt",
+  "julio-claudian-dynasty",
+  "kingdom-of-sicily",
+  "marion-davies",
+  "maureen-o-hara",
+  "noun",
+  "phoenician-alphabet",
+  "principate",
+  "republic-of-genoa",
+  "susan-hayward",
+  "the-king-of-kings",
+  "tony-curtis",
+  "van-johnson",
+  "buck-jones",
+  "byzantium",
+  "deanna-durbin",
+  "dutch-golden-age-painting"
+ ]
+}

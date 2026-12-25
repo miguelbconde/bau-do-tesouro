@@ -1,0 +1,1849 @@
+{
+ "edicoes": [
+  {
+   "id": "comune",
+   "onde": "l/0",
+   "antes": "A lata também tem o título de.",
+   "depois": "A comuna também pode ter o título de *città* (cidade).",
+   "motivo": "frase truncada/absurda; base"
+  },
+  {
+   "id": "comune",
+   "onde": "l/1",
+   "antes": "Formado de acordo com os princípios consolidados nos municípios medievais, o disposto no artigo 114 da Constituição da Itália. Pode ser dividido em, que por sua vez pode ter poder limitado devido a assembléias eletivas especiais.",
+   "depois": "Formada segundo os princípios consolidados nas comunas medievais, a comuna está prevista no artigo 114 da Constituição da Itália. Pode ser dividida em *frazioni*, que por sua vez podem ter poderes limitados por meio de assembleias eletivas especiais.",
+   "motivo": "frases truncadas; base"
+  },
+  {
+   "id": "comune",
+   "onde": "l/2",
+   "antes": "Na região autônoma do Vale de Aosta, a é oficialmente chamada de a em francês.",
+   "depois": "Na região autônoma do Vale de Aosta, a comuna é oficialmente chamada de *commune*, em francês.",
+   "motivo": "palavras faltando"
+  },
+  {
+   "id": "comune",
+   "onde": "x/0/0",
+   "antes": "Muitos comuni têm",
+   "depois": "Muitas comunas têm",
+   "motivo": "italiano solto"
+  },
+  {
+   "id": "comune",
+   "onde": "x/0/0",
+   "antes": "com o piano regulador geral, um documento que regula a atividade de construção dentro da área comum.",
+   "depois": "com o plano regulador geral (*piano regolatore generale*), documento que regula a construção dentro do território comunal.",
+   "motivo": "tradução ruim"
+  },
+  {
+   "id": "comune",
+   "onde": "x/0/1",
+   "antes": "Todas as estruturas comunais ou escolas, esportes e estruturas culturais, como bibliotecas comunais, teatros, etc. são administradas pela comunidade. Comuni deve ter seu próprio estatuto comunal e ter uma classificação climática e sísmica de seu território para fins de mitigação de riscos e proteção civil. Comuni também lida com gestão de resíduos.",
+   "depois": "Todas as estruturas comunais, como escolas, instalações esportivas e culturais (bibliotecas comunais, teatros etc.), são administradas pela comuna. As comunas devem ter seu próprio estatuto e uma classificação climática e sísmica de seu território, para fins de prevenção de riscos e defesa civil. As comunas também cuidam da gestão do lixo.",
+   "motivo": "tradução ruim; 'comunidade' por comuna"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "t",
+   "antes": "Cyrus the Great",
+   "depois": "Ciro, o Grande",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/0",
+   "antes": "Ciro II da Pérsia (530 a.C.)",
+   "depois": "Ciro II da Pérsia (c. 600 a.C. – 530 a.C.)",
+   "motivo": "data truncada; base"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/0",
+   "antes": "derrotando o Império Mediano e abraçando todos os estados civilizados anteriores",
+   "depois": "derrotando o Império Medo e incorporando todos os estados civilizados anteriores",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/1",
+   "antes": "Depois de absorver o Império Mediano, Cyrus conquistou Lydia e, eventualmente, o Império Neo-Babilônico, concedendo-lhe o controle",
+   "depois": "Depois de absorver o Império Medo, Ciro conquistou a Lídia e, por fim, o Império Neobabilônico, o que lhe deu o controle",
+   "motivo": "falso cognato; nomes"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/1",
+   "antes": "com os Massagetae, um povo nômade do leste iraniano, ao longo do Syr Darya em dezembro de 530 a.C.. No entanto, de acordo com Xenofonte de Atenas, Cyrus não morreu lutando e, em vez disso, voltou para a capital de Pasargadae.",
+   "depois": "com os masságetas, um povo nômade iraniano oriental, às margens do Sir Dária, em dezembro de 530 a.C. No entanto, segundo Xenofonte de Atenas, Ciro não morreu lutando, mas voltou para a capital, Pasárgada.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/2",
+   "antes": "Cyrus também facilitou",
+   "depois": "Ciro também facilitou",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/2",
+   "antes": "Cyrus é a única figura não-judaica a ser reverenciada nesta capacidade.",
+   "depois": "Ciro é a única figura não judaica reverenciada dessa forma.",
+   "motivo": "nome; tradução literal"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "Cyrus é reconhecido",
+   "depois": "Ciro é reconhecido",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "que trabalhavam para o lucro de governantes e súditos",
+   "depois": "que funcionava em proveito tanto dos governantes quanto dos súditos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "gradualmente chegaria ao oeste de Atenas",
+   "depois": "gradualmente chegaria, a oeste, até Atenas",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "como futuros impérios persas muitas vezes viam",
+   "depois": "pois os impérios persas posteriores muitas vezes viam",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "se espalhasse até o leste da China. Para este fim, ele continua",
+   "depois": "se espalhasse, a leste, até a China. Por isso, ele continua",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "l/3",
+   "antes": "com seu túmulo Pasargadae servindo",
+   "depois": "com seu túmulo em Pasárgada servindo",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "do nome em língua grega é (Kỹros)",
+   "depois": "do nome grego Kỹros",
+   "motivo": "lixo"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "afirmaram que Ciro foi nomeado do Sol (Kuros)",
+   "depois": "afirmaram que Ciro recebeu o nome do Sol (Kuros)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "substantivo persa para Sun, Khor",
+   "depois": "substantivo persa para sol, khor",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "o nome \"Cyrus\" significa",
+   "depois": "o nome Ciro significaria",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "ou ossetian i-gur-un",
+   "depois": "ou ao osseta i-gur-un",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "Na língua persa e especialmente no Irã, o nome de Cyrus é escrito como é. Na Bíblia",
+   "depois": "Na Bíblia",
+   "motivo": "frase com lixo no lugar da grafia persa"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/0",
+   "antes": "Algumas evidências sugerem que Cyrus é Kay Khosrow, um lendário rei persa da dinastia Kayanian",
+   "depois": "Algumas evidências sugerem que Ciro é Kay Khosrow, lendário rei persa da dinastia caiânida",
+   "motivo": "nomes"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/0/1",
+   "antes": "nem Cyrus nem Cambises eram nomes iranianos, propondo que Cyrus era Elamite na origem e que o nome significava \"aquele que dá cuidados\" na língua Elamite extinta. Uma razão é que, enquanto os nomes Elamite podem terminar em -ué, nenhum texto Elamite soletra o nome dessa maneira - apenas Kuraš. Enquanto isso, o persa antigo não permitia que nomes terminassem em aí, então faria sentido que falantes de persa mudassem um original kura para",
+   "depois": "nem Ciro nem Cambises eram nomes iranianos, propondo que Ciro tinha origem elamita e que o nome significava \"aquele que dá cuidados\" na extinta língua elamita. Uma razão é que, embora nomes elamitas possam terminar em -uš, nenhum texto elamita grafa o nome dessa maneira, apenas Kuraš. Já o persa antigo não permitia que nomes terminassem em -aš, de modo que faria sentido que falantes de persa mudassem um Kuraš original para",
+   "motivo": "lixo; base"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/1/h",
+   "antes": "História dinâmica",
+   "depois": "História da dinastia",
+   "motivo": "tradução errada (dynastic)"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/1/0",
+   "antes": "possivelmente do século IX aC. O fundador da dinastia foi Aquemenes (do antigo persa Haxāmaniš). Aquemênidas são \"descendentes de Achaemenes\"",
+   "depois": "possivelmente a partir do século IX a.C. O fundador da dinastia foi Aquêmenes (em persa antigo, Haxāmaniš). Aquemênidas são os \"descendentes de Aquêmenes\"",
+   "motivo": "nomes; aC"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/1/0",
+   "antes": "Aquemenes construiu",
+   "depois": "Aquêmenes construiu",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/1/0",
+   "antes": "Teispes teve um filho chamado Cyrus I, que também sucedeu seu pai como \"rei de Anshan\". Cyrus, eu tinha um irmão completo cujo nome é Ariaramnes.",
+   "depois": "Teispes teve um filho chamado Ciro I, que sucedeu o pai como \"rei de Anshan\". Ciro I tinha um irmão de pai e mãe chamado Ariarâmenes.",
+   "motivo": "frase absurda ('Cyrus, eu')"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/2/0",
+   "antes": "Rei da Suméria e Akkad",
+   "depois": "Rei da Suméria e da Acádia",
+   "motivo": "nome"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/2/0",
+   "antes": "O Nabonidus Chronicle observa a mudança em seu título de \"Rei de Anshan\" para \"Rei da Pérsia\". O assírio François Vallat escreveu que \"Quando Astyages marchava contra Cyrus, Cyrus é chamado de 'Rei de Anshan', mas quando Cyrus cruza o Tigre a caminho de Lydia, ele é 'Rei da Pérsia'.",
+   "depois": "A Crônica de Nabonido registra a mudança de seu título de \"Rei de Anshan\" para \"Rei da Pérsia\". O assiriólogo François Vallat escreveu que, \"quando Astíages marchou contra Ciro, Ciro é chamado de 'Rei de Anshan', mas quando Ciro cruza o Tigre a caminho da Lídia, ele é 'Rei da Pérsia'\".",
+   "motivo": "nomes; 'assírio' por assiriólogo"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "f/Nascimento",
+   "antes": "c. 600 BC",
+   "depois": "c. 600 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "f/Morte",
+   "antes": "530 BC",
+   "depois": "530 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "emory-johnson",
+   "onde": "l/0",
+   "antes": "Carl Laemmle escolheu Emory para se tornar um líder do Universal Studio.",
+   "depois": "Carl Laemmle escolheu Johnson para ser um dos galãs da Universal.",
+   "motivo": "tradução literal (leading man)"
+  },
+  {
+   "id": "emory-johnson",
+   "onde": "l/1",
+   "antes": "seu primeiro longa-metragem, Em Nome da Lei.",
+   "depois": "seu primeiro longa-metragem, *In the Name of the Law*.",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "emory-johnson",
+   "onde": "l/1",
+   "antes": "sua carreira em Hollywood havia desaparecido",
+   "depois": "sua carreira em Hollywood havia terminado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emory-johnson",
+   "onde": "f/Conhecido por",
+   "antes": "O Terceiro Alarme",
+   "depois": "The Third Alarm",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "equites",
+   "onde": "t",
+   "antes": "Equita",
+   "depois": "Équites",
+   "motivo": "título errado"
+  },
+  {
+   "id": "equites",
+   "onde": "l/0",
+   "antes": "Os equites (embora às vezes referidos como \"cavaleiros\" em inglês) constituíam a segunda das classes de propriedade / base social da Roma antiga",
+   "depois": "Os équites (às vezes chamados de \"cavaleiros\") constituíam a segunda das classes sociais baseadas na propriedade na Roma antiga",
+   "motivo": "tradução ruim"
+  },
+  {
+   "id": "equites",
+   "onde": "l/0",
+   "antes": "era conhecido como eque.",
+   "depois": "era conhecido como *eques*.",
+   "motivo": "palavra truncada"
+  },
+  {
+   "id": "equites",
+   "onde": "x/0/0",
+   "antes": "dobrar a taxa militar anual normal de duas para quatro legiões, dobrando a taxa de cavalaria de 600 para 1.200 cavalos. Cavalaria legionária começou a recrutar cidadãos mais ricos de fora dos 18 centúrias.",
+   "depois": "dobrar o recrutamento militar anual normal de duas para quatro legiões, dobrando o contingente de cavalaria de 600 para 1.200 cavalos. A cavalaria legionária passou a recrutar cidadãos mais ricos de fora das 18 centúrias.",
+   "motivo": "levy = recrutamento"
+  },
+  {
+   "id": "equites",
+   "onde": "x/0/0",
+   "antes": "Assembléia Centuriária",
+   "depois": "Assembleia Centuriata",
+   "motivo": "grafia; nome usual"
+  },
+  {
+   "id": "equites",
+   "onde": "x/1/h",
+   "antes": "Era Regal (753-509 a.C.)",
+   "depois": "Período monárquico (753-509 a.C.)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "equites",
+   "onde": "x/1/0",
+   "antes": "em 753 a.C.. No entanto",
+   "depois": "em 753 a.C. No entanto",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "equites",
+   "onde": "x/1/0",
+   "antes": "até 625 a.C..",
+   "depois": "até 625 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "frank-borzage",
+   "onde": "l/0",
+   "antes": "(nascido em 23 de abril de 1894 - 19 de junho de 1962)",
+   "depois": "(23 de abril de 1894 - 19 de junho de 1962)",
+   "motivo": "resto"
+  },
+  {
+   "id": "frank-borzage",
+   "onde": "l/0",
+   "antes": "por seu filme 7th Heaven (1927) no 1o Oscar.",
+   "depois": "por seu filme 7th Heaven (1927), na primeira cerimônia do Oscar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "frank-borzage",
+   "onde": "l/1",
+   "antes": "começou a dirigir e atuar em curtas-metragens antes de fazer a transição para filmes.",
+   "depois": "começou a dirigir e atuar em curtas-metragens antes de passar aos longas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frank-borzage",
+   "onde": "x/0/0",
+   "antes": "Borzage casou com Vaudeville e a atriz Lorena \"Rena\" Rogers",
+   "depois": "Borzage casou-se com a atriz de vaudeville Lorena \"Rena\" Rogers",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "l/0",
+   "antes": "e ele se tornou famoso por gravura, embora seu papel era normalmente como o designer apenas; no auge de sua carreira, cerca de 40 cortadores de blocos foram empregados para cortar seus desenhos sobre os blocos de impressão de madeira, geralmente também assinando a imagem.",
+   "depois": "e ele ficou famoso como gravador, embora normalmente fosse apenas o autor dos desenhos; no auge da carreira, empregava cerca de 40 gravadores para entalhar seus desenhos nos blocos de madeira, e estes em geral também assinavam a imagem.",
+   "motivo": "tradução ruim"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "l/1",
+   "antes": "foram copiadas usando um processo de eletrotipo usando prensas cilíndricas",
+   "depois": "foram reproduzidas por galvanotipia para impressão em prensas cilíndricas",
+   "motivo": "tradução ruim"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "l/2",
+   "antes": "de críticos de arte contemporânea",
+   "depois": "dos críticos de arte da época",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "x/0/0",
+   "antes": "Gravar madeira era o principal método dele.",
+   "depois": "A xilogravura era seu principal método.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "x/0/0",
+   "antes": "ele fez vários quadrinhos de texto, como Les Travaux d'Hercule (1847), Trois artistas incompris",
+   "depois": "ele fez várias histórias em quadrinhos, como Les Travaux d'Hercule (1847), Trois artistes incompris",
+   "motivo": "tradução; título"
+  },
+  {
+   "id": "illustration",
+   "onde": "l/0",
+   "antes": "projetado para integração",
+   "depois": "projetada para integração",
+   "motivo": "concordância"
+  },
+  {
+   "id": "illustration",
+   "onde": "l/0",
+   "antes": "para acompanhar o tipo digital",
+   "depois": "para acompanhar o texto digital",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "illustration",
+   "onde": "l/0",
+   "antes": "seja por escrito ou em forma de foto",
+   "depois": "seja por escrito ou em imagem",
+   "motivo": "tradução"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/1/0",
+   "antes": "vistas explodidas, recortes, passagens aéreas, reconstruções",
+   "depois": "vistas explodidas, vistas em corte, percursos virtuais, reconstruções",
+   "motivo": "tradução literal (cutaways, fly-throughs)"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/1/0",
+   "antes": "que efetivamente transmitem",
+   "depois": "que transmitam com eficácia",
+   "motivo": "concordância"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/1/3",
+   "antes": "Há uma Guilda de Ilustradores de Ciências Naturais e Associação de Ilustradores Médicos.",
+   "depois": "Existem a Guilda de Ilustradores de Ciências Naturais e a Associação de Ilustradores Médicos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/2/0",
+   "antes": "do que o design gráfico e a arte.",
+   "depois": "do que o design gráfico e as belas-artes.",
+   "motivo": "fine art"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/2/1",
+   "antes": "graphic novel e videojogos",
+   "depois": "romances gráficos e videogames",
+   "motivo": "inglês; termo de Portugal"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/0",
+   "antes": "durante o século XV",
+   "depois": "no século XV",
+   "motivo": "redação"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/1",
+   "antes": "muitas vezes como hieróglifo. Um exemplo clássico de ilustrações existe desde o tempo do Túmulo do Faraó Seti I, c. 1294 a.C. até 1279 a.C., que era pai de Ramsés II, nascido em 1303 a.C..",
+   "depois": "muitas vezes na forma de hieróglifos. Um exemplo clássico é o túmulo do faraó Seti I (que reinou c. 1294-1279 a.C.), pai de Ramsés II.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/2",
+   "antes": "1600 Japão viu a origem de Ukiyo-e, um estilo de ilustração influente caracterizada por linha expressiva, cores vivas e tons sutis, resultantes da técnica de impressão de blocos de madeira escovada a tinta.",
+   "depois": "No Japão do século XVII surgiu o ukiyo-e, estilo de ilustração influente, caracterizado por linhas expressivas, cores vivas e tons sutis, resultantes da xilogravura com tinta aplicada a pincel.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/2",
+   "antes": "A Grande Onda de Hokusai em Kanagawa é uma imagem famosa da época.",
+   "depois": "A Grande Onda de Kanagawa, de Hokusai, é uma imagem famosa desse estilo.",
+   "motivo": "título deslocado"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/3",
+   "antes": "Durante os séculos XVI e 17 na Europa, os principais processos de reprodução para ilustração foram gravura e gravura.",
+   "depois": "Nos séculos XVI e XVII, na Europa, os principais processos de reprodução de ilustrações foram a gravura a buril e a água-forte.",
+   "motivo": "palavra repetida; engraving/etching"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/4/3",
+   "antes": "que usou gravura em relevo",
+   "depois": "que usou a água-forte em relevo",
+   "motivo": "relief etching"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/5/h",
+   "antes": "Século 19",
+   "depois": "Século XIX",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/5/0",
+   "antes": "ilustrador de Dickens Hablot Knight Browne",
+   "depois": "o ilustrador de Dickens Hablot Knight Browne",
+   "motivo": "redação"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/5/1",
+   "antes": "empregou muitos ilustradores bem-considerados, incluindo Sir John Tenniel, os Irmãos Dalziel e Georges du Maurier. Embora todas as belas artes tenham sido treinadas, suas reputações foram ganhas principalmente como ilustradores.",
+   "depois": "empregou muitos ilustradores conceituados, entre eles Sir John Tenniel, os irmãos Dalziel e George du Maurier. Embora todos tivessem formação em belas-artes, ficaram conhecidos sobretudo como ilustradores.",
+   "motivo": "frase absurda"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/5/2",
+   "antes": "Punch percebeu que uma boa ilustração é vendida, assim como um bom texto. Com a publicação continuando no século XXI, Punch narra uma mudança gradual na ilustração popular, da confiança na caricatura para a observação sofisticada tópico.",
+   "depois": "a Punch percebeu que uma boa ilustração vende tanto quanto um bom texto. Publicada até o século XXI, a Punch registra uma mudança gradual na ilustração popular, da dependência da caricatura para a observação sofisticada da atualidade.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/6/0",
+   "antes": "afetaram todas as áreas da literatura de livros de receitas, guias de fotografia e viagens, bem como livros infantis.",
+   "depois": "afetaram todas as áreas da literatura, dos livros de receitas à fotografia e aos guias de viagem, além dos livros infantis.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/6/0",
+   "antes": "produzir 60-100 libras de papel por dia",
+   "depois": "produzir de 60 a 100 libras de papel por dia",
+   "motivo": "redação"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/6/1",
+   "antes": "tornou-se altamente bem sucedido",
+   "depois": "fez grande sucesso",
+   "motivo": "redação"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/0",
+   "antes": "Jane Wyman, TOSD (nascida",
+   "depois": "Jane Wyman (nascida",
+   "motivo": "sigla solta"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/1",
+   "antes": "como uma garota de coro não creditada. Wyman sempre disse que ela começou em 1934, com 17 anos dançando no coro de LeRoy Prinz na Paramount Pictures. Em 1936, Bryan Foy assinou com Wyman, aos 19 anos, seu primeiro contrato de estúdio com a Warner Bros. Durante seu mandato lá, Wyman começou a aparecer em papéis de pouco, mas progrediu em papéis coadjuvantes",
+   "depois": "como corista, sem crédito. Wyman sempre disse que começou em 1934, aos 17 anos, dançando no coro de LeRoy Prinz na Paramount Pictures. Em 1936, Bryan Foy deu a Wyman, então com 19 anos, seu primeiro contrato de estúdio, com a Warner Bros. Ali ela começou em pequenos papéis, mas passou a papéis coadjuvantes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/2",
+   "antes": "All That Heaven Permits (1955)",
+   "depois": "All That Heaven Allows (1955)",
+   "motivo": "título adulterado"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/3",
+   "antes": "Ela também foi feita produtora, apresentadora e estrela frequente das últimas três temporadas do Fireside Theatre da NBC, que foi renomeado com o nome de Wyman. Sua carreira declinou pouco depois, e ela entrou em aposentadoria virtual por vários intervalos dos anos 1960 e 1970.",
+   "depois": "Ela também foi produtora, apresentadora e estrela frequente das três últimas temporadas do Fireside Theatre, da NBC, que passou a levar seu nome. Sua carreira declinou pouco depois, e ela ficou praticamente afastada em vários períodos das décadas de 1960 e 1970.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "f/Local de nascimento",
+   "antes": "São José, Missouri, EUA",
+   "depois": "Saint Joseph, Missouri, EUA",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "lydia",
+   "onde": "t",
+   "antes": "Lydia",
+   "depois": "Lídia",
+   "motivo": "nome em inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/0",
+   "antes": "Lydia era uma poderosa civilização da Idade do Ferro proeminente na Anatólia ocidental nos séculos VIII a VI aC. Sua capital e única cidade era Sardes. Eles são conhecidos",
+   "depois": "A Lídia foi uma poderosa civilização da Idade do Ferro na Anatólia ocidental, nos séculos VIII a VI a.C. Sua capital e única cidade era Sardes. Os lídios são conhecidos",
+   "motivo": "nome; aC"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/1",
+   "antes": "Sua capital, Sardis, é conhecida por seu layout e projeto arquitetônico; seu método de terracing influenciou",
+   "depois": "Sua capital, Sardes, é conhecida por seu traçado e sua arquitetura; seu método de construção em terraços influenciou",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/2",
+   "antes": "o povo Lydian alcançou um certo nível de coesão política, e existiu como um reino independente por volta de 600 a.C..",
+   "depois": "o povo lídio alcançou certo nível de coesão política e, por volta de 600 a.C., já era um reino independente.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/0/0",
+   "antes": "Lydia está geralmente localizada",
+   "depois": "A Lídia ficava, em linhas gerais,",
+   "motivo": "nome; tempo verbal"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/0/1",
+   "antes": "Foi delimitada pela Mysia, Caria, Phrygia e Ionia costeira. Mais tarde, o poder militar de Alyattes e Croesus expandiu Lydia, que, com sua capital em Sardes, controlava toda a Ásia Menor a oeste do rio Halys, exceto Lycia. Após a conquista persa, o rio Maeander era considerado como seu limite sul, e durante os tempos imperiais romanos, Lydia compreendia",
+   "depois": "Era delimitada pela Mísia, pela Cária, pela Frígia e pela Jônia costeira. Mais tarde, o poder militar de Aliates e Creso expandiu a Lídia, que, com capital em Sardes, controlava toda a Ásia Menor a oeste do rio Hális, exceto a Lícia. Após a conquista persa, o rio Meandro passou a ser considerado seu limite sul, e, na época imperial romana, a Lídia compreendia",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/0",
+   "antes": "A língua Lídia, que se extinguiu durante o século I a.C., era uma língua indo-europeia da família da língua Anatólia, relacionada com Luwian e Hittite. No entanto, Lydian geralmente não é categorizado como parte do subgrupo Luwic, ao contrário das outras línguas próximas da Anatólia Luwian, Carian e Lycian.",
+   "depois": "A língua lídia, extinta no século I a.C., era uma língua indo-europeia do ramo anatólio, aparentada com o luvita e o hitita. No entanto, o lídio geralmente não é classificado no subgrupo luvítico, ao contrário das outras línguas anatólias vizinhas, o luvita, o cário e o lício.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/2",
+   "antes": "Lydian é atestado em gravitti e em moedas, do século VIII ou 7 ao século III aC. Cerca de cem textos em Lídia existem",
+   "depois": "O lídio é atestado em grafites e em moedas, do século VIII ou VII ao século III a.C. Existem cerca de cem textos em lídio",
+   "motivo": "inglês; erro"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/2",
+   "antes": "são do século V e IV aC",
+   "depois": "são dos séculos V e IV a.C.",
+   "motivo": "aC"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/3",
+   "antes": "para as cláusulas de cadeia juntas. Lydian também tinha sofrido",
+   "depois": "para encadear orações. O lídio também sofreu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/3",
+   "antes": "consoantes atípicas da maioria",
+   "depois": "consoantes atípicos da maioria",
+   "motivo": "concordância"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/0",
+   "antes": "A história inicial de Lydia",
+   "depois": "A história inicial da Lídia",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/0",
+   "antes": "o território que mais tarde se tornou Lydia era parte de uma política mais ampla chamada Arazawa; em particular, Lydia subsumiria sub-reinos de Arazawa chamados Mira e Šeḫa, bem como a cidade-estado de Apasa (o precursor do grego Eé Éfeso). Como os outros sub-estados de Arazawa",
+   "depois": "o território que mais tarde se tornou a Lídia fazia parte de uma entidade política mais ampla chamada Arzawa; em particular, a Lídia absorveria os sub-reinos de Arzawa chamados Mira e Šeḫa, além da cidade-estado de Apasa (precursora da Éfeso grega). Como os outros sub-estados de Arzawa",
+   "motivo": "nome errado; lixo"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/1",
+   "antes": "os Lydianos parecem",
+   "depois": "os lídios parecem",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/1",
+   "antes": "escavações arqueológicas em Sardis",
+   "depois": "escavações arqueológicas em Sardes",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/1",
+   "antes": "a casa de Atys - após cujo filho Lydus os Lídios foram supostamente nomeados - e os Heráclides",
+   "depois": "a casa de Átis, cujo filho Lido teria dado nome aos lídios, e os heráclidas",
+   "motivo": "nomes; tradução literal"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/1",
+   "antes": "essas fontes estão mergulhadas na mitologia e falta de credibilidade histórica.",
+   "depois": "essas fontes estão mergulhadas na mitologia e carecem de credibilidade histórica.",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/3/h",
+   "antes": "Reino de Lydia",
+   "depois": "Reino da Lídia",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/4/0",
+   "antes": "De acordo com Heródoto, um dos descendentes de Lydus era Iardanus, com quem Heracles estava em serviço ao mesmo tempo. Heracles teve um caso com uma das escravas de Iardanus e seu filho Alcaeus foi o primeiro da dinastia Heráclide que governou Lydia",
+   "depois": "Segundo Heródoto, um dos descendentes de Lido era Iárdano, a quem Héracles serviu por algum tempo. Héracles teve um caso com uma das escravas de Iárdano, e o filho deles, Alceu, foi o primeiro da dinastia heráclida, que governou a Lídia",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/4/0",
+   "antes": "tornou-se o 21o e penúltimo rei Heráclido",
+   "depois": "tornou-se o 21º e penúltimo rei heráclida",
+   "motivo": "grafia"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/h",
+   "antes": "Ciganos",
+   "depois": "Giges",
+   "motivo": "tradução absurda do nome Gyges"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/0",
+   "antes": "Gyges foi o primeiro",
+   "depois": "Giges foi o primeiro",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/0",
+   "antes": "filho de um homem chamado Dascylus e chegou ao poder derrubando o rei Candaules com a ajuda de um príncipe cariano de Mylasa chamado Arselis. A ascensão de Gyges",
+   "depois": "filho de um homem chamado Dáscilo e chegou ao poder derrubando o rei Candaules com a ajuda de um príncipe cário de Milasa chamado Arselis. A ascensão de Giges",
+   "motivo": "nomes"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/1",
+   "antes": "Gyges aproveitou o vácuo de poder criado pelas invasões cimérios para consolidar seu reino e torná-lo um poder militar, ele contatou a corte neo-assíria enviando diplomatas para Nínive para buscar ajuda contra as invasões cimérios, e ele atacou",
+   "depois": "Giges aproveitou o vácuo de poder criado pelas invasões cimérias para consolidar seu reino e torná-lo uma potência militar; contatou a corte neoassíria, enviando diplomatas a Nínive em busca de ajuda contra as invasões cimérias, e atacou",
+   "motivo": "nomes; concordância"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/1",
+   "antes": "As extensas alianças de Gyges com os dínastas carianos permitiram que ele recrutasse soldados gregos carianos e jônicos para enviar para o exterior para ajudar o rei egípcio Psamtik I da cidade de Sais",
+   "depois": "As extensas alianças de Giges com os dinastas cários permitiram que ele recrutasse soldados cários e gregos jônios e os enviasse ao exterior para ajudar o rei egípcio Psamético I, da cidade de Sais",
+   "motivo": "nomes"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/1",
+   "antes": "de 662 a.C.. Com a ajuda dessas forças armadas, Psamtik uni o Egito",
+   "depois": "de 662 a.C. Com a ajuda dessas forças, Psamético unificou o Egito",
+   "motivo": "verbo truncado"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/5/2",
+   "antes": "Em 644 a.C., Lydia enfrentou um terceiro ataque dos cimérios, liderado por seu rei Lygdamis. Desta vez, os Lydians foram derrotados, Sardis foi demitido e Gyges foi morto.",
+   "depois": "Em 644 a.C., a Lídia enfrentou um terceiro ataque dos cimérios, liderado por seu rei Ligdâmis. Desta vez, os lídios foram derrotados, Sardes foi saqueada e Giges foi morto.",
+   "motivo": "'demitido' por saqueada (sacked)"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/6/h",
+   "antes": "Ardys e Sadyattes",
+   "depois": "Ardis e Sadiates",
+   "motivo": "nomes"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/6/0",
+   "antes": "Gyges foi sucedido por seu filho Ardys",
+   "depois": "Giges foi sucedido por seu filho Ardis",
+   "motivo": "nomes"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/6/0",
+   "antes": "Ardys atacou",
+   "depois": "Ardis atacou",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/7/h",
+   "antes": "Alyattes",
+   "depois": "Aliates",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/7/0",
+   "antes": "Sadyattes foi sucedido em 635 a.C. por seu filho Alyattes, que transformaria Lydia",
+   "depois": "Sadiates foi sucedido em 635 a.C. por seu filho Aliates, que transformaria a Lídia",
+   "motivo": "nomes"
+  },
+  {
+   "id": "lydia",
+   "onde": "f/Capital",
+   "antes": "Sardis",
+   "depois": "Sardes",
+   "motivo": "nome"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/1",
+   "antes": "A civilização Lídia",
+   "depois": "A civilização lídia",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/2",
+   "antes": "do Império Aquemênida, conhecido como Sparda",
+   "depois": "do Império Aquemênida, conhecida como Sparda",
+   "motivo": "concordância"
+  },
+  {
+   "id": "mervyn-leroy",
+   "onde": "l/0",
+   "antes": "ele foi um dos dois grandes praticantes de cinema econômico e eficaz dirigindo em estúdios Warner Brothers, sendo o outro seu colega Michael Curtiz. Os filmes mais aclamados de LeRoy sobre seu mandato na Warner",
+   "depois": "ele foi um dos dois grandes mestres do cinema econômico e eficaz nos estúdios da Warner Brothers; o outro era seu colega Michael Curtiz. Os filmes mais aclamados de LeRoy em seu período na Warner",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "monism",
+   "onde": "l/0",
+   "antes": "se sobrepõe ao não-dualismo",
+   "depois": "se sobrepõe ao não dualismo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "monism",
+   "onde": "l/0",
+   "antes": "ontologicamente fundamental ou antes de tudo.",
+   "depois": "ontologicamente fundamental ou anterior a tudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "monism",
+   "onde": "l/0",
+   "antes": "O monismo político é às vezes usado para descrever conceitos não-políticos.",
+   "depois": "O monismo político é às vezes usado para descrever conceitos políticos, como o unitarismo, baseados em certos princípios, como etnia ou identidade.",
+   "motivo": "sentido invertido; base"
+  },
+  {
+   "id": "monism",
+   "onde": "x/0/1",
+   "antes": "É mais geralmente categorizado por estudiosos",
+   "depois": "O Advaita é mais comumente classificado pelos estudiosos",
+   "motivo": "redação"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/0",
+   "antes": "o arque ou princípio básico",
+   "depois": "a arché, o princípio básico",
+   "motivo": "termo"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/0",
+   "antes": "Estes incluíam Thales, que argumentou que a base de tudo era água, Anaximenes,",
+   "depois": "Entre eles estavam Tales, que argumentou que a base de tudo era a água, Anaxímenes,",
+   "motivo": "nomes"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/0",
+   "antes": "Zenão de Elea defendeu essa visão de que tudo é uma entidade única através de seus paradoxos, que visam mostrar a existência de tempo, movimento e espaço para ser ilusório.",
+   "depois": "Zenão de Eleia defendeu essa visão de que tudo é uma entidade única por meio de seus paradoxos, que procuram mostrar que o tempo, o movimento e o espaço são ilusórios.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/2",
+   "antes": "Monismo tem sido discutido completamente na filosofia indiana e Vedanta ao longo de sua história, começando tão cedo quanto o Rig Veda.",
+   "depois": "O monismo foi amplamente discutido na filosofia indiana e no Vedanta ao longo de sua história, já desde o Rigveda.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/2",
+   "antes": "em que a tentativa foi feita para eliminar",
+   "depois": "que procuravam eliminar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/3",
+   "antes": "O problema foi resolvido por René Descartes",
+   "depois": "O problema foi abordado por René Descartes",
+   "motivo": "sentido errado (addressed)"
+  },
+  {
+   "id": "monism",
+   "onde": "x/1/5",
+   "antes": "\"ridificaram toda a questão",
+   "depois": "\"ridicularizaram toda a questão",
+   "motivo": "palavra inexistente"
+  },
+  {
+   "id": "monism",
+   "onde": "x/2/0",
+   "antes": "* O niilismo metafísico, nega",
+   "depois": "* O niilismo metafísico, que nega",
+   "motivo": "redação"
+  },
+  {
+   "id": "monism",
+   "onde": "x/3/0",
+   "antes": "é Pré-Socrático é Enquanto a falta",
+   "depois": "Embora a falta",
+   "motivo": "lixo"
+  },
+  {
+   "id": "monism",
+   "onde": "x/3/0",
+   "antes": "* Thales: Água",
+   "depois": "* Tales: Água",
+   "motivo": "nome"
+  },
+  {
+   "id": "monism",
+   "onde": "x/3/0",
+   "antes": "A realidade é uma coisa, uma coisa, mas não podemos saber o quê. * Anaximenes de Mileto",
+   "depois": "A realidade é alguma coisa, uma só, mas não podemos saber qual. * Anaxímenes de Mileto",
+   "motivo": "repetição; nome"
+  },
+  {
+   "id": "monism",
+   "onde": "x/3/0",
+   "antes": "Ser ou Realidade é uma esfera perfeita imutável, imutável, indivisível.",
+   "depois": "O Ser, ou a Realidade, é uma esfera perfeita, imóvel, imutável e indivisível.",
+   "motivo": "palavra repetida; base"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "l/0",
+   "antes": "Um peregrino (do latim) é",
+   "depois": "Um peregrino (do latim *peregrinus*) é",
+   "motivo": "palavra faltando"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "l/0",
+   "antes": "para o aderente de",
+   "depois": "para o adepto de",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal (Background)"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/0/0",
+   "antes": "Peregrinação freq entemente",
+   "depois": "A peregrinação frequentemente",
+   "motivo": "grafia"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/0/1",
+   "antes": "ou locais onde uma divindade é dito viver ou ser \"casado\", ou qualquer site que é visto",
+   "depois": "ou locais onde se diz que uma divindade vive ou está \"abrigada\", ou qualquer lugar visto",
+   "motivo": "tradução absurda (housed)"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/0/3",
+   "antes": "ao invés de qualquer motivo.",
+   "depois": "e não por um único motivo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/0/4",
+   "antes": "com excitação coletiva",
+   "depois": "com entusiasmo coletivo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/0",
+   "antes": "como os de Dodona ou Delphi",
+   "depois": "como os de Dodona ou Delfos",
+   "motivo": "nome"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/0",
+   "antes": "Os mistérios da Eleusinian incluíam uma peregrinação. A procissão para Eleusis começou no cemitério ateniense Kerameikos e de lá os participantes caminharam até Eleusis, ao longo do Caminho Sagrado (é é).",
+   "depois": "Os Mistérios de Elêusis incluíam uma peregrinação. A procissão para Elêusis começava no cemitério ateniense do Cerâmico, e de lá os participantes caminhavam até Elêusis pelo Caminho Sagrado.",
+   "motivo": "inglês; lixo"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "peregrinos viajaram para Shiloh, Dan, Betel e, eventualmente, Jerusalém",
+   "depois": "peregrinos viajavam para Siló, Dã, Betel e, por fim, Jerusalém",
+   "motivo": "falso cognato; nomes"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "significa \"ford\" ou \"cruzamento\"",
+   "depois": "significa \"vau\" ou \"travessia\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "o Peregrinari Pro Christ, ou \"mártires brancos\"",
+   "depois": "os Peregrinari Pro Christ, ou \"mártires brancos\"",
+   "motivo": "redação; ajuste: tradução entre parênteses acrescentada sem base"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "que significa \"processamento\", era uma prática religiosa ascética, como o peregrino deixou a segurança",
+   "depois": "que significa \"procissão\", era uma prática religiosa ascética, pois o peregrino deixava a segurança",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/2",
+   "antes": "Peregrinos também compraram e usavam",
+   "depois": "Os peregrinos também compravam e usavam",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/3",
+   "antes": "para pessoas da cultura pré-Inca Chavín se unirem, participarem e participarem de rituais, consultarem um oráculo, adorarem ou entrarem em um culto, e coletarem ideias.",
+   "depois": "onde as pessoas da cultura pré-incaica Chavín se reuniam para participar de rituais, consultar um oráculo, cultuar os deuses e trocar ideias.",
+   "motivo": "palavra repetida; redação"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/2/0",
+   "antes": "em Haifa, Acre e Bahá'í.",
+   "depois": "em Haifa, Acre e Bahji.",
+   "motivo": "nome errado"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/3/0",
+   "antes": "outros lugares que ele acredita ter visitado",
+   "depois": "outros lugares que se acredita que ele tenha visitado",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/3/0",
+   "antes": "como o Templo dos Dentes no Sri Lanka",
+   "depois": "como o Templo do Dente, no Sri Lanka",
+   "motivo": "nome"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/3/1",
+   "antes": "Outros lugares de peregrinação na Índia e Nepal conectaram a vida de Gautama Buddha:",
+   "depois": "Outros lugares de peregrinação na Índia e no Nepal ligados à vida de Gautama Buda:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "proconsul",
+   "onde": "l/0",
+   "antes": "que agiu em nome de um cônsul",
+   "depois": "que agia em nome de um cônsul",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "proconsul",
+   "onde": "l/0",
+   "antes": "poderia ter seu comando proroguável",
+   "depois": "poderia ter seu comando prorrogado",
+   "motivo": "palavra errada"
+  },
+  {
+   "id": "proconsul",
+   "onde": "x/0/0",
+   "antes": "é uma forma abreviada de prōconsul, que significa",
+   "depois": "é uma forma abreviada de *prō consule*, que significa",
+   "motivo": "palavra trocada; base"
+  },
+  {
+   "id": "proconsul",
+   "onde": "x/0/0",
+   "antes": "Historiadores antigos descrevem Quintus Publililius Philo, o primeiro procônsul, como agindo prō cônsul por 326 a.C..",
+   "depois": "Historiadores antigos descrevem Quinto Publílio Filão, o primeiro procônsul, como agindo *prō consule* em 326 a.C.",
+   "motivo": "nome; 'por' por em"
+  },
+  {
+   "id": "proconsul",
+   "onde": "x/1/0",
+   "antes": "o direito de consultar auguries",
+   "depois": "o direito de consultar os auspícios",
+   "motivo": "inglês"
+  },
+  {
+   "id": "proconsul",
+   "onde": "x/1/0",
+   "antes": "por pró-consules e procraetores",
+   "depois": "por procônsules e propretores",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/0",
+   "antes": "US $ 5 bilhões",
+   "depois": "US$ 5 bilhões",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/0",
+   "antes": "incluindo dois Globo de Ouro",
+   "depois": "incluindo dois Globos de Ouro",
+   "motivo": "plural"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/0",
+   "antes": "com a Bolsa BAFTA para Conquistas da Vida em 2018",
+   "depois": "com o BAFTA Fellowship pelo conjunto da obra em 2018",
+   "motivo": "tradução literal (Fellowship)"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/1",
+   "antes": "Embora seus filmes varie amplamente",
+   "depois": "Embora seus filmes variem amplamente",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/1",
+   "antes": "Roma do século II em Gladiator (2000) e sua sequência de 2024, Jerusalém do século XII em Kingdom of Heaven (2005), Inglaterra medieval em Robin Hood (2010), Memphis antiga em Exodus: Gods and Kings (2014), Mogadíscio contemporâneo em Black Hawk Down (2001), paisagens urbanas futuristas de Los Angeles em Blade Runner (1982), e mundos extraterrestres em Alien Prometheus (2015).",
+   "depois": "a Roma do século II em Gladiador (2000) e em sua sequência de 2024, a Jerusalém do século XII em Kingdom of Heaven (2005), a Inglaterra medieval em Robin Hood (2010), a antiga Mênfis em Exodus: Gods and Kings (2014), a Mogadíscio contemporânea em Black Hawk Down (2001), as paisagens urbanas futuristas de Los Angeles em Blade Runner (1982) e mundos extraterrestres em Alien, Prometheus (2012), Perdido em Marte (2015) e Alien: Covenant (2017).",
+   "motivo": "lista truncada; base"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/2",
+   "antes": "Melhor Filme de O Marciano",
+   "depois": "Melhor Filme por Perdido em Marte",
+   "motivo": "título traduzido errado"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/2",
+   "antes": "foi classificado como 10 na lista",
+   "depois": "ficou em 10º lugar na lista",
+   "motivo": "redação"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/3",
+   "antes": "por Melhor Filme de Televisão para o filme da HBO The Gathering Storm (2002) e por Melhor Documentário ou Especial de Não-ficção para o Canal de História Gettysburg (2011)",
+   "depois": "por Melhor Telefilme, com The Gathering Storm (2002), da HBO, e por Melhor Documentário ou Especial de Não Ficção, com Gettysburg (2011), do History Channel",
+   "motivo": "tradução literal; ajuste: nome completo da categoria, como na base"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/3",
+   "antes": "antes de ir para o sucesso de Hollywood",
+   "depois": "antes de fazer sucesso em Hollywood",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "t",
+   "antes": "Seal (emblema)",
+   "depois": "Selo (emblema)",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/0",
+   "antes": "ou evitar interferência com um pacote",
+   "depois": "ou impedir a violação de um pacote",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/0",
+   "antes": "(daí o verbo moderno em inglês \"selar\", que implica",
+   "depois": "(daí o verbo moderno inglês \"to seal\", que indica",
+   "motivo": "redação"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/1",
+   "antes": "O dispositivo de fabricação de selo também é chamado de matriz de selo ou morrer; a impressão que cria como impressão de selo (ou, mais raramente, a vedação). Se a impressão é feita puramente como um alívio resultante da maior pressão",
+   "depois": "O instrumento que faz o selo também é chamado de matriz ou sinete; a impressão que ele cria, de impressão de selo (ou, mais raramente, selagem). Se a impressão é feita apenas em relevo, resultante da maior pressão",
+   "motivo": "tradução absurda (die = morrer; relief = alívio)"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "antes": "o design da matriz de vedação está em intáglio",
+   "depois": "o desenho da matriz é em entalhe",
+   "motivo": "termos"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "antes": "quando o roteiro é incluído no desenho, como é muito frequentemente",
+   "depois": "quando há escrita no desenho, o que é muito frequente",
+   "motivo": "tradução literal (script)"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "antes": "No entanto pedras preciosas gravadas eram frequentemente esculpidas em relevo, chamadas de cameo neste contexto",
+   "depois": "No entanto, pedras preciosas gravadas eram muitas vezes esculpidas em relevo, chamadas de camafeus nesse contexto",
+   "motivo": "inglês"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/3",
+   "antes": "selos bilates com duas matrizes",
+   "depois": "selos de duas faces, com duas matrizes,",
+   "motivo": "palavra inexistente"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/3",
+   "antes": "Essas impressões de selos \"pendentes\" desmontou abaixo dos documentos que autenticaram, para o qual a etiqueta de anexo foi costurado ou de outra forma anexado (selos de um lado foram tratados da mesma forma).",
+   "depois": "Esses selos \"pendentes\" ficavam pendurados abaixo dos documentos que autenticavam, aos quais a tira de fixação era costurada ou presa de outra forma (selos de uma só face eram tratados da mesma maneira).",
+   "motivo": "frase absurda"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/4",
+   "antes": "é usado principalmente como originalmente pretendido",
+   "depois": "é usado principalmente como na origem",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/5",
+   "antes": "O estudo das focas",
+   "depois": "O estudo dos selos",
+   "motivo": "tradução absurda (seal = foca)"
+  },
+  {
+   "id": "shelley-winters",
+   "onde": "l/0",
+   "antes": "Em 1943, ela mudou seu nome para Shelley, depois de seu poeta favorito, e Winter (s) tomando o nome de solteira de sua mãe.",
+   "depois": "Em 1943, adotou o nome Shelley, em homenagem a seu poeta favorito, e Winters, a partir do sobrenome de solteira da mãe.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "shelley-winters",
+   "onde": "l/0",
+   "antes": "pela Poseidon Adventure",
+   "depois": "por A Aventura Poseidon",
+   "motivo": "inglês"
+  },
+  {
+   "id": "shelley-winters",
+   "onde": "l/0",
+   "antes": "Ela era uma membro ativa",
+   "depois": "Foi membro ativa",
+   "motivo": "redação"
+  },
+  {
+   "id": "shelley-winters",
+   "onde": "l/1",
+   "antes": "Winters estrelou o musical da Broadway Oklahoma! Depois de uma série de papéis menores, ela teve um papel inovador em A Double Life (1947), rapidamente subindo para o status de líder dama. Ela foi inicialmente tipificada como o arquétipo \"blonde bombshell\", mas recusou-se a escrever, e ficou conhecida por sua versatilidade como performer.",
+   "depois": "Winters atuou no musical da Broadway Oklahoma! Depois de uma série de papéis menores, teve seu papel de projeção em A Double Life (1947) e logo chegou ao posto de protagonista. De início, foi enquadrada no tipo da \"loura explosiva\", mas recusou-se a ficar presa a esse estereótipo e ficou conhecida por sua versatilidade como intérprete.",
+   "motivo": "frase absurda ('recusou-se a escrever'); ajuste: pontuação após Oklahoma!"
+  },
+  {
+   "id": "shelley-winters",
+   "onde": "l/2",
+   "antes": "incluindo um mandato como Nana Mary",
+   "depois": "incluindo o papel de Nana Mary",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "suda",
+   "onde": "l/0",
+   "antes": "A Suda ou Souda () é",
+   "depois": "A Suda ou Souda é",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "suda",
+   "onde": "x/0/1",
+   "antes": "a teoria de Jan Sajdak de que é / é pode derivar de suvidia sânscrita (que ele traduziu para o latim: perfecta cumulataque scientia, \"coleta e sistematizada conhecimento\")",
+   "depois": "a teoria de Jan Sajdak de que o nome pode derivar do sânscrito *suvidyā* (que ele traduziu para o latim como *perfecta cumulataque scientia*, \"conhecimento reunido e sistematizado\")",
+   "motivo": "lixo; base"
+  },
+  {
+   "id": "suda",
+   "onde": "x/0/1",
+   "antes": "a explicação de Hans Gerstinger que aponta para o sjudá russo \"aqui\", como a resposta à pergunta é \"O que e onde está?\" A explicação mais recente de 2024 foi avançada por Claudia Nuovo, que defendeu é em bases paleográficas, filológicas e históricas.",
+   "depois": "a explicação de Hans Gerstinger, que aponta para o russo *sjudá* (\"aqui\") como resposta à pergunta \"O que está onde?\". A explicação mais recente, de 2024, foi proposta por Claudia Nuovo, que defendeu a forma *Souda* com argumentos paleográficos, filológicos e históricos.",
+   "motivo": "lixo; base"
+  },
+  {
+   "id": "suda",
+   "onde": "x/1/0",
+   "antes": "O Suda está em algum lugar entre",
+   "depois": "A Suda fica a meio caminho entre",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "suda",
+   "onde": "x/1/0",
+   "antes": "Harpocration e Heládios",
+   "depois": "Harpocrácion e Heládio",
+   "motivo": "nomes"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/0",
+   "antes": "com o Leão de Ouro do Festival Internacional de Cinema de Veneza para a realização da vida em 2007 e Ordem de Artes e Letras da França em 2010.",
+   "depois": "com o Leão de Ouro pelo conjunto da obra do Festival de Veneza em 2007 e com a Ordem das Artes e das Letras da França em 2010.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/1",
+   "antes": "Beetleice Beetleju (2024)",
+   "depois": "Beetlejuice Beetlejuice (2024)",
+   "motivo": "título embaralhado"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/2",
+   "antes": "Danny Elfman, que já fez todos os seus filmes, menos três",
+   "depois": "Danny Elfman, autor da trilha de todos os seus filmes, menos três",
+   "motivo": "redação"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/2",
+   "antes": "A Morte Melancólica de Oyster Boy & Other Stories (1997)",
+   "depois": "The Melancholy Death of Oyster Boy & Other Stories (1997)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "f/Obras notáveis",
+   "antes": "Filmografia",
+   "depois": "",
+   "motivo": "resto de link sem conteúdo"
+  },
+  {
+   "id": "tyrant",
+   "onde": "l/0",
+   "antes": "um governante absoluto que é destituído pela lei",
+   "depois": "um governante absoluto que não se sujeita à lei",
+   "motivo": "sentido errado (unrestrained)"
+  },
+  {
+   "id": "tyrant",
+   "onde": "l/1",
+   "antes": "viam tiranos como uma forma negativa de governo, e por causa da influência decisiva da filosofia na política, considerava a tirania",
+   "depois": "viam o tirano como uma forma negativa de governo e, graças à influência decisiva da filosofia na política, consideravam a tirania",
+   "motivo": "concordância"
+  },
+  {
+   "id": "tyrant",
+   "onde": "l/1",
+   "antes": " Platão em particular afirmou que:",
+   "depois": "",
+   "motivo": "citação cortada"
+  },
+  {
+   "id": "tyrant",
+   "onde": "l/2",
+   "antes": "No final do século V e IV aC",
+   "depois": "No final do século V e no século IV a.C.",
+   "motivo": "aC"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "l/0",
+   "antes": "Sansão e Delilah (1949)",
+   "depois": "Sansão e Dalila (1949)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "x/0/0",
+   "antes": "Roach então escala Mature em um pequeno papel no filme The Housekeeper's Daughter (1939). Um revisor o chamou",
+   "depois": "Roach escalou Mature para um pequeno papel no filme The Housekeeper's Daughter (1939). Um crítico o chamou",
+   "motivo": "tempo verbal; falso cognato"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "x/0/0",
+   "antes": "no filme UA One Million A.C. (1940)",
+   "depois": "em One Million B.C. (1940), da United Artists",
+   "motivo": "título adulterado"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "x/0/0",
+   "antes": "\"uma espécie de miniatura Johnny Weissmuller\". Roach próximo elenco Mature em outro filme de ação UA, Capitão Cautela (1940).",
+   "depois": "\"uma espécie de Johnny Weissmuller em miniatura\". Em seguida, Roach escalou Mature em outro filme de ação da United Artists, Captain Caution (1940).",
+   "motivo": "frase absurda; título traduzido"
+  },
+  {
+   "id": "victor-mclaglen",
+   "onde": "l/0",
+   "antes": "inicialmente como um homem de liderança, embora ele fosse mais conhecido por seu personagem atuando. Ele era um membro bem conhecido da John Ford's Stock Company, aparecendo em 12 dos filmes do diretor, sete dos quais co-estrelou John Wayne.",
+   "depois": "inicialmente como galã, embora tenha ficado mais conhecido como ator característico. Foi um membro conhecido da trupe fixa de atores de John Ford, aparecendo em 12 filmes do diretor, sete deles ao lado de John Wayne.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "victor-mclaglen",
+   "onde": "l/1",
+   "antes": "ele foi postumamente dado uma estrela",
+   "depois": "ele recebeu postumamente uma estrela",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-boyd",
+   "onde": "l/0",
+   "antes": "em dezenas de filmes ocidentais",
+   "depois": "em dezenas de faroestes",
+   "motivo": "tradução literal (westerns)"
+  },
+  {
+   "id": "william-boyd",
+   "onde": "x/0/0",
+   "antes": "Ele era o filho do trabalhador Charles William Boyd e sua esposa Lida (nascida Wilkens). Após a morte de seu pai, Boyd se mudou para a Califórnia e trabalhou como seletor de laranja, inspetor, cômoda e vendedora de automóveis.",
+   "depois": "Era filho do diarista Charles William Boyd e de sua mulher, Lida (nascida Wilkens). Após a morte do pai, Boyd mudou-se para a Califórnia e trabalhou como colhedor de laranjas, agrimensor, ferramenteiro e vendedor de automóveis.",
+   "motivo": "tradução absurda ('cômoda'); base"
+  },
+  {
+   "id": "william-boyd",
+   "onde": "f/Altura",
+   "antes": "6 ft",
+   "depois": "1,83 m",
+   "motivo": "unidade inglesa"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/0",
+   "antes": "designer têxtil Inglês",
+   "depois": "designer têxtil inglês",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/0",
+   "antes": "na fin de siècle Grã-Bretanha",
+   "depois": "na Grã-Bretanha do fin de siècle",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/1",
+   "antes": "que se tornaram altamente na moda e muito procurados",
+   "depois": "que ficou muito em voga e muito procurada",
+   "motivo": "concordância"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/2",
+   "antes": "nomeadamente O Paraíso Terrestre (1868-1970), Um Sonho de John Ball (1623), as Notícias utópicas de Lugar Nenhum (1890), e o romance de fantasia O Bem no Fim do Mundo (1896).",
+   "depois": "notadamente The Earthly Paradise (1868-1870), A Dream of John Ball (1888), a utopia Notícias de Lugar Nenhum (1890) e o romance de fantasia The Well at the World's End (1896).",
+   "motivo": "datas erradas; títulos traduzidos sem confirmação"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/2",
+   "antes": "Através da influência",
+   "depois": "Por influência",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-morris",
+   "onde": "f/Obras notáveis",
+   "antes": "O Poço no Fim do Mundo",
+   "depois": "The Well at the World's End",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "adolphe-menjou",
+   "onde": "l/0",
+   "antes": "abrangeu filmes mudos e talkies. Ele se tornou um homem de liderança durante a década de 1920, conhecido por sua debonair e presença sofisticada tela.",
+   "depois": "abrangeu filmes mudos e falados. Tornou-se galã na década de 1920, conhecido por sua presença elegante e sofisticada na tela.",
+   "motivo": "inglês; tradução literal"
+  },
+  {
+   "id": "adolphe-menjou",
+   "onde": "l/1",
+   "antes": "Principalmente um ator coadjuvante após a década de 1940, ele desempenhou um papel proeminente como o antagonista de Caminhos da Glória de Stanley Kubrick (1957).",
+   "depois": "Depois da década de 1940, atuou sobretudo como coadjuvante, e teve papel de destaque como o antagonista de Glória Feita de Sangue (1957), de Stanley Kubrick.",
+   "motivo": "título de Portugal; redação"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "l/0",
+   "antes": "Foi estabelecido em 146 a.C., após a conquista da República Romana de Cartago na Terceira Guerra Púnica. Ele compreendeu aproximadamente o território da Tunísia atual, o nordeste da Argélia, e a costa do oeste da Líbia",
+   "depois": "Foi estabelecida em 146 a.C., após a conquista de Cartago pela República Romana na Terceira Guerra Púnica. Compreendia aproximadamente o território da atual Tunísia, o nordeste da Argélia e a costa oeste da Líbia",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "l/0",
+   "antes": "No século IX aC, fenícios",
+   "depois": "No século IX a.C., fenícios",
+   "motivo": "aC"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "l/0",
+   "antes": "e em Numídia a partir de 25 a.C.",
+   "depois": "e na Numídia a partir de 25 a.C.",
+   "motivo": "redação"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "l/1",
+   "antes": "que eram todos cristãos e quase todos latinos.",
+   "depois": "que eram todos cristãos e quase todos falantes de latim.",
+   "motivo": "sentido; base"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "f/Capital",
+   "antes": "Zama Regia, Utica, then Carthago",
+   "depois": "Zama Régia, Útica e, depois, Cartago",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/3/0",
+   "antes": "Lydia era um reino independente de um tempo desconhecido até 546 a.C..",
+   "depois": "A Lídia foi um reino independente desde data desconhecida até 546 a.C.",
+   "motivo": "nome; pontuação"
+  },
+  {
+   "id": "proconsul",
+   "onde": "x/0/0",
+   "antes": "Ele aparece em inscrições começando em 135 a.C..",
+   "depois": "O termo aparece em inscrições a partir de 135 a.C.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lydia",
+   "onde": "l/3",
+   "antes": "Moedas Lídias",
+   "depois": "Moedas lídias",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/2/1",
+   "antes": "duas dinastias Lídias primitivas",
+   "depois": "duas dinastias lídias primitivas",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/0/1",
+   "antes": "o país entre Mísia e Caria",
+   "depois": "o território entre a Mísia e a Cária",
+   "motivo": "nome"
+  },
+  {
+   "id": "monism",
+   "onde": "x/3/0",
+   "antes": "Embora a falta de informação torna difícil",
+   "depois": "Embora a falta de informação torne difícil",
+   "motivo": "modo verbal"
+  },
+  {
+   "id": "monism",
+   "onde": "x/0/1",
+   "antes": "forma de não-dualismo absoluto",
+   "depois": "forma de não dualismo absoluto",
+   "motivo": "grafia"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "x/1/0",
+   "antes": "\"descendentes de Aquêmenes\", como Dario",
+   "depois": "\"descendentes de Aquêmenes\", pois Dario",
+   "motivo": "tradução literal (as)"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "Jerusalém (veja também Três Festivais de Peregrinação, uma prática seguida por outras religiões abraâmicas). Esses festivais",
+   "depois": "Jerusalém, sobretudo nos Três Festivais de Peregrinação, prática seguida também por outras religiões abraâmicas. Esses festivais",
+   "motivo": "resto de link"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/1/1",
+   "antes": "era os Peregrinari",
+   "depois": "eram os Peregrinari",
+   "motivo": "concordância"
+  },
+  {
+   "id": "pilgrimage",
+   "onde": "x/2/0",
+   "antes": "à maioria dos bahá'ís, como estão no Iraque",
+   "depois": "à maioria dos bahá'ís, pois ficam no Iraque",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gustave-dore",
+   "onde": "l/0",
+   "antes": "Estes alcançaram grande sucesso",
+   "depois": "Essas obras alcançaram grande sucesso",
+   "motivo": "concordância"
+  },
+  {
+   "id": "comune",
+   "onde": "x/0/0",
+   "antes": "A comuna também lida com a definição e conformidade com o plano",
+   "depois": "A comuna também cuida da elaboração e do cumprimento do plano",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/5/1",
+   "antes": "foi construída sobre o sucesso do Comic Almanac (1827-1940)",
+   "depois": "aproveitou o sucesso do Comic Almanac",
+   "motivo": "tradução literal; data como na base; ajuste: data da base (1827-1840) diverge de outras fontes; datas cortadas"
+  },
+  {
+   "id": "illustration",
+   "onde": "x/6/1",
+   "antes": "Na América, isso levou",
+   "depois": "Nos Estados Unidos, isso levou",
+   "motivo": "América"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/0",
+   "antes": "Uma estrela de filmes e televisão, ela recebeu",
+   "depois": "Estrela do cinema e da televisão, recebeu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emory-johnson",
+   "onde": "l/1",
+   "antes": "Em 1922, Emory atuou e dirigiu",
+   "depois": "Em 1922, Johnson atuou e dirigiu",
+   "motivo": "nome"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "antes": "o design das impressões feitas está em relevo",
+   "depois": "o desenho das impressões fica em relevo",
+   "motivo": "redação"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "antes": "\"contra-relevo\" ou intaglio quando",
+   "depois": "\"contrarrelevo\", ou em entalhe, quando",
+   "motivo": "italiano"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/3",
+   "antes": "com uma \"tag\", um pedaço de fita ou tira de pergaminho, correndo através deles.",
+   "depois": "com uma tira de fita ou de pergaminho passando através delas.",
+   "motivo": "inglês; tradução literal"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/4",
+   "antes": "incluindo configurações arquitetônicas, em bandeiras",
+   "depois": "incluindo a arquitetura, bandeiras",
+   "motivo": "tradução literal (settings)"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "l/0",
+   "antes": "um dos principais homens em Hollywood",
+   "depois": "um dos principais galãs de Hollywood",
+   "motivo": "tradução literal (leading men)"
+  },
+  {
+   "id": "victor-mature",
+   "onde": "x/0/0",
+   "antes": "Foi altamente divulgado e levantou o perfil de Mature;",
+   "depois": "O filme teve grande divulgação e projetou Mature;",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/0",
+   "antes": "Ele foi um dos principais contribuintes para o renascimento",
+   "depois": "Ele foi um dos principais responsáveis pelo renascimento",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/2",
+   "antes": "ele se tornou um cético do capitalismo industrial",
+   "depois": "ele se tornou cético quanto ao capitalismo industrial",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/2",
+   "antes": "para publicar livros impressos de edição limitada, iluminados, uma causa",
+   "depois": "para publicar livros em edição limitada, no estilo dos manuscritos iluminados, causa",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/3",
+   "antes": "embora ele postumamente tornou-se mais conhecido por seus projetos.",
+   "depois": "embora, depois de sua morte, tenha se tornado mais conhecido por seus padrões decorativos.",
+   "motivo": "modo verbal; designs"
+  },
+  {
+   "id": "william-morris",
+   "onde": "l/3",
+   "antes": "e seus projetos ainda estão em produção.",
+   "depois": "e seus padrões ainda são produzidos.",
+   "motivo": "designs"
+  },
+  {
+   "id": "africa-roman-province",
+   "onde": "l/1",
+   "antes": "A área leste da Fossa Regia foi totalmente romanizada com um terço da população feita de colonos italianos e seus descendentes, os outros dois terços eram",
+   "depois": "A área a leste da Fossa Regia foi totalmente romanizada: um terço da população era formado por colonos italianos e seus descendentes, e os outros dois terços eram",
+   "motivo": "redação"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/3",
+   "antes": "Ele foi indicado ao Emmy para RKO 281",
+   "depois": "Foi indicado ao Emmy por RKO 281",
+   "motivo": "preposição"
+  },
+  {
+   "id": "ridley-scott",
+   "onde": "l/3",
+   "antes": "de diretores britânicos que operavam no final dos anos 1970 e início dos anos 1980 que se estabeleceram no mundo da publicidade",
+   "depois": "de diretores britânicos que, no final dos anos 1970 e início dos anos 1980, se firmaram no mundo da publicidade",
+   "motivo": "redação"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/2",
+   "antes": "Wednesday (2022-presente), para o qual",
+   "depois": "Wednesday (2022-presente), pela qual",
+   "motivo": "concordância"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "gustave-dore",
+   "onde": "x/0/0",
+   "problema": "'ganhou comissões' (falso cognato: encomendas)"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/0/0",
+   "problema": "'Uşak, Manisa e İzmir interior' — ordem inglesa; 'e no interior de İzmir'"
+  },
+  {
+   "id": "lydia",
+   "onde": "f/Moeda",
+   "problema": "'Croeseid' em inglês (croeseida)"
+  },
+  {
+   "id": "lydia",
+   "onde": "x/1/2",
+   "problema": "'com assonância vogal terminal' — tradução literal"
+  },
+  {
+   "id": "illustration",
+   "onde": "l/1",
+   "problema": "resto '(n-)' em 'illustratio (n-)'"
+  },
+  {
+   "id": "seal-emblem",
+   "onde": "l/2",
+   "problema": "'O desenho na impressão inverterá (será uma imagem-espelho) a da matriz' — frase truncada/sem sentido"
+  },
+  {
+   "id": "tim-burton",
+   "onde": "l/1",
+   "problema": "'Sweeney Todd: O Barbeiro Demônio de Fleet Street' — título híbrido; conferir título brasileiro"
+  },
+  {
+   "id": "cyrus-the-great",
+   "onde": "f/Cônjuge",
+   "problema": "'Cassandane' em forma inglesa (Cassandana)"
+  },
+  {
+   "id": "equites",
+   "onde": "x/0/0",
+   "problema": "'seis centúrias (centenas)' — glosa estranha"
+  },
+  {
+   "id": "jane-wyman",
+   "onde": "l/2",
+   "problema": "'emergiu como uma atriz proeminente com lançamentos de sucesso' — tradução literal"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "comune",
+  "cyrus-the-great",
+  "emory-johnson",
+  "equites",
+  "frank-borzage",
+  "gustave-dore",
+  "illustration",
+  "jane-wyman",
+  "lydia",
+  "mervyn-leroy",
+  "monism",
+  "pilgrimage",
+  "proconsul",
+  "ridley-scott",
+  "seal-emblem",
+  "shelley-winters",
+  "suda",
+  "tim-burton",
+  "tyrant",
+  "victor-mature",
+  "victor-mclaglen",
+  "william-boyd",
+  "william-morris",
+  "adolphe-menjou",
+  "africa-roman-province"
+ ]
+}

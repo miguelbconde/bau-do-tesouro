@@ -1,0 +1,1250 @@
+{
+ "edicoes": [
+  {
+   "id": "pylos",
+   "onde": "t",
+   "antes": "Pylos",
+   "depois": "Pilos",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/0",
+   "antes": "Pylos (), historicamente também conhecido como Navarino, é uma cidade e um antigo município em Messenia, Peloponeso, Grécia. Desde a reforma do governo local de 2011, faz parte do município de Pylos-Nesteras, do qual é sede e unidade municipal. Era a capital da antiga província de Pylia. É o porto principal da Baía de Navarino. As aldeias próximas incluem Gialova, Pyla, Elaiofyto, Schinolakka e Palaionero. A cidade de Pylos tem 2.568 habitantes, a unidade municipal de Pylos 4.559 (2021). A unidade municipal tem uma área de 143,911 km2.",
+   "depois": "Pilos, historicamente também conhecida como Navarino, é uma cidade e antigo município da Messênia, no Peloponeso, Grécia. Desde a reforma do governo local de 2011, faz parte do município de Pylos-Nestoras, do qual é sede e unidade municipal. Era a capital da antiga província de Pília. É o principal porto da baía de Navarino. Entre as aldeias próximas estão Gialova, Pyla, Elaiofyto, Schinolakka e Palaionero. A cidade tem 2.568 habitantes, e a unidade municipal, 4.559 (2021). A unidade municipal tem área de 143,911 km².",
+   "motivo": "parênteses vazios, gênero, forma portuguesa"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "Pylos tem sido habitada desde os tempos neolíticos. Era um reino significativo na Grécia Micênico, com os restos do chamado \"Palácio de Nestor\" escavado nas proximidades, em homenagem a Nestor, o rei de Pylos na Ilíada de Homero.",
+   "depois": "Pilos é habitada desde o Neolítico. Foi um reino importante na Grécia micênica; nas proximidades foram escavadas as ruínas do chamado \"Palácio de Nestor\", nome dado em homenagem a Nestor, rei de Pilos na Ilíada de Homero.",
+   "motivo": "tradução truncada"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "Depois disso, Pylos é pouco mencionado até o século XIII, quando se tornou parte do Principado Franco da Acaia. Cada vez mais conhecido pelo seu nome francês de Port-de-Jonc ou seu nome italiano Navarino, na década de 1280 os francos construíram o castelo de Navarino no local. Pylos ficou sob o controle",
+   "depois": "Depois disso, Pilos é pouco mencionada até o século 13, quando passou a fazer parte do Principado franco da Acaia. Cada vez mais conhecida pelo nome francês de Port-de-Jonc ou pelo italiano Navarino, na década de 1280 os francos construíram ali o castelo de Navarino. Pilos ficou sob o controle",
+   "motivo": "gênero, século"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "Os otomanos usaram Pylos e sua baía como base naval, e construíram a fortaleza de New Navarino lá. A área permaneceu sob controle otomano, com exceção de um breve período de reinado veneziano renovado de 1685-1715 e uma ocupação russa de 1770-1771,",
+   "depois": "Os otomanos usaram Pilos e sua baía como base naval e ali construíram a fortaleza de Navarino Novo. A área permaneceu sob controle otomano, exceto por um breve retorno do domínio veneziano, de 1685 a 1715, e por uma ocupação russa, de 1770 a 1771,",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "Ibrahim Pasha do Egito recuperou-o para os otomanos em 1825, mas a derrota da frota turco-egípcia na Batalha de Navarino em 1827 e a intervenção militar francesa da expedição Morea em 1828",
+   "depois": "Ibrahim Paxá, do Egito, retomou a cidade para os otomanos em 1825, mas a derrota da frota turco-egípcia na Batalha de Navarino, em 1827, e a intervenção militar francesa da expedição da Moreia, em 1828,",
+   "motivo": "redação, nomes"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "pelos engenheiros militares da expedição Morea de 1829 e o nome Pylos foi revivido",
+   "depois": "pelos engenheiros militares da expedição da Moreia em 1829, e o nome Pilos foi restabelecido",
+   "motivo": "redação"
+  },
+  {
+   "id": "quaestor",
+   "onde": "t",
+   "antes": "Quaestor",
+   "depois": "Questor",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "quaestor",
+   "onde": "l/0",
+   "antes": "com o título usado para descrever escritórios muito diferentes em momentos diferentes.",
+   "depois": "e o título designou cargos muito diferentes em épocas diferentes.",
+   "motivo": "falso cognato (offices)"
+  },
+  {
+   "id": "quaestor",
+   "onde": "l/1",
+   "antes": "os questores eram eleitos oficiais que supervisionavam o tesouro do estado e realizavam auditorias. Quando designados para governadores provinciais, os deveres eram principalmente administrativos e logísticos,",
+   "depois": "os questores eram magistrados eleitos que supervisionavam o tesouro do Estado e faziam auditorias. Quando designados para servir junto a governadores de província, suas funções eram principalmente administrativas e logísticas,",
+   "motivo": "redação"
+  },
+  {
+   "id": "quaestor",
+   "onde": "l/1",
+   "antes": "Era a posição mais baixa no cursus honorum (curso de escritórios); no primeiro século aC, um tinha que ter sido questor para ser elegível para quaisquer outros cargos.",
+   "depois": "Era o cargo mais baixo do cursus honorum (a carreira das magistraturas); no século 1 a.C., era preciso ter sido questor para poder concorrer a qualquer outro cargo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "quaestor",
+   "onde": "l/2",
+   "antes": "a posição inicialmente permaneceu como assistentes dos magistrados com deveres financeiros nas províncias, mas com o tempo, desapareceu em face da crescente burocracia imperial. Uma posição com um nome semelhante (o questor sacri palatii) surgiu durante o período Constantiniano com responsabilidades judiciais.",
+   "depois": "o cargo continuou de início a ser o de assistente dos magistrados, com funções financeiras nas províncias, mas com o tempo desapareceu diante da crescente burocracia imperial. Um cargo de nome semelhante, o quaestor sacri palatii, com responsabilidades judiciais, surgiu na época de Constantino.",
+   "motivo": "redação"
+  },
+  {
+   "id": "quaestor",
+   "onde": "x/0/0",
+   "antes": "(provavelmente, em última análise, da raiz proto-indo-europeia de pronomes interrogativos kwo-)",
+   "depois": "(provavelmente, em última análise, da raiz proto-indo-europeia dos pronomes interrogativos, *kʷo-)",
+   "motivo": "redação"
+  },
+  {
+   "id": "quaestor",
+   "onde": "x/1/0",
+   "antes": "podem ter sido nomeados como necessários, em vez de ocupar uma posição permanente. Sob a República, essas quaestores parricidii persistiram, como promotores de casos capitais em julgamentos perante o povo. Eles desaparecem, no entanto, no segundo século aC.",
+   "depois": "talvez fossem nomeados conforme a necessidade, sem ocupar um cargo permanente. Na República, esses quaestores parricidii continuaram a existir, como acusadores em processos capitais julgados perante o povo. Desaparecem, porém, no século 2 a.C.",
+   "motivo": "redação, gênero"
+  },
+  {
+   "id": "ralph-bellamy",
+   "onde": "l/0",
+   "antes": "Durante sua carreira, ele desempenhou papéis principais, bem como papéis de apoio, ganhando elogios e prêmios, incluindo um Tony Award de Melhor Ator em uma peça para Sunrise em Campobello, bem como Oscar de Melhor Ator Coadjuvante nomeação para The Awful Truth (1937). Em 1986, Bellamy foi premiada com um Prêmio Honorário da Academia.",
+   "depois": "Fez papéis principais e coadjuvantes e recebeu elogios e prêmios, entre eles o Tony de melhor ator em peça por *Sunrise at Campobello* e uma indicação ao Oscar de melhor ator coadjuvante por *The Awful Truth* (1937). Em 1986, recebeu um Oscar honorário.",
+   "motivo": "tradução truncada, gênero"
+  },
+  {
+   "id": "ralph-bellamy",
+   "onde": "l/1",
+   "antes": "Ele também é conhecido por seus papéis posteriores em O Bebê de Rosemary (1968), Oh, Deus! (1977),",
+   "depois": "Também é lembrado por papéis posteriores em O Bebê de Rosemary (1968), *Oh, God!* (1977),",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "ralph-bellamy",
+   "onde": "x/0/0",
+   "antes": "Ao longo dos anos 1930 e 1940, Bellamy foi vista socialmente com um seleto círculo de amigos conhecidos carinhosamente como a máfia irlandesa, mas eles preferiram o Clube do Menino menos sensacionalista como seu nome. Este grupo consistia de um grupo de Hollywood A-listers que eram principalmente de ascendência irlandesa",
+   "depois": "Nos anos 1930 e 1940, Bellamy frequentava um seleto círculo de amigos apelidado carinhosamente de \"Máfia Irlandesa\", embora eles preferissem o nome menos sensacionalista de \"Boys Club\" (Clube dos Rapazes). O grupo reunia astros de primeira linha de Hollywood, em sua maioria de ascendência irlandesa",
+   "motivo": "gênero, absurdo ('Clube do Menino')"
+  },
+  {
+   "id": "ralph-bellamy",
+   "onde": "x/1/0",
+   "antes": "no Centro de Saúde de Saint John em Santa Monica",
+   "depois": "no Saint John's Health Center, em Santa Monica",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "t",
+   "antes": "Villa romana",
+   "depois": "Vila romana",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "l/1",
+   "antes": "No entanto, o termo \"vila romana\" geralmente abrange edifícios com as características comuns de ser extra-urbano (ou seja, localizado fora de assentamentos urbanos, ao contrário do do domus que estava dentro deles) e residencial, com alojamento para o proprietário. A definição também mudou com o tempo: os primeiros exemplos são principalmente humildes fazendas na Itália, enquanto do período republicano uma série de tipos de edifícios maiores estão incluídos.",
+   "depois": "O termo \"vila romana\" costuma abranger edifícios com duas características em comum: ser extraurbano (isto é, ficar fora das cidades, ao contrário da domus, que ficava dentro delas) e residencial, com moradia para o proprietário. A definição também mudou com o tempo: os primeiros exemplos são sobretudo modestas casas de fazenda na Itália, enquanto, a partir do período republicano, passam a ser incluídos vários tipos de edifícios maiores.",
+   "motivo": "palavra repetida, redação"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "x/0/0",
+   "antes": "O significado atual de \"villa\" é parcialmente baseado",
+   "depois": "O sentido atual de \"vila\" baseia-se em parte",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "x/0/1",
+   "antes": "O texto antigo mais detalhado sobre o significado de \"villa\" é de Varro (116-27 a.C.) que data do final do período republicano, que é usado para a maioria das considerações modernas. Mas autores romanos (por exemplo, Columella [4-70 d.C.], Cato, o Velho [234-149 a.C.]) escreveram em diferentes tempos, com diferentes objetivos e para leitores aristocráticos e, portanto, tinham interpretações específicas de villa.",
+   "depois": "O texto antigo mais detalhado sobre o sentido de \"vila\" é de Varrão (116–27 a.C.), do fim do período republicano, e é a base da maioria das análises modernas. Mas os autores romanos (por exemplo, Columela, 4–70 d.C., e Catão, o Velho, 234–149 a.C.) escreveram em épocas diferentes, com objetivos diferentes e para leitores aristocráticos, e por isso tinham interpretações próprias do que era uma vila.",
+   "motivo": "nomes portugueses, redação"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "x/0/2",
+   "antes": "pode ser chamada de \"villa\" pelos estudiosos",
+   "depois": "pode ser chamada de \"vila\" pelos estudiosos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-villa",
+   "onde": "x/1/0",
+   "antes": "No primeiro século a.C., a vila \"clássica\" tomou muitas formas arquitetônicas, com muitos exemplos empregando um átrio ou periestilo",
+   "depois": "No século 1 a.C., a vila \"clássica\" assumiu muitas formas arquitetônicas, e muitos exemplos tinham um átrio ou peristilo",
+   "motivo": "grafia, redação"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "l/0",
+   "antes": "Catherine Rosalind Russell (Denis, 4 de junho de 1907 Nova York, 28 de novembro de 1976) foi",
+   "depois": "Catherine Rosalind Russell (4 de junho de 1907 – 28 de novembro de 1976) foi",
+   "motivo": "lixo nas datas"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "l/0",
+   "antes": "conhecida por seu papel como repórter de jornal Hildy Johnson na comédia de Howard Hawks, His Girl Friday (1940),",
+   "depois": "conhecida pelo papel da repórter Hildy Johnson na comédia de Howard Hawks *His Girl Friday* (1940),",
+   "motivo": "redação"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "l/0",
+   "antes": "Sylvia Fowler em The Women (1939), de George Cukor, ao lado de Joan Crawford e Norma Shear.",
+   "depois": "Sylvia Fowler em *The Women* (1939), de George Cukor, ao lado de Joan Crawford e Norma Shearer.",
+   "motivo": "nome truncado"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "l/0",
+   "antes": "Russell foi homenageado com um Prêmio Humanitário Jean Hersholt em 1973 e Screen Actors Guild Life Achievement Award em 1975.",
+   "depois": "Russell recebeu o Prêmio Humanitário Jean Hersholt, da Academia, em 1973, e o prêmio pelo conjunto da carreira do Sindicato dos Atores (Screen Actors Guild) em 1975.",
+   "motivo": "gênero, inglês solto"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "l/1",
+   "antes": "como juízes, repórteres e psiquiatras.",
+   "depois": "como juízas, repórteres e psiquiatras.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "rosalind-russell",
+   "onde": "f/Conhecido por",
+   "antes": "Tia Mame, a garota sexta-feira, irmã Kenny, cigana, as mulheres, uma maioria de um",
+   "depois": "Auntie Mame, His Girl Friday, Sister Kenny, Gypsy, The Women, A Majority of One",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "t",
+   "antes": "Samson and Delilah",
+   "depois": "Sansão e Dalila",
+   "motivo": "título brasileiro (pt.wikipedia, filmografia de DeMille)"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "l/0",
+   "antes": "Samson and Delilah é um filme americano de 1949, épico, drama bíblico, dirigido e produzido por Cecil B. DeMille e lançado pela Paramount Pictures. Ele retrata a história bíblica de Sansão, um homem forte cujo segredo está em seu cabelo não cortado, e seu amor por Delilah, a mulher que o seduz, descobre seu segredo, e depois o trai para os filisteus. É estrelado por Victor Mature e Hedy Lamarr nos papéis principais, George Sanders como o Saran, Angela Lansbury como Semadar,",
+   "depois": "Sansão e Dalila (*Samson and Delilah*) é um épico bíblico americano de 1949, dirigido e produzido por Cecil B. DeMille e lançado pela Paramount Pictures. Conta a história bíblica de Sansão, homem de grande força cujo segredo está nos cabelos nunca cortados, e de seu amor por Dalila, a mulher que o seduz, descobre seu segredo e depois o entrega aos filisteus. Victor Mature e Hedy Lamarr fazem os papéis principais, com George Sanders como o Saran, Angela Lansbury como Semadar",
+   "motivo": "título, redação"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "l/1",
+   "antes": "DeMille também comprou os direitos do filme do romance de Vladimir Jabotinsky, Samson, o Nazireu, e o roteiro final foi escrito por Jesse L. Lasky Jr. e Fredric M. Frank. A fotografia principal começou oficialmente em 1948.",
+   "depois": "DeMille também comprou os direitos de adaptação do romance *Samson the Nazarite*, de Vladimir Jabotinsky, e o roteiro final foi escrito por Jesse L. Lasky Jr. e Fredric M. Frank. As filmagens começaram oficialmente em 1948.",
+   "motivo": "redação, título"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "l/2",
+   "antes": "Após o lançamento, o filme foi elogiado por sua cinematografia Technicolor, performances de chumbo, figurinos, sets e efeitos especiais inovadores. Depois de estrear em Nova York em 21 de dezembro de 1949, Samson e Delilah abriram em Los Angeles em 13 de janeiro de 1950. Um enorme sucesso comercial,",
+   "depois": "No lançamento, o filme foi elogiado pela fotografia em Technicolor, pelas atuações dos protagonistas, pelos figurinos, cenários e efeitos especiais inovadores. Depois da estreia em Nova York, em 21 de dezembro de 1949, Sansão e Dalila estreou em Los Angeles em 13 de janeiro de 1950. Enorme sucesso comercial,",
+   "motivo": "absurdo ('performances de chumbo')"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "l/2",
+   "antes": "o filme ganhou duas de Melhor Direção de Arte e Melhor Design de Traje. Em 1952, DeMille ganhou o Grande Prêmio de Melhor Filme Estrangeiro de 1951.",
+   "depois": "o filme ganhou duas: melhor direção de arte e melhor figurino. Em 1952, DeMille recebeu o Grande Prêmio de melhor filme estrangeiro de 1951, da revista francesa Film Français.",
+   "motivo": "falso cognato, frase incompleta"
+  },
+  {
+   "id": "samson-and-delilah",
+   "onde": "f/Duração",
+   "antes": "134 minutos (com abertura e saída de música)",
+   "depois": "134 minutos (com abertura e música de saída)",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-lumet",
+   "onde": "l/0",
+   "antes": "Lumet começou sua carreira no teatro antes de se mudar para a direção de televisão em 1950, e depois dirigir filmes de 1957, onde ganhou uma reputação de fazer dramas realistas e corajosos de Nova York que se concentravam na classe trabalhadora, enfrentavam injustiças sociais e muitas vezes questionavam a autoridade.",
+   "depois": "Lumet começou a carreira no teatro, passou à direção de televisão em 1950 e ao cinema a partir de 1957, onde ganhou fama por dramas realistas e contundentes passados em Nova York, centrados na classe trabalhadora, que enfrentavam injustiças sociais e muitas vezes questionavam a autoridade.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-lumet",
+   "onde": "l/1",
+   "antes": "quatro para Melhor Diretor pelo drama legal 12 Homens Zangados (1957), o drama criminal Dog Day Afternoon (1975), o drama satírico Network (1976) e o thriller legal The Verdict (1982), e um para Melhor Roteiro Adaptado para Prince of the City (1981).",
+   "depois": "quatro de melhor diretor, pelo drama de tribunal Doze Homens e uma Sentença (1957), pelo drama policial Um Dia de Cão (1975), pelo drama satírico Rede de Intrigas (1976) e pelo suspense de tribunal O Veredito (1982), e uma de melhor roteiro adaptado, por O Príncipe da Cidade (1981).",
+   "motivo": "título inventado; títulos brasileiros (pt.wikipedia)"
+  },
+  {
+   "id": "sidney-lumet",
+   "onde": "l/2",
+   "antes": "Lumet começou a atuar Off-Broadway e fez sua estréia na Broadway em 1935, na peça Dead End.",
+   "depois": "Lumet começou atuando fora da Broadway e estreou na Broadway em 1935, na peça *Dead End*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-lumet",
+   "onde": "l/2",
+   "antes": "Ele passou a dirigir as peças da Broadway Night of the Auk (1956), Caligula (1960) e Nowhere to Go But Up (1962).",
+   "depois": "Depois dirigiu na Broadway as peças *Night of the Auk* (1956), *Caligula* (1960) e *Nowhere to Go But Up* (1962).",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-lumet",
+   "onde": "l/2",
+   "antes": "Ele recebeu um prêmio Emmy Primetime por Melhor Direção por uma Série Dramática nomeação para NBC Sunday Showcase (1961).",
+   "depois": "Recebeu uma indicação ao Emmy de melhor direção em série dramática por *NBC Sunday Showcase* (1961).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "susa",
+   "onde": "l/0",
+   "antes": "Susa era uma cidade antiga nas montanhas baixas de Zagros, a leste do Tigre,",
+   "depois": "Susa era uma cidade antiga na parte baixa dos montes Zagros, a leste do Tigre,",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "l/0",
+   "antes": "Representa a atual cidade de Shush, localizada no local da antiga Susa.",
+   "depois": "Corresponde à atual cidade de Shush, construída no local da antiga Susa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/0/0",
+   "antes": "O nome Susa é de origem Elamita e apareceu em muitos idiomas: * Meio é e Neo-𒋢𒋢𒌦 * Neo-Elamita e Aquemênida é * Achaemenid é * é (Shushan) é é é ou é * Novo é * é",
+   "depois": "O nome Susa é de origem elamita e aparece em muitas línguas: Šušen e Šušun em elamita, Šūšān (Shushan) em hebraico, Soûsa em grego antigo, Çūšā em persa antigo e Šuš em persa moderno e em siríaco.",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "susa",
+   "onde": "x/1/0",
+   "antes": "Na literatura histórica, Susa aparece nos primeiros registros sumérios: por exemplo, é descrito como um dos lugares obedientes a Inanna, divindade patrona de Uruk, em Enmerkar e o Senhor de Aratta.",
+   "depois": "Na literatura, Susa aparece nos mais antigos registros sumérios: por exemplo, é descrita como um dos lugares submissos a Inanna, divindade padroeira de Uruk, no poema *Enmerkar e o Senhor de Aratta*.",
+   "motivo": "gênero, redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/2/0",
+   "antes": "na seção Ketuvim (Escrevendo) da Bíblia Hebraica, principalmente no Livro de Ester (onde os eventos narrativos são definidos em Susa),",
+   "depois": "na seção Ketuvim (Escritos) da Bíblia Hebraica, sobretudo no Livro de Ester (cuja história se passa em Susa),",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "susa",
+   "onde": "x/2/0",
+   "antes": "no século V aC (como Daniel menciona em uma visão profética), e Ester tornou-se rainha em Susa quando se casou com o rei Assuero e posteriormente salvou o povo judeu do Império Persa do genocídio.",
+   "depois": "no século 5 a.C. (Daniel a menciona numa visão profética), e Ester tornou-se rainha em Susa ao se casar com o rei Assuero e depois salvou do genocídio os judeus do Império Persa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/2/1",
+   "antes": "Enquanto uma grande parte da estrutura atual do túmulo foi datada de 1871, a identificação de Susa como local de enterro de Daniel foi citada por judeus como Benjamin de Tudela pelo menos já em 1167.",
+   "depois": "Embora grande parte da estrutura atual do túmulo seja de 1871, a identificação de Susa como local de sepultamento de Daniel já era mencionada por judeus como Benjamim de Tudela pelo menos em 1167.",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/3/0",
+   "antes": "Susa é o cenário para a peça Ésquilo, Os Persas. A peça diz respeito às repercussões para Xerxes e Pérsia, depois de sua tentativa fracassada",
+   "depois": "Susa é o cenário da peça *Os Persas*, de Ésquilo, que trata das consequências, para Xerxes e para a Pérsia, de sua tentativa fracassada",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/4/h",
+   "antes": "Pseudepigrapha",
+   "depois": "Pseudepígrafos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "susa",
+   "onde": "x/4/0",
+   "antes": "como um dos lugares dentro da herança de Shem e seu filho mais velho Elam; e em 8:1, \"Susan\" também é nomeado como o filho (ou filha, em algumas traduções) de Elam.",
+   "depois": "como um dos lugares da herança de Sem e de seu filho mais velho, Elam; e em 8:1 \"Susan\" aparece também como nome do filho (ou filha, em algumas traduções) de Elam.",
+   "motivo": "nome português, redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/2",
+   "antes": "descobrindo tijolos de vidro, bases de colunas e capitais do palácio dos reis aquemênidas.",
+   "depois": "descobrindo tijolos vidrados, bases de colunas e capitéis do palácio dos reis aquemênidas.",
+   "motivo": "tradução errada (capitals = capitéis)"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/3",
+   "antes": "O trabalho mais importante de Morgan foi a escavação do Grande Tranchée no monte Acropole, onde ele encontrou a estela de Naram-Sin, uma coleção de pedras babilônicas kudurrus (pedras de fronteira), a estela com o Código de Hammurabi, uma mesa de bronze ornamentada de cobras,",
+   "depois": "O trabalho mais importante de De Morgan foi a escavação da Grande Tranchée (grande trincheira) no monte da Acrópole, onde encontrou a estela de Naram-Sin, uma coleção de kudurrus babilônicos (marcos de fronteira), a estela com o Código de Hamurábi, uma mesa de bronze ornamentada com serpentes,",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/3",
+   "antes": "Suas descobertas mostraram que Susa era o centro mais importante da civilização Elamita, que foi efetivamente descoberto pela missão francesa em Susa.",
+   "depois": "Suas descobertas mostraram que Susa era o centro mais importante da civilização elamita, que foi, na prática, descoberta pela missão francesa em Susa.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/3",
+   "antes": "De Morgan também supervisionou a construção do Castelo Shush, um castelo de estilo medieval europeu na borda mais setentrional do Acropole,",
+   "depois": "De Morgan também supervisionou a construção do Castelo de Shush, um castelo em estilo medieval europeu na borda norte da Acrópole,",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/3",
+   "antes": "Enquanto o castelo foi construído ostensivamente para proteger as escavadeiras de ataques de bandidos próximos,",
+   "depois": "Embora o castelo tenha sido construído, oficialmente, para proteger os escavadores de ataques de bandidos da região,",
+   "motivo": "absurdo ('escavadeiras')"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/3",
+   "antes": "especialmente do período Elamite, ele gradualmente perdeu o interesse no local quando não produziu",
+   "depois": "especialmente do período elamita, ele perdeu aos poucos o interesse no local, que não forneceu",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/6/0",
+   "antes": "Baseado em carbono calibrado-14 namoro, a fundação de um assentamento lá ocorreu tão cedo quanto 4200 a.C.. Na região ao redor de Susa havia várias cidades (com suas próprias plataformas) e aldeias que mantinham uma relação comercial com a cidade, especialmente aquelas ao longo da fronteira de Zagro.",
+   "depois": "Segundo a datação por carbono-14 calibrada, um assentamento foi fundado ali já por volta de 4200 a.C. Na região em torno de Susa havia várias cidades (com suas próprias plataformas) e aldeias que comerciavam com ela, especialmente as situadas na orla dos Zagros.",
+   "motivo": "absurdo ('carbono namoro')"
+  },
+  {
+   "id": "susa",
+   "onde": "x/7/0",
+   "antes": "seus habitantes ergueram uma plataforma monumental que se ergueu sobre a paisagem plana ao redor.",
+   "depois": "seus habitantes construíram uma plataforma monumental que se elevava sobre a planície ao redor.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "susa",
+   "onde": "x/8/0",
+   "antes": "A metalurgia de cobre também é atestada durante esse período, que era contemporâneo com metalurgia em alguns locais",
+   "depois": "A metalurgia do cobre também é atestada nesse período, contemporânea da metalurgia de alguns sítios",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Assentamento",
+   "motivo": "falso cognato (settlement)"
+  },
+  {
+   "id": "susa",
+   "onde": "f/Construção",
+   "antes": "4395-4200 a.C., o final do quinto milênio aC",
+   "depois": "4395–4200 a.C. (fim do 5º milênio a.C.)",
+   "motivo": "redação"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/0",
+   "antes": "Alcibíades (450-440 a.C.) foi um estadista e general ateniense. O último dos Alcmeonidae, ele desempenhou um papel importante na segunda metade da Guerra do Peloponeso como conselheiro estratégico, comandante militar e político, mas posteriormente caiu de proeminência.",
+   "depois": "Alcibíades (c. 450–404 a.C.) foi um estadista e general ateniense. Último dos Alcmeônidas, teve papel importante na segunda metade da Guerra do Peloponeso como conselheiro estratégico, comandante militar e político, mas depois perdeu a posição de destaque.",
+   "motivo": "datas erradas (conforme ficha e base), redação"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/1",
+   "antes": "Lá ele serviu como conselheiro do sátrapa Tissaphernes até que aliados políticos atenienses fizeram sua lembrança. Ele serviu como general ateniense (estrategos) por vários anos, mas os inimigos finalmente conseguiram exilar-lo uma segunda vez.",
+   "depois": "Lá serviu como conselheiro do sátrapa Tissafernes, até que aliados políticos em Atenas conseguiram que fosse chamado de volta. Foi general ateniense (estratego) por vários anos, mas os inimigos acabaram conseguindo exilá-lo uma segunda vez.",
+   "motivo": "absurdo ('fizeram sua lembrança')"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/2",
+   "antes": "Estudiosos argumentam que se a expedição siciliana estivesse sob o comando de Alcibíades em vez da de Nicias, a expedição não teria encontrado seu eventual destino desastroso.",
+   "depois": "Alguns estudiosos afirmam que, se a expedição à Sicília estivesse sob o comando de Alcibíades e não de Nícias, não teria tido o fim desastroso que teve.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/2",
+   "antes": "a captura de Decelea e as revoltas de vários assuntos críticos atenienses ocorreram por sua sugestão",
+   "depois": "a tomada de Decélia e as revoltas de vários súditos importantes de Atenas ocorreram por sugestão sua",
+   "motivo": "absurdo ('assuntos críticos')"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/2",
+   "antes": "em uma série de vitórias atenienses que eventualmente levaram Esparta a buscar uma paz com Atenas.",
+   "depois": "numa série de vitórias atenienses que acabaram levando Esparta a buscar a paz com Atenas.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "l/3",
+   "antes": "frequentemente se mostraram valiosos para qualquer estado que atualmente mantivesse sua lealdade, mas sua propensão para fazer inimigos poderosos garantiu que ele nunca permanecesse em um lugar por muito tempo; até o final da guerra que ele ajudou a reacender no início dos anos 410, seus dias de relevância política eram uma memória passada.",
+   "depois": "muitas vezes foram valiosos para o Estado a que servia no momento, mas sua tendência a fazer inimigos poderosos fez com que nunca ficasse muito tempo no mesmo lugar; ao fim da guerra que ajudara a reacender no início dos anos 410 a.C., seus dias de influência política já tinham passado.",
+   "motivo": "falso cognato, redação"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/0",
+   "antes": "A família de seu pai, Cleinias, tinha velhas conexões com a aristocracia espartano através de uma relação de xênia, e o nome \"Alcibíades\" era de origem espartano. A mãe de Alcibíades era Deinomache, filha de Megacles, chefe da poderosa família Alcmeonid, e poderia rastrear sua família até Eurysaces e o Ajax Telamoniano.",
+   "depois": "A família de seu pai, Clínias, tinha antigos laços com a aristocracia espartana por meio de uma relação de xênia (hospitalidade), e o nome \"Alcibíades\" era de origem espartana. Sua mãe era Dinômaca, filha de Mégacles, chefe da poderosa família dos Alcmeônidas, cuja linhagem remontava a Eurísaces e a Ájax Telamônio.",
+   "motivo": "gênero, nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/0",
+   "antes": "pertencia à poderosa e controversa família dos Alcmeonidae; os renomados Péricles e seu irmão Ariphron eram primos de Deinomache, como seu pai e sua mãe eram irmãos. Seu avô paterno, também chamado Alcibíades, era amigo de Cleisthenes, o famoso reformador constitucional do final do século VI aC. Após a morte de Clinias na Batalha de Coronea (447 a.C.), Péricles e Ariphron tornaram-se seus guardiões.",
+   "depois": "pertencia à poderosa e controversa família dos Alcmeônidas; o célebre Péricles e seu irmão Arífron eram primos de Dinômaca, pois o pai dela e a mãe deles eram irmãos. Seu avô paterno, também chamado Alcibíades, era amigo de Clístenes, o famoso reformador da constituição ateniense do fim do século 6 a.C. Após a morte de Clínias na Batalha de Coroneia (447 a.C.), Péricles e Arífron tornaram-se seus tutores.",
+   "motivo": "frase confusa, nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/1",
+   "antes": "Acreditava-se que Sócrates tomou Alcibíades como um estudante porque ele acreditava que ele poderia mudar Alcibíades de seus caminhos vãos. Xenofonte tentou limpar o nome de Sócrates no julgamento, transmitindo informações de que",
+   "depois": "Acreditava-se que Sócrates aceitou Alcibíades como discípulo por achar que poderia afastá-lo de seus maus caminhos. Xenofonte tentou limpar o nome de Sócrates no julgamento, afirmando que",
+   "motivo": "redação"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/2",
+   "antes": "Alcibíades participou da Batalha de Potidaea em 432 a.C., onde Sócrates teria salvado sua vida. Alcibíades mais tarde retornou o favor resgatando Sócrates na Batalha de Delium em 424 a.C..",
+   "depois": "Alcibíades participou da Batalha de Potideia, em 432 a.C., na qual Sócrates teria salvado sua vida. Mais tarde, Alcibíades retribuiu o favor resgatando Sócrates na Batalha de Délio, em 424 a.C.",
+   "motivo": "falso cognato, nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/2",
+   "antes": "o primeiro afirmando que Alcibíades \"temeu e reverenciado Sócrates sozinho, e desprezou o resto de seus amantes\".",
+   "depois": "e o primeiro afirma que Alcibíades \"temia e reverenciava somente Sócrates, e desprezava os demais amantes\".",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/0/3",
+   "antes": "Alcibíades era casado com Hipparete, filha de Hipponicus, um rico ateniense. A noiva dele trouxe um grande dote, o que aumentou significativamente a fortuna da família Alcibiades. De acordo com Plutarco, Hipparete amava seu marido, mas tentou se divorciar dele porque ele se associou com cortesãs, mas ele a impediu de comparecer ao tribunal. Ele a prendeu no tribunal e a levou para casa de novo pela Ágora lotada. Ela viveu com ele até sua morte, que veio logo depois, e deu à luz dois filhos, um filho chamado Alcibiades, o Jovem, e uma filha. Alcibíades foi famoso durante toda a sua vida por sua atratividade física, da qual ele foi excessivamente vaidoso.",
+   "depois": "Alcibíades era casado com Hipárete, filha de Hipônico, um rico ateniense. A noiva trouxe um grande dote, que aumentou muito a fortuna da família. Segundo Plutarco, Hipárete amava o marido, mas tentou divorciar-se dele porque ele frequentava cortesãs; ele a impediu, agarrando-a no tribunal e levando-a de volta para casa pela ágora lotada. Ela viveu com ele até morrer, pouco depois, e teve dois filhos: um menino, Alcibíades, o Jovem, e uma menina. Alcibíades foi famoso a vida inteira pela beleza física, da qual era excessivamente vaidoso.",
+   "motivo": "frase contraditória, nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/1/0",
+   "antes": "assinado a meio da Guerra do Peloponeso,",
+   "depois": "assinada no meio da Guerra do Peloponeso,",
+   "motivo": "gênero (trégua)"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/1/0",
+   "antes": "haviam negociado esse tratado através de Nicias e Laches, com vista para ele por causa de sua juventude.",
+   "depois": "haviam negociado esse tratado por meio de Nícias e Laques, deixando-o de lado por causa de sua juventude.",
+   "motivo": "tradução literal (overlooking)"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/2/0",
+   "antes": "em sua guerra contra Selinus. Durante os debates sobre o empreendimento, Nicias se opôs",
+   "depois": "em sua guerra contra Selinunte. Durante os debates sobre o empreendimento, Nícias se opôs",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/2/0",
+   "antes": "Em contraste, Alcibiades argumentou",
+   "depois": "Alcibíades, ao contrário, argumentou",
+   "motivo": "grafia"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/2/0",
+   "antes": "foi Nicias, não ele, que transformou",
+   "depois": "foi Nícias, e não ele, quem transformou",
+   "motivo": "grafia"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/2/0",
+   "antes": "e cerca de 1300 arqueiros, lingers e homens armados leves\". O filósofo Leo Strauss ressalta que a expedição siciliana superou tudo realizado por Péricles. Quase certamente a intenção de Nicias era chocar a assembléia",
+   "depois": "e cerca de 1.300 arqueiros, fundibulários e soldados de armas leves\". O filósofo Leo Strauss ressalta que a expedição à Sicília superou tudo o que Péricles havia feito. Quase certamente a intenção de Nícias era chocar a assembleia",
+   "motivo": "inglês solto, grafia"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "x/2/0",
+   "antes": "Contra seus desejos, Nicias foi nomeado general junto com Alcibíades e Lamachus, todos os três dos quais receberam plenos poderes para fazer o que fosse do melhor interesse de Atenas, enquanto na Sicília.",
+   "depois": "Contra a sua vontade, Nícias foi nomeado general junto com Alcibíades e Lâmaco, e os três receberam plenos poderes para fazer, na Sicília, o que fosse do melhor interesse de Atenas.",
+   "motivo": "redação, nomes portugueses"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "f/Nascimento",
+   "antes": "c. 450 BC",
+   "depois": "c. 450 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "f/Morte",
+   "antes": "404 BC (aged 45–46)",
+   "depois": "404 a.C. (45 ou 46 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alcibiades",
+   "onde": "f/Cônjuge",
+   "antes": "Hipparete",
+   "depois": "Hipárete",
+   "motivo": "nome português"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "l/0",
+   "antes": "Alla Aleksandrovna Nazimova (nascido Marem-Ides Leventon; - 13 de julho de 1945) foi uma atriz americana nascida na Rússia. Aclamada pelos estudiosos modernos como a \"mãe fundadora de Hollywood sapfica\", Nazimova era um artista não-conformista que apareceu em mais de 20 filmes. Ela é amplamente considerada como uma das figuras mais influentes do início do século XX teatro e cinema mudo.",
+   "depois": "Alla Aleksandrovna Nazimova (nascida Marem-Ides Leventon; 3 de junho de 1879 – 13 de julho de 1945) foi uma atriz americana nascida na Rússia. Saudada por estudiosos atuais como a \"mãe fundadora da Hollywood sáfica\", Nazimova foi uma artista inconformista que atuou em mais de 20 filmes. É considerada uma das figuras mais influentes do teatro e do cinema mudo do início do século 20.",
+   "motivo": "gênero, data faltando, ordem das palavras"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "l/1",
+   "antes": "Treinada no Teatro de Arte de Moscou sob Konstantin Stanislavski, Nazimova ganhou fama internacional por suas performances intensas e psicologicamente dirigidas e pela introdução de técnicas modernas de atuação para o público americano. Na Broadway, ela era conhecida por seu trabalho nas peças clássicas de Ibsen, Chekhov e Turgenev.",
+   "depois": "Formada no Teatro de Arte de Moscou, com Konstantin Stanislavski, Nazimova ganhou fama internacional por atuações intensas e de grande profundidade psicológica e por apresentar técnicas modernas de interpretação ao público americano. Na Broadway, destacou-se nas peças clássicas de Ibsen, Tchékhov e Turguêniev.",
+   "motivo": "redação, nomes portugueses"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "l/1",
+   "antes": "incluindo Camille (1921), A Doll's House (1922) e Salomé (1923).",
+   "depois": "como *Camille* (1921), *A Doll's House* (1922) e *Salomé* (1923).",
+   "motivo": "títulos em inglês marcados"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "l/2",
+   "antes": "o trabalho de Nazimova foi reavaliado como inovador por seu abraço ao design de vanguarda, temas feministas e expressões iniciais de identidade queer.",
+   "depois": "o trabalho de Nazimova foi reavaliado como inovador por adotar o design de vanguarda, temas feministas e expressões pioneiras de identidade queer.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "l/2",
+   "antes": "Ela também criou o Garden of Alla Hotel, que se tornou um refúgio para muitas celebridades da época. O legado de Nazimova permanece como uma das figuras mais influentes do início do século XX, teatro e cinema mudo.",
+   "depois": "Ela também criou o hotel Garden of Alla, que se tornou refúgio de muitas celebridades da época.",
+   "motivo": "frase repetida e sem sentido cortada"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "x/0/0",
+   "antes": "Nazimova manteve um casamento de lavanda com Charles Bryant",
+   "depois": "Nazimova manteve um \"casamento lavanda\" (de fachada) com Charles Bryant",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "x/0/0",
+   "antes": "o casamento de \"cidadão Leventon Alla Alexandrovna\" e Sergius Arkadyevitch Golovin, \"consumido entre eles na Igreja da Cidade de Boruysk 20 de junho de 1899\", havia sido oficialmente dissolvido.",
+   "depois": "o casamento da \"cidadã Leventon Alla Alexandrovna\" com Sergius Arkadyevitch Golovin, \"consumado entre eles na Igreja da Cidade de Boruysk em 20 de junho de 1899\", havia sido oficialmente dissolvido.",
+   "motivo": "gênero, falso cognato"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "x/0/0",
+   "antes": "a revelação de que o casamento entre Alla e Charles tinha sido uma farsa desde o início envolveu Nazimova em um escândalo",
+   "depois": "a revelação de que o casamento entre Alla e Charles fora uma farsa desde o início envolveu Nazimova num escândalo",
+   "motivo": "redação"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "f/Nascimento",
+   "antes": "3 de junho de 1879 [O.S. May 22]",
+   "depois": "3 de junho de 1879 (22 de maio no calendário juliano)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "f/Local de nascimento",
+   "antes": "Yalta, Taurida Governorate, Império Russo",
+   "depois": "Ialta, província de Táurida, Império Russo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alla-nazimova",
+   "onde": "f/Conhecido por",
+   "antes": "Salomé, Fantasmas",
+   "depois": "Salomé, Ghosts (de Ibsen)",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "l/0",
+   "antes": "A Ásia era uma província romana que cobria a maior parte da Ásia Ocidental Menor (Anatolia, Turquia), que foi criada após a anexação do Reino Átalo pela República Romana em 133 a.C.. Após o estabelecimento do Império Romano por Augusto, era a mais prestigiada província senatorial e era governada por um procônsul. Esse arranjo durou até que a província foi subdividida no século IV dC.",
+   "depois": "A Ásia era uma província romana que abrangia a maior parte do oeste da Ásia Menor (Anatólia, na atual Turquia), criada depois que a República Romana anexou o Reino de Pérgamo, dos Atálidas, em 133 a.C. Depois que Augusto estabeleceu o Império Romano, foi a mais prestigiosa das províncias senatoriais, governada por um procônsul. Esse arranjo durou até a subdivisão da província, no século 4 d.C.",
+   "motivo": "redação, nomes"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "l/1",
+   "antes": "Ele continha centenas de cidades-estado gregas, em grande parte autogovernadas, que competiam ferozmente entre si por status, através de apelos às autoridades imperiais e o cultivo de instituições culturais de prestígio, como jogos de festivais, cultos religiosos e oratórios.",
+   "depois": "Abrigava centenas de cidades-Estado gregas, em grande parte autônomas, que competiam ferozmente entre si por prestígio, recorrendo às autoridades imperiais e cultivando instituições culturais de renome, como jogos festivos, cultos religiosos e a oratória.",
+   "motivo": "gênero, falso cognato"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "x/0/0",
+   "antes": "A província da Ásia consistia originalmente nos territórios de Mysia, a Troad, Aeolis, Lydia, Ionia, Caria, e o corredor de terra através de Pisidia para Pamphylia.",
+   "depois": "A província da Ásia abrangia originalmente os territórios da Mísia, da Trôade, da Eólia, da Lídia, da Jônia e da Cária, além do corredor de terra que atravessava a Pisídia até a Panfília.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "x/0/0",
+   "antes": "A licaônia foi adicionada antes de 100 a.C., enquanto a área ao redor de Cibyra foi adicionada em 82 a.C..",
+   "depois": "A Licaônia foi acrescentada antes de 100 a.C., e a área em torno de Cíbira, em 82 a.C.",
+   "motivo": "maiúscula, nome"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "f/Capital",
+   "antes": "Pergamon (modern Bergama, Turkey), later moved to Ephesus (modern Selçuk, Turkey)",
+   "depois": "Pérgamo (atual Bergama, Turquia), depois transferida para Éfeso (atual Selçuk, Turquia)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bert-glennon",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e diretor de cinema americano.",
+   "depois": "foi um diretor de fotografia e diretor de cinema americano.",
+   "motivo": "repetição (cinematographer)"
+  },
+  {
+   "id": "bert-glennon",
+   "onde": "x/0/0",
+   "antes": "Glennon serviu como instrutor de pilotos de perseguição durante a Primeira Guerra Mundial.",
+   "depois": "Glennon foi instrutor de pilotos de caça durante a Primeira Guerra Mundial.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bert-glennon",
+   "onde": "x/0/0",
+   "antes": "Em 1915, ele fez seu primeiro filme como diretor de fotografia The Stingaree (serial) e em 1928 ele dirigiu seu primeiro filme The Perfect Crime.",
+   "depois": "Em 1915, fez seu primeiro trabalho como diretor de fotografia, o seriado *Stingaree*, e em 1928 dirigiu seu primeiro filme, *The Perfect Crime*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bert-glennon",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, diretor de cinema",
+   "depois": "Diretor de fotografia, diretor de cinema",
+   "motivo": "repetição"
+  },
+  {
+   "id": "c-aubrey-smith",
+   "onde": "l/0",
+   "antes": "foi um cricketer teste Inglês e ator de palco e tela. Durante sua carreira de ator, ele adquiriu um nicho como o tipo oficial e cavalheiro, como na primeira versão sonora de O Prisioneiro de Zenda (1937). Em Hollywood, ele organizou atores britânicos em uma equipe de críquete, muito intrigantes espectadores locais.",
+   "depois": "foi um jogador de críquete da seleção inglesa e ator de teatro e cinema. Como ator, especializou-se em papéis de oficial e cavalheiro, como na primeira versão sonora de O Prisioneiro de Zenda (1937). Em Hollywood, reuniu atores britânicos num time de críquete, para grande curiosidade do público local.",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "c-aubrey-smith",
+   "onde": "x/0/0",
+   "antes": "Sarah Ann (nascida Clode, 1836-1822)",
+   "depois": "Sarah Ann (nascida Clode, 1836–1922)",
+   "motivo": "data errada (base)"
+  },
+  {
+   "id": "c-aubrey-smith",
+   "onde": "f/Data",
+   "antes": "23 September",
+   "depois": "",
+   "motivo": "resto de ficha de críquete"
+  },
+  {
+   "id": "c-aubrey-smith",
+   "onde": "f/Ano",
+   "antes": "2008",
+   "depois": "",
+   "motivo": "resto de ficha de críquete"
+  },
+  {
+   "id": "castra",
+   "onde": "l/0",
+   "antes": "para um \"campo\" militar, e castrum para um \"fortaleza\".",
+   "depois": "para um \"acampamento\" militar, e castrum para uma \"fortaleza\".",
+   "motivo": "gênero"
+  },
+  {
+   "id": "castra",
+   "onde": "l/1",
+   "antes": "No uso atual do inglês, a peculiaridade do substantivo ter significados diferentes no singular e plural é às vezes menos rigorosamente observada, dado que ambos os significados indicam posições fortificadas usadas pelo exército romano.",
+   "depois": "No uso moderno, essa diferença de sentido entre o singular e o plural nem sempre é respeitada, já que ambos indicam posições fortificadas usadas pelo exército romano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "castra",
+   "onde": "l/2",
+   "antes": "a grandes fortalezas permanentes (castra estativa)",
+   "depois": "a grandes fortalezas permanentes (castra stativa)",
+   "motivo": "termo latino (base)"
+  },
+  {
+   "id": "castra",
+   "onde": "l/2",
+   "antes": "Eles eram tipicamente projetados com um layout padronizado,",
+   "depois": "Tinham em geral um traçado padronizado,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "castra",
+   "onde": "l/2",
+   "antes": "Castra permanente muitas vezes se tornou a base para cidades e vilas em todo o Império Romano, muitas das quais ainda carregam traços de suas origens romanas em seus layouts modernos e nomes.",
+   "depois": "Os acampamentos permanentes muitas vezes deram origem a cidades e vilas em todo o Império Romano, muitas das quais ainda guardam traços dessa origem em seu traçado e em seus nomes.",
+   "motivo": "concordância, inglês solto"
+  },
+  {
+   "id": "castra",
+   "onde": "x/1/0",
+   "antes": "A frente via principis e a retaguarda via quintana dividiram o campo em três distritos latitudinais: a praetentura frontal, a lateral central praetorii e a retaguarda.",
+   "depois": "A via principalis, na frente, e a via quintana, atrás, ambas transversais, dividiam o acampamento em três setores: a praetentura, na frente, os latera praetorii, no centro, e o setor de trás.",
+   "motivo": "termo latino errado, redação"
+  },
+  {
+   "id": "chinese-painting",
+   "onde": "l/0",
+   "antes": "A pintura no estilo tradicional é conhecida hoje em dia em chinês como, significando \"pintura nacional\" ou \"pintura nativa\", ao contrário dos estilos de arte ocidentais que se tornaram populares na China no século XX. Também é chamado de danqing. A pintura tradicional envolve essencialmente as mesmas técnicas que a caligrafia e é feita com uma escova mergulhada em tinta preta ou pigmentos coloridos; óleos não são usados.",
+   "depois": "A pintura de estilo tradicional é hoje chamada em chinês de guohua, que significa \"pintura nacional\" ou \"pintura nativa\", por oposição aos estilos ocidentais que se popularizaram na China no século 20. Também é chamada de danqing. A pintura tradicional usa essencialmente as mesmas técnicas da caligrafia e é feita com um pincel molhado em tinta preta ou em pigmentos coloridos; não se usa tinta a óleo.",
+   "motivo": "palavra faltando, falso cognato (brush = pincel)"
+  },
+  {
+   "id": "chinese-painting",
+   "onde": "l/0",
+   "antes": "O trabalho concluído pode ser montado em pergaminhos, como pergaminhos pendurados ou rolos de mãos. A pintura tradicional também pode ser feita em folhas de álbuns, paredes, laqueaduras, telas dobráveis e outras mídias.",
+   "depois": "A obra pronta pode ser montada em rolos, verticais (para pendurar) ou horizontais. A pintura tradicional também pode ser feita em folhas de álbum, paredes, objetos de laca, biombos e outros suportes.",
+   "motivo": "absurdo ('laqueaduras')"
+  },
+  {
+   "id": "chinese-painting",
+   "onde": "l/1",
+   "antes": "As duas principais técnicas na pintura chinesa são: * Gongbi (é), que significa \"meticuloso\", usa pinceladas altamente detalhadas que delimitam detalhes com muita precisão. É frequentemente altamente colorido e geralmente retrata assuntos figurais ou narrativos. É frequentemente praticado por artistas que trabalham para a corte real ou em oficinas independentes. * Pintura de tinta e lavagem, em chinês shuǐ-mò (é, \"água e tinta\") também vagamente chamado de pintura aquarela ou pincel, e também conhecido como \"pintura literati\", como era uma das \"quatro artes\" da classe oficial chinesa Scholar. Em teoria, esta era uma arte praticada por cavalheiros, uma distinção que começa a ser feita em escritos sobre arte da dinastia Song, embora, na verdade, as carreiras dos expoentes principais possam se beneficiar consideravelmente. Este estilo também é conhecido como \"xieyi\" (é) ou estilo mão livre.",
+   "depois": "As duas principais técnicas da pintura chinesa são o gongbi e a pintura a tinta e aguada. O gongbi, que significa \"meticuloso\", usa pinceladas muito minuciosas que delimitam os detalhes com grande precisão. Costuma ser muito colorido e em geral retrata figuras ou cenas narrativas; era praticado sobretudo por artistas que trabalhavam para a corte ou em oficinas independentes. A pintura a tinta e aguada, em chinês shuǐ-mò (\"água e tinta\"), também chamada de modo vago de pintura a aquarela ou a pincel, é conhecida ainda como \"pintura dos letrados\", por ser uma das \"quatro artes\" da classe dos letrados-funcionários chineses. Em teoria, era uma arte praticada por cavalheiros, distinção que começa a aparecer nos escritos sobre arte da dinastia Song, embora, na prática, pudesse favorecer bastante a carreira de seus principais expoentes. Esse estilo também é conhecido como xieyi, ou estilo \"mão livre\".",
+   "motivo": "lixo de código, lista despejada, redação"
+  },
+  {
+   "id": "chinese-painting",
+   "onde": "l/2",
+   "antes": "O tempo do período das Cinco Dinastias até o período da Canção do Norte (907-1127) é conhecido como a \"Grande Era da paisagem chinesa\".",
+   "depois": "O tempo que vai do período das Cinco Dinastias ao dos Song do Norte (907–1127) é conhecido como a \"grande era da paisagem chinesa\".",
+   "motivo": "absurdo ('Canção do Norte')"
+  },
+  {
+   "id": "chinese-painting",
+   "onde": "l/2",
+   "antes": "usando linhas pretas fortes, lavagem de tinta e pinceladas pontilhadas para sugerir pedra áspera.",
+   "depois": "usando linhas pretas fortes, aguadas de tinta e pinceladas pontilhadas para sugerir a rocha áspera.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "classical-mythology",
+   "onde": "l/0",
+   "antes": "A mitologia, juntamente com a filosofia e o pensamento político, é uma das maiores sobrevivências da antiguidade clássica em toda a época, incluindo a cultura moderna e ocidental.",
+   "depois": "A mitologia, junto com a filosofia e o pensamento político, é um dos principais legados da Antiguidade clássica que sobreviveram ao longo das épocas, até a cultura ocidental moderna.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "classical-mythology",
+   "onde": "l/1",
+   "antes": "Tão tarde quanto a conquista romana da Grécia durante os últimos dois séculos antes da Era Comum e durante séculos depois, os romanos,",
+   "depois": "Ainda na época da conquista romana da Grécia, nos dois últimos séculos antes da Era Comum, e por séculos depois, os romanos,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "classical-mythology",
+   "onde": "l/1",
+   "antes": "as ações de muitas divindades romanas e gregas tornaram-se equivalentes em narrativa e literatura na cultura ocidental moderna.",
+   "depois": "as ações de muitas divindades romanas e gregas passaram a ser tratadas como equivalentes nas narrativas e na literatura da cultura ocidental moderna.",
+   "motivo": "redação"
+  },
+  {
+   "id": "classical-mythology",
+   "onde": "l/2",
+   "antes": "No entanto, no século XIX, houve uma mudança para o uso de nomes gregos ou romanos. Por exemplo, \"Zeus\" e \"Júpiter\" tornaram-se amplamente utilizados naquele século como o nome do deus supremo do panteão clássico.",
+   "depois": "No século 19, porém, passaram a ser usados tanto os nomes gregos quanto os romanos. \"Zeus\" e \"Júpiter\", por exemplo, tornaram-se ambos correntes naquele século como nome do deus supremo do panteão clássico.",
+   "motivo": "sentido perdido"
+  },
+  {
+   "id": "cronus",
+   "onde": "t",
+   "antes": "Cronus",
+   "depois": "Cronos",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "cronus",
+   "onde": "l/0",
+   "antes": "Na religião e mitologia grega antiga, Cronos, Cronos ou Cronos (ou;) era o líder e mais novo dos Titãs, os filhos de Gaia (Terra) e Urano (Céu). Cronus castrou e derrubou seu pai e então governou durante a Idade de Ouro mitológica até que ele mesmo foi derrubado por seu filho, Zeus, e preso no Tártaro. Uma genealogia alternativa é apresentada por Platão, que escreveu que Cronus, Phorcys e Rhea eram os filhos de Oceanus e Tethys.",
+   "depois": "Na religião e na mitologia da Grécia antiga, Cronos era o líder e o mais novo dos Titãs, filhos de Gaia (a Terra) e Urano (o Céu). Cronos castrou e destronou o pai e depois reinou durante a mitológica Idade de Ouro, até ser ele mesmo derrubado pelo filho, Zeus, e aprisionado no Tártaro. Platão apresenta outra genealogia, segundo a qual Cronos, Fórcis e Reia eram filhos de Oceano e Tétis.",
+   "motivo": "repetição, parênteses vazios, nomes portugueses"
+  },
+  {
+   "id": "cronus",
+   "onde": "l/1",
+   "antes": "Cronus era geralmente representado com uma harpa, foice ou foice, que era o instrumento que ele usava para castrar e depor Urano, seu pai. Cronus era provavelmente um deus da colheita,",
+   "depois": "Cronos era geralmente representado com uma harpe (espécie de foice), uma gadanha ou uma foice, o instrumento com que castrou e depôs o pai, Urano. Cronos provavelmente era um deus da colheita,",
+   "motivo": "erro ('harpa'), repetição"
+  },
+  {
+   "id": "cronus",
+   "onde": "l/1",
+   "antes": "Em Atenas, no décimo segundo dia do mês ático de Hekatombaion, um festival chamado Kronia foi realizado em honra de Cronus para celebrar a colheita, sugerindo que, como resultado de sua associação com a virtuosa Idade de Ouro, Cronus continuou a presidir como patrono da colheita. Cronus também foi identificado",
+   "depois": "Em Atenas, no 12º dia do mês ático de Hecatombeão, realizava-se em honra de Cronos um festival chamado Crônia, para celebrar a colheita, o que sugere que, por sua associação com a virtuosa Idade de Ouro, Cronos continuou a ser o patrono da colheita. Cronos também foi identificado",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "cronus",
+   "onde": "x/0/0",
+   "antes": "Cronus invejava o poder de seu pai, Urano, o governante do universo. Urano atraiu a inimizade da mãe de Cronus, Gaia, quando escondeu os filhos mais novos de Gaia, os Hecatoncheires de cem mãos e Ciclopes de um olho, em Tártaro, para que eles não vissem a luz. Gaia criou uma grande foice de pedra e reuniu Cronus e seus irmãos",
+   "depois": "Cronos invejava o poder do pai, Urano, senhor do universo. Urano atraiu a inimizade da mãe de Cronos, Gaia, ao esconder os filhos mais novos dela, os Hecatônquiros de cem mãos e os Ciclopes de um olho só, no Tártaro, para que não vissem a luz. Gaia fez uma grande foice de pedra e reuniu Cronos e seus irmãos",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "cronus",
+   "onde": "f/Tipo",
+   "antes": "Grego",
+   "depois": "Grega",
+   "motivo": "concordância (mitologia)"
+  },
+  {
+   "id": "danny-kaye",
+   "onde": "l/0",
+   "antes": "Suas performances apresentavam comédia física, pantomimas idiossincráticas e músicas de novidades de fogo rápido.",
+   "depois": "Suas apresentações combinavam comédia física, pantomimas muito pessoais e canções cômicas cantadas em ritmo vertiginoso.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "danny-kaye",
+   "onde": "l/1",
+   "antes": "Kaye estrelou em 23 filmes, nomeadamente Wonder Man (1945), The Kid from Brooklyn (1946), A Vida Secreta de Walter Mitty (1947), O Inspetor Geral (1949), Hans Christian Andersen (1952), Natal Branco (1954), e The Court Jester (1955). Seus filmes eram populares, especialmente por suas performances de canções de patter e favoritos, como \"Inchworm\" e \"The Ugly Duckling\".",
+   "depois": "Kaye estrelou 23 filmes, entre eles *Wonder Man* (1945), *The Kid from Brooklyn* (1946), *The Secret Life of Walter Mitty* (1947), *The Inspector General* (1949), *Hans Christian Andersen* (1952), *White Christmas* (1954) e *The Court Jester* (1955). Seus filmes faziam sucesso, sobretudo pelas canções de letra rápida e falada (patter songs) e por músicas queridas do público, como \"Inchworm\" e \"The Ugly Duckling\".",
+   "motivo": "títulos traduzidos literalmente, redação"
+  },
+  {
+   "id": "danny-kaye",
+   "onde": "l/2",
+   "antes": "Ele foi o primeiro embaixador da UNICEF em 1954 e recebeu a Legião de Honra Francesa em 1986",
+   "depois": "Foi o primeiro embaixador do UNICEF, em 1954, e recebeu a Legião de Honra francesa em 1986",
+   "motivo": "redação"
+  },
+  {
+   "id": "diana-mythology",
+   "onde": "l/0",
+   "antes": "caçadores, vida selvagem, parto, encruzilhada, a noite e a Lua. Ela é equiparada à deusa grega Artemis, e absorveu grande parte da mitologia de Artemis",
+   "depois": "dos caçadores, dos animais selvagens, do parto, das encruzilhadas, da noite e da Lua. É equiparada à deusa grega Ártemis e absorveu grande parte da mitologia de Ártemis",
+   "motivo": "nome português, redação"
+  },
+  {
+   "id": "diana-mythology",
+   "onde": "l/1",
+   "antes": "fundida com uma deusa da lua (Luna / Selene) e do submundo (geralmente Hecate).",
+   "depois": "fundida com uma deusa da Lua (Luna/Selene) e uma do mundo subterrâneo (geralmente Hécate).",
+   "motivo": "nome português"
+  },
+  {
+   "id": "diana-mythology",
+   "onde": "x/0/0",
+   "antes": "O nome Dīāna provavelmente deriva do latim dīus ('deus'), em última análise, do proto-Itálico dīwī, que significa 'divino, celestial'. Ela deriva de diwyós proto-indo-europeus ('divino, celestial'), formado com o tingimento de haste- ('céu da luz do dia') anexado o sufixo temático -yós. Cognatos aparecem em grego miceano di-wi-ja, em grego antigo (é; \"pertencente ao céu, divino\"), e em sânscrito ('celeste' ou 'celeste').",
+   "depois": "O nome Dīāna provavelmente deriva do latim dīus ('divino'), e em última análise do protoitálico *dīwī, que significa 'divino, celestial'. Este vem do proto-indo-europeu *diwyós ('divino, celestial'), formado pela raiz *diw- ('céu do dia') com o sufixo -yós. Há formas aparentadas no grego micênico di-wi-ja, no grego antigo dîos ('pertencente ao céu, divino') e no sânscrito divyá ('celeste').",
+   "motivo": "absurdo ('tingimento de haste'), lixo"
+  },
+  {
+   "id": "diana-mythology",
+   "onde": "x/0/1",
+   "antes": "Os antigos escritores latinos Varro e Cícero consideravam a etimologia de Dīāna como aliada à de matrizes e ligada ao brilho da Lua,",
+   "depois": "Os antigos escritores latinos Varrão e Cícero consideravam a etimologia de Dīāna aparentada à de dies ('dia') e ligada ao brilho da Lua,",
+   "motivo": "absurdo ('matrizes')"
+  },
+  {
+   "id": "diana-mythology",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "edmund-goulding",
+   "onde": "l/0",
+   "antes": "Como ator no início de sua carreira, ele foi um dos \"fantasmas\" no filme mudo de 1922 Three Live Ghosts",
+   "depois": "No início da carreira, como ator, foi um dos \"fantasmas\" do filme mudo *Three Live Ghosts* (1922),",
+   "motivo": "redação"
+  },
+  {
+   "id": "edmund-goulding",
+   "onde": "l/0",
+   "antes": "ele escreveu vários roteiros para a estrela Mae Murray para filmes dirigidos por seu então marido Robert Z. Leonard. Goulding é mais lembrado por dirigir dramas culturais como",
+   "depois": "escreveu vários roteiros para a estrela Mae Murray, em filmes dirigidos pelo então marido dela, Robert Z. Leonard. Goulding é mais lembrado por dirigir dramas refinados como",
+   "motivo": "ambiguidade, tradução literal"
+  },
+  {
+   "id": "edmund-goulding",
+   "onde": "l/0",
+   "antes": "Ele também dirigiu o filme clássico noir Nightmare Alley (1947) com Tyrone Power e Joan Blondell, e o drama de ação The Dawn Patrol. Ele também foi um compositor, compositor e produtor de sucesso.",
+   "depois": "Também dirigiu o clássico filme noir *Nightmare Alley* (1947), com Tyrone Power e Joan Blondell, e o drama de ação *The Dawn Patrol*. Foi ainda um bem-sucedido autor de canções, compositor e produtor.",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "frankie-avalon",
+   "onde": "l/0",
+   "antes": "Ele tinha 31 singles da Billboard de 1958 até o final de 1962, incluindo hits número um, \"Vênus\" em 1959 e \"Por quê\" em 1960.",
+   "depois": "Emplacou 31 singles nas paradas da Billboard de 1958 ao fim de 1962, entre eles dois primeiros lugares: \"Venus\", em 1959, e \"Why\", em 1960.",
+   "motivo": "títulos de canções traduzidos"
+  },
+  {
+   "id": "frankie-avalon",
+   "onde": "l/1",
+   "antes": "Avalon começou a aparecer em filmes na década de 1960; ele é bem conhecido por ter aparecido nos filmes da festa de praia desta década e por papéis coadjuvantes no western de 1960 The Alamo e no filme musical de 1978 Grease.",
+   "depois": "Avalon começou a atuar no cinema na década de 1960; é conhecido pelos filmes de praia (beach party) dessa década e por papéis coadjuvantes no faroeste *The Alamo* (1960) e no musical *Grease* (1978).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frieze",
+   "onde": "t",
+   "antes": "Frieze",
+   "depois": "Friso",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/0",
+   "antes": "o friso é a seção central de uma entablagem e pode ser simples nas ordens jônicas ou coríntios, ou decorado com baixos-relevos. Pateras também são usadas para decorar frisos. Mesmo quando nem colunas nem pilastras são expressas, em uma parede astilar, ela se encontra na arquitrave (\"vigação principal\") e é coberta pelas molduras da cornija.",
+   "depois": "o friso é a faixa central do entablamento e pode ser liso, nas ordens jônica e coríntia, ou decorado com baixos-relevos. Páteras também são usadas para decorar frisos. Mesmo numa parede sem colunas nem pilastras, o friso fica sobre a arquitrave (a \"viga principal\") e é coberto pelas molduras da cornija.",
+   "motivo": "termos técnicos, concordância"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/1",
+   "antes": "No interior, o friso de uma sala é a seção de parede acima do trilho de imagens e sob as molduras da coroa ou cornija.",
+   "depois": "No interior, o friso de uma sala é a faixa de parede acima do trilho para quadros e abaixo da sanca ou da cornija.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/1",
+   "antes": "A decoração de Frieze pode retratar cenas em uma sequência de painéis discretos.",
+   "depois": "A decoração de um friso pode retratar cenas numa sequência de painéis separados.",
+   "motivo": "inglês solto, falso cognato"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/2",
+   "antes": "Mais vagamente, \"frio\" é usado às vezes",
+   "depois": "Em sentido mais amplo, \"friso\" é usado às vezes",
+   "motivo": "palavra errada"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/2",
+   "antes": "Num exemplo de um friso arquitetônico na fachada de um edifício, a Torre octogonal dos Ventos na ágora romana em Atenas traz esculturas de relevo dos oito ventos em seu friso.",
+   "depois": "Um exemplo de friso na fachada de um edifício é o da Torre dos Ventos, octogonal, na ágora romana de Atenas, que traz em relevo os oito ventos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/3",
+   "antes": "Tais frisos eram típicos do Maneirismo do Norte do século XVII,",
+   "depois": "Esses frisos eram típicos do maneirismo do norte da Europa no século 17,",
+   "motivo": "redação, século"
+  },
+  {
+   "id": "frieze",
+   "onde": "l/4",
+   "antes": "O conceito de friso foi generalizado na construção matemática de padrões de friso.",
+   "depois": "O conceito de friso foi generalizado na matemática, nos chamados padrões de friso.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/1",
+   "antes": "George Stevens trabalhou na companhia de teatro de ações de seus pais na Costa Oeste como ator infantil e gerente de palco.",
+   "depois": "George Stevens trabalhou como ator mirim e contrarregra na companhia teatral itinerante dos pais, na Costa Oeste.",
+   "motivo": "absurdo ('teatro de ações')"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/1",
+   "antes": "trabalhando em vários filmes ocidentais produzidos por Hal Roach.",
+   "depois": "trabalhando em vários faroestes produzidos por Hal Roach.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/2",
+   "antes": "Lá, ele dirigiu vários filmes de gênero, incluindo Alice Adams estrelando Katharine Hepburn; Swing Time estrelado por Fred Astaire e Ginger Rogers; e Gunga Din estrelado por Cary Grant. Stevens foi emprestado à MGM para dirigir Mulher do Ano (1942) baseado na sugestão de Hepburn, em que ela foi emparelhada com Spencer Tracy pela primeira vez.",
+   "depois": "Lá, dirigiu filmes de vários gêneros, como *Alice Adams*, com Katharine Hepburn; *Swing Time*, com Fred Astaire e Ginger Rogers; e *Gunga Din*, com Cary Grant. Stevens foi emprestado à MGM para dirigir *Woman of the Year* (1942), por sugestão de Hepburn, filme em que ela contracenou pela primeira vez com Spencer Tracy.",
+   "motivo": "título traduzido literalmente, redação"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/3",
+   "antes": "Stevens se juntou ao Corpo de Sinal do Exército dos EUA e liderou uma unidade de cinema. Usando sua câmera pessoal de 16 mm, Stevens filmou em cores da Libertação de Paris",
+   "depois": "Stevens entrou para o Corpo de Comunicações (Signal Corps) do Exército dos EUA e chefiou uma unidade de filmagem. Com sua câmera pessoal de 16 mm, filmou em cores a libertação de Paris",
+   "motivo": "tradução literal, frase truncada"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/0",
+   "antes": "Ele ganhou o Oscar de Melhor Diretor por Um Lugar ao Sol (1951) e Gigante (1956).",
+   "depois": "Ganhou o Oscar de melhor diretor por *A Place in the Sun* (1951) e *Giant* (1956).",
+   "motivo": "títulos não confirmados; uniformiza com l/4"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/4",
+   "antes": "Em seguida, dirigiu filmes biográficos de tela larga, O Diário de Anne Frank (1959) e A Maior História Já Contada (1965).",
+   "depois": "Em seguida, dirigiu os filmes biográficos em tela panorâmica O Diário de Anne Frank (1959) e *The Greatest Story Ever Told* (1965).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "l/5",
+   "antes": "A famosa crítica de cinema Pauline Kael diz de Stevens, que ele fez filmes com \"momentos bons\" e mais tarde tornou-se altamente considerado por criar filmes expansivos com \"nudez obesa\".",
+   "depois": "A célebre crítica de cinema Pauline Kael disse que Stevens fazia filmes com \"bons momentos\" e que mais tarde ele passou a ser muito admirado por filmes grandiosos, de \"nuances obesas\".",
+   "motivo": "absurdo ('nudez obesa')"
+  },
+  {
+   "id": "george-stevens",
+   "onde": "f/Cônjuge",
+   "antes": "Yvonne Howell Joan McTavish",
+   "depois": "Yvonne Howell, Joan McTavish",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/0",
+   "antes": "Uma estrela de topo no Metro-Goldwyn-Mayer Studios (MGM), Garson estava entre as estrelas mais populares da década de 1940,",
+   "depois": "Grande estrela da Metro-Goldwyn-Mayer (MGM), Garson esteve entre os astros mais populares da década de 1940,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/0",
+   "antes": "como uma das principais bilheterias da América.",
+   "depois": "entre as maiores bilheterias dos Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/1",
+   "antes": "Ela encontrou sucesso na crítica com seu filme de estreia, Goodbye, Mr. Chips (1939), que lhe rendeu sua primeira indicação ao Oscar de Melhor Atriz. Após performances de alta carreira na comédia romântica Lembra? (1939) e o drama Pride and Prejudice (1940), Garson estrelou uma série de sucessos comerciais e críticos que lhe valeu um recorde de cinco indicações consecutivas ao Oscar por Blossoms in the Dust (1941), Sra. Miniver (1942), Madame Curie (1943), Sra. Parkington (1944) e The Valley of Decision (1945). Ela ganhou uma vez pela Sra. Miniver, o filme de maior bilheteria de 1942.",
+   "depois": "Fez sucesso de crítica com seu filme de estreia, *Goodbye, Mr. Chips* (1939), que lhe deu a primeira indicação ao Oscar de melhor atriz. Depois de atuações de destaque na comédia romântica *Remember?* (1939) e no drama *Pride and Prejudice* (1940), estrelou uma série de sucessos de público e de crítica que lhe valeram o recorde de cinco indicações consecutivas ao Oscar, por *Blossoms in the Dust* (1941), *Mrs. Miniver* (1942), *Madame Curie* (1943), *Mrs. Parkington* (1944) e *The Valley of Decision* (1945). Ganhou o prêmio por *Mrs. Miniver*, o filme de maior bilheteria de 1942.",
+   "motivo": "títulos traduzidos literalmente, redação"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/2",
+   "antes": "No final da década de 1940, a carreira de Garson começou a declinar, embora ela permanecesse visivelmente ativa no cinema. Seus sucessos durante este período incluem o drama romântico Adventure (1946), a comédia romântica Julia Misbehaves (1948), e a adaptação de 1953 de Júlio César de Shakespeare.",
+   "depois": "No fim da década de 1940, a carreira de Garson começou a declinar, embora ela continuasse ativa no cinema. Entre seus sucessos desse período estão o drama romântico *Adventure* (1946), a comédia romântica *Julia Misbehaves* (1948) e a adaptação de 1953 de Júlio César, de Shakespeare.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/2",
+   "antes": "retratando a primeira-dama Eleanor Roosevelt no filme Sunrise at Campobello, pelo qual ela ganhou sua última indicação ao Oscar de Melhor Atriz.",
+   "depois": "no papel da primeira-dama Eleanor Roosevelt no filme *Sunrise at Campobello*, que lhe valeu a última indicação ao Oscar de melhor atriz.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/3",
+   "antes": "Ela recebeu sete indicações ao Oscar de Melhor Atriz, a quarta mulher mais indicada, e recebeu um Globo de Ouro de Melhor Atriz em um Filme - Drama.",
+   "depois": "Recebeu sete indicações ao Oscar de melhor atriz, o que a torna a quarta mulher mais indicada, e ganhou o Globo de Ouro de melhor atriz em filme dramático.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greer-garson",
+   "onde": "l/3",
+   "antes": "a Rainha Elizabeth II reconheceu as conquistas de Garson, investindo-a como Comandante da Ordem do Império Britânico (CBE).",
+   "depois": "a rainha Elizabeth II reconheceu as realizações de Garson, nomeando-a Comendadora da Ordem do Império Britânico (CBE).",
+   "motivo": "redação"
+  },
+  {
+   "id": "haute-couture",
+   "onde": "l/0",
+   "antes": "é a criação de um design exclusivo de moda high-end. O termo alta costura geralmente se refere a um tipo específico de vestuário superior comum na Europa durante o século XVI ao século XVIII ou à parte superior de um vestido moderno para distingui-lo da saia e mangas. Começando em meados do século XIX, Paris tornou-se o centro de uma indústria em crescimento que se concentrava em fazer roupas de tecido de alta qualidade, caro e muitas vezes incomum, costurado com extrema atenção aos detalhes e terminado pelos mais experientes e capazes de esgotos, muitas vezes usando técnicas demoradas e executadas à mão. A alta costura também é comumente usada por conta própria como uma abreviação de alta costura, referindo-se ao mesmo conceito em espírito.",
+   "depois": "Alta-costura (em francês, haute couture) é a criação de moda exclusiva e de luxo, feita sob medida. A partir de meados do século 19, Paris tornou-se o centro de uma indústria em crescimento dedicada a fazer roupas de tecidos de alta qualidade, caros e muitas vezes incomuns, costuradas com extrema atenção aos detalhes e acabadas pelas costureiras mais experientes e habilidosas, muitas vezes com técnicas demoradas e executadas à mão. A palavra francesa couture, sozinha, também é muito usada como abreviação de haute couture.",
+   "motivo": "sujeito faltando; frase de outro assunto (corpete); absurdo ('esgotos')"
+  },
+  {
+   "id": "haute-couture",
+   "onde": "x/0/0",
+   "antes": "O termo alta costura foi emprestado do francês, onde significa literalmente ou não.",
+   "depois": "O termo foi tomado do francês haute couture, que significa literalmente \"costura alta\", isto é, costura de alto nível.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "haute-couture",
+   "onde": "x/0/0",
+   "antes": "Seu primeiro uso registrado em inglês foi em 1908, no romance de Arnold Bennett The Old Wives' Tale.",
+   "depois": "Seu primeiro uso registrado em inglês foi em 1908, no romance *The Old Wives' Tale*, de Arnold Bennett.",
+   "motivo": "redação"
+  },
+  {
+   "id": "haute-couture",
+   "onde": "x/1/0",
+   "antes": "O termo também é usado para descrever todas as roupas de alta moda, personalizadas, sejam elas produzidas nas capitais da moda de Londres, Nova York, Paris e Milão. Em ambos os casos, o termo pode se referir às casas de moda ou designers de moda que criam modas exclusivas e muitas vezes de tendências ou às modas criadas. O termo alta costura também assumiu outros significados populares referentes a atividades não-vestimentares, como a produção de belas artes e música.",
+   "depois": "Em sentido amplo, o termo também é usado para todas as roupas de alta moda feitas sob medida, produzidas em capitais da moda como Londres, Nova York, Paris e Milão. Pode designar tanto as casas e os estilistas que criam moda exclusiva, muitas vezes lançando tendências, quanto as próprias roupas. A expressão ganhou ainda outros sentidos populares, fora do vestuário, aplicados às belas-artes e à música.",
+   "motivo": "frase sem sentido, redação"
+  },
+  {
+   "id": "pylos",
+   "onde": "l/1",
+   "antes": "Nos tempos clássicos, o local era desabitado, mas tornou-se o local da Batalha de Pylos em 425 a.C.,",
+   "depois": "Na época clássica, o local estava desabitado, mas foi palco da Batalha de Pilos, em 425 a.C.,",
+   "motivo": "forma portuguesa, repetição"
+  },
+  {
+   "id": "susa",
+   "onde": "x/5/1",
+   "antes": "Em 1851, uma pequena escavação foi feita por William Loftus, acompanhado por Fenwick Williams, que a identificou como Susa. Entre suas descobertas, havia um frasco contendo cerca de 110 moedas, a mais antiga das quais foi datada de 697-98 d.C..",
+   "depois": "Em 1851, William Loftus, acompanhado por Fenwick Williams, fez uma pequena escavação e identificou o local como Susa. Entre seus achados havia um jarro com cerca de 110 moedas, a mais antiga delas datada de 697-98 d.C.",
+   "motivo": "pontuação, redação"
+  },
+  {
+   "id": "asia-roman-province",
+   "onde": "x/0/0",
+   "antes": "A parte ocidental da Frígia foi adicionada à Ásia em 116 a.C..",
+   "depois": "A parte ocidental da Frígia foi acrescentada à Ásia em 116 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ralph-bellamy",
+   "onde": "l/1",
+   "antes": "Ele ganhou destaque por seus papéis em Boy Meets Girl (1938), His Girl Friday (1940), Flight Angels (1940), The Wolf Man (1941), e Sunrise at Campobello (1960).",
+   "depois": "Destacou-se em *Boy Meets Girl* (1938), *His Girl Friday* (1940), *Flight Angels* (1940), *The Wolf Man* (1941) e *Sunrise at Campobello* (1960).",
+   "motivo": "redação"
+  },
+  {
+   "id": "susa",
+   "onde": "x/6/1",
+   "antes": "Anteriormente, Chogha Mish era um assentamento muito grande, e apresentava uma plataforma maciça semelhante que foi construída em Susa.",
+   "depois": "Chogha Mish tinha sido um assentamento muito grande, com uma plataforma maciça semelhante à que foi construída em Susa.",
+   "motivo": "frase truncada"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "pylos",
+  "quaestor",
+  "ralph-bellamy",
+  "roman-villa",
+  "rosalind-russell",
+  "samson-and-delilah",
+  "sidney-lumet",
+  "susa",
+  "alcibiades",
+  "alla-nazimova",
+  "asia-roman-province",
+  "bert-glennon",
+  "c-aubrey-smith",
+  "castra",
+  "chinese-painting",
+  "classical-mythology",
+  "cronus",
+  "danny-kaye",
+  "diana-mythology",
+  "edmund-goulding",
+  "frankie-avalon",
+  "frieze",
+  "george-stevens",
+  "greer-garson",
+  "haute-couture"
+ ]
+}

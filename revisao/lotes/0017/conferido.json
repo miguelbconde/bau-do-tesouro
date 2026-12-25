@@ -1,0 +1,1679 @@
+{
+ "edicoes": [
+  {
+   "id": "goldwyn-pictures",
+   "onde": "l/0",
+   "antes": "e os irmãos produtores Edgar e Archibald Selwyn da Broadway, usando uma fusão de ambos os sobrenomes para nomear a empresa.",
+   "depois": "e pelos irmãos Edgar e Archibald Selwyn, produtores da Broadway; o nome da empresa combinou os dois sobrenomes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "goldwyn-pictures",
+   "onde": "l/1",
+   "antes": "O estúdio provou ser bem sucedido, mas ficou famoso devido à sua marca registrada. Embora Metro tenha sido o sobrevivente nominal,",
+   "depois": "O estúdio teve sucesso moderado, mas ficou famoso sobretudo por sua marca, o leão Leo. Embora a Metro tenha sido, no nome, a sobrevivente da fusão,",
+   "motivo": "tradução incompleta (base)"
+  },
+  {
+   "id": "goldwyn-pictures",
+   "onde": "l/1",
+   "antes": "O estúdio fundido também manteve o logotipo Leo, o Leão de Goldwyn.",
+   "depois": "O estúdio resultante também manteve o logotipo da Goldwyn, o leão Leo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "goldwyn-pictures",
+   "onde": "l/2",
+   "antes": "Lee Shubert da Organização Shubert era um investidor na empresa.",
+   "depois": "Lee Shubert, da Organização Shubert, foi um dos investidores da empresa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-king",
+   "onde": "l/0",
+   "antes": "King foi indicado para dois Oscars de Melhor Diretor e dirigiu sete filmes indicados para o Oscar de Melhor Filme.",
+   "depois": "King foi indicado duas vezes ao Oscar de melhor diretor e dirigiu sete filmes indicados ao Oscar de melhor filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-king",
+   "onde": "l/1",
+   "antes": " Ele foi duas vezes indicado ao Oscar de Melhor Diretor. Em 1944, ele foi premiado",
+   "depois": " Em 1944, ele foi premiado",
+   "motivo": "repetição do parágrafo anterior"
+  },
+  {
+   "id": "henry-king",
+   "onde": "l/1",
+   "antes": "Ele trabalhou com Tyrone Power e Gregory Peck e para a 20th Century Fox.",
+   "depois": "Trabalhou sobretudo com Tyrone Power e Gregory Peck, e para a 20th Century Fox.",
+   "motivo": "tradução incompleta (base: most often)"
+  },
+  {
+   "id": "henry-king",
+   "onde": "l/2",
+   "antes": "por sua contribuição distinta para a arte do cinema.",
+   "depois": "por sua notável contribuição à arte do cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-king",
+   "onde": "f/Local da morte",
+   "antes": "Lago Toluca, Califórnia, EUA",
+   "depois": "Toluca Lake, Califórnia, EUA",
+   "motivo": "nome de bairro (base)"
+  },
+  {
+   "id": "henry-king",
+   "onde": "f/Cônjuge",
+   "antes": "Gypsy Abbott, Ida (died 2001)",
+   "depois": "Gypsy Abbott, Ida",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "l/0",
+   "antes": "considerado o pintor proeminente da época. Na década de 1780, sua marca cerebral de pintura de história marcou uma mudança no gosto de Rococo frivolidade em direção à austeridade clássica,",
+   "depois": "considerado o pintor mais destacado de sua época. Na década de 1780, sua pintura histórica, de feição cerebral, marcou uma mudança de gosto, da frivolidade do rococó para a austeridade clássica,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "l/1",
+   "antes": "Após a queda de Napoleão do poder imperial e o renascimento de Bourbon, David exilou-se em Bruxelas, depois no Reino Unido dos Países Baixos,",
+   "depois": "Após a queda de Napoleão e a restauração dos Bourbon, David exilou-se em Bruxelas, então parte do Reino Unido dos Países Baixos,",
+   "motivo": "tradução errada (then in = então em)"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "l/1",
+   "antes": "do início do século XIX, especialmente na pintura acadêmica do Salon.",
+   "depois": "do início do século 19, especialmente na pintura acadêmica do Salão.",
+   "motivo": "século em arábicos"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/0",
+   "antes": "Ele tinha um tumor facial que impedia seu discurso, e ele sempre estava preocupado com desenho.",
+   "depois": "Tinha um tumor no rosto que lhe dificultava a fala, e vivia absorto no desenho.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/0",
+   "antes": "Logo, ele desejava ser pintor,",
+   "depois": "Logo quis ser pintor,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/0",
+   "antes": "e a moda para Rococo estava dando lugar",
+   "depois": "e a moda do rococó estava dando lugar",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/0",
+   "antes": "que abraçou a reação clássica a Rococó. Lá, David frequentou a Academia Real, baseada no que é hoje o Louvre.",
+   "depois": "adepto da reação clássica ao rococó. Assim, David passou a frequentar a Academia Real, sediada no que é hoje o Louvre.",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/1",
+   "antes": "Todos os anos, a academia premiava um estudante de destaque, o prestigiado Prix de Rome,",
+   "depois": "Todos os anos, a academia concedia a um aluno de destaque o prestigiado Prix de Rome,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/1",
+   "antes": "com Minerva Fighting Mars, Diana e Apollo Killing Niobe's Children e The Death of Seneca, com cada falha supostamente contribuindo para seu rancor contra a instituição. Depois de sua segunda perda em 1772, David entrou em uma greve de fome, que durou dois dias e meio antes que a faculdade o encorajasse a continuar pintando. Confiante de que agora tinha o apoio e apoio necessários para ganhar o prêmio, ele retomou seus estudos com grande zelo - apenas para não ganhar o Prix de Roma novamente no ano seguinte. Finalmente, em 1774, David foi premiado com o Prix de Rome pela força de sua pintura Erasitrato Descobrindo a Causa da Doença de Antíoco, um assunto definido pelos juízes.",
+   "depois": "com quadros sobre o combate de Minerva e Marte, sobre Diana e Apolo matando os filhos de Níobe e sobre a morte de Sêneca; cada fracasso teria aumentado seu rancor contra a instituição. Depois da segunda derrota, em 1772, David fez greve de fome, que durou dois dias e meio, até que os professores o convenceram a continuar pintando. Confiante de que agora tinha o apoio necessário para vencer, retomou os estudos com grande empenho, mas voltou a perder o Prix de Rome no ano seguinte. Por fim, em 1774, ganhou o prêmio com um quadro sobre Erasístrato descobrindo a causa da doença de Antíoco, tema definido pelos juízes.",
+   "motivo": "títulos em inglês, repetição, tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/2",
+   "antes": "Enquanto na Itália, David estudou principalmente as obras de mestres do século XVII,",
+   "depois": "Na Itália, David estudou principalmente as obras de mestres do século 17,",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/2",
+   "antes": "A abordagem histórica e de princípios de Mengs para a representação de assuntos clássicos",
+   "depois": "A abordagem rigorosa e historicamente fiel com que Mengs tratava os temas clássicos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/2",
+   "antes": "sobre escultura antiga por Johann Joachim Winckelmann",
+   "depois": "sobre escultura antiga de Johann Joachim Winckelmann",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/0/2",
+   "antes": "Como parte do Prix de Roma, David percorreu as ruínas recém-escavadas de Pompeia em 1779, o que aprofundou sua crença de que a persistência da cultura clássica era um índice de seu eterno poder conceitual e formal. Durante a viagem, David também estudou os pintores do Renascimento, Rafael fazendo uma impressão profunda e duradoura no jovem artista francês.",
+   "depois": "Como parte do Prix de Rome, David percorreu em 1779 as ruínas recém-escavadas de Pompeia, o que reforçou sua crença de que a permanência da cultura clássica era sinal de sua eterna força conceitual e formal. Durante a viagem, estudou também os pintores do Renascimento; Rafael, em especial, causou impressão profunda e duradoura no jovem artista francês.",
+   "motivo": "nome do prêmio; redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/h",
+   "antes": "Trabalho adiantado.",
+   "depois": "Primeiros trabalhos",
+   "motivo": "título de seção errado (early work)"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "Embora os colegas de David na academia o achassem difícil de se dar bem, eles reconheceram seu gênio.",
+   "depois": "Embora os colegas da academia o achassem de trato difícil, reconheciam seu gênio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "Lá, ele encontrou pessoas prontas para usar sua influência para ele, e ele foi feito um membro oficial da Academia Real.",
+   "depois": "Lá, encontrou pessoas dispostas a usar sua influência a favor dele, e foi admitido como membro da Academia Real.",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "Ele foi elogiado por seus famosos pintores contemporâneos,",
+   "depois": "Foi elogiado pelos pintores famosos da época,",
+   "motivo": "redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "Quando o empreiteiro dos edifícios do rei, M. Pécoul, estava arranjando com David, ele pediu ao artista para se casar com sua filha, Marguerite Charlotte. Esse casamento lhe trouxe dinheiro e, eventualmente, quatro filhos. David tinha cerca de 50 de seus próprios alunos",
+   "depois": "Ao tratar desse arranjo com David, o empreiteiro das obras do rei, Pécoul, pediu ao artista que se casasse com sua filha, Marguerite Charlotte. O casamento lhe trouxe dinheiro e, com o tempo, quatro filhos. David chegou a ter cerca de 50 alunos",
+   "motivo": "falso cognato; redação"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "\"Somente em Roma eu posso pintar Romanos.\"",
+   "depois": "\"Somente em Roma eu posso pintar romanos.\"",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "antes": "foi o vencedor do Prêmio de Roma daquele ano. Em Roma, David pintou seu famoso Juramento dos Horatii, 1784. Nesta peça, o artista faz referência aos valores iluministas enquanto faz alusão ao contrato social de Rousseau. O ideal republicano do general tornou-se o foco central da pintura com os três filhos posicionados em conformidade com o pai. O juramento entre os personagens pode ser lido como um ato de unificação dos homens para a ligação do Estado. A questão dos papéis de gênero também se torna aparente nesta peça, como as mulheres em Horatii contrastam muito o grupo de irmãos. David retrata o pai com as costas para as mulheres, fechando-as fora do juramento. Eles também parecem ser menores em escala e fisicamente isolados das figuras masculinas. A virilidade masculina e a disciplina demonstradas pelas posições rígidas e confiantes dos homens também são severamente contrastadas com a suavidade feminina desmaiada e desmaiada criada na outra metade da composição. Aqui vemos a clara divisão de atributos homem-mulher que confinaram os sexos a papéis específicos sob a doutrina popularizada de Rousseau de \"esferas separadas\".",
+   "depois": "foi o vencedor do Prix de Rome daquele ano. Em Roma, David pintou seu famoso *O Juramento dos Horácios* (1784). Nessa obra, o artista evoca os valores iluministas e alude ao *Contrato social* de Rousseau. O ideal republicano tornou-se o foco central da pintura, com os três filhos alinhados em obediência ao pai. O juramento pode ser lido como um ato de união dos homens em torno do Estado. A questão dos papéis de gênero também aparece na obra: as mulheres contrastam fortemente com o grupo de irmãos. David mostra o pai de costas para elas, excluindo-as do juramento. Elas também parecem menores e fisicamente isoladas das figuras masculinas. A virilidade e a disciplina expressas nas posturas rígidas e confiantes dos homens contrastam com a languidez e o desfalecimento das mulheres, na outra metade da composição. Vê-se ali a nítida divisão de atributos entre homens e mulheres que confinava cada sexo a papéis específicos, segundo a doutrina das \"esferas separadas\", popularizada por Rousseau.",
+   "motivo": "título, gênero trocado, repetição, tradução literal"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "f/Local da morte",
+   "antes": "Bruxelas, Países Baixos Unidos",
+   "depois": "Bruxelas, Reino Unido dos Países Baixos",
+   "motivo": "nome do país"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "f/Conhecido por",
+   "antes": "Juramento dos Horatii (1784)",
+   "depois": "O Juramento dos Horácios (1784)",
+   "motivo": "título em português"
+  },
+  {
+   "id": "joseph-kane",
+   "onde": "l/0",
+   "antes": "Ele é mais conhecido por sua extensa direção e foco em filmes ocidentais.",
+   "depois": "É mais conhecido pelos muitos faroestes que dirigiu.",
+   "motivo": "Western = faroeste"
+  },
+  {
+   "id": "joseph-kane",
+   "onde": "x/0/0",
+   "antes": "co-dirigiu seriados",
+   "depois": "codirigiu seriados",
+   "motivo": "grafia"
+  },
+  {
+   "id": "joseph-kane",
+   "onde": "x/0/0",
+   "antes": "Ele logo se tornou o diretor de cinema ocidental da República.",
+   "depois": "Logo se tornou o principal diretor de faroestes da Republic.",
+   "motivo": "tradução literal (base: top Western director)"
+  },
+  {
+   "id": "joseph-kane",
+   "onde": "f/Ocupação",
+   "antes": "editor de filmes",
+   "depois": "montador",
+   "motivo": "termo"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "l/0",
+   "antes": "Ela é igual a Hera,",
+   "depois": "Equivale a Hera,",
+   "motivo": "redação"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "l/0",
+   "antes": "Bellona, Lucina e Juventas",
+   "depois": "Belona, Lucina e Juventas",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "l/0",
+   "antes": "Sua contraparte etrusca é a Uni,",
+   "depois": "Sua equivalente etrusca é Uni,",
+   "motivo": "redação"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "l/1",
+   "antes": "O aspecto de guerra de Juno",
+   "depois": "O aspecto guerreiro de Juno",
+   "motivo": "redação"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "l/1",
+   "antes": "chamado Aegis. Juno também foi mostrado usando um diadema.",
+   "depois": "chamado égide. Juno também era mostrada com um diadema.",
+   "motivo": "gênero trocado; nome em português"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "x/0/0",
+   "antes": "O nome Juno já foi popularmente pensado para ser ligado a Iove (Jove), originalmente como Diuno e Diove de Diovona.",
+   "depois": "Antigamente, acreditava-se que o nome Juno estivesse ligado a Iove (Jove): as formas originais seriam Diuno e Diove, de Diovona.",
+   "motivo": "tradução literal; ajuste do conferente"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "x/0/0",
+   "antes": "\"heifer\"",
+   "depois": "\"novilha\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "x/0/0",
+   "antes": "depois de ter sido endossada por Georg Wissowa",
+   "depois": "depois de ser endossada por Georg Wissowa",
+   "motivo": "redação"
+  },
+  {
+   "id": "juno-mythology",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "king-of-rome",
+   "onde": "l/0",
+   "antes": "Lúcio Tarquínio Superbus",
+   "depois": "Lúcio Tarquínio, o Soberbo",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "king-of-rome",
+   "onde": "l/1",
+   "antes": "Os reis após Rômulo não eram conhecidos por serem dinastas e nenhuma referência é feita ao princípio hereditário até depois do quinto rei Tarquínio Prisco. Consequentemente, alguns assumiram que a tentativa dos Tarquins de instituir uma monarquia hereditária sobre esta conjectura anterior monarquia eletiva resultou na formação da República.",
+   "depois": "Não se sabe que os reis posteriores a Rômulo tenham formado dinastias, e não há referência ao princípio hereditário antes do quinto rei, Tarquínio Prisco. Por isso, alguns supõem que a tentativa dos Tarquínios de instituir uma monarquia hereditária sobre essa suposta monarquia eletiva anterior levou à formação da República.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "king-of-rome",
+   "onde": "x/0/h",
+   "antes": "Chefe Executivo",
+   "depois": "Chefe do poder executivo",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "king-of-rome",
+   "onde": "x/0/0",
+   "antes": "O império do rei foi mantido para sempre e o protegeu de ser levado a julgamento por suas ações.",
+   "depois": "O rei detinha o imperium por toda a vida, o que o protegia de ser levado a julgamento por seus atos.",
+   "motivo": "tradução errada (imperium ≠ império)"
+  },
+  {
+   "id": "king-of-rome",
+   "onde": "x/0/0",
+   "antes": "Seu poder executivo e seu único imperium lhe permitiu emitir decretos com a força da lei. Além disso, as leis que mantinham os cidadãos a salvo do uso indevido de magistrados que mantinham imperium não existiam durante o tempo dos reis.",
+   "depois": "Seu poder executivo e o fato de ser o único detentor do imperium permitiam-lhe emitir decretos com força de lei. Além disso, as leis que protegiam os cidadãos contra abusos dos magistrados detentores do imperium não existiam no tempo dos reis.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "leo-mccarey",
+   "onde": "l/0",
+   "antes": "incluindo a aclamada sopa de pato, Make Way for Tomorrow, A terrível verdade, Going My Way, Os sinos de St. Mary, Meu filho John, e um caso para lembrar.",
+   "depois": "entre eles os aclamados *Duck Soup*, *Make Way for Tomorrow*, *The Awful Truth*, *O Bom Pastor*, *The Bells of St. Mary's*, *My Son John* e *An Affair to Remember*.",
+   "motivo": "títulos traduzidos literalmente (\"sopa de pato\")"
+  },
+  {
+   "id": "leo-mccarey",
+   "onde": "l/0",
+   "antes": "como sendo \"cultural, histórica ou esteticamente significativo\".",
+   "depois": "por serem \"cultural, histórica ou esteticamente significativos\".",
+   "motivo": "concordância"
+  },
+  {
+   "id": "leo-mccarey",
+   "onde": "l/1",
+   "antes": "Enquanto se concentrava principalmente em comédias de bola de ferro durante a década de 1930, McCarey se voltou para produzir filmes socialmente mais conscientes e abertamente religiosos durante a década de 1940, finalmente encontrando sucesso e aclamação em ambos os gêneros.",
+   "depois": "Depois de se dedicar sobretudo às comédias malucas (screwball) nos anos 1930, McCarey passou a fazer, nos anos 1940, filmes de maior consciência social e abertamente religiosos, e obteve sucesso e aclamação nos dois gêneros.",
+   "motivo": "screwball ≠ bola de ferro"
+  },
+  {
+   "id": "leo-mccarey",
+   "onde": "x/0/0",
+   "antes": "no Cemitério da Santa Cruz em Culver City",
+   "depois": "no Cemitério Holy Cross, em Culver City",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "miletus",
+   "onde": "l/0",
+   "antes": "perto da foz do rio Maeander na atual Turquia. Reconhecido na antiguidade",
+   "depois": "perto da foz do rio Meandro, na atual Turquia. Reconhecida na Antiguidade",
+   "motivo": "nome em português; gênero"
+  },
+  {
+   "id": "miletus",
+   "onde": "l/0",
+   "antes": "servindo como a casa da escola Milesiana com pensadores como Thales, Anaximander e Anaximenes.",
+   "depois": "sendo o berço da escola de Mileto, com pensadores como Tales, Anaximandro e Anaxímenes.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "miletus",
+   "onde": "l/1",
+   "antes": "que apoiava a agricultura próspera e facilitava a ampla atividade comercial.",
+   "depois": "que sustentava uma agricultura próspera e favorecia uma intensa atividade comercial.",
+   "motivo": "redação"
+  },
+  {
+   "id": "miletus",
+   "onde": "l/2",
+   "antes": "incluindo o santuário de Apolo em Didyma, restos do plano de grade distintivo da cidade, e evidências de gestão agrícola e rural de longo prazo.",
+   "depois": "incluindo o santuário de Apolo em Dídima, vestígios do característico traçado em grade da cidade e indícios de um longo manejo agrícola e rural.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "miletus",
+   "onde": "l/2",
+   "antes": "entre as esferas grega, anatólia e posterior persa e romana.",
+   "depois": "entre as esferas grega e anatólia e, mais tarde, persa e romana.",
+   "motivo": "redação"
+  },
+  {
+   "id": "miletus",
+   "onde": "f/Região",
+   "antes": "Região Egeu",
+   "depois": "Região do Egeu",
+   "motivo": "redação"
+  },
+  {
+   "id": "miletus",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Assentamento",
+   "motivo": "falso sentido (settlement)"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "t",
+   "antes": "Olympia, Grécia",
+   "depois": "Olímpia, Grécia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/0",
+   "antes": "Olympia, oficialmente Archaia Olympia, é uma pequena cidade em Elis,",
+   "depois": "Olímpia, oficialmente Archaia Olympia, é uma pequena cidade da Élida,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/0",
+   "antes": "do século VIII aC ao século IV dC. Eles foram restaurados em uma base global em 1894",
+   "depois": "do século 8 a.C. ao século 4 d.C. Os jogos foram restaurados em escala mundial em 1894",
+   "motivo": "século; abreviaturas"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/1",
+   "antes": "Os jogos realizados em seu nome atraíram visitantes de todo o mundo grego como um de um grupo de tais centros \"panhelênicos\", que ajudaram a construir a identidade dos antigos gregos como uma nação. Apesar do nome, não é nem perto do Monte Olimpo, no norte da Grécia, onde os doze Olimpianos, as principais divindades da antiga religião grega, acreditavam viver.",
+   "depois": "Os jogos realizados em sua honra atraíam visitantes de todo o mundo grego; Olímpia era um dos centros \"pan-helênicos\" que ajudaram a construir a identidade dos gregos antigos como povo. Apesar do nome, fica longe do monte Olimpo, no norte da Grécia, onde se acreditava que viviam os doze deuses olímpicos, as principais divindades da religião grega antiga.",
+   "motivo": "frase sem sentido (os deuses \"acreditavam\")"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/2",
+   "antes": "A história antiga registra que Pisa e Elis, outras aldeias da região, disputaram com Olympia para a administração da delegacia, e que Olympia venceu, o que implica que a aldeia não era idêntica à delegacia. A localização putativa da antiga aldeia é a aldeia moderna, que parece ter sido habitada continuamente desde os tempos antigos.",
+   "depois": "A história antiga registra que Pisa e Élida, outras localidades da região, disputaram com Olímpia a administração do recinto sagrado, e que Olímpia venceu, o que indica que a aldeia não se confundia com o santuário. A suposta localização da aldeia antiga é a aldeia moderna, que parece ter sido habitada continuamente desde a Antiguidade.",
+   "motivo": "precinct ≠ delegacia"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/3",
+   "antes": "mais de 760 edifícios significativos",
+   "depois": "mais de 760 edifícios importantes",
+   "motivo": "redação"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/4",
+   "antes": "o Pelopion, túmulo do quase mítico rei Pelops,",
+   "depois": "o Pelópion, túmulo do semilendário rei Pélope,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/4",
+   "antes": "os reis gregos da Guerra de Tróia. O túmulo sugere que ele não pode ter sido totalmente mítico.",
+   "depois": "os reis gregos da Guerra de Troia. O túmulo sugere que ele talvez não tenha sido de todo mítico.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/5",
+   "antes": "Outro local que tem um interesse especial para os antigos e modernos é o estádio. É basicamente um campo com linhas de início e fim marcadas por um freio transversal. Os atletas entraram sob um arco de um corredor abobadado no início. Os espectadores sentavam-se principalmente nos flancos inclinados do campo. O comprimento deste campo tornou-se o estádio padrão, uma antiga unidade de distância grega, que aparece em todos os geógrafos. O estádio foi ressuscitado para uso olímpico sem alteração intencional da topografia antiga. Estandes temporários são facilmente erguidos e desmontados.",
+   "depois": "Outro local de especial interesse, para antigos e modernos, é o estádio. É basicamente um campo com linhas de largada e de chegada marcadas por meios-fios transversais. Os atletas entravam, junto à largada, por um arco num corredor abobadado. Os espectadores sentavam-se sobretudo nos taludes laterais do campo. O comprimento desse campo tornou-se o padrão do estádio, antiga unidade grega de distância que aparece em todos os geógrafos. O estádio voltou a ser usado em provas olímpicas sem alteração proposital da topografia antiga; arquibancadas temporárias são facilmente montadas e desmontadas.",
+   "motivo": "curb ≠ freio; tempos verbais"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/6",
+   "antes": "Os primeiros grandes jogos no estádio Olympia foram ditos ter ocorrido na década de 720 a.C.. Estes jogos antigos de prestígio foram realizados durante o festival de Zeus. Olympia era um santuário, mas estava dentro do estado independente de Elis, e como os Eleans gerenciavam os jogos, às vezes havia preconceito.",
+   "depois": "Diz-se que os primeiros grandes jogos no estádio de Olímpia ocorreram na década de 720 a.C. Esses prestigiosos jogos antigos eram realizados durante o festival de Zeus. Olímpia era um santuário, mas ficava dentro do Estado independente da Élida, e, como os habitantes da Élida administravam os jogos, às vezes havia parcialidade.",
+   "motivo": "tradução literal; inglês"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/6",
+   "antes": "ou mesmo em Olympia.",
+   "depois": "ou mesmo em Olímpia.",
+   "motivo": "nome"
+  },
+  {
+   "id": "olympia-greece",
+   "onde": "l/7",
+   "antes": "A aldeia atende o sítio arqueológico adjacente ao sudeste. O rio Kladeos forma a fronteira ocidental do local. Os visitantes passam pela ponte para se encontrarem na frente do portão principal. Visitar o local completo requer uma caminhada extensa. Escavações estão muitas vezes em andamento lá. Artefatos móveis do local estão alojados em um dos três museus do local.",
+   "depois": "A aldeia presta serviços ao sítio arqueológico vizinho, a sudeste. O rio Kládeos forma o limite ocidental do sítio. Os visitantes atravessam uma ponte e chegam diante do portão principal. Percorrer o sítio inteiro exige uma longa caminhada, e muitas vezes há escavações em andamento. A maior parte dos objetos encontrados ali está guardada em um dos três museus do sítio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "l/0",
+   "antes": "(nascido Gaius Caecilius ou Gaius Caecilius Cilo; 61 -), mais conhecido em inglês como Plínio, o Jovem, era um advogado, autor e magistrado da Roma Antiga.",
+   "depois": "(nascido Gaius Caecilius ou Gaius Caecilius Cilo; 61 – c. 113), mais conhecido como Plínio, o Jovem, foi um advogado, escritor e magistrado da Roma Antiga.",
+   "motivo": "data cortada; redação"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "l/1",
+   "antes": "e que são de algum valor histórico. Estas incluem 121 cartas oficiais dirigidas ao Imperador Trajano (reinou entre 98 e 17). Alguns são dirigidos",
+   "depois": "e que têm valor histórico. Entre elas estão 121 cartas oficiais dirigidas ao imperador Trajano (que reinou de 98 a 117). Algumas são dirigidas",
+   "motivo": "data errada; gênero"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "l/1",
+   "antes": "entre o escritório imperial e os governadores provinciais.",
+   "depois": "entre o governo imperial e os governadores das províncias.",
+   "motivo": "falso cognato (office)"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "l/2",
+   "antes": "Plínio subiu através de uma série de escritórios civis e militares, o cursus honorum. Ele era amigo do historiador Tácito e poderia ter empregado o biógrafo Suetônio em sua equipe. Plínio também entrou em contato com outros homens conhecidos do período, incluindo os filósofos Artemidorus e Eufrates,",
+   "depois": "Plínio percorreu uma série de cargos civis e militares, o cursus honorum. Era amigo do historiador Tácito e talvez tenha empregado o biógrafo Suetônio em sua equipe. Também conviveu com outros homens conhecidos da época, entre eles os filósofos Artemidoro e Eufrates,",
+   "motivo": "falso cognato (office); nomes"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origem",
+   "motivo": "título de seção (background)"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "x/0/0",
+   "antes": "Ele era neto do senador e proprietário de terras Gaius Caecilius, reverenciado seu tio, que nessa época era extremamente famoso em todo o Império Romano por causa de sua inteligência, e forneceu esboços de como seu tio trabalhava na Naturalis Historia.",
+   "depois": "Era neto do senador e proprietário de terras Gaius Caecilius. Venerava o tio, então famosíssimo em todo o Império Romano pela inteligência, e deixou descrições de como ele trabalhava na *Naturalis Historia*.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "f/Nascimento",
+   "antes": "AD 61",
+   "depois": "61 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "f/Morte",
+   "antes": "c. AD 113 (aged c. 52)",
+   "depois": "c. 113 d.C. (cerca de 52 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "f/Ocupação",
+   "antes": "Político, juiz, autor",
+   "depois": "Político, juiz, escritor",
+   "motivo": "redação"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "f/Obras notáveis",
+   "antes": "Epistulae",
+   "depois": "Epistulae (Cartas)",
+   "motivo": "título"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/0",
+   "antes": "pelo escritor judeu Philo de Alexandria como um composto das palavras gregas é (lit: \"muitos\") e é (lit: \"deus\") para discutir com os gregos, embora tenha sido nos tempos modernos re-popularizado por Jean Bodin no século XVI",
+   "depois": "pelo escritor judeu Fílon de Alexandria, a partir das palavras gregas poly (\"muitos\") e theos (\"deus\"), em suas discussões com os gregos; nos tempos modernos, foi popularizado de novo por Jean Bodin no século 16",
+   "motivo": "lixo de código; nome; século"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/1",
+   "antes": "que podem ter seitas religiosas e rituais dedicados a elas.",
+   "depois": "que podem ter cultos e rituais próprios.",
+   "motivo": "falso sentido (seitas)"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/1",
+   "antes": "ou como emanações de uma divindade maior ou ser transcendental absoluto (como na teologia monista), em ambos os casos manifestando imanentemente na natureza (como na teologia panenteísta e panteísta).",
+   "depois": "ou como emanações de uma divindade maior ou de um princípio absoluto transcendente (como nas teologias monistas), que se manifesta de forma imanente na natureza (como nas teologias panenteístas e panteístas).",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/2",
+   "antes": "Politeístas não adoram exclusivamente todas as divindades igualmente.",
+   "depois": "Os politeístas nem sempre adoram todas as divindades da mesma forma.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/3",
+   "antes": "O Alcorão, central ao Islã, denuncia explicitamente o politeísmo, embora haja certamente evidências que sugerem que a Bíblia hebraica,",
+   "depois": "O Alcorão, central no islã, condena explicitamente o politeísmo, e há indícios de que a Bíblia hebraica,",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/4",
+   "antes": "Caso contrário, ainda há alguns aspectos dualistas, como Satanás, e aspectos politeístas, como santos. São Brigid é de fato Brigit, a deusa principal da Irlanda Celta. Está bem documentado ao longo da história,",
+   "depois": "O politeísmo está bem documentado ao longo da história,",
+   "motivo": "frases soltas e afirmação controversa cortadas"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/4",
+   "antes": "como a antiga religião grega e antiga religião romana,",
+   "depois": "como as religiões grega e romana antigas,",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/5",
+   "antes": "o xintoísta, a Santéría,",
+   "depois": "o xintoísmo, a santeria,",
+   "motivo": "termo errado"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/6",
+   "antes": "crença \"Hindu\" padronizada; \"Hinduismo\" é melhor descrito",
+   "depois": "crença \"hindu\" padronizada; \"hinduísmo\" é mais bem descrito",
+   "motivo": "grafia"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/7",
+   "antes": "Vedanta, a escola mais dominante do hinduísmo, oferece uma combinação de panteísmo / panteísmo e politeísmo,",
+   "depois": "O Vedanta, escola predominante do hinduísmo, oferece uma combinação de panteísmo/panenteísmo e politeísmo,",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "polytheism",
+   "onde": "l/7",
+   "antes": "com aqueles que não sabem desses conceitos adorando suas próprias divindades como o deus supremo.",
+   "depois": "enquanto os que desconhecem esses conceitos adoram cada qual suas próprias divindades como o deus supremo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/0/h",
+   "antes": "Politeísmo suave vs. politeísmo duro",
+   "depois": "Politeísmo suave e politeísmo duro",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/0/1",
+   "antes": "Politeísmo \"macio\" é a crença de que diferentes deuses podem ser arquétipos psicológicos, personificações de forças naturais, ou como sendo um deus essencial",
+   "depois": "O politeísmo \"suave\" é a crença de que diferentes deuses podem ser arquétipos psicológicos, personificações de forças naturais ou um único deus essencial",
+   "motivo": "termo inconsistente; redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/0/1",
+   "antes": "por povos germânicos, gregos e índicos, respectivamente)",
+   "depois": "por povos germânicos, gregos e indianos, respectivamente)",
+   "motivo": "termo"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/0/2",
+   "antes": "Politeísmo \"Duro\" é a crença",
+   "depois": "O politeísmo \"duro\" é a crença",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/0/2",
+   "antes": "rejeitam a idéia",
+   "depois": "rejeitam a ideia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/1/0",
+   "antes": "que podem incluir ancestrais, demônios, wights e outros.",
+   "depois": "que podem incluir antepassados, demônios, seres do folclore e outros.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/1/0",
+   "antes": "não implica que todos são adorados.",
+   "depois": "não implica que todos sejam adorados.",
+   "motivo": "modo verbal"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/2/0",
+   "antes": "Tipos de divindades frequentemente encontradas no politeísmo podem incluir: * Deus criador * Herói da cultura * Deidade da morte (ctônica) * Deidade da vida-morte-renascimento * Deidade do amor * Deusa mãe * Deidade política (como um rei ou imperador) * Deidade do céu (celestial) * Deidade solar * Deidade do trapaceiro * Deidade da água * Deidade lunar * Deidades da música, artes, ciência, agricultura ou outros empreendimentos",
+   "depois": "Entre os tipos de divindade frequentes no politeísmo estão o deus criador, o herói civilizador, a divindade da morte (ctônica), a divindade da vida, morte e renascimento, a divindade do amor, a deusa-mãe, a divindade política (como um rei ou imperador), a divindade do céu (celeste), a divindade solar, a divindade trapaceira, a divindade da água, a divindade lunar e as divindades da música, das artes, da ciência, da agricultura ou de outras atividades.",
+   "motivo": "lista despejada"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/3/0",
+   "antes": "que se acredita ter sido uma religião essencialmente numenicista naturalista. Um exemplo de uma noção religiosa deste passado compartilhado é o conceito de di ws,",
+   "depois": "que teria sido uma religião essencialmente naturalista, voltada para forças divinas da natureza. Um exemplo de noção religiosa desse passado comum é o conceito de *dyēws,",
+   "motivo": "termo inexistente; lixo; ajuste do conferente"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/4/0",
+   "antes": "Bem conhecidos panteões politeístas históricos incluem",
+   "depois": "Entre os panteões politeístas históricos mais conhecidos estão",
+   "motivo": "redação"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/4/0",
+   "antes": "os Æsir e Vanir nórdicos, os Yoruba Orisha e os deuses astecas.",
+   "depois": "os Æsir e os Vanir nórdicos, os orixás iorubás e os deuses astecas.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "polytheism",
+   "onde": "x/5/0",
+   "antes": "O esquema clássico na Grécia Antiga dos Doze Olimpianos (os Doze Canônicos de arte e poesia) eram: Zeus, Hera, Poseidon, Atena, Ares, Deméter, Apolo, Ártemis, Hefesto, Afrodite, Hermes e Hestia. Embora se sugira que Hestia se demitiu quando Dionísio foi convidado para o Monte Olimpo, isso é uma questão de controvérsia. Robert Graves cita duas fontes que obviamente não sugerem que Hestia tenha se rendido, embora ele sugira que ela tenha feito. Hades foi muitas vezes excluído porque ele morava no submundo. Todos os deuses tinham um poder. Havia, no entanto, uma grande quantidade de fluidez sobre quem foi contado entre seu número na antiguidade.",
+   "depois": "No esquema clássico da Grécia Antiga, os doze deuses olímpicos (os doze canônicos da arte e da poesia) eram Zeus, Hera, Posêidon, Atena, Ares, Deméter, Apolo, Ártemis, Hefesto, Afrodite, Hermes e Héstia. Há quem diga que Héstia cedeu seu lugar quando Dionísio foi convidado ao monte Olimpo, mas isso é controverso. Robert Graves cita duas fontes que claramente não indicam que Héstia tenha cedido o lugar, embora ele próprio sugira que sim. Hades costumava ficar de fora, por morar no mundo subterrâneo. Cada deus tinha um poder. Na Antiguidade, porém, variava bastante quem era contado entre eles.",
+   "motivo": "tradução literal; nomes"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/0",
+   "antes": "A dinastia ptolomaica (Ptolomaioi), também conhecida como a dinastia Lagid (Lagidai; após o pai de Ptolomeu I, Lagus), foi uma casa real grega macedônia que o Reino Ptolomaico baseado no Egito durante o período helenístico. Reinou de Alexandria por 275 anos, o Ptolemaico foi a mais longa e última dinastia do antigo Egito de 305 a.C. até sua incorporação na República Romana em 30 a.C..",
+   "depois": "A dinastia ptolemaica (Ptolemaioi), também chamada dinastia lágida (Lagidai, por causa de Lagos, pai de Ptolomeu I), foi uma casa real greco-macedônia que governou o Reino Ptolemaico, sediado no Egito, durante o período helenístico. Reinando a partir de Alexandria por 275 anos, de 305 a.C. até a incorporação do Egito à República Romana em 30 a.C., foi a mais longa e a última dinastia do Egito antigo.",
+   "motivo": "frase sem verbo; redação"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/1",
+   "antes": "um dos somatófilas (companheiros de guarda-costas) de Alexandre, o Grande,",
+   "depois": "um dos somatofílaces (guarda-costas pessoais) de Alexandre, o Grande,",
+   "motivo": "termo errado"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/1",
+   "antes": "ele se declarou Faraó Ptolomeu I, mais tarde conhecido como Sōtēr \"Salvador\".",
+   "depois": "proclamou-se faraó com o nome de Ptolomeu I, mais tarde chamado Sóter (\"Salvador\").",
+   "motivo": "redação"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/1",
+   "antes": "adotando os títulos egípcios e iconografia,",
+   "depois": "adotando títulos e iconografia egípcios,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/2",
+   "antes": "a dinastia ptolemaica finalmente adotou a prática de endogamia, incluindo o casamento entre irmãos; isso não começou a sério até quase um século na história da dinastia.",
+   "depois": "a dinastia ptolemaica acabou adotando a endogamia, inclusive o casamento entre irmãos, prática que só se firmou quase um século depois do início da dinastia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/2",
+   "antes": "enquanto as rainhas regnantes eram chamadas de Cleópatra, Arsinoe ou Berenice.",
+   "depois": "enquanto as rainhas reinantes se chamavam Cleópatra, Arsínoe ou Berenice.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/2",
+   "antes": "conhecida por seu papel nas batalhas políticas romanas",
+   "depois": "conhecida por seu papel nas disputas políticas romanas",
+   "motivo": "redação"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/2",
+   "antes": "marcou o fim do domínio ptolomaico no Egito.",
+   "depois": "marcou o fim do domínio ptolemaico no Egito.",
+   "motivo": "grafia uniforme"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "l/0",
+   "antes": "Ele é considerado uma figura duradoura da era New Hollywood, conhecido por dirigir filmes subversivos e satíricos com diálogos e elencos.",
+   "depois": "É considerado uma figura marcante da era da Nova Hollywood, conhecido por filmes subversivos e satíricos, com diálogos sobrepostos e grandes elencos.",
+   "motivo": "frase cortada (base: overlapping dialogue and ensemble casts)"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "l/0",
+   "antes": "um Emmy Primetime, um David di Donatello Award e um Globo de Ouro, bem como indicações para sete prêmios da Academia competitivos.",
+   "depois": "um Emmy, um Prêmio David di Donatello e um Globo de Ouro, além de sete indicações ao Oscar.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "l/1",
+   "antes": "Altman foi indicado a cinco Oscars de Melhor Diretor pela comédia de guerra M*A*S*H (1970), o filme musical Nashville (1975), a sátira de Hollywood The Player (1992), a comédia sombria Short Cuts (1993) e o mistério do assassinato Gosford Park (2001). Ele também é conhecido por dirigir Brewster McCloud (1970), McCabe & Mrs. Miller (1971), The Long Goodbye (1973), California Split (1974), Thieves Like Us (1974), 3 Women (1977), A Wedding (1978), Popeye (1980), Secret Honor (1984), The Company (2003), e A Prairie Home Companion (2006).",
+   "depois": "Altman foi indicado cinco vezes ao Oscar de melhor diretor: pela comédia de guerra *MASH* (1970), pelo musical *Nashville* (1975), pela sátira de Hollywood *The Player* (1992), pela comédia sombria *Short Cuts* (1993) e pelo filme de mistério *Gosford Park* (2001). Também dirigiu *Brewster McCloud* (1970), *McCabe & Mrs. Miller* (1971), *The Long Goodbye* (1973), *California Split* (1974), *Thieves Like Us* (1974), *3 Women* (1977), *A Wedding* (1978), *Popeye* (1980), *Secret Honor* (1984), *The Company* (2003) e *A Prairie Home Companion* (2006).",
+   "motivo": "títulos; tradução literal (\"mistério do assassinato\")"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "l/2",
+   "antes": "Também conhecido por seu trabalho na televisão, ele dirigiu a minissérie política da HBO Tanner '88 (1988) para o qual ele ganhou o Prêmio Emmy Primetime de Melhor Direção para uma Série Dramática. Ele também dirigiu o filme da HBO The Laundromat (1985). No palco, ele dirigiu o renascimento da Broadway da peça Ed Graczyk Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean (1981) e mais tarde o filme de 1982 com o mesmo nome. Ele dirigiu o renascimento do West End da penúltima peça de Arthur Miller, Resurrection Blues (2006).",
+   "depois": "Também conhecido por seu trabalho na televisão, dirigiu a minissérie política da HBO *Tanner '88* (1988), pela qual ganhou o Emmy de melhor direção em série dramática. Dirigiu ainda o telefilme da HBO *The Laundromat* (1985). No teatro, dirigiu na Broadway uma remontagem da peça *Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean*, de Ed Graczyk (1981), e depois o filme homônimo de 1982. Em Londres, dirigiu no West End uma remontagem de *Resurrection Blues*, penúltima peça de Arthur Miller (2006).",
+   "motivo": "\"renascimento\" (revival); títulos; redação; ajuste do conferente; ajuste do conferente"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "l/3",
+   "antes": "Seus filmes M*A*S*H, McCabe & Mrs. Miller, The Long Goodbye e Nashville foram selecionados",
+   "depois": "Seus filmes *MASH*, *McCabe & Mrs. Miller*, *The Long Goodbye* e *Nashville* foram selecionados",
+   "motivo": "títulos"
+  },
+  {
+   "id": "robert-altman",
+   "onde": "f/Ocupação",
+   "antes": "produtor de filmes",
+   "depois": "produtor",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "l/0",
+   "antes": "foi um ator e cantor de cinema e televisão americano que foi um dos homens mais populares de sua época.",
+   "depois": "foi um ator e cantor americano de cinema e televisão, um dos galãs mais populares de sua época.",
+   "motivo": "tradução incompleta (leading men)"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "l/1",
+   "antes": "Taylor começou sua carreira em filmes em 1934, quando assinou com Metro-Goldwyn-Mayer. Ele ganhou seu primeiro papel de liderança no ano seguinte em Magnificent Obsession. Sua popularidade aumentou durante o final dos anos 1930 e 1940 com aparições em Camille (1936), A Yank at Oxford (1938), Waterloo Bridge (1940) e Bataan (1943). Durante a Segunda Guerra Mundial, ele serviu nas Forças Aéreas Navais dos Estados Unidos, onde trabalhou como instrutor de voo e apareceu em filmes instrucionais. De 1959 a 1962, ele estrelou a série de televisão The Detectives Starring Robert Taylor. Em 1966, ele assumiu o cargo de anfitrião de seu amigo Ronald Reagan na série Dias do Vale da Morte.",
+   "depois": "Taylor começou a carreira no cinema em 1934, quando assinou contrato com a Metro-Goldwyn-Mayer. Ganhou seu primeiro papel principal no ano seguinte, em *Sublime Obsessão*. Sua popularidade cresceu no fim dos anos 1930 e nos anos 1940, com filmes como *A Dama das Camélias* (1936), *Um Ianque em Oxford* (1938), *A Ponte de Waterloo* (1940) e *A Patrulha de Bataan* (1943). Durante a Segunda Guerra Mundial, serviu na aviação naval dos Estados Unidos, onde foi instrutor de voo e atuou em filmes de instrução. De 1959 a 1962, estrelou a série de televisão *The Detectives Starring Robert Taylor*. Em 1966, substituiu o amigo Ronald Reagan como apresentador da série *Death Valley Days*.",
+   "motivo": "títulos; tradução literal (\"anfitrião\")"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "l/2",
+   "antes": "Casou com a atriz Ursula Thiess em 1954, e tiveram dois filhos. Um fumante de cadeia,",
+   "depois": "Casou-se com a atriz Ursula Thiess em 1954, com quem teve dois filhos. Fumante inveterado,",
+   "motivo": "tradução literal (chain smoker)"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "x/0/0",
+   "antes": "Depois de namorar com ela por três anos,",
+   "depois": "Depois de três anos de namoro,",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "x/0/0",
+   "antes": "A esposa de Zeppo Marx, Marion, era a matrona de honra de Stanwyck. O pai substituto de Stanwyck, ele era marido de Millie, e o assistente pessoal, Buck Mack, era o padrinho de Taylor.",
+   "depois": "Marion, mulher de Zeppo Marx, foi madrinha de Stanwyck. O padrinho de Taylor foi o artista de vaudeville Buck Mack, marido de Millie, irmã de Stanwyck, que fazia as vezes de pai e de assistente pessoal da atriz.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "robert-taylor",
+   "onde": "x/0/0",
+   "antes": "Durante o casamento, o filho adotivo de Stanwyck de seu casamento anterior com Frank Fay, Anthony \"Tony\" Dion, morava com eles.",
+   "depois": "Durante o casamento, morou com eles Anthony \"Tony\" Dion, filho adotivo de Stanwyck do casamento anterior com Frank Fay.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-dictator",
+   "onde": "l/0",
+   "antes": "Ele recebeu todos os poderes do Estado, subordinando os outros magistrados, cônsules incluídos, com o propósito específico de resolver essa questão, e apenas essa questão, e depois dispensando esses poderes imediatamente.",
+   "depois": "Recebia todos os poderes do Estado, acima dos outros magistrados, cônsules incluídos, com o propósito específico de resolver essa questão, e apenas ela, devendo depois abrir mão desses poderes imediatamente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-dictator",
+   "onde": "l/1",
+   "antes": "Um ditador ainda era controlado e responsável durante seu mandato: o Senado ainda exercia alguma autoridade de supervisão, e os direitos dos tribunos plebeus de vetar suas ações ou do povo de apelá-los eram mantidos. A extensão do mandato de um ditador controlava estritamente os fins para os quais seus poderes poderiam ser direcionados. Os ditadores também eram - pelo menos em alguns casos - responsáveis pela acusação depois que seus termos foram concluídos.",
+   "depois": "Ainda assim, o ditador estava sujeito a controle e prestava contas durante o mandato: o Senado mantinha alguma autoridade de supervisão, e continuavam valendo o direito dos tribunos da plebe de vetar seus atos e o do povo de recorrer contra eles. O alcance do mandato limitava estritamente os fins a que seus poderes podiam ser aplicados. Os ditadores também podiam, ao menos em alguns casos, ser processados depois de terminado o mandato.",
+   "motivo": "tradução literal (liable to prosecution)"
+  },
+  {
+   "id": "roman-dictator",
+   "onde": "l/2",
+   "antes": "mas a magistratura então entrou em suspensão por mais de um século. Mais tarde, foi revivido de forma significativamente modificada, primeiro por Sula entre 82 e 79 a.C. e depois por César entre 49 e 44 a.C., que se tornou pouco antes de sua morte.",
+   "depois": "mas depois o cargo ficou sem uso por mais de um século. Mais tarde, foi revivido em forma bem modificada, primeiro por Sula, entre 82 e 79 a.C., e depois por Júlio César, entre 49 e 44 a.C., que pouco antes de morrer se tornou ditador perpétuo.",
+   "motivo": "frase cortada (base: dictator perpetuo)"
+  },
+  {
+   "id": "roman-dictator",
+   "onde": "l/2",
+   "antes": "o escritório foi formalmente abolido",
+   "depois": "o cargo foi formalmente abolido",
+   "motivo": "falso cognato (office)"
+  },
+  {
+   "id": "roman-dictator",
+   "onde": "x/0/0",
+   "antes": "O propósito da ditadura era devolver Roma ao status quo antes que surgisse alguma ameaça. A ditadura existia para \"eliminar o que quer que tivesse surgido que estava fora dos limites e depois eliminar-se para que o funcionamento normal do governo comum\" pudesse ser retomado.",
+   "depois": "O propósito da ditadura era devolver Roma à situação anterior ao surgimento de alguma ameaça. A ditadura existia para \"eliminar o que tivesse surgido fora dos limites e depois eliminar a si mesma\", para que o funcionamento normal do governo pudesse ser retomado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "l/0",
+   "antes": "Contrasta com falsidade ou deturpação que não se alinha com o mundo.",
+   "depois": "Opõe-se à falsidade, isto é, a representações que não correspondem ao mundo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "l/0",
+   "antes": "Está intimamente relacionado com a veracidade, uma virtude associada à honestidade, e com a semelhança com a verdade, uma característica de teorias que se aproximam da verdade.",
+   "depois": "Está intimamente relacionada à veracidade, virtude associada à honestidade, e à verossimilhança, característica de teorias que se aproximam da verdade.",
+   "motivo": "gênero; termo (verisimilitude)"
+  },
+  {
+   "id": "verdade",
+   "onde": "l/1",
+   "antes": "é meramente entender o papel linguístico da palavra expressões verdadeiras e semelhantes.",
+   "depois": "é apenas entender o papel linguístico da palavra \"verdadeiro\" e de expressões semelhantes.",
+   "motivo": "palavra faltando"
+  },
+  {
+   "id": "verdade",
+   "onde": "l/1",
+   "antes": "como o paradoxo mentiroso. Há também discussões sobre a existência de valores adicionais da verdade além de verdadeiros e falsos e sobre a possibilidade de lacunas de valor da verdade que não têm valor da verdade.",
+   "depois": "como o paradoxo do mentiroso. Discute-se também a existência de outros valores de verdade além de verdadeiro e falso, e a possibilidade de lacunas de valor de verdade, isto é, afirmações que não têm valor de verdade.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "verdade",
+   "onde": "l/2",
+   "antes": "incluindo a priori, verdades morais, estéticas, religiosas e científicas.",
+   "depois": "como as verdades a priori, morais, estéticas, religiosas e científicas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/0/0",
+   "antes": "conformidade com fatos ou de acordo com a realidade.",
+   "depois": "conformidade com os fatos ou concordância com a realidade.",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/0/1",
+   "antes": "Ele age como um objetivo de investigação ao decidir o que acreditar e como um padrão para a conduta correta, respondendo a como as coisas realmente são.",
+   "depois": "Serve de objetivo da investigação, quando se decide em que acreditar, e de padrão para a conduta correta, em sintonia com o modo como as coisas realmente são.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/0/1",
+   "antes": "A verdade é tipicamente considerada como um valor positivo,",
+   "depois": "A verdade costuma ser considerada um valor positivo,",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/0/2",
+   "antes": "A palavra verdade vem do inglês antigo truowth, que significa. Ele entrou em inglês moderno através do termo inglês médio trewthe.",
+   "depois": "A palavra inglesa truth vem do inglês antigo trēowth, que significava \"fidelidade\", e chegou ao inglês moderno pelo termo do inglês médio trewthe.",
+   "motivo": "frase cortada; corrigido pela base"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/1/0",
+   "antes": "compostas de cordas de palavras, como \"Está chovendo em Nairobi\".",
+   "depois": "compostas de sequências de palavras, como \"Está chovendo em Nairóbi\".",
+   "motivo": "tradução literal (strings)"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/1/1",
+   "antes": "Eles estabelecem uma ligação direta",
+   "depois": "Elas estabelecem uma ligação direta",
+   "motivo": "gênero"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/1/2",
+   "antes": "Monismo sobre a verdade é a visão de que há apenas um único tipo de portador da verdade, enquanto o pluralismo aceita tipos diferentes. Alguns identificam um tipo como primário e explicam os valores da verdade dos portadores da verdade secundária em termos dela. Por exemplo, uma proposta reduz a verdade das crenças a sentenças,",
+   "depois": "O monismo sobre a verdade é a visão de que há um único tipo de portador de verdade, enquanto o pluralismo aceita tipos diferentes. Alguns consideram um dos tipos primário e explicam a partir dele os valores de verdade dos portadores secundários. Por exemplo, uma proposta reduz a verdade das crenças à das sentenças,",
+   "motivo": "redação"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/2/h",
+   "antes": "Truthmakers e condições da verdade",
+   "depois": "Fazedores de verdade e condições de verdade",
+   "motivo": "inglês"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/2/0",
+   "antes": "Várias teorias dependem do conceito de verdadeiros criadores como contraparte dos portadores da verdade. Um verdadeiro fazedor de verdade é uma entidade real cuja existência torna um verdadeiro portador de verdade, estabelecendo uma ligação entre a linguagem ou o pensamento e o mundo. Por exemplo, uma cenoura laranja poderia agir como um verdadeiro fabricante da frase \"a cenoura é laranja\". Os verdadeiros criadores são frequentemente tratados como condições suficientes: a existência de um verdadeiro criador é suficiente para que a sentença seja verdadeira, independentemente de outros fatores. Filósofos discutem quais entidades funcionam como verdadeiros criadores, com candidatos incluindo fatos ou estados de coisas, tropos e objetos particulares.",
+   "depois": "Várias teorias recorrem ao conceito de fazedor de verdade (truthmaker), contraparte do portador de verdade. Um fazedor de verdade é uma entidade real cuja existência torna verdadeiro um portador de verdade, estabelecendo uma ligação entre a linguagem ou o pensamento e o mundo. Por exemplo, uma cenoura laranja poderia ser o fazedor de verdade da frase \"a cenoura é laranja\". Os fazedores de verdade costumam ser tratados como condições suficientes: sua existência basta para que a sentença seja verdadeira, independentemente de outros fatores. Os filósofos discutem quais entidades funcionam como fazedores de verdade; entre os candidatos estão fatos ou estados de coisas, tropos e objetos particulares.",
+   "motivo": "tradução absurda (\"verdadeiros criadores\")"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/2/1",
+   "antes": "Os verdadeiros criadores estão intimamente relacionados com as condições da verdade, que são formas ou circunstâncias sob as quais uma declaração é verdadeira. As condições da verdade especificam como o mundo deve ser para que uma declaração seja verdadeira. Por exemplo, uma condição da verdade da frase \"está chovendo\" é que as gotas de chuva estão caindo. As condições da verdade são frequentemente tratadas como condições necessárias: se uma condição da verdade não se obtém, então a sentença não pode ser verdadeira, independentemente de outros fatores. Uma motivação fundamental para os criadores da verdade e as condições da verdade é a ideia de que a verdade depende da realidade: a verdade não é uma convenção de livre flutuação, mas está ancorada em como as coisas são.",
+   "depois": "Os fazedores de verdade estão intimamente ligados às condições de verdade, que são as circunstâncias em que uma afirmação é verdadeira. As condições de verdade especificam como o mundo deve ser para que uma afirmação seja verdadeira. Por exemplo, uma condição de verdade da frase \"está chovendo\" é que gotas de chuva estejam caindo. As condições de verdade costumam ser tratadas como condições necessárias: se uma delas não se cumpre, a sentença não pode ser verdadeira, independentemente de outros fatores. Uma motivação fundamental para as noções de fazedor de verdade e de condição de verdade é a ideia de que a verdade depende da realidade: não é uma convenção arbitrária, mas está ancorada no modo como as coisas são.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/3/h",
+   "antes": "Outros.",
+   "depois": "Veracidade",
+   "motivo": "título de seção sem sentido"
+  },
+  {
+   "id": "verdade",
+   "onde": "x/3/0",
+   "antes": "A verdade é uma virtude associada à honestidade e consistência entre as palavras, crenças e comportamento. Está intimamente relacionado a falar a verdade, mas difere em alguns aspectos-chave. Por exemplo, se uma pessoa afirma sinceramente uma crença, ela pode ser verdadeira mesmo que a crença seja falsa. Por outro lado, alguém pode dizer uma verdade com a intenção de enganar, ou um mentiroso pode acidentalmente dizer uma verdade. Em ambos os casos, a verdade sozinha é insuficiente para a veracidade. A verdade contrasta com engano e desonestidade. Mentir ocorre quando um orador intencionalmente diz algo que acredita ser falso. Bullshitting é um fenômeno relacionado em que um orador é indiferente à verdade ou falsidade, por exemplo, porque eles só se preocupam em persuadir ou manipular seu público. Verdade, um termo semelhante, refere-se à tendência de priorizar intuição e sentimentos gut sobre a evidência e análise racional. Seu significado se sobrepõe ao termo pós-verdade, que denota situações em que a opinião pública é moldada pelo apelo às emoções, em vez de fatos objetivos. A decepção também pode assumir formas não verbais, como fotografias editadas, deepfakes e conteúdo gerado por IA destinado a enganar ou fabricar eventos.",
+   "depois": "A veracidade é uma virtude associada à honestidade e à coerência entre palavras, crenças e comportamento. Está intimamente ligada a dizer a verdade, mas difere disso em alguns pontos-chave. Por exemplo, quem afirma sinceramente uma crença é veraz mesmo que a crença seja falsa. Por outro lado, alguém pode dizer uma verdade com a intenção de enganar, ou um mentiroso pode dizer uma verdade por acaso. Nos dois casos, dizer a verdade não basta para haver veracidade. A veracidade se opõe ao engano e à desonestidade. Mentir é dizer intencionalmente algo que se acredita ser falso. O chamado bullshitting (algo como \"conversa fiada\") é um fenômeno relacionado, em que quem fala é indiferente à verdade ou à falsidade, por exemplo porque só quer persuadir ou manipular seu público. A truthiness, termo semelhante, é a tendência a dar prioridade à intuição e ao instinto sobre as evidências e a análise racional. Seu sentido se aproxima do de pós-verdade, que designa situações em que a opinião pública é moldada pelo apelo às emoções, e não por fatos objetivos. O engano também pode assumir formas não verbais, como fotografias editadas, deepfakes e conteúdo gerado por IA feito para enganar ou fabricar eventos.",
+   "motivo": "truthfulness = veracidade; falso cognato (decepção); inglês"
+  },
+  {
+   "id": "william-farnum",
+   "onde": "l/0",
+   "antes": "Ele era uma estrela do cinema mudo americano, e ele se tornou um dos atores mais bem pagos durante este tempo.",
+   "depois": "Foi astro do cinema mudo americano e um dos atores mais bem pagos da época.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-farnum",
+   "onde": "x/0/1",
+   "antes": "Um dos três irmãos, Farnum cresceu em uma família de atores. Ele fez sua estréia como ator aos 10 anos em Richmond, Virgínia, em uma produção de Júlio César,",
+   "depois": "Um de três irmãos, Farnum cresceu numa família de atores. Estreou aos 10 anos em Richmond, na Virgínia, numa montagem de *Júlio César*,",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "william-farnum",
+   "onde": "x/1/0",
+   "antes": "Casado três vezes, Farnum foi pai da roteirista Dorothy Farnum com Mabel Eaton. Ele tinha uma filha,",
+   "depois": "Casado três vezes, Farnum teve com Mabel Eaton a filha Dorothy Farnum, que foi roteirista. Teve uma filha,",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-farnum",
+   "onde": "x/1/2",
+   "antes": "Farnum recebeu uma estrela na Calçada da Fama de Hollywood por suas contribuições para a indústria cinematográfica em 6322 Hollywood Boulevard.",
+   "depois": "Farnum recebeu uma estrela na Calçada da Fama de Hollywood, no número 6322 do Hollywood Boulevard, por suas contribuições à indústria do cinema.",
+   "motivo": "ordem da frase"
+  },
+  {
+   "id": "william-farnum",
+   "onde": "f/Cônjuge",
+   "antes": "Mabel Eaton (m. ??; div. ??) Olive White Isabelle Major",
+   "depois": "Mabel Eaton, Olive White, Isabelle Major",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "amazons",
+   "onde": "t",
+   "antes": "Amazonas",
+   "depois": "Amazonas (mitologia)",
+   "motivo": "título ambíguo"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/0",
+   "antes": "conhecidas por sua agilidade física, força, arco e flecha, habilidades de pilotagem e as artes do combate. Sua sociedade estava fechada para os homens e eles criaram apenas suas filhas, devolvendo seus filhos aos seus pais com quem eles só se socializariam brevemente para se reproduzir. Eles foram retratados em uma série de poemas épicos antigos e lendas, como os Trabalhos de Hércules, a Argonautica e a Ilíada.",
+   "depois": "conhecidas pela agilidade, pela força, pela habilidade no arco e flecha e na montaria e pelas artes do combate. Sua sociedade era fechada aos homens: criavam apenas as filhas e devolviam os filhos homens aos pais, com quem só conviviam brevemente para procriar. Foram retratadas em vários poemas épicos e lendas antigas, como os Trabalhos de Hércules, a *Argonáutica* e a *Ilíada*.",
+   "motivo": "gênero trocado; \"pilotagem\" (riding)"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/1",
+   "antes": "Corajosos e ferozmente independentes, as Amazonas,",
+   "depois": "Corajosas e ferozmente independentes, as amazonas,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/1",
+   "antes": "Ásia Menor e Ilhas Egeias,",
+   "depois": "Ásia Menor e ilhas do Egeu,",
+   "motivo": "redação"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/1",
+   "antes": "Além de ataques militares, as Amazonas também estão associadas com a fundação de templos e o estabelecimento de numerosas cidades antigas como Ephesos, Cyme, Esmirna, Sinope, Myrina, Magnesia, Pygela, etc.",
+   "depois": "Além das incursões militares, as amazonas também são associadas à fundação de templos e de numerosas cidades antigas, como Éfeso, Cime, Esmirna, Sinope, Mirina, Magnésia e Pígela.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/2",
+   "antes": "Os textos dos mitos originais vislumbravam a terra natal das Amazonas na periferia do mundo então conhecido. Várias reivindicações para o lugar exato variou de províncias na Ásia Menor (Lycia, Caria, etc.) para as estepes ao redor do Mar Negro. No entanto, os autores mais frequentemente se referiam ao Ponto no norte da Anatólia, na costa sul do Mar Negro, como o reino independente da Amazônia, onde a rainha da Amazônia residia em sua capital Themiscyra, nas margens do rio Thermodon.",
+   "depois": "Os mitos originais situavam a terra natal das amazonas na periferia do mundo então conhecido. As hipóteses sobre o lugar exato iam de províncias da Ásia Menor (Lícia, Cária etc.) às estepes em torno do mar Negro. Os autores, porém, citavam mais vezes o Ponto, no norte da Anatólia, na costa sul do mar Negro, como o reino independente das amazonas, onde a rainha residia na capital, Temiscira, às margens do rio Termodonte.",
+   "motivo": "\"Amazônia\" errado; nomes"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/3",
+   "antes": "sugerem que as culturas de cavalos dos povos citas e sarmatianos provavelmente inspiraram o mito da Amazônia.",
+   "depois": "sugerem que as culturas equestres dos povos citas e sármatas provavelmente inspiraram o mito das amazonas.",
+   "motivo": "\"Amazônia\" errado"
+  },
+  {
+   "id": "amazons",
+   "onde": "l/3",
+   "antes": "onde o túmulo de uma mulher enterrada com jóias que remontam à Idade do Ferro refletia ferimentos e musculatura de um guerreiro que frequentava a batalha.",
+   "depois": "onde o esqueleto de uma mulher da Idade do Ferro, enterrada com joias, mostrava ferimentos e musculatura de quem combatia a cavalo com frequência.",
+   "motivo": "tradução literal (base: mounted warrior)"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/0/0",
+   "antes": "Pode ser derivado de um etnônimo iraniano ha-mazan- \"guerreiros\", uma palavra atestada indiretamente através de uma derivação, um verbo denominal no gloss de Hesychius de Alexandria \"é é. é\" (\": 'fazer guerra' em persa\"), onde aparece junto com a raiz indo-iraniana kar- 'fazer'.",
+   "depois": "Pode derivar de um etnônimo iraniano, *ha-mazan-, \"guerreiros\", palavra atestada indiretamente por um verbo derivado dela numa glosa de Hesíquio de Alexandria (hamazakaran, \"fazer guerra\", em persa), onde aparece junto com a raiz indo-iraniana kar-, \"fazer\".",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/0/1",
+   "antes": "Pode ser uma palavra grega descendente de né-mn gw-yá-nós \"homem-/marido-menos\" (alfa privative combinado com uma derivação de homem-cognato com proto-Balto-Slavic mangjá-, encontrado em checo e sul eslavo muž) foi proposto, uma explicação considerada \"improvável\" por Hjalmar Frisk. Uma explicação adicional propõe o iraniano *ama-janah ('assassinos da masculinidade') como fonte.",
+   "depois": "Também se propôs que seja uma palavra grega derivada de uma forma que significaria \"sem homem\" ou \"sem marido\" (com o prefixo negativo a- e uma raiz aparentada à palavra eslava para \"homem\", como o tcheco muž), explicação que Hjalmar Frisk considerou \"improvável\". Outra hipótese aponta como origem o iraniano *ama-janah (\"que matam a virilidade\").",
+   "motivo": "frase sem sentido; lixo"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/0/2",
+   "antes": "Entre os gregos antigos, o termo Amazônia era popularmente popularmente mastologizado como originário do grego é, amazos ('sem mama'), de a- ('-menos') e mazos, uma variante de mastos ('peito'), ligado a uma tradição etiológica uma vez reivindicada pelo historiador romano Mark Justin, que alegou que as amazonas tinham seu peito direito cortado ou queimado.",
+   "depois": "Entre os gregos antigos, o nome era popularmente explicado como vindo do grego amazos (\"sem seio\"), de a- (\"sem\") e mazos, variante de mastos (\"seio\"), explicação ligada a uma tradição defendida pelo historiador romano Justino, segundo a qual as amazonas tinham o seio direito cortado ou queimado.",
+   "motivo": "palavra repetida; lixo; nome"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/0/2",
+   "antes": "De acordo com Philostratus, os bebês das Amazonas foram alimentados de ambos os seios, não apenas do esquerdo.",
+   "depois": "Segundo Filóstrato, os bebês das amazonas eram amamentados com os dois seios, não só com o esquerdo.",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/1/0",
+   "antes": "Heródoto usou os termos Androktones (é) \"assassinos\" ou \"mariticidas\", e Androleteirai (é) \"destruidores de homens, assassinas\". As amazonas são chamadas de Antianeirai (é) 'manlike', e Ésquilo usou o termo Styganor (é) 'homens-aversão' (ou seja, misandristas).",
+   "depois": "Heródoto usou os termos Androktones (\"matadoras de homens\" ou \"de maridos\") e Androleteirai (\"destruidoras de homens, assassinas\"). As amazonas também são chamadas Antianeirai (\"iguais aos homens\"), e Ésquilo usou o termo Styganor (\"que odeiam os homens\").",
+   "motivo": "lixo de código; inglês; gênero"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/1/1",
+   "antes": "Em seu trabalho Prometheus Bound e em The Suppliants, Ésquilo se referiu às Amazonas como \"as amazonas sem marido e devoradoras de carne\" (é é é é é é é é é é é é é). Na tragédia de Hipólito, Fedra chama Hipólito, \"o filho da amazona amante de cavalos\" (é é é é é é é é é; ). Em sua Dionísia, Nonnus se refere às Amazonas de Dionísio como Androphonos (é), \"o homem-mordaça\". Heródoto afirmou que, na língua cita, as amazonas de nome grego eram conhecidas como Oiorpata (que significa \"morte de homens\"),",
+   "depois": "Em *Prometeu acorrentado* e em *As suplicantes*, Ésquilo chamou-as de \"as amazonas sem marido e devoradoras de carne\". Na tragédia *Hipólito*, Fedra chama Hipólito de \"o filho da amazona amante de cavalos\". Nas *Dionisíacas*, Nono se refere às amazonas de Dionísio como Androphonos, \"matadoras de homens\". Heródoto afirmou que, na língua cita, as amazonas eram chamadas Oiorpata (\"matadoras de homens\"),",
+   "motivo": "lixo de código; títulos; \"homem-mordaça\""
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/0",
+   "antes": "Os gregos não eram o único povo encantado por mulheres guerreiras de culturas nômades, tais histórias emocionantes também vêm do antigo Egito,",
+   "depois": "Os gregos não eram o único povo fascinado por mulheres guerreiras de culturas nômades; histórias empolgantes como essas também vêm do antigo Egito,",
+   "motivo": "redação"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/0",
+   "antes": "No entanto, sua casa original não era exatamente conhecida, pensa-se que estivesse nas terras obscuras além do mundo civilizado. Como resultado,",
+   "depois": "No entanto, não se sabia exatamente onde ficava sua terra de origem; pensava-se que estivesse em terras obscuras além do mundo civilizado. Por isso,",
+   "motivo": "redação"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/0",
+   "antes": "Creta minóica.",
+   "depois": "Creta minoica.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/1",
+   "antes": "Os candidatos históricos mais óbvios são Scythia (e mais estreitamente Sarmatia) na Estepe Pontic-Caspian, e Lycia na Anatólia, em linha com os relatos de Heródoto. Em suas histórias (século V a.C.), Heródoto afirmou que os Sauromatas (predecessores dos Sarmatianos),",
+   "depois": "Os candidatos históricos mais evidentes são a Cítia (mais precisamente a Sarmácia), na estepe pôntico-cáspia, e a Lícia, na Anatólia, de acordo com os relatos de Heródoto. Em suas *Histórias* (século 5 a.C.), Heródoto afirmou que os sauromatas (antecessores dos sármatas),",
+   "motivo": "nomes em inglês; século"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/1",
+   "antes": "Os Lycians seguiram as regras matrilineares de descendência, virtude e status; eles se nomearam ao longo de sua linhagem familiar materna e o status de uma criança foi determinado pela reputação da mãe.",
+   "depois": "Os lícios seguiam regras matrilineares de descendência, virtude e status: adotavam nomes pela linhagem materna, e a posição social de uma criança era determinada pela reputação da mãe.",
+   "motivo": "inglês; tradução literal"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/1",
+   "antes": "ainda em vigor no século V aC nas regiões lícias",
+   "depois": "ainda em vigor no século 5 a.C. nas regiões lícias",
+   "motivo": "século"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/2",
+   "antes": "sepulturas nômades de territórios estepes,",
+   "depois": "sepulturas nômades nas estepes,",
+   "motivo": "redação"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/2/2",
+   "antes": "(arrastas e flechas, aljava e lanças) provam que as guerreiras não eram meras criações da imaginação, mas o produto do estilo de vida guerreiro centrado em cavalos dos citas-sarmatianos.",
+   "depois": "(arcos e flechas, aljavas e lanças) provam que as guerreiras não eram meras criações da imaginação, mas fruto do modo de vida guerreiro e equestre dos cito-sármatas.",
+   "motivo": "palavra errada (arrastas)"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/3/0",
+   "antes": "do bosque Akmoniano.",
+   "depois": "do bosque Acmônio.",
+   "motivo": "nome"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/4/h",
+   "antes": "Amazonas na Guerra de Tróia",
+   "depois": "As amazonas na Guerra de Troia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/4/0",
+   "antes": "Há personagens da Amazônia no poema épico da Guerra de Tróia de Homero, a Ilíada, um dos textos sobreviventes mais antigos da Europa (por volta do século VIII aC). O épico Ethiopis (provavelmente por Arctinus de Mileto, século VI aC), como a Ilíada e vários outros épicos, é uma das obras que em combinação formam o Ciclo Épico da Guerra de Tróia. Em uma das poucas referências ao texto, uma força amazônica sob a rainha Penthesilea, que era de nascimento trácio, veio para se juntar às fileiras dos troianos após a morte de Hector e inicialmente colocou os gregos sob séria pressão. Só depois do maior esforço e da ajuda do herói revigorado Aquiles, os gregos finalmente triunfaram. Penthesilea morreu lutando contra o poderoso Aquiles em um único combate. O próprio Homer considerava",
+   "depois": "Há amazonas na *Ilíada*, de Homero, poema épico sobre a Guerra de Troia e um dos textos mais antigos da Europa que chegaram até nós (por volta do século 8 a.C.). A epopeia *Etiópida* (provavelmente de Arctino de Mileto, século 6 a.C.), como a *Ilíada* e várias outras, faz parte do conjunto de obras que formam o Ciclo Épico da Guerra de Troia. Numa das poucas referências que restam desse texto, uma tropa de amazonas comandada pela rainha Pentesileia, trácia de nascimento, vem juntar-se aos troianos após a morte de Heitor e, de início, põe os gregos em sérias dificuldades. Só com enorme esforço, e com a ajuda do herói Aquiles, revigorado, os gregos por fim triunfam. Pentesileia morre num combate singular com o poderoso Aquiles. O próprio Homero considerava",
+   "motivo": "\"Amazônia\" errado; nomes em português"
+  },
+  {
+   "id": "amazons",
+   "onde": "x/4/0",
+   "antes": "Ele também estava convencido de que as Amazonas não viviam em suas margens,",
+   "depois": "Também estava convencido de que as amazonas não viviam nas margens do mundo,",
+   "motivo": "sentido"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/0",
+   "antes": "foi um ator mexicano e americano. Ele era conhecido por sua interpretação de personagens terrestres e apaixonados \"marcados por uma virilidade brutal e elementar\" em mais de 100 filmes, televisão e papéis de palco entre 1936 e 2001. Seus prêmios incluem dois Oscars e um Cecil B. DeMille Award, além de indicações para dois BAFTAs, cinco Globos de Ouro, um Tony Award e um Primetime Emmy Award.",
+   "depois": "foi um ator mexicano-americano. Ficou conhecido por interpretar personagens rústicos e apaixonados, \"marcados por uma virilidade brutal e elementar\", em mais de 100 papéis no cinema, na televisão e no teatro, entre 1936 e 2001. Seus prêmios incluem dois Oscars e o Prêmio Cecil B. DeMille, além de indicações a dois BAFTA, cinco Globos de Ouro, um Tony e um Emmy.",
+   "motivo": "\"terrestres\" (earthy); inglês"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/1",
+   "antes": "Depois de trabalhar como boxeador e arquiteto, ele fez sua estreia no cinema no Cecil B. DeMille Western The Plainsman em 1936. Inicialmente tipificado como um \"pesado\" e desempenhando outras partes menores, ele foi gradualmente lançado em partes mais substanciais, incluindo co-estrelando papéis em Blood and Sand (1941) e The Ox-Bow Incident (1943).",
+   "depois": "Depois de passagens pelo boxe e pela arquitetura, estreou no cinema em 1936, no faroeste *Jornadas Heroicas*, de Cecil B. DeMille. De início escalado como vilão e em outros papéis pequenos, passou aos poucos a receber papéis mais substanciais, inclusive de coprotagonista em *Sangue e Areia* (1941) e *Consciências Mortas* (1943).",
+   "motivo": "\"pesado\" (heavy = vilão); títulos"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/1",
+   "antes": "Viva Zapata! (1952),",
+   "depois": "*Viva Zapata!* (1952),",
+   "motivo": "título"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/1",
+   "antes": "Ele recebeu seu segundo Oscar em 1957 por Lust for Life.",
+   "depois": "Recebeu o segundo Oscar em 1957, por *Sede de Viver*.",
+   "motivo": "título"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/2",
+   "antes": "Ele seria indicado para Melhor Ator duas vezes mais, por seus papéis em Wild is the Wind (1958) e Zorba, o Grego (1964). Seus outros filmes notáveis incluem La Strada (1954), As Armas de Navarone (1961), Requiem para um Peso Pesado (1962), Lawrence da Arábia (1962), Armas para San Sebastian (1968), Os Sapatos do Pescador (1968), Através da 110th Street (1972), A Mensagem (1976), Leão do Deserto (1980), Febre da Selva (1991) e Sete Servos (1996). Ele também estrelou nas peças da Broadway A Streetcar Named Desire (substituindo Marlon Brando), Becket (ganhando uma indicação Tony de Melhor Ator em uma peça), e Zorba (reprise seu papel no cinema).",
+   "depois": "Seria indicado ainda duas vezes ao Oscar de melhor ator, por *A Fúria da Carne* (1958) e *Zorba, o Grego* (1964). Entre seus outros filmes notáveis estão *A Estrada da Vida* (1954), *Os Canhões de Navarone* (1961), *Réquiem para um Lutador* (1962), *Lawrence da Arábia* (1962), *Os Canhões de San Sebastian* (1968), *As Sandálias do Pescador* (1968), *A Máfia Nunca Perdoa* (1972), *The Message* (1976), *O Leão do Deserto* (1980), *Febre da Selva* (1991) e *Seven Servants* (1996). Na Broadway, atuou nas peças *Um Bonde Chamado Desejo* (substituindo Marlon Brando), *Becket* (que lhe valeu uma indicação ao Tony de melhor ator) e *Zorba* (retomando seu papel do cinema).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "l/3",
+   "antes": "um pintor ávido, e autor de vários livros autobiográficos. Em 1987, ele foi presenteado com o Globo de Ouro Cecil B. DeMille Lifetime Achievement Award. Através de seus esforços artísticos e ativismo, ele é considerado uma figura seminal da representação latino-americana na mídia dos Estados Unidos.",
+   "depois": "pintor dedicado e autor de vários livros autobiográficos. Em 1987, recebeu o Prêmio Cecil B. DeMille, do Globo de Ouro, pelo conjunto da obra. Por sua arte e seu ativismo, é considerado uma figura pioneira da presença latino-americana na mídia dos Estados Unidos.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "anthony-quinn",
+   "onde": "f/Ocupação",
+   "antes": "restaurador",
+   "depois": "dono de restaurante",
+   "motivo": "falso cognato (restaurateur)"
+  },
+  {
+   "id": "berlin-international-film-festival",
+   "onde": "l/0",
+   "antes": "Fundado em 1951 e originalmente realizado em junho, o festival é realizado todos os anos desde 1978 e é um dos festivais de cinema \"Big Three\" da Europa, ao lado do Festival de Veneza, realizado na Itália, e do Festival de Cannes, realizado na França. Além disso, é um dos \"Big Five\", o mais prestigiado festival de cinema do mundo.",
+   "depois": "Fundado em 1951 e realizado originalmente em junho, o festival acontece todo mês de fevereiro desde 1978 e é um dos três grandes festivais de cinema da Europa, ao lado do Festival de Veneza, na Itália, e do Festival de Cannes, na França. Também está entre os cinco festivais de cinema mais prestigiados do mundo.",
+   "motivo": "tradução incompleta (every February); inglês"
+  },
+  {
+   "id": "berlin-international-film-festival",
+   "onde": "l/1",
+   "antes": "São exibidos em nove seções de gêneros cinematográficos,",
+   "depois": "Distribuem-se em nove seções,",
+   "motivo": "redação"
+  },
+  {
+   "id": "berlin-international-film-festival",
+   "onde": "l/1",
+   "antes": "chamados Urso Dourado e Urso de Prata,",
+   "depois": "chamados Urso de Ouro e Urso de Prata,",
+   "motivo": "nome consagrado"
+  },
+  {
+   "id": "berlin-international-film-festival",
+   "onde": "l/1",
+   "antes": "presidido por uma personalidade de cinema internacionalmente reconhecida. Este júri e outros júris especializados de Berlinale também dão muitos outros prêmios, e além disso há outros prêmios concedidos por júris e organizações independentes.",
+   "depois": "presidido por uma personalidade do cinema internacionalmente reconhecida. Esse júri e outros júris especializados da Berlinale concedem ainda muitos outros prêmios, além dos atribuídos por júris e organizações independentes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "berlin-international-film-festival",
+   "onde": "l/2",
+   "antes": "é uma grande reunião da indústria para o circuito internacional de cinema. A feira serve distribuidores, compradores de filmes, produtores, financiadores e agentes de co-produção. Os Talentos Berlinale, uma série de palestras e workshops de uma semana, é um encontro",
+   "depois": "é um grande encontro do setor no circuito internacional de cinema. A feira atende distribuidores, compradores de filmes, produtores, financiadores e agentes de coprodução. O Berlinale Talents, série de palestras e oficinas que dura uma semana, é um encontro",
+   "motivo": "redação"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "t",
+   "antes": "Colina Capitolina",
+   "depois": "Monte Capitolino",
+   "motivo": "nome usual em português"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "l/0",
+   "antes": "O Capitólio ou Colina Capitolina (), entre o Fórum e o Campus Martius,",
+   "depois": "O Capitólio ou monte Capitolino (em latim, Capitolium ou Mons Capitolinus), entre o Fórum e o Campo de Marte,",
+   "motivo": "parênteses vazios; nome"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "l/1",
+   "antes": "A colina era mais antigamente conhecida como Mons Saturnius,",
+   "depois": "Antigamente, a colina era conhecida como Mons Saturnius,",
+   "motivo": "redação"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "l/1",
+   "antes": "conectam o nome ao caput (\"cabeça\", \"summit\") por causa de um conto que afirmava que quando as bases para o templo estavam sendo colocadas, a cabeça de um homem foi encontrada.",
+   "depois": "ligam o nome a caput (\"cabeça\", \"cume\") por causa de uma história segundo a qual, quando se lançavam os alicerces do templo, foi encontrada a cabeça de um homem.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "l/2",
+   "antes": "A palavra Capitolium é um precursor da palavra inglesa capital, e Capitol Hill em Washington, DC é amplamente assumido para ser nomeado após o Capitoline Hill.",
+   "depois": "A palavra Capitolium deu origem à palavra inglesa capitol, e acredita-se em geral que o Capitol Hill, em Washington, deve seu nome ao monte Capitolino.",
+   "motivo": "palavra errada (base: capitol); tradução literal"
+  },
+  {
+   "id": "capitoline-hill",
+   "onde": "x/0/0",
+   "antes": "Nesta colina, os Sabinos, rastejando para a Cidadela, foram deixados entrar pela donzela romana Tarpeia. Por essa traição, Tarpeia foi a primeira a ser punida por ser arremessada de um penhasco íngreme com vista para o Fórum Romano. Este penhasco foi mais tarde chamado de Pedra Tarpeia, em homenagem à Virgem Vestal, e tornou-se um local de execução frequente. Os Sabinos, que imigraram para Roma seguindo o estupro das Sabinas, se estabeleceram no Capitólio.",
+   "depois": "Nessa colina, os sabinos, que subiam às escondidas até a cidadela, foram deixados entrar pela donzela romana Tarpeia. Por essa traição, Tarpeia foi a primeira a receber o castigo de ser lançada de um penhasco íngreme sobre o Fórum Romano. Esse penhasco recebeu depois o nome de Rocha Tarpeia, por causa da vestal, e tornou-se local frequente de execuções. Os sabinos, que se mudaram para Roma depois do rapto das sabinas, se estabeleceram no Capitólio.",
+   "motivo": "\"em homenagem\" à traidora; \"estupro das Sabinas\" (Rapto das Sabinas)"
+  },
+  {
+   "id": "cedric-hardwicke",
+   "onde": "l/0",
+   "antes": "Seu trabalho no teatro incluiu notáveis performances em produções das peças de Shakespeare e Shaw, e seu trabalho no cinema incluiu papéis principais em vários clássicos literários adaptados.",
+   "depois": "No teatro, destacou-se em montagens de peças de Shakespeare e Shaw; no cinema, teve papéis principais em adaptações de vários clássicos literários.",
+   "motivo": "redação"
+  },
+  {
+   "id": "cedric-hardwicke",
+   "onde": "x/0/0",
+   "antes": "Ele inicialmente frequentou a Stourbridge Grammar School, mudando-se para a Bridgnorth Grammar School em Shropshire em setembro de 1907 até julho de 1911. Ele pretendia treinar como médico, mas não conseguiu passar nos exames necessários. Ele se virou para o teatro e treinou na Academia Real de Arte Dramática (RADA).",
+   "depois": "Estudou primeiro na Stourbridge Grammar School e depois na Bridgnorth Grammar School, em Shropshire, de setembro de 1907 a julho de 1911. Pretendia formar-se em medicina, mas não passou nos exames necessários. Voltou-se então para o teatro e estudou na Real Academia de Arte Dramática (RADA).",
+   "motivo": "redação"
+  },
+  {
+   "id": "chariot",
+   "onde": "t",
+   "antes": "Chariot",
+   "depois": "Carro de guerra",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "chariot",
+   "onde": "l/0",
+   "antes": "Uma carruagem é um tipo de veículo de duas rodas com rodas de raios, conduzido por um carroqueiro, geralmente usando cavalos para fornecer força motriz rápida para uso em guerra. Os mais antigos carros conhecidos foram encontrados em enterros da cultura Sentashta no moderno Oblast de Chelyabinsk, Rússia, datado de 1950-80 a.C. e são retratados em selos cilíndricos da Anatólia Central em Kültepe datado de 1900 a.C.. A invenção crítica",
+   "depois": "O carro de guerra é um veículo de duas rodas com raios, conduzido por um auriga e geralmente puxado por cavalos, que lhe davam velocidade para uso na guerra. Os carros mais antigos que se conhecem foram encontrados em sepultamentos da cultura de Sintashta, na atual província de Tcheliabinsk, na Rússia, datados de c. 1950-1880 a.C., e aparecem em selos cilíndricos de Kültepe, na Anatólia Central, datados de c. 1900 a.C. A invenção decisiva",
+   "motivo": "termo (carruagem/carroqueiro); grafia; data"
+  },
+  {
+   "id": "chariot",
+   "onde": "l/1",
+   "antes": "A carruagem era um transporte rápido, leve, aberto, de duas rodas desenhado por dois ou mais equídeos (geralmente cavalos) que eram enganchados lado a lado, e era pouco mais do que um andar com uma guarda de cintura alta na frente e nos lados. Inicialmente foi usado para a guerra antiga durante a Idade do Bronze e do Ferro, mas depois que suas capacidades militares foram substituídas por cavalries leves e pesadas, carros continuaram a ser usados para viagens e transporte, em procissões, jogos e corridas.",
+   "depois": "O carro de guerra era um veículo rápido, leve e aberto, de duas rodas, puxado por dois ou mais equídeos (geralmente cavalos) atrelados lado a lado, e era pouco mais que um piso com uma proteção à altura da cintura na frente e dos lados. De início foi usado na guerra, nas Idades do Bronze e do Ferro; depois que a cavalaria leve e a pesada o substituíram na função militar, continuou a ser usado em viagens e transporte, procissões, jogos e corridas.",
+   "motivo": "tradução literal (\"desenhado\", \"um andar\", \"cavalries\")"
+  },
+  {
+   "id": "chariot",
+   "onde": "x/0/0",
+   "antes": "A palavra \"carriota\" vem do termo latino carrus através de carruagem francesa, um emprestada de Gaulish Karros.",
+   "depois": "A palavra inglesa chariot vem do latim carrus, pelo francês chariot; carrus, por sua vez, é um empréstimo do gaulês karros.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "chariot",
+   "onde": "x/0/1",
+   "antes": "Na Roma antiga, uma biga descreveu uma carruagem que requer dois cavalos, uma triga três, e uma quadriga quatro.",
+   "depois": "Na Roma antiga, biga era o carro puxado por dois cavalos; triga, por três; e quadriga, por quatro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "chariot",
+   "onde": "x/1/0",
+   "antes": "As carruagens surgiram no início do 2o milênio a.C., após desenvolvimentos anteriores no transporte de rodas e domesticação do cavalo. Os primeiros carros de cavalos de rodas de raios totalmente desenvolvidos são dos enterros de carros dos locais de Andrônovo (Timber-Grave) da cultura proto-indo-iraniano de Sentashta-Petrovka na Rússia moderna e no Cazaquistão de cerca de 2000 a.C.. No entanto, Littauer e Crouwel (1996) e Raulwing e Burmeister (2012) discordam que os achados do veículo de cultura de Sentashta são carros de verdade, mas classificados como carrinhos.",
+   "depois": "Os carros de guerra surgiram no início do 2º milênio a.C., depois de avanços anteriores no transporte sobre rodas e na domesticação do cavalo. Os primeiros carros puxados por cavalos com rodas de raios plenamente desenvolvidas vêm de sepultamentos com carros em sítios de Andronovo (Timber-Grave) da cultura protoindo-iraniana de Sintashta-Petrovka, na atual Rússia e no Cazaquistão, de cerca de 2000 a.C. No entanto, Littauer e Crouwel (1996) e Raulwing e Burmeister (2012) negam que os veículos da cultura de Sintashta sejam verdadeiros carros de guerra e os classificam como carroças.",
+   "motivo": "tradução literal; \"carrinhos\""
+  },
+  {
+   "id": "delian-league",
+   "onde": "t",
+   "antes": "Delian League",
+   "depois": "Liga de Delos",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/0",
+   "antes": "A Liga Deliana era uma confederação de cidades-estado gregas, que contava entre 150 e 330, fundada em 478 a.C.",
+   "depois": "A Liga de Delos foi uma confederação de cidades-estado gregas, que chegou a reunir entre 150 e 330 membros, fundada em 478 a.C.",
+   "motivo": "nome usual; frase incompleta"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/0",
+   "antes": "na Batalha de Plataea no final da Segunda Invasão Persa da Grécia. A Liga funcionava como uma aliança dupla ofensiva e defensiva (simmachia) de estados autônomos, semelhante à sua associação rival, a Liga Peloponesa liderada por Esparta.",
+   "depois": "na Batalha de Plateia, no fim da segunda invasão persa da Grécia. A Liga funcionava como uma aliança ao mesmo tempo ofensiva e defensiva (symmachia) de Estados autônomos, semelhante à associação rival, a Liga do Peloponeso, liderada por Esparta.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/1",
+   "antes": "Atenas assumiu a liderança da aliança helénica acompanhada por vários estados",
+   "depois": "Atenas assumiu a liderança da aliança helênica, acompanhada por vários Estados",
+   "motivo": "grafia"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/1",
+   "antes": "A Liga Deliana foi formada como uma associação defensiva anti-persa de cidades-estados iguais buscando proteção sob Atenas, como este último desejava estender seu apoio às colônias gregas jônicas da Anatólia. A aliança realizou uma assembléia",
+   "depois": "A Liga de Delos foi formada como uma associação defensiva antipersa de cidades-estado iguais que buscavam a proteção de Atenas, já que esta desejava estender seu apoio às colônias gregas jônicas da Anatólia. A aliança tinha uma assembleia",
+   "motivo": "redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/1",
+   "antes": "Em meados do século V aC, tinha se desenvolvido em um poder imperial naval, convencionalmente chamado de Império Ateniense, onde Atenas estabeleceu o domínio completo e os aliados tornaram-se cada vez menos autônomos. A Liga liderada por Cimon, conseguiu seu principal objetivo",
+   "depois": "Em meados do século 5 a.C., a Liga havia se transformado numa potência imperial naval, convencionalmente chamada de Império Ateniense, na qual Atenas exercia domínio completo e os aliados se tornavam cada vez menos autônomos. Liderada por Címon, a Liga alcançou seu principal objetivo",
+   "motivo": "século; redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/2",
+   "antes": "Desde o início, Atenas tornou-se a maior fonte de poder militar da Liga, enquanto mais e mais aliados preferiam pagar suas dívidas em dinheiro.",
+   "depois": "Desde o início, Atenas foi a maior fonte de poder militar da Liga, e cada vez mais aliados preferiam pagar suas contribuições em dinheiro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/2",
+   "antes": "como a de Thasos em 465 a.C.. O tesouro da Liga inicialmente ficou em Delos até que, em um gesto simbólico, Péricles o transferiu para Atenas em 454 a.C.. Em 431 a.C., a ameaça que a Liga apresentou à hegemonia espartano, combinada com a administração pesada de Atenas,",
+   "depois": "como a de Tasos, em 465 a.C. O tesouro da Liga ficou de início em Delos, até que, num gesto simbólico, Péricles o transferiu para Atenas, em 454 a.C. Em 431 a.C., a ameaça que a Liga representava para a hegemonia espartana, somada à administração autoritária de Atenas,",
+   "motivo": "concordância; nomes"
+  },
+  {
+   "id": "delian-league",
+   "onde": "l/2",
+   "antes": "sob a direção de Lysander. Testemunhando a crescente hegemonia de Esparta na primeira metade do século IV a.C.,",
+   "depois": "sob a direção de Lisandro. Diante da crescente hegemonia de Esparta na primeira metade do século 4 a.C.,",
+   "motivo": "nome; século"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "título de seção (background)"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/0",
+   "antes": "e particularmente Ionia, pelo Império Persa Aquemênida de Ciro, o Grande, pouco depois de 550 a.C.. Os persas acharam os jônios difíceis de governar, eventualmente se contentando em patrocinar um tirano em cada cidade jônica. Enquanto os estados gregos eram governados por tiranos, essa forma de governo estava em declínio. Por volta de 500 a.C., Ionia parece estar pronta para a rebelião contra esses clientes persas. A tensão fervente finalmente se rebelou devido às ações do tirano de Mileto, Aristagoras. Tentando salvar-se depois de uma desastrosa expedição patrocinada pelos persas em 499 a.C., Aristagoras escolheu declarar Mileto uma democracia. Isso desencadeou revoluções semelhantes em toda a Jônia, estendendo-se a Doris e Aeolis, começando a Revolta Jônica.",
+   "depois": "particularmente da Jônia, pelo Império Persa Aquemênida de Ciro, o Grande, pouco depois de 550 a.C. Os persas acharam os jônios difíceis de governar e acabaram se contentando em apoiar um tirano em cada cidade jônica. Embora no passado os Estados gregos tivessem sido muitas vezes governados por tiranos, essa forma de governo estava em declínio. Por volta de 500 a.C., a Jônia parecia pronta para se rebelar contra esses protegidos dos persas. A tensão latente acabou explodindo em revolta aberta por causa das ações do tirano de Mileto, Aristágoras. Tentando salvar-se depois de uma desastrosa expedição apoiada pelos persas em 499 a.C., Aristágoras decidiu declarar Mileto uma democracia. Isso desencadeou revoluções semelhantes em toda a Jônia, que se estenderam à Dórida e à Eólida e deram início à Revolta Jônica.",
+   "motivo": "falso cognato (eventualmente); frase sem sentido; nomes; ajuste do conferente"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/1",
+   "antes": "Os estados gregos de Atenas e Eretria permitiram que fossem atraídos para este conflito por Aristagoras,",
+   "depois": "Atenas e Erétria deixaram-se arrastar para esse conflito por Aristágoras,",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/1",
+   "antes": "restava o negócio inacabado de exigir punição em Atenas e Eretria por apoiar a revolta. A revolta jônica havia ameaçado severamente a estabilidade do império de Dario, e os estados da Grécia continental continuariam a ameaçar essa estabilidade a menos que fossem tratados. Darius começou assim a contemplar a conquista completa da Grécia, começando com a destruição de Atenas e Eretria.",
+   "depois": "restava uma pendência: punir Atenas e Erétria por terem apoiado a revolta. A revolta jônica havia abalado seriamente o império de Dario, e os Estados da Grécia continental continuariam a ser uma ameaça a menos que fossem subjugados. Dario passou então a planejar a conquista completa da Grécia, a começar pela destruição de Atenas e Erétria.",
+   "motivo": "tradução literal; repetição"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/2",
+   "antes": "Nas próximas duas décadas, haveria duas invasões persas da Grécia, o que ocasionaria, graças aos historiadores gregos, algumas das batalhas mais famosas da história.",
+   "depois": "Nas duas décadas seguintes houve duas invasões persas da Grécia, que incluíram algumas das batalhas mais famosas da história, conhecidas graças aos historiadores gregos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/2",
+   "antes": "e Eretria foi destruída.",
+   "depois": "e Erétria foi destruída.",
+   "motivo": "nome"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/2",
+   "antes": "Após essa invasão, Darius morreu,",
+   "depois": "Depois dessa invasão, Dario morreu,",
+   "motivo": "nome"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/3",
+   "antes": "levando um exército e marinha enormes (embora muitas vezes exagerados) para a Grécia. Os gregos que escolheram resistir foram derrotados nas batalhas simultâneas de Termópilas em terra e Artemisio no mar. Toda a Grécia, exceto o Peloponeso, tendo caído nas mãos dos persas, os persas então procuraram destruir a marinha aliada de uma vez por todas,",
+   "depois": "com um exército e uma frota enormes (embora seus números sejam muitas vezes exagerados). Os gregos que decidiram resistir foram derrotados nas batalhas simultâneas das Termópilas, em terra, e do Artemísio, no mar. Com toda a Grécia, exceto o Peloponeso, em suas mãos, os persas tentaram então destruir de uma vez por todas a frota aliada,",
+   "motivo": "redação"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/3",
+   "antes": "No ano seguinte, 479 a.C., os Aliados reuniram o maior exército grego já visto e derrotaram a força de invasão persa na Batalha de Plataea,",
+   "depois": "No ano seguinte, 479 a.C., os aliados reuniram o maior exército grego já visto e derrotaram a força de invasão persa na Batalha de Plateia,",
+   "motivo": "nome"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/4",
+   "antes": "na Batalha de Mycale, perto da ilha de Samos, no mesmo dia que Plataea, de acordo com a tradição.",
+   "depois": "na Batalha de Mícale, perto da ilha de Samos, no mesmo dia da Batalha de Plateia, segundo a tradição.",
+   "motivo": "nomes"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/4",
+   "antes": "Depois de Mycale, as cidades gregas da Ásia Menor se revoltaram novamente, com os persas agora impotentes para detê-los. A frota aliada então navegou para o Trácio Chersonese,",
+   "depois": "Depois de Mícale, as cidades gregas da Ásia Menor se revoltaram de novo, e os persas já não tinham forças para detê-las. A frota aliada navegou então para o Quersoneso Trácio,",
+   "motivo": "nomes; concordância"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/0/4",
+   "antes": "os Aliados enviaram uma força para capturar a cidade de Byzantion (atual Istambul). O cerco foi bem sucedido, mas o comportamento do general espartano Pausanias alienou muitos dos Aliados, e resultou na recordação de Pausanias.",
+   "depois": "os aliados enviaram uma força para tomar a cidade de Bizâncio (atual Istambul). O cerco teve êxito, mas o comportamento do general espartano Pausânias indispôs muitos aliados e levou Esparta a chamá-lo de volta.",
+   "motivo": "\"recordação\" (recall); nomes"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/1/0",
+   "antes": "Após a Bizântion, Esparta",
+   "depois": "Depois de Bizâncio, Esparta",
+   "motivo": "nome"
+  },
+  {
+   "id": "delian-league",
+   "onde": "x/1/0",
+   "antes": "No rescaldo de Mycale, o rei espartano Leotychidas propôs transplantar todos os gregos",
+   "depois": "Logo depois de Mícale, o rei espartano Leotíquidas propôs transferir todos os gregos",
+   "motivo": "nomes"
+  },
+  {
+   "id": "delian-league",
+   "onde": "f/Capital",
+   "antes": "Athens",
+   "depois": "Atenas",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "dorothy-gish",
+   "onde": "l/0",
+   "antes": "(11 de março de 1898, 4 de junho de 1968)",
+   "depois": "(11 de março de 1898 - 4 de junho de 1968)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "dorothy-gish",
+   "onde": "l/0",
+   "antes": "eram grandes estrelas de cinema da era silenciosa. Dorothy também teve grande sucesso no palco, e foi introduzida no American Theater Hall of Fame. Dorothy Gish foi conhecida como uma boa comediante,",
+   "depois": "foram grandes estrelas do cinema mudo. Dorothy também fez grande sucesso no teatro e entrou para o American Theater Hall of Fame. Ficou conhecida como ótima comediante,",
+   "motivo": "tradução literal (silent era; inducted)"
+  },
+  {
+   "id": "ptolemaic-dynasty",
+   "onde": "l/1",
+   "antes": "após a morte de Alexandre em 323 a.C.. Em 305 a.C.,",
+   "depois": "após a morte de Alexandre, em 323 a.C. Em 305 a.C.,",
+   "motivo": "pontuação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "joseph-kane",
+   "onde": "l/0",
+   "problema": "'produtor de cinema, editor de cinema' — 'editor de cinema' (film editor) deve ser 'montador', como na ficha; repetição de 'de cinema'"
+  },
+  {
+   "id": "goldwyn-pictures",
+   "onde": "l/0",
+   "problema": "'Lasky's Feature Play Company' — possessivo inglês; nome da empresa é Jesse L. Lasky Feature Play Company"
+  },
+  {
+   "id": "pliny-the-younger",
+   "onde": "l/1",
+   "problema": "'Plínio, o Jovem escreveu' — falta vírgula após o aposto ('Plínio, o Jovem, escreveu'); o mesmo em x/0/0 ('Plínio, o Jovem nasceu')"
+  },
+  {
+   "id": "jacques-louis-david",
+   "onde": "x/1/0",
+   "problema": "'\"Horácio defendido por seu Pai\"' — maiúscula indevida em 'Pai' e título entre aspas em vez de itálico"
+  }
+ ],
+ "lidos": [
+  "goldwyn-pictures",
+  "henry-king",
+  "jacques-louis-david",
+  "joseph-kane",
+  "juno-mythology",
+  "king-of-rome",
+  "leo-mccarey",
+  "miletus",
+  "olympia-greece",
+  "pliny-the-younger",
+  "polytheism",
+  "ptolemaic-dynasty",
+  "robert-altman",
+  "robert-taylor",
+  "roman-dictator",
+  "verdade",
+  "william-farnum",
+  "amazons",
+  "anthony-quinn",
+  "berlin-international-film-festival",
+  "capitoline-hill",
+  "cedric-hardwicke",
+  "chariot",
+  "delian-league",
+  "dorothy-gish"
+ ],
+ "propostas": []
+}

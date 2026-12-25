@@ -1,0 +1,1760 @@
+{
+ "edicoes": [
+  {
+   "id": "edward-arnold",
+   "onde": "l/0",
+   "antes": "ator americano do palco e da tela",
+   "depois": "ator americano de teatro e cinema",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edward-arnold",
+   "onde": "x/0/0",
+   "antes": "Sua educação veio na East Side Settlement House.",
+   "depois": "Estudou na East Side Settlement House.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-arnold",
+   "onde": "x/1/0",
+   "antes": "Ele fez sua estréia",
+   "depois": "Ele fez sua estreia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "edward-arnold",
+   "onde": "x/1/0",
+   "antes": "Entre eles está o renascimento de 1927 de The Jazz Singer, com Arnold como o segundo protagonista da estrela, George Jessel.",
+   "depois": "Entre eles está a remontagem de 1927 de The Jazz Singer, em que Arnold teve o segundo papel principal, ao lado do astro George Jessel.",
+   "motivo": "\"revival\" traduzido como renascimento; frase sem sentido"
+  },
+  {
+   "id": "frank-morgan",
+   "onde": "l/0",
+   "antes": "Ele era mais conhecido por suas aparições em filmes começando na era silenciosa em 1916, e depois em vários filmes de som ao longo dos anos 1930 e 1940, com uma carreira de 35 anos, principalmente como um jogador contratado na Metro-Goldwyn-Mayer. Ele também foi brevemente anunciado no início de sua carreira como Frank Wupperman e Francis Morgan.",
+   "depois": "Destacou-se no cinema a partir da era do cinema mudo, em 1916, e depois em vários filmes sonoros nas décadas de 1930 e 1940, numa carreira de 35 anos, sobretudo como ator contratado da Metro-Goldwyn-Mayer. No início da carreira, foi creditado por pouco tempo também como Frank Wupperman e Francis Morgan.",
+   "motivo": "\"contract player\" virou \"jogador\"; era silenciosa; redação"
+  },
+  {
+   "id": "frank-morgan",
+   "onde": "l/1",
+   "antes": "Ele é mais conhecido por seus múltiplos papéis, incluindo o Professor Marvel e o papel-título de O Mágico, no clássico de 1939, O Mágico de Oz.",
+   "depois": "Ele é lembrado sobretudo pelos vários papéis que fez no clássico de 1939 O Mágico de Oz, entre eles o Professor Marvel e o próprio Mágico, que dá título ao filme.",
+   "motivo": "redação confusa"
+  },
+  {
+   "id": "frank-morgan",
+   "onde": "f/Ocupação",
+   "antes": "Ator, performer de palco",
+   "depois": "Ator de cinema e teatro",
+   "motivo": "inglês"
+  },
+  {
+   "id": "frank-morgan",
+   "onde": "f/Conhecido por",
+   "antes": "O Mágico e outros em O Mágico de Oz (1939)",
+   "depois": "O Mágico e outros papéis em O Mágico de Oz (1939)",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/0",
+   "antes": "na decisiva Batalha de Alesia em 52 a.C.",
+   "depois": "na decisiva Batalha de Alésia, em 52 a.C.",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/0",
+   "antes": "Embora os exércitos galegos coletivos fossem tão fortes quanto as forças romanas, as divisões internas entre as tribos galesas facilitaram a vitória para César. A tentativa do chefe gaulês Vercingetorix",
+   "depois": "Embora os exércitos gauleses, somados, fossem tão fortes quanto as forças romanas, as divisões internas entre as tribos gaulesas facilitaram a vitória de César. A tentativa do chefe gaulês Vercingetórix",
+   "motivo": "\"galegos\"/\"galesas\" por gauleses; grafia"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/0",
+   "antes": "ele lutou as guerras principalmente para aumentar sua carreira política",
+   "depois": "ele fez as guerras principalmente para impulsionar sua carreira política",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/0",
+   "antes": "a Gália era de importância militar significativa para os romanos",
+   "depois": "a Gália tinha grande importância militar para os romanos",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "migração dos Helvetii em 58 a.C., que atraiu tribos vizinhas e os Suebi germânicos",
+   "depois": "migração dos helvécios em 58 a.C., que envolveu tribos vizinhas e os suevos germânicos",
+   "motivo": "nomes em latim/inglês"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "onde os Nervii quase o derrotaram. Em 56 a.C., César derrotou os Veneti",
+   "depois": "onde os nérvios quase o derrotaram. Em 56 a.C., César derrotou os vênetos",
+   "motivo": "nomes"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "Em 55 a.C., César procurou aumentar sua imagem pública. Ele realizou expedições de primeira classe através do Reno e do Canal da Mancha.",
+   "depois": "Em 55 a.C., César procurou melhorar sua imagem pública e fez expedições inéditas através do Reno e do Canal da Mancha.",
+   "motivo": "\"first-of-their-kind\" virou \"de primeira classe\""
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "Depois disso, 53 a.C. viu uma campanha brutal de pacificação. Isso falhou, e Vercingetorix liderou",
+   "depois": "Em 53 a.C., seguiu-se uma brutal campanha de pacificação. Ela fracassou, e Vercingetórix liderou",
+   "motivo": "tradução literal; grafia"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "na Batalha de Gergovia, mas o cerco indomável dos romanos na Batalha de Alesia",
+   "depois": "na Batalha de Gergóvia, mas o cerco implacável dos romanos na Batalha de Alésia",
+   "motivo": "grafia; termo"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/2",
+   "antes": "se envolveram principalmente em operações de esfregaço. Gália foi conquistada, embora não se tornasse uma província romana até 27 a.C., e a resistência continuaria até o final de 70 d.C.. Não há data exata para a guerra,",
+   "depois": "se ocuparam principalmente de operações de limpeza. A Gália foi conquistada, embora só se tornasse província romana em 27 a.C., e a resistência continuaria até 70 d.C. Não há data exata para o fim da guerra,",
+   "motivo": "\"mop-up\" virou \"esfregaço\"; redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/2",
+   "antes": "Os sucessos selvagens de César na guerra o tornaram rico e forneceram uma reputação lendária.",
+   "depois": "Os sucessos extraordinários de César na guerra o enriqueceram e lhe deram fama lendária.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/2",
+   "antes": "culminando no fim da República Romana",
+   "depois": "o que culminou no fim da República Romana",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/3",
+   "antes": "historiadores modernos consideram propaganda e propenso ao exagero",
+   "depois": "os historiadores modernos o consideram propaganda e propenso ao exagero",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/3",
+   "antes": "Um número não contado de gauleses foram mortos, escravizados ou mutilados",
+   "depois": "Um número incalculável de gauleses foi morto, escravizado ou mutilado",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "\"background\" virou \"fundo\""
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/0/0",
+   "antes": "alguns, como os Aedui, que eram governados por repúblicas,",
+   "depois": "alguns, como os éduos, que eram governados por repúblicas,",
+   "motivo": "nome"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/0/0",
+   "antes": "partes da Gália estavam se tornando urbanizadas, que concentravam a riqueza e os centros populacionais, inadvertidamente facilitando a conquista romana.",
+   "depois": "partes da Gália estavam se urbanizando, o que concentrava a riqueza e a população e, sem querer, facilitou a conquista romana.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/0/0",
+   "antes": "O escritor contemporâneo Diodoros explica que parte da concepção da barbárie gaulesa foi porque eles bebiam seu vinho direito, ao contrário dos romanos supostamente civilizados que molharam seu vinho primeiro.",
+   "depois": "O escritor contemporâneo Diodoro explica que parte da fama de bárbaros dos gauleses vinha de beberem o vinho puro, ao contrário dos romanos, supostamente civilizados, que o misturavam com água.",
+   "motivo": "\"watered down\" virou \"molharam\"; nome"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/0/0",
+   "antes": "como eles eram supostamente incorruptos pelos luxos romanos",
+   "depois": "por supostamente não terem sido corrompidos pelo luxo romano",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/h",
+   "antes": "Militares.",
+   "depois": "Forças militares",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/0",
+   "antes": "mantinha-se entre conflitos,",
+   "depois": "era mantido também entre um conflito e outro,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/0",
+   "antes": "Gálias individuais se equiparam, assim como os romanos,",
+   "depois": "Cada gaulês se equipava por conta própria, assim como os romanos,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/0",
+   "antes": "freq entes ataques",
+   "depois": "frequentes ataques",
+   "motivo": "lixo de codificação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/0",
+   "antes": "Ambos os lados usavam arqueiros e fundas. Pouco se sabe sobre a estratégia de batalha gaulesa, e a eficácia dos lingers e arqueiros gauleses é desconhecida. O que se sabe indica que a estratégia de batalha variava entre tribos, embora o engajamento em batalhas era frequente, para provar bravura. Nem todas as tribos envolveram os romanos diretamente,",
+   "depois": "Ambos os lados usavam arqueiros e fundeiros. Pouco se sabe sobre a estratégia de batalha gaulesa, e a eficácia dos fundeiros e arqueiros gauleses é desconhecida. O que se sabe indica que a estratégia variava de tribo para tribo, embora as batalhas fossem frequentes, como prova de bravura. Nem todas as tribos enfrentaram os romanos diretamente,",
+   "motivo": "\"slingers\" mal traduzido; redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/1/0",
+   "antes": "Enquanto os gauleses tinham muito mais talento em combate (como lutar em armaduras intrincadamente decoradas, ou mesmo nus),",
+   "depois": "Embora os gauleses fossem muito mais vistosos em combate (lutando com armaduras ricamente decoradas, ou mesmo nus),",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/2/0",
+   "antes": "era o comandante romano e agonista da guerra",
+   "depois": "era o comandante romano e protagonista da guerra",
+   "motivo": "termo"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/2/0",
+   "antes": "(a aliança política que compreendia Marcus Licinius Crassus, Pompeu e ele mesmo)",
+   "depois": "(a aliança política formada por Marco Licínio Crasso, Pompeu e ele mesmo)",
+   "motivo": "nome em forma portuguesa"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/2/0",
+   "antes": "por passagem do Lex Vatinia",
+   "depois": "pela aprovação da Lex Vatinia",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/2/0",
+   "antes": "por sugestão do sogro de Pompeu e César, Lúcio Calpúrnio Piso Cesonino",
+   "depois": "por sugestão de Pompeu e do sogro de César, Lúcio Calpúrnio Piso Cesonino",
+   "motivo": "tradução errada: Piso era sogro de César"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "x/2/0",
+   "antes": "Isso foi mais do que o mandato tradicional de um ano que os cônsules receberam, permitindo-lhe se envolver em uma campanha militar sem medo de rotatividade de comando.",
+   "depois": "Era mais do que o mandato tradicional de um ano, o que lhe permitia empreender uma campanha militar sem receio de ser substituído no comando.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "f/Data",
+   "antes": "58–50 BC",
+   "depois": "58–50 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "george-reeves",
+   "onde": "l/1",
+   "antes": "A descoberta oficial foi suicídio, mas alguns acreditam que ele foi assassinado ou vítima de um tiroteio acidental.",
+   "depois": "A conclusão oficial foi suicídio, mas alguns acreditam que ele foi assassinado ou vítima de um disparo acidental.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/0",
+   "antes": "com diálogo dirigido por James Whale",
+   "depois": "com os diálogos dirigidos por James Whale",
+   "motivo": "redação"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/0",
+   "antes": "Segue-se dois irmãos diferentes, ambos membros do Corpo Real Britânico de Voadores durante a Primeira Guerra Mundial.",
+   "depois": "O filme acompanha dois irmãos muito diferentes, ambos do Royal Flying Corps, a força aérea britânica, durante a Primeira Guerra Mundial.",
+   "motivo": "nome literal; gramática"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/1",
+   "antes": "O cantor de jazz, que inaugurou a era do som, estreou várias semanas antes do início da fotografia principal para Hell's Angels e deixou o público clamando por fotos falantes.",
+   "depois": "O Cantor de Jazz, que inaugurou a era do cinema falado, estreou várias semanas antes do início das filmagens de Hell's Angels e deixou o público ansioso por filmes falados.",
+   "motivo": "\"talking pictures\" virou \"fotos falantes\"; título"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/1",
+   "antes": "teve que ser substituída devido ao sotaque. Jean Harlow tornou-se uma grande estrela como seu sucessor.",
+   "depois": "teve de ser substituída por causa do sotaque. Jean Harlow, sua substituta, tornou-se uma grande estrela.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/1",
+   "antes": "um dos filmes de maior bilheteria da era do som inicial, não recuperou seu exorbitante custo de US $ 2,8 milhões.",
+   "depois": "um dos filmes de maior bilheteria do início do cinema falado, não recuperou seu custo exorbitante de US$ 2,8 milhões.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/2",
+   "antes": "projetaram muitas das cenas de luta de cães",
+   "depois": "planejaram muitas das cenas de combate aéreo",
+   "motivo": "\"dogfight\" virou \"luta de cães\""
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/2",
+   "antes": "Hughes pilotou a aeronave, mas caiu;",
+   "depois": "Hughes pilotou ele mesmo o avião e caiu;",
+   "motivo": "redação"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/3",
+   "antes": "A maioria das imagens é em preto e branco, mas há várias cenas de uma cor para efeito dramático, como um duelo de armas noturnas; em tela cheia para as chamas que consomem um Zeppelin alemão; e em tela cheia para uma sequência, que é a única filmagem de cores da carreira de Harlow.",
+   "depois": "A maioria das imagens é em preto e branco, mas há várias cenas tingidas de uma só cor, para efeito dramático, como um duelo noturno; cores plenas em parte da tela nas chamas que consomem um zepelim alemão; e cores plenas na tela inteira numa sequência, a única filmagem colorida da carreira de Harlow.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "l/4",
+   "antes": "foi e é hoje considerado um marco do uso precoce de som e cor, e do gênero de filme de ação épica.",
+   "depois": "foi e ainda é considerado um marco no uso pioneiro do som e da cor e no gênero dos filmes épicos de ação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "f/Direção",
+   "antes": "Howard Hughes James Whale (dialogue)",
+   "depois": "Howard Hughes, James Whale (diálogos)",
+   "motivo": "inglês; vírgula"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "f/Elenco",
+   "antes": "Ben Lyon James Hall Jean Harlow",
+   "depois": "Ben Lyon, James Hall, Jean Harlow",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "f/Fotografia",
+   "antes": "Tony Gaudio Harry Perry",
+   "depois": "Tony Gaudio, Harry Perry",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hell-s-angels",
+   "onde": "f/Estúdio",
+   "antes": "The Caddo Company (de)",
+   "depois": "The Caddo Company",
+   "motivo": "lixo"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "l/0",
+   "antes": "Batalha de Actium",
+   "depois": "Batalha de Áccio",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "\"background\" virou \"fundo\""
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/0/0",
+   "antes": "passaram a fundar o cinismo, o cinismo e o platonismo, respectivamente. Platão ensinou Aristóteles que criou a escola peripatética e que, por sua vez, havia ensinado Alexandre, o Grande.",
+   "depois": "fundaram, respectivamente, a escola cínica, a escola cirenaica e o platonismo. Platão foi mestre de Aristóteles, que criou a escola peripatética e que, por sua vez, havia sido professor de Alexandre, o Grande.",
+   "motivo": "\"cinismo\" repetido no lugar de cirenaísmo; redação"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/0/0",
+   "antes": "e como chegar à eudaimonia",
+   "depois": "e em como alcançar a eudaimonia",
+   "motivo": "redação"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/2/h",
+   "antes": "Cínicos.",
+   "depois": "Cínicos",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/2/0",
+   "antes": "O cinismo, como começou com Antístenes, seguido por Diógenes e Crates de Tebas, defendeu propositadamente viver uma vida ascética com apenas necessidades desnudas de acordo com a natureza,",
+   "depois": "O cinismo, iniciado por Antístenes e seguido por Diógenes e Crates de Tebas, defendia deliberadamente uma vida ascética, limitada ao estritamente necessário, de acordo com a natureza,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "x/2/0",
+   "antes": "Crates, portanto, afirmou que \"a filosofia é um quarto de feijão e não se importar com nada\".",
+   "depois": "Crates, por isso, afirmou que \"a filosofia é uma medida de feijões e não se importar com nada\".",
+   "motivo": "\"quart\" (medida) virou \"quarto\""
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "l/1",
+   "antes": "(início do século IX dC) e declinou com Ibn Rushd (Averróis) no século VI AH (final do século XII dC)",
+   "depois": "(início do século IX d.C.) e declinou com Ibn Rushd (Averróis) no século VI da Hégira (final do século XII d.C.)",
+   "motivo": "abreviaturas"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "l/2",
+   "antes": "particularmente no Safávida Irã,",
+   "depois": "particularmente no Irã safávida,",
+   "motivo": "ordem"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "l/2",
+   "antes": "avicenismo, averroísmo, iluminação,",
+   "depois": "avicenismo, averroísmo, iluminacionismo,",
+   "motivo": "termo"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "l/3",
+   "antes": "com uma influência particularmente forte de filósofos muçulmanos sendo sentidos na filosofia natural, psicologia e metafísica.",
+   "depois": "e a influência dos filósofos muçulmanos foi particularmente forte na filosofia natural, na psicologia e na metafísica.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "l/4",
+   "antes": "adiciona mais de 3.000 livros e artigos adicionais à bibliografia original",
+   "depois": "acrescenta mais de 3.000 livros e artigos à bibliografia original",
+   "motivo": "repetição"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/0/0",
+   "antes": "Como não está necessariamente preocupado com questões religiosas, nem produzido exclusivamente por muçulmanos,",
+   "depois": "Como ela não trata necessariamente de questões religiosas, nem é produzida exclusivamente por muçulmanos,",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/0/0",
+   "antes": "No entanto, esta terminologia enfrenta problemas também, como muitos filósofos",
+   "depois": "No entanto, esse termo também tem problemas, pois muitos filósofos",
+   "motivo": "redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/0/2",
+   "antes": "enquanto \"razão\" ('aql) é às vezes reconhecido como uma fonte da lei islâmica, tem sido alegado que este tem um significado totalmente diferente de \"razão\" na filosofia.",
+   "depois": "embora a \"razão\" ('aql) seja às vezes reconhecida como fonte da lei islâmica, há quem afirme que ali ela tem um significado totalmente diferente do que tem na filosofia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/0/3",
+   "antes": "como Ibn Sina (Avicenna)",
+   "depois": "como Ibn Sina (Avicena)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/0/3",
+   "antes": "pode ser lida pelo valor de face ou deve ser interpretada de forma esotérica. Os defensores desta tese,",
+   "depois": "pode ser lida ao pé da letra ou deve ser interpretada de forma esotérica. Os defensores da leitura esotérica,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/1/0",
+   "antes": "idéias",
+   "depois": "ideias",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/2/0",
+   "antes": "\"Idade Dourada Islâmica\"",
+   "depois": "\"Idade de Ouro Islâmica\"",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/2/0",
+   "antes": "Houve tentativas de filósofos-teólogos posteriores em harmonizar ambas as tendências, notavelmente por Ibn Sina (Avicenna)",
+   "depois": "Filósofos-teólogos posteriores tentaram harmonizar as duas tendências, notadamente Ibn Sina (Avicena)",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/h",
+   "antes": "Kalam.",
+   "depois": "Kalam",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/0",
+   "antes": "Ilm al-Kalām (é é) é",
+   "depois": "Ilm al-Kalām é",
+   "motivo": "lixo"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/1",
+   "antes": "partidários do Qadar (é, \"Destino\"), que afirmavam o livre arbítrio; e os jabaritas (é, \"força\", \"restrição\"), que acreditavam no fatalismo.",
+   "depois": "partidários do Qadar (\"Destino\"), que afirmavam o livre-arbítrio, e os jabaritas (de jabr, \"força\", \"restrição\"), que acreditavam no fatalismo.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/2",
+   "antes": "sobre se um muçulmano que cometeu um pecado grave invalida sua fé.",
+   "depois": "sobre se um muçulmano que comete um pecado grave perde a condição de crente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/2",
+   "antes": "Esta nova escola se chamava Mu'tazilite (de I'tazala, para se separar).",
+   "depois": "Esta nova escola foi chamada de mutazilita (de i'tazala, \"separar-se\").",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/3",
+   "antes": "Os Mu'tazilites olharam para um racionalismo estrito com o qual interpretar a doutrina islâmica.",
+   "depois": "Os mutazilitas recorreram a um racionalismo estrito para interpretar a doutrina islâmica.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/3",
+   "antes": "tanto Maturidis e Asharites.",
+   "depois": "tanto maturiditas quanto asharitas.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/3/3",
+   "antes": "contra os Mutazalites.",
+   "depois": "contra os mutazilitas.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/4/h",
+   "antes": "Falsafa.",
+   "depois": "Falsafa",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/4/0",
+   "antes": "Falsafa é um emprestimo grego que significa \"filosofia\". (a pronúncia grega philosophia tornou-se falsafa).",
+   "depois": "Falsafa é um empréstimo do grego que significa \"filosofia\" (o grego philosophia tornou-se falsafa).",
+   "motivo": "pontuação; acento"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/4/0",
+   "antes": "al-Kindi, al-Farabi, Avicena e Averroes.",
+   "depois": "al-Kindi, al-Farabi, Avicena e Averróis.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/4/0",
+   "antes": "neopitagoriana",
+   "depois": "neopitagórica",
+   "motivo": "termo"
+  },
+  {
+   "id": "islamic-philosophy",
+   "onde": "x/5/0",
+   "antes": "morreu por falta de campeões",
+   "depois": "desapareceu por falta de defensores",
+   "motivo": "\"champions\" virou \"campeões\""
+  },
+  {
+   "id": "jack-mulhall",
+   "onde": "x/0/0",
+   "antes": "Começou a ajudar com atos de carnaval quando tinha 14 anos.",
+   "depois": "Aos 14 anos, começou a ajudar em espetáculos de feiras ambulantes.",
+   "motivo": "\"carnival\" é parque/feira ambulante"
+  },
+  {
+   "id": "jack-mulhall",
+   "onde": "x/1/0",
+   "antes": "teatro legítimo",
+   "depois": "teatro dramático",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jack-mulhall",
+   "onde": "x/2/1",
+   "antes": "Eles permaneceram casados até sua morte em 1979.",
+   "depois": "Eles permaneceram casados até a morte dele, em 1979.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "jack-mulhall",
+   "onde": "f/Cônjuge",
+   "antes": "Laura Mulhall (divorced; 1 child) Bertha Vuillot (her death) Evelyn Mulhall (m.1924)",
+   "depois": "Bertha Vuillot, Laura Brunton, Evelyn Winans",
+   "motivo": "inglês e dados em conflito com o texto; nomes do texto"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/1",
+   "antes": "Baleia nasceu em uma grande família",
+   "depois": "Whale nasceu numa família numerosa",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/1",
+   "antes": "ele percebeu que estava interessado em drama",
+   "depois": "descobriu seu interesse pelo teatro",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/1",
+   "antes": "levou a sua mudança para os EUA",
+   "depois": "levou-o a mudar-se para os EUA",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/2",
+   "antes": "uma sequência de All Quiet na Frente Ocidental",
+   "depois": "uma continuação de All Quiet on the Western Front",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/2",
+   "antes": "enquanto ele faria um último curta-metragem em 1950, em 1941, sua carreira de diretor de cinema estava efetivamente acabada",
+   "depois": "embora ainda fizesse um último curta-metragem em 1950, em 1941 sua carreira de diretor de cinema estava praticamente encerrada",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/2",
+   "antes": "que o roubaram de seu vigor e o deixaram com dor",
+   "depois": "que lhe tiraram o vigor e o deixaram com dores",
+   "motivo": "redação"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/3",
+   "antes": "Baleia era abertamente gay",
+   "depois": "Whale era abertamente gay",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "james-whale",
+   "onde": "l/3",
+   "antes": "que passou pelo inferno do desenvolvimento em vários estágios, após o qual o dinheiro foi percebido para parar com Whale como diretor principal)",
+   "depois": "que enfrentou sucessivos problemas de produção e cujo fracasso foi atribuído a Whale, como diretor)",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "james-whale",
+   "onde": "f/Local da morte",
+   "antes": "Califórnia EUA",
+   "depois": "Califórnia, EUA",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "leo-gorcey",
+   "onde": "l/0",
+   "antes": "o líder de um grupo de durões da cidade",
+   "depois": "o líder de um grupo de jovens arruaceiros da cidade",
+   "motivo": "redação"
+  },
+  {
+   "id": "leo-gorcey",
+   "onde": "x/0/0",
+   "antes": "(née Condon)",
+   "depois": "(nascida Condon)",
+   "motivo": "francês/inglês"
+  },
+  {
+   "id": "leo-gorcey",
+   "onde": "x/0/0",
+   "antes": "Ambos eram atores vaudevilianos de baixa estatura. Bernard Gorcey tinha 4 pés e sua esposa 4 pés. O filho deles chegou a 5 pés na idade adulta.",
+   "depois": "Ambos eram atores de vaudeville de baixa estatura. Bernard Gorcey tinha 1,47 m de altura e a mulher, 1,50 m. O filho deles chegou a 1,68 m na idade adulta.",
+   "motivo": "medidas truncadas (base: 4 ft 10 in, 4 ft 11 in, 5 ft 6 in)"
+  },
+  {
+   "id": "leo-gorcey",
+   "onde": "x/1/0",
+   "antes": "Um original Dead-End Kid Presents: Dead End Yells, Wedding Bells, Cockle Shells, e Dizzy Spells, que foi limitado a 1.000 cópias.",
+   "depois": "An Original Dead-End Kid Presents: Dead End Yells, Wedding Bells, Cockle Shells, and Dizzy Spells, numa tiragem limitada a 1.000 exemplares.",
+   "motivo": "título original meio traduzido; redação"
+  },
+  {
+   "id": "leo-gorcey",
+   "onde": "x/2/0",
+   "antes": "quatro de seus filmes Monogram",
+   "depois": "quatro de seus filmes da Monogram",
+   "motivo": "redação"
+  },
+  {
+   "id": "lewis-milestone",
+   "onde": "l/0",
+   "antes": "por dois Cavaleiros Árabes (1927) e Todos os Silenciosos na Frente Ocidental (1930), com uma terceira indicação para A Página da Frente (1931).",
+   "depois": "por Two Arabian Knights (1927) e All Quiet on the Western Front (1930), e foi indicado uma terceira vez por The Front Page (1931).",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "lewis-milestone",
+   "onde": "l/1",
+   "antes": "Outros notáveis créditos de Milestone foram",
+   "depois": "Outros trabalhos notáveis de Milestone foram",
+   "motivo": "redação"
+  },
+  {
+   "id": "lewis-milestone",
+   "onde": "x/0/h",
+   "antes": "Aprendizagem de Hollywood 1919-1924",
+   "depois": "Aprendizado em Hollywood (1919–1924)",
+   "motivo": "redação"
+  },
+  {
+   "id": "lewis-milestone",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, ele disse para se sustentar até o trabalho de estúdio começar, ele trabalhou brevemente como um negociante de cartas em um local de jogo em Los Angeles City Oil Field.",
+   "depois": "Mais tarde, contou que, para se sustentar até conseguir trabalho nos estúdios, foi por pouco tempo carteador numa casa de jogo no campo de petróleo de Los Angeles City.",
+   "motivo": "\"card dealer\" virou \"negociante de cartas\"; redação"
+  },
+  {
+   "id": "lewis-milestone",
+   "onde": "f/Local de nascimento",
+   "antes": "Governorado da Bessarábia",
+   "depois": "Governadoria da Bessarábia",
+   "motivo": "termo"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "l/0",
+   "antes": "um dos 12 Consentimentos Dii",
+   "depois": "um dos 12 Dii Consentes",
+   "motivo": "nome latino traduzido"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "l/1",
+   "antes": "filha do Atlas Titã",
+   "depois": "filha do titã Atlas",
+   "motivo": "ordem"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "l/1",
+   "antes": "ele foi premiado com uma varinha mágica por Apollo",
+   "depois": "ele recebeu de Apolo uma varinha mágica",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "x/0/0",
+   "antes": "O nome \"Mercúrio\" é possivelmente relacionado com as palavras latinas merx (\"merchandise\"; cf. comerciante, comércio, etc.), mercari (comercializar), e merces (salários); outra possível conexão é a raiz proto-indo-europeia merĝ- para \"fronteira, fronteira\" (cf. Antigo inglês \"mearc\", nórdico antigo \"marca\" e latim \"margō\") e grego é (por analogia de /é), como o \"guardião das fronteiras\", referindo-se ao seu papel como ponte entre os mundos superior e inferior. Também para notar, por Matasović os termos merx e margō são cognatos via PIE, cf. tipológicamente mongol é \"fronteira, fronteira, borda; mercado, bazar\".",
+   "depois": "O nome \"Mercúrio\" talvez se relacione com as palavras latinas merx (\"mercadoria\"; cf. mercador, comércio etc.), mercari (\"comerciar\") e merces (\"salário\"); outra possível ligação é com a raiz proto-indo-europeia merĝ-, \"limite, fronteira\" (cf. o inglês antigo \"mearc\", o nórdico antigo \"mark\" e o latim \"margō\") e com o grego oûros (por analogia com Arcturus/Arktoûros), o deus como \"guardião das fronteiras\", referência a seu papel de ponte entre o mundo superior e o inferior. Segundo o linguista Matasović, os termos merx e margō são cognatos por via do proto-indo-europeu.",
+   "motivo": "lixo (\"é\" no lugar do grego e do mongol); inglês"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "x/1/0",
+   "antes": "Mercúrio é conhecido pelos romanos como Mercurius e ocasionalmente em escritos anteriores como Merqurius, Mirqurios ou Mircurios, tinha uma série de epítetos representando diferentes aspectos ou papéis, ou representando sincretismos com divindades não-romanas.",
+   "depois": "Mercúrio, chamado pelos romanos de Mercurius e, ocasionalmente, em escritos mais antigos, de Merqurius, Mirqurios ou Mircurios, tinha uma série de epítetos que representavam diferentes aspectos ou papéis, ou sincretismos com divindades não romanas.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "mercury-mythology",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romano",
+   "motivo": "inglês"
+  },
+  {
+   "id": "noah-beery",
+   "onde": "l/0",
+   "antes": "Ele foi anunciado como Noah Beery ou Noah Beery Sr. dependendo do filme.",
+   "depois": "Nos créditos, aparecia como Noah Beery ou Noah Beery Sr., conforme o filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "noah-beery",
+   "onde": "x/0/0",
+   "antes": "em uma fazenda em Clay County, Missouri",
+   "depois": "numa fazenda no condado de Clay, Missouri",
+   "motivo": "inglês"
+  },
+  {
+   "id": "noah-beery",
+   "onde": "x/0/0",
+   "antes": "e ao mesmo tempo mostrou um empreendedorismo em ascensão vendendo gotas de limão",
+   "depois": "e ao mesmo tempo mostrou espírito empreendedor vendendo balas de limão",
+   "motivo": "\"lemon drops\" são balas; redação"
+  },
+  {
+   "id": "noah-beery",
+   "onde": "x/1/0",
+   "antes": "estava gravemente doente na primeira infância, levando a uma breve mudança para a Flórida, a conselho de médicos.",
+   "depois": "adoeceu gravemente na primeira infância, o que levou a família a se mudar por algum tempo para a Flórida, a conselho médico.",
+   "motivo": "redação"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/0",
+   "antes": "Édipo () era",
+   "depois": "Édipo era",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/0",
+   "antes": "Juntos, essas peças compõem as três peças de Sófocles.",
+   "depois": "Juntas, essas peças formam as três peças tebanas de Sófocles.",
+   "motivo": "gênero; frase incompleta (Theban plays)"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/1",
+   "antes": "Na versão mais conhecida do mito, Édipo nasceu do rei Laio e da rainha Jocasta de Tebas. Como filho de Laius, ele suportou o patronímico \"Laiades\". Antes do nascimento de Édipo, Laius recebeu uma profecia de que seu filho um dia o mataria e se casaria com sua mãe. Laius queria impedir a profecia, então ele enviou um pastor-servo para deixar Édipo para morrer na montanha. No entanto, o pastor teve pena do bebê e o passou para outro pastor que deu Édipo ao rei Polybus e à rainha Merope para criar como se fossem deles.",
+   "depois": "Na versão mais conhecida do mito, Édipo nasceu do rei Laio e da rainha Jocasta de Tebas. Como filho de Laio, recebeu o patronímico \"Laíades\". Antes do nascimento de Édipo, Laio recebeu uma profecia de que seu filho um dia o mataria e se casaria com a mãe. Laio quis impedir a profecia e mandou um pastor, seu servo, deixar Édipo morrer na montanha. O pastor, porém, teve pena do bebê e o entregou a outro pastor, que deu Édipo ao rei Pólibo e à rainha Mérope, para que o criassem como filho.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/2",
+   "antes": "Édipo aprendeu com o oráculo em Delfos da profecia que ele acabaria matando seu pai e se casando com sua mãe, mas, sem saber de sua verdadeira paternidade, acreditava que estava destinado a assassinar Polybus e se casar com Merope, e então ele partiu para Tebas.",
+   "depois": "Édipo soube pelo oráculo de Delfos da profecia de que acabaria matando o pai e se casando com a mãe, mas, sem saber quem eram seus verdadeiros pais, acreditou que estava destinado a matar Pólibo e a se casar com Mérope, e por isso partiu rumo a Tebas.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/2",
+   "antes": "o rei da cidade (Laius)",
+   "depois": "o rei da cidade (Laio)",
+   "motivo": "nome"
+  },
+  {
+   "id": "oedipus",
+   "onde": "l/3",
+   "antes": "quem havia matado Laius",
+   "depois": "quem havia matado Laio",
+   "motivo": "nome"
+  },
+  {
+   "id": "oracle",
+   "onde": "t",
+   "antes": "Oracle",
+   "depois": "Oráculo",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "oracle",
+   "onde": "l/0",
+   "antes": "Um oráculo é uma pessoa ou coisa considerada para fornecer insight, conselho sábio ou previsões proféticas, mais notavelmente incluindo precognição do futuro, inspirado por divindades. Se feito por meios ocultos, é uma forma de adivinhação.",
+   "depois": "Um oráculo é uma pessoa ou coisa considerada capaz de dar revelações, conselhos sábios ou previsões proféticas inspiradas pelos deuses, sobretudo o conhecimento do futuro. Quando obtido por meios ocultos, é uma forma de adivinhação.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/0",
+   "antes": "refere-se ao padre ou sacerdotisa que pronuncia a previsão. Em uso prolongado, o oráculo também pode se referir ao local do oráculo, e as próprias declarações oraculares, são chamadas de khr smoí (é) em grego.",
+   "depois": "refere-se ao sacerdote ou à sacerdotisa que pronuncia a previsão. Por extensão, a palavra também designa o local do oráculo e as próprias declarações oraculares, chamadas em grego de khrēsmoí.",
+   "motivo": "lixo; redação"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/1",
+   "antes": "(manteis, é) que interpretavam sinais enviados pelos deuses através de sinais de pássaros, entranhas de animais e outros métodos.",
+   "depois": "(manteis), que interpretavam sinais enviados pelos deuses por meio do voo dos pássaros, das entranhas de animais e de outros métodos.",
+   "motivo": "lixo; repetição"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/2",
+   "antes": "foram Pitia (priestícia de Apolo em Delfos), e o oráculo de Dione e Zeus em Dodona em Epirus.",
+   "depois": "foram a Pítia (sacerdotisa de Apolo em Delfos) e o oráculo de Dione e Zeus em Dodona, no Epiro.",
+   "motivo": "palavra inventada; grafia"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/2",
+   "antes": "estavam localizados em Didyma e Mallus",
+   "depois": "ficavam em Dídima e Mallus",
+   "motivo": "grafia"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/2",
+   "antes": "nas ilhas de Delos e Aegina",
+   "depois": "nas ilhas de Delos e Egina",
+   "motivo": "grafia"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/0/3",
+   "antes": "atribuídas aos Sibilas, profetisas",
+   "depois": "atribuídas às sibilas, profetisas",
+   "motivo": "gênero"
+  },
+  {
+   "id": "oracle",
+   "onde": "x/1/0",
+   "antes": "A Pítia era o porta-voz",
+   "depois": "A Pítia era a porta-voz",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ottoman-turks",
+   "onde": "l/0",
+   "antes": "durante os seis séculos que existiam",
+   "depois": "durante os seis séculos de sua existência",
+   "motivo": "gramática"
+  },
+  {
+   "id": "ottoman-turks",
+   "onde": "l/1",
+   "antes": "mas eles tomam seu nome turco do chefe Oghuz Osman I, que fundou a Casa de Osman ao lado do Império Otomano;",
+   "depois": "mas eles tiram seu nome do chefe oguz Osman I, fundador da Casa de Osman e do Império Otomano;",
+   "motivo": "redação"
+  },
+  {
+   "id": "ottoman-turks",
+   "onde": "l/1",
+   "antes": "e eventualmente passaram a dominar",
+   "depois": "e acabaram por dominar",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "ottoman-turks",
+   "onde": "l/1",
+   "antes": "a encontrar outras maneiras de negociar com asiáticos",
+   "depois": "a encontrar outras maneiras de comerciar com a Ásia",
+   "motivo": "redação"
+  },
+  {
+   "id": "pat-o-brien",
+   "onde": "l/0",
+   "antes": "foi referido como \"Irishman in Residence de Hollywood\" na imprensa",
+   "depois": "foi chamado pela imprensa de \"o irlandês residente de Hollywood\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pat-o-brien",
+   "onde": "l/0",
+   "antes": "Ele era frequentemente emparelhado na tela com a estrela de Hollywood e amigo próximo James Cagney.",
+   "depois": "Fez muitas vezes dupla na tela com o astro de Hollywood James Cagney, seu amigo próximo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/0",
+   "antes": "Está situado nas planícies",
+   "depois": "Está situada nas planícies",
+   "motivo": "gênero"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/1",
+   "antes": "Exemplifique o estilo aquemênida de arquitetura.",
+   "depois": "É um exemplo do estilo arquitetônico aquemênida.",
+   "motivo": "verbo no imperativo"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/1",
+   "antes": "De acordo com uma teoria, Alexander deliberadamente",
+   "depois": "De acordo com uma teoria, Alexandre deliberadamente",
+   "motivo": "nome"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/1",
+   "antes": "durante uma festa quando Alexander foi intoxicado.",
+   "depois": "durante uma festa em que Alexandre estava embriagado.",
+   "motivo": "nome; falso cognato"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/2",
+   "antes": "Não era uma das maiores cidades do Irã antigo, muito menos o resto do império,",
+   "depois": "Não estava entre as maiores cidades do Irã antigo, muito menos do resto do império,",
+   "motivo": "gramática"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/2",
+   "antes": "A nobreza iraniana e as partes tributárias do império vieram para apresentar presentes ao rei",
+   "depois": "A nobreza iraniana e os povos tributários do império vinham trazer presentes ao rei",
+   "motivo": "redação"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/3",
+   "antes": "inscrições reais trilíngues Achaemenid",
+   "depois": "inscrições reais trilíngues aquemênidas",
+   "motivo": "inglês"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/0/0",
+   "antes": "Persépolis é derivada do grego é, um composto de (é) e (é, juntos significando \"a cidade persa\" ou \"a cidade dos persas\"). Para os persas antigos, a cidade era conhecida como (é), que também é a palavra para a região da Pérsia.",
+   "depois": "O nome Persépolis vem do grego Persepolis, que significa \"a cidade persa\" ou \"a cidade dos persas\". Para os antigos persas, a cidade se chamava Pārsa, que também é o nome da região da Pérsia.",
+   "motivo": "lixo (nomes gregos e persas perdidos)"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/0/1",
+   "antes": "Uma inscrição deixada em 311 d.C. pelo príncipe sassânida Shapur Sakanshah, filho de Hormizd II, refere-se ao local como, significando \"Centenas de Pilares\". Porque persas medievais atribuíram o local a Jamshid, um rei da mitologia iraniana, tem sido referido como (é é,; ), literalmente significando \"Trono de Jamshid\". Outro nome dado ao local no período medieval foi (é é, \"Quarenta Minarets\"), transcrito como Chilminara em De Silva Figueroa e como Chilminar em fontes inglesas antigas.",
+   "depois": "Uma inscrição deixada em 311 d.C. pelo príncipe sassânida Shapur Sakanshah, filho de Hormizd II, refere-se ao local como Sad-stūn, \"Cem Colunas\". Como os persas medievais atribuíam o local a Jamshid, um rei da mitologia iraniana, ele é chamado de Takht-e Jamshid, literalmente \"Trono de Jamshid\". Outro nome dado ao local no período medieval foi Chehel Menar (\"Quarenta Minaretes\"), grafado Chilminara por De Silva Figueroa e Chilminar em antigas fontes inglesas.",
+   "motivo": "lixo e nomes perdidos; nomes conforme a base"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/0",
+   "antes": "Construçãoé Evidências arqueológicas",
+   "depois": "Evidências arqueológicas",
+   "motivo": "lixo"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/0",
+   "antes": "foram construídas por Darius.",
+   "depois": "foram construídos por Dario.",
+   "motivo": "nome; concordância"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/1",
+   "antes": "Talvez por isso os gregos não conheciam a cidade",
+   "depois": "Talvez por isso os gregos não conhecessem a cidade",
+   "motivo": "gramática"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/2",
+   "antes": "Darius I ordenou",
+   "depois": "Dario I ordenou",
+   "motivo": "nome"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/3",
+   "antes": "agiu como um castelo",
+   "depois": "funcionava como um castelo",
+   "motivo": "redação"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/0",
+   "antes": "Diodoro Siculus escreve",
+   "depois": "Diodoro Sículo escreve",
+   "motivo": "nome"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/0",
+   "antes": "Alexander e sua equipe ficaram perturbados",
+   "depois": "Alexandre e seus companheiros ficaram perturbados",
+   "motivo": "nome; termo"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/1",
+   "antes": "Ao chegar à cidade, Alexander invadiu os portões persas, uma passagem pelas montanhas Zagros.",
+   "depois": "No caminho, Alexandre atacou as Portas Persas, uma passagem nas montanhas Zagros.",
+   "motivo": "nome; \"portões\" por desfiladeiro"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/1",
+   "antes": "Depois de ser suspenso por 31 dias,",
+   "depois": "Depois de ficar detido ali por 31 dias,",
+   "motivo": "\"held up\" virou \"suspenso\""
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/1",
+   "antes": "durante o retiro para Persépolis",
+   "depois": "durante a retirada para Persépolis",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/1",
+   "antes": "em uma reversão de Termópilas. Depois de vários meses, Alexander permitiu",
+   "depois": "numa inversão do que ocorrera nas Termópilas. Depois de vários meses, Alexandre permitiu",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/2/3",
+   "antes": "Vários relatos, muito mais tarde, gregos e romanos (incluindo Plutarco, Diodoro Siculus e Quintus Curtius Rufus) descrevem que a queima foi a ideia de Thaïs, amante do general de Alexandre Ptolomeu I Soter, e possivelmente do próprio Alexandre. Ela é dito ter sugerido isso durante uma celebração muito bêbado, de acordo com alguns relatos para vingar a destruição de santuários gregos (ela era de Atenas), e ou ela ou o próprio Alexander incendiou.",
+   "depois": "Vários relatos gregos e romanos muito posteriores (entre eles os de Plutarco, Diodoro Sículo e Quinto Cúrcio Rufo) dizem que o incêndio foi ideia de Thaïs, amante do general de Alexandre Ptolomeu I Sóter, e possivelmente do próprio Alexandre. Ela teria feito a sugestão durante uma festa regada a muita bebida, segundo alguns relatos para vingar a destruição de santuários gregos (ela era de Atenas), e ela ou o próprio Alexandre teria ateado o fogo.",
+   "motivo": "redação sem sentido; nomes"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/3/0",
+   "antes": "Persépolis ainda era a capital da Pérsia como uma província do grande Império Macedônio (ver Diodoro Siculus xix, 21 seg., 46; provavelmente depois de Hieronymus de Cardia, que vivia por volta de 326).",
+   "depois": "Persépolis ainda era a capital da Pérsia, então uma província do grande Império Macedônio.",
+   "motivo": "referência bibliográfica despejada"
+  },
+  {
+   "id": "persepolis",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Assentamento",
+   "motivo": "\"settlement\" virou liquidação"
+  },
+  {
+   "id": "persepolis",
+   "onde": "f/Construção",
+   "antes": "Século VI a.C",
+   "depois": "Século VI a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "priest",
+   "onde": "l/0",
+   "antes": "Um padre é um líder religioso",
+   "depois": "Um sacerdote é um líder religioso",
+   "motivo": "termo (título Sacerdote; padre é só cristão)"
+  },
+  {
+   "id": "priest",
+   "onde": "l/0",
+   "antes": "Seu cargo ou cargo é o \"sacerdócio\"",
+   "depois": "Seu ofício é o \"sacerdócio\"",
+   "motivo": "repetição"
+  },
+  {
+   "id": "priest",
+   "onde": "l/0",
+   "antes": "Um padre pode ter o dever",
+   "depois": "Um sacerdote pode ter o dever",
+   "motivo": "termo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": "judaísmo, cristianismo, budismo, xintoísta e hinduísmo",
+   "depois": "judaísmo, cristianismo, budismo, xintoísmo e hinduísmo",
+   "motivo": "termo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": "a que eles se inscrevem",
+   "depois": "a que pertencem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": "Estes freq entemente incluem adoradores de bênçãos com orações de alegria em casamentos,",
+   "depois": "Esses ritos frequentemente incluem abençoar os fiéis com orações de alegria em casamentos,",
+   "motivo": "frase sem sentido; lixo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": " - por exemplo, o termo moderno para deveres clerical em um escritório secular refere-se originalmente aos deveres de um clérigo.",
+   "depois": ".",
+   "motivo": "exemplo que só vale para o inglês, mal traduzido"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": "Em alguns casos, os líderes são mais parecidos com aqueles que outros crentes freq entemente procuram conselhos sobre assuntos espirituais,",
+   "depois": "Em alguns casos, os líderes se parecem mais com pessoas a quem os fiéis costumam pedir conselho sobre assuntos espirituais,",
+   "motivo": "frase sem sentido; lixo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/0",
+   "antes": "usem o ministro e o pastor.",
+   "depois": "usem os títulos de ministro e pastor.",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/1",
+   "antes": "receber a sua vida diretamente de suas igrejas",
+   "depois": "tirar seu sustento diretamente delas",
+   "motivo": "\"living\" virou \"vida\""
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/1",
+   "antes": "ser padre consistia meramente",
+   "depois": "ser sacerdote consistia meramente",
+   "motivo": "termo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/0/2",
+   "antes": "é por eleição humana ou escolha humana",
+   "depois": "depende de eleição ou escolha humana",
+   "motivo": "repetição"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/0",
+   "antes": "A palavra \"sacerdote\" é derivada do latim via presbítero grego, o termo para \"ancião\", especialmente anciãos de comunidades judaicas ou cristãs na antiguidade tardia. O presbítero latino representa, em última análise, o grego é presbúteros, a palavra latina regular para \"sacerdote\" sendo sacerdos, correspondente a é hiereús.",
+   "depois": "A palavra inglesa \"priest\" vem do latim, por meio do grego presbýteros, termo para \"ancião\", especialmente os anciãos das comunidades judaicas ou cristãs na Antiguidade tardia. O latim presbyter reproduz o grego presbúteros; a palavra latina comum para \"sacerdote\" era sacerdos, correspondente ao grego hiereús.",
+   "motivo": "trata da palavra inglesa \"priest\", traduzida como \"sacerdote\"; lixo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/1",
+   "antes": "É possível que a palavra latina tenha sido emprestada ao inglês antigo, e só do inglês antigo alcançou outras línguas germânicas através da missão anglo-saxônica ao continente, dando ao antigo prestr islandês, ao velho präster sueco, ao velho priast alemão. O velho Alto Alemão também tem o sacerdotisa disyllabic, sacerdotisa, aparentemente derivado do latim independentemente através do antigo presbtre francês.",
+   "depois": "É possível que a palavra latina tenha passado primeiro ao inglês antigo e só dele chegado a outras línguas germânicas, por meio da missão anglo-saxônica no continente, dando o islandês antigo prestr, o sueco antigo präster e o alto-alemão antigo priast. O alto-alemão antigo também tem as formas de duas sílabas priester, priestar, aparentemente derivadas do latim de modo independente, pelo francês antigo presbtre.",
+   "motivo": "palavras estrangeiras traduzidas por engano; redação"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/2",
+   "antes": "Uma teoria alternativa faz o padre cognato com o antigo priast, do alto alemão, do latim vulgar prevost \"um posto sobre os outros\", do latim praepositus \"pessoa colocada no comando\".",
+   "depois": "Uma teoria alternativa liga \"priest\" ao alto-alemão antigo priast, prest, vindos do latim vulgar prevost, \"posto acima dos outros\", do latim praepositus, \"pessoa colocada no comando\".",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/3",
+   "antes": "Que o inglês deveria ter apenas o único termo padre para traduzir presbítero e sacerdos passou a ser visto como um problema nas traduções da Bíblia em inglês. O presbítero é o ministro que preside e instrui uma congregação cristã, enquanto os sacerdos, ofertantes de sacrifícios, ou em um contexto cristão o eucarista, realiza \"escritórios intermediários entre Deus e o homem\".",
+   "depois": "O fato de o inglês ter uma única palavra, \"priest\", para traduzir presbyter e sacerdos passou a ser visto como um problema nas traduções inglesas da Bíblia. O presbyter é o ministro que preside e instrui uma congregação cristã, enquanto o sacerdos, que oferece sacrifícios ou, no contexto cristão, celebra a Eucaristia, exerce \"funções de mediação entre Deus e o homem\".",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/4",
+   "antes": "O substantivo feminino inglês, sacerdotisa, foi cunhado no século XVII, para se referir a mulheres sacerdotes das religiões pré-cristãs da antiguidade clássica. No século XX, a palavra foi usada em controvérsias em torno das mulheres ordenadas na comunhão anglicana, que são referidas como \"sacerdotes\", independentemente do gênero, e o termo sacerdotisa é geralmente considerado arcaico no cristianismo.",
+   "depois": "O substantivo feminino inglês \"priestess\" foi cunhado no século XVII para designar as sacerdotisas das religiões pré-cristãs da Antiguidade clássica. No século XX, a palavra entrou nas controvérsias sobre as mulheres ordenadas na Comunhão Anglicana, chamadas de \"priests\" independentemente do gênero; o termo \"priestess\" é geralmente considerado arcaico no cristianismo.",
+   "motivo": "palavras inglesas traduzidas por engano"
+  },
+  {
+   "id": "priest",
+   "onde": "x/1/5",
+   "antes": "O dicionário de 1829 de Webster declarava: \"PRIEST, substantivo [proestes latinos, um chefe, um que preside; proe, antes, e sto, para ficar de pé, ou sisto.]\" https://webstersdictionary1828.com/Dictionary/sacerdote",
+   "depois": "",
+   "motivo": "citação de dicionário inglês com endereço da web"
+  },
+  {
+   "id": "priest",
+   "onde": "x/2/h",
+   "antes": "As religiões históricas",
+   "depois": "Religiões históricas",
+   "motivo": "redação"
+  },
+  {
+   "id": "priest",
+   "onde": "x/2/0",
+   "antes": "um padre administra o sacrifício",
+   "depois": "um sacerdote administra o sacrifício",
+   "motivo": "termo"
+  },
+  {
+   "id": "priest",
+   "onde": "x/3/0",
+   "antes": "oferecendo as imagens de culto em que os deuses se acreditava que se instalavam e realizavam outros rituais para seu benefício.",
+   "depois": "fazendo oferendas às imagens de culto, nas quais se acreditava que os deuses habitavam, e realizando outros rituais em seu benefício.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "priest",
+   "onde": "x/4/0",
+   "antes": "eram invariavelmente liderados por sacerdotas, tiradas de mulheres de elites locais e romanas.",
+   "depois": "eram invariavelmente dirigidos por sacerdotisas, escolhidas entre mulheres das elites locais e romanas.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "robert-montgomery",
+   "onde": "l/0",
+   "antes": "Inicialmente atribuído papéis em comédias, ele logo provou que era capaz de lidar com dramáticos, também.",
+   "depois": "De início escalado para comédias, logo provou que também era capaz de fazer papéis dramáticos.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "robert-montgomery",
+   "onde": "l/1",
+   "antes": "até a evacuação de Dunkirk",
+   "depois": "até a retirada de Dunquerque",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "robert-montgomery",
+   "onde": "l/1",
+   "antes": "onde trabalhou em ambos os filmes, e mais tarde, na televisão.",
+   "depois": "onde trabalhou no cinema e, mais tarde, na televisão.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "robert-montgomery",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "robert-young",
+   "onde": "l/0",
+   "antes": "(1954-1960; CBS, então NBC, depois CBS novamente) e o médico Marcus Welby em Marcus Welby, MD (1969; 1976 ABC).",
+   "depois": "(1954–1960; na CBS, depois na NBC e de novo na CBS) e o médico Marcus Welby em Marcus Welby, M.D. (1969–1976, na ABC).",
+   "motivo": "redação; datas"
+  },
+  {
+   "id": "robert-young",
+   "onde": "l/1",
+   "antes": "Young também apareceu em mais de 100 filmes, principalmente como protagonista ou segunda liderança durante os anos 1930 e 1940, incluindo Agente Secreto (1931), Passagem do Noroeste (1940), H. M. Pulham, Esq. (1941), O Fantasma de Canterville (1944), A Casa Encantada (1945) e Fogo Cruzado (1947).",
+   "depois": "Young também apareceu em mais de 100 filmes, principalmente como protagonista ou segundo papel principal, nas décadas de 1930 e 1940, entre eles Northwest Passage (1940), H. M. Pulham, Esq. (1941), The Canterville Ghost (1944), The Enchanted Cottage (1945) e Crossfire (1947).",
+   "motivo": "títulos traduzidos ao pé da letra; \"Agente Secreto (1931)\" com ano errado (a base dá 1936), cortado"
+  },
+  {
+   "id": "robert-young",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "título com ponto"
+  },
+  {
+   "id": "robert-young",
+   "onde": "x/0/0",
+   "antes": "Young foi casada com Betty Henderson por 61 anos, de 1933 até sua morte em 1994.",
+   "depois": "Young foi casado com Betty Henderson por 61 anos, de 1933 até a morte dela, em 1994.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "t",
+   "antes": "Sarmatianos",
+   "depois": "Sármatas",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "l/0",
+   "antes": "Os sarmatianos (em latim: é) eram uma grande confederação de antigos povos nômades equestres iranianos que dominavam a estepe pôntica de cerca do século V aC ao século IV dC.",
+   "depois": "Os sármatas (em latim, Sarmatae) eram uma grande confederação de antigos povos nômades iranianos de cavaleiros que dominaram a estepe pôntica de cerca do século V a.C. ao século IV d.C.",
+   "motivo": "lixo; forma portuguesa"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "l/1",
+   "antes": "A mais antiga referência conhecida aos Sarmatianos vem da Avesta, onde são mencionados como Sairima, que em fontes iranianas posteriores se tornaram Sarm e Salm. Originários das partes centrais da Estepe Eurasiana, os Sarmatianos faziam parte das culturas mais amplas da Cítia. Eles começaram a migrar para o oeste por volta dos séculos IV e 3 a.C., vindo a dominar os citas intimamente relacionados por 200 a.C.. Em sua maior extensão relatada, por volta de 100 a.C., essas tribos poderiam ser encontradas do Danúbio e do leste para o Volga, na fronteira com as margens dos mares Negro e Cáspio e do Cáucaso ao sul.",
+   "depois": "A mais antiga referência conhecida aos sármatas vem do Avesta, onde são mencionados como Sairima, nome que em fontes iranianas posteriores se tornou Sarm e Salm. Originários das partes centrais da estepe eurasiática, os sármatas faziam parte do amplo conjunto das culturas citas. Começaram a migrar para o oeste por volta dos séculos IV e III a.C. e, por volta de 200 a.C., passaram a dominar os citas, seus parentes próximos. Em sua maior extensão conhecida, por volta de 100 a.C., essas tribos se espalhavam do Danúbio, a oeste, até o Volga, a leste, ao longo das margens dos mares Negro e Cáspio, e até o Cáucaso, ao sul.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "l/2",
+   "antes": "No século I dC, os sarmatianos começaram a invadir o Império Romano em aliança com tribos germânicas. No século III dC, os godos germânicos quebraram o domínio sarmácio da estepe pontiana. Com as invasões hunas do século IV, muitos sarmatianos se juntaram aos godos e outras tribos germânicas, como os vândalos, e se estabeleceram no Império Romano do Ocidente. Como grandes partes da Rússia de hoje, especificamente a terra entre as montanhas Urais e o rio Don, foram controladas no século V aC pelos Sarmatianos, as estepes do Baixo Volga-Don são às vezes chamadas de \"Terra Mãe Sarmatiana\".",
+   "depois": "No século I d.C., os sármatas começaram a invadir o Império Romano em aliança com tribos germânicas. No século III d.C., os godos, povo germânico, puseram fim ao domínio sármata na estepe pôntica. Com as invasões dos hunos no século IV, muitos sármatas se juntaram aos godos e a outras tribos germânicas, como os vândalos, e se estabeleceram no Império Romano do Ocidente. Como grandes partes da Rússia atual, especialmente a terra entre os montes Urais e o rio Don, eram controladas pelos sármatas no século V a.C., as estepes do baixo Volga e do Don são às vezes chamadas de \"Terra Mãe Sármata\".",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "l/3",
+   "antes": "Os sarmatianos do Reino Bósforo assimilaram a civilização grega, enquanto outros foram absorvidos pelo povo maeociano proto-circassiano, os alanos e os godos. Outros Sarmatianos foram assimilados e absorvidos pelos primeiros eslavos. Os Alans sobreviveram no Cáucaso do Norte até o início da Idade Média, dando origem ao moderno grupo étnico Ossético.",
+   "depois": "Os sármatas do Reino do Bósforo assimilaram a civilização grega, enquanto outros foram absorvidos pelos meotas, povo protocircassiano, pelos alanos e pelos godos. Outros ainda foram assimilados pelos primeiros eslavos. Os alanos sobreviveram no norte do Cáucaso até o início da Idade Média e deram origem ao atual povo osseta.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "l/4",
+   "antes": "A nobreza polonesa moderna reivindicava a descendência dos sarmatianos.",
+   "depois": "A nobreza polonesa moderna dizia descender dos sármatas.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/0/0",
+   "antes": "O nome grego é derivado do antigo endonimo irônico sarmácio ou, do qual outra variante, deu origem ao antigo nome grego. A forma ou era a principal forma do nome, e inicialmente coexistiu com a forma até o final do século IV ao início do século III aC, quando / se tornou a única variante do nome em uso.",
+   "depois": "O nome grego Sarmatai deriva de um antigo nome iraniano, *Sarmata ou *Sarumata, de que outra variante, *Saurumata, deu origem ao antigo nome grego Sauromatai. A forma *Sarmata ou *Sarumata era a principal e de início coexistiu com a outra, até o fim do século IV ou o início do século III a.C., quando Sarmatai se tornou a única forma em uso.",
+   "motivo": "nomes perdidos; \"irônico\" por iraniano"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/0/1",
+   "antes": "Este nome significava \"armado com dardos e flechas\" e é cognato com o termo Índico Sânscrito, que o torna semanticamente semelhante ao endônimo dos citas, que significa \"arqueiros\".",
+   "depois": "Esse nome significava \"armado com dardos e flechas\" e tem parentesco com um termo do sânscrito, o que o torna semanticamente semelhante ao nome que os citas davam a si mesmos, que significa \"arqueiros\".",
+   "motivo": "termos perdidos"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/0/2",
+   "antes": "O posterior, iraniano médio, forma de era ou, de que a forma posterior, ou, foi registrado em grego antigo como (Syrmatae).",
+   "depois": "A forma posterior do nome, em iraniano médio, foi registrada em grego antigo como Syrmatai.",
+   "motivo": "frase sem sentido (formas perdidas)"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/1/0",
+   "antes": "O território habitado pelos Sarmatianos, que era conhecido como SarmatiaSarmatia para etnógrafos greco-romanos, cobria a parte ocidental da grande Cítia, e correspondia à atual Ucrânia Central, ao Sudeste da Ucrânia, ao Sul da Rússia, ao Volga Russo e às regiões do Sul do Ural, e em menor extensão ao nordeste dos Bálcãs e ao redor da Moldávia.",
+   "depois": "O território habitado pelos sármatas, conhecido como Sarmácia pelos etnógrafos greco-romanos, cobria a parte ocidental da grande Cítia e correspondia ao centro e ao sudeste da atual Ucrânia, ao sul da Rússia, à região russa do Volga e ao sul dos Urais e, em menor grau, ao nordeste dos Bálcãs e aos arredores da Moldávia.",
+   "motivo": "palavra duplicada; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/2/0",
+   "antes": "Os sarmatianos eram um povo de língua iraniana que chegou (ou se originou) na região dos Urais entre os séculos VI e 4 a.C..",
+   "depois": "Os sármatas eram um povo de língua iraniana que chegou à região dos Urais (ou nela se originou) entre os séculos VI e IV a.C.",
+   "motivo": "forma portuguesa; algarismos misturados"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/2/1",
+   "antes": "A origem dos sarmatianos não está clara e está sujeita a debates acadêmicos. Estudiosos recentes sugeriram que os sarmatianos eram descendentes diretos dos citas, e muitos estudiosos aceitaram a visão de que os sarmatianos eram uma população de autochonthus. No entanto, a maioria dos estudiosos ainda aceita a visão de que os sarmatianos chegaram aos Urais da Ásia Central.",
+   "depois": "A origem dos sármatas não está clara e é objeto de debate acadêmico. Estudiosos recentes sugeriram que os sármatas eram descendentes diretos dos citas, e muitos aceitaram a ideia de que eram uma população autóctone. Ainda assim, a maioria dos estudiosos aceita que os sármatas chegaram aos Urais vindos da Ásia Central.",
+   "motivo": "grafia (\"autochonthus\"); redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/2/2",
+   "antes": "Estudos genéticos sugerem que os Sarmatianos mostraram uma forte afinidade com as culturas de Sintashta e Andronovo, ao mesmo tempo em que exibiam um baixo nível de ancestralidade do Leste Asiático, provavelmente mediado pela mistura com os Sakas da região de Altai, o primeiro grupo cultural cita. Um estudo genético de 2025 sugeriu que os Sarmatianos provavelmente se originaram de grupos independentes de pastores de estepes ocidentais baseados nos Urais do sul, mostrando fortes ligações, em termos de DNA paterno, com as culturas de Sentashta e Srubnaya.",
+   "depois": "Estudos genéticos sugerem que os sármatas tinham forte afinidade com as culturas de Sintashta e Andronovo e exibiam um baixo nível de ancestralidade do Leste Asiático, provavelmente vinda da mistura com os sacas da região de Altai, um antigo grupo cultural cita. Um estudo genético de 2025 sugeriu que os sármatas provavelmente se originaram de grupos independentes de pastores das estepes ocidentais baseados no sul dos Urais, com fortes ligações, em termos de DNA paterno, com as culturas de Sintashta e Srubnaya.",
+   "motivo": "grafia (\"Sentashta\"); forma portuguesa"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/2/3",
+   "antes": "O nome \"Sarmatianos\" acabou por ser aplicado a todo o novo povo formado a partir dessas migrações, cujas tribos constituintes eram os Aorsi, Roxolani, Alans e os Iazyges. Apesar da semelhança entre os nomes Sarmatian e Sauromatian, autores modernos distinguem entre os dois. Um local típico de transição entre esses dois períodos é encontrado nos kurgans Filippovka, que são o Sauromatian-Early Sarmatian tardio, e datados do século V-4 a.C..",
+   "depois": "O nome \"sármatas\" acabou sendo aplicado a todo o novo povo formado a partir dessas migrações, cujas tribos eram os aorsos, os roxolanos, os alanos e os iáziges. Apesar da semelhança entre os nomes sármatas e saurômatas, os autores modernos distinguem os dois. Um sítio típico da transição entre esses dois períodos são os kurgans (túmulos) de Filippovka, do fim do período saurômata e início do sármata, datados dos séculos V e IV a.C.",
+   "motivo": "inglês; algarismos misturados"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/3/0",
+   "antes": "Durante os séculos IV e III aC, o centro do poder sarmácio permaneceu ao norte do Cáucaso e no século III aC os centros mais importantes estavam em torno do Don inferior, Kalmykia, a área de Kuban e o Cáucaso Central.",
+   "depois": "Durante os séculos IV e III a.C., o centro do poder sármata ficava ao norte do Cáucaso, e no século III a.C. os centros mais importantes estavam em torno do baixo Don, da Calmúquia, da região do Kuban e do Cáucaso Central.",
+   "motivo": "abreviaturas; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/3/1",
+   "antes": "Durante o final do século IV aC, os citas, o poder então dominante na estepe do Mar Negro, foram militarmente derrotados pelos reis macedônios Filipe II da Macedônia e Lisímaco em 339 e 313 a.C., respectivamente. Eles experimentaram outro revés militar depois de participar da Guerra Civil Bosporana em 309 a.C. e ficaram sob pressão dos trácios Getae e os celtas Bastarnae. Ao mesmo tempo, na Ásia Central, após a conquista macedônia do Império Aquemênida, o novo Império Selêucida começou a atacar os nômades Sako e Daho que viviam ao norte de suas fronteiras, que por sua vez colocaram pressão para o oeste sobre os Sarmatianos. Pressionados pelos Sako e Daho no leste, e aproveitando o declínio do poder cita, os Sarmatianos começaram a atravessar o rio Don e invadiram a Cítia; eles também migraram para o sul no norte do Cáucaso.",
+   "depois": "No final do século IV a.C., os citas, então a potência dominante na estepe do mar Negro, foram derrotados pelos reis macedônios Filipe II da Macedônia e Lisímaco, em 339 e 313 a.C., respectivamente. Sofreram outro revés militar depois de participar da Guerra Civil do Bósforo, em 309 a.C., e ficaram sob pressão dos getas, povo trácio, e dos bastarnas, povo celta. Ao mesmo tempo, na Ásia Central, depois da conquista macedônia do Império Aquemênida, o novo Império Selêucida começou a atacar os nômades sacas e daas que viviam ao norte de suas fronteiras, e estes, por sua vez, pressionaram os sármatas para o oeste. Pressionados pelos sacas e daas a leste, e aproveitando o declínio do poder cita, os sármatas começaram a atravessar o rio Don e invadiram a Cítia; também migraram para o sul, rumo ao norte do Cáucaso.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/3/2",
+   "antes": "A primeira onda de migração para o oeste de Sarmatian aconteceu durante o século II aC, e envolveu os sarmatianos reais, ou Saioi (de Scytho-Sarmatian, que significa \"reis\"), que se mudaram para a Estepe Pôntica, e os Iazyges, também chamados de Iaxamatai ou Iazamatai, que inicialmente se estabeleceram entre os rios Don e Dnieper. Os Roxolani, que poderiam ter sido uma tribo mista cita-sarmácia, seguiram os iaziges e ocuparam as estepes do Mar Negro até o Dnipro e invadiram a região da Crimeia durante esse século, no final do qual eles estavam envolvidos em um conflito com os generais do rei pôntico Mitrídates VI Eupator no chersoneso de Bosporan, enquanto os iaziges se tornaram seus aliados.",
+   "depois": "A primeira onda de migração sármata para o oeste ocorreu no século II a.C. e envolveu os sármatas reais, ou saioi (palavra cito-sármata que significa \"reis\"), que se mudaram para a estepe pôntica, e os iáziges, também chamados iaxamatas ou iazamatas, que de início se estabeleceram entre os rios Don e Dnieper. Os roxolanos, que talvez fossem uma tribo mista cito-sármata, seguiram os iáziges, ocuparam as estepes do mar Negro até o Dnieper e invadiram a Crimeia nesse mesmo século, no fim do qual entraram em conflito com os generais do rei do Ponto, Mitrídates VI Eupátor, no Quersoneso do Bósforo, enquanto os iáziges se aliaram a ele.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/4/0",
+   "antes": "Os Sarmatianos no Reino da Bósforo assimilados na civilização grega. Outros assimilaram com o povo proto-circassiano Meot, e podem ter influenciado a língua circassiana. Alguns Sarmatianos foram absorvidos pelos Alans e Godos. Durante a Idade Média, a população proto-eslava da Europa Oriental assimilou e absorveu os sármatas durante as convulsões políticas daquela época. No entanto, um povo relacionado aos Sarmatianos, conhecidos como Alans, sobreviveu no Cáucaso do Norte até o início da Idade Média, dando origem ao moderno grupo étnico Ossético.",
+   "depois": "Os sármatas do Reino do Bósforo foram assimilados pela civilização grega. Outros se misturaram aos meotas, povo protocircassiano, e podem ter influenciado a língua circassiana. Alguns sármatas foram absorvidos pelos alanos e pelos godos. Durante a Idade Média, a população protoeslava da Europa Oriental assimilou e absorveu os sármatas em meio às convulsões políticas da época. No entanto, um povo aparentado com os sármatas, os alanos, sobreviveu no norte do Cáucaso até o início da Idade Média e deu origem ao atual povo osseta.",
+   "motivo": "gramática; forma portuguesa"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "x/5/0",
+   "antes": "Em 1947, o arqueólogo soviético Boris Grakov definiu uma cultura florescente do século VI aC ao século IV dC, aparente em túmulos de kurgan tardios (enterrados dentro de montes de terraplenagem), às vezes reutilizando parte de kurgans muito mais antigos. Foi uma cultura nômade de estepes que vai do Mar Negro para o leste até além do Volga, que é especialmente evidente em dois dos principais locais em Kardaielova e Chernaya na estepe trans-Uralic.",
+   "depois": "Em 1947, o arqueólogo soviético Boris Grakov definiu uma cultura que floresceu do século VI a.C. ao século IV d.C., visível em túmulos de kurgan tardios (sepultamentos dentro de montes de terra), às vezes reaproveitando parte de kurgans muito mais antigos. Era uma cultura nômade das estepes, que se estendia do mar Negro para o leste até além do Volga e é especialmente visível em dois dos principais sítios, Kardaielova e Chernaya, na estepe transuraliana.",
+   "motivo": "redação; inglês"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "f/Idioma",
+   "antes": "Línguas citas-sarmatianas",
+   "depois": "Línguas cito-sármatas",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "sarmatians",
+   "onde": "f/Tipo",
+   "antes": "Pessoas",
+   "depois": "Povo",
+   "motivo": "termo"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/0",
+   "antes": "ocorreu durante as Guerras Greco-Persas, como o rei Xerxes I",
+   "depois": "ocorreu durante as Guerras Greco-Persas, quando o rei Xerxes I",
+   "motivo": "\"as\" mal traduzido"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/0",
+   "antes": "que terminou as tentativas de Dario I",
+   "depois": "que pôs fim às tentativas de Dario I",
+   "motivo": "redação"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/0",
+   "antes": "Após a morte de Darius,",
+   "depois": "Após a morte de Dario,",
+   "motivo": "nome"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/0",
+   "antes": "a maioria permaneceu neutra ou submetida a Xerxes.",
+   "depois": "a maioria permaneceu neutra ou se submeteu a Xerxes.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/1",
+   "antes": "sob o rei Leonidas I de Esparta",
+   "depois": "sob o rei Leônidas I de Esparta",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/1",
+   "antes": "no estreito de Artemisium",
+   "depois": "no estreito de Artemísio",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/1",
+   "antes": "antes de serem derrotados por um caminho de montanha e a retaguarda aliada foi presa e aniquilada.",
+   "depois": "até ser contornado por uma trilha na montanha; a retaguarda aliada foi então cercada e aniquilada.",
+   "motivo": "\"outflanked\" virou \"derrotados por um caminho\""
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/1",
+   "antes": "na Batalha de Artemisium, mas quando a notícia chegou a eles sobre o desastre em Thermopylae,",
+   "depois": "na Batalha de Artemísio, mas, quando chegou a notícia do desastre nas Termópilas,",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/2",
+   "antes": "caíram para o exército persa",
+   "depois": "caíram em poder do exército persa",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/2",
+   "antes": "para o estreito Estreito de Salamina",
+   "depois": "para o Estreito de Salamina",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/2",
+   "antes": "A vitória aliada em Salamis",
+   "depois": "A vitória aliada em Salamina",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/2",
+   "antes": "seu general Mardonius",
+   "depois": "seu general Mardônio",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/3",
+   "antes": "Na Batalha de Plataea, a infantaria grega provou novamente sua superioridade, infligindo uma derrota severa aos persas e matando Mardonius no processo.",
+   "depois": "Na Batalha de Plateias, a infantaria grega provou novamente sua superioridade, infligindo uma derrota severa aos persas e matando Mardônio.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/3",
+   "antes": "na Batalha de Mycale",
+   "depois": "na Batalha de Mícale",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/3",
+   "antes": "e o poder persa no Egeu severamente amassado. Os gregos sob a Liga Deli passariam agora para a ofensiva, eventualmente expulsando",
+   "depois": "e o poder persa no Egeu ficou gravemente abalado. Os gregos, reunidos na Liga de Delos, passariam então à ofensiva e acabariam expulsando",
+   "motivo": "\"amassado\"; nome errado; falso cognato"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "l/3",
+   "antes": "Paz de Callias",
+   "depois": "Paz de Cálias",
+   "motivo": "grafia"
+  },
+  {
+   "id": "second-persian-invasion-of-greece",
+   "onde": "f/Data",
+   "antes": "480–479 BC",
+   "depois": "480–479 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-ten-commandments",
+   "onde": "t",
+   "antes": "The Ten Commandments",
+   "depois": "Os Dez Mandamentos (filme de 1923)",
+   "motivo": "título brasileiro confirmado em pt.wikipedia [bra]"
+  },
+  {
+   "id": "the-ten-commandments",
+   "onde": "l/1",
+   "antes": "Elogiada por suas cenas \"imensas e estupendas\", pelo uso do processo Technicolor 2, e pela separação da sequência do Mar Vermelho, o filme caro provou ser um sucesso de bilheteria após o lançamento.",
+   "depois": "Elogiado por suas cenas \"imensas e estupendas\", pelo uso do Technicolor de duas cores (Processo 2) e pela sequência da abertura do Mar Vermelho, o caro filme foi um sucesso de bilheteria.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "the-ten-commandments",
+   "onde": "l/1",
+   "antes": "DeMille mais tarde dirigiu um remake de som do filme em 1956,",
+   "depois": "Mais tarde, em 1956, DeMille dirigiu uma nova versão sonora do filme,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-ten-commandments",
+   "onde": "x/0/0",
+   "antes": "e a História, em um cenário moderno e envolvendo a vida pelos Dez Mandamentos.",
+   "depois": "e a História, ambientada nos tempos modernos, sobre viver segundo os Dez Mandamentos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-ten-commandments",
+   "onde": "f/Idioma",
+   "antes": "Silencioso, inglês intertítulos",
+   "depois": "Mudo, com intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "theda-bara",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema e teatro mudo americana. Bara era uma das atrizes mais populares da era silenciosa",
+   "depois": "foi uma atriz americana de teatro e do cinema mudo. Bara foi uma das atrizes mais populares do cinema mudo",
+   "motivo": "\"teatro mudo\"; era silenciosa"
+  },
+  {
+   "id": "theda-bara",
+   "onde": "l/0",
+   "antes": "mais tarde alimentando a crescente popularidade em papéis \"vamp\" baseados no exotismo e dominação sexual.",
+   "depois": "o que depois alimentou a popularidade crescente dos papéis de \"vamp\", baseados no exotismo e na dominação sexual.",
+   "motivo": "redação"
+  },
+  {
+   "id": "theda-bara",
+   "onde": "l/1",
+   "antes": "Três de seus filmes foram para Pathé, um foi para Chadwick Pictures, e 39 foram para Fox, a maioria deles foram perdidos no incêndio de 1937 Fox.",
+   "depois": "Três foram feitos para a Pathé, um para a Chadwick Pictures e 39 para a Fox; a maioria destes se perdeu no incêndio de 1937 nos depósitos da Fox.",
+   "motivo": "redação"
+  },
+  {
+   "id": "theda-bara",
+   "onde": "l/2",
+   "antes": "Após um casamento com Charles Brabin em 1921,",
+   "depois": "Depois de se casar com Charles Brabin em 1921,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/1",
+   "antes": "em 52 a.C.. As forças",
+   "depois": "em 52 a.C. As forças",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "gallic-wars",
+   "onde": "l/2",
+   "antes": "em 50 a.C.. Os sucessos",
+   "depois": "em 50 a.C. Os sucessos",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "hellenistic-philosophy",
+   "onde": "l/0",
+   "antes": "em 31 a.C.. As escolas",
+   "depois": "em 31 a.C. As escolas",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "persepolis",
+   "onde": "l/1",
+   "antes": "de 515 a.C.. A cidade",
+   "depois": "de 515 a.C. A cidade",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "persepolis",
+   "onde": "x/1/0",
+   "antes": "de 515 a.C.. André",
+   "depois": "de 515 a.C. André",
+   "motivo": "ponto duplo"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "noah-beery",
+   "tipo": "duplicado",
+   "motivo": "Mesma base (Noah Beery) que o verbete noah-beery-sr; manter só um."
+  }
+ ],
+ "lidos": [
+  "edward-arnold",
+  "frank-morgan",
+  "gallic-wars",
+  "george-reeves",
+  "hell-s-angels",
+  "hellenistic-philosophy",
+  "islamic-philosophy",
+  "jack-mulhall",
+  "james-whale",
+  "leo-gorcey",
+  "lewis-milestone",
+  "mercury-mythology",
+  "noah-beery",
+  "oedipus",
+  "oracle",
+  "ottoman-turks",
+  "pat-o-brien",
+  "persepolis",
+  "priest",
+  "robert-montgomery",
+  "robert-young",
+  "sarmatians",
+  "second-persian-invasion-of-greece",
+  "the-ten-commandments",
+  "theda-bara"
+ ]
+}
