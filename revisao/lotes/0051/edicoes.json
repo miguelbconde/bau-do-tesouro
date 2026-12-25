@@ -1,0 +1,900 @@
+{
+ "edicoes": [
+  {
+   "id": "barry-fitzgerald",
+   "onde": "l/0",
+   "antes": "Em uma carreira de quase quarenta anos, ele apareceu em filmes notáveis como Bringing Up Baby (1938), The Long Voyage Home (1940), How Green Was My Valley (1941), The Sea Wolf (1941), Going My Way (1944), None but the Lonely Heart (1944), e The Quiet Man (1952). Por Going My Way, ele ganhou",
+   "depois": "Em uma carreira de quase quarenta anos, apareceu em filmes notáveis como *Bringing Up Baby* (1938), *The Long Voyage Home* (1940), *How Green Was My Valley* (1941), *The Sea Wolf* (1941), *Going My Way* (1944), *None but the Lonely Heart* (1944) e *The Quiet Man* (1952). Por *Going My Way*, ganhou",
+   "motivo": "títulos em itálico; vírgula antes de 'e'"
+  },
+  {
+   "id": "barry-fitzgerald",
+   "onde": "l/0",
+   "antes": "Em 2020, ele foi listado no número 11 na lista do The Irish Times",
+   "depois": "Em 2020, ficou em 11º lugar na lista do jornal The Irish Times",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "barry-fitzgerald",
+   "onde": "x/0/0",
+   "antes": "Irlanda, para Fanny Sophia (née Ungerland) e Adolphus Shields.",
+   "depois": "Irlanda, filho de Fanny Sophia (nascida Ungerland) e Adolphus Shields.",
+   "motivo": "'para' literal; née"
+  },
+  {
+   "id": "barry-fitzgerald",
+   "onde": "x/0/0",
+   "antes": "Embora ele fosse frequentemente escalado em papéis associados a personagens católicos irlandeses estereotipados, o próprio Fitzgerald foi criado na Igreja da Irlanda.",
+   "depois": "Embora fosse frequentemente escalado para papéis de irlandeses católicos estereotipados, o próprio Fitzgerald foi criado na Igreja da Irlanda (anglicana).",
+   "motivo": "redação"
+  },
+  {
+   "id": "barry-fitzgerald",
+   "onde": "x/1/0",
+   "antes": "Interessado em atuar, ele começou a aparecer em sociedades dramáticas amadoras como os Kincora Players. Ele se juntou ao irmão Arthur Shields na Abadia em 1915. Ele escolheu o nome artístico Barry Fitzgerald para não se meter em problemas com seus superiores no serviço público.",
+   "depois": "Interessado em teatro, começou a atuar em grupos amadores, como os Kincora Players. Em 1915, juntou-se ao irmão, Arthur Shields, no Abbey Theatre, de Dublin. Escolheu o nome artístico Barry Fitzgerald para evitar problemas com seus superiores no serviço público, onde trabalhava.",
+   "motivo": "'Abadia' = Abbey Theatre; redação"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "t",
+   "antes": "Banhos de Caracalla",
+   "depois": "Termas de Caracala",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "l/0",
+   "antes": "As Termas de Caracalla em Roma, Itália, eram o segundo maior complexo de banhos públicos romanos da cidade, ou termas, depois das Termas de Diocleciano. Os banhos foram provavelmente construídos entre 212 d.C. (ou 211) e 216/217, durante os reinados dos imperadores Septímio Severo e Caracala. Eles estavam em operação até os anos 530 e depois caíram em desuso e ruína.",
+   "depois": "As Termas de Caracala, em Roma, eram o segundo maior complexo de banhos públicos (termas) da cidade, depois das Termas de Diocleciano. Foram provavelmente construídas entre 212 d.C. (ou 211) e 216/217, nos reinados dos imperadores Septímio Severo e Caracala. Funcionaram até a década de 530 e depois foram abandonadas e caíram em ruína.",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "l/1",
+   "antes": "Tanto durante como desde a sua operação como banhos, serviram de inspiração para muitos outros edifícios notáveis, antigos e modernos, como as Termas de Diocleciano, a Basílica de Maxêncio, a estação original da Pensilvânia em Nova York, Chicago Union Station e o Senado do Canadá Building. Obras de arte recuperadas das ruínas incluem esculturas famosas como o Touro Farnese e o Hércules Farnese.",
+   "depois": "Tanto na época em que funcionavam quanto depois, as termas serviram de inspiração para muitos outros edifícios notáveis, antigos e modernos, como as Termas de Diocleciano, a Basílica de Maxêncio, a antiga Estação Pensilvânia, em Nova York, a Union Station de Chicago e o edifício do Senado do Canadá. Entre as obras de arte recuperadas das ruínas estão esculturas famosas como o Touro Farnésio e o Hércules Farnésio.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "l/2",
+   "antes": "Hoje, as Termas de Caracalla são uma atração turística.",
+   "depois": "Hoje, as Termas de Caracala são uma atração turística.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "x/0/0",
+   "antes": "A construção dos banhos foi provavelmente iniciada pelo Imperador Septímio Severo e concluída durante o reinado de seu filho, Caracalla. Eles foram inaugurados em 216 d.C.. Os banhos estavam localizados na área sul da cidade, Regio XII Piscina Publica, onde membros da família Severan encomendaram outras obras de construção: a Via Nova que leva aos banhos e o Septizodium na vizinha colina Palatina. O local escolhido para os banhos pertencia a uma vasta propriedade de jardim conhecida como horti Asiniani, desenvolvida por Gaius Asinius Pollio durante o reinado de Augusto. O grupo escultural Farnese Bull que mais tarde foi transferido para as Termas de Caracalla já estava presente no local na época de Pollio, que o havia importado para exibir em seus jardins.",
+   "depois": "A construção das termas foi provavelmente iniciada pelo imperador Septímio Severo e concluída no reinado de seu filho, Caracala. Foram inauguradas em 216 d.C. Ficavam no sul da cidade, na Regio XII (Piscina Publica), onde membros da família dos Severos encomendaram outras obras: a Via Nova, que levava às termas, e o Septizodium, no vizinho monte Palatino. O terreno escolhido pertencia a uma vasta propriedade de jardins conhecida como horti Asiniani, criada por Caio Asínio Polião no reinado de Augusto. O grupo escultórico do Touro Farnésio, que mais tarde foi levado para as termas, já estava no local na época de Polião, que o havia importado para exibir em seus jardins.",
+   "motivo": "inglês solto; nomes em português; redação"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "f/Tipo",
+   "antes": "Thermae",
+   "depois": "Termas",
+   "motivo": "inglês/latim"
+  },
+  {
+   "id": "baths-of-caracalla",
+   "onde": "f/Construção",
+   "antes": "provavelmente 212216/217 AD",
+   "depois": "provavelmente de 212 a 216/217 d.C.",
+   "motivo": "datas grudadas; AD"
+  },
+  {
+   "id": "battle-of-zama",
+   "onde": "l/0",
+   "antes": "comandado por Hannibal. A batalha",
+   "depois": "comandado por Aníbal. A batalha",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "battle-of-zama",
+   "onde": "l/0",
+   "antes": "enquanto Hannibal foi forçado ao exílio.",
+   "depois": "e Aníbal foi forçado ao exílio.",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-zama",
+   "onde": "l/1",
+   "antes": "No início da Segunda Guerra Púnica, em 218 a.C., um exército cartaginês liderado por Hannibal invadiu a Itália continental, onde fez campanha pelos próximos 16 anos. Em 210 a.C. Cipião assumiu o comando do vacilante esforço de guerra romano na Península Ibérica (atual Espanha e Portugal) e desfez a península dos cartagineses em cinco anos. Ele voltou a Roma e foi nomeado cônsul em 205 a.C.. No ano seguinte, seu exército aterrissou perto do porto cartaginês de Utica. Os cartagineses e seus aliados númidas foram repetidamente espancados em batalha e o aliado romano Masinissa tornou-se o líder governante númida. Cipião e Cartago entraram em negociações de paz, enquanto Cartago lembrou exércitos da Itália comandados por Hannibal e Mago Barca. O Senado romano ratificou um projeto de tratado, mas quando Hannibal chegou da Itália, Cartago o repudiou. Hannibal marchou para o interior para enfrentar os romanos e uma batalha rapidamente se seguiu.",
+   "depois": "No início da Segunda Guerra Púnica, em 218 a.C., um exército cartaginês liderado por Aníbal invadiu a Itália continental, onde fez campanha pelos 16 anos seguintes. Em 210 a.C., Cipião assumiu o comando do vacilante esforço de guerra romano na Península Ibérica (atuais Espanha e Portugal) e em cinco anos expulsou dali os cartagineses. Voltou a Roma e foi eleito cônsul em 205 a.C. No ano seguinte, seu exército desembarcou perto do porto cartaginês de Útica. Os cartagineses e seus aliados númidas foram repetidamente derrotados em batalha, e Massinissa, aliado de Roma, tornou-se o governante dos númidas. Cipião e Cartago iniciaram negociações de paz, enquanto Cartago chamava de volta da Itália os exércitos comandados por Aníbal e Magão Barca. O Senado romano ratificou um projeto de tratado, mas, quando Aníbal chegou da Itália, Cartago o rejeitou. Aníbal marchou para o interior para enfrentar os romanos, e a batalha logo aconteceu.",
+   "motivo": "tradução literal ('espancados', 'lembrou', 'desfez'); nomes"
+  },
+  {
+   "id": "battle-of-zama",
+   "onde": "l/2",
+   "antes": "A luta começou com uma acusação dos elefantes cartagineses. Estes foram repelidos, alguns recuando através da cavalaria cartaginesa em cada asa e desorganizando-os. As unidades de cavalaria romanas em cada asa se aproveitaram para cobrar seus colegas, arrancá-los e persegui-los fora do campo de batalha. A infantaria de ordem próxima dos dois exércitos foi posicionada em três linhas. As duas primeiras linhas se envolveram e depois de um combate duro, os cartagineses foram derrotados. A segunda linha cartaginesa então atacou fanaticamente a primeira linha romana, infligindo pesadas perdas e empurrando-a para trás. Depois que os romanos cometeram sua segunda linha, os cartagineses foram forçados a se retirar. Houve uma pausa, durante a qual os romanos formaram uma única linha estendida, para coincidir com a dos cartagineses. Essas duas linhas se acusavam, de acordo com o historiador quase contemporâneo Políbio \"com o maior fogo e fúria\". A luta continuou por algum tempo, nenhum dos lados ganhando vantagem. A cavalaria romana então voltou ao campo de batalha e encarregou a linha cartaginesa na retaguarda, roteando e destruindo-a. Cartago ficou sem exército para continuar a guerra. O tratado de paz ditado por Roma despojou Cartago de seus territórios não africanos e alguns de seus africanos. Depois disso, ficou claro que Cartago era politicamente subordinado a Roma.",
+   "depois": "A luta começou com uma carga dos elefantes cartagineses. Eles foram repelidos, e alguns recuaram por entre a cavalaria cartaginesa das duas alas, desorganizando-a. A cavalaria romana de cada ala aproveitou para atacar a cavalaria inimiga, pô-la em fuga e persegui-la para fora do campo de batalha. A infantaria de formação cerrada dos dois exércitos estava disposta em três linhas. As primeiras linhas se enfrentaram e, depois de um combate duro, os cartagineses foram derrotados. A segunda linha cartaginesa atacou então com fúria a primeira linha romana, infligindo pesadas perdas e fazendo-a recuar. Depois que os romanos lançaram sua segunda linha, os cartagineses foram forçados a se retirar. Houve uma pausa, durante a qual os romanos formaram uma única linha alongada, do mesmo tamanho da cartaginesa. As duas linhas se lançaram uma contra a outra, segundo o historiador Políbio, quase contemporâneo dos fatos, \"com o maior ardor e fúria\". A luta continuou por algum tempo, sem que nenhum dos lados levasse vantagem. A cavalaria romana voltou então ao campo de batalha e atacou a linha cartaginesa pela retaguarda, pondo-a em fuga e destruindo-a. Cartago ficou sem exército para continuar a guerra. O tratado de paz imposto por Roma tirou de Cartago seus territórios fora da África e parte dos africanos. A partir daí, ficou claro que Cartago estava politicamente subordinada a Roma.",
+   "motivo": "tradução literal ('acusação', 'cobrar seus colegas', 'roteando', 'encarregou')"
+  },
+  {
+   "id": "battle-of-zama",
+   "onde": "f/Data",
+   "antes": "202 BC",
+   "depois": "202 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "bobby-darin",
+   "onde": "l/0",
+   "antes": "foi um cantor, compositor e ator americano que cantou pop, swing, folk, rock and roll e country music.",
+   "depois": "foi um cantor, compositor e ator americano que cantava pop, swing, folk, rock and roll e música country.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bobby-darin",
+   "onde": "l/1",
+   "antes": "Darin começou sua carreira como compositor de Connie Francis. Em 1958, Darin co-escreveu e gravou seu primeiro single de um milhão de vendas, \"Splish Splash\", que foi seguido pela própria música de Darin \"Dream Lover\", em seguida, suas gravações de \"Mack the Knife\" e \"Beyond the Sea\", que lhe trouxe fama mundial. Em 1959, Darin foi o vencedor inaugural do Grammy de Melhor Artista Novo e também ganhou um Record of the Year por \"Mack the Knife\" no Grammy Awards. Três anos depois, Darin ganhou um Globo de Ouro por seu primeiro filme, Come September, co-estrelando sua primeira esposa, a atriz Sandra Dee.",
+   "depois": "Darin começou a carreira compondo para Connie Francis. Em 1958, compôs em parceria e gravou \"Splish Splash\", seu primeiro disco a vender um milhão de cópias. Vieram depois \"Dream Lover\", também de sua autoria, e suas gravações de \"Mack the Knife\" e \"Beyond the Sea\", que lhe deram fama mundial. Em 1959, foi o primeiro vencedor do Grammy de Artista Revelação e ganhou também o Grammy de Gravação do Ano por \"Mack the Knife\". Três anos depois, ganhou um Globo de Ouro por seu primeiro filme, *Come September*, em que contracenou com sua primeira mulher, a atriz Sandra Dee.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "bobby-darin",
+   "onde": "l/2",
+   "antes": "Esses eventos afetaram profundamente Darin e o mandaram para um longo período de isolamento.",
+   "depois": "Esses acontecimentos afetaram profundamente Darin e o levaram a um longo período de reclusão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bobby-darin",
+   "onde": "l/2",
+   "antes": "não sua mãe como ele pensava, enquanto também aprendia que",
+   "depois": "e não sua mãe, como ele pensava, e também soube que",
+   "motivo": "redação"
+  },
+  {
+   "id": "bobby-darin",
+   "onde": "l/3",
+   "antes": "o conhecimento de Darin sobre sua vulnerabilidade sempre o estimulou a usar seu talento musical enquanto ainda jovem. Darin morreu em 1973, aos 37 anos, em uma sala de recuperação de um hospital, depois de ter feito uma cirurgia cardíaca aberta em Los Angeles. Sua vida e carreira foram dramatizadas na biografia de 2004 Beyond the Sea.",
+   "depois": "a consciência dessa fragilidade sempre o estimulou a aproveitar seu talento musical enquanto era jovem. Darin morreu em 1973, aos 37 anos, na sala de recuperação de um hospital de Los Angeles, depois de uma cirurgia de coração aberto. Sua vida e carreira foram tema do filme biográfico *Beyond the Sea* (2004).",
+   "motivo": "redação"
+  },
+  {
+   "id": "boulogne-sur-mer",
+   "onde": "l/0",
+   "antes": "Boulogne-sur-Mer (ou Bononia), muitas vezes chamado apenas Boulogne,",
+   "depois": "Boulogne-sur-Mer (em latim, Bononia), muitas vezes chamada apenas Boulogne,",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "boulogne-sur-mer",
+   "onde": "l/1",
+   "antes": "Após um período de presença germânica após o colapso do Império, Boulogne foi integrado no Condado de Boulogne do Reino da França durante a Idade Média. Foi ocupada pelo Reino da Inglaterra inúmeras vezes devido ao conflito entre as duas nações. Em 1805, foi uma área de preparação para as tropas de Napoleão por vários meses durante sua planejada invasão do Reino Unido.",
+   "depois": "Depois de um período de domínio germânico que se seguiu à queda do Império, Boulogne foi integrada ao Condado de Boulogne, do Reino da França, durante a Idade Média. Foi ocupada pelo Reino da Inglaterra inúmeras vezes por causa dos conflitos entre os dois países. Em 1805, serviu por vários meses de base de concentração para as tropas de Napoleão, que planejava invadir o Reino Unido.",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "boulogne-sur-mer",
+   "onde": "l/2",
+   "antes": "O campanário do século XII da cidade",
+   "depois": "O campanário da cidade, do século 12,",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "boulogne-sur-mer",
+   "onde": "x/0/0",
+   "antes": "Ambos os lugares - e Vindobona (Viena) - são pensados para ter derivado de nomes de lugares celtas nativos, com bona possivelmente significando",
+   "depois": "Acredita-se que os dois nomes — e também Vindobona (Viena) — derivem de topônimos celtas nativos, e que bona possa significar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "boulogne-sur-mer",
+   "onde": "x/0/0",
+   "antes": "O epíteto francês sur-Mer (\"no mar\") distingue a cidade de Boulogne-Billancourt, na periferia de Paris. Por sua vez, o Boulogne em Boulogne-Billancourt origina-se de uma igreja lá dedicada a",
+   "depois": "O complemento sur-Mer (\"sobre o mar\") distingue a cidade de Boulogne-Billancourt, na periferia de Paris. Por sua vez, o nome de Boulogne-Billancourt vem de uma igreja dali dedicada a",
+   "motivo": "redação"
+  },
+  {
+   "id": "brian-aherne",
+   "onde": "l/0",
+   "antes": "(2 de maio de 190210 de fevereiro de 1986)",
+   "depois": "(2 de maio de 1902 – 10 de fevereiro de 1986)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "brian-aherne",
+   "onde": "l/1",
+   "antes": "Sua primeira aparição na Broadway em The Barretts of Wimpole Street em 1931 o uniu com Katharine Cornell, com quem ele apareceu em muitas produções. Nos filmes, ele interpretou Madeleine Carroll, Joan Crawford, Bette Davis, Marlene Dietrich, Rita Hayworth, Constance Bennett e Carole Lombard, e foi indicado ao Oscar de Melhor Ator Coadjuvante por seu papel como Imperador Maximiliano em Juarez (1939). Na TV, ele apareceu no episódio de The Twilight Zone, \"The Trouble With Templeton\", Wagon Train e Rawhide.",
+   "depois": "Sua estreia na Broadway, em *The Barretts of Wimpole Street* (1931), deu início à parceria com Katharine Cornell, com quem atuou em muitas produções. No cinema, contracenou com Madeleine Carroll, Joan Crawford, Bette Davis, Marlene Dietrich, Rita Hayworth, Constance Bennett e Carole Lombard, e foi indicado ao Oscar de Melhor Ator Coadjuvante pelo papel do imperador Maximiliano em *Juarez* (1939). Na TV, participou do episódio \"The Trouble With Templeton\" da série *The Twilight Zone* e das séries *Wagon Train* e *Rawhide*.",
+   "motivo": "'interpretou Madeleine Carroll' = contracenou; redação"
+  },
+  {
+   "id": "brian-aherne",
+   "onde": "x/0/0",
+   "antes": "o segundo e mais novo filho do arquiteto William de Lacy Aherne e sua esposa Louise (née Thomas). Seu irmão mais velho Pat Aherne também era ator.",
+   "depois": "o segundo e mais novo filho do arquiteto William de Lacy Aherne e de sua mulher, Louise (nascida Thomas). Seu irmão mais velho, Pat Aherne, também era ator.",
+   "motivo": "née; pontuação"
+  },
+  {
+   "id": "british-academy-television-awards",
+   "onde": "l/0",
+   "antes": "British Academy Television Awards, ou BAFTA TV Awards são apresentados em um programa anual de premiação apresentado pela Academia Britânica de Artes Cinematográficas e Televisivas. Eles são concedidos anualmente desde 1955.",
+   "depois": "Os British Academy Television Awards, ou BAFTA TV Awards, são entregues numa cerimônia anual promovida pela Academia Britânica de Artes Cinematográficas e Televisivas (BAFTA). São concedidos desde 1955.",
+   "motivo": "redação"
+  },
+  {
+   "id": "british-academy-television-awards",
+   "onde": "l/0",
+   "antes": "Os prêmios de TV BAFTA são considerados equivalentes aos prêmios Emmy.",
+   "depois": "São considerados o equivalente britânico dos prêmios Emmy.",
+   "motivo": "redação"
+  },
+  {
+   "id": "british-academy-television-awards",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "História",
+   "motivo": "'Background' traduzido como 'Fundo'"
+  },
+  {
+   "id": "british-academy-television-awards",
+   "onde": "x/0/0",
+   "antes": "Até 1958, eles foram premiados pela Guilda de Produtores e Diretores de Televisão. A partir de 1958, depois que a Guilda se fundiu com a Academia Britânica de Cinema, a organização ficou conhecida como Sociedade de Artes Cinematográficas e Televisivas. Em 1976, isso se tornou a Academia Britânica de Artes Cinematográficas e Televisivas.",
+   "depois": "Até 1958, eram concedidos pela Guilda de Produtores e Diretores de Televisão. Em 1958, a Guilda se fundiu com a Academia Britânica de Cinema, e a nova organização passou a se chamar Sociedade de Artes Cinematográficas e Televisivas. Em 1976, ela se tornou a Academia Britânica de Artes Cinematográficas e Televisivas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "l/0",
+   "antes": "que era um atleta universitário no futebol e em competições",
+   "depois": "que foi atleta universitário de futebol americano e de competições",
+   "motivo": "'football' = futebol americano"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "l/0",
+   "antes": "ele ganhou a medalha de prata pelo tiro nos Jogos Olímpicos de Amsterdã.",
+   "depois": "ganhou a medalha de prata no arremesso de peso nos Jogos Olímpicos de Amsterdã.",
+   "motivo": "'shot put' = arremesso de peso"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "l/1",
+   "antes": "Enquanto se especializava em papéis de aventura, explorador e cowboy por anos, ele também encontrou sucesso em papéis de personagens sérios em filmes como Mildred Pierce, Dark Passage e O Tesouro da Serra Madre.",
+   "depois": "Embora tenha se especializado durante anos em papéis de aventureiro, explorador e caubói, também fez sucesso em papéis dramáticos, em filmes como *Mildred Pierce*, *Dark Passage* e *The Treasure of the Sierra Madre*.",
+   "motivo": "redação; títulos no original"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "x/0/0",
+   "antes": "que organizou um teste de tela para ele na Paramount.",
+   "depois": "que conseguiu para ele um teste de câmera na Paramount.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "x/1/0",
+   "antes": "Bennett se tornou um empresário durante a década de 1960. Ele perseguiu parasailing e paraquedismo. Ele fez a última skydove aos 96 anos, descendo de uma altitude de 10.000 pés perto do Lago Tahoe.",
+   "depois": "Na década de 1960, Bennett tornou-se empresário. Praticava parasail e paraquedismo; deu seu último salto de paraquedas aos 96 anos, de uma altitude de 10.000 pés (cerca de 3.000 metros), perto do lago Tahoe.",
+   "motivo": "'perseguiu' literal; inglês solto"
+  },
+  {
+   "id": "bruce-bennett",
+   "onde": "f/Altura",
+   "antes": "1.91 m",
+   "depois": "1,91 m",
+   "motivo": "vírgula decimal"
+  },
+  {
+   "id": "bruce-cabot",
+   "onde": "l/0",
+   "antes": "O Último dos Moicanos (1936), Fury (1936) de Fritz Lang e Western Dodge City (1939). Ele também era conhecido como um dos \"Wayne's Regulars\", aparecendo em vários filmes de John Wayne começando com Angel and the Badman (1947), e concluindo com Big Jake (1971).",
+   "depois": "O Último dos Moicanos (1936), *Fury* (1936), de Fritz Lang, e o faroeste *Dodge City* (1939). Também ficou conhecido como um dos atores habituais dos filmes de John Wayne (os \"Wayne's Regulars\"), com quem trabalhou em vários filmes, de *Angel and the Badman* (1947) a *Big Jake* (1971).",
+   "motivo": "inglês solto; títulos"
+  },
+  {
+   "id": "bruce-cabot",
+   "onde": "x/0/0",
+   "antes": "foi contratado como primeiro tenente na Força Aérea do Exército dos EUA. Em 1943, Cabot era um oficial de operações do Comando de Transporte Aéreo em Tunis.",
+   "depois": "foi nomeado primeiro-tenente das Forças Aéreas do Exército dos EUA. Em 1943, era oficial de operações do Comando de Transporte Aéreo em Túnis.",
+   "motivo": "tradução literal; grafia"
+  },
+  {
+   "id": "bruce-cabot",
+   "onde": "x/1/0",
+   "antes": "na Igreja Catedral de St. Luke em Orlando.",
+   "depois": "na Catedral de São Lucas, em Orlando.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "budd-boetticher",
+   "onde": "l/0",
+   "antes": "estrelado por Randolph Scott.",
+   "depois": "estrelados por Randolph Scott.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "budd-boetticher",
+   "onde": "x/1/0",
+   "antes": "Boetticher foi contratado como uma insígnia no Laboratório de Ciência Fotográfica Naval dos EUA. Ele fez documentários e filmes de serviço, incluindo A Frota Que Veio Para Ficar (1945) e Bem Feito.",
+   "depois": "Boetticher serviu como oficial da Marinha no Laboratório de Ciência Fotográfica Naval dos EUA, onde fez documentários e filmes de instrução, entre eles *The Fleet That Came to Stay* (1945) e *Well Done*.",
+   "motivo": "'ensign' traduzido como 'insígnia'; títulos traduzidos literalmente"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "l/0",
+   "antes": "O filme foi baseado no livro de mesmo nome de Tiffany Thayer, que contém temas",
+   "depois": "O filme foi baseado no romance homônimo de Tiffany Thayer, que aborda temas",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "l/1",
+   "antes": "O filme foi o primeiro retorno de Bow à tela depois que ela sofreu um colapso nervoso, e tirou uma licença temporária de aparecer em qualquer filme, e foi o segundo a último papel de Bow.",
+   "depois": "Foi o primeiro filme de Bow depois que ela sofreu um colapso nervoso e se afastou temporariamente do cinema, e foi seu penúltimo papel.",
+   "motivo": "frase sem sentido ('segundo a último')"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "l/2",
+   "antes": "Seu retrato de uma cena em um bar gay se tornaria impossível em menos de dois anos, quando a aplicação do Código Hays se tornou mais rigorosa. Hays não estava satisfeito com o conteúdo mais rasteiro do filme, e instruiu Fox a \"limpar\", e Fox inicialmente cumpriu removendo a maior parte do \"material sexual ofensivo\". No entanto, durante uma reescrita adicional do roteiro, a maior parte do material mencionado voltou ao filme.",
+   "depois": "Uma cena passada num bar gay seria impossível menos de dois anos depois, quando o Código Hays passou a ser aplicado com mais rigor. Hays ficou insatisfeito com o conteúdo mais ousado do filme e mandou a Fox \"limpá-lo\"; de início, a Fox obedeceu e removeu a maior parte do \"material sexual ofensivo\". Numa nova revisão do roteiro, porém, a maior parte desse material voltou ao filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "x/0/0",
+   "antes": "Uma jovem selvagem, Nasa Springer, nascida e criada no Texas por pais abastados, rebeldes contra seu pai. Ela é enviada para a escola em Chicago, onde seu comportamento perturbador a marca como um encrenqueiro.",
+   "depois": "Nasa Springer, uma jovem indomável, nascida e criada no Texas por pais ricos, rebela-se contra o pai. É mandada para uma escola em Chicago, onde seu comportamento rebelde lhe dá fama de encrenqueira.",
+   "motivo": "frase sem verbo; gênero"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "f/Elenco",
+   "antes": "Clara Bow Gilbert Roland",
+   "depois": "Clara Bow, Gilbert Roland",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "f/Música",
+   "antes": "Peter Brunelli Arthur Lange",
+   "depois": "Peter Brunelli, Arthur Lange",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "call-her-savage",
+   "onde": "f/Lançamento",
+   "antes": "24 de novembro de 1932(New York}",
+   "depois": "24 de novembro de 1932 (Nova York)",
+   "motivo": "lixo; inglês"
+  },
+  {
+   "id": "capri",
+   "onde": "l/0",
+   "antes": "localizada no Mar Tirreno, na península de Sorrento,",
+   "depois": "localizada no Mar Tirreno, diante da península de Sorrento,",
+   "motivo": "'off' = diante de"
+  },
+  {
+   "id": "capri",
+   "onde": "l/1",
+   "antes": "montes de mar (faraglioni)",
+   "depois": "rochedos isolados no mar (os faraglioni)",
+   "motivo": "tradução literal de 'sea stacks'"
+  },
+  {
+   "id": "capri",
+   "onde": "x/0/0",
+   "antes": "Pode derivar do grego antigo é (kápros), que significa \"vara-selvagem\". Antigos colonos gregos da Magna Grécia foram os primeiros habitantes registrados, chamando a ilha de Kapreai (é).",
+   "depois": "Pode derivar do grego antigo kápros, que significa \"javali\". Colonos gregos da Magna Grécia foram os primeiros habitantes registrados e chamavam a ilha de Kapreai.",
+   "motivo": "resto de código '(é)'; 'vara-selvagem' = javali"
+  },
+  {
+   "id": "capri",
+   "onde": "x/0/0",
+   "antes": "Fósseis de javalis selvagens foram",
+   "depois": "Fósseis de javalis foram",
+   "motivo": "redundância"
+  },
+  {
+   "id": "capri",
+   "onde": "f/Área (km²)",
+   "antes": "10.53",
+   "depois": "10,53",
+   "motivo": "vírgula decimal"
+  },
+  {
+   "id": "cavalcade",
+   "onde": "l/1",
+   "antes": "durante o primeiro terço do século XX,",
+   "depois": "durante o primeiro terço do século 20,",
+   "motivo": "século"
+  },
+  {
+   "id": "cavalcade",
+   "onde": "l/1",
+   "antes": "seus amigos próximos e seus servos.",
+   "depois": "seus amigos próximos e seus criados.",
+   "motivo": "'servants' = criados"
+  },
+  {
+   "id": "cavalcade",
+   "onde": "l/2",
+   "antes": "e ganhou três Oscars no 6o Oscar, incluindo",
+   "depois": "e ganhou três Oscars na 6ª cerimônia do prêmio, incluindo",
+   "motivo": "redação"
+  },
+  {
+   "id": "cavalcade",
+   "onde": "f/Elenco",
+   "antes": "Diana Wynyard Clive Brook Una O'Connor Irene Browne Herbert Mundin Frank Lawton Merle Tottenham Beryl Mercer",
+   "depois": "Diana Wynyard, Clive Brook, Una O'Connor, Irene Browne, Herbert Mundin, Frank Lawton, Merle Tottenham, Beryl Mercer",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "cavalcade",
+   "onde": "f/Música",
+   "antes": "Peter Brunelli Louis De Francesco Arthur Lange J. S. Zamecnik",
+   "depois": "Peter Brunelli, Louis De Francesco, Arthur Lange, J. S. Zamecnik",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ceramic-glaze",
+   "onde": "l/1",
+   "antes": "O vidro torna o barro impermeável à água, selando a porosidade inerente do barro. Também dá uma superfície mais dura.",
+   "depois": "O esmalte torna a cerâmica de barro impermeável à água, vedando a porosidade natural do barro. Também deixa a superfície mais dura.",
+   "motivo": "'vidro' = esmalte (glaze)"
+  },
+  {
+   "id": "ceramic-glaze",
+   "onde": "l/1",
+   "antes": "Os esmaltes também podem melhorar o design ou textura subjacente, não modificado ou inscrito, esculpido ou pintado.",
+   "depois": "Os esmaltes também podem realçar o desenho ou a textura da peça, seja ela lisa, gravada, esculpida ou pintada.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ceramic-glaze",
+   "onde": "l/2",
+   "antes": "A maioria das cerâmicas produzidas nos últimos séculos foi envidraçada, exceto peças em porcelana bisque. Telhas são frequentemente envidraçadas na superfície, e a moderna terracota arquitetônica é muitas vezes envidraçada. Tijolos vitrificados também são comuns. Sanitaryware é invariavelmente envidraçado, assim como muitas cerâmicas usadas na indústria, por exemplo, isoladores de cerâmica para linhas de energia aéreas.",
+   "depois": "A maior parte da cerâmica produzida nos últimos séculos foi esmaltada, com exceção das peças de biscoito (porcelana sem esmalte). Ladrilhos e azulejos costumam ser esmaltados na face aparente, e a terracota arquitetônica moderna é muitas vezes esmaltada. Tijolos vitrificados também são comuns. As louças sanitárias são sempre esmaltadas, assim como muitas cerâmicas de uso industrial, por exemplo os isoladores de cerâmica das linhas aéreas de energia.",
+   "motivo": "'envidraçada' = esmaltada; inglês solto"
+  },
+  {
+   "id": "ceramic-glaze",
+   "onde": "l/3",
+   "antes": "Os grupos mais importantes de esmaltes tradicionais, cada um com o nome de seu principal agente de fluxo de cerâmica, são:",
+   "depois": "",
+   "motivo": "frase que anuncia lista inexistente"
+  },
+  {
+   "id": "ceramic-glaze",
+   "onde": "l/4",
+   "antes": "O esmalte pode ser aplicado pulverizando, mergulhando, arrastando ou escovando em uma suspensão aquosa do esmalte não queimado. A cor de um esmalte depois de ter sido disparado pode ser significativamente diferente de antes de disparar. Para evitar que mercadorias envidraçadas aderam ao mobiliário de forno durante o disparo, ou uma pequena parte do objeto sendo disparado (por exemplo, o pé) é deixado sem vidro ou, alternativamente, \"esporas\" refratários especiais são usados como suportes. Estes são removidos e descartados após o disparo.",
+   "depois": "O esmalte, ainda cru, é aplicado como uma suspensão em água, por pulverização, imersão, escorrimento ou pincel. A cor de um esmalte depois da queima pode ser bem diferente da cor antes da queima. Para evitar que as peças esmaltadas grudem nas placas e suportes do forno durante a queima, deixa-se sem esmalte uma pequena parte da peça (o pé, por exemplo) ou usam-se como apoio pequenos suportes refratários especiais, que são retirados e descartados depois da queima.",
+   "motivo": "'disparo' = queima (firing); 'mercadorias' etc."
+  },
+  {
+   "id": "chester-morris",
+   "onde": "l/0",
+   "antes": "Ele teve alguns papéis de filmes de prestígio no início de sua carreira, e recebeu uma indicação ao Oscar de Alibi (1929). Morris é lembrado por interpretar o papel-título em Boston Blackie, uma série de filmes de detetives criminais da década de 1940.",
+   "depois": "Teve alguns papéis em filmes de prestígio no início da carreira e recebeu uma indicação ao Oscar por *Alibi* (1929). É lembrado por interpretar o papel-título de *Boston Blackie*, uma série de filmes policiais da década de 1940.",
+   "motivo": "redação"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "x/0/0",
+   "antes": "o roteirista-ator Gordon Morris",
+   "depois": "o roteirista e ator Gordon Morris",
+   "motivo": "redação"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "x/1/0",
+   "antes": "Kilbourne recebeu um divórcio interlocutório em novembro de 1939, que foi finalizado em 26 de novembro de 1940.",
+   "depois": "Suzanne obteve uma sentença provisória de divórcio em novembro de 1939, que se tornou definitiva em 26 de novembro de 1940.",
+   "motivo": "termo jurídico literal"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "x/1/1",
+   "antes": "Morris casou com a socialite",
+   "depois": "Morris casou-se com a socialite",
+   "motivo": "regência"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "x/2/0",
+   "antes": "Lee R. Yopp, produtor e diretor do Tribunal de Mutiny de Caine Martial, estava programado para almoçar com Morris, que sofria de câncer de estômago. Depois que Yopp não conseguiu chegar a Morris pelo telefone no quarto do motel, ele foi ao quarto de Morris, onde encontrou o corpo do ator deitado no chão.",
+   "depois": "Lee R. Yopp, produtor e diretor de uma montagem da peça *The Caine Mutiny Court-Martial*, tinha um almoço marcado com Morris, que sofria de câncer de estômago. Como não conseguiu falar com ele pelo telefone do quarto do motel, Yopp foi até lá e encontrou o corpo do ator caído no chão.",
+   "motivo": "título estropiado; redação"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "f/Local de nascimento",
+   "antes": "Cidade de Nova York EUA",
+   "depois": "Nova York, EUA",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "chester-morris",
+   "onde": "f/Local da morte",
+   "antes": "Nova Esperança, Pensilvânia, EUA",
+   "depois": "New Hope, Pensilvânia, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "christopher-plummer",
+   "onde": "l/0",
+   "antes": "Sua carreira durou sete décadas, ganhando reconhecimento por suas performances no cinema, palco e televisão. Seus prêmios incluíram um Oscar, dois Tony Awards e dois Primetime Emmy Awards, tornando-o o único canadense a receber a \"Triple Crown of Acting\". Ele também recebeu um BAFTA Award, um Globo de Ouro e Screen Actors Guild Award, bem como uma indicação para um Grammy Award.",
+   "depois": "Sua carreira durou sete décadas, com reconhecimento por suas atuações no cinema, no teatro e na televisão. Entre seus prêmios estão um Oscar, dois Tony e dois Emmy, o que fez dele o único canadense a conquistar a chamada \"Tríplice Coroa da Atuação\". Recebeu também um BAFTA, um Globo de Ouro e um prêmio do Sindicato dos Atores (SAG), além de uma indicação ao Grammy.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "christopher-plummer",
+   "onde": "l/1",
+   "antes": "Plummer começou sua carreira de ator em Ottawa e seguiu isso com papéis no palco no Canadá, nos EUA e nas Bermudas. Ele fez sua estréia na Broadway em 1954, na peça The Starcross Story. Ele recebeu dois Tony Awards, um de Melhor Ator em um Musical tocando Cyrano de Bergerac em Cyrano (1974) e outro de Melhor Ator em uma peça interpretando John Barrymore em Barrymore (1997). Seus outros papéis indicados ao Tony incluem J.B. (1959), Otelo (1982), Terra de Ninguém (1994), Rei Lear (2004) e Herda o Vento (2007).",
+   "depois": "Plummer começou a carreira de ator em Ottawa e depois atuou no teatro no Canadá, nos EUA e nas Bermudas. Estreou na Broadway em 1954, na peça *The Starcross Story*. Recebeu dois prêmios Tony: um de Melhor Ator em Musical, como Cyrano de Bergerac em *Cyrano* (1974), e outro de Melhor Ator em Peça, como John Barrymore em *Barrymore* (1997). Também foi indicado ao Tony por *J.B.* (1959), *Otelo* (1982), *Terra de Ninguém* (1994), *Rei Lear* (2004) e *Inherit the Wind* (2007).",
+   "motivo": "'tocando' literal; título traduzido literalmente"
+  },
+  {
+   "id": "christopher-plummer",
+   "onde": "l/2",
+   "antes": "Ele se tornou um nome familiar com seu papel como Capitão Georg von Trapp no filme musical The Sound of Music (1965), ao lado de Julie Andrews. Durante esse tempo, ele estrelou em",
+   "depois": "Tornou-se conhecido do grande público como o capitão Georg von Trapp no filme musical *The Sound of Music* (1965), ao lado de Julie Andrews. Na mesma época, estrelou",
+   "motivo": "redação"
+  },
+  {
+   "id": "christopher-plummer",
+   "onde": "l/3",
+   "antes": "Plummer recebeu um Oscar de Melhor Ator Coadjuvante por interpretar um homem gay idoso no filme de comédia Beginners (2011); ele foi indicado para o mesmo prêmio por suas representações de Leo Tolstoy no drama The Last Station (2009) e J. Paul Getty no thriller criminal All the Money in the World (2017). Ele também é conhecido por seus papéis em O Retorno da Pantera Rosa (1975), Algures no Tempo (1980), O Homem que Plantava Árvores (1987), Star Trek VI: O País Desconhecido (1991), Malcolm X (1992), The Insider (1999), Uma Mente Brilhante (2001), Tesouro Nacional (2004), O Novo Mundo (2005), Syriana (2005), Inside Man (2006), A Garota com a Tatuagem do Dragão (2011) e Facas Fora (2019).",
+   "depois": "Plummer recebeu o Oscar de Melhor Ator Coadjuvante por interpretar um homem gay idoso na comédia *Beginners* (2011); foi indicado ao mesmo prêmio por seus papéis como Liev Tolstói no drama *The Last Station* (2009) e como J. Paul Getty no filme policial *All the Money in the World* (2017). Também é conhecido por seus papéis em *O Retorno da Pantera Cor-de-Rosa* (1975), *Somewhere in Time* (1980), *O Homem que Plantava Árvores* (1987), *Star Trek VI: The Undiscovered Country* (1991), *Malcolm X* (1992), *The Insider* (1999), *Uma Mente Brilhante* (2001), *National Treasure* (2004), *O Novo Mundo* (2005), *Syriana* (2005), *Inside Man* (2006), *The Girl with the Dragon Tattoo* (2011) e *Knives Out* (2019).",
+   "motivo": "títulos de Portugal/literais trocados pelo original; Tolstói"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema americano, roteirista e ator mudo.",
+   "depois": "foi um diretor de cinema, roteirista e ator americano da época do cinema mudo.",
+   "motivo": "'ator mudo' literal"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "x/0/0",
+   "antes": "terminou sua educação na Academia Naval Annapolis.",
+   "depois": "concluiu os estudos na Academia Naval de Annapolis.",
+   "motivo": "redação"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "x/0/0",
+   "antes": "Ele entrou no campo do cinema em 1910, dirigindo Douglas Fairbanks, e se tornando assistente do diretor pioneiro D. W. Griffith.",
+   "depois": "Começou no cinema em 1910, dirigindo Douglas Fairbanks e tornando-se assistente do pioneiro D. W. Griffith.",
+   "motivo": "redação"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "x/0/0",
+   "antes": "A atriz Miriam Cooper o creditou por descobri-la como extra em 1912.",
+   "depois": "A atriz Miriam Cooper atribuiu a ele o mérito de tê-la descoberto como figurante, em 1912.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "x/1/0",
+   "antes": "(como A Regular Fellow, 1919). Depois que o filho de Fisher nasceu, Vivien se divorciou de Cabanne em março de 1921. Acabaram se casando com Fisher.",
+   "depois": "(como *A Regular Fellow*, de 1919). Depois que Fisher teve um filho, Vivien divorciou-se de Cabanne, em março de 1921, e ele acabou se casando com Fisher.",
+   "motivo": "frase sem sujeito correto"
+  },
+  {
+   "id": "christy-cabanne",
+   "onde": "f/Cônjuge",
+   "antes": "Vivien M. Lyle Montrose Millicent Fisher",
+   "depois": "Vivien M. Lyle Montrose, Millicent Fisher",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "circus-maximus",
+   "onde": "t",
+   "antes": "Circus Maximus",
+   "depois": "Circo Máximo",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "circus-maximus",
+   "onde": "l/0",
+   "antes": "No vale entre as colinas de Aventine e Palatine, foi o primeiro e maior estádio da Roma antiga e seu posterior Império. Mediu em comprimento e largura e poderia acomodar mais de 150.000 espectadores.",
+   "depois": "Situado no vale entre os montes Aventino e Palatino, foi o primeiro e maior estádio da Roma antiga e do Império que veio depois. Podia acomodar mais de 150.000 espectadores.",
+   "motivo": "inglês solto; medidas perdidas na conversão (frase truncada)"
+  },
+  {
+   "id": "circus-maximus",
+   "onde": "x/0/0",
+   "antes": "Ludi foram patrocinados pelos principais romanos ou o estado romano para o benefício do povo romano (populus Romanus) e deuses. A maioria era realizada anualmente ou em intervalos anuais no calendário romano. Outros podem ser dados para cumprir um voto religioso, como os jogos em comemoração a um triunfo. Na tradição romana, o primeiro triunfo ludi no Circo foi prometido por Tarquin, o Orgulhoso de Júpiter, no final da era Regal, por sua vitória sobre Pometia.",
+   "depois": "Os ludi (jogos) eram patrocinados por romanos importantes ou pelo Estado romano, em benefício do povo romano (populus Romanus) e dos deuses. A maioria se realizava todos os anos, em datas fixas do calendário romano. Outros podiam ser oferecidos para cumprir um voto religioso, como os jogos que celebravam um triunfo. Segundo a tradição romana, os primeiros jogos triunfais no Circo foram prometidos a Júpiter por Tarquínio, o Soberbo, no fim da época dos reis, por sua vitória sobre Pomécia.",
+   "motivo": "'Tarquin, o Orgulhoso de Júpiter' sem sentido; nomes"
+  },
+  {
+   "id": "circus-maximus",
+   "onde": "f/Construção",
+   "antes": "Era do Antigo Reino",
+   "depois": "Período dos reis (Reino de Roma)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "l/0",
+   "antes": "A história envolve um comandante submarino que se recusa",
+   "depois": "A história gira em torno do comandante de um submarino que se recusa",
+   "motivo": "redação"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "l/0",
+   "antes": "foi comparado tanto ao Nascimento de uma Nação quanto às pinturas",
+   "depois": "foi comparado tanto a *O Nascimento de uma Nação* quanto às pinturas",
+   "motivo": "título"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "l/0",
+   "antes": "e foi creditado pelo Comitê Nacional Democrata por ajudar a reeleger",
+   "depois": "e o Comitê Nacional Democrata atribuiu a ele parte do mérito pela reeleição de",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "l/0",
+   "antes": "Woodrow Wilson como presidente dos EUA em 1916.",
+   "depois": "Woodrow Wilson à presidência dos EUA em 1916.",
+   "motivo": "regência após ajuste"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "l/1",
+   "antes": "A civilização é vista às vezes como um dos primeiros filmes anti-guerra.",
+   "depois": "*Civilization* é às vezes considerado um dos primeiros filmes antiguerra.",
+   "motivo": "título traduzido como substantivo comum"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "x/0/0",
+   "antes": "A civilização foi um grande espetáculo de orçamento de Thomas H. Ince. Estava em produção por quase um ano e anunciou ter custado US $ 1.000.000 para fazer, mas na verdade custava apenas US $ 100.000 e devolvia US $ 800.000.",
+   "depois": "*Civilization* foi uma superprodução de Thomas H. Ince. Ficou quase um ano em produção; anunciou-se que havia custado 1 milhão de dólares, mas na verdade custou apenas 100 mil e rendeu 800 mil.",
+   "motivo": "redação; título"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "f/Direção",
+   "antes": "Reginald Barker Thomas H. Ince Raymond B. West",
+   "depois": "Reginald Barker, Thomas H. Ince, Raymond B. West",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "f/Roteiro",
+   "antes": "C. Gardner Sullivan Edward Sloman",
+   "depois": "C. Gardner Sullivan, Edward Sloman",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "f/Elenco",
+   "antes": "Howard C. Hickman Enid Markey George Fisher Herschel Mayall",
+   "depois": "Howard C. Hickman, Enid Markey, George Fisher, Herschel Mayall",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "f/Música",
+   "antes": "Hugo Riesenfeld Victor Schertzinger",
+   "depois": "Hugo Riesenfeld, Victor Schertzinger",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "civilization-2",
+   "onde": "f/Fotografia",
+   "antes": "Joseph H. August Dal Clawson Clyde De Vinna Otis M. Gove Devereaux Jennings Charles E. Kaufman Robert Newhard Irvin Willat",
+   "depois": "Joseph H. August, Dal Clawson, Clyde De Vinna, Otis M. Gove, Devereaux Jennings, Charles E. Kaufman, Robert Newhard, Irvin Willat",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "clyde-geronimi",
+   "onde": "x/0/0",
+   "antes": "Geronimi nasceu em Chiavenna, Itália, emigrando para os Estados Unidos quando criança.",
+   "depois": "Geronimi nasceu em Chiavenna, na Itália, e emigrou ainda criança para os Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "colchester",
+   "onde": "l/0",
+   "antes": "tinha uma população de 130.245, tornando-se o segundo maior assentamento em Essex, depois de Southend-on-Sea. Ele dá o nome ao distrito de Colchester, que também cobre uma extensa área circundante. O demônio é o colocestre.",
+   "depois": "tinha 130.245 habitantes, o que a torna a segunda maior localidade de Essex, depois de Southend-on-Sea. A cidade dá nome ao distrito de Colchester, que abrange também uma extensa área ao redor.",
+   "motivo": "'demônio' (demonym) absurdo; redação"
+  },
+  {
+   "id": "colchester",
+   "onde": "l/1",
+   "antes": "Colchester, portanto, afirma ser a primeira cidade da Grã-Bretanha. Tem sido uma importante base militar desde a era romana, com Colchester Garrison atualmente abrigando a 16a Brigada de Assalto Aéreo.",
+   "depois": "Por isso, Colchester reivindica o título de primeira cidade da Grã-Bretanha. É uma importante base militar desde a época romana; hoje a Guarnição de Colchester abriga a 16ª Brigada de Assalto Aéreo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "colchester",
+   "onde": "l/2",
+   "antes": "A cidade fica no rio Colne, e fica a nordeste de Londres. Está ligado a Londres pela estrada A12 e pela ferrovia Great Eastern Main Line. Colchester é menos do que do aeroporto de Londres Stansted e do porto de Harwich.",
+   "depois": "A cidade fica às margens do rio Colne, a nordeste de Londres, à qual está ligada pela estrada A12 e pela ferrovia Great Eastern Main Line. Fica perto do aeroporto londrino de Stansted e do porto de Harwich.",
+   "motivo": "distâncias perdidas na conversão (frase truncada)"
+  },
+  {
+   "id": "colchester",
+   "onde": "l/3",
+   "antes": "foi construído no século XI sobre",
+   "depois": "foi construído no século 11 sobre",
+   "motivo": "século"
+  },
+  {
+   "id": "colchis",
+   "onde": "t",
+   "antes": "Colchis",
+   "depois": "Cólquida",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/0",
+   "antes": "Na antiguidade clássica e na geografia greco-romana, Colchis era um exônimo para a política georgiana de Egrisi,",
+   "depois": "Na Antiguidade clássica e na geografia greco-romana, Cólquida era o nome dado de fora (exônimo) ao Estado georgiano de Egrisi,",
+   "motivo": "'política' (polity) = Estado; nome"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/1",
+   "antes": "Sua população, os colchianos, geralmente se acredita ter sido principalmente tribos de língua Zan, ancestrais dos povos modernos Laz e Mingrelianos. De acordo com David Marshall Lang: \"um dos elementos mais importantes na nação georgiana moderna, os colchianos provavelmente",
+   "depois": "Acredita-se em geral que sua população, os colcos, era formada principalmente por tribos de língua zan, ancestrais dos atuais lazes e mingrélios. Segundo David Marshall Lang, \"um dos elementos mais importantes da nação georgiana moderna, os colcos provavelmente",
+   "motivo": "redação; gentílico"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/2",
+   "antes": "Foi descrito na bolsa moderna como \"a primeira formação georgiana\", que, juntamente com o Reino da Ibéria, mais tarde contribuiria",
+   "depois": "Os estudiosos modernos a descrevem como \"a primeira formação georgiana\", que, junto com o Reino da Ibéria, contribuiria mais tarde",
+   "motivo": "'scholarship' traduzido como 'bolsa'"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/3",
+   "antes": "Colchis é conhecido na mitologia grega como o destino dos Argonautas, bem como o lar de Medéia e do Velocino de Ouro. Também foi descrito como uma terra rica em ouro, ferro, madeira e mel que exportaria seus recursos principalmente para antigas cidades-estados helénicas. Colchis provavelmente tinha uma população diversificada. De acordo com fontes gregas e romanas, entre 70 e 300 línguas foram faladas em Dioscourias (atual Sukhumi) sozinho.",
+   "depois": "Na mitologia grega, a Cólquida é conhecida como o destino dos Argonautas e a terra de Medeia e do Velocino de Ouro. Também foi descrita como uma terra rica em ouro, ferro, madeira e mel, que exportava seus recursos principalmente para as antigas cidades-estados gregas. A Cólquida provavelmente tinha uma população diversificada: segundo fontes gregas e romanas, só em Dioscúrias (atual Sukhumi) falavam-se entre 70 e 300 línguas.",
+   "motivo": "'sozinho' literal; gênero; grafia"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/4",
+   "antes": "O território de Colchis é atribuído",
+   "depois": "O território da Cólquida corresponde",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "colchis",
+   "onde": "l/4",
+   "antes": "Racha; Abkhazia;",
+   "depois": "Racha; a Abcásia;",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "composition-visual-arts",
+   "onde": "l/0",
+   "antes": "Nas artes visuais, composição (que significa \"unir\") é a organização de uma obra de arte. É frequentemente usado de forma intercambiável com vários termos, como design, forma, ordenação visual ou estrutura formal, dependendo do contexto. No design gráfico para publicação de imprensa e desktop, a composição é comumente referida como layout de página.",
+   "depois": "Nas artes visuais, composição (palavra que significa \"pôr junto\") é a organização de uma obra de arte. Conforme o contexto, o termo é usado como sinônimo de design, forma, ordenação visual ou estrutura formal. No design gráfico para impressos e editoração eletrônica, a composição costuma ser chamada de layout de página.",
+   "motivo": "tradução literal ('desktop publishing')"
+  },
+  {
+   "id": "composition-visual-arts",
+   "onde": "l/1",
+   "antes": "A composição de uma imagem é diferente do seu assunto (o que é retratado), seja um momento de uma história, uma pessoa ou um lugar. Muitos assuntos, por exemplo, São Jorge e o Dragão, são frequentemente retratados na arte, mas usando uma grande variedade de composições, mesmo que as duas figuras sejam tipicamente as únicas mostradas.",
+   "depois": "A composição de uma imagem é diferente do seu tema (o que é retratado), seja um momento de uma história, uma pessoa ou um lugar. Muitos temas, como São Jorge e o Dragão, são retratados com frequência na arte, em composições muito variadas, embora as duas figuras costumem ser as únicas mostradas.",
+   "motivo": "'assunto' (subject) = tema"
+  },
+  {
+   "id": "composition-visual-arts",
+   "onde": "x/0/0",
+   "antes": "O elemento visual central, conhecido como elemento de design, elemento formal ou elemento de arte, constitui o vocabulário com o qual o artista visual compõe. Esses elementos no design geral geralmente se relacionam uns com os outros e com todo o trabalho de arte.",
+   "depois": "Os elementos visuais básicos, chamados elementos de design, elementos formais ou elementos da arte, constituem o vocabulário com que o artista visual compõe. Numa composição, esses elementos costumam se relacionar uns com os outros e com a obra como um todo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "composition-visual-arts",
+   "onde": "x/0/1",
+   "antes": "Os elementos do design são: *Line o caminho visual que permite que o olho se mova dentro da peça *Forma áreas definidas por bordas dentro da peça, sejam geométricas ou orgânicas *Corá matizes com seus vários valores e intensidades *Textura qualidades de superfície que se traduzem em ilusões táteis *Forma Shading usado para enfatizar a forma *Forma comprimento, largura ou profundidade *Espaço o espaço ocupado por (positivo) ou entre (negativo)",
+   "depois": "Os elementos do design são: a linha, caminho visual que permite ao olho percorrer a obra; a forma, áreas delimitadas por contornos, geométricas ou orgânicas; a cor, matizes com seus diversos valores e intensidades; a textura, qualidades da superfície que criam ilusões táteis; o sombreamento, usado para realçar o volume; o volume, com comprimento, largura e profundidade; e o espaço, ocupado pelas figuras (positivo) ou entre elas (negativo).",
+   "motivo": "lista despejada com inglês e lixo ('*Line', 'Corá', 'Shading')"
+  },
+  {
+   "id": "constantinian-dynasty",
+   "onde": "t",
+   "antes": "Dinastia Constantina",
+   "depois": "Dinastia constantiniana",
+   "motivo": "forma usual"
+  },
+  {
+   "id": "constantinian-dynasty",
+   "onde": "l/0",
+   "antes": "A dinastia Constantino é um nome informal para a família governante do Império Romano de Constâncio Cloro (morto em 306) até a morte de Julian em 363. É nomeado após seu membro mais famoso, Constantino, o Grande, que se tornou o único governante do império em 324. A dinastia também é chamada de Neo-Flaviana porque cada imperador Constantino tinha o nome de Flavius, semelhante aos governantes da primeira dinastia Flaviana no século I.",
+   "depois": "Dinastia constantiniana é o nome informal da família que governou o Império Romano desde Constâncio Cloro (morto em 306) até a morte de Juliano, em 363. O nome vem de seu membro mais famoso, Constantino, o Grande, que se tornou o único governante do império em 324. A dinastia também é chamada de neoflaviana, porque todos os seus imperadores usavam o nome Flávio, como os governantes da primeira dinastia flaviana, no século 1.",
+   "motivo": "tradução literal ('nomeado após'); nomes"
+  },
+  {
+   "id": "constantinian-dynasty",
+   "onde": "x/0/h",
+   "antes": "Stemmata",
+   "depois": "",
+   "motivo": "seção que descreve árvore genealógica ausente"
+  },
+  {
+   "id": "constantinian-dynasty",
+   "onde": "x/0/0",
+   "antes": "Os imperadores são mostrados com uma borda arredondada com suas datas como Augusti, nomes com uma borda mais espessa aparecem em ambas as seções.",
+   "depois": "",
+   "motivo": "legenda de imagem ausente, sem sentido"
+  },
+  {
+   "id": "creature-from-the-black-lagoon",
+   "onde": "l/0",
+   "antes": "Criatura da Lagoa Negra é um filme de terror 3D preto e branco de 1954,",
+   "depois": "*Creature from the Black Lagoon* é um filme de terror em 3D, em preto e branco, de 1954,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "creature-from-the-black-lagoon",
+   "onde": "l/0",
+   "antes": "encontram um humanoide anfíbio piscine nas águas da Amazônia; a Criatura, também conhecida como o Gill-man, foi interpretado por",
+   "depois": "encontram nas águas da Amazônia um humanoide anfíbio com feições de peixe; a Criatura, também chamada de Gill-man (homem-guelra), foi interpretada por",
+   "motivo": "inglês solto; gênero"
+  },
+  {
+   "id": "creature-from-the-black-lagoon",
+   "onde": "l/0",
+   "antes": "Produzido e distribuído pela Universal-International, Creature from the Black Lagoon estreou em Detroit em 12 de fevereiro de 1954, e foi lançado em uma base regional, abrindo em várias datas.",
+   "depois": "Produzido e distribuído pela Universal-International, o filme estreou em Detroit em 12 de fevereiro de 1954 e foi lançado região por região, em datas diferentes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "creature-from-the-black-lagoon",
+   "onde": "l/1",
+   "antes": "Criatura da Lagoa Negra foi filmada em três dimensões (3D) e originalmente projetada pelo método da luz polarizada. O público usava os espectadores com filtros polarizadores cinza, semelhantes aos mais usados hoje. Porque o filme 3D da década de 1950 tinha atingido o pico em meados de 1953 e estava desaparecendo rapidamente no início de 1954, muitas audiências realmente viram o filme \"flat\", em duas dimensões (2D). Normalmente, o filme foi exibido em 3D em grandes teatros do centro e em salas de cinemas menores. Em 1975, Creature from the Black Lagoon foi lançado para os cinemas no formato anaglyph 3D vermelho e azul, que também foi usado para um lançamento em vídeo caseiro de 1980 em Beta e VHS.",
+   "depois": "O filme foi rodado em três dimensões (3D) e, originalmente, projetado pelo método da luz polarizada. O público usava óculos com filtros polarizadores cinza, semelhantes aos mais usados hoje. Como a moda do cinema 3D dos anos 1950 tinha chegado ao auge em meados de 1953 e estava sumindo rapidamente no início de 1954, muitos espectadores acabaram vendo o filme em duas dimensões (2D). Em geral, ele foi exibido em 3D nos grandes cinemas do centro, e em 2D nas salas menores. Em 1975, voltou aos cinemas no formato 3D anaglífico, com óculos de lentes vermelha e azul, que também foi usado num lançamento em vídeo doméstico de 1980, em Beta e VHS.",
+   "motivo": "'audiências', 'espectadores' = óculos; frase sem sentido sobre salas menores"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "barry-fitzgerald",
+  "baths-of-caracalla",
+  "battle-of-zama",
+  "bobby-darin",
+  "boulogne-sur-mer",
+  "brian-aherne",
+  "british-academy-television-awards",
+  "bruce-bennett",
+  "bruce-cabot",
+  "budd-boetticher",
+  "call-her-savage",
+  "capri",
+  "cavalcade",
+  "ceramic-glaze",
+  "chester-morris",
+  "christopher-plummer",
+  "christy-cabanne",
+  "circus-maximus",
+  "civilization-2",
+  "clyde-geronimi",
+  "colchester",
+  "colchis",
+  "composition-visual-arts",
+  "constantinian-dynasty",
+  "creature-from-the-black-lagoon"
+ ]
+}

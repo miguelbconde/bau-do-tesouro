@@ -1,0 +1,788 @@
+{
+ "edicoes": [
+  {
+   "id": "richard-arlen",
+   "onde": "x/0/h",
+   "antes": "Primeiros dias.",
+   "depois": "Início da vida",
+   "motivo": "título de seção literal, com ponto"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "x/0/0",
+   "antes": "serviu no Canadá como piloto no Royal Flying Corps",
+   "depois": "serviu no Canadá como piloto do Royal Flying Corps (a aviação militar britânica)",
+   "motivo": "redação"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "x/0/1",
+   "antes": "Mais tarde, ele ensinou como instrutor de voo das Forças Aéreas",
+   "depois": "Mais tarde, foi instrutor de voo das Forças Aéreas",
+   "motivo": "redação"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "x/0/2",
+   "antes": "e depois trabalhou em uma variedade de trabalhos estranhos antes de um acidente como um entregador de laboratório de cinema lhe dar um papel extra em um filme mudo de Hollywood.",
+   "depois": "e depois teve vários empregos ocasionais, até que um acidente, quando era entregador de um laboratório de cinema, lhe valeu um papel de figurante num filme mudo de Hollywood.",
+   "motivo": "tradução literal (odd jobs, extra)"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "x/1/1",
+   "antes": "Arlen casou com a atriz Jobyna Ralston em janeiro de 1927, e eles tiveram um filho. Ela se divorciou dele em 1945 alegando no tribunal que ele tinha \"empacotado\" e a deixou.",
+   "depois": "Arlen casou-se com a atriz Jobyna Ralston em janeiro de 1927, e eles tiveram um filho. Ela se divorciou dele em 1945, alegando no tribunal que ele tinha \"feito as malas\" e a abandonado.",
+   "motivo": "tradução literal (packed up)"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "x/3/0",
+   "antes": "Em 1960, Arlen foi introduzido na Calçada da Fama de Hollywood com uma estrela de cinema na 6755 Hollywood Boulevard por suas contribuições para a indústria cinematográfica.",
+   "depois": "Em 1960, Arlen recebeu uma estrela de cinema na Calçada da Fama de Hollywood, no número 6755 do Hollywood Boulevard, por suas contribuições para a indústria cinematográfica.",
+   "motivo": "redação"
+  },
+  {
+   "id": "richard-arlen",
+   "onde": "f/Local de nascimento",
+   "antes": "São Paulo, Minnesota, EUA",
+   "depois": "Saint Paul, Minnesota, EUA",
+   "motivo": "nome de cidade traduzido (Saint Paul)"
+  },
+  {
+   "id": "richard-bennett",
+   "onde": "l/0",
+   "antes": "foi um ator americano que se tornou um ator de cinema e cinema silencioso ao longo das primeiras décadas do século XX.",
+   "depois": "foi um ator americano de teatro e de cinema mudo, com carreira nas primeiras décadas do século 20.",
+   "motivo": "frase sem sentido (cinema e cinema silencioso); século em algarismos"
+  },
+  {
+   "id": "richard-brooks",
+   "onde": "l/0",
+   "antes": "e sua abordagem independentemente autóloga ao cinema.",
+   "depois": "e por sua abordagem independente e autoral do cinema.",
+   "motivo": "termo sem sentido (autóloga = auteur)"
+  },
+  {
+   "id": "richard-brooks",
+   "onde": "l/1",
+   "antes": "Seus trabalhos notáveis incluem Blackboard Jungle (1955), Something of Value (1957), The Brothers Karamazov, Cat on a Hot Tin Roof (ambos 1958), Elmer Gantry (1960), Sweet Bird of Youth (1962), The Professionals (1966), In Cold Blood (1967) e Looking for Mr. Goodbar (1977). Ele também é conhecido por escrever os filmes noir The Killers (1946), Brute Force (1947) e Key Largo (1948).",
+   "depois": "Entre seus trabalhos mais conhecidos estão *Blackboard Jungle* (1955), *Something of Value* (1957), *The Brothers Karamazov* e *Cat on a Hot Tin Roof* (ambos de 1958), *Elmer Gantry* (1960), *Sweet Bird of Youth* (1962), *The Professionals* (1966), *In Cold Blood* (1967) e *Looking for Mr. Goodbar* (1977). Também é conhecido por ter escrito os roteiros dos filmes noir *The Killers* (1946), *Brute Force* (1947) e *Key Largo* (1948).",
+   "motivo": "títulos originais marcados; redação"
+  },
+  {
+   "id": "richard-brooks",
+   "onde": "l/2",
+   "antes": "Ele também foi duas vezes Globo de Ouro, seis vezes Prêmio Directors Guild of America, e um indicado ao BAFTA Award.",
+   "depois": "Também foi indicado duas vezes ao Globo de Ouro, seis vezes ao prêmio do Sindicato dos Diretores dos EUA (Directors Guild of America) e uma vez ao BAFTA.",
+   "motivo": "frase truncada: eram indicações (base)"
+  },
+  {
+   "id": "robert-aldrich",
+   "onde": "l/0",
+   "antes": "Um artista iconoclasta e dissidente trabalhando em muitos gêneros durante a Era de Ouro de Hollywood, ele dirigiu principalmente filmes noir, filmes de guerra, westerns e melodramas escuros com tons góticos. Seus créditos mais notáveis incluem Vera Cruz (1954), Kiss Me Deadly (1955), The Big Knife (1955), Outono Leaves (1956), Ataque (1956), O que aconteceu com Baby Jane? Em silêncio, em doce Charlotte (1964), O Voo da Fênix (1965), A Dúzia Suja (1967) e O Jardim Mais Longo (1974).",
+   "depois": "Cineasta autoral, iconoclasta e independente, que trabalhou em muitos gêneros durante a Era de Ouro de Hollywood, dirigiu principalmente filmes noir, filmes de guerra, faroestes e melodramas sombrios de tom gótico. Entre seus filmes mais conhecidos estão *Vera Cruz* (1954), *Kiss Me Deadly* (1955), *The Big Knife* (1955), *Autumn Leaves* (1956), *Attack* (1956), *O Que Terá Acontecido a Baby Jane?* (1962), *Hush… Hush, Sweet Charlotte* (1964), *The Flight of the Phoenix* (1965), *The Dirty Dozen* (1967) e *The Longest Yard* (1974).",
+   "motivo": "títulos mutilados ou inventados (Outono Leaves, A Dúzia Suja, O Jardim Mais Longo), dois títulos fundidos; ano de Baby Jane da base; título brasileiro de Baby Jane já usado no verbete Bette Davis"
+  },
+  {
+   "id": "robert-aldrich",
+   "onde": "l/1",
+   "antes": "Contendo um \"macho mise-en-scène e reelaborações ressonantes de gêneros de ação clássicos,\" Os filmes de Aldrich eram conhecidos por ultrapassar os limites da violência no cinema convencional,",
+   "depois": "Com uma \"mise-en-scène viril e releituras marcantes dos gêneros clássicos de ação\", os filmes de Aldrich ficaram conhecidos por ultrapassar os limites da violência no cinema comercial,",
+   "motivo": "tradução literal; pontuação"
+  },
+  {
+   "id": "robert-aldrich",
+   "onde": "l/1",
+   "antes": "Vários de seus filmes influenciaram a Nova Onda Francesa.",
+   "depois": "Vários de seus filmes influenciaram depois a Nouvelle Vague francesa.",
+   "motivo": "nome usual do movimento"
+  },
+  {
+   "id": "robert-aldrich",
+   "onde": "l/2",
+   "antes": "Além de seu trabalho de direção, Aldrich também foi conhecido por sua defesa como membro da Directors Guild of America, servindo como seu presidente por dois mandatos (entre 1975 e 1979), e tornando-se o homônimo para o seu Robert B. Aldrich Achievement Award.",
+   "depois": "Além da direção, Aldrich também foi conhecido por sua militância no Sindicato dos Diretores dos EUA (Directors Guild of America), que presidiu por dois mandatos (entre 1975 e 1979); o prêmio Robert B. Aldrich Achievement Award, da entidade, leva o seu nome.",
+   "motivo": "tradução literal (advocacy, namesake)"
+  },
+  {
+   "id": "robert-donat",
+   "onde": "l/0",
+   "antes": "Fazendo seu papel no filme de Alexander Korda, A Vida Privada de Henry VIII (1933), hoje ele é mais lembrado por seus papéis em O Conde de Monte Cristo (1934), Os 39 Passos (1935) de Alfred Hitchcock e Adeus, Sr. Chips (1939), pelo qual ele ganhou o Oscar",
+   "depois": "Depois de se destacar em *The Private Life of Henry VIII* (1933), de Alexander Korda, ficou mais lembrado por seus papéis em *O Conde de Monte Cristo* (1934), *Os 39 Degraus* (1935), de Alfred Hitchcock, e *Adeus, Mr. Chips* (1939), pelo qual ganhou o Oscar",
+   "motivo": "frase sem sentido (making his breakthrough); título brasileiro Os 39 Degraus já usado no verbete Alfred Hitchcock; Adeus, Mr. Chips como no verbete Peter O'Toole"
+  },
+  {
+   "id": "robert-donat",
+   "onde": "l/1",
+   "antes": "Donat fez sua estréia no palco em 1921 interpretando Lucius em Júlio César de Shakespeare, e em 1928 ele apareceu em produções no Liverpool Playhouse, estrelando peças de John Galsworthy, George Bernard Shaw, entre outros, antes de se mudar para Londres em 1930. Ele apareceu no West End quando estrelou A Sleeping Clergyman em 1933, e em 1936 ele assumiu a gestão do West End's Queen's Theatre.",
+   "depois": "Donat estreou no palco em 1921, como Lúcio em *Júlio César*, de Shakespeare, e em 1928 participou de montagens do Liverpool Playhouse, com peças de John Galsworthy e George Bernard Shaw, entre outros, antes de se mudar para Londres em 1930. Atuou no West End como protagonista de *A Sleeping Clergyman*, em 1933, e em 1936 assumiu a direção do Queen's Theatre, também no West End.",
+   "motivo": "inglês solto (West End's); grafia; redação"
+  },
+  {
+   "id": "robert-donat",
+   "onde": "l/2",
+   "antes": "Em seu livro, The Age of the Dream Palace, Jeffrey Richards escreveu que Donat era \"um homem líder romântico indiscutível do cinema britânico na década de 1930\".",
+   "depois": "Em seu livro *The Age of the Dream Palace*, Jeffrey Richards escreveu que Donat era \"o galã romântico indiscutível do cinema britânico na década de 1930\".",
+   "motivo": "tradução literal (leading man)"
+  },
+  {
+   "id": "robert-florey",
+   "onde": "l/1",
+   "antes": "com o mais conhecido sendo o primeiro filme dos Irmãos Marx, Os Cacanuts (1929). Sua incursão em 1932 no horror ao estilo universal, Assassinatos na Rue Morgue, é considerada pelos fãs de horror como altamente reflexiva do expressionismo alemão. Em 2006, quando seu filme Filha de Xangai (1937) foi selecionado pela Biblioteca do Congresso para preservação no Registro Nacional de Cinema dos Estados Unidos, ele foi notado como sendo \"amplamente aclamado como o melhor diretor trabalhando em grandes filmes B de estúdio\".",
+   "depois": "e o mais conhecido é o primeiro filme dos Irmãos Marx, *The Cocoanuts* (1929). Sua incursão no terror da Universal, *Murders in the Rue Morgue* (1932), é vista pelos fãs do gênero como muito marcada pelo expressionismo alemão. Em 2006, quando seu filme *Daughter of Shanghai* (1937) foi selecionado pela Biblioteca do Congresso para preservação no Registro Nacional de Cinema dos Estados Unidos, Florey foi descrito como \"amplamente aclamado como o melhor diretor de filmes B dos grandes estúdios\".",
+   "motivo": "título deturpado (Os Cacanuts); títulos traduzidos ao pé da letra; 'estilo universal' = estúdio Universal"
+  },
+  {
+   "id": "robert-florey",
+   "onde": "x/0/0",
+   "antes": "Nascido como Robert Gustave Fuchs em Paris, cresceu perto do estúdio de Georges Méli Às. Em 1920, ele trabalhou como assistente e extra em featurettes de Louis Feuillade.",
+   "depois": "Nascido Robert Gustave Fuchs em Paris, cresceu perto do estúdio de Georges Méliès. Em 1920, trabalhou como assistente e figurante em média-metragens de Louis Feuillade.",
+   "motivo": "nome truncado (Méliès); inglês solto (featurettes)"
+  },
+  {
+   "id": "robert-livingston",
+   "onde": "l/0",
+   "antes": "Ele era um dos Três Mesquiteiros originais. Ele também interpretou o Cavaleiro Solitário e Zorro.",
+   "depois": "Foi um dos integrantes originais do trio da série de faroestes *The Three Mesquiteers*. Também interpretou o Cavaleiro Solitário e o Zorro.",
+   "motivo": "nome de série deturpado (Mesquiteiros)"
+  },
+  {
+   "id": "robert-livingston",
+   "onde": "x/1/0",
+   "antes": "Juntos, eles tiveram um filho, ator e escritor Addison Randall (n. 1949).",
+   "depois": "Tiveram um filho, o ator e roteirista Addison Randall (nascido em 1949).",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-z-leonard",
+   "onde": "x/0/0",
+   "antes": "Em um momento, ele foi casado com a estrela silenciosa Mae Murray com os dois formando Tiffany Pictures para filmar oito filmes que foram lançados pela MGM.",
+   "depois": "Foi casado com a estrela do cinema mudo Mae Murray; juntos, fundaram a Tiffany Pictures, que fez oito filmes lançados pela MGM.",
+   "motivo": "tradução literal (silent star)"
+  },
+  {
+   "id": "robert-z-leonard",
+   "onde": "x/1/0",
+   "antes": "por sua contribuição para a indústria cinematográfica, em 6370 Hollywood Blvd.",
+   "depois": "por sua contribuição para a indústria cinematográfica, no número 6370 do Hollywood Boulevard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roger-moore",
+   "onde": "l/0",
+   "antes": "Sir Roger George Moore (14 de outubro de 1927) foi um ator inglês.",
+   "depois": "Sir Roger George Moore (14 de outubro de 1927 – 23 de maio de 2017) foi um ator inglês.",
+   "motivo": "faltava a data de morte (ficha)"
+  },
+  {
+   "id": "roger-moore",
+   "onde": "l/0",
+   "antes": "interpretando o personagem em sete filmes: Live and Let Die (1973), The Man with the Golden Gun (1974), O Espião Que Me Amava (1977), Moonraker (1979), For Your Eyes Only (1981), Octopussy (1983) e A View to a Kill (1985). As sete aparições de Moore como Bond são as mais importantes de qualquer ator nas entradas produzidas pela Eon.",
+   "depois": "interpretando o personagem em sete filmes: *Live and Let Die* (1973), *The Man with the Golden Gun* (1974), *The Spy Who Loved Me* (1977), *Moonraker* (1979), *For Your Eyes Only* (1981), *Octopussy* (1983) e *A View to a Kill* (1985). Essas sete aparições como Bond são o maior número de qualquer ator nos filmes da série produzidos pela Eon.",
+   "motivo": "títulos uniformizados no original; 'most' = maior número, não 'mais importantes'"
+  },
+  {
+   "id": "roger-moore",
+   "onde": "l/1",
+   "antes": "Na televisão, Moore interpretou o papel principal de Simon Templar, o personagem-título da série de suspense britânico The Saint (1962-1969). Ele interpretou Beau Maverick na série americana ocidental Maverick (1960-1961), substituindo James Garner como o protagonista, e estrelou com Tony Curtis na comédia de ação The Persuaders! (1971-1972). Continuando a atuar nas décadas após sua aposentadoria da franquia Bond, a última aparição de Moore foi em um piloto para uma nova série de Saint que se tornou um filme de televisão de 2017.",
+   "depois": "Na televisão, Moore interpretou Simon Templar, o personagem-título da série britânica de suspense *The Saint* (1962–1969). Fez Beau Maverick na série americana de faroeste *Maverick* (1960–1961), substituindo James Garner como protagonista, e contracenou com Tony Curtis na comédia de ação *The Persuaders!* (1971–1972). Continuou atuando nas décadas seguintes à saída da franquia Bond; sua última aparição foi no piloto de uma nova série de *The Saint*, que virou um telefilme em 2017.",
+   "motivo": "tradução literal (western = ocidental); frase mal construída"
+  },
+  {
+   "id": "roland-young",
+   "onde": "x/0/0",
+   "antes": "Young era filho de um arquiteto, e as primeiras indicações eram que ele iria seguir a carreira do pai.",
+   "depois": "Young era filho de um arquiteto, e no início tudo indicava que seguiria a carreira do pai.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roland-young",
+   "onde": "x/0/0",
+   "antes": "onde seu colega era Gordon Richards.",
+   "depois": "onde foi colega de turma de Gordon Richards.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roland-young",
+   "onde": "x/1/0",
+   "antes": "Ele continuou trabalhando de forma constante durante a década de 1940, desempenhando pequenos papéis em oposição a algumas das principais atrizes de Hollywood, como Joan Crawford, Marlene Dietrich, Paulette Goddard e Greta Garbo em seu último filme, Two-Faced Woman (1941). Em 1945, ele começou seu próprio programa de rádio e apareceu na adaptação cinematográfica de Agatha Christie's And Then There Were None. No final da década, sua carreira cinematográfica havia diminuído, e seus filmes finais, incluindo O Grande Amante (1949), em que ele interpretou um assassino ao lado de Bob Hope, e Fred Astaire's Let's Dance (1950), não foram bem sucedidos.",
+   "depois": "Continuou trabalhando com regularidade durante a década de 1940, em pequenos papéis ao lado de algumas das principais atrizes de Hollywood, como Joan Crawford, Marlene Dietrich, Paulette Goddard e Greta Garbo, no último filme dela, *Two-Faced Woman* (1941). Em 1945, ganhou seu próprio programa de rádio e atuou na adaptação para o cinema de *And Then There Were None*, de Agatha Christie. No fim da década, sua carreira no cinema tinha minguado, e seus últimos filmes, entre eles *The Great Lover* (1949), em que fez um assassino ao lado de Bob Hope, e *Let's Dance* (1950), com Fred Astaire, não fizeram sucesso.",
+   "motivo": "inglês solto (Agatha Christie's, Fred Astaire's); 'em oposição a' = ao lado de; ambiguidade de 'seu último filme' (era o de Garbo)"
+  },
+  {
+   "id": "roman-portraiture",
+   "onde": "l/0",
+   "antes": "O retrato romano é caracterizado pelo realismo incomum e pelo desejo de transmitir imagens da natureza no estilo de alta qualidade, muitas vezes visto na arte romana antiga. Alguns bustos parecem mostrar sinais clínicos. Várias imagens e estátuas feitas em mármore e bronze sobreviveram em pequenos números. A arte funerária romana inclui muitos retratos, como os alívios funerários de casais casados,",
+   "depois": "O retrato romano se caracteriza por um realismo incomum e pelo desejo de reproduzir a natureza, no estilo apurado frequente na arte romana antiga. Alguns bustos chegam a parecer mostrar sinais de doenças. Sobreviveram poucas imagens e estátuas de mármore e bronze. A arte funerária romana inclui muitos retratos, como os relevos funerários de casais,",
+   "motivo": "frases sem sentido; 'alívios' = relevos"
+  },
+  {
+   "id": "roman-portraiture",
+   "onde": "l/1",
+   "antes": "Escultura de retrato da era republicana tende a ser um pouco mais modesta, realista e natural em comparação com as primeiras obras imperiais. Um trabalho típico pode ser como o de um personagem de pé \"Um patrício romano com bustos de seus antepassados\" (c. 30 a.C.).",
+   "depois": "A escultura de retrato da era republicana tende a ser um pouco mais modesta, realista e natural do que as primeiras obras imperiais. Um exemplo típico é a figura em pé conhecida como \"Patrício romano com bustos de seus antepassados\" (c. 30 a.C.).",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-portraiture",
+   "onde": "l/2",
+   "antes": "Na era imperial, embora fossem representações realistas da anatomia humana, a escultura de retratos dos imperadores romanos era frequentemente usada para fins de propaganda e incluía mensagens ideológicas na pose, nos acessórios ou na fantasia da figura. Como a maioria dos imperadores de Augusto foram deificados, algumas imagens são idealizadas. No retrato de Augusto, por exemplo, o Blacas Cameo, ele é sempre mostrado como um homem de cerca de 35, embora algumas imagens foram feitas quando ele estava em seus setenta anos. Os romanos também retratavam guerreiros e aventuras heróicas,",
+   "depois": "Na era imperial, embora representasse com realismo a anatomia humana, a escultura de retrato dos imperadores romanos era muitas vezes usada como propaganda e trazia mensagens ideológicas na pose, nos acessórios ou nos trajes da figura. Como Augusto e a maioria dos imperadores depois dele foram divinizados após a morte, algumas imagens são idealizadas. Nos retratos de Augusto, como o Camafeu Blacas, ele aparece sempre como um homem de cerca de 35 anos, embora algumas imagens tenham sido feitas quando ele já passava dos setenta. Os romanos também retratavam guerreiros e aventuras heroicas,",
+   "motivo": "frase sem sentido (imperadores de Augusto); falso cognato (fantasia = trajes); inglês (Blacas Cameo)"
+  },
+  {
+   "id": "romeo-and-juliet-2",
+   "onde": "l/0",
+   "antes": "Romeu e Julieta é um filme americano de 1936 adaptado da peça de William Shakespeare,",
+   "depois": "*Romeo and Juliet* é um filme americano de 1936 adaptado da peça *Romeu e Julieta*, de William Shakespeare,",
+   "motivo": "título brasileiro do filme não confirmado (pt.wikipedia só traz o original)"
+  },
+  {
+   "id": "romeo-and-juliet-2",
+   "onde": "x/0/0",
+   "antes": "os Montagues e os Capuletos,",
+   "depois": "os Montéquios e os Capuletos,",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "romeo-and-juliet-2",
+   "onde": "x/0/1",
+   "antes": "Os dois se casam secretamente com a ajuda da enfermeira de Juliet e do Frei Laurence, esperando que a união deles possa trazer paz às suas famílias rivais. No entanto, as brigas de rua entre os Montagues e Capulets se intensificam.",
+   "depois": "Os dois se casam em segredo com a ajuda da ama de Julieta e de Frei Lourenço, esperando que a união traga paz às famílias rivais. No entanto, as brigas de rua entre Montéquios e Capuletos se intensificam.",
+   "motivo": "falso cognato (nurse = ama); nomes em inglês"
+  },
+  {
+   "id": "romeo-and-juliet-2",
+   "onde": "x/0/1",
+   "antes": "levando ao seu banimento de Verona.",
+   "depois": "o que leva ao seu banimento de Verona.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-chatterton",
+   "onde": "l/0",
+   "antes": "Ela era a mais popular no início da década de 1930,",
+   "depois": "Seu auge de popularidade foi no início da década de 1930,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-chatterton",
+   "onde": "x/0/0",
+   "antes": "filho de Walter, um arquiteto,",
+   "depois": "filha de Walter, um arquiteto,",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/0",
+   "antes": "incluindo discotecas, música, cinema e televisão.",
+   "depois": "incluindo casas noturnas, música, cinema e televisão.",
+   "motivo": "nightclubs = casas noturnas"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/1",
+   "antes": "com os curtas musicais Rufus Jones para presidente e saudações experientes. Em 1951, a carreira de Davis foi descoberta depois que ele e o Will Mastin Trio abriram para Janis Paige na semana anterior ao 23o Oscar na boate de Hollywood Ciro.",
+   "depois": "com os curtas musicais *Rufus Jones for President* e *Seasoned Greetings*. Em 1951, sua carreira deslanchou depois que ele e o Will Mastin Trio abriram o show de Janis Paige na boate Ciro's, em Hollywood, na semana anterior à 23ª cerimônia do Oscar.",
+   "motivo": "títulos traduzidos ao pé da letra; 'carreira foi descoberta' sem sentido"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/2",
+   "antes": "seu primeiro musical da Broadway, o Sr. Maravilhoso. Depois de estrelar seu primeiro filme de bilheteria, Anna Lucasta (1958), Davis ganhou elogios por seu papel em Porgy and Bess (1959).",
+   "depois": "seu primeiro musical da Broadway, *Mr. Wonderful*. Depois de estrelar *Anna Lucasta* (1958), seu primeiro filme de bilheteria, Davis foi muito elogiado por seu papel em *Porgy and Bess* (1959).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/2",
+   "antes": "e ganhou uma indicação ao Tony Award. Dois anos depois, Davis apresentou sua própria série de variedades.",
+   "depois": "e lhe valeu uma indicação ao prêmio Tony. Dois anos depois, Davis ganhou seu próprio programa de variedades na televisão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/3",
+   "antes": "Davis também se tornou um artista de sucesso. Seu álbum de estréia de 1955, Starring Sammy Davis Jr., gerou sucessos",
+   "depois": "Davis também fez sucesso como cantor em disco. Seu álbum de estreia, *Starring Sammy Davis Jr.*, de 1955, gerou sucessos",
+   "motivo": "recording artist = cantor em disco; grafia"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/3",
+   "antes": "e o Grammy Award nomeado \"Que Tipo de Louco Sou Eu?\" Mais tarde, a música \"I've Gotta Be Me\", \"The Candy Man\" (seu único hit número um na Billboard Hot 100) e \"Mr. Bojangles\" se tornaram suas músicas de assinatura.",
+   "depois": "e \"What Kind of Fool Am I?\", indicada ao Grammy. Mais tarde, as canções \"I've Gotta Be Me\", \"The Candy Man\" (seu único primeiro lugar na parada Billboard Hot 100) e \"Mr. Bojangles\" se tornaram suas marcas registradas.",
+   "motivo": "título de canção traduzido; tradução literal (signature songs)"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/4",
+   "antes": "Três anos depois, Davis enfrentou reação por seu envolvimento",
+   "depois": "Três anos depois, Davis enfrentou forte reação contrária por seu envolvimento",
+   "motivo": "redação"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/4",
+   "antes": "Um dia, em um campo de golfe com Jack Benny, perguntaram-lhe qual era a desvantagem dele. \"Handicap?\", perguntou ele. \"Falando sobre deficiência. Sou um negro de um olho só que é judeu.\" Isso se tornaria um comentário de assinatura.",
+   "depois": "Certa vez, num campo de golfe com Jack Benny, perguntaram-lhe qual era o seu handicap (a vantagem que o golfe dá a cada jogador conforme seu nível; em inglês, a palavra também quer dizer deficiência ou desvantagem). \"Handicap?\", respondeu. \"Por falar em desvantagem: sou um negro de um olho só e judeu.\" A tirada virou uma de suas marcas.",
+   "motivo": "trocadilho intraduzível ficou sem sentido; explicado"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/5",
+   "antes": "Ele morreu em dívida com a Receita Federal,",
+   "depois": "Morreu devendo ao fisco americano (o IRS),",
+   "motivo": "Receita Federal é órgão brasileiro"
+  },
+  {
+   "id": "sammy-davis-jr",
+   "onde": "l/5",
+   "antes": "Ele foi um destinatário do Kennedy Center Honors em 1987, e em 2001, ele foi postumamente premiado com o Grammy Lifetime Achievement Award. Em 2017, Davis foi introduzido no Hall da Fama do Ritmo e Blues Nacional.",
+   "depois": "Recebeu o Kennedy Center Honors em 1987 e, em 2001, ganhou postumamente o Grammy pelo conjunto da carreira. Em 2017, Davis entrou para o Hall da Fama Nacional do Rhythm and Blues.",
+   "motivo": "tradução literal (recipient, inducted)"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "t",
+   "antes": "Satyr jogar",
+   "depois": "Drama satírico",
+   "motivo": "título absurdo (play = jogar); termo usual já usado nos verbetes Drama e Tragédia"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "l/0",
+   "antes": "A peça de sátiro é uma forma de teatro no sótão relacionada tanto à comédia quanto à tragédia.",
+   "depois": "O drama satírico, ou peça de sátiros, é uma forma de teatro ático aparentada tanto à comédia quanto à tragédia.",
+   "motivo": "'Attic' = ático, não sótão"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "l/0",
+   "antes": "peças de sátiro foram escritas por tragedianos, e foram realizadas no festival dionisíaco",
+   "depois": "as peças de sátiros eram escritas por autores de tragédias e encenadas no festival dionisíaco",
+   "motivo": "redação"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "l/0",
+   "antes": "é o coro de sátiros, com seus trajes que se concentram no falo,",
+   "depois": "é o coro de sátiros, com trajes que davam destaque ao falo,",
+   "motivo": "redação"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "l/0",
+   "antes": "mas também geralmente aceito como a conclusão mais apropriada e satisfatória para o evento cultural mais complexo e prestigiado da cidade do ano.",
+   "depois": "mas também era em geral aceita como o fecho mais apropriado e satisfatório para o evento cultural mais complexo e prestigioso do ano na cidade.",
+   "motivo": "concordância e ordem das palavras"
+  },
+  {
+   "id": "satyr-play",
+   "onde": "l/1",
+   "antes": "O drama satírico pode ser rastreado até Pratinas de Flius. Depois de se estabelecer em Atenas, ele provavelmente adaptou o ditiramb, costumeiro em sua casa natal, com seu coro de sátiros, para complementar a forma de tragédia que havia sido inventada recentemente em Atenas. Ele se reuniu com aprovação e foi desenvolvido por seu filho Aristias, por Choerilus, por Ésquilo, e outros.",
+   "depois": "As origens do drama satírico remontam a Prátinas de Fliunte. Depois de se fixar em Atenas, ele provavelmente adaptou o ditirambo, costumeiro em sua terra natal, com seu coro de sátiros, para complementar a tragédia, forma recém-inventada em Atenas. A novidade foi bem recebida e desenvolvida por seu filho Arístias, por Quérilo, por Ésquilo e outros.",
+   "motivo": "nomes em forma portuguesa; palavra truncada (ditiramb); tradução literal (met with approval)"
+  },
+  {
+   "id": "sean-penn",
+   "onde": "l/1",
+   "antes": "Penn fez sua estréia no cinema no drama Taps (1981), antes de assumir papéis em Fast Times em Ridgemont High (1982),",
+   "depois": "Penn estreou no cinema no drama *Taps* (1981), antes de atuar em *Fast Times at Ridgemont High* (1982),",
+   "motivo": "título meio traduzido; grafia"
+  },
+  {
+   "id": "sean-penn",
+   "onde": "l/1",
+   "antes": "o ativista dos direitos gays Harvey Milk in Milk (2008)",
+   "depois": "o ativista dos direitos gays Harvey Milk em *Milk* (2008)",
+   "motivo": "inglês solto (in)"
+  },
+  {
+   "id": "sean-penn",
+   "onde": "l/2",
+   "antes": "Penn fez sua estréia no cinema como diretor",
+   "depois": "Penn estreou como diretor de cinema",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "sean-penn",
+   "onde": "l/2",
+   "antes": "um astronauta na série de drama Hulu The First (2018)",
+   "depois": "um astronauta na série dramática *The First* (2018), do Hulu",
+   "motivo": "redação"
+  },
+  {
+   "id": "sean-penn",
+   "onde": "l/3",
+   "antes": "no rescaldo do furacão Katrina em 2005 e o terremoto no Haiti em 2010, e seu apoio ao presidente da Ucrânia, Volodymyr Zelenskyy,",
+   "depois": "depois do furacão Katrina, em 2005, e do terremoto no Haiti, em 2010, e seu apoio ao presidente da Ucrânia, Volodymyr Zelensky,",
+   "motivo": "regência; grafia usual no Brasil"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "t",
+   "antes": "Servius Tullius",
+   "depois": "Sérvio Túlio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/0",
+   "antes": "Servius Tullius era o sexto rei lendário de Roma, e o segundo de sua dinastia etrusca. Ele reinou de 578 a 535 a.C.. Fontes romanas e gregas descrevem suas origens serviles e depois o casamento com uma filha de Lúcio Tarquínio Prisco, o primeiro rei etrusco de Roma, que foi assassinado em 579 a.C.. A base constitucional para sua adesão não é clara; ele é descrito como o primeiro rei romano a aderir sem eleição pelo Senado, tendo ganho o trono pelo apoio popular e real; e como o primeiro a ser eleito pelo Senado sozinho, com o apoio da rainha reinante, mas sem recurso a um voto popular.",
+   "depois": "Sérvio Túlio foi o sexto rei lendário de Roma e o segundo de sua dinastia etrusca. Reinou de 578 a 535 a.C. Fontes romanas e gregas descrevem suas origens servis e, depois, seu casamento com uma filha de Lúcio Tarquínio Prisco, o primeiro rei etrusco de Roma, assassinado em 579 a.C. A base constitucional de sua subida ao trono não é clara: ele é descrito tanto como o primeiro rei romano a assumir o trono sem eleição pelo Senado, graças ao apoio do povo e da família real, quanto como o primeiro eleito apenas pelo Senado, com o apoio da rainha, sem recorrer ao voto popular.",
+   "motivo": "forma portuguesa do nome; falso cognato (accession = adesão); pontuação dupla"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/1",
+   "antes": "Várias tradições descrevem o pai de Servius como divino. Lívio retrata a mãe de Servius como uma princesa latina capturada escravizada pelos romanos;",
+   "depois": "Várias tradições descrevem o pai de Sérvio como divino. Lívio retrata a mãe de Sérvio como uma princesa latina capturada e escravizada pelos romanos;",
+   "motivo": "forma portuguesa; falta 'e'"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/1",
+   "antes": "que lutou por Caelius Vibenna.",
+   "depois": "que lutou por Célio Vibena.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/2",
+   "antes": "Servius era um rei popular, e um dos benfeitores mais significativos de Roma. Ele teve sucessos militares contra Veii e os etruscos,",
+   "depois": "Sérvio foi um rei popular e um dos maiores benfeitores de Roma. Teve vitórias militares contra Veios e os etruscos,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/2",
+   "antes": "a instituição dos festivais Compitalia,",
+   "depois": "a instituição das festas Compitálias,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "l/3",
+   "antes": "ele expandiu a franquia romana e melhorou o destino e a fortuna das classes mais baixas de cidadãos e não-cidadãos de Roma. De acordo com Livy, ele reinou por 44 anos, até ser assassinado por sua filha Tullia e seu genro Lucius Tarquinius Superbus. Em consequência deste \"crime trágico\" e sua arrogância hurística como rei, Tarquínio foi finalmente removido. Isso abriu o caminho para a abolição da monarquia de Roma e a fundação da República Romana, cuja base já havia sido estabelecida pelas reformas de Servius.",
+   "depois": "ele ampliou o direito de voto em Roma e melhorou a sorte das classes mais baixas de cidadãos e não cidadãos. Segundo Lívio, reinou por 44 anos, até ser assassinado por sua filha Túlia e pelo genro, Lúcio Tarquínio, o Soberbo. Em consequência desse \"crime trágico\" e de sua arrogância desmedida como rei, Tarquínio acabou deposto. Isso abriu caminho para a abolição da monarquia em Roma e a fundação da República Romana, cujas bases já haviam sido lançadas pelas reformas de Sérvio.",
+   "motivo": "falso cognato (franchise = direito de voto); palavra deturpada (hurística); nomes em inglês"
+  },
+  {
+   "id": "servius-tullius",
+   "onde": "f/Cônjuge",
+   "antes": "Tarquinia (Livy) or Gegania (Plutarch)",
+   "depois": "Tarquínia (segundo Lívio) ou Gegânia (segundo Plutarco)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/0",
+   "antes": "conhecido profissionalmente como ator japonês. Ele era uma estrela popular e ídolo matinée em Hollywood",
+   "depois": "conhecido profissionalmente como Sessue Hayakawa, foi um ator japonês. Era uma estrela popular e ídolo das matinês em Hollywood",
+   "motivo": "frase truncada (faltava o nome artístico)"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/0",
+   "antes": "a alcançar o estrelato como um homem de liderança nos Estados Unidos e na Europa. Sua aparência \"bonitamente bonita\" e sua forma de ser um vilão sexualmente dominante fizeram dele",
+   "depois": "a alcançar o estrelato como galã nos Estados Unidos e na Europa. Sua beleza \"sombria\" e seus papéis de vilão sexualmente dominador fizeram dele",
+   "motivo": "tradução literal (leading man, broodingly handsome)"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/1",
+   "antes": "Depois de se retirar da academia naval japonesa e tentar suicídio aos 18 anos, Hayakawa frequentou a Universidade de Chicago, onde estudou economia política de acordo com o desejo de seus pais ricos de se tornar um banqueiro. Ao se formar, ele viajou para Los Angeles para embarcar em um navio programado de volta ao Japão, mas tentou atuar em Little Tokyo. Hayakawa impressionou figuras de Hollywood e assinou contrato para estrelar The Typhoon (1914). Ele fez sua descoberta em The Cheat (1915), e tornou-se famoso por seus papéis como um amante proibido.",
+   "depois": "Depois de deixar a academia naval japonesa e tentar o suicídio aos 18 anos, Hayakawa frequentou a Universidade de Chicago, onde estudou economia política, atendendo ao desejo dos pais, que eram ricos, de que se tornasse banqueiro. Formado, foi a Los Angeles para embarcar num navio de volta ao Japão, mas acabou experimentando atuar no bairro de Little Tokyo. Hayakawa impressionou gente de Hollywood e assinou contrato para estrelar *The Typhoon* (1914). Consagrou-se com *The Cheat* (1915) e ficou famoso por seus papéis de amante proibido.",
+   "motivo": "frases ambíguas ou literais (made his breakthrough)"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/1",
+   "antes": "ganhando US $ 5.000 por semana em 1915 e US $ 2 milhões por ano através de sua própria empresa de produção de 1918 a 1921.",
+   "depois": "ganhando US$ 5.000 por semana em 1915 e US$ 2 milhões por ano com sua própria produtora, de 1918 a 1921.",
+   "motivo": "grafia de moeda; redação"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/1",
+   "antes": "antes de fazer seu retorno de Hollywood em Filha do Dragão (1931).",
+   "depois": "antes de voltar a Hollywood em *Daughter of the Dragon* (1931).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "sessue-hayakawa",
+   "onde": "l/2",
+   "antes": "De seus talkies, Hayakawa é provavelmente mais conhecido por seu papel como Coronel Saito em A Ponte no Rio Kwai (1957), que lhe valeu uma indicação para o Oscar de Melhor Ator Coadjuvante, e o capitão pirata da Família Suíça Robinson (1960). Hayakawa estrelou mais de 80 filmes, e três de seus filmes (O Trapaça, O Pintor do Dragão e A Ponte no Rio Kwai) estão no Registro Nacional de Cinema dos Estados Unidos.",
+   "depois": "Entre seus filmes falados, Hayakawa é provavelmente mais conhecido pelo papel do coronel Saito em *A Ponte do Rio Kwai* (1957), que lhe valeu uma indicação ao Oscar de melhor ator coadjuvante, e pelo do capitão pirata em *Swiss Family Robinson* (1960). Atuou em mais de 80 filmes, e três deles (*The Cheat*, *The Dragon Painter* e *A Ponte do Rio Kwai*) estão no Registro Nacional de Cinema dos Estados Unidos.",
+   "motivo": "inglês solto (talkies); títulos traduzidos ao pé da letra; título brasileiro A Ponte do Rio Kwai já usado no verbete do filme"
+  },
+  {
+   "id": "sidney-franklin",
+   "onde": "l/0",
+   "antes": "Franklin, como William C. deMille, especializado em adaptar obras literárias ou peças de teatro da Broadway.",
+   "depois": "Assim como William C. deMille, Franklin especializou-se em adaptar obras literárias ou peças da Broadway.",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "sidney-franklin",
+   "onde": "l/1",
+   "antes": "mais conhecido por dirigir o filme Technicolor The Toll of the Sea.",
+   "depois": "mais conhecido por dirigir *The Toll of the Sea*, filme em Technicolor.",
+   "motivo": "redação"
+  },
+  {
+   "id": "spencer-gordon-bennet",
+   "onde": "l/0",
+   "antes": "ele dirigiu mais seriados de filmes do que qualquer outro diretor.",
+   "depois": "dirigiu mais seriados de cinema do que qualquer outro diretor.",
+   "motivo": "redação"
+  },
+  {
+   "id": "spencer-gordon-bennet",
+   "onde": "x/0/0",
+   "antes": "quando ele respondeu a um anúncio de jornal para pular das Palisades do Rio Hudson enquanto usava um terno para o filme serial Hutch (1921). O show naquela época pagou US$ 1 por pé que ele teve que cair.",
+   "depois": "ao responder a um anúncio de jornal que procurava alguém para saltar dos penhascos das Palisades, no rio Hudson, vestido de terno, para o seriado *Hurricane Hutch* (1921). O trabalho pagava 1 dólar por pé (cerca de 30 centímetros) de queda.",
+   "motivo": "tradução literal; título do seriado truncado (base: Hurricane Hutch)"
+  },
+  {
+   "id": "spencer-gordon-bennet",
+   "onde": "x/1/0",
+   "antes": "Hawk of the Hills e Snowed In.",
+   "depois": "*Hawk of the Hills* e *Snowed In*.",
+   "motivo": "títulos originais marcados"
+  },
+  {
+   "id": "spqr",
+   "onde": "l/0",
+   "antes": "um initialismo para Senatus Populusque Romanus, é uma frase emblemática referindo-se ao governo da República Romana. Ele aparece em documentos tornados públicos por uma inscrição em pedra ou metal, em dedicatórias de monumentos e obras públicas, e em alguma moeda romana.",
+   "depois": "sigla de *Senatus Populusque Romanus*, é uma expressão emblemática que se refere ao governo da República Romana. Aparece em documentos públicos gravados em pedra ou metal, em dedicatórias de monumentos e obras públicas e em algumas moedas romanas.",
+   "motivo": "anglicismo (initialismo); redação"
+  },
+  {
+   "id": "spqr",
+   "onde": "l/1",
+   "antes": "como os discursos de Cícero e os (Livros da Fundação da Cidade) de Lívio.",
+   "depois": "como os discursos de Cícero e a obra *Ab Urbe Condita* (\"Desde a fundação da cidade\"), de Lívio.",
+   "motivo": "parênteses com título faltando"
+  },
+  {
+   "id": "spqr",
+   "onde": "x/0/1",
+   "antes": "fornecida pelo dicionário IL - Vocabolario della lingua latina por Luigi Castiglioni e Scevola Mariotti, é \"Senatus Populusque Quiritium Romanus\", isto é: \"o Senado Romano e o Povo dos Quiritos\"; o Quirito (quirito) era, de fato,",
+   "depois": "apresentada pelo dicionário *IL – Vocabolario della lingua latina*, de Luigi Castiglioni e Scevola Mariotti, é \"Senatus Populusque Quiritium Romanus\", isto é, \"o Senado Romano e o Povo dos Quirites\"; o quirite era, de fato,",
+   "motivo": "forma portuguesa (quirite); redação"
+  },
+  {
+   "id": "spqr",
+   "onde": "x/1/0",
+   "antes": "por volta de 80 a.C.. Anteriormente,",
+   "depois": "por volta de 80 a.C. Antes disso,",
+   "motivo": "pontuação dupla"
+  },
+  {
+   "id": "spqr",
+   "onde": "x/1/0",
+   "antes": "(governado 312-337 d.C.)",
+   "depois": "(que governou de 312 a 337 d.C.)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "statue",
+   "onde": "l/0",
+   "antes": "pequena o suficiente para levantar e carregar é uma estatueta ou estatueta, enquanto aqueles que são mais de duas vezes em tamanho real são considerados como estátuas colossais.",
+   "depois": "pequena o suficiente para ser levantada e carregada é uma estatueta, enquanto as que têm mais do dobro do tamanho natural são chamadas de estátuas colossais.",
+   "motivo": "palavra repetida; redação"
+  },
+  {
+   "id": "statue",
+   "onde": "l/1",
+   "antes": "a Estátua da Unidade, é alta e está localizada perto",
+   "depois": "a Estátua da Unidade, fica perto",
+   "motivo": "frase truncada (faltava a altura)"
+  },
+  {
+   "id": "statue",
+   "onde": "x/0/0",
+   "antes": "Estátuas antigas geralmente mostram a superfície nua do material de que são feitas.",
+   "depois": "As estátuas antigas costumam mostrar hoje a superfície nua do material de que são feitas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "statue",
+   "onde": "x/0/0",
+   "antes": "A maior parte da cor tem resistido ao longo do tempo; pequenos restos foram removidos durante a limpeza; em alguns casos, pequenos vestígios permaneceram que poderiam ser identificados.",
+   "depois": "A maior parte da cor se desgastou com o tempo, e pequenos restos foram removidos em limpezas; em alguns casos, ficaram pequenos vestígios que puderam ser identificados.",
+   "motivo": "sentido invertido (weathered away = se desgastou)"
+  },
+  {
+   "id": "statue",
+   "onde": "x/0/0",
+   "antes": "em 2008: Gods in Color: Painted Sculpture of Classical Antiquity.",
+   "depois": "em 2008: *Gods in Color: Painted Sculpture of Classical Antiquity*.",
+   "motivo": "título marcado"
+  },
+  {
+   "id": "statue",
+   "onde": "x/1/h",
+   "antes": "Pré-histórico",
+   "depois": "Pré-história",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "statue",
+   "onde": "x/1/0",
+   "antes": "é reivindicada como a estatueta mais antiga conhecida.",
+   "depois": "é apontada como a estatueta mais antiga conhecida.",
+   "motivo": "tradução literal (claimed)"
+  },
+  {
+   "id": "statue",
+   "onde": "x/1/0",
+   "antes": "também foi reivindicada como uma estatueta.",
+   "depois": "também já foi apontada como uma estatueta.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "stewart-granger",
+   "onde": "l/0",
+   "antes": "principalmente associado a papéis heróicos e românticos. Ele era um líder popular dos anos 1940",
+   "depois": "associado sobretudo a papéis heroicos e românticos. Foi um galã popular dos anos 1940",
+   "motivo": "leading man = galã; grafia"
+  },
+  {
+   "id": "stewart-granger",
+   "onde": "x/0/0",
+   "antes": "é Primeiros trabalhos: 19331940é Granger fez sua estréia no cinema como um extra em 1933,",
+   "depois": "Granger estreou no cinema como figurante em 1933,",
+   "motivo": "resto de código (título de subseção grudado)"
+  },
+  {
+   "id": "the-bad-and-the-beautiful",
+   "onde": "t",
+   "antes": "The Bad and the Beautiful",
+   "depois": "Assim Estava Escrito",
+   "motivo": "título brasileiro (já usado nos verbetes Kirk Douglas e Vincente Minnelli)"
+  },
+  {
+   "id": "the-bad-and-the-beautiful",
+   "onde": "l/0",
+   "antes": "O Mau e o Belo é um filme americano de 1952",
+   "depois": "*Assim Estava Escrito* (*The Bad and the Beautiful*) é um filme americano de 1952",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-bad-and-the-beautiful",
+   "onde": "l/1",
+   "antes": "The Bad and the Beautiful ganhou cinco Oscars (incluindo Grahame como Melhor Atriz Coadjuvante) de seis indicações em 1952, um recorde de mais prêmios por um filme não indicado para Melhor Filme ou Melhor Diretor.",
+   "depois": "O filme ganhou cinco Oscars (entre eles o de melhor atriz coadjuvante, para Gloria Grahame), de seis indicações, recorde de prêmios para um filme não indicado a melhor filme nem a melhor diretor.",
+   "motivo": "redação; retirado 'em 1952' (a cerimônia foi no ano seguinte)"
+  },
+  {
+   "id": "the-bad-and-the-beautiful",
+   "onde": "x/0/0",
+   "antes": "Escudos não podem obter financiamento por conta própria, mas com seus nomes anexados, não haveria problema.",
+   "depois": "Shields não consegue financiamento sozinho, mas, com os nomes dos três no projeto, não haveria problema.",
+   "motivo": "nome próprio traduzido (Shields = Escudos)"
+  },
+  {
+   "id": "the-bad-and-the-beautiful",
+   "onde": "f/Elenco",
+   "antes": "Lana Turner Kirk Douglas Walter Pidgeon Dick Powell Barry Sullivan Gloria Grahame Gilbert Roland Leo G. Carroll Vanessa Brown",
+   "depois": "Lana Turner, Kirk Douglas, Walter Pidgeon, Dick Powell, Barry Sullivan, Gloria Grahame, Gilbert Roland, Leo G. Carroll, Vanessa Brown",
+   "motivo": "faltavam vírgulas"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "t",
+   "antes": "The Charge of the Light Brigade",
+   "depois": "A Carga da Brigada Ligeira (1936)",
+   "motivo": "título brasileiro (já usado no verbete Errol Flynn)"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/0",
+   "antes": "A Carga da Brigada Ligeira é um filme",
+   "depois": "*A Carga da Brigada Ligeira* é um filme",
+   "motivo": "título marcado"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/0",
+   "antes": "A trilha sonora foi composta por Max Steiner, o primeiro da Warner Bros., e a cinematografia foi feita por Sol Polito.",
+   "depois": "A trilha sonora foi composta por Max Steiner, a primeira dele para a Warner Bros., e a fotografia é de Sol Polito.",
+   "motivo": "frase ambígua; termo usual (fotografia)"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/0",
+   "antes": "As montanhas de Sierra Nevada foram usadas para as cenas do Khyber Pass.",
+   "depois": "A Serra Nevada serviu de cenário para as cenas do desfiladeiro de Khyber.",
+   "motivo": "inglês solto (Khyber Pass)"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/1",
+   "antes": "As filmagens da sequência de acusações levaram à morte de 25 cavalos, o que levou à ação legislativa do Congresso dos EUA e ação da ASPCA para evitar mais crueldade por diretores de cinema e produtores.",
+   "depois": "As filmagens da sequência da carga causaram a morte de 25 cavalos, o que levou o Congresso dos EUA a legislar e a ASPCA, sociedade americana de proteção aos animais, a agir para evitar novas crueldades por parte de diretores e produtores de cinema.",
+   "motivo": "falso sentido (charge = carga, não acusação)"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/3",
+   "antes": "Este foi o segundo de oito filmes em que Errol Flynn e Olivia de Havilland costar.",
+   "depois": "Este foi o segundo dos oito filmes em que Errol Flynn e Olivia de Havilland contracenaram.",
+   "motivo": "inglês solto (costar)"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "l/4",
+   "antes": "O elenco de apoio apresenta Flynn parecido com Patric Knowles como irmão do personagem de Flynn, David Niven,",
+   "depois": "O elenco de apoio inclui Patric Knowles, parecido com Flynn, no papel do irmão do personagem dele, além de David Niven,",
+   "motivo": "ordem das palavras invertia o sentido"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "f/Produção",
+   "antes": "Jack L. Warner Hal B. Wallis",
+   "depois": "Jack L. Warner, Hal B. Wallis",
+   "motivo": "faltava vírgula"
+  },
+  {
+   "id": "the-charge-of-the-light-brigade",
+   "onde": "f/Fotografia",
+   "antes": "Sol Polito A.S.C.",
+   "depois": "Sol Polito",
+   "motivo": "sigla de associação sem sentido na ficha"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "richard-arlen",
+  "richard-bennett",
+  "richard-brooks",
+  "robert-aldrich",
+  "robert-donat",
+  "robert-florey",
+  "robert-livingston",
+  "robert-z-leonard",
+  "roger-moore",
+  "roland-young",
+  "roman-portraiture",
+  "romeo-and-juliet-2",
+  "ruth-chatterton",
+  "sammy-davis-jr",
+  "satyr-play",
+  "sean-penn",
+  "servius-tullius",
+  "sessue-hayakawa",
+  "sidney-franklin",
+  "spencer-gordon-bennet",
+  "spqr",
+  "statue",
+  "stewart-granger",
+  "the-bad-and-the-beautiful",
+  "the-charge-of-the-light-brigade"
+ ]
+}

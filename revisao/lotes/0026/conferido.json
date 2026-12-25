@@ -1,0 +1,1859 @@
+{
+ "edicoes": [
+  {
+   "id": "tiffany-pictures",
+   "onde": "x/0/1",
+   "antes": "Tiffany lançou 70 recursos, ambos silenciosos e sonoros, 20 dos quais eram ocidentais. Em um ponto, Tiffany estava reservando seus filmes em quase 2.500 teatros.",
+   "depois": "a Tiffany lançou 70 longas-metragens, mudos e sonoros, 20 dos quais eram westerns. A certa altura, a Tiffany chegou a ter seus filmes exibidos em quase 2.500 cinemas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "tiffany-pictures",
+   "onde": "x/0/0",
+   "antes": "Tiffany Productions foi uma empresa",
+   "depois": "A Tiffany Productions foi uma empresa",
+   "motivo": "artigo"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/0",
+   "antes": "a Bolsa BAFTA em 2002, as Honras do Kennedy Center em 2004, o Prêmio Cecil B. DeMille em 2007, e o Prêmio American Film Institute Life Achievement em 2008.",
+   "depois": "o BAFTA Fellowship em 2002, o Kennedy Center Honors em 2004, o Prêmio Cecil B. DeMille em 2007 e o prêmio pelo conjunto da obra do American Film Institute em 2008.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/1",
+   "antes": "Beatty foi indicada para 14 Oscars, incluindo quatro de Melhor Ator, quatro de Melhor Filme, dois de Melhor Diretor, três de Roteiro Original e um de Melhor Diretor Adaptado de Reds (1981).",
+   "depois": "Beatty foi indicado a 14 Oscars, entre eles quatro de Melhor Ator, quatro de Melhor Filme, dois de Melhor Diretor, três de Roteiro Original e um de Roteiro Adaptado; ganhou o de Melhor Diretor por Reds (1981).",
+   "motivo": "gênero trocado; frase sem sentido"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/2",
+   "antes": "no drama de Elia Kazan Splendor em The Grass (1961)",
+   "depois": "no drama de Elia Kazan Splendor in the Grass (1961)",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/2",
+   "antes": "no revisionista ocidental McCabe & Mrs. Miller (1971)",
+   "depois": "no faroeste revisionista McCabe & Mrs. Miller (1971)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/3",
+   "antes": "no drama de cozinha William Inge A Loss of Roses (1960), pelo qual foi indicado ao Tony Award de Melhor Ator em Destaque em uma peça.",
+   "depois": "no drama realista de William Inge A Loss of Roses (1960), pelo qual foi indicado ao Tony de Melhor Ator Coadjuvante em Peça.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "f/Conhecido por",
+   "antes": "Lista completa",
+   "depois": "Bonnie and Clyde, Shampoo, Reds, Dick Tracy, Bugsy",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "l/0",
+   "antes": "os heróis robustos de B westerns, particularmente a série Red Ryder de filmes.",
+   "depois": "heróis durões de faroestes B, em especial na série de filmes de Red Ryder.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "x/1/0",
+   "antes": "mas como os estúdios fizeram a transição para filmes de som, ele voltou a papéis como um extra e partes, como em escândalos da Broadway em 1929.",
+   "depois": "mas, com a passagem dos estúdios para o cinema sonoro, voltou a trabalhar como figurante e em pequenos papéis, como em Broadway Scandals (1929).",
+   "motivo": "título traduzido; frase truncada"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "x/2/0",
+   "antes": "Suas cinzas estão enterradas no Mausoléu da Eternidade no Mortuário/Cemitério de Palm, na Rua Principal, em Las Vegas. Sua esposa Dolly está enterrada no Mausoléu da Devoção Inferior no mesmo cemitério.",
+   "depois": "Suas cinzas estão no Mausoléu da Eternidade do cemitério Palm Downtown, na Main Street, em Las Vegas. Sua mulher, Dolly, está sepultada no mesmo cemitério.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yakima-canutt",
+   "onde": "l/0",
+   "antes": "foi um piloto de rodeio americano, dublê e ator. Às vezes chamado de \"o Rei dos Stuntmen\", ele é considerado uma das figuras influentes na história do filme de dublês.",
+   "depois": "foi um peão de rodeio, dublê e ator americano. Às vezes chamado de \"o Rei dos Dublês\", é considerado uma figura influente na história dos dublês de cinema.",
+   "motivo": "tradução; ajuste do conferente: a base não diz \"mais influentes\""
+  },
+  {
+   "id": "yakima-canutt",
+   "onde": "l/1",
+   "antes": "desenvolvendo inúmeras técnicas de dublês e tecnologias que mais tarde se tornaram onipresentes.",
+   "depois": "desenvolvendo inúmeras técnicas e equipamentos de dublê que mais tarde se tornaram universais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yakima-canutt",
+   "onde": "x/0/0",
+   "antes": "também serviu um mandato na legislatura estadual.",
+   "depois": "também cumpriu um mandato no Legislativo estadual.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yakima-canutt",
+   "onde": "f/Ocupação",
+   "antes": "Piloto de rodeio, ator, dublê, diretor",
+   "depois": "Peão de rodeio, ator, dublê, diretor",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "yankee-doodle-dandy",
+   "onde": "l/0",
+   "antes": "A voz de Joan Leslie foi parcialmente apelidada por Sally Sweetland.",
+   "depois": "Nas canções, a voz de Joan Leslie foi em parte dublada por Sally Sweetland.",
+   "motivo": "falso cognato (dubbed)"
+  },
+  {
+   "id": "yankee-doodle-dandy",
+   "onde": "l/2",
+   "antes": "ficando em 100o lugar.",
+   "depois": "ficando em 100º lugar.",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "yankee-doodle-dandy",
+   "onde": "f/Música",
+   "antes": "Score and songs George M. Cohan Score adaptation: Ray Heindorf Heinz Roemheld",
+   "depois": "Canções: George M. Cohan; adaptação musical: Ray Heindorf, Heinz Roemheld",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/0",
+   "antes": "pelo qual ele ganhou dois Tony Awards",
+   "depois": "pelo qual ganhou dois prêmios Tony",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/0",
+   "antes": "e ficou conhecido por sua cabeça raspada, que ele manteve como uma marca pessoal muito depois de adotá-lo para o Rei e eu.",
+   "depois": "e ficou conhecido pela cabeça raspada, que manteve como marca pessoal muito depois de adotá-la para The King and I.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/1",
+   "antes": "com uma cerimônia para colocar suas impressões digitais em frente ao Teatro Chinês Grauman",
+   "depois": "com uma cerimônia em que deixou as marcas das mãos diante do Teatro Chinês de Grauman",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/2",
+   "antes": "Brynner recebeu o Prêmio Nacional de Melhor Ator por suas representações de Ramessés II no épico Cecil B. DeMille Os Dez Mandamentos e General Bounine em Anastasia.",
+   "depois": "Brynner recebeu o prêmio de Melhor Ator do National Board of Review por suas interpretações de Ramsés II no épico de Cecil B. DeMille Os Dez Mandamentos e do general Bounine em Anastasia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/2",
+   "antes": "Ele teve papéis como o andróide \"The Gunslinger\" em Westworld (1973) e sua sequela Futureworld (1976).",
+   "depois": "Fez também o androide \"Pistoleiro\" em Westworld (1973) e na continuação, Futureworld (1976).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "l/0",
+   "antes": "em particular como um ajudante frequente de Errol Flynn. Ele também atuou em filmes que apoiam Lon Chaney,",
+   "depois": "em particular como parceiro frequente de Errol Flynn nas telas. Também atuou como coadjuvante de Lon Chaney,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "l/1",
+   "antes": "continua sendo o mais famoso por interpretar",
+   "depois": "é mais lembrado por interpretar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "x/1/0",
+   "antes": "A esposa de Hale há mais de 30 anos era Gretchen Hartman, uma ex-atriz infantil e ator de cinema mudo.",
+   "depois": "Hale foi casado por mais de 30 anos com Gretchen Hartman, ex-atriz mirim e atriz do cinema mudo.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "x/1/1",
+   "antes": "levando a confusão ocasional após a morte de Hale Sr. quando Hale Jr. deixou o Jr. de seu nome.",
+   "depois": "o que às vezes causou confusão depois da morte de Hale Sr., quando Hale Jr. deixou de usar o \"Jr.\" no nome.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "x/1/1",
+   "antes": "Alan Hale Sr. interpretou o personagem no filme Man in the Iron Mask de 1939, enquanto Alan Hale Jr. interpretou ele em The Fifth Musketeer em 1979.",
+   "depois": "Alan Hale Sr. viveu o personagem em The Man in the Iron Mask (1939), e Alan Hale Jr., em The Fifth Musketeer (1979).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "l/0",
+   "antes": "5 de maio de 1915 9 de maio de 1998",
+   "depois": "5 de maio de 1915 – 9 de maio de 1998",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "l/0",
+   "antes": "Ela é frequentemente associada ao padrão vencedor do Oscar \"You'll Never Know\", que ela introduziu no filme musical de 1943 \"Hello, Frisco, Hello\".",
+   "depois": "Ela é muito associada à canção \"You'll Never Know\", vencedora do Oscar, que lançou no musical Hello, Frisco, Hello (1943).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "l/1",
+   "antes": "Ela deixou sua carreira como atriz de cinema e ficou conhecida por seu papel no programa de rádio",
+   "depois": "Mais tarde, deixou o cinema e ficou conhecida pelo programa de rádio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "x/0/0",
+   "antes": "Embora tenha sido um grande sucesso, o filme foi supostamente baseado na vida real da comediante Fanny Brice, que processou Fox por roubar sua história.",
+   "depois": "O filme foi um grande sucesso, mas seria baseado na vida da comediante Fanny Brice, que processou a Fox por ter usado sua história.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "f/Conhecido por",
+   "antes": "Alexander's Ragtime Band Olá, Frisco, Olá na velha Chicago Rose of Washington Square Lillian Russell",
+   "depois": "Alexander's Ragtime Band; Hello, Frisco, Hello; In Old Chicago; Rose of Washington Square; Lillian Russell",
+   "motivo": "títulos misturados na ficha"
+  },
+  {
+   "id": "amun",
+   "onde": "l/0",
+   "antes": "como membro da Ogdoad Hermopolitana. Amon foi atestado do Reino Antigo junto com sua esposa Amunet.",
+   "depois": "como membro da Ogdóade de Hermópolis. Amon é atestado desde o Império Antigo, junto com sua esposa, Amunet.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "l/0",
+   "antes": "permaneceu o único oráculo de Amon por toda parte. Com a 11a Dinastia (BC), Amon subiu à posição de divindade patrona de Tebas substituindo Montu.",
+   "depois": "foi sempre o único oráculo de Amon. Com a 11ª Dinastia (c. século 21 a.C.), Amon tornou-se o deus padroeiro de Tebas, substituindo Montu.",
+   "motivo": "inglês solto; frase sem sentido"
+  },
+  {
+   "id": "amun",
+   "onde": "l/1",
+   "antes": "Inicialmente possivelmente uma das oito divindades no mito da criação Hermopolita, sua adoração se expandiu.",
+   "depois": "De início, talvez fosse apenas uma das oito divindades do mito da criação de Hermópolis, mas seu culto se expandiu.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "l/1",
+   "antes": "com o governo de Ahmose I (século XVI a.C.)",
+   "depois": "com o governo de Amósis I (século 16 a.C.)",
+   "motivo": "nome; século"
+  },
+  {
+   "id": "amun",
+   "onde": "l/1",
+   "antes": "(alternativamente escrito Amon-Ra ou Amun-Re). Por conta própria, ele também foi pensado para ser o rei dos deuses.",
+   "depois": "(também grafado Amun-Ra ou Amun-Re). Por si só, era também considerado o rei dos deuses.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "l/2",
+   "antes": "em todo o Novo Reino",
+   "depois": "durante todo o Império Novo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "l/2",
+   "antes": "Amun-Ra neste período (séculos XVI e XI a.C.) ocupou",
+   "depois": "Nesse período (séculos 16 a 11 a.C.), Amon-Ra ocupou",
+   "motivo": "século"
+  },
+  {
+   "id": "amun",
+   "onde": "l/2",
+   "antes": "ele foi o campeão dos pobres ou problemáticos e central para a piedade pessoal. Com Osíris, Amun-Ra é o mais amplamente registrado dos deuses egípcios.",
+   "depois": "era o defensor dos pobres e aflitos e tinha papel central na devoção pessoal. Com Osíris, Amon-Ra é o mais registrado dos deuses egípcios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "l/3",
+   "antes": "Como a principal divindade do Império Egípcio, Amun-Ra também veio a ser adorado fora do Egito, de acordo com o testemunho de historiógrafos gregos antigos na Líbia e Núbia.",
+   "depois": "Como principal divindade do Império Egípcio, Amon-Ra também passou a ser adorado fora do Egito, na Líbia e na Núbia, segundo o testemunho de historiadores gregos antigos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/0/0",
+   "antes": "Amon e Amaunet são mencionados nos textos da pirâmide egípcia. O nome Amun (escrito imn) significava algo como \"o oculto\" ou \"invisível\", que também é atestado por epítetos encontrados nos Textos da Pirâmide \"é Você, o grande deus cujo nome é desconhecido\".",
+   "depois": "Amon e Amaunet são mencionados nos Textos das Pirâmides egípcios. O nome Amon (escrito imn) significava algo como \"o oculto\" ou \"o invisível\", sentido que também aparece em epítetos dos Textos das Pirâmides.",
+   "motivo": "citação deturpada"
+  },
+  {
+   "id": "amun",
+   "onde": "x/0/1",
+   "antes": "sob a 11a Dinastia. Como patrono de Tebas, sua esposa era Mut.",
+   "depois": "sob a 11ª Dinastia. Como padroeiro de Tebas, tinha Mut por esposa.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/0",
+   "antes": "começa no século XX aC",
+   "depois": "começa no século 20 a.C.",
+   "motivo": "século"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/0",
+   "antes": "antes da 11a Dinastia",
+   "depois": "antes da 11ª Dinastia",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/1",
+   "antes": "na delegacia de Amun-Ra ocorreram durante a 18a Dinastia",
+   "depois": "no recinto de Amon-Ra ocorreram durante a 18ª Dinastia",
+   "motivo": "falso cognato (precinct)"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/2",
+   "antes": "durante a 18a Dinastia",
+   "depois": "durante a 18ª Dinastia",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/2",
+   "antes": "nas paredes da Corte de Cachette, o início da rota processional",
+   "depois": "nas paredes do Pátio do Cachette, no início da via processional",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/2",
+   "antes": "mostra as campanhas do rei e eventual retorno com itens de valor potencial e prisioneiros.",
+   "depois": "mostra as campanhas do rei e seu retorno com objetos de valor e prisioneiros.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/2",
+   "antes": "cópia da Estela Merneptah mais famosa",
+   "depois": "cópia da mais famosa Estela de Merenptah",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/2",
+   "antes": "Seti II, adicionou dois pequenos obeliscos em frente ao Segundo Pylon, e um trio de cascas ao norte da avenida processional na mesma área. Isto foi construído de arenito, com uma capela para Amun ladeada por Mut e Khonsu.",
+   "depois": "Seti II, acrescentou dois pequenos obeliscos diante do Segundo Pilone e um santuário triplo para as barcas sagradas ao norte da avenida processional, na mesma área. Era de arenito, com uma capela para Amon ladeada pelas de Mut e Khonsu.",
+   "motivo": "tradução absurda (barque shrine)"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/3",
+   "antes": "a adição do primeiro poste e as paredes maciças que cercaram todo o recinto",
+   "depois": "a construção do primeiro pilone e das muralhas maciças que cercam todo o recinto",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/0",
+   "antes": "A divindade patrona local de Tebas, Amun, tornou-se",
+   "depois": "A divindade padroeira local de Tebas, Amon, tornou-se",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/0",
+   "antes": "eles gastaram muito de sua riqueza e capturaram o despojo na construção",
+   "depois": "gastaram boa parte de sua riqueza e do butim capturado na construção",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/0",
+   "antes": "Ao ajudar aqueles que viajaram em seu nome, ele se tornou o Protetor da estrada. Desde que ele confirmou Ma'at (verdade, justiça e bondade), aqueles que oravam a Amon foram obrigados a demonstrar que eram dignos, confessando seus pecados. Estelas votivas da aldeia de artesãos em Deir el-Medina:",
+   "depois": "Por ajudar quem viajava em seu nome, tornou-se o Protetor dos Caminhos. Como sustentava Maat (verdade, justiça e bondade), quem rezava a Amon tinha de mostrar que era digno, confessando seus pecados.",
+   "motivo": "falso cognato; frase cortada"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/1",
+   "antes": "eles identificaram a divindade principal dos Kushites como Amon. Esta divindade Kush",
+   "depois": "identificaram a principal divindade dos cuxitas com Amon. Essa divindade cuxita",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/1",
+   "antes": "decorrente da aparência envelhecida da divindade do carneiro Kush, e representações relacionadas com Amon, por vezes, tinha chifres de carneiro pequeno, conhecido como os chifres de Amon.",
+   "depois": "por causa da aparência envelhecida do deus-carneiro de Kush, e as representações de Amon às vezes tinham pequenos chifres de carneiro, conhecidos como chifres de Amon.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/1",
+   "antes": "cultura pré-alfabetizada de Kerma na Núbia, contemporânea ao Antigo Reino do Egito. O nome posterior (período de Meroitic) de Nubian Amun era Amani,",
+   "depois": "cultura ágrafa de Kerma, na Núbia, contemporânea do Império Antigo do Egito. Mais tarde, no período meroítico, o Amon núbio era chamado Amani,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/1",
+   "antes": "Kamutef, que significa \"Bolha de sua mãe\", na forma em que ele foi encontrado retratado nas paredes de Karnak, ithyphalic, e com uma \"falha\", como Min era.",
+   "depois": "Kamutef, que significa \"Touro de sua mãe\", na forma em que aparece nas paredes de Karnak: itifálico e com um mangual, como Min.",
+   "motivo": "tradução absurda (bull, flail)"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/2",
+   "antes": "Amon se identificou com a divindade principal que era adorado em outras áreas",
+   "depois": "Amon foi identificado com a principal divindade adorada em outras áreas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/2",
+   "antes": " No Hino a Amun-Ra ele é descrito como",
+   "depois": "",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "amun",
+   "onde": "x/3/0",
+   "antes": "promoveu a adoração dos Aton",
+   "depois": "promoveu a adoração do Aton",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/3/0",
+   "antes": "Ele desfigurava os símbolos de muitas das antigas divindades, e baseava suas práticas",
+   "depois": "Mandou desfigurar os símbolos de muitas das antigas divindades e baseou suas práticas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/3/0",
+   "antes": "Ele mudou sua capital de Tebas, mas",
+   "depois": "Transferiu a capital para longe de Tebas, mas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anthony-mann",
+   "onde": "l/0",
+   "antes": "como um diretor qualificado de filmes noir e westerns",
+   "depois": "como diretor hábil de filmes noir e faroestes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anthony-mann",
+   "onde": "l/1",
+   "antes": "horários curtos de filmagem",
+   "depois": "prazos curtos de filmagem",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anthony-mann",
+   "onde": "l/2",
+   "antes": "Mann mudou para dirigir filmes ocidentais estrelados",
+   "depois": "Mann passou a dirigir faroestes estrelados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anthony-mann",
+   "onde": "l/2",
+   "antes": "Embora bem sucedidos nos Estados Unidos, esses filmes foram apreciados e estudados entre os críticos de cinema franceses",
+   "depois": "Além de fazerem sucesso nos Estados Unidos, esses filmes passaram a ser apreciados e estudados pelos críticos de cinema franceses",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/0",
+   "antes": "ajudados por Plataea",
+   "depois": "ajudados por Plateias",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/1",
+   "antes": "as cidades-estados de Atenas e Eretria enviaram uma força para apoiar as cidades de Ionia",
+   "depois": "as cidades-estados de Atenas e Erétria enviaram tropas para apoiar as cidades da Jônia",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/1",
+   "antes": "Os atenienses e eretrianos conseguiram",
+   "depois": "Os atenienses e os erétrios conseguiram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/1",
+   "antes": "Darius jurou queimar",
+   "depois": "Dario jurou queimar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/1",
+   "antes": "Dario tinha seu arco trazido a ele e então atirou uma flecha \"para cima em direção ao céu\", dizendo como ele fez assim: \"Zeus, que pode ser concedido a mim para tomar vingança sobre os atenienses!\"",
+   "depois": "Dario mandou trazer seu arco e disparou uma flecha \"para o alto, em direção ao céu\", dizendo: \"Zeus, concede-me vingar-me dos atenienses!\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/1",
+   "antes": "\"Mestre, lembre-se dos atenienses\"",
+   "depois": "\"Senhor, lembra-te dos atenienses\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/2",
+   "antes": "começaram a sitiar e capturar Eretria. A força persa então navegou para Ática, aterrando na baía",
+   "depois": "sitiaram e tomaram Erétria. A força persa então navegou para a Ática e desembarcou na baía",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/2",
+   "antes": "por uma pequena força de Plataea",
+   "depois": "por uma pequena força de Plateias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/2",
+   "antes": "contra Atenas e Eretria",
+   "depois": "contra Atenas e Erétria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/3",
+   "antes": "composto principalmente de tropas de mísseis. Ele reforçou seus flancos, atraindo os melhores lutadores persas para o seu centro. Os flancos de rodagem interna envolveram os persas, os encaminhando. O exército persa entrou em pânico com seus navios, e um grande número foi abatido.",
+   "depois": "compostas principalmente de tropas de arremesso. Reforçou os flancos, atraindo os melhores combatentes persas para o seu centro. Os flancos gregos, girando para dentro, envolveram os persas e os puseram em fuga. O exército persa correu em pânico para os navios, e um grande número de soldados foi abatido.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/3",
+   "antes": "Darius então começou",
+   "depois": "Dario então começou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/3",
+   "antes": "seu filho Xerxes reiniciei os preparativos",
+   "depois": "seu filho Xerxes retomou os preparativos",
+   "motivo": "erro de conjugação"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/3",
+   "antes": "começou em 480 a.C..",
+   "depois": "começou em 480 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/4",
+   "antes": "o eventual triunfo grego nessas guerras",
+   "depois": "o triunfo final dos gregos nessas guerras",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/4",
+   "antes": "como Esparta era vista como",
+   "depois": "já que Esparta era vista como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/4",
+   "antes": "Esta vitória foi esmagadoramente conquistada pelos atenienses, e Marathon levantou a estima grega por eles.",
+   "depois": "Essa vitória coube quase só aos atenienses, e Maratona elevou a estima dos gregos por eles.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/4",
+   "antes": "e é muitas vezes celebrada hoje.",
+   "depois": "e ainda hoje é muito celebrada.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/0",
+   "antes": "passou um tempo considerável extinguindo revoltas",
+   "depois": "passou um tempo considerável sufocando revoltas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/0",
+   "antes": "Darius assim resolveu subjugar",
+   "depois": "Dario resolveu, assim, subjugar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/1",
+   "antes": "uma joint venture entre o sátrapa persa Artafernes e o tirano Milesiano Aristagoras. Logo depois, Artafernes decidiu remover Aristagoras do poder, mas antes que ele pudesse fazê-lo, Aristagoras abdicou",
+   "depois": "um empreendimento conjunto do sátrapa persa Artafernes e de Aristágoras, tirano de Mileto. Logo depois, Artafernes decidiu tirar Aristágoras do poder, mas, antes que pudesse fazê-lo, Aristágoras abdicou",
+   "motivo": "inglês solto; nomes"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/1",
+   "antes": "apenas Atenas e Eretria se ofereceram",
+   "depois": "apenas Atenas e Erétria se ofereceram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/0/2",
+   "antes": "no final do século VI aC.",
+   "depois": "no final do século 6 a.C.",
+   "motivo": "século"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "a cerca de 17 milhas a nordeste de Atenas, sob o conselho do tirano ateniense exilado Hippias",
+   "depois": "a cerca de 27 quilômetros a nordeste de Atenas, a conselho do tirano ateniense exilado Hípias",
+   "motivo": "medida métrica; nome"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "impedir que os persas se movam para o interior",
+   "depois": "impedir que os persas avançassem para o interior",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "Pheidippides (ou Philippides em alguns relatos) tinha sido enviado",
+   "depois": "Fidípides (ou Filípides, em alguns relatos), tinha sido enviado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "Pheidippides chegou durante o festival de Carneia, um período sacrossanta de paz, e foi informado que o exército espartano não poderia marchar para a guerra até que a lua cheia subiu;",
+   "depois": "Fidípides chegou durante o festival das Carneias, um período sagrado de paz, e foi informado de que o exército espartano não poderia partir para a guerra antes da lua cheia;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "pelo conjunto de mil hoplitas da pequena cidade de Plataea",
+   "depois": "pelo contingente de mil hoplitas da pequena cidade de Plateias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "gratidão ateniense a Plataea.",
+   "depois": "gratidão dos atenienses a Plateias.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "f/Data",
+   "antes": "12 September 490 BC (6 Boedromion)",
+   "depois": "12 de setembro de 490 a.C. (6 de boedromião)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "t",
+   "antes": "Batalha de Plataea",
+   "depois": "Batalha de Plateias",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/0",
+   "antes": "A Batalha de Plataea foi",
+   "depois": "A Batalha de Plateias foi",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/0",
+   "antes": "perto da cidade de Plataea, na Beócia",
+   "depois": "perto da cidade de Plateias, na Beócia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/0",
+   "antes": "liderado por Mardonius (aliado com Beócia, Tessália e Macedônia) e a aliança helénica liderada por espartanos, incluindo Atenas, Corinto, Tegea, Megara e outras cidades-estados.",
+   "depois": "liderado por Mardônio (aliado à Beócia, à Tessália e à Macedônia) e a aliança helênica liderada pelos espartanos, que incluía Atenas, Corinto, Tégea, Mégara e outras cidades-estados.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/1",
+   "antes": "deixando seu general Mardonius para acabar",
+   "depois": "deixando seu general Mardônio para acabar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/1",
+   "antes": "acampamento fortificado perto de Plataea",
+   "depois": "acampamento fortificado perto de Plateias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/1",
+   "antes": "se recusaram a ser atraídos para o terreno nobre para a cavalaria em torno do campo persa",
+   "depois": "se recusaram a ser atraídos para o terreno favorável à cavalaria em torno do acampamento persa",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/2",
+   "antes": "Enquanto tentavam um retiro",
+   "depois": "Quando tentavam uma retirada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/2",
+   "antes": "Mardonius ordenou que",
+   "depois": "Mardônio ordenou que",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/2",
+   "antes": "pararam e deram batalha, roteando a infantaria persa levemente armada e matando Mardonius.",
+   "depois": "pararam e deram combate, pondo em fuga a infantaria persa, de armamento leve, e matando Mardônio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "l/2",
+   "antes": "A destruição deste exército, e os restos da marinha persa supostamente no mesmo dia na Batalha de Mycale, decisivamente terminaram a invasão.",
+   "depois": "A destruição desse exército e a dos restos da marinha persa, supostamente no mesmo dia, na Batalha de Mícale, puseram fim definitivo à invasão.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "f/Local",
+   "antes": "Plataea, Grécia",
+   "depois": "Plateias, Grécia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-plataea",
+   "onde": "f/Data",
+   "antes": "27 or 28 August, 479BC",
+   "depois": "27 ou 28 de agosto de 479 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/0",
+   "antes": "seus \"características de cinza e físico brusco\"",
+   "depois": "seus \"traços de granito e físico robusto\"",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/1",
+   "antes": "Bronson teve papéis co-estrelando consideráveis em",
+   "depois": "Bronson teve papéis coadjuvantes de destaque em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/1",
+   "antes": "Esta propriedade é condenada (1966)",
+   "depois": "This Property Is Condemned (1966)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/1",
+   "antes": "o contratou para co-estrelar com ele",
+   "depois": "o chamou para contracenar com ele",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/1",
+   "antes": "Naquele ano, ele também jogou uma das pistas no spaghetti Western, Era uma vez no Ocidente (1968). Bronson continuou a jogar chumbo em vários filmes de ação, ocidentais e de guerra feitos na Europa,",
+   "depois": "Naquele ano, também fez um dos papéis principais do faroeste spaghetti Era uma Vez no Oeste (1968). Bronson continuou a protagonizar vários filmes de ação, faroestes e filmes de guerra feitos na Europa,",
+   "motivo": "tradução absurda (played leads)"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/2",
+   "antes": "Neste momento, ele se tornou o maior astro de bilheteria do mundo, comandando um salário de US $ 1 milhão por filme.",
+   "depois": "Nessa época, tornou-se o maior astro de bilheteria do mundo, com cachê de 1 milhão de dólares por filme.",
+   "motivo": "tradução; ajuste do conferente: fundida com a edição seguinte (US $)"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/2",
+   "antes": "o controverso filme Desejo da Morte (também dirigido por Winner), sobre um arquiteto que virou vigilante, um papel que tipificou",
+   "depois": "o controverso Desejo de Matar (também dirigido por Winner), sobre um arquiteto que vira justiceiro, papel que definiu",
+   "motivo": "título brasileiro; falso cognato"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/2",
+   "antes": "criticou o filme como explorador",
+   "depois": "condenou o filme como apelativo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/3",
+   "antes": "como Sr. Majestyk (1974)",
+   "depois": "como Mr. Majestyk (1974)",
+   "motivo": "título"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/3",
+   "antes": "Ele também fez uma série de filmes de televisão não-ação em que ele agiu contra o tipo. Seu último papel significativo no cinema foi um apoio em um filme dramático, The Indian Runner (1991); sua atuação nele foi elogiada pelos revisores.",
+   "depois": "Também fez vários telefilmes fora do gênero de ação, em papéis diferentes dos habituais. Seu último papel importante no cinema foi como coadjuvante no drama The Indian Runner (1991), e sua atuação foi elogiada pela crítica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/0",
+   "antes": "filme americano pré-Code de 1931",
+   "depois": "filme americano de 1931, da era pré-Código",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/0",
+   "antes": "e Melhor Design de Produção (por Max Rée). É o primeiro de quatro ocidentais a ganhar a maior honraria no Oscar",
+   "depois": "e Melhor Direção de Arte (por Max Rée). É o primeiro de quatro faroestes a ganhar o principal prêmio do Oscar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/1",
+   "antes": "Dix e Dunne foram nomeados para seus papéis principais",
+   "depois": "Dix e Dunne foram indicados por seus papéis principais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/1",
+   "antes": "Épico em escopo, abrangendo",
+   "depois": "De alcance épico, abrangendo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/1",
+   "antes": "durante sua execução inicial em 1931",
+   "depois": "em seu lançamento original, em 1931",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "l/1",
+   "antes": "em 1o de janeiro de 2026",
+   "depois": "em 1º de janeiro de 2026",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "f/Produção",
+   "antes": "William LeBaron Louis Sarecky (assoc.)",
+   "depois": "William LeBaron, Louis Sarecky (associado)",
+   "motivo": "ficha"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "f/Roteiro",
+   "antes": "Howard Estabrook Louis Sarecky",
+   "depois": "Howard Estabrook, Louis Sarecky",
+   "motivo": "ficha"
+  },
+  {
+   "id": "cimarron-2",
+   "onde": "f/Elenco",
+   "antes": "Richard Dix Irene Dunne",
+   "depois": "Richard Dix, Irene Dunne",
+   "motivo": "ficha"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/0",
+   "antes": "durante os séculos IV e III aC, a uma região de terra habitada por celtas (Gauls)",
+   "depois": "durante os séculos 4 e 3 a.C., a uma região habitada por celtas (gauleses)",
+   "motivo": "inglês solto; século"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/1",
+   "antes": "Desde o final do século III a.C.",
+   "depois": "Desde o final do século 3 a.C.",
+   "motivo": "século"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/2",
+   "antes": "Cisalpine significa",
+   "depois": "Cisalpina significa",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/3",
+   "antes": "do rio Po, respectivamente",
+   "depois": "do rio Pó, respectivamente",
+   "motivo": "grafia"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/4",
+   "antes": "A província romana do século I a.C. foi delimitada ao norte e oeste pelos Alpes, ao sul até Placentia pelo rio Po,",
+   "depois": "A província romana do século 1 a.C. era delimitada ao norte e a oeste pelos Alpes, ao sul, até Placência, pelo rio Pó,",
+   "motivo": "nomes; século"
+  },
+  {
+   "id": "cisalpine-gaul",
+   "onde": "l/5",
+   "antes": "e eventualmente a província",
+   "depois": "e mais tarde a província",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "conrad-nagel",
+   "onde": "l/0",
+   "antes": "Ele era considerado um famoso ídolo matinée e líder dos anos 1920 e 1930.",
+   "depois": "Foi um famoso ídolo das matinês e galã dos anos 1920 e 1930.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "conrad-nagel",
+   "onde": "x/0/0",
+   "antes": "no relativamente novo meio de filmes",
+   "depois": "no cinema, um meio então relativamente novo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "conrad-nagel",
+   "onde": "x/1/h",
+   "antes": "Rádio e televisão.",
+   "depois": "Rádio e televisão",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "conrad-nagel",
+   "onde": "x/1/0",
+   "antes": "Ele foi o anfitrião do Silver Theatre, um programa de substituição de verão que começou em 8 de junho de 1937.",
+   "depois": "Foi o apresentador do Silver Theatre, programa que entrava no lugar de outro durante o verão e estreou em 8 de junho de 1937.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "conrad-nagel",
+   "onde": "x/2/0",
+   "antes": "deu à luz um filho Michael.",
+   "depois": "deu à luz um filho, Michael.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "consul",
+   "onde": "l/0",
+   "antes": "(abbrev. cos.; latim plural cônsules)",
+   "depois": "(abreviatura: cos.; plural em latim: consules)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "consul",
+   "onde": "l/0",
+   "antes": "através da antiguidade e da Idade Média",
+   "depois": "ao longo da Antiguidade e da Idade Média",
+   "motivo": "tradução"
+  },
+  {
+   "id": "consul",
+   "onde": "l/0",
+   "antes": "do consularis latino",
+   "depois": "do latim consularis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "consul",
+   "onde": "x/0/0",
+   "antes": "Um cônsul ocupou o mais alto cargo político eleito",
+   "depois": "O cônsul ocupava o mais alto cargo político eletivo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "consul",
+   "onde": "x/2/0",
+   "antes": "eram igualmente lideradas por magistraturas de cabeça dupla, eles comumente usavam títulos diferentes, como o sufeto púnico, Duumvir ou Meddix, ou seja, análogos ao cônsul em idiomas nativos dessas cidades-estados.",
+   "depois": "também fossem lideradas por magistraturas duplas, costumavam usar outros títulos, como o sufeta púnico, o duúnviro ou o meddix, equivalentes ao cônsul nas línguas locais dessas cidades-estados.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "consul",
+   "onde": "x/2/0",
+   "antes": "Enquanto muitas cidades",
+   "depois": "Embora muitas cidades",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/0",
+   "antes": "três políticas distintas e concorrentes",
+   "depois": "três Estados distintos e rivais",
+   "motivo": "falso cognato (polities)"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/0",
+   "antes": "e a adesão de Diocleciano (284)",
+   "depois": "e a ascensão de Diocleciano (284)",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/1",
+   "antes": "Isso levou ao rebaixamento da moeda",
+   "depois": "Isso levou à desvalorização da moeda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/1",
+   "antes": "Os exércitos romanos tornaram-se mais dependentes ao longo do tempo da crescente influência dos mercenários bárbaros conhecidos como feederati.",
+   "depois": "Com o tempo, os exércitos romanos passaram a depender cada vez mais dos mercenários bárbaros conhecidos como foederati.",
+   "motivo": "grafia; frase confusa"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/2",
+   "antes": "o Império Palmyrene (incluindo",
+   "depois": "o Império de Palmira (incluindo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/2",
+   "antes": "centrado na Itália propriamente dito",
+   "depois": "centrado na Itália propriamente dita",
+   "motivo": "concordância"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/3",
+   "antes": "Aurelian reuniu com sucesso o império",
+   "depois": "Aureliano reunificou o império",
+   "motivo": "nome"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/0",
+   "antes": "Commodus, filho e sucessor",
+   "depois": "Cômodo, filho e sucessor",
+   "motivo": "nome"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/0",
+   "antes": "desafiado por Pescennius Níger, levando a uma guerra civil que viu Níger derrotado, antes de Severo se virou e derrotou Albino em 197, após o que Severo se proclamou imperador único.",
+   "depois": "desafiado por Pescênio Níger, o que levou a uma guerra civil em que Níger foi derrotado; depois Severo se voltou contra Albino, derrotou-o em 197 e se proclamou imperador único.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/1",
+   "antes": "na dinastia Severan",
+   "depois": "na dinastia dos Severos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/1",
+   "antes": "sob os Severanos",
+   "depois": "sob os Severos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/2",
+   "antes": "por saquear inimigos e guerras civis",
+   "depois": "por inimigos saqueadores e por guerras civis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/2",
+   "antes": "e a elaboração de soldados de substituição esticou ainda mais a força de trabalho",
+   "depois": "e o recrutamento de soldados para repor as perdas sobrecarregou ainda mais a força de trabalho",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/3",
+   "antes": "De acordo com Herodian, isso custou a Severus Alexander",
+   "depois": "Segundo Herodiano, isso custou a Severo Alexandre",
+   "motivo": "nomes"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/3",
+   "antes": "proclamaram o novo imperador como Maximino Trácio",
+   "depois": "proclamaram imperador Maximino Trácio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/4",
+   "antes": "dependia do poder militar e da generalidade",
+   "depois": "dependia da força militar e da habilidade como generais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/4",
+   "antes": "mas isso foi rapidamente derrotado com Gordiano II morto e Gordiano I cometer suicídio. O Senado, temendo a ira de Maximino, criou dois deles como coimperadores, Pupienus e Balbinus,",
+   "depois": "mas foi rapidamente esmagada: Gordiano II foi morto e Gordiano I se suicidou. O Senado, temendo a ira de Maximino, elevou dois de seus membros a coimperadores, Pupieno e Balbino,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/4",
+   "antes": "e posteriormente Pupienus e Balbinus foram assassinados",
+   "depois": "e depois Pupieno e Balbino foram assassinados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/2/0",
+   "antes": "A peste Antonina do século II que precedeu a crise do século III, escapou da mão de obra dos exércitos romanos",
+   "depois": "A peste antonina, do século 2, que precedeu a crise do século 3, esgotou os efetivos dos exércitos romanos",
+   "motivo": "tradução absurda; século; pontuação (ajuste do conferente: fundida com a edição de séculos)"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/2/0",
+   "antes": "a capacidade do Império Romano de afastar invasões bárbaras, mas também levaram em conta problemas como a fome,",
+   "depois": "a capacidade do Império Romano de repelir invasões bárbaras e também contribuíram para problemas como a fome,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "f/Data",
+   "antes": "235–285 AD (50 years)",
+   "depois": "235–285 d.C. (50 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "cyclades",
+   "onde": "l/0",
+   "antes": "Uma das ilhas constituintes do grupo, Delos, é significativa e sagrada para a religião grega antiga, assim, as ilhas que o cercam (cognato de) ele toma depois dele.",
+   "depois": "Uma das ilhas do grupo, Delos, era sagrada na religião grega antiga, e é dela que vem o nome do arquipélago: as Cíclades são as ilhas que formam um círculo em torno de Delos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "cyclades",
+   "onde": "l/1",
+   "antes": "A maior ilha das Cíclades é Naxos, a mais povoada, no entanto, é Syros.",
+   "depois": "A maior ilha das Cíclades é Naxos; a mais populosa, porém, é Siros.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/0/0",
+   "antes": "A significativa cultura das Cíclades",
+   "depois": "A importante cultura cicládica",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/0/0",
+   "antes": "esculpidas em mármore branco puro das ilhas séculos antes",
+   "depois": "feitas no puro mármore branco das ilhas, séculos antes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/0/0",
+   "antes": "Estes números foram saqueados de enterros para satisfazer um próspero mercado de antiguidades das Cíclades desde o início do século XX.",
+   "depois": "Essas figuras vêm sendo saqueadas de sepulturas para abastecer um próspero mercado de antiguidades cicládicas desde o início do século 20.",
+   "motivo": "tradução absurda (figures)"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/1/0",
+   "antes": "que investigou locais de enterro em várias ilhas em 1898-99 e cunhou o termo \"civilização ciclática\". Interesses ficaram para trás, e então se recuperaram em meados do século XX, enquanto colecionadores",
+   "depois": "que investigou cemitérios em várias ilhas em 1898-1899 e cunhou o termo \"civilização cicládica\". O interesse arrefeceu e voltou em meados do século 20, quando colecionadores",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/1/0",
+   "antes": "Constantin Brâncu Ói",
+   "depois": "Constantin Brâncuși",
+   "motivo": "nome deturpado"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/1/0",
+   "antes": "um comércio rápido de falsificações",
+   "depois": "um intenso comércio de falsificações",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/0",
+   "antes": "10 de dezembro de 1914 Los Angeles",
+   "depois": "10 de dezembro de 1914 – Los Angeles",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/0",
+   "antes": "por ter aparecido no Road to... filmes, uma série de comédias de sucesso estrelando Bing Crosby e Bob Hope.",
+   "depois": "por ter aparecido nos filmes da série Road to..., comédias de sucesso estreladas por Bing Crosby e Bob Hope.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/1",
+   "antes": "trouxe sua fama e marcou o início de sua imagem como a \"Rainha Sarong\".",
+   "depois": "trouxe-lhe fama e deu início à sua imagem de \"Rainha do Sarongue\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/2",
+   "antes": "Em 1940, Lamour fez seu primeiro filme de comédia Road para Singapura.",
+   "depois": "Em 1940, Lamour fez a primeira comédia da série, Road to Singapore.",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/2",
+   "antes": "se uniram para o The Road to Hong Kong",
+   "depois": "se uniram em The Road to Hong Kong",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "l/3",
+   "antes": "Lamour reviveu seu ato de boate",
+   "depois": "Lamour retomou seus números em casas noturnas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dorothy-lamour",
+   "onde": "f/Conhecido por",
+   "antes": "A Princesa da Selva, Estrada para Cingapura, Alta, Ampla e Bonita, O Furacão, Estrada para Bali, Passagem Disputada",
+   "depois": "The Jungle Princess; Road to Singapore; High, Wide and Handsome; The Hurricane; Road to Bali; Disputed Passage",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "durante o período do Renascimento do Norte dos séculos XV e XVI, conhecido como os Primitivos Flamengos.",
+   "depois": "durante o Renascimento do Norte, nos séculos 15 e 16; esses artistas são conhecidos como primitivos flamengos.",
+   "motivo": "século; frase confusa"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "as aclamadas pesquisas de Max J. Friedl nder passam por Pieter Bruegel, o Velho.",
+   "depois": "os aclamados estudos de Max J. Friedländer chegam até Pieter Bruegel, o Velho.",
+   "motivo": "nome deturpado"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "Começando na década de 1490, com o aumento do número de holandeses e outros pintores do norte viajando para a Itália,",
+   "depois": "A partir da década de 1490, com um número crescente de pintores neerlandeses e de outras regiões do norte viajando para a Itália,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "Como resultado, pintores holandeses primitivos são",
+   "depois": "Por isso, os pintores neerlandeses primitivos são",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/1",
+   "antes": "Os principais pintores holandeses incluem",
+   "depois": "Entre os principais pintores neerlandeses estão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/1",
+   "antes": "Seus assuntos são geralmente cenas religiosas ou pequenos retratos, com pintura narrativa ou assuntos mitológicos sendo relativamente raros. Paisagem é muitas vezes ricamente descrita, mas relegada como um detalhe de fundo antes do início do século XVI. As obras pintadas são geralmente em óleos no painel,",
+   "depois": "Seus temas são em geral cenas religiosas ou pequenos retratos; a pintura narrativa e os temas mitológicos são relativamente raros. A paisagem costuma ser descrita com riqueza, mas, antes do início do século 16, fica relegada a detalhe de fundo. As obras são em geral pintadas a óleo sobre painel,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/1",
+   "antes": "dípticos, trípticos ou polipíquicos.",
+   "depois": "dípticos, trípticos ou polípticos.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/2",
+   "antes": "durante o auge da influência burgúnida na Europa",
+   "depois": "durante o auge da influência borgonhesa na Europa",
+   "motivo": "grafia"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/2",
+   "antes": "Assistidos pelo sistema de oficinas, painéis e uma variedade de artesanatos foram vendidos a príncipes ou comerciantes estrangeiros através de compromissos privados ou bancas de mercado. A maioria das obras foram destruídas durante ondas de iconoclastia nos séculos XVI e 17;",
+   "depois": "Com o apoio do sistema de oficinas, painéis e uma variedade de artesanatos eram vendidos a príncipes ou mercadores estrangeiros, por encomenda particular ou em bancas de mercado. A maioria das obras foi destruída em ondas de iconoclastia nos séculos 16 e 17;",
+   "motivo": "falso cognato (commissions); século"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/3",
+   "antes": "do início do século XVII até meados do século XIX, e os pintores e suas obras não eram bem documentadas até meados do século XIX.",
+   "depois": "do início do século 17 até meados do século 19, e os pintores e suas obras só foram bem documentados a partir de meados do século 19.",
+   "motivo": "século"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/3",
+   "antes": "estabelecendo esboços desnudos até mesmo da vida dos grandes artistas; atribuição de algumas",
+   "depois": "traçando esboços básicos até mesmo da vida dos grandes artistas; a atribuição de algumas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/3",
+   "antes": "Bolsa de estudos de pintura neerlandesa precoce foi uma das principais atividades da história da arte do século XIX e 20, e um dos principais focos de dois dos mais importantes historiadores da arte do século XX: Max J. Friedländer (de Van Eyck a Breugel e Pintura Netherlandish início) e Erwin Panofsky (Pintura Netherlandish cedo apenas cobrindo artistas até Hieronymus Bosch, que morreu em 1516).",
+   "depois": "O estudo da pintura neerlandesa primitiva foi uma das principais atividades da história da arte dos séculos 19 e 20 e um dos focos centrais de dois dos mais importantes historiadores da arte do século 20: Max J. Friedländer (autor de From Van Eyck to Breugel e Early Netherlandish Painting) e Erwin Panofsky (autor de Early Netherlandish Painting, que trata apenas dos artistas até Hieronymus Bosch, morto em 1516).",
+   "motivo": "falso cognato (scholarship); títulos deturpados"
+  },
+  {
+   "id": "ed-wynn",
+   "onde": "l/0",
+   "antes": "era conhecido por seu personagem de comédia Perfect Fool,",
+   "depois": "era conhecido por seu personagem cômico, o Perfect Fool,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ed-wynn",
+   "onde": "l/0",
+   "antes": "começou a alternar seu trabalho cômico com performances dramáticas aclamadas; ganhando indicações para um Globo de Ouro e um prêmio BAFTA para O Grande Homem, e o Oscar de Melhor Ator Coadjuvante para O Diário de Anne Frank.",
+   "depois": "começou a alternar o trabalho cômico com aclamadas atuações dramáticas, que lhe valeram indicações ao Globo de Ouro e ao BAFTA por The Great Man e ao Oscar de Melhor Ator Coadjuvante por O Diário de Anne Frank.",
+   "motivo": "sentido (indicação, não vitória); título"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/0",
+   "antes": "Etrusco era a língua da civilização etrusca na antiga região da Etrúria, em Etrúria Padana e Etrúria Campana,",
+   "depois": "O etrusco era a língua da civilização etrusca na antiga região da Etrúria, na Etrúria Padana e na Etrúria Campana,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/0",
+   "antes": "Etrusco influenciou o latim",
+   "depois": "O etrusco influenciou o latim",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/0",
+   "antes": "e algumas dezenas de pretensas palavras de empréstimo.",
+   "depois": "e algumas dezenas de supostas palavras emprestadas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/0",
+   "antes": "Hoje em dia é geralmente aceito estar na família de línguas tirrenas, mas costumava ser tratado como um isolado,",
+   "depois": "Hoje se aceita em geral que pertence à família das línguas tirrênicas, mas costumava ser tratado como língua isolada,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/1",
+   "antes": "O consenso entre linguistas e etruscos é que o etrusco era uma língua pré-indo-europeia e paleo-europeia, intimamente relacionada com a língua grega que era falada nos Alpes,",
+   "depois": "O consenso entre linguistas e etruscólogos é que o etrusco era uma língua pré-indo-europeia e paleoeuropeia, intimamente aparentada com a língua rética, falada nos Alpes,",
+   "motivo": "erro de fato na tradução (Raetic)"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/2",
+   "antes": "O alfabeto etrusco derivado do alfabeto grego, especificamente do alfabeto euboeano,",
+   "depois": "O alfabeto etrusco derivou do grego, mais exatamente do alfabeto eubeu,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/3",
+   "antes": "contém letras que foram retiradas do alfabeto grego, como o digamma, sampi e qoppa.",
+   "depois": "contém letras que depois caíram em desuso no alfabeto grego, como o digama, o sampi e o qoppa.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/4",
+   "antes": "Gramaticamente a linguagem é aglutinante",
+   "depois": "Gramaticalmente, a língua é aglutinante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/4",
+   "antes": "números singulares e plurais",
+   "depois": "singular e plural",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/5",
+   "antes": "um sistema fonológico cross-linguisticamente comum, com quatro vogais fonêmicas e um aparente contraste entre paradas aspiradas e não aspiradas. Os registros da linguagem",
+   "depois": "um sistema fonológico comum entre as línguas do mundo, com quatro vogais e um aparente contraste entre consoantes oclusivas aspiradas e não aspiradas. Os registros da língua",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/5",
+   "antes": "do estresse inicial da palavra etrusca.",
+   "depois": "do acento tônico na sílaba inicial das palavras etruscas.",
+   "motivo": "falso cognato (stress)"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/6",
+   "antes": "são de votiva ou significado religioso.",
+   "depois": "têm caráter votivo ou religioso.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/6",
+   "antes": "como militar e pessoa,",
+   "depois": "como \"militar\" e \"pessoa\",",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-o-brien",
+   "onde": "l/0",
+   "antes": "14 filmes sob o diretor David Howard",
+   "depois": "14 filmes dirigidos por David Howard",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-o-brien",
+   "onde": "x/0/0",
+   "antes": "o'Brien pai mais tarde tornou-se o chefe de polícia da cidade de São Francisco. (Dan O'Brien ordenou a prisão de Roscoe \"Fatty\" Arbuckle em setembro de 1921 na festa escandalosa do Dia do Trabalho realizada por Arbuckle.",
+   "depois": "o pai mais tarde se tornou chefe de polícia de São Francisco. Foi Dan O'Brien quem ordenou a prisão de Roscoe \"Fatty\" Arbuckle em setembro de 1921, no caso da escandalosa festa do Dia do Trabalho promovida por Arbuckle.",
+   "motivo": "parêntese aberto; grafia"
+  },
+  {
+   "id": "george-o-brien",
+   "onde": "x/1/0",
+   "antes": "Filha Orin O'Brien se tornou baixista duplo da Filarmônica de Nova York.",
+   "depois": "A filha, Orin O'Brien, tornou-se contrabaixista da Filarmônica de Nova York.",
+   "motivo": "tradução literal (double bassist)"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/0",
+   "antes": "Isidoro de Sevilha (4 de abril de 636)",
+   "depois": "Isidoro de Sevilha (c. 560 – 4 de abril de 636)",
+   "motivo": "data faltando"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/0",
+   "antes": "historiador do século XIX",
+   "depois": "historiador do século 19",
+   "motivo": "século"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/1",
+   "antes": "Ele foi influente no círculo íntimo de Sisebut, o rei visigodo da Hispânia. Como Leander, ele desempenhou um papel proeminente nos Conselhos de Toledo e Sevilha.",
+   "depois": "Teve influência no círculo íntimo de Sisebuto, o rei visigodo da Hispânia. Como Leandro, teve papel de destaque nos Concílios de Toledo e de Sevilha.",
+   "motivo": "nomes; falso cognato"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/2",
+   "antes": "em sua Etimologiae, uma enciclopédia",
+   "depois": "em suas Etimologias (Etymologiae), uma enciclopédia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/2",
+   "antes": "o uso da parada completa, vírgula e cólon.",
+   "depois": "o uso do ponto final, da vírgula e dos dois-pontos.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "l/3",
+   "antes": "Isidoro tem sido chamado de Isidoro, o Jovem ou Isidoro Júnior, por causa da história anterior supostamente escrita por Isidoro de Córdoba.",
+   "depois": "Isidoro às vezes é chamado de Isidoro, o Jovem, ou Isidoro Júnior, por causa de uma crônica mais antiga atribuída a Isidoro de Córdoba.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "x/0/0",
+   "antes": "Isidoro sucedeu à Sé de Sevilha. Ao elevar-se ao episcopado, ele imediatamente se constituiu como o protetor dos monges.",
+   "depois": "Isidoro assumiu a Sé de Sevilha. Ao ser elevado ao episcopado, logo se fez protetor dos monges.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "x/1/h",
+   "antes": "Segundo Sínodo de Sevilha (619 de novembro)",
+   "depois": "Segundo Concílio de Sevilha (novembro de 619)",
+   "motivo": "data invertida"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "x/1/0",
+   "antes": "no reinado do Rei Sisebut, um conselho provincial",
+   "depois": "no reinado de Sisebuto, um concílio provincial",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "x/1/0",
+   "antes": "contrariando as concepções de Gregório, um sírio representando o herege Acephali.",
+   "depois": "contra as ideias de Gregório, um sírio que representava a seita herética dos acéfalos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "f/Morte",
+   "antes": "4 April 636",
+   "depois": "4 de abril de 636",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/3",
+   "antes": "A última grande mudança no layout do recinto de Amun-Ra",
+   "depois": "A última grande mudança na planta do recinto de Amon-Ra",
+   "motivo": "grafia; inglês solto"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/1",
+   "antes": "levou Amun-Min a ganhar",
+   "depois": "levou Amon-Min a ganhar",
+   "motivo": "grafia"
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/2",
+   "antes": "com Amon se tornando Amun-Ra.",
+   "depois": "com Amon se tornando Amon-Ra.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "tiffany-pictures",
+   "onde": "l/0",
+   "antes": "estrelas menos conhecidas e valores de produção mais baixos do que os grandes estúdios.",
+   "depois": "estrelas menos conhecidas e produção mais modesta que os dos grandes estúdios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "x/1/0",
+   "antes": "Em 1925, ele estava recebendo trabalho extra ocasional em filmes.",
+   "depois": "Em 1925, fazia trabalhos ocasionais como figurante no cinema.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "x/1/0",
+   "antes": "Vários papéis co-estrelados se seguiram, e ele se renomeou Gordon Elliott,",
+   "depois": "Seguiram-se vários papéis de coadjuvante, e ele adotou o nome Gordon Elliott,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/2",
+   "antes": "conhecido como o atirador Chris Adams em The Magnificent Seven (1960) e sua primeira sequência,",
+   "depois": "conhecido como o pistoleiro Chris Adams em The Magnificent Seven (1960) e na primeira continuação,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "l/0",
+   "antes": "por seus muitos papéis de personagem durante",
+   "depois": "por seus muitos papéis de coadjuvante durante",
+   "motivo": "tradução literal (character roles)"
+  },
+  {
+   "id": "alice-faye",
+   "onde": "x/0/0",
+   "antes": "Faye foi nomeada uma das 10 melhores bilheterias de Hollywood.",
+   "depois": "Faye foi apontada como uma das dez maiores bilheterias de Hollywood.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "amun",
+   "onde": "x/1/0",
+   "antes": "como o deus patrono de Tebas",
+   "depois": "como deus padroeiro de Tebas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amun",
+   "onde": "x/3/0",
+   "antes": "que agora se encontraram sem qualquer poder anterior. A religião do Egito estava inexoravelmente ligada à liderança do país, o faraó sendo o líder de ambos. O faraó era o mais alto sacerdote no templo da capital, e o próximo nível mais baixo de líderes religiosos eram conselheiros importantes para o faraó,",
+   "depois": "que se viram privados do poder que tinham. A religião do Egito estava inseparavelmente ligada ao governo do país, e o faraó era o chefe de ambos. O faraó era o sumo sacerdote no templo da capital, e os líderes religiosos do escalão logo abaixo eram conselheiros importantes do faraó,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/2",
+   "antes": "Uma vez que a revolta jônica foi finalmente esmagada",
+   "depois": "Depois que a revolta jônica foi finalmente esmagada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "l/3",
+   "antes": "Miltiades, o general ateniense,",
+   "depois": "Milcíades, o general ateniense,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "Os persas navegaram pela costa de Ática,",
+   "depois": "Os persas navegaram pela costa da Ática",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-marathon",
+   "onde": "x/1/0",
+   "antes": "Sob a orientação de Miltiades,",
+   "depois": "Sob a orientação de Milcíades,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/0",
+   "antes": "uma cidade mineira de carvão nas Montanhas Allegheny",
+   "depois": "uma cidade de mineração de carvão nos montes Allegheny",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/3",
+   "antes": "reestruturação do governo imperial romano, economia e militares.",
+   "depois": "reestruturação do governo imperial romano, da economia e do exército.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/4",
+   "antes": "o primeiro dos imperadores do quartel -",
+   "depois": "o primeiro dos imperadores de caserna:",
+   "motivo": "tradução literal (barracks emperors)"
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/4",
+   "antes": "que logo foi apoiado pelo Senado Romano,",
+   "depois": "que logo recebeu o apoio do Senado Romano,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyclades",
+   "onde": "x/1/0",
+   "antes": "seu significado nunca pode ser completamente compreendido.",
+   "depois": "seu significado nunca poderá ser completamente compreendido.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "é o corpo de trabalho de artistas ativos",
+   "depois": "é o conjunto da obra de artistas ativos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "antes": "Bruges, Ghent, Mechelen, Leuven, Tournai e Bruxelas",
+   "depois": "Bruges, Gante, Malines, Lovaina, Tournai e Bruxelas",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/1",
+   "antes": "atestada em algumas inscrições sobre Lemnos.",
+   "depois": "atestada em algumas inscrições na ilha de Lemnos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "isidore-of-seville",
+   "onde": "x/1/0",
+   "antes": "província eclesiástica de Baetica",
+   "depois": "província eclesiástica da Bética",
+   "motivo": "nome em português"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "alan-hale-sr",
+   "tipo": "duplicado",
+   "motivo": "Mesma base (Alan Hale Sr.) que o verbete alan-hale; manter só um."
+  }
+ ],
+ "lidos": [
+  "tiffany-pictures",
+  "warren-beatty",
+  "wild-bill-elliott",
+  "yakima-canutt",
+  "yankee-doodle-dandy",
+  "yul-brynner",
+  "alan-hale-sr",
+  "alice-faye",
+  "amun",
+  "anthony-mann",
+  "battle-of-marathon",
+  "battle-of-plataea",
+  "charles-bronson",
+  "cimarron-2",
+  "cisalpine-gaul",
+  "conrad-nagel",
+  "consul",
+  "crisis-of-the-third-century",
+  "cyclades",
+  "dorothy-lamour",
+  "early-netherlandish-painting",
+  "ed-wynn",
+  "etruscan-language",
+  "george-o-brien",
+  "isidore-of-seville"
+ ],
+ "rejeitadas": [
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/2/0",
+   "antes": "A peste Antonina do século II que precedeu a crise do século III, esgotou",
+   "motivo": "\"antes\" não existe no texto atual (depende de outra edição); conteúdo incorporado à edição vizinha do mesmo trecho"
+  },
+  {
+   "id": "charles-bronson",
+   "onde": "l/2",
+   "antes": "com cachê de US $ 1 milhão por filme.",
+   "motivo": "\"antes\" não existe no texto atual (depende de outra edição); conteúdo incorporado à edição vizinha do mesmo trecho"
+  }
+ ],
+ "faltou": [
+  {
+   "id": "tiffany-pictures",
+   "onde": "x/0/0",
+   "problema": "\"Maurice H. Hoffman, que fez oito filmes\": o relativo parece referir-se a Hoffman, mas quem fez os oito filmes foi a empresa; reescrever (\"A empresa fez oito filmes...\")."
+  },
+  {
+   "id": "tiffany-pictures",
+   "onde": "x/0/1",
+   "problema": "\"co-estrelado\" → \"coestrelado\" (grafia atual)."
+  },
+  {
+   "id": "warren-beatty",
+   "onde": "l/2",
+   "problema": "\"filme de estrada\" (road movie) e \"estréia\" (grafia antiga, também em l/3)."
+  },
+  {
+   "id": "wild-bill-elliott",
+   "onde": "f/Cônjuge",
+   "problema": "Ficha diz \"Helen Josephine Meyer\" e o texto diz \"Meyers\"; uniformizar (a própria base usa as duas formas)."
+  },
+  {
+   "id": "alan-hale-sr",
+   "onde": "x/0/0",
+   "problema": "\"MacKahan\" aqui e \"Mackahan\" em l/0; uniformizar."
+  },
+  {
+   "id": "yul-brynner",
+   "onde": "l/1",
+   "problema": "\"um dos primeiros astros do cinema russo-americano\" → \"um dos primeiros astros de cinema russo-americanos\" (o adjetivo é dele, não do cinema)."
+  },
+  {
+   "id": "amun",
+   "onde": "x/2/0",
+   "problema": "\"XVIII Dinastia\" em romanos (também \"XVIII dinastia\" em x/3/0); o resto do verbete usa \"18ª Dinastia\"."
+  },
+  {
+   "id": "early-netherlandish-painting",
+   "onde": "l/0",
+   "problema": "\"Revolta Holandesa\" (forma usual: Revolta dos Países Baixos) e \"Gótico tardio ou internacional\" (Gótico Internacional); também \"bancas de mercado\"/\"Países Baixos da Borgonha e Habsburgo\" pedem revisão de estilo."
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "x/0/0",
+   "problema": "\"co-imperadores\" → \"coimperadores\" (x/0/4 já usa a forma certa)."
+  },
+  {
+   "id": "crisis-of-the-third-century",
+   "onde": "l/2",
+   "problema": "Nomes latinos \"Síria Palaestina e Aegyptus\" sem forma portuguesa (Síria Palestina e Egito)."
+  },
+  {
+   "id": "etruscan-language",
+   "onde": "l/1",
+   "problema": "\"língua lemniana\" → forma usual \"lêmnia\"."
+  }
+ ]
+}

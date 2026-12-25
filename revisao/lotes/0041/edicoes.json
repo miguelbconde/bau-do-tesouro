@@ -1,0 +1,991 @@
+{
+ "edicoes": [
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/0",
+   "antes": "é o papa de Alexandria na Santa Sé Apostólica de São Marcos",
+   "depois": "é o papa de Alexandria, que ocupa a Santa Sé Apostólica de São Marcos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/0",
+   "antes": "é o Papa Tawadros II (Copta: é II).",
+   "depois": "é o papa Tawadros II.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/1",
+   "antes": "A sé de Alexandria é titular. O papa copta preside a Catedral",
+   "depois": "A sé de Alexandria é hoje titular: o papa copta governa a partir da Catedral",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/1",
+   "antes": "segue o Rito Copta por sua liturgia, oração e patrimônio devocional. Os adeptos da Igreja Ortodoxa Copta compõem a maior e mais significativa população minoritária do Egito, e a maior população de cristãos no Oriente Médio e Norte da África (MENA).",
+   "depois": "segue o rito copta em sua liturgia, suas orações e suas devoções. Os fiéis da Igreja Ortodoxa Copta formam a maior e mais importante minoria do Egito e a maior população cristã do Oriente Médio e do Norte da África.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/2",
+   "antes": "durante a metade do século I. Devido a disputas sobre a natureza de Cristo, as Igrejas Ortodoxas Orientais estavam em cisma após o Concílio de Calcedônia em 451.",
+   "depois": "em meados do século 1. Por causa de disputas sobre a natureza de Cristo, as Igrejas Ortodoxas Orientais romperam com as demais igrejas após o Concílio de Calcedônia, em 451.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/3",
+   "antes": "No século XII,",
+   "depois": "No século 12,",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/3",
+   "antes": "Durante os séculos XIV e 15, o cristianismo núbio foi suplantado pelo Islã. Nos séculos XIX e 20, o maior corpo de cristãos egípcios étnicos começou a se chamar de coptas ortodoxos, para se distinguir dos coptas católicos e dos ortodoxos orientais, que são principalmente gregos.",
+   "depois": "Nos séculos 14 e 15, o cristianismo núbio foi suplantado pelo islã. Nos séculos 19 e 20, o maior grupo de cristãos de origem egípcia passou a se chamar copta ortodoxo, para se distinguir dos coptas católicos e dos fiéis da Igreja Ortodoxa de rito bizantino, em sua maioria gregos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "l/3",
+   "antes": "Isto foi estendido à Igreja Ortodoxa Eritréia Tewahedo em 1998, após a bem sucedida Guerra de Independência da Etiópia.",
+   "depois": "A autocefalia foi estendida à Igreja Ortodoxa Eritreia Tewahedo em 1998, depois da vitoriosa guerra de independência da Eritreia contra a Etiópia.",
+   "motivo": "sentido errado (era a independência da Eritreia)"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/0/0",
+   "antes": "ela se considera como o assunto de muitas profecias no Antigo Testamento.",
+   "depois": "ela se vê como objeto de muitas profecias do Antigo Testamento.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/1/0",
+   "antes": "A língua copta é uma linguagem universal usada em igrejas coptas em todos os países. Ele descende do Antigo Egito e usa o alfabeto copta, um script descendente do alfabeto grego com caracteres adicionados derivados do script Demotic. Hoje, o dialeto bohairico do copta é usado principalmente para fins litúrgicos. Muitos dos hinos da liturgia estão em copta e foram transmitidos por muitos séculos. A língua é usada para preservar a língua dominante do Egito antes da conquista árabe, após o que Copta foi banido pelos governantes árabes e gradualmente suplantado pelo árabe. Hoje, a maioria dos coptas falam árabe como sua primeira língua, a língua oficial do Egito. Assim, o árabe também é usado nos cultos da igreja hoje em dia. Os livros de serviço, embora escritos em copta, têm texto árabe em colunas paralelas.",
+   "depois": "A língua copta é comum às igrejas coptas de todos os países. Ela descende do egípcio antigo e usa o alfabeto copta, derivado do alfabeto grego, com letras adicionais tiradas da escrita demótica. Hoje, o dialeto boaírico do copta é usado principalmente para fins litúrgicos. Muitos dos hinos da liturgia estão em copta e foram transmitidos ao longo de muitos séculos. Seu uso preserva o idioma predominante do Egito antes da conquista árabe; depois dela, o copta foi proibido pelos governantes árabes e aos poucos substituído pelo árabe. Hoje, a maioria dos coptas tem como primeira língua o árabe, a língua oficial do Egito, e por isso o árabe também é usado nos cultos. Os livros litúrgicos, embora escritos em copta, trazem o texto em árabe em colunas paralelas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/2/0",
+   "antes": "Jerome registra que a Escola Cristã de Alexandria foi fundada pelo próprio Mark.",
+   "depois": "São Jerônimo registra que a escola cristã de Alexandria foi fundada pelo próprio Marcos.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/3/0",
+   "antes": "No século IV, um presbítero alexandrino chamado Ário iniciou uma disputa teológica sobre a natureza de Cristo que se espalhou por todo o mundo cristão e agora é conhecido como arianismo.",
+   "depois": "No século 4, um presbítero alexandrino chamado Ário iniciou uma disputa teológica sobre a natureza de Cristo que se espalhou por todo o mundo cristão; sua doutrina é hoje conhecida como arianismo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/3/0",
+   "antes": "propôs a realização de um conselho para responder às heresias. Um conselho sob a presidência de Hosius de Cordova tentou resolver a disputa. Isso acabou levando à formulação",
+   "depois": "propôs a realização de um concílio para responder às heresias. O concílio, presidido por Ósio de Córdoba, tentou resolver a disputa, o que acabou levando à formulação",
+   "motivo": "falso cognato (council = concílio); nome em português"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/4/0",
+   "antes": "para julgar Macedonius, que negou a Divindade do Espírito Santo.",
+   "depois": "para julgar Macedônio, que negava a divindade do Espírito Santo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/4/1",
+   "antes": "Cremos no Espírito Santo, no Senhor, no Doador da Vida, que procede do Pai, que com o Pai e o Filho é adorado e glorificado que falou pelos Profetas e em uma, Santa, Católica e Apostólica Igreja. Confessamos um Batismo para a remissão dos pecados e buscamos a ressurreição dos mortos e a vida da era vindoura, Amém.",
+   "depois": "Cremos no Espírito Santo, o Senhor, que dá a vida, que procede do Pai, que com o Pai e o Filho é adorado e glorificado, que falou pelos profetas; e na Igreja una, santa, católica e apostólica. Confessamos um só batismo para a remissão dos pecados e esperamos a ressurreição dos mortos e a vida do mundo que há de vir. Amém.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/h",
+   "antes": "Conselho de Éfeso",
+   "depois": "Concílio de Éfeso",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/0",
+   "antes": "Outra disputa teológica no século V ocorreu sobre os ensinamentos de Nestório, o patriarca de Constantinopla que ensinou que Deus a Palavra não estava hipostaticamente unida à natureza humana, mas sim habitava no homem Jesus. Como consequência disso, ele negou o título de \"Mãe de Deus\" (Theotokos) para a Virgem Maria, declarando-a em vez de ser \"Mãe de Cristo\" Christotokos.",
+   "depois": "Outra disputa teológica, no século 5, girou em torno dos ensinamentos de Nestório, patriarca de Constantinopla, segundo o qual Deus Verbo não estava unido hipostaticamente à natureza humana, mas apenas habitava no homem Jesus. Em consequência, ele negava à Virgem Maria o título de \"Mãe de Deus\" (Theotokos), chamando-a apenas de \"Mãe de Cristo\" (Christotokos).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/1",
+   "antes": "O conselho confirmou",
+   "depois": "O concílio confirmou",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/1",
+   "antes": "era anátema, como Cyril disse que há",
+   "depois": "era anátema, pois, como disse Cirilo, há",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/2",
+   "antes": "ó santo e Mãe de Deus (Theotokos)",
+   "depois": "ó santa Mãe de Deus (Theotokos)",
+   "motivo": "concordância"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "x/5/2",
+   "antes": "Senhor, tenha misericórdia, Senhor, tenha misericórdia, Senhor, abençoe-nos, Amém.",
+   "depois": "Senhor, tem piedade; Senhor, tem piedade; Senhor, abençoa-nos. Amém.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "f/Idioma",
+   "antes": "árabe dialético",
+   "depois": "árabe dialetal",
+   "motivo": "tradução"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "f/Fundador",
+   "antes": "St. Mark the Evangelist",
+   "depois": "São Marcos, o Evangelista",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "coptic-orthodox-church",
+   "onde": "f/Tipo",
+   "antes": "Autocefalia",
+   "depois": "Igreja autocéfala",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyd-charisse",
+   "onde": "l/0",
+   "antes": "(nascido Tula",
+   "depois": "(nascida Tula",
+   "motivo": "gênero"
+  },
+  {
+   "id": "cyd-charisse",
+   "onde": "l/1",
+   "antes": "Charisse entrou em filmes na década de 1940",
+   "depois": "Charisse começou no cinema na década de 1940",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyd-charisse",
+   "onde": "l/1",
+   "antes": "O Vagão da Banda (1953), Brigadoon (1954) e Seda Meias (1957)",
+   "depois": "*The Band Wagon* (1953), *Brigadoon* (1954) e *Silk Stockings* (1957)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "cyd-charisse",
+   "onde": "l/1",
+   "antes": "e em 1991 ela fez sua estréia na Broadway",
+   "depois": "e em 1991 estreou na Broadway",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cyd-charisse",
+   "onde": "l/1",
+   "antes": "e foi destaque em That's Entertainment! III em 1994",
+   "depois": "e participou de *That's Entertainment! III* (1994)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dacia",
+   "onde": "t",
+   "antes": "Dacia",
+   "depois": "Dácia",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "dacia",
+   "onde": "l/0",
+   "antes": "Dacia era a terra habitada pelos dácios, seu núcleo na Transilvânia, que se estende ao Danúbio no sul, ao Mar Negro no leste e ao Tisza no oeste. As Montanhas dos Cárpatos estavam localizadas no meio de Dacia. Assim, corresponde",
+   "depois": "A Dácia era a terra habitada pelos dácios. Tinha seu núcleo na Transilvânia e se estendia até o Danúbio, ao sul, o mar Negro, a leste, e o rio Tisza, a oeste. Os montes Cárpatos ficavam no meio da Dácia. Corresponde",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dacia",
+   "onde": "l/1",
+   "antes": "Um reino daciano que uniu os dacianos e os Getae foi formado sob o domínio de Burebista em 82 a.C. e durou até a conquista romana em 106 d.C.. Como resultado das guerras com o Império Romano, após a conquista de Dacia, a população foi dispersa, e a capital, Sarmizegetusa Regia, foi destruída pelos romanos. No entanto, os romanos construíram um assentamento com o mesmo nome, Ulpia Traiana Sarmizegetuza, a 40 km de distância, para servir como a capital da recém-criada província romana de Dacia. Um grupo de \"dacianos livres\" pode ter permanecido fora do Império Romano no território do norte da Romênia até o início do Período de Migração.",
+   "depois": "Um reino dácio, que uniu os dácios e os getas, foi formado sob o domínio de Burebista em 82 a.C. e durou até a conquista romana, em 106 d.C. Em consequência das guerras com o Império Romano, depois da conquista da Dácia a população foi dispersa e a capital, Sarmizegetusa Regia, foi destruída pelos romanos. Os romanos, no entanto, construíram um assentamento com o mesmo nome, Ulpia Traiana Sarmizegetusa, a 40 km dali, para servir de capital da recém-criada província romana da Dácia. Um grupo de \"dácios livres\" pode ter permanecido fora do Império Romano, no território do atual norte da Romênia, até o início do Período das Migrações.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dacia",
+   "onde": "x/0/0",
+   "antes": "em Heródoto (Livro de Histórias IV XCIII: \"[Getae] o mais nobre, bem como a mais justa de todas as tribos trácios\") e Tucídides (Guerras Peloponesas, Livro II: \"Getae) fronteira com os citas e estão armados da mesma maneira, sendo todos arqueiros montados\").",
+   "depois": "em Heródoto (*Histórias*, livro IV, 93: \"[os getas são] os mais nobres e os mais justos de todas as tribos trácias\") e em Tucídides (*História da Guerra do Peloponeso*, livro II: \"[os getas] fazem fronteira com os citas e são armados da mesma maneira, sendo todos arqueiros montados\").",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dacia",
+   "onde": "f/População",
+   "antes": "c. 1,500,000–2,000,000",
+   "depois": "",
+   "motivo": "número sem apoio na base atual"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "l/0",
+   "antes": "foi um ator americano no cinema, palco e televisão",
+   "depois": "foi um ator americano de cinema, teatro e televisão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "x/0/0",
+   "antes": "Enquanto em Cornell, Duryea foi eleito para a Sociedade de Cabeça de Esfinge, a mais antiga sociedade de honra sênior de Cornell. Ele se formou em inglês, e em seu último ano sucedeu Franchot Tone como presidente da sociedade de teatro da faculdade.",
+   "depois": "Em Cornell, Duryea foi eleito para a Sphinx Head Society, a mais antiga sociedade honorífica de alunos do último ano da universidade. Formou-se em inglês e, no último ano, sucedeu Franchot Tone como presidente do grupo de teatro da universidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "x/1/0",
+   "antes": "Voltando ao seu amor anterior de atuar e ao palco, Duryea fez seu nome",
+   "depois": "Voltando à antiga paixão pela atuação e pelo palco, Duryea firmou seu nome",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "x/2/0",
+   "antes": "Duryea era diferente dos personagens desagradáveis que ele frequentemente retratava. Ele foi casado por 35 anos com sua esposa, Helen, até sua morte em janeiro de 1967.",
+   "depois": "Na vida real, Duryea era bem diferente dos personagens desagradáveis que costumava interpretar. Foi casado por 35 anos com Helen, até a morte dela, em janeiro de 1967.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "dan-duryea",
+   "onde": "x/2/0",
+   "antes": "Em casa, Duryea viveu uma vida tranquila em sua casa no Vale de San Fernando, dedicando-se a jardinagem, passeios de barco e atividades comunitárias, incluindo, em vários momentos, a participação ativa na associação local de pais e professores e Scoutmaster de uma tropa de escoteiros.",
+   "depois": "Duryea levava uma vida tranquila em sua casa no Vale de San Fernando, dedicando-se à jardinagem, a passeios de barco e a atividades comunitárias, como, em várias épocas, a participação ativa na associação de pais e mestres local e a chefia de uma tropa de escoteiros.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "david-butler",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, ele apareceu em dois filmes de D.W. Griffith: A Garota que Ficou em Casa e A Maior Coisa da Vida. Ele também apareceu no filme 7th Heaven, vencedor do Oscar de 1927.",
+   "depois": "Mais tarde, apareceu em dois filmes de D. W. Griffith: *The Girl Who Stayed at Home* e *The Greatest Thing in Life*. Também atuou em *7th Heaven* (1927), filme premiado com o Oscar.",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "deme",
+   "onde": "t",
+   "antes": "Deme",
+   "depois": "Demo",
+   "motivo": "termo em português"
+  },
+  {
+   "id": "deme",
+   "onde": "l/0",
+   "antes": "Na Grécia Antiga, um deme ou (plural: demoi, é) era um subúrbio ou uma subdivisão de Atenas e outras cidades-estados. Demes como simples subdivisões de terra no campo existiam no século VI a.C. e antes, mas não adquiriram significado particular até as reformas de Cleisthenes em 508 a.C.. Nessas reformas, a inscrição nas listas de cidadãos de um deme tornou-se a exigência de cidadania; antes disso, a cidadania tinha sido baseada na adesão a um phratry, ou grupo familiar. Ao mesmo tempo, os demes foram estabelecidos na cidade principal de Atenas, onde não existiam anteriormente; ao todo, no final das reformas de Cleisthenes, Atenas foi dividida em 139 demes. Três outros demos foram criados posteriormente: Berenikidai (224/223 a.C.), Apollonieis (201/200 a.C.), e Antinoeis (126/127). O estabelecimento de demes como unidades fundamentais do estado enfraqueceu o gene, ou grupos familiares aristocráticos, que dominaram os fratries.",
+   "depois": "Na Grécia Antiga, um demo (em grego, dēmos; plural, demoi) era um subúrbio ou uma subdivisão de Atenas e de outras cidades-estado. Os demos, como simples subdivisões de terra no campo, já existiam no século 6 a.C. e antes, mas só ganharam importância especial com as reformas de Clístenes, em 508 a.C. A partir dessas reformas, a inscrição na lista de cidadãos de um demo passou a ser a condição para a cidadania; antes, a cidadania se baseava no pertencimento a uma fratria, ou grupo de famílias. Ao mesmo tempo, foram criados demos na própria cidade de Atenas, onde antes não existiam; ao todo, no fim das reformas de Clístenes, Atenas estava dividida em 139 demos. Três outros demos foram criados depois: Berenikidai (224/223 a.C.), Apollonieis (201/200 a.C.) e Antinoeis (126/127 d.C.). O estabelecimento dos demos como unidades fundamentais do Estado enfraqueceu os grupos familiares aristocráticos (gene) que dominavam as fratrias.",
+   "motivo": "lixo, nomes e termos em português"
+  },
+  {
+   "id": "deme",
+   "onde": "l/1",
+   "antes": "Um deme funcionava em algum grau como uma polis em miniatura, e de fato alguns demes, como Eleusis e Acharnae, eram de fato cidades significativas. Cada deme tinha um demarchos que supervisionava seus assuntos; vários outros funcionários civis, religiosos e militares existiam em vários demes. Demes realizou seus próprios festivais religiosos e arrecadava e gastava dinheiro.",
+   "depois": "Um demo funcionava, até certo ponto, como uma pólis em miniatura, e alguns demos, como Elêusis e Acarnas, eram de fato cidades importantes. Cada demo tinha um demarco, que cuidava de seus assuntos; vários outros funcionários civis, religiosos e militares existiam em diversos demos. Os demos realizavam suas próprias festas religiosas e arrecadavam e gastavam dinheiro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "deme",
+   "onde": "l/2",
+   "antes": "Os demes foram combinados dentro da mesma área para fazer trittyes, grupos populacionais maiores, que por sua vez foram combinados para formar as dez tribos, ou phylai, de Atenas. Cada tribo continha um tritão de cada uma das três regiões: a cidade, a costa e a área interior.",
+   "depois": "Os demos de uma mesma área eram agrupados em trítias (trittyes), grupos populacionais maiores, que por sua vez se combinavam para formar as dez tribos, ou phylai, de Atenas. Cada tribo continha uma trítia de cada uma das três regiões: a cidade, a costa e o interior.",
+   "motivo": "absurdo (\"tritão\")"
+  },
+  {
+   "id": "deme",
+   "onde": "x/0/0",
+   "antes": "Em Pylos, as tabuinhas lineares B se referem aos damos como na disputa legal de Eritha.",
+   "depois": "Em Pilos, as tabuinhas em linear B mencionam o damos, como na disputa judicial de Eritha.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eddie-albert",
+   "onde": "l/0",
+   "antes": "e recebeu indicações para dois Oscars, um BAFTA Award e dois Globo de Ouro.",
+   "depois": "e foi indicado duas vezes ao Oscar, uma vez ao BAFTA e duas vezes ao Globo de Ouro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eddie-albert",
+   "onde": "l/1",
+   "antes": "Albert fez sua estréia como ator com o filme Brother Rat (1938). Ele recebeu dois Oscars de Melhor Ator Coadjuvante por seus papéis em",
+   "depois": "Albert estreou no cinema com *Brother Rat* (1938). Foi indicado ao Oscar de Melhor Ator Coadjuvante por seus papéis em",
+   "motivo": "erro de fato: foram indicações, não prêmios"
+  },
+  {
+   "id": "eddie-albert",
+   "onde": "l/1",
+   "antes": "O Teahouse da Lua de Agosto (1956), Capitão Newman, MD (1963), O Jardim Mais Longo (1974), e Escape to Witch Mountain (1975).",
+   "depois": "*The Teahouse of the August Moon* (1956), *Captain Newman, M.D.* (1963), *The Longest Yard* (1974) e *Escape to Witch Mountain* (1975).",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "eddie-albert",
+   "onde": "l/2",
+   "antes": "Ele estrelou como Oliver Wendell Douglas na sitcom de televisão Green Acres de 1965 a 1971 e Return to Green Acres (1990).",
+   "depois": "Interpretou Oliver Wendell Douglas na comédia de televisão *Green Acres*, de 1965 a 1971, e em *Return to Green Acres* (1990).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eddie-albert",
+   "onde": "f/Ocupação",
+   "antes": "Ator, cantor, humanitário",
+   "depois": "Ator, cantor, ativista humanitário",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edmund-gwenn",
+   "onde": "l/0",
+   "antes": "No filme, ele é mais lembrado",
+   "depois": "No cinema, é mais lembrado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edmund-gwenn",
+   "onde": "l/0",
+   "antes": "e um Prêmio de Fotografia. Ele recebeu um segundo Globo de Ouro, o Prêmio Photoplay, e outra indicação ao Oscar pelo filme de comédia Mister 880 (50).",
+   "depois": "e um Prêmio Photoplay. Recebeu um segundo Globo de Ouro, um segundo Prêmio Photoplay e outra indicação ao Oscar pela comédia *Mister 880* (1950).",
+   "motivo": "nome do prêmio; ano truncado"
+  },
+  {
+   "id": "eleanor-parker",
+   "onde": "l/0",
+   "antes": "um por seus papéis nos filmes Caged (1950), Detective Story (1951) e Interrupted Melody (1955), o primeiro dos quais ganhou a Copa Volpi de Melhor Atriz.",
+   "depois": "uma por cada um dos filmes *Caged* (1950), *Detective Story* (1951) e *Interrupted Melody* (1955); pelo primeiro deles ganhou a Copa Volpi de Melhor Atriz.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eleanor-parker",
+   "onde": "l/0",
+   "antes": "nos filmes de escravidão humana (1946), Scaramouche (1952), A Selva Nua (1954), O Homem com o Braço Dourado (1955), Um Buraco na Cabeça (1959), O Som da Música (1965), e O Oscar (1966).",
+   "depois": "nos filmes *Of Human Bondage* (1946), *Scaramouche* (1952), *The Naked Jungle* (1954), *The Man with the Golden Arm* (1955), *A Hole in the Head* (1959), *A Noviça Rebelde* (1965) e *The Oscar* (1966).",
+   "motivo": "títulos traduzidos ao pé da letra (\"escravidão humana\")"
+  },
+  {
+   "id": "eleanor-parker",
+   "onde": "x/0/0",
+   "antes": "Ela estava na platéia uma noite na Pasadena Playhouse quando foi vista por um caçador de talentos da Warner Bros, Irving Kumin. Ele ofereceu um teste, e ela aceitou. O estúdio assinou um contrato de longo prazo em junho de 1941.",
+   "depois": "Certa noite, ela estava na plateia da Pasadena Playhouse quando foi notada por Irving Kumin, caçador de talentos da Warner Bros. Ele lhe ofereceu um teste, e ela aceitou. O estúdio assinou com ela um contrato de longo prazo em junho de 1941.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eleanor-parker",
+   "onde": "f/Conhecido por",
+   "antes": "A história do detetive enjaulado interrompeu Melody O som da música Scaramouche",
+   "depois": "Caged, Detective Story, Interrupted Melody, A Noviça Rebelde, Scaramouche",
+   "motivo": "títulos fundidos sem sentido"
+  },
+  {
+   "id": "esther-ralston",
+   "onde": "l/0",
+   "antes": "Sua imagem sonora mais proeminente foi \"Ao Último Homem\" em 1933.",
+   "depois": "Seu filme falado mais importante foi *To the Last Man* (1933).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "esther-ralston",
+   "onde": "x/0/0",
+   "antes": "em 1902, um dos cinco irmãos.",
+   "depois": "em 1902, e era uma de cinco irmãos.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "esther-ralston",
+   "onde": "x/1/0",
+   "antes": "A família realizou cultos em 17 de janeiro de 1994,",
+   "depois": "A família realizou a cerimônia fúnebre em 17 de janeiro de 1994,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "esther-ralston",
+   "onde": "x/1/0",
+   "antes": "na Calçada da Fama de Hollywood na 6664 Hollywood Boulevard.",
+   "depois": "na Calçada da Fama de Hollywood, no número 6664 do Hollywood Boulevard.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fay-wray",
+   "onde": "l/0",
+   "antes": "Wray ganhou fama estrelando Eric von Stroheim em The Wedding March (1928) e Thunderbolt (1929) para a Paramount.",
+   "depois": "Wray ficou famosa ao estrelar, pela Paramount, *The Wedding March* (1928), de Erich von Stroheim, e *Thunderbolt* (1929).",
+   "motivo": "sentido errado; grafia do nome"
+  },
+  {
+   "id": "fay-wray",
+   "onde": "l/0",
+   "antes": "interpretando Ann Darrow no filme King Kong de 1933 da RKO.",
+   "depois": "como Ann Darrow em *King Kong* (1933), da RKO.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fay-wray",
+   "onde": "l/1",
+   "antes": "Isso levou ao contrato com a Paramount Pictures quando adolescente, onde ela fez mais de uma dúzia de filmes.",
+   "depois": "Isso lhe valeu, ainda adolescente, um contrato com a Paramount Pictures, onde fez mais de uma dúzia de filmes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fay-wray",
+   "onde": "l/1",
+   "antes": "conseguiu seus primeiros papéis em filmes de terror e muitos outros tipos, incluindo em The Bowery (1933) e Viva Villa! (1934), ambos estrelando Wallace Beery. Para a RKO Radio Pictures, Inc., Wray estrelou seu filme mais identificável, King Kong (1933). Após o sucesso,",
+   "depois": "conseguiu seus primeiros papéis em filmes de terror e em muitos outros gêneros, como *The Bowery* (1933) e *Viva Villa!* (1934), ambos estrelados por Wallace Beery. Pela RKO Radio Pictures, estrelou seu filme mais conhecido, *King Kong* (1933). Depois desse sucesso,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/0",
+   "antes": "O Primeiro Triunvirato (-53 a.C.) foi uma aliança política informal entre três políticos proeminentes na República Romana: Gnaeus Pompeius Magnus, Marcus Licinius Crassus e Gaius Julius Caesar. A Constituição republicana tinha muitos pontos de veto. Para contornar os obstáculos constitucionais e forçar os objetivos políticos dos três homens, eles forjaram uma aliança em segredo onde prometeram usar sua influência para se sustentarem. O \"triunvirato\" não era uma magistratura formal, nem conseguiu",
+   "depois": "O Primeiro Triunvirato (do fim de 60 a.C., aproximadamente, a 53 a.C.) foi uma aliança política informal entre três políticos proeminentes do fim da República Romana: Cneu Pompeu Magno, Marco Licínio Crasso e Caio Júlio César. A constituição republicana oferecia muitas possibilidades de veto. Para contornar os obstáculos constitucionais e impor seus objetivos políticos, os três firmaram em segredo uma aliança em que prometiam usar sua influência para se apoiar mutuamente. O \"triunvirato\" não era uma magistratura formal, nem alcançou",
+   "motivo": "data truncada; nomes em português"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/1",
+   "antes": "Inicialmente secreto, surgiu publicamente durante o primeiro consulado de César em 59 a.C. para empurrar a legislação para os três aliados. César garantiu a aprovação de uma lei agrária que ajudou a reassentar os veteranos de Pompeu, uma lei que ratificava os assentamentos de Pompeu após a Terceira Guerra Mitridática, e legislação sobre administração provincial e cobrança de impostos. César também foi colocado em um governo de longo prazo na Gália.",
+   "depois": "Inicialmente secreta, a aliança veio a público durante o primeiro consulado de César, em 59 a.C., quando ele fez aprovar leis em favor dos três aliados. César garantiu a aprovação de uma lei agrária que ajudou a assentar os veteranos de Pompeu, de uma lei que ratificava as medidas tomadas por Pompeu depois da Terceira Guerra Mitridática e de leis sobre a administração das províncias e a cobrança de impostos. César também recebeu o governo da Gália por um longo período.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/1",
+   "antes": "Alianças políticas em Roma reorganizaram para contrabalançar os três homens nos próximos anos.",
+   "depois": "Nos anos seguintes, as alianças políticas em Roma se reorganizaram para fazer contrapeso aos três homens.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/2",
+   "antes": "Pela força e com a ruptura política auxiliada por seus aliados, atrasaram as eleições consulares em 55 a.C. e intimidaram os comícios a eleger Pompeu e Crasso novamente como cônsules. O comando de César na Gália foi então renovado por mais cinco anos; comandos provinciais de ameixa colocaram Pompeu na Espanha e Crasso na Síria. Em meio a uma reação ainda mais forte contra o uso de força nua e caos",
+   "depois": "Com o uso da força e com a desordem política promovida por seus aliados, adiaram as eleições consulares de 55 a.C. e intimidaram os comícios para que elegessem de novo Pompeu e Crasso como cônsules. O comando de César na Gália foi então renovado por mais cinco anos, e cobiçados comandos provinciais couberam a Pompeu, na Hispânia, e a Crasso, na Síria. Em meio a uma reação ainda mais forte contra o uso da força bruta e do caos",
+   "motivo": "absurdo (\"ameixa\", \"força nua\")"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/3",
+   "antes": "da morte de Julia (filha de César e esposa de Pompeu). Pompeu, no entanto, se mudou para formar alianças para contrabalançar a influência de César após a morte de Crasso. Estes o atraíram lentamente para uma política de confronto com César. Deteriorando a confiança através de 50 a.C., juntamente com a influência de linha-dura anti-cesários catonianos em Pompeu, eventualmente empurrou César para uma rebelião aberta em janeiro de 49 a.C..",
+   "depois": "da morte de Júlia (filha de César e esposa de Pompeu). Pompeu, porém, passou a formar alianças para contrabalançar a influência de César depois da morte de Crasso. Essas alianças o levaram aos poucos a uma política de confronto com César. A deterioração da confiança ao longo de 50 a.C., somada à influência que os anticesarianos linha-dura, partidários de Catão, exerciam sobre Pompeu, acabou empurrando César para a rebelião aberta em janeiro de 49 a.C.",
+   "motivo": "frase sem sentido; falso cognato"
+  },
+  {
+   "id": "first-triumvirate",
+   "onde": "l/3",
+   "antes": "depois de Pompeu assumir um consulado único em 52 a.C.",
+   "depois": "depois de Pompeu assumir o consulado sem colega em 52 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/0",
+   "antes": "que enfatizaram a tradição artística do processo baseado no acaso sobre o produto acabado.",
+   "depois": "que privilegiavam o processo artístico, baseado no acaso, sobre o produto acabado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/0",
+   "antes": "um artista associado a Fluxus; e videoarte, pioneira pela primeira vez por Nam June Paik e Wolf Vostell.",
+   "depois": "um artista ligado ao Fluxus; e a videoarte, criada de forma pioneira por Nam June Paik e Wolf Vostell.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/1",
+   "antes": "Artistas da Fluxus produziram \"eventos\" de performance, que incluíam encenações de partituras, música sonora \"Neo-Dada\", e trabalhos",
+   "depois": "Os artistas do Fluxus produziram \"eventos\" de performance, que incluíam encenações de partituras, música de ruídos \"neodadaísta\" e trabalhos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/1",
+   "antes": "Muitos artistas da Fluxus compartilham sensibilidades anti-comerciais e anti-arte.",
+   "depois": "Muitos artistas do Fluxus tinham uma sensibilidade anticomercial e antiarte.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/1",
+   "antes": "Outra influência notável foram as readymades de Marcel Duchamp, um artista francês que era ativo em Dada (1916 -). George Maciunas, considerado o fundador desse movimento fluido, cunhou o nome Fluxus em 1961 para titular uma revista proposta.",
+   "depois": "Outra influência notável foram os readymades de Marcel Duchamp, artista francês ativo no dadaísmo (de 1916 a cerca de 1922). George Maciunas, considerado o fundador desse movimento fluido, cunhou o nome Fluxus em 1961 para dar título a uma revista que planejava.",
+   "motivo": "data truncada"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/2",
+   "antes": "Muitos artistas dos anos 60 participaram das atividades da Fluxus,",
+   "depois": "Muitos artistas dos anos 60 participaram das atividades do Fluxus,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/2",
+   "antes": "Adi Køpcke, Yoko Ono, Nam June Paik, Shigeko Kubota, La Monte Young, Mary Bauerme, Não só eram uma comunidade diversificada de colaboradores que se influenciavam, mas também eram, em grande parte, amigos. Eles coletivamente tinham o que eram, na época, idéias radicais sobre a arte e o papel da arte na sociedade. O fundador da Fluxus,",
+   "depois": "Addi Køpcke, Yoko Ono, Nam June Paik, Shigeko Kubota, La Monte Young, Mary Bauermeister, Joseph Byrd, Ben Patterson, Daniel Spoerri, Jackson Mac Low, Eric Andersen, Ken Friedman, Terry Riley e Wolf Vostell. Além de formarem uma comunidade diversificada de colaboradores que se influenciavam, eram, em grande parte, amigos. Juntos, tinham ideias que, na época, eram radicais sobre a arte e o papel da arte na sociedade. O fundador do Fluxus,",
+   "motivo": "lista cortada no meio"
+  },
+  {
+   "id": "fluxus",
+   "onde": "l/2",
+   "antes": "De acordo com a reputação que o Fluxus ganhou como um fórum de experimentação, alguns artistas do Fluxus vieram descrever o Fluxus como um laboratório.",
+   "depois": "Condizente com a fama de fórum de experimentação que ganhou, alguns de seus artistas passaram a descrever o Fluxus como um laboratório.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "franklin-pangborn",
+   "onde": "l/0",
+   "antes": "bem como nos filmes de W.C. Fields, International House, The Bank Dick, e Never Give a Sucker an Even Break. Por suas contribuições para filmes, ele recebeu uma estrela na Calçada da Fama de Hollywood em 1500 Vine Street postumamente em 8 de fevereiro de 1960.",
+   "depois": "e nos filmes de W. C. Fields *International House*, *The Bank Dick* e *Never Give a Sucker an Even Break*. Por sua contribuição ao cinema, recebeu postumamente, em 8 de fevereiro de 1960, uma estrela na Calçada da Fama de Hollywood, no número 1500 da Vine Street.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "franklin-pangborn",
+   "onde": "x/0/0",
+   "antes": "Pangborn nasceu em Newark, Nova Jersey, seus pais eram Benjamin F. Pangborn, um engenheiro, e Harriet E. Pangborn.",
+   "depois": "Pangborn nasceu em Newark, Nova Jersey, filho de Benjamin F. Pangborn, engenheiro, e de Harriet E. Pangborn.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "franklin-pangborn",
+   "onde": "x/0/0",
+   "antes": "com o 312o Regimento de Infantaria do Exército dos EUA na Europa e foi ferido e gaseado durante esse tempo.",
+   "depois": "no 312º Regimento de Infantaria do Exército dos EUA na Europa, onde foi ferido e atingido por gás.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "x/0/0",
+   "antes": "Sua beleza a viu apelidada de \"A Hedy Lamarr de Santa Mônica\".",
+   "depois": "Por sua beleza, ganhou o apelido de \"a Hedy Lamarr de Santa Mônica\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "x/1/0",
+   "antes": "A beleza de Russell a chamou a atenção da Paramount Pictures",
+   "depois": "A beleza de Russell chamou a atenção da Paramount Pictures",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "x/2/0",
+   "antes": "Russell foi emprestado por Andrew Stone para The Bachelor's Daughters (1946) na United Artists.",
+   "depois": "Russell foi emprestada a Andrew Stone para *The Bachelor's Daughters* (1946), da United Artists.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "x/3/h",
+   "antes": "Problemas legais.",
+   "depois": "Problemas na Justiça",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "x/3/0",
+   "antes": "Wayne e Russell negaram isso.",
+   "depois": "Os dois negaram.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gail-russell",
+   "onde": "f/Conhecido por",
+   "antes": "Os Inconvidados, Nossos Corações eram Jovens e Gays",
+   "depois": "The Uninvited, Our Hearts Were Young and Gay",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "t",
+   "antes": "Gaius Cassius Longinus",
+   "depois": "Caio Cássio Longino",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/0",
+   "antes": "Gaius Cassius Longinus (86 a.C.",
+   "depois": "Caio Cássio Longino (c. 86 a.C.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/0",
+   "antes": "Ele era o cunhado de Brutus, outro líder da conspiração. Ele comandou tropas com Brutus",
+   "depois": "Era cunhado de Bruto, outro líder da conspiração. Comandou tropas com Bruto",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/0",
+   "antes": "e morreu por suicídio depois de ser derrotado",
+   "depois": "e se suicidou depois de ser derrotado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/1",
+   "antes": "Cassius foi eleito tribuno dos plebeus em 49 a.C.. Ele se opôs a César, e eventualmente comandou uma frota contra ele durante a Guerra Civil de César: depois que César derrotou Pompeu na Batalha de Farsalo, César ultrapassou Cássio e o forçou a se render.",
+   "depois": "Cássio foi eleito tribuno da plebe em 49 a.C. Opôs-se a César e chegou a comandar uma frota contra ele durante a guerra civil: depois que César derrotou Pompeu na Batalha de Farsalo, alcançou Cássio e o forçou a se render.",
+   "motivo": "falso cognato (eventualmente)"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/1",
+   "antes": "Ele foi apoiado e feito governador pelo Senado. Mais tarde, ele e Brutus",
+   "depois": "Recebeu o apoio do Senado, que o nomeou governador. Mais tarde, ele e Bruto",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "l/2",
+   "antes": "Cassius seguiu os ensinamentos do filósofo Epicuro, embora os estudiosos debatem se essas crenças afetaram ou não sua vida política. Cassius é um personagem principal na peça de William Shakespeare Júlio César que retrata",
+   "depois": "Cássio seguia os ensinamentos do filósofo Epicuro, embora os estudiosos discutam se essas crenças afetaram ou não sua vida política. Cássio é um dos personagens principais da peça *Júlio César*, de William Shakespeare, que retrata",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "f/Nascimento",
+   "antes": "c. 86 BC",
+   "depois": "c. 86 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "f/Morte",
+   "antes": "3 October 42 BC (aged 44)",
+   "depois": "3 de outubro de 42 a.C. (44 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "gaius-cassius-longinus",
+   "onde": "f/Ocupação",
+   "antes": "Geral e político",
+   "depois": "General e político",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gens",
+   "onde": "l/0",
+   "antes": "uma gens (ou: gens) era uma família composta por indivíduos que compartilhavam o mesmo nome gentilicium",
+   "depois": "uma gens (plural: gentes) era uma família composta por indivíduos que compartilhavam o mesmo nomen gentilicium",
+   "motivo": "lixo"
+  },
+  {
+   "id": "gens",
+   "onde": "l/0",
+   "antes": "era chamado de stipps (: stippes). Por exemplo, em nome de Marcus Tullius Cicero, Tullius é o nome gentilicium,",
+   "depois": "era chamado de stirps (plural: stirpes). Por exemplo, no nome Marcus Tullius Cicero (Marco Túlio Cícero), Tullius é o nomen gentilicium,",
+   "motivo": "grafia errada; lixo"
+  },
+  {
+   "id": "gens",
+   "onde": "l/1",
+   "antes": "Certos gens eram classificados como patrícios, outros como plebeus;",
+   "depois": "Certas gentes eram classificadas como patrícias, outras como plebeias;",
+   "motivo": "concordância"
+  },
+  {
+   "id": "glenda-farrell",
+   "onde": "l/1",
+   "antes": "Uma assinatura 1930 Warner Bros. estrela, Farrell apareceu em filmes como Little Caesar (1931), Eu sou um fugitivo de uma cadeia Gang (1932), Mistério do Museu de Cera (1933) e Lady for a Day (1933).",
+   "depois": "Estrela típica da Warner Bros. nos anos 1930, Farrell apareceu em filmes como *Little Caesar* (1931), *I Am a Fugitive from a Chain Gang* (1932), *Mystery of the Wax Museum* (1933) e *Lady for a Day* (1933).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "gymnasium-ancient-greece",
+   "onde": "l/0",
+   "antes": "que significa \"nu\" ou \"nude\".",
+   "depois": "que significa \"nu\".",
+   "motivo": "repetição"
+  },
+  {
+   "id": "gymnasium-ancient-greece",
+   "onde": "l/1",
+   "antes": "Os atletas competiam nus, uma prática que se dizia encorajar a apreciação estética do corpo masculino, e ser um tributo aos deuses. Ginásio e palaestrae (escolas de luta) estavam sob a proteção e patrocínio de Heracles,",
+   "depois": "Os atletas competiam nus, prática que, segundo se dizia, estimulava a apreciação estética do corpo masculino e era um tributo aos deuses. Os ginásios e as palestras (escolas de luta) estavam sob a proteção e o patrocínio de Héracles,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gymnasium-ancient-greece",
+   "onde": "x/0/0",
+   "antes": "A palavra ginásio é a latinização do substantivo grego é (ginásio), \"lugar público para exercícios físicos; área de exercício\", em pl. \"exercícios corporais\" e geralmente \"escola\", que por sua vez é derivado do adjetivo grego comum é (gymnos) que significa \"nu\" ou \"nude\", por meio do verbo relacionado é (gymnazo), cujo significado é \"treinar nu\", \"treinar em exercício ginástico\", geralmente \"treinar, exercitar\". O verbo tinha esse significado porque os atletas se despiram em vestiários chamados apoditeria e treinaram nus, esfregando seus corpos com azeite e depois limpando com o estribo. Historicamente, o ginásio era usado para exercícios, banhos comunais (thermae), e mais tarde atividades acadêmicas e filosóficas. O ginasta do substantivo inglês, registrado pela primeira vez em 1594, é formado a partir do grego é (gymnastēs), mas em grego esta palavra significa \"treinador\", não \"atleta\". A palaestra era a parte do ginásio dedicada ao wrestling, boxe e jogos de bola.",
+   "depois": "A palavra ginásio é a latinização do substantivo grego gymnasion, \"lugar público para exercícios físicos\", no plural \"exercícios corporais\" e, de modo geral, \"escola\". Esse substantivo deriva do adjetivo grego comum gymnos, que significa \"nu\", por meio do verbo gymnazo, cujo significado é \"treinar nu\" e, de modo geral, \"treinar, exercitar\". O verbo tinha esse sentido porque os atletas se despiam em vestiários chamados apoditeria e treinavam nus, esfregando o corpo com azeite e depois raspando-o com o estrígil. Historicamente, o ginásio era usado para exercícios, banhos coletivos (thermae) e, mais tarde, atividades acadêmicas e filosóficas. A palavra inglesa gymnast (ginasta), registrada pela primeira vez em 1594, vem do grego gymnastēs, mas em grego essa palavra significa \"treinador\", não \"atleta\". A palestra era a parte do ginásio dedicada à luta, ao boxe e aos jogos de bola.",
+   "motivo": "lixo (\"é\"), absurdo (\"estribo\" por estrígil)"
+  },
+  {
+   "id": "harry-morgan",
+   "onde": "l/0",
+   "antes": "Harry Morgan (Bratsberg, 10 de abril",
+   "depois": "Harry Morgan (nascido Harry Bratsberg; 10 de abril",
+   "motivo": "lixo"
+  },
+  {
+   "id": "harry-morgan",
+   "onde": "l/0",
+   "antes": "Pete Porter em ambos dezembro Bride (1954-1959) e Pete e Gladys (1960-1962);",
+   "depois": "Pete Porter em *December Bride* (1954–1959) e em *Pete and Gladys* (1960–1962);",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "harry-morgan",
+   "onde": "l/0",
+   "antes": "e seu papel principal como o coronel",
+   "depois": "e, o mais famoso, o coronel",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harry-morgan",
+   "onde": "l/0",
+   "antes": "Morgan também apareceu como um jogador de apoio em mais de 100 filmes.",
+   "depois": "Morgan também atuou como coadjuvante em mais de 100 filmes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "harry-morgan",
+   "onde": "x/0/0",
+   "antes": "Morgan fez sua estréia na tela (originalmente usando o nome \"Henry Morgan\") no filme de 1942, \"To the Shores of Tripoli\". Seu nome de tela mais tarde se tornou \"Henry 'Harry' Morgan\" e, eventualmente, Harry Morgan, para deter a confusão com o humorista popular de mesmo nome.",
+   "depois": "Morgan estreou no cinema (usando de início o nome \"Henry Morgan\") no filme *To the Shores of Tripoli*, de 1942. Mais tarde, seu nome artístico passou a ser \"Henry 'Harry' Morgan\" e, por fim, Harry Morgan, para evitar confusão com o popular humorista de mesmo nome.",
+   "motivo": "falso cognato (eventualmente)"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/0",
+   "antes": "é uma coleção romana de biografias",
+   "depois": "é uma coleção romana tardia de biografias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/0",
+   "antes": "Supostamente modelado no trabalho similar de Suetônio, Os Doze Césares, ele se apresenta como uma compilação de obras de seis autores diferentes, coletivamente conhecidos como os Scriptores Historiae Augustae, escritos durante os reinados",
+   "depois": "Supostamente inspirada na obra semelhante de Suetônio, *A Vida dos Doze Césares*, ela se apresenta como uma compilação de obras de seis autores diferentes, conhecidos em conjunto como Scriptores Historiae Augustae, que a teriam escrito durante os reinados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/0",
+   "antes": "A coleção, como existente, compreende trinta biografias, a maioria das quais contém a vida de um único imperador, mas algumas incluem um grupo de dois ou mais, agrupados apenas porque esses imperadores eram semelhantes ou contemporâneos.",
+   "depois": "A coleção, tal como chegou até nós, compreende trinta biografias, a maioria dedicada a um único imperador; algumas, porém, reúnem dois ou mais, agrupados apenas por serem semelhantes ou contemporâneos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/1",
+   "antes": "A verdadeira autoria do trabalho, sua data real, sua confiabilidade e seu propósito têm sido assuntos para controvérsia por historiadores e estudiosos desde Hermann Dessau, em 1889, rejeitou tanto a data e a autoria como indicado no manuscrito. Os principais problemas incluem a natureza das fontes que ele usou, e quanto do conteúdo é pura ficção. Por exemplo, a coleção contém cerca de 150 documentos,",
+   "depois": "A verdadeira autoria da obra, sua data real, sua confiabilidade e seu propósito são objeto de controvérsia entre historiadores e estudiosos desde que Hermann Dessau, em 1889, rejeitou a data e a autoria indicadas no manuscrito. Os principais problemas incluem a natureza das fontes usadas e quanto do conteúdo é pura ficção. Por exemplo, a coleção contém ao todo cerca de 150 supostos documentos,",
+   "motivo": "frase truncada; \"supostos\" (alleged)"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/2",
+   "antes": "Na segunda década do século XXI,",
+   "depois": "Na segunda década do século 21,",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "l/2",
+   "antes": "que escreveu no final do século IV ou início do século V, que estava interessado em misturar questões contemporâneas (políticas, religiosas e sociais) na vida dos imperadores do século III. Há consenso adicional de que o autor usou os elementos fictícios da obra para destacar referências a outras obras publicadas, como Cícero e Amiano Marcelino, em um jogo alegórico complexo. Apesar dos enigmas, é o único relato contínuo em latim durante grande parte de seu período e assim está sendo continuamente reavaliado. Historiadores modernos hesitam em abandoná-lo, pois o livro é possivelmente uma fonte de informação única, além de sua falta de confiabilidade geral.",
+   "depois": "que escreveu no fim do século 4 ou no início do século 5 e que se interessava em misturar questões de seu tempo (políticas, religiosas e sociais) às vidas dos imperadores do século 3. Há também consenso de que o autor usou os elementos fictícios da obra para fazer alusões a obras de outros autores, como Cícero e Amiano Marcelino, num complexo jogo alegórico. Apesar dos enigmas, é o único relato contínuo em latim sobre grande parte do período que cobre, e por isso vem sendo constantemente reavaliado. Os historiadores modernos hesitam em abandoná-lo, pois o livro é possivelmente uma fonte de informação única, apesar de sua falta geral de confiabilidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "f/Autor",
+   "antes": "Disputed",
+   "depois": "Discutido",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "historia-augusta",
+   "onde": "f/Publicação",
+   "antes": "Disputed, possibly 4th century AD",
+   "depois": "Discutida; possivelmente século 4 d.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "l/0",
+   "antes": "usada na Ilíada e Odisséia, tradicionalmente atribuída a Homero, e os Hinos homéricos.",
+   "depois": "usada na *Ilíada* e na *Odisseia*, tradicionalmente atribuídas a Homero, e nos *Hinos homéricos*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "l/0",
+   "antes": "algumas do dialeto Arcadocypriot,",
+   "depois": "algumas do dialeto arcado-cipriota,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "l/0",
+   "antes": "Mais tarde, foi nomeado Epic Grego porque foi usado como a linguagem da poesia épica, tipicamente em hexâmetro dactilo, por poetas como Hesíodo e Teógnis de Megara. Algumas composições em grego épico datam do século V dC, e só caiu fora de uso no final da antiguidade clássica.",
+   "depois": "Mais tarde, passou a ser chamado de grego épico, porque foi usado como a língua da poesia épica, em geral em hexâmetro datílico, por poetas como Hesíodo e Teógnis de Mégara. Algumas composições em grego épico datam até do século 5 d.C., e ele só caiu em desuso no fim da Antiguidade clássica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "x/1/0",
+   "antes": "Grego homérico é como grego jônico, e ao contrário do ático clássico, em mudar quase todos os casos de longo é para é.",
+   "depois": "O grego homérico, como o jônico e ao contrário do ático clássico, transforma em η (ē) quase todos os casos de ᾱ (ā) longo.",
+   "motivo": "lixo (\"é\" no lugar de letras gregas)"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "x/1/1",
+   "antes": "Exceções incluem substantivos como é (\"uma deusa\"), e o plural genitivo de substantivos de primeira declinação e o singular genitivo de substantivos masculinos de primeira declinação. Por exemplo, é (\"deusas\") e é (\"do filho de Atreus\").",
+   "depois": "As exceções incluem substantivos como θεᾱ́ (\"deusa\"), o genitivo plural dos substantivos da primeira declinação e o genitivo singular dos substantivos masculinos da primeira declinação. Por exemplo, θεᾱ́ων (\"das deusas\") e Ἀτρεΐδᾱο (\"do filho de Atreu\").",
+   "motivo": "lixo (\"é\" no lugar de palavras gregas)"
+  },
+  {
+   "id": "homeric-greek",
+   "onde": "x/2/0",
+   "antes": "Na maioria das circunstâncias, o grego homérico não tinha um artigo verdadeiro e definido. é, é, é e suas formas inflexíveis ocorrem, mas elas são de origem e geralmente usadas como pronomes demonstrativos.",
+   "depois": "Na maioria das circunstâncias, o grego homérico não dispunha de um verdadeiro artigo definido. As formas ὁ, ἡ, τό e suas flexões ocorrem, mas, na origem e no uso mais comum, são pronomes demonstrativos.",
+   "motivo": "lixo; frase sem sentido"
+  },
+  {
+   "id": "hoplite",
+   "onde": "t",
+   "antes": "Hoplite",
+   "depois": "Hoplita",
+   "motivo": "termo em português"
+  },
+  {
+   "id": "hoplite",
+   "onde": "l/0",
+   "antes": "Soldados hoplites usaram a formação de falange para serem eficazes na guerra com menos soldados. A formação desencorajou os soldados de agirem sozinhos, pois isso comprometeria a formação e minimizaria suas forças. Os hoplitas eram principalmente cidadãos livres - fazendeiros e artesãos proprietários - que podiam pagar um terno de armadura de linho ou bronze e armas (estimado em um terço a metade de sua população adulta masculina). Alguns estados mantiveram uma pequena unidade profissional de elite, conhecida como epilektoi ou logades ('os escolhidos'), porque foram escolhidos da infantaria cidadã regular. Estes existiam às vezes",
+   "depois": "Os hoplitas usavam a formação em falange para serem eficazes na guerra com menos soldados. A formação desestimulava os soldados de agir sozinhos, pois isso comprometeria a formação e reduziria sua força. Os hoplitas eram principalmente cidadãos livres — agricultores e artesãos com propriedades — que podiam pagar uma armadura de linho ou de bronze e as armas (estima-se que fossem de um terço à metade da população masculina adulta). Alguns Estados mantinham uma pequena unidade profissional de elite, conhecida como epilektoi ou logades (\"os escolhidos\"), porque seus membros eram escolhidos entre a infantaria cidadã regular. Essas unidades existiram em certas épocas",
+   "motivo": "absurdo (\"terno de armadura\")"
+  },
+  {
+   "id": "hoplite",
+   "onde": "l/1",
+   "antes": "No século VIII a.C., os exércitos gregos começaram a adotar a formação da falange. A formação provou ser bem sucedida em derrotar os persas quando empregados pelos atenienses",
+   "depois": "No século 8 a.C., os exércitos gregos começaram a adotar a formação em falange. A formação mostrou-se eficaz para derrotar os persas quando empregada pelos atenienses",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hoplite",
+   "onde": "l/1",
+   "antes": "na Batalha de Plataea em 479 a.C.",
+   "depois": "na Batalha de Plateias, em 479 a.C.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "hoplite",
+   "onde": "l/2",
+   "antes": "A palavra hoplite (em grego: hoplít Às; pl. hoplĩtai) deriva do hoplon (: hoplon; plural hoppla), referindo-se ao equipamento do hoplite. No Exército Helénico moderno, a palavra hoplite (em grego: oplít Às) é usada para se referir a um soldado de infantaria.",
+   "depois": "A palavra hoplita (em grego, hoplítēs; plural, hoplĩtai) deriva de hoplon (ὅπλον; plural, hopla), que designa o equipamento do hoplita. No Exército grego atual, a palavra é usada para designar o soldado de infantaria comum.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "i-am-a-fugitive-from-a-chain-gang",
+   "onde": "l/0",
+   "antes": "Eu sou um fugitivo de uma gangue de cadeia é um filme americano de 1932 pré-codinome tragédia crime dirigido por Mervyn LeRoy e estrelado por Paul Muni como um homem condenado em uma gangue de cadeia que escapa para Chicago.",
+   "depois": "*I Am a Fugitive from a Chain Gang* é uma tragédia policial americana de 1932, da era pré-Código, dirigida por Mervyn LeRoy e estrelada por Paul Muni no papel de um homem condenado a trabalhos forçados numa turma de presos acorrentados (chain gang), que foge para Chicago.",
+   "motivo": "frase sem sentido (\"pré-codinome\")"
+  },
+  {
+   "id": "i-am-a-fugitive-from-a-chain-gang",
+   "onde": "l/1",
+   "antes": "O filme foi escrito por Howard J. Green e Brown Holmes da autobiografia de Robert Elliott Burns, de 1932, de um nome semelhante, Eu Sou um Fugitivo de uma Gangue de Cadeia da Geórgia!, originalmente serializada na revista True Detective.",
+   "depois": "O roteiro, de Howard J. Green e Brown Holmes, baseia-se na autobiografia de Robert Elliott Burns, de 1932, de título parecido, *I Am a Fugitive from a Georgia Chain Gang!*, publicada originalmente em capítulos na revista *True Detective*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-am-a-fugitive-from-a-chain-gang",
+   "onde": "x/0/0",
+   "antes": "Sua mãe e seu irmão acham que Allen deveria ser grato por um trabalho tedioso que seu ex-empregador ofereceu a ele. Quando ele anuncia que quer trabalhar na construção e melhorar a sociedade como engenheiro, seu irmão fica indignado, mas sua mãe lamentavelmente aceita suas ambições.",
+   "depois": "A mãe e o irmão acham que Allen deveria ficar grato pelo emprego tedioso que o antigo patrão lhe oferece. Quando ele anuncia que quer trabalhar com construção e melhorar a sociedade como engenheiro, o irmão fica indignado, mas a mãe, a contragosto, aceita suas ambições.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-am-a-fugitive-from-a-chain-gang",
+   "onde": "f/Roteiro",
+   "antes": "Howard J. Green Brown Holmes",
+   "depois": "Howard J. Green, Brown Holmes",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "i-am-a-fugitive-from-a-chain-gang",
+   "onde": "f/Elenco",
+   "antes": "Paul Muni Glenda Farrell Helen Vinson Noel Francis",
+   "depois": "Paul Muni, Glenda Farrell, Helen Vinson, Noel Francis",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "interpretatio-graeca",
+   "onde": "l/0",
+   "antes": ", ou \"interpretação por meio de [modelos] gregos\", refere-se à tendência dos gregos antigos para identificar",
+   "depois": "*Interpretatio graeca* (em latim, \"tradução grega\"), ou \"interpretação por meio de [modelos] gregos\", refere-se à tendência dos gregos antigos de identificar",
+   "motivo": "frase cortada no início"
+  },
+  {
+   "id": "interpretatio-graeca",
+   "onde": "l/2",
+   "antes": "Interpretatio Romana é um discurso comparativo em referência à antiga religião romana e mito, como na formação de uma religião galo-romana distinta.",
+   "depois": "A *interpretatio romana* é um discurso comparativo que toma como referência a religião e a mitologia romanas antigas, como na formação de uma religião galo-romana própria.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "interpretatio-graeca",
+   "onde": "l/4",
+   "antes": "Este personagem faz uma divindade comparável",
+   "depois": "Esse caráter torna uma divindade comparável",
+   "motivo": "falso cognato (character = caráter)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "coptic-orthodox-church",
+  "cyd-charisse",
+  "dacia",
+  "dan-duryea",
+  "david-butler",
+  "deme",
+  "eddie-albert",
+  "edmund-gwenn",
+  "eleanor-parker",
+  "esther-ralston",
+  "fay-wray",
+  "first-triumvirate",
+  "fluxus",
+  "franklin-pangborn",
+  "gail-russell",
+  "gaius-cassius-longinus",
+  "gens",
+  "glenda-farrell",
+  "gymnasium-ancient-greece",
+  "harry-morgan",
+  "historia-augusta",
+  "homeric-greek",
+  "hoplite",
+  "i-am-a-fugitive-from-a-chain-gang",
+  "interpretatio-graeca"
+ ]
+}

@@ -1,0 +1,1446 @@
+{
+ "edicoes": [
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "l/0",
+   "antes": "O acordo de cavalheiros é um filme de drama americano",
+   "depois": "*A Luz É para Todos* (*Gentleman's Agreement*) é um filme dramático americano",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "l/0",
+   "antes": "para pesquisar uma exposição sobre o anti-semitismo generalizado em Nova York e as comunidades afluentes de Nova Canaã e Darien, Connecticut. Foi indicado para oito Oscars",
+   "depois": "para escrever uma reportagem-denúncia sobre o antissemitismo disseminado em Nova York e nas ricas cidades de New Canaan e Darien, em Connecticut. Foi indicado a oito Oscars",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "l/1",
+   "antes": "O filme era controverso em sua época, assim como um filme semelhante sobre o mesmo assunto, Crossfire, que foi lançado no mesmo ano (embora esse filme fosse originalmente uma história sobre homofobia, depois alterado para anti-semitismo).",
+   "depois": "O filme causou polêmica em sua época, assim como outro filme sobre o mesmo tema lançado no mesmo ano, *Crossfire* (cuja história tratava originalmente de homofobia, tema depois trocado por antissemitismo).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "x/0/0",
+   "antes": "que pede a Green, um gentio, para escrever um artigo sobre anti-semitismo. No começo, ele não está entusiasmado com a história.",
+   "depois": "que pede a Green, que não é judeu, um artigo sobre antissemitismo. No começo, ele não se entusiasma com a ideia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "f/Roteiro",
+   "antes": "Moss Hart, Elia Kazan (screenplay revision) (uncredited)",
+   "depois": "Moss Hart; Elia Kazan (revisão do roteiro, sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "george-e-stone",
+   "onde": "x/0/0",
+   "antes": "em Łódź, Congresso da Polônia, em uma família judaica. Ele partiu do Porto de Hamburgo, Alemanha, como passageiro de direção a bordo do Presidente Grant, que chegou",
+   "depois": "em Łódź, na Polônia do Congresso, numa família judia. Partiu do porto de Hamburgo, na Alemanha, como passageiro de terceira classe a bordo do navio *President Grant*, que chegou",
+   "motivo": "steerage = terceira classe"
+  },
+  {
+   "id": "george-e-stone",
+   "onde": "x/1/0",
+   "antes": "Ao longo de sua carreira, Stone foi marginalizado pela doença. Em 1936, ele teve pneumonia e perdeu um papel no cinema. Mais tarde, doenças o forçaram a perder o primeiro e o último dos filmes de Boston Blackie. No início dos anos 50, ele começou a perder a visão a ponto de quase total cegueira em ambos os olhos.",
+   "depois": "Ao longo da carreira, Stone foi várias vezes afastado por problemas de saúde. Em 1936, teve pneumonia e perdeu um papel no cinema. Mais tarde, doenças o impediram de participar do primeiro e do último filme da série Boston Blackie. No início dos anos 1950, começou a perder a visão, até ficar quase cego dos dois olhos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-e-stone",
+   "onde": "x/1/0",
+   "antes": "Em 1958, ele foi submetido a uma cirurgia para salvar a visão. Na verdade, sua visão era tão limitada pelo tempo que ele interpretou o funcionário da corte em Perry Mason que ele teve que ser conduzido ao redor do set por seus colegas de elenco.",
+   "depois": "Em 1958, passou por uma cirurgia para tentar salvar a visão. Quando interpretou o escrivão do tribunal na série *Perry Mason*, enxergava tão pouco que os colegas de elenco tinham de conduzi-lo pelo set.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "george-e-stone",
+   "onde": "f/Local de nascimento",
+   "antes": "Congresso Polônia",
+   "depois": "Polônia do Congresso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "t",
+   "antes": "Idade de ouro da animação americana",
+   "depois": "Era de ouro da animação americana",
+   "motivo": "coerência com o texto"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/0",
+   "antes": "quando curtas de desenhos animados teatrais perderam terreno para o novo meio de televisão. Mídia animada de depois da era de ouro, especialmente na televisão, foram produzidos em orçamentos mais baratos e com técnicas mais limitadas a partir do final dos anos 1950. Além disso, a história da animação tornou-se muito importante artisticamente nos Estados Unidos.",
+   "depois": "quando os curtas de animação exibidos nos cinemas perderam terreno para a televisão, então uma novidade. A partir do fim dos anos 1950, as animações posteriores à era de ouro, sobretudo as da televisão, foram feitas com orçamentos menores e técnicas mais limitadas. Além disso, a animação ganhou grande importância artística nos Estados Unidos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/2",
+   "antes": "a animação teatral após a idade de ouro",
+   "depois": "a animação para cinema posterior à era de ouro",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/3",
+   "antes": "principalmente com os filmes da era Walt da Disney, que vão desde Branca de Neve e os Sete Anões de 1937 e Pinóquio de 1940 até O Livro da Selva de 1967 e Os Aristocratas de 1970 (últimos filmes de animação produzidos antes da morte de Walt Disney em 1966). Durante este período, vários filmes de ação ao vivo incorporaram animação,",
+   "depois": "principalmente com os filmes da Disney feitos no tempo de Walt Disney, de *Branca de Neve e os Sete Anões* (1937) e *Pinóquio* (1940) até *The Jungle Book* (1967) e *The Aristocats* (1970), estes os últimos longas de animação produzidos ainda em vida de Walt Disney, que morreu em 1966. No mesmo período, vários filmes com atores incluíram trechos de animação,",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/3",
+   "antes": "A Besta de 20.000 Fathoms (1953), Eles! (1954), Hansel e Gretel: Uma Ópera Fantasia (1954), 20.000 Ligas Submarinas (1954), Planeta Proibido (1956), A 7a Viagem de Sinbad (1958), Jason e os Argonautas (1963), Viagem Fantástica (1966) e 2001: Uma Odisséia no Espaço (1968)",
+   "depois": "*The Beast from 20,000 Fathoms* (1953), *Them!* (1954), *Hansel and Gretel: An Opera Fantasy* (1954), *20.000 Léguas Submarinas* (1954), *Planeta Proibido* (1956), *The 7th Voyage of Sinbad* (1958), *Jason and the Argonauts* (1963), *Viagem Fantástica* (1966) e *2001: Uma Odisseia no Espaço* (1968)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/4",
+   "antes": "Telecomics (a primeira série animada transmitida em 1949)",
+   "depois": "*Telecomics* (a primeira série animada da TV, de 1949)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/4",
+   "antes": "No entanto, vários autores incluem a primeira série animada de Hanna-Barbera até 1962 como parte da era de ouro, com shows como",
+   "depois": "No entanto, vários autores incluem na era de ouro as primeiras séries animadas da Hanna-Barbera, até 1962, com programas como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/4",
+   "antes": "Huckleberry Hound se tornou a primeira série animada a ganhar um Emmy Award (para o Programa Infantil de Destaque).",
+   "depois": "*Huckleberry Hound* foi a primeira série animada a ganhar um Emmy (na categoria de melhor programa infantil).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "f/Cor",
+   "antes": "ffff99",
+   "depois": "",
+   "motivo": "resto de código"
+  },
+  {
+   "id": "herbert-brenon",
+   "onde": "l/0",
+   "antes": "irlandês durante a era dos filmes mudos até 1940. Brenon estava entre os primeiros cineastas que, antes do surgimento da produção de filmes corporativos, era um verdadeiro \"autógrafo\", controlando praticamente todos os componentes criativos e técnicos na elaboração de suas fotos.",
+   "depois": "irlandês, ativo da era do cinema mudo até 1940. Brenon esteve entre os primeiros cineastas que, antes do surgimento da produção industrial dos grandes estúdios, eram verdadeiros \"autores\", controlando praticamente todos os aspectos criativos e técnicos de seus filmes.",
+   "motivo": "auteur = autor; pictures = filmes"
+  },
+  {
+   "id": "herbert-brenon",
+   "onde": "l/1",
+   "antes": "por suas invenções cinematográficas, muitas vezes espetaculares. Entre seus filmes mais notáveis estão A Filha de Netuno (1914), Peter Pan (1925), Um Beijo pela Cinderela (1925), e a versão original do filme Beau Geste (1926).",
+   "depois": "por suas criações cinematográficas, muitas vezes espetaculares. Entre seus filmes mais notáveis estão *Neptune's Daughter* (1914), *Peter Pan* (1925), *A Kiss for Cinderella* (1925) e a primeira versão de *Beau Geste* (1926).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "herbert-brenon",
+   "onde": "f/Cônjuge",
+   "antes": "Helen Oberg (m. 1904–1955; her death)",
+   "depois": "Helen Oberg (casados de 1904 até a morte dela, em 1955)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "l/0",
+   "antes": "Baetica foi delimitada a oeste pela Lusitania, e a nordeste pela Tarraconensis. Baetica permaneceu uma das divisões básicas da Hispânia sob os visigodos.",
+   "depois": "Limitava-se a oeste com a Lusitânia e a nordeste com a Tarraconense. A Bética continuou a ser uma das divisões básicas da Hispânia sob os visigodos.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "l/0",
+   "antes": "na Hispania (a Península Ibérica)",
+   "depois": "na Hispânia (a Península Ibérica)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "x/0/0",
+   "antes": "Em latim, Baetica é uma forma adjetiva de Baetis, o nome romano para o rio Guadalquivir",
+   "depois": "Em latim, *Baetica* é o adjetivo derivado de *Baetis*, o nome romano do rio Guadalquivir",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "x/1/0",
+   "antes": "A província era governada por um procônsul que antes era pretor.",
+   "depois": "A província era governada por um procônsul que já tinha sido pretor.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "f/Capital",
+   "antes": "Corduba",
+   "depois": "Córduba (atual Córdoba)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "holmes-herbert",
+   "onde": "x/0/0",
+   "antes": "Hebert nasceu Horace Edward Jenner, (algumas fontes dão Edward Sanger) o primeiro filho de Edward Henry Jenner (nome artístico Ned Herbert), que trabalhou como ator e comediante no teatro britânico. Ele emigrou para os Estados Unidos em 1912.",
+   "depois": "Herbert nasceu Horace Edward Jenner (algumas fontes dizem Edward Sanger), primeiro filho de Edward Henry Jenner (nome artístico Ned Herbert), ator e comediante do teatro britânico. Holmes Herbert emigrou para os Estados Unidos em 1912.",
+   "motivo": "nome errado; pontuação"
+  },
+  {
+   "id": "holmes-herbert",
+   "onde": "x/1/0",
+   "antes": "começando com papéis de liderança durante a era silenciosa. Sem diálogo audível, Herbert podia tocar nacionalidades diferentes, assim como seus contemporâneos como Wyndham Standing, mas quando os filmes de som chegaram, seus acentuados sotaques britânicos foram revelados.",
+   "depois": "começando com papéis de protagonista na era do cinema mudo. Sem diálogo audível, Herbert podia interpretar personagens de várias nacionalidades, como contemporâneos seus, entre eles Wyndham Standing; mas, com a chegada do cinema falado, seu forte sotaque britânico ficou evidente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "holmes-herbert",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "holmes-herbert",
+   "onde": "f/Cônjuge",
+   "antes": "Elinor Kershaw Ince (m. 19??; div. 19??) Beryl Mercer (m. 1909; div. 19??) Agnes Bartholomew (m. 19??; d. 1955)",
+   "depois": "Beryl Mercer, Elinor Kershaw Ince, Agnes Bartholomew",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/0",
+   "antes": "nas peças Os Gregos Tinham uma Palavra para Ele (1930) de Zoe Akins e Loco (1946)",
+   "depois": "nas peças *The Greeks Had a Word for It* (1930), de Zoe Akins, e *Loco* (1946),",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/1",
+   "antes": "como três modelos da moda de Manhattan, junto com David Wayne, Rory Calhoun, Cameron Mitchell e William Powell como suas marcas ricas.",
+   "depois": "como três modelos de Manhattan, e David Wayne, Rory Calhoun, Cameron Mitchell e William Powell como os ricaços que elas tentam fisgar.",
+   "motivo": "marks = alvos"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/2",
+   "antes": "a ser filmado no novo processo de som em widescreen CinemaScope, embora tenha sido o segundo filme CinemaScope lançado pela Fox após o filme épico bíblico The Robe (também 1953). Foi também o primeiro filme colorido e CinemaScope já exibido na televisão do horário nobre (embora escalonado e escaneado) quando foi apresentado como o primeiro filme na NBC's Saturday Night at the Movies em 23 de setembro de 1961.",
+   "depois": "a ser filmado no novo processo de tela larga CinemaScope, embora tenha sido o segundo filme em CinemaScope lançado pela Fox, depois do épico bíblico *The Robe* (também de 1953). Foi também o primeiro filme em cores e em CinemaScope exibido no horário nobre da televisão (embora com a imagem cortada nas laterais para caber na tela), como o primeiro filme do programa *Saturday Night at the Movies*, da NBC, em 23 de setembro de 1961.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "f/Música",
+   "antes": "Alfred Newman (direction), Cyril Mockridge (incidental music)",
+   "depois": "Alfred Newman (direção musical), Cyril Mockridge (música incidental)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "hugh-herbert",
+   "onde": "l/0",
+   "antes": "escreveu mais de 150 peças e esboços.",
+   "depois": "escreveu mais de 150 peças e esquetes.",
+   "motivo": "sketches = esquetes"
+  },
+  {
+   "id": "hugh-herbert",
+   "onde": "x/0/0",
+   "antes": "como um velho hebraico patético.",
+   "depois": "como um velho judeu patético.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hugh-herbert",
+   "onde": "x/1/0",
+   "antes": "Herbert tem uma estrela na 6251 Hollywood Boulevard na Calçada da Fama de Hollywood. Foi dedicado em 8 de fevereiro de 1960.",
+   "depois": "Herbert tem uma estrela na Calçada da Fama de Hollywood, no número 6251 do Hollywood Boulevard, inaugurada em 8 de fevereiro de 1960.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-palance",
+   "onde": "l/0",
+   "antes": "Ele ganhou estrelato por seus retratos masculinos de homens em neo-noirs, dramas de crime e westerns. Ele atuou no palco e na tela ganhando um Oscar, um Globo de Ouro e um Emmy Primetime Award.",
+   "depois": "Tornou-se astro interpretando tipos durões em filmes neo-noir, dramas policiais e faroestes. Trabalhou no teatro, no cinema e na televisão e ganhou um Oscar, um Globo de Ouro e um Emmy.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jack-palance",
+   "onde": "l/1",
+   "antes": "Ele fez sua estréia no cinema em Pânico nas Ruas de Elia Kazan (1950). Ele foi indicado a três Oscars, todos de Melhor Ator Coadjuvante, por seus papéis em Sudden Fear (1952) e Shane (1953), e ganhando quase 40 anos depois por City Slickers (1991).",
+   "depois": "Estreou no cinema em *Pânico nas Ruas* (1950), de Elia Kazan. Foi indicado três vezes ao Oscar de melhor ator coadjuvante: por *Sudden Fear* (1952) e *Shane* (1953) e, quase 40 anos depois, por *City Slickers* (1991), com o qual ganhou o prêmio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-palance",
+   "onde": "l/2",
+   "antes": "Começando no final dos anos 1950, ele trabalharia extensivamente na Europa, notavelmente em uma virada memorável como um carismático, mas corruptor magnata de Hollywood em Contempt de Jean-Luc Godard (1963).",
+   "depois": "A partir do fim dos anos 1950, trabalhou muito na Europa, com destaque para o papel memorável de um magnata de Hollywood carismático e corruptor em *Le Mépris* (1963), de Jean-Luc Godard.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jack-palance",
+   "onde": "l/3",
+   "antes": "Na televisão, ele ganhou o Emmy Award Primetime de Melhor Performance Single por um ator para o Playhouse 90 teleplay Requiem for a Heavyweight (1957). Ele também interpretou o personagem-título no filme de TV Bram Stoker Drácula (1973). Ele apresentou Ripley's Believe It or Not! (19821986).",
+   "depois": "Na televisão, ganhou o Emmy de melhor atuação individual de ator pelo teleteatro *Requiem for a Heavyweight* (1957), da série *Playhouse 90*. Também fez o papel-título no telefilme *Bram Stoker's Dracula* (1973). Apresentou o programa *Ripley's Believe It or Not!* (1982–1986).",
+   "motivo": "data grudada; inglês"
+  },
+  {
+   "id": "jack-palance",
+   "onde": "f/Local de nascimento",
+   "antes": "Minas de Lattimer",
+   "depois": "Lattimer Mines",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "jack-pickford",
+   "onde": "l/1",
+   "antes": "Depois que o pai morreu, as três crianças de Pickford começaram a trabalhar como atores infantis no palco.",
+   "depois": "Depois da morte do pai, os três irmãos Pickford começaram a trabalhar no teatro como atores mirins.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-pickford",
+   "onde": "l/1",
+   "antes": "Enquanto Jack apareceu em vários filmes como o \"Menino Americano ao lado\" e era um artista bastante popular, ele foi ofuscado pelo sucesso de sua irmã. Sua carreira diminuiu constantemente devido ao álcool, drogas e depressão crônica.",
+   "depois": "Embora Jack tenha aparecido em vários filmes no papel do \"garoto americano da casa ao lado\" e fosse bastante popular, foi ofuscado pelo sucesso da irmã. Sua carreira declinou aos poucos por causa do álcool, das drogas e de uma depressão crônica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-pickford",
+   "onde": "x/0/0",
+   "antes": "ele é amplamente visto como tendo falhado em viver de acordo com seu potencial.",
+   "depois": "muitos consideram que ele não correspondeu ao próprio potencial.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-pickford",
+   "onde": "x/1/0",
+   "antes": "Pickford era um bom amigo de James Kirkwood e Bobby Harron, originários de seus dias de biografia. Todos apareceram em Home, Sweet Home (1914).",
+   "depois": "Pickford era muito amigo de James Kirkwood e Bobby Harron, desde os tempos do estúdio Biograph. Os três atuaram em *Home, Sweet Home* (1914).",
+   "motivo": "Biograph = estúdio"
+  },
+  {
+   "id": "jack-pickford",
+   "onde": "x/2/0",
+   "antes": "Pickford conheceu a atriz e a garota de Ziegfeld, Olive Thomas, em um café na praia no Cais de Santa Monica.",
+   "depois": "Pickford conheceu a atriz Olive Thomas, corista do Ziegfeld Follies, num café de praia no píer de Santa Monica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/0",
+   "antes": "Pioneiro de atores negros na indústria do entretenimento, ele foi aclamado",
+   "depois": "Pioneiro entre os atores negros na indústria do entretenimento, foi aclamado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/0",
+   "antes": "Ele foi introduzido no American Theater Hall of Fame em 1985 e foi homenageado com a Medalha Nacional de Artes em 1992, a honra do Kennedy Center em 2002, o Screen Actors Guild Life Achievement Award em 2009 e o Oscar em 2011.",
+   "depois": "Entrou para o Hall da Fama do Teatro Americano em 1985 e recebeu a Medalha Nacional de Artes em 1992, o Kennedy Center Honors em 2002, o prêmio do Sindicato dos Atores (SAG) pelo conjunto da obra em 2009 e um Oscar honorário em 2011.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/1",
+   "antes": "Um major pré-medicado na faculdade, ele serviu como oficial",
+   "depois": "Estudante de pré-medicina na faculdade, serviu como oficial",
+   "motivo": "pre-med major"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/1",
+   "antes": "Sua voz profunda foi elogiada como um \"profondo baixo ardente que emprestou cascalho e gravitas\" para seus projetos. Jones fez sua estréia na Broadway na peça Sunrise at Campobello (1957) e ganhou fama estrelando em várias produções com Shakespeare no Parque, incluindo Otelo (1964), Coriolanus (1965), Hamlet (1972) e King Lear (1973).",
+   "depois": "Sua voz grave foi elogiada como um \"baixo profundo e retumbante\", que dava aspereza e peso a seus trabalhos. Jones estreou na Broadway na peça *Sunrise at Campobello* (1957) e ficou famoso atuando em várias montagens do festival Shakespeare in the Park, entre elas *Otelo* (1964), *Coriolano* (1965), *Hamlet* (1972) e *Rei Lear* (1973).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/2",
+   "antes": "e um pai da classe trabalhadora em August Wilson's Fences (1987).",
+   "depois": "e um pai operário em *Fences* (1987), de August Wilson.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/2",
+   "antes": "Você não pode levá-lo com você (2014)",
+   "depois": "*You Can't Take It with You* (2014)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/3",
+   "antes": "No filme, Jones fez sua estréia como ator em Dr. Strangelove (1964), de Stanley Kubrick.",
+   "depois": "No cinema, Jones estreou em *Dr. Strangelove* (1964), de Stanley Kubrick.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/3",
+   "antes": "Vindo para a América (1988), Campo dos Sonhos (1989), A Caçada ao Outubro Vermelho (1990), Tênis (1992), O Sandlot (1993), e Cry, o País Amado (1995).",
+   "depois": "*Coming to America* (1988), *Campo dos Sonhos* (1989), *A Caçada ao Outubro Vermelho* (1990), *Sneakers* (1992), *The Sandlot* (1993) e *Cry, the Beloved Country* (1995).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/0",
+   "antes": "Robards recebeu inúmeros elogios e é um dos 24 artistas que alcançaram a Tríplice Coroa de Atuação, tendo conquistado vitórias competitivas por dois Oscars, um Tony Award e um Primetime Emmy Award. Além desses aplausos, Robards foi indicado para cinco Globos de Ouro, dois BAFTA, um Ator, um Laurel Award e um Grammy Award. Ele foi introduzido no Hall da Fama do Teatro Americano em 1979, ganhou a Medalha Nacional de Artes em 1997, e as honras do Kennedy Center em 1999.",
+   "depois": "Robards recebeu muitos prêmios e é um dos 24 artistas que alcançaram a Tríplice Coroa da Atuação, com vitórias em categorias competitivas de dois Oscars, um Tony e um Emmy. Além disso, foi indicado a cinco Globos de Ouro, dois BAFTAs, um prêmio do Sindicato dos Atores, um Laurel Award e um Grammy. Entrou para o Hall da Fama do Teatro Americano em 1979, ganhou a Medalha Nacional de Artes em 1997 e o Kennedy Center Honors em 1999.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/1",
+   "antes": "fazendo sua estréia na Broadway interpretando James Tyrone Jr. no revival de 1956 da peça de Eugene O'Neill Long Day's Journey into Night ganhando um Theatre World Award.",
+   "depois": "estreando na Broadway como James Tyrone Jr. na remontagem de 1956 da peça *Long Day's Journey into Night*, de Eugene O'Neill, papel que lhe valeu um Theatre World Award.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/1",
+   "antes": "The Disencanded (1959). Seus outros papéis indicados ao Tony foram em Long Day's Journey into Night (1956). Brinquedos no Sótão (1960), Depois da Queda (1964), Hughie (1965), A Menina do Campo (1972), Uma Lua para o Descrevo (1973) e Um Toque do Poeta (1978).",
+   "depois": "*The Disenchanted* (1959). Seus outros papéis indicados ao Tony foram em *Long Day's Journey into Night* (1956), *Toys in the Attic* (1960), *After the Fall* (1964), *Hughie* (1965), *The Country Girl* (1972), *A Moon for the Misbegotten* (1973) e *A Touch of the Poet* (1978).",
+   "motivo": "títulos deformados"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/2",
+   "antes": "Era uma vez no Ocidente (1968)",
+   "depois": "*Once Upon a Time in the West* (1968)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/3",
+   "antes": "Na televisão, Robards ganhou o Emmy Award Primetime de Melhor Ator Principal em uma Série Limitada ou Antologia ou Filme por sua atuação como Henry Drummond na adaptação para a televisão da NBC Inherit the Wind (1988). Seus outros papéis indicados ao Emmy foram em Abe Lincoln em Illinois (1964), A Moon for the Misgeneted (1975),",
+   "depois": "Na televisão, Robards ganhou o Emmy de melhor ator em minissérie ou telefilme por sua atuação como Henry Drummond na adaptação de *Inherit the Wind* (1988) para a NBC. Seus outros papéis indicados ao Emmy foram em *Abe Lincoln in Illinois* (1964), *A Moon for the Misbegotten* (1975),",
+   "motivo": "título deformado"
+  },
+  {
+   "id": "jean-hersholt",
+   "onde": "l/0",
+   "antes": "Ele é mais famoso por estrelar a série de rádio da CBS Dr. Christian 1937-1954, reprisando o papel em uma série de filmes de 1939-1941. Ele também co-estrelou com Shirley Temple no filme Heidi (1937). Quando perguntado como pronunciar seu nome, ele disse ao The Literary Digest, \"em inglês, ela está escolada; em dinamarquês, cabelo\" De 1924",
+   "depois": "Ficou mais famoso como protagonista da série de rádio *Dr. Christian*, da CBS (1937–1954), papel que repetiu numa série de filmes de 1939 a 1941. Também contracenou com Shirley Temple no filme *Heidi* (1937). De 1924",
+   "motivo": "frase absurda (pronúncia) cortada"
+  },
+  {
+   "id": "jean-hersholt",
+   "onde": "x/1/0",
+   "antes": "Seu túmulo está marcado com uma estátua de Klods-Hans (Inglês: Clumsy Hans), um personagem Hans Christian Andersen que saiu de casa para encontrar seu caminho no mundo - tanto quanto o próprio Hersholt tinha feito.",
+   "depois": "Seu túmulo tem uma estátua de Klods-Hans (\"Hans, o Desajeitado\"), personagem de Hans Christian Andersen que sai de casa para encontrar seu caminho no mundo, como o próprio Hersholt tinha feito.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jean-hersholt",
+   "onde": "f/Local de nascimento",
+   "antes": "Copenhaga",
+   "depois": "Copenhague",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "l/0",
+   "antes": "Joan of Arc é um filme épico de 1948, dirigido por Victor Fleming, e estrelado por Ingrid Bergman como o ícone religioso francês e heroína de guerra. Foi produzido por Walter Wanger e é baseado na peça de sucesso da Broadway de Maxwell Anderson, Joan of Lorraine, que também estrelou Bergman, e foi adaptado para a tela pelo próprio Anderson,",
+   "depois": "*Joan of Arc* é um filme épico de 1948, dirigido por Victor Fleming e estrelado por Ingrid Bergman no papel de Joana d'Arc, a heroína de guerra e figura religiosa francesa. Foi produzido por Walter Wanger e baseia-se na peça de sucesso da Broadway *Joan of Lorraine*, de Maxwell Anderson, que também tinha Bergman como protagonista; a adaptação para o cinema foi feita pelo próprio Anderson,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "x/0/0",
+   "antes": "a jovem camponesa Joan, aos treze anos, começa a ouvir vozes que ela acredita serem enviadas por Deus. As vozes a instruem a salvar a França da ocupação inglesa e a garantir que o Delfim, Charles, seja coroado o rei legítimo. Quando ela tem dezessete anos, Joan chega antes de Sir Robert de Baudricourt, o comandante militar de Vaucouleurs, e pede para ser fornecido uma escolta para se encontrar com o Delfim em Chinon. Sir Robert rejeita seu pedido enquanto Jean de Metz, um cavaleiro, conta a Joan sobre uma profecia de que uma donzela blindada de Lorraine liderará os exércitos da França.",
+   "depois": "a jovem camponesa Joana, aos treze anos, começa a ouvir vozes que acredita serem enviadas por Deus. As vozes lhe ordenam salvar a França da ocupação inglesa e fazer que o Delfim, Carlos, seja coroado como rei legítimo. Aos dezessete anos, Joana se apresenta a Sir Robert de Baudricourt, comandante militar de Vaucouleurs, e pede uma escolta para ir ao encontro do Delfim em Chinon. Sir Robert recusa o pedido, e Jean de Metz, um cavaleiro, conta a Joana uma profecia segundo a qual uma donzela de armadura vinda da Lorena comandará os exércitos da França.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "x/1/h",
+   "antes": "Casting",
+   "depois": "Elenco",
+   "motivo": "inglês"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "x/1/0",
+   "antes": "Bergman e o co-estrela José Ferrer (fazendo sua primeira aparição no cinema e interpretando o Delfim) receberam",
+   "depois": "Bergman e José Ferrer (em sua estreia no cinema, no papel do Delfim) receberam",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "f/Roteiro",
+   "antes": "Maxwell Anderson Andrew Solt",
+   "depois": "Maxwell Anderson, Andrew Solt",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-everett-millais",
+   "onde": "l/0",
+   "antes": "1o Baronete",
+   "depois": "1º Baronete",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-everett-millais",
+   "onde": "l/0",
+   "antes": "Era um prodígio de criança que, aos onze anos, se tornou o aluno mais jovem a entrar nas Escolas da Academia Real. A Irmandade Pré-Rafaelita foi fundada em sua casa de família em Londres, na Rua Gower 83 (agora número 7). Millais tornou-se o expoente mais famoso do estilo, sua pintura Cristo na Casa de Seus Pais (1849-1950) gerando considerável controvérsia, e ele produziu uma imagem que poderia servir como a personificação do foco histórico e naturalista do grupo, Ophelia, em 1851-1852.",
+   "depois": "Foi uma criança prodígio: aos onze anos, tornou-se o aluno mais jovem a entrar nas escolas da Academia Real. A Irmandade Pré-Rafaelita foi fundada na casa de sua família em Londres, no número 83 da Gower Street (hoje número 7). Millais tornou-se o mais famoso representante do estilo; sua pintura *Cristo na Casa de Seus Pais* (1849–1850) causou grande polêmica, e em 1851–1852 ele pintou *Ofélia*, obra que pode ser vista como a síntese do interesse histórico e naturalista do grupo.",
+   "motivo": "data errada (1950); tradução literal"
+  },
+  {
+   "id": "john-everett-millais",
+   "onde": "l/1",
+   "antes": "Em meados da década de 1850, Millais estava se afastando do estilo pré-rafaelita para desenvolver uma nova forma de realismo em sua arte. Seus trabalhos posteriores foram enormemente bem sucedidos, tornando Millais um dos artistas mais ricos de sua época, mas alguns ex-admiradores, incluindo William Morris, viram isso como um sell-out (Millais notoriamente permitiu que uma de suas pinturas fosse usada para um anúncio de sabão sentimental). Enquanto esses críticos do início do século XX, lendo arte através das lentes do Modernismo, viam grande parte de sua produção posterior como algo que ele queria, essa perspectiva mudou nas últimas décadas, já que seus trabalhos posteriores vieram a ser vistos no contexto de mudanças mais amplas e tendências avançadas no mundo da arte mais amplo do final do século XIX, e agora podem ser vistos como preditivos do mundo da arte do presente.",
+   "depois": "Em meados da década de 1850, Millais foi se afastando do estilo pré-rafaelita para desenvolver uma nova forma de realismo. Suas obras posteriores fizeram enorme sucesso e tornaram Millais um dos artistas mais ricos de seu tempo, mas alguns antigos admiradores, entre eles William Morris, viram nisso uma rendição ao gosto comercial (Millais ficou famoso por ter permitido que um de seus quadros sentimentais fosse usado num anúncio de sabão). Os críticos do início do século 20, que liam a arte pela lente do Modernismo, consideravam deficiente boa parte de sua produção tardia; essa visão mudou nas últimas décadas, quando essas obras passaram a ser vistas no contexto das mudanças e tendências avançadas do mundo da arte do fim do século 19, e hoje podem ser vistas como antecipações da arte atual.",
+   "motivo": "sell-out; 'as wanting' = deficiente"
+  },
+  {
+   "id": "john-everett-millais",
+   "onde": "l/2",
+   "antes": "Sua esposa Effie era casada com o crítico John Ruskin,",
+   "depois": "Sua esposa, Effie, tinha sido casada com o crítico John Ruskin,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-everett-millais",
+   "onde": "l/2",
+   "antes": "para garantir comissões e expandir",
+   "depois": "para conseguir encomendas e ampliar",
+   "motivo": "commissions = encomendas"
+  },
+  {
+   "id": "john-frankenheimer",
+   "onde": "l/0",
+   "antes": "por suas fotos de ação e suspensão.",
+   "depois": "por seus filmes de ação e suspense.",
+   "motivo": "pictures = filmes"
+  },
+  {
+   "id": "john-frankenheimer",
+   "onde": "l/1",
+   "antes": "Ele ganhou quatro prêmios Emmy - três consecutivos - na década de 1990 para dirigir os filmes de televisão Contra o Muro, The Burning Season, Andersonville, e George Wallace, o último dos quais também recebeu um Globo de Ouro de Melhor Minissérie ou Filme de Televisão. Ele foi introduzido no Hall da Fama da Televisão em 2002.",
+   "depois": "Ganhou quatro Emmys (três seguidos) nos anos 1990 pela direção dos telefilmes *Against the Wall*, *The Burning Season*, *Andersonville* e *George Wallace*; este último também recebeu o Globo de Ouro de melhor minissérie ou telefilme. Entrou para o Hall da Fama da Televisão em 2002.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-frankenheimer",
+   "onde": "l/2",
+   "antes": "Frankenheimer foi tecnicamente altamente realizado desde seus dias na televisão ao vivo;",
+   "depois": "Desde os tempos da televisão ao vivo, Frankenheimer mostrava grande domínio técnico;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-frankenheimer",
+   "onde": "l/2",
+   "antes": "Ele desenvolveu uma \"tremendo propensão para explorar situações políticas\" que enredaria seus personagens. O crítico Leonard Maltin escreve que \"no seu tempo [anos 60]... Frankenheimer trabalhou com os principais escritores, produtores e atores em uma série de filmes que lidavam com questões que estavam no topo do momento - coisas que estavam enfrentando todos nós.",
+   "depois": "Desenvolveu uma \"enorme propensão a explorar situações políticas\" que enredavam seus personagens. O crítico Leonard Maltin escreve que, \"no seu auge [os anos 1960]... Frankenheimer trabalhou com os principais escritores, produtores e atores numa série de filmes que tratavam das questões mais candentes do momento — coisas que todos nós estávamos enfrentando\".",
+   "motivo": "aspas sem fechar"
+  },
+  {
+   "id": "john-frankenheimer",
+   "onde": "f/Cônjuge",
+   "antes": "Joanne Frankenheimer (divorced) Carolyn Miller, Evans Evans",
+   "depois": "Joanne Frankenheimer (divorciados), Carolyn Miller, Evans Evans",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/0",
+   "antes": "Ele é o destinatário de vários prêmios, incluindo um Actor Award e um Globo de Ouro Award, bem como indicações para três Oscars e dois British Academy Film Awards. Seus filmes, nos quais ele interpretou personagens excêntricos,",
+   "depois": "Recebeu vários prêmios, entre eles um prêmio do Sindicato dos Atores e um Globo de Ouro, além de indicações a três Oscars e dois BAFTAs. Seus filmes, em que muitas vezes interpretou personagens excêntricos,",
+   "motivo": "'destinatário' = tradução literal"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/1",
+   "antes": "O que está comendo Gilbert Grape (1993)",
+   "depois": "*What's Eating Gilbert Grape* (1993)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/1",
+   "antes": "Fear and Loathing em Las Vegas (1998)",
+   "depois": "*Fear and Loathing in Las Vegas* (1998)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/2",
+   "antes": "J. M. Barrie em Procurando Neverland (2004), e o papel-título em Sweeney Todd: O Barbeiro Demônio de Fleet Street (2007).",
+   "depois": "J. M. Barrie em *Finding Neverland* (2004) e o papel-título em *Sweeney Todd: The Demon Barber of Fleet Street* (2007).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/2",
+   "antes": "Ele interpretou Gellert Grindelwald em dois filmes dentro dos filmes de Animais Fantásticos do Mundo Mágico em 2016 e 2018.",
+   "depois": "Interpretou Gellert Grindelwald em dois filmes da série *Animais Fantásticos*, em 2016 e 2018.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/3",
+   "antes": "ele recebeu um César Honorário e estrela na Calçada da Fama de Hollywood em 1999. Ele foi nomeado o Homem Mais Sexy do Povo Vivo duas vezes, em 2003 e em 2009.",
+   "depois": "recebeu um César honorário e, em 1999, uma estrela na Calçada da Fama de Hollywood. Foi eleito duas vezes o \"homem vivo mais sexy\" pela revista *People*, em 2003 e 2009.",
+   "motivo": "absurdo de tradução"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/4",
+   "antes": "Depois, os dois se acusaram de abuso doméstico e se envolveram em dois casos de difamação longos e de alto perfil. No Depp v News Group Newspapers Ltd (2020), o Supremo Tribunal de Justiça decidiu que Depp se envolveu em abuso doméstico contra Heard, enquanto no Depp v. Ouviu (2022), o Tribunal de Fairfax decidiu que Heard difamou Depp. O caso altamente divulgado",
+   "depois": "Depois, um acusou o outro de violência doméstica, e Depp se envolveu em dois longos e muito noticiados processos por difamação. No caso Depp contra News Group Newspapers (2020), a Alta Corte de Justiça inglesa concluiu que Depp cometeu violência doméstica contra Heard; já no caso Depp contra Heard (2022), o tribunal do condado de Fairfax, na Virgínia, decidiu que Heard difamou Depp. O caso, muito divulgado,",
+   "motivo": "'Ouviu' = Heard"
+  },
+  {
+   "id": "joseph-losey",
+   "onde": "l/0",
+   "antes": "Na lista negra de Hollywood, nos anos 50, ele se mudou para a Europa,",
+   "depois": "Incluído na lista negra de Hollywood nos anos 1950, mudou-se para a Europa,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joseph-losey",
+   "onde": "l/1",
+   "antes": "Entre os mais bem sucedidos em termos de crítica e de comércio, estavam seus três filmes com roteiros de Harold Pinter: O Servo (1963), Acidente (1967) e O Go-Between (1971). Seu filme de 1976, Monsieur Klein, ganhou o César Awards de Melhor Filme e Melhor Diretor. Outros filmes notáveis incluem O Garoto com Cabelo Verde (1948), Eva (1962), King & Country (1964), Modesty Blaise (1966), Figuras em uma Paisagem (1970), A Doll's House (1973), Galileu (1975) e Don Giovanni (1979). Embora tenha sido esfregado por críticos e um fracasso de bilheteria, Boom! (1968) foi às vezes citado por Losey como seu favorito pessoal, e Tennessee Williams considerou a melhor adaptação cinematográfica de uma de suas peças. O filme estrelado por Elizabeth Taylor e Richard Burton, ambos trabalharam com Losey novamente: Taylor em Cerimônia Secreta (1968) e Burton em O Assassinato de Trotsky (1972).",
+   "depois": "Entre seus maiores sucessos de crítica e de público estão os três filmes com roteiro de Harold Pinter: *The Servant* (1963), *Accident* (1967) e *The Go-Between* (1971). Seu filme de 1976, *Monsieur Klein*, ganhou os prêmios César de melhor filme e melhor diretor. Outros filmes notáveis são *The Boy with Green Hair* (1948), *Eva* (1962), *King & Country* (1964), *Modesty Blaise* (1966), *Figures in a Landscape* (1970), *A Doll's House* (1973), *Galileo* (1975) e *Don Giovanni* (1979). Embora tenha sido arrasado pela crítica e fracassado nas bilheterias, *Boom!* (1968) foi às vezes citado por Losey como seu favorito, e Tennessee Williams o considerava a melhor adaptação de uma de suas peças para o cinema. O filme tinha no elenco Elizabeth Taylor e Richard Burton, que voltaram a trabalhar com Losey: Taylor em *Secret Ceremony* (1968) e Burton em *The Assassination of Trotsky* (1972).",
+   "motivo": "títulos traduzidos literalmente; 'esfregado'"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "l/0",
+   "antes": "Margaret Anderson (10 de fevereiro de 1897), conhecida",
+   "depois": "Frances Margaret Anderson (10 de fevereiro de 1897 – 3 de janeiro de 1992), conhecida",
+   "motivo": "nome e data de morte incompletos (ficha e x/0/0)"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "x/0/0",
+   "antes": "uma ex-enfermeira, e escocês James Anderson Anderson, um corretor e pioneiro prospector.",
+   "depois": "ex-enfermeira, e do escocês James Anderson Anderson, corretor e pioneiro da prospecção mineral.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "x/0/1",
+   "antes": "Ela frequentou uma escola particular, Norwood, onde sua educação terminou antes da formatura.",
+   "depois": "Estudou numa escola particular em Norwood, mas deixou os estudos antes de se formar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "x/1/0",
+   "antes": "seguido por The Crooked Square (1923), e ela foi para Chicago com Patches (1923). Ela apareceu em Peter Weston (1923), que só teve um curto prazo.",
+   "depois": "seguida de *The Crooked Square* (1923), e foi para Chicago com *Patches* (1923). Atuou em *Peter Weston* (1923), que ficou pouco tempo em cartaz.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "f/Local de nascimento",
+   "antes": "Adelaide, colônia do sul da Austrália",
+   "depois": "Adelaide, Colônia da Austrália do Sul",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kermit-maynard",
+   "onde": "x/0/0",
+   "antes": "Eles eram frequentemente considerados gêmeos idênticos.",
+   "depois": "Os dois eram muitas vezes tomados por gêmeos idênticos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kermit-maynard",
+   "onde": "x/0/1",
+   "antes": "jogou futebol americano universitário como lineman para o Indiana Hoosiers no início dos anos 1920. Enquanto na universidade, ele escreveu em três esportes em um ano.",
+   "depois": "jogou futebol americano universitário na linha do time Indiana Hoosiers no início dos anos 1920. Na universidade, chegou a se destacar em três esportes num mesmo ano.",
+   "motivo": "'lettered' ≠ escreveu"
+  },
+  {
+   "id": "kermit-maynard",
+   "onde": "x/1/0",
+   "antes": "Ele estrelou 18 filmes do Embaixador, sendo o último o Roaring Six Guns.",
+   "depois": "Estrelou 18 filmes da Ambassador, o último deles *Roaring Six Guns*.",
+   "motivo": "nome do estúdio traduzido"
+  },
+  {
+   "id": "kermit-maynard",
+   "onde": "f/Cônjuge",
+   "antes": "Edith Jessen (married 1924–1971, his death) 1 child",
+   "depois": "Edith Jessen (casados de 1924 até a morte dele, em 1971)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "l/0",
+   "antes": "Na década de 1920, Whiteman assinou e apresentou músicos de jazz,",
+   "depois": "Na década de 1920, Whiteman contratou e lançou músicos de jazz,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "l/1",
+   "antes": "foi filmado no início do processo Technicolor de duas cores",
+   "depois": "foi filmado no antigo processo Technicolor de duas cores",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "l/1",
+   "antes": "várias músicas cantadas em câmera pelos Rhythm Boys (Bing Crosby, Al Rinker e Harry Barris), bem como vocais solo fora da câmera por Crosby durante os créditos de abertura e, muito brevemente, durante uma sequência de desenhos animados. King of Jazz ainda sobrevive em uma impressão quase completa e não é um filme perdido, ao contrário de muitos musicais contemporâneos que agora existem apenas em forma incompleta ou como cópias de redução em preto e branco.",
+   "depois": "várias canções interpretadas diante da câmera pelos Rhythm Boys (Bing Crosby, Al Rinker e Harry Barris), além de solos de Crosby cantados fora de cena nos créditos de abertura e, muito brevemente, numa sequência de desenho animado. *King of Jazz* sobreviveu numa cópia quase completa e não é um filme perdido, ao contrário de muitos musicais da época, que hoje só existem incompletos ou em cópias reduzidas em preto e branco.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "l/3",
+   "antes": "Como um trabalho publicado de 1930 com uma renovação válida de direitos autorais, o filme entrou no domínio público americano em 1o de janeiro de 2026.",
+   "depois": "Como obra publicada em 1930 com renovação válida dos direitos autorais, o filme entrou em domínio público nos Estados Unidos em 1º de janeiro de 2026.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "f/Elenco",
+   "antes": "Paul Whiteman John Boles Laura La Plante Jeanie Lang Jeanette Loff Bing Crosby Al Rinker Harry Barris William T. Kent Eleanor and Karla Gutöhrlein",
+   "depois": "Paul Whiteman, John Boles, Laura La Plante, Jeanie Lang, Jeanette Loff, Bing Crosby, Al Rinker, Harry Barris, William T. Kent, Eleanor e Karla Gutöhrlein",
+   "motivo": "lista sem vírgulas; 'and'"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "f/Música",
+   "antes": "James Dietrich Billy Rose Milton Ager George Gershwin Mabel Wayne Jack Yellen Ferde Grofé",
+   "depois": "James Dietrich, Billy Rose, Milton Ager, George Gershwin, Mabel Wayne, Jack Yellen, Ferde Grofé",
+   "motivo": "tradução"
+  },
+  {
+   "id": "king-of-jazz",
+   "onde": "f/Fotografia",
+   "antes": "Jerome Ash Hal Mohr Ray Rennahan (Technicolor)",
+   "depois": "Jerome Ash, Hal Mohr, Ray Rennahan (Technicolor)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/1",
+   "antes": "Os personagens de desenhos animados de boneco de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de,, pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de pato de rato de rato de pato de rato de pato de pato de pato de pato de pato de pato de",
+   "depois": "",
+   "motivo": "lixo (repetição sem sentido)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/1",
+   "antes": "Os egípcios foram os primeiros a identificar Kerma como \"Kush\" provavelmente do etnônimo indígena \"Kasu\",",
+   "depois": "Os egípcios foram os primeiros a chamar Kerma de \"Kush\", provavelmente a partir do etnônimo indígena \"Kasu\",",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/1",
+   "antes": "entre a primeira e quarta catarata",
+   "depois": "entre a primeira e a quarta catarata",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/2",
+   "antes": "os Kushites restabeleceram um reino em Napata",
+   "depois": "os kushitas restabeleceram um reino em Napata",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/2",
+   "antes": "a cultura Kushita, a língua e a etnia eram distintas; a arte egípcia distinguia o povo de Kush por seu vestido, aparência e até mesmo método de transporte.",
+   "depois": "a cultura, a língua e a etnia kushitas eram distintas; a arte egípcia distinguia o povo de Kush pelas vestimentas, pela aparência e até pelo meio de transporte.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/3",
+   "antes": "o rei Kashta (o Kushite) tornou-se rei do Alto Egito, enquanto sua filha, Amenirdis, foi nomeada como adoratriz divina de Amon em Tebas.",
+   "depois": "o rei Kashta (\"o kushita\") tornou-se rei do Alto Egito, e sua filha, Amenirdis, foi nomeada Divina Adoradora de Amon em Tebas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/3",
+   "antes": "Vigésima Quinta Dinastia governada pelos Kushites. A filha de Piye, Shepenupet II, também foi nomeada adoratriz divina de Amon.",
+   "depois": "Vigésima Quinta Dinastia, de governantes kushitas. A filha de Piye, Shepenupet II, também foi nomeada Divina Adoradora de Amon.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/3",
+   "antes": "Após o rompimento dos laços com o Egito, a capital imperial Kushite foi localizada em Meroë, durante o qual era conhecida pelos gregos como Aethiopia.",
+   "depois": "Depois do rompimento com o Egito, a capital imperial kushita passou a ser Meroé; nessa época, o reino era conhecido pelos gregos como Aethiopia (Etiópia).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/4",
+   "antes": "retomado pelo rei Kushite Yesebokheamani.",
+   "depois": "retomado pelo rei kushita Yesebokheamani.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/4",
+   "antes": "Enquanto os Kushites estavam ocupados pela guerra com os Noba e os Blemmyes, os Aksumites aproveitaram a oportunidade para capturar Meroë e saquear seu ouro. Negus Ezana então assumiu o título de \"Rei da Etiópia\", uma prática que duraria até o período moderno e foi registrada em inscrições encontradas em Axum e Meroe. Embora a presença Aksumita tenha provavelmente vida curta, levou à dissolução do reino Kushite nas três políticas de Nobatia, Makuria e Alodia. O Reino de Alodia posteriormente",
+   "depois": "Enquanto os kushitas estavam ocupados com a guerra contra os nobas e os blêmios, os axumitas aproveitaram a oportunidade para tomar Meroé e saquear seu ouro. O negus (rei) Ezana assumiu então o título de \"Rei da Etiópia\", prática que duraria até a era moderna e foi registrada em inscrições encontradas em Axum e em Meroé. Embora a presença axumita tenha sido provavelmente breve, levou à divisão do reino kushita em três Estados: Nobácia, Macúria e Alódia. O Reino de Alódia mais tarde",
+   "motivo": "polities = Estados; formas portuguesas"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/5",
+   "antes": "Há muito tempo ofuscada pelo Egito, descobertas arqueológicas desde o final do século XX revelaram Kush para ser uma civilização avançada. Os Kushites tinham sua própria linguagem e roteiro únicos; mantinham uma economia complexa baseada no comércio e na indústria; dominavam o arco-íris; e desenvolviam",
+   "depois": "Por muito tempo ofuscada pelo Egito, Kush revelou-se, graças a descobertas arqueológicas feitas desde o fim do século 20, uma civilização avançada. Os kushitas tinham língua e escrita próprias; mantinham uma economia complexa baseada no comércio e na indústria; dominavam o tiro com arco; e desenvolveram",
+   "motivo": "'arco-íris' = archery (base)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/0/0",
+   "antes": "O nome nativo do reino foi registrado em egípcio como ká, provavelmente pronunciado ou no egípcio médio, quando o termo foi usado pela primeira vez para Núbia, baseado na transliteração assírio-acádia da era do Novo Reino e babilônico do kūsi genitivo.",
+   "depois": "O nome nativo do reino foi registrado em egípcio; sua provável pronúncia no egípcio médio, quando o termo passou a designar a Núbia, é reconstruída a partir de transcrições em acádio (assírio e babilônico) da época do Novo Reino.",
+   "motivo": "transcrições perdidas; frase sem sentido"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/0/1",
+   "antes": "O termo também é exibido nos nomes de pessoas Kushitas, como o Rei Kashta (uma transcrição de kꜣš-tꜣ \"(um de) a terra de Kush\"). Geograficamente, Kush se referiu à região ao sul da primeira catarata em geral. Kush também foi o lar dos governantes da 25a Dinastia.",
+   "depois": "O termo aparece também em nomes de kushitas, como o do rei Kashta (transcrição de kꜣš-tꜣ, \"(aquele) da terra de Kush\"). Geograficamente, Kush designava de modo geral a região ao sul da primeira catarata. Kush foi também a terra de origem dos governantes da 25ª Dinastia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/0/2",
+   "antes": "O nome Kush, desde pelo menos o tempo de Josefo, tem sido conectado com o caráter bíblico Cush, na Bíblia hebraica (é), filho de Ham (Gênesis 10:6). Ham tinha quatro filhos chamados: Cush, Put, Canaan e Mizraim (nome hebraico para o Egito). De acordo com a Bíblia, Nimrod, filho de Cush, foi o fundador e rei da Babilônia, Erech, Akkad e Calneh, em Shinar (Gn 10:10). A Bíblia também faz referência a alguém chamado Cush que é um benjamita (Salmo 7:1, KJV).",
+   "depois": "O nome Kush, pelo menos desde a época de Flávio Josefo, é associado ao personagem bíblico Cuxe, filho de Cam (Gênesis 10:6). Cam teve quatro filhos: Cuxe, Pute, Canaã e Mizraim (nome hebraico do Egito). Segundo a Bíblia, Ninrode, filho de Cuxe, fundou e governou Babel, Ereque, Acade e Calné, na terra de Sinar (Gênesis 10:10). A Bíblia menciona também um Cuxe benjamita (Salmo 7:1).",
+   "motivo": "lixo '(é)'; nomes bíblicos em português"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/0/3",
+   "antes": "Nas fontes gregas antigas, Kush era conhecido como Kous (é) ou Aethiopia (é).",
+   "depois": "Nas fontes gregas antigas, Kush era chamado de Kous ou Aethiopia.",
+   "motivo": "lixo '(é)'"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/1/0",
+   "antes": "antecedendo Stonehenge por quase 2.000 anos. Descobertas arqueológicas revelam que esses povos da Nova Idade da Pedra parecem ter vivido vidas mais organizadas do que seus contemporâneos mais próximos e no Vale do Nilo. O povo de Nabta Playa tinha aldeias com layouts planejados,",
+   "depois": "quase 2.000 anos anteriores a Stonehenge. Descobertas arqueológicas indicam que esses povos do Neolítico parecem ter levado uma vida mais organizada do que seus contemporâneos do Vale do Nilo. O povo de Nabta Playa tinha aldeias de traçado planejado,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/2/h",
+   "antes": "Cultura A-Group (4000-2900 a.C.)",
+   "depois": "Cultura do Grupo A (4000-2900 a.C.)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/2/0",
+   "antes": "Reisner nomeou esta sociedade de Grupo A, que agora é um termo arqueológico ultrapassado, mas permaneceu na literatura.",
+   "depois": "O arqueólogo Reisner deu a essa sociedade o nome de Grupo A, termo hoje ultrapassado, mas que permaneceu na literatura.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/3/0",
+   "antes": "ou \"Núbia Superior\"",
+   "depois": "ou \"Alta Núbia\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/3/0",
+   "antes": "A política parece ter sido um dos vários estados do Vale do Nilo durante o Reino Médio do Egito. No Reino de Kerma, a última fase, que durou de 1700 a 1500 a.C., absorveu o reino sudanês de Saï e se tornou",
+   "depois": "Esse Estado parece ter sido um dos vários Estados do Vale do Nilo durante o Reino Médio do Egito. Em sua última fase, de 1700 a 1500 a.C., o Reino de Kerma absorveu o reino sudanês de Saï e se tornou",
+   "motivo": "polity = Estado"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/3/1",
+   "antes": "Doukki Gel era um assentamento perto de Kerma, Doukki Gel era habitado entre 1800 a.C. a 400 d.C. e foi ocupado",
+   "depois": "Doukki Gel, povoado perto de Kerma, foi habitado entre 1800 a.C. e 400 d.C. e ocupado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/3/1",
+   "antes": "durante o novo período do reino. O assentamento está localizado a menos de 1 quilômetro ao sul da cidade de Kerma, e mostra influências distintas do Saara Subsariano, arquitetônicamente distintas de Kerma com estruturas mais arredondadas.",
+   "depois": "durante o Novo Reino. O povoado fica a menos de 1 quilômetro ao sul da cidade de Kerma e mostra influências nítidas da África subsaariana: sua arquitetura difere da de Kerma, com estruturas mais arredondadas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "krater",
+   "onde": "t",
+   "antes": "Krater",
+   "depois": "Cratera (vaso)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "krater",
+   "onde": "l/0",
+   "antes": "Um krater ou cratera () era um grande tipo de vaso de dois braços em cerâmica grega antiga e metalurgia, usado principalmente para a mistura de vinho com água.",
+   "depois": "A cratera (em grego, *krater*) era um grande vaso de duas alças, de cerâmica ou de metal, da Grécia antiga, usado principalmente para misturar vinho com água.",
+   "motivo": "parênteses vazios; 'braços' = alças"
+  },
+  {
+   "id": "krater",
+   "onde": "x/0/0",
+   "antes": "Em um simpósio grego, os kraters foram colocados no centro da sala. Eles eram bem grandes, então não eram facilmente portáteis quando cheios. Assim, a mistura vinho-água seria retirada do krater com outros vasos, como um (: ), um ânfora (: ), ou um (: ). Na verdade, Homer's Odyssey descreve um mordomo tirando vinho de um krater em um banquete e depois correndo para lá e para cá derramando o vinho em copos de bebida dos convidados. A palavra grega moderna agora usada para vinho não diluído, origina-se do (é,) vinho e água em kraters.",
+   "depois": "Num simpósio grego (banquete), as crateras ficavam no centro da sala. Eram bem grandes e, cheias, difíceis de carregar. Por isso, a mistura de vinho e água era retirada da cratera com outros recipientes, como o cíato, a ânfora ou a cílice. A *Odisseia*, de Homero, descreve um servidor que tira vinho de uma cratera num banquete e depois corre de um lado para outro servindo os copos dos convidados. A palavra do grego moderno para vinho puro, *krasí*, vem da palavra grega para \"mistura\", por causa da mistura de vinho e água nas crateras.",
+   "motivo": "parênteses vazios e lixo; conferido na base"
+  },
+  {
+   "id": "krater",
+   "onde": "x/0/1",
+   "antes": "Os kraters de cerâmica estavam envidraçados no interior para tornar a superfície da argila mais impermeável para reter água, e possivelmente por razões estéticas, já que o interior poderia ser facilmente visto. O exterior dos kraters muitas vezes retratava cenas da vida grega, como o ático Tardio 1 Krater, que foi feito entre 760 e 735 AEC. Este objeto foi encontrado entre outros objetos funerários, e seu exterior representava uma procissão fúnebre para o túmulo.",
+   "depois": "As crateras de cerâmica eram revestidas de verniz por dentro, para tornar a argila mais impermeável, e possivelmente também por razões estéticas, já que o interior ficava bem à vista. O lado de fora das crateras muitas vezes mostrava cenas da vida grega, como numa cratera ática feita entre 760 e 735 a.C. Essa peça foi encontrada entre outros objetos funerários, e sua decoração representa um cortejo fúnebre a caminho do túmulo.",
+   "motivo": "glazed ≠ envidraçado"
+  },
+  {
+   "id": "krater",
+   "onde": "x/1/h",
+   "antes": "Formulários",
+   "depois": "Formas",
+   "motivo": "forms = formas"
+  },
+  {
+   "id": "krater",
+   "onde": "x/1/0",
+   "antes": "mas foi assumida pelos atenienses onde é tipicamente de figura negra. Eles variavam em tamanho de 35 cm a 56 cm de altura e eram geralmente jogados em três pedaços: a área do corpo / ombro, a base e o pescoço / lábio / aro. As alças foram puxadas separadamente. Eles foram estudados pelo arqueólogo Tomris Bakır.",
+   "depois": "mas foi adotada pelos atenienses, entre os quais costuma ter pintura de figuras negras. Essas crateras tinham de 35 a 56 cm de altura e geralmente eram feitas no torno em três partes: corpo e ombro, base, e pescoço com borda. As alças eram modeladas à parte. Foram objeto de estudo de Tomris Bakır.",
+   "motivo": "'jogados' = thrown (no torno)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/1",
+   "antes": "A economia palaciana da Grécia micênica, a região do Egeu e a Anatólia que caracterizaram a Idade do Bronze se separaram nas pequenas culturas isoladas da aldeia da Idade das Trevas grega, que duraram de e foram seguidas pela mais conhecida Idade Arcaica.",
+   "depois": "A economia palaciana da Grécia micênica, do Egeu e da Anatólia, característica da Idade do Bronze, desfez-se nas pequenas culturas aldeãs isoladas da Idade das Trevas grega, à qual se seguiu o Período Arcaico, mais conhecido.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/2",
+   "antes": "perturbações econômicas devido ao aumento da ferrovia, e mudanças na tecnologia militar e estratégia que trouxe o declínio da guerra de carruagem.",
+   "depois": "perturbações econômicas causadas pela difusão da metalurgia do ferro, e mudanças na tecnologia e na estratégia militares que levaram ao declínio da guerra com carros de combate.",
+   "motivo": "'ferrovia' absurdo (ironworking)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/2",
+   "antes": "Bolsas de estudo no final do século XX e início do século XXI introduziram visões de que",
+   "depois": "Estudos do final do século 20 e do início do século 21 trouxeram a visão de que",
+   "motivo": "scholarship = estudos"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/0/h",
+   "antes": "Bolsa de estudos",
+   "depois": "Estudos",
+   "motivo": "scholarship = estudos"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/0/0",
+   "antes": "com base em uma data da queda de Tróia para 1190 a.C..",
+   "depois": "com base na datação da queda de Troia em 1190 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/0/0",
+   "antes": "Também ocorrendo na primeira metade do século XII aC foram as invasões dos povos do mar, o colapso da Grécia micênica e os kassitas na Babilônia, e a escultura da Estela Merneptah. Este período também viu a destruição de Ugarit e os estados amorreus no Levante, a fragmentação dos estados Luwian da Anatólia ocidental, e o caos em Canaã. A deterioração desses governos",
+   "depois": "Ele situou na mesma época as invasões dos Povos do Mar, o colapso da Grécia micênica e o dos cassitas na Babilônia, e a gravação da Estela de Merneptá. Esse período viu também a destruição de Ugarit e dos Estados amorreus no Levante, a fragmentação dos Estados luvitas da Anatólia ocidental e o caos em Canaã. A deterioração desses Estados",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/1/0",
+   "antes": "No entanto, pesquisas mais recentes mostraram que Drews superestimou o número de cidades destruídas e fez referência a destruições que nunca aconteceram. De acordo com o historiador e arqueólogo Jesse Millek:",
+   "depois": "No entanto, pesquisas mais recentes mostraram que Robert Drews superestimou o número de cidades destruídas e citou destruições que nunca aconteceram.",
+   "motivo": "citação perdida após dois-pontos"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/1/1",
+   "antes": "Ann Killebrew demonstrou que cidades como Jerusalém funcionavam como importantes assentamentos murados durante os períodos IIB e IIC da Idade do Ferro do Oriente Médio da Ásia Ocidental (c. 1800-550 e c. 720-586 a.C.), mas nos períodos LB e IIA/B da Idade do Ferro I e IIA/B, locais como Jerusalém permaneceram pequenos, relativamente insignificantes e não fortificados.",
+   "depois": "Ann Killebrew demonstrou que cidades como Jerusalém foram assentamentos murados importantes em certas fases da Idade do Bronze Média e da Idade do Ferro, mas que, no fim da Idade do Bronze e no início da Idade do Ferro, permaneceram pequenas, relativamente insignificantes e sem fortificações.",
+   "motivo": "períodos e datas embaralhados"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/2/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background = contexto"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/2/0",
+   "antes": "caracterizaram a Idade do Bronze (c. 1550-200 a.C.). Sociedades proeminentes (egípcios, hititas, mesopotâmios e micênicas) exibiam arquitetura monumental, metalurgia avançada e alfabetização. O comércio florescente de cobre, madeira, cerâmica e produtos agrícolas, bem como os laços diplomáticos, aprofundam progressivamente",
+   "depois": "caracterizaram o fim da Idade do Bronze. Sociedades importantes (egípcios, hititas, mesopotâmios e micênicos) tinham arquitetura monumental, metalurgia avançada e escrita. O comércio florescente de cobre, madeira, cerâmica e produtos agrícolas, assim como os laços diplomáticos, aprofundaram aos poucos",
+   "motivo": "data errada (200 a.C.) cortada"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/3/0",
+   "antes": "mas por 1200 a.C., o estado já estava se fragmentando",
+   "depois": "mas por volta de 1200 a.C. o Estado já estava se fragmentando",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/3/0",
+   "antes": "embora possa de fato ter sido abandonada naquele momento.",
+   "depois": "embora talvez já estivesse abandonada.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/3/0",
+   "antes": "como Troy, foram",
+   "depois": "como Troia, foram",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/4/0",
+   "antes": "Durante o reinado do Tudaliya IV (reinou entre 1237 e 1209 a.C.), a ilha foi brevemente invadida pelos hititas, seja para garantir o recurso de cobre ou como forma de prevenir a pirataria. Pouco tempo depois, a ilha foi reconquistada por seu filho Suppiluliuma II",
+   "depois": "Durante o reinado de Tudália IV (que reinou entre 1237 e 1209 a.C.), a ilha foi brevemente invadida pelos hititas, para garantir o cobre ou para combater a pirataria. Pouco tempo depois, foi reconquistada pelo filho dele, Supiluliuma II,",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": "Idade do Bronze Superior sobreviveu (com a possível exceção das fortificações ciclopéias",
+   "depois": "Idade do Bronze Final sobreviveu (com a possível exceção das fortificações ciclópicas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": "e eventualmente completamente destruído pelo fogo.",
+   "depois": "e por fim totalmente destruído pelo fogo.",
+   "motivo": "falso cognato 'eventualmente'"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": "Muitos outros locais oferecem causas menos conclusivas;",
+   "depois": "Em muitos outros lugares as causas são menos claras;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": "Além disso, o aumento da fortificação neste local sugere muito medo do declínio em Atenas.",
+   "depois": "Além disso, o reforço das fortificações sugere um forte temor diante do declínio de Atenas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": " Continua sendo possível que essa emigração de Atenas não tenha escapado da violência.",
+   "depois": "",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/0",
+   "antes": "Os latinos, às vezes conhecidos como os Latials ou Latians, eram",
+   "depois": "Os latinos eram",
+   "motivo": "formas inglesas"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/0",
+   "antes": "conhecida pelos romanos como Old Latium (em latim Latium vetus)",
+   "depois": "conhecida pelos romanos como Lácio Antigo (em latim, *Latium vetus*)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/0",
+   "antes": "os latinos se espalharam para o adiectum Latium, que era habitado por povos Osco-Umbrian.",
+   "depois": "os latinos se espalharam pelo *Latium adiectum*, habitado por povos osco-úmbrios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/1",
+   "antes": "Os povos itálicos emergiram dos grupos de Urnfield e Tumulus,",
+   "depois": "Os povos itálicos surgiram de grupos da cultura dos Campos de Urnas e da cultura dos Túmulos,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/1",
+   "antes": "conhecida como cultura latial,",
+   "depois": "conhecida como cultura lacial,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/2",
+   "antes": "que contavam com cerca de quatorze em 500 a.C. Durante o período da monarquia Tarquin (550-500 a.C.),",
+   "depois": "que eram cerca de catorze em 500 a.C. Durante o período da monarquia dos Tarquínios (550-500 a.C.),",
+   "motivo": "tradução"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/2",
+   "antes": "para combater a ameaça representada por toda a região do Lácio de invasão pelas tribos montanhosas itálicas vizinhas, especialmente os Volsci e os Equi.",
+   "depois": "para combater a ameaça de invasão de todo o Lácio pelas tribos itálicas das montanhas vizinhas, especialmente os volscos e os équos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "t",
+   "antes": "Gentleman's Agreement",
+   "depois": "A Luz É para Todos",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "t",
+   "antes": "How to Marry a Millionaire",
+   "depois": "Como Agarrar um Milionário",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/0",
+   "antes": "How to Marry a Millionaire é um filme de comédia romântica americano",
+   "depois": "*Como Agarrar um Milionário* (*How to Marry a Millionaire*) é uma comédia romântica americana",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/2",
+   "antes": "20th Century-Fox, How to Marry a Millionaire foi",
+   "depois": "20th Century-Fox, *Como Agarrar um Milionário* foi",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/3",
+   "antes": "A trilha sonora de How to Marry a Millionaire foi",
+   "depois": "A trilha sonora de *Como Agarrar um Milionário* foi",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "joseph-losey",
+   "onde": "l/2",
+   "antes": "Losey também foi indicado quatro vezes para o (que ele ganhou uma vez) e o Leão de Ouro, e duas vezes indicado ao Prêmio BAFTA.",
+   "depois": "Losey também foi indicado quatro vezes à Palma de Ouro (que ganhou uma vez) e ao Leão de Ouro, e duas vezes ao prêmio BAFTA.",
+   "motivo": "nome do prêmio perdido (base)"
+  },
+  {
+   "id": "gentleman-s-agreement",
+   "onde": "l/0",
+   "antes": "de 1947 baseado no romance de 1947 de Laura Z. Hobson, com o mesmo título, dirigido por Elia Kazan.",
+   "depois": "de 1947, dirigido por Elia Kazan e baseado no romance homônimo de Laura Z. Hobson, também de 1947.",
+   "motivo": "ordem da frase"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/0",
+   "antes": "foi um período que começou com a popularização dos desenhos animados sincronizados em 1928, começando com Steamboat Willie, e gradualmente terminou",
+   "depois": "foi um período que começou em 1928, com a popularização dos desenhos animados com som sincronizado, a partir de *Steamboat Willie*, e terminou aos poucos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/2",
+   "antes": "a qualidade da mídia divulgada durante a era de ouro tem sido frequentemente debatida. O pico desta era é geralmente citado como durante os anos 1930 e 1940. Nas décadas posteriores, nomeadamente entre os anos 1950 e 1960, a era é às vezes dividida em uma \"era de prata\"",
+   "depois": "a qualidade das animações lançadas durante a era de ouro tem sido muito debatida. O auge costuma ser situado nos anos 1930 e 1940. Para as décadas seguintes, sobretudo os anos 1950 e 1960, às vezes se fala numa \"era de prata\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/4",
+   "antes": "Jim e Judy em Teleland (1949), e Crusader Rabbit (1950)",
+   "depois": "*Jim and Judy in Teleland* (1949) e *Crusader Rabbit* (1950)",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "golden-age-of-american-animation",
+   "onde": "l/4",
+   "antes": "Ruff e Reddy (1957)",
+   "depois": "*Ruff and Reddy* (1957)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "how-to-marry-a-millionaire",
+   "onde": "l/0",
+   "antes": "americana de 1953 dirigido por Jean Negulesco e escrito e produzido por",
+   "depois": "americana de 1953, dirigida por Jean Negulesco e escrita e produzida por",
+   "motivo": "concordância"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "t",
+   "antes": "Hispania Baetica",
+   "depois": "Hispânia Bética",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "l/0",
+   "antes": "Hispania Baetica, muitas vezes abreviado Baetica, foi",
+   "depois": "A Hispânia Bética (em latim, *Hispania Baetica*), muitas vezes chamada apenas de Bética, foi",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/1",
+   "antes": "Guerra da Coréia",
+   "depois": "Guerra da Coreia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/2",
+   "antes": "Ele foi indicado para outros Tonys",
+   "depois": "Foi indicado a outros Tonys",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-earl-jones",
+   "onde": "l/2",
+   "antes": "Ele recebeu um prêmio especial Tony por realização vitalícia em 2017.",
+   "depois": "Em 2017, recebeu um Tony especial pelo conjunto da obra.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/2",
+   "antes": "Ele ganhou dois prêmios consecutivos da Academia de Melhor Ator Coadjuvante",
+   "depois": "Ganhou dois Oscars seguidos de melhor ator coadjuvante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/0/0",
+   "antes": "Ele situou na mesma época as invasões",
+   "depois": "Na primeira metade do século 12 a.C. ocorreram também as invasões",
+   "motivo": "atribuição indevida corrigida"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/0",
+   "antes": "para os poderes anteriormente existentes na região",
+   "depois": "para as potências até então existentes na região",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/3/h",
+   "antes": "Cultura Kerma (2500-500 a.C.)",
+   "depois": "Cultura Kerma (2500-1500 a.C.)",
+   "motivo": "data do título conforme o próprio texto da seção"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/0",
+   "antes": " (ver povo romano)",
+   "depois": "",
+   "motivo": "remissão solta"
+  },
+  {
+   "id": "hispania-baetica",
+   "onde": "l/0",
+   "antes": "a.C.. ",
+   "depois": "a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "jason-robards",
+   "onde": "l/2",
+   "antes": "estréia ",
+   "depois": "estreia ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "joan-of-arc-2",
+   "onde": "x/0/0",
+   "antes": "século XV,",
+   "depois": "século 15,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "johnny-depp",
+   "onde": "l/1",
+   "antes": "estréia ",
+   "depois": "estreia ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "judith-anderson",
+   "onde": "x/1/0",
+   "antes": "estréia ",
+   "depois": "estreia ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/3",
+   "antes": "século VIII a.C.,",
+   "depois": "século 8 a.C.,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/3",
+   "antes": "século VII aC. ",
+   "depois": "século 7 a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/4",
+   "antes": "século III a.C. ",
+   "depois": "século 3 a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/4",
+   "antes": "século III d.C.,",
+   "depois": "século 3 d.C.,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "l/4",
+   "antes": "século IV dC,",
+   "depois": "século 4 d.C.,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/1/0",
+   "antes": "a.C.. ",
+   "depois": "a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/2/0",
+   "antes": "4o milênio aC,",
+   "depois": "4º milênio a.C.,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "kingdom-of-kush",
+   "onde": "x/2/0",
+   "antes": "a.C.. ",
+   "depois": "a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "krater",
+   "onde": "x/1/0",
+   "antes": "século VII aC,",
+   "depois": "século 7 a.C.,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/0",
+   "antes": "século XIII ",
+   "depois": "século 13 ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/0",
+   "antes": "século XII aC. ",
+   "depois": "século 12 a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/2",
+   "antes": "século XIX,",
+   "depois": "século 19,",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "l/2",
+   "antes": "1o milênio aC. ",
+   "depois": "1º milênio a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/0/0",
+   "antes": "a.C.. ",
+   "depois": "a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/3/2",
+   "antes": "século XI aC.",
+   "depois": "século 11 a.C.",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/4/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "late-bronze-age-collapse",
+   "onde": "x/5/0",
+   "antes": "século XII aC. ",
+   "depois": "século 12 a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  },
+  {
+   "id": "latins-italic-tribe",
+   "onde": "l/1",
+   "antes": "século XII aC. ",
+   "depois": "século 12 a.C. ",
+   "motivo": "padronização (século em algarismos, a.C., ortografia)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "gentleman-s-agreement",
+  "george-e-stone",
+  "golden-age-of-american-animation",
+  "herbert-brenon",
+  "hispania-baetica",
+  "holmes-herbert",
+  "how-to-marry-a-millionaire",
+  "hugh-herbert",
+  "jack-palance",
+  "jack-pickford",
+  "james-earl-jones",
+  "jason-robards",
+  "jean-hersholt",
+  "joan-of-arc-2",
+  "john-everett-millais",
+  "john-frankenheimer",
+  "johnny-depp",
+  "joseph-losey",
+  "judith-anderson",
+  "kermit-maynard",
+  "king-of-jazz",
+  "kingdom-of-kush",
+  "krater",
+  "late-bronze-age-collapse",
+  "latins-italic-tribe"
+ ]
+}

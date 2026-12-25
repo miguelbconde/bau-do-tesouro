@@ -1,0 +1,986 @@
+{
+ "edicoes": [
+  {
+   "id": "horus",
+   "onde": "l/0",
+   "antes": "Horus, também conhecido como Heru, Har, Her, ou Hor no antigo Egito, é uma das divindades egípcias mais significativas. Ele é conhecido como o deus egípcio antigo da realeza, cura, proteção, o sol e o céu. Ele foi adorado pelo menos desde o final do Egito pré-histórico até o Reino Ptolemaico e o Egito Romano. Diferentes descrições de Hórus são registradas na história, e estas são tratadas como deuses distintos por egiptólogos. Estas várias formas podem ser manifestações diferentes da mesma divindade multicamadas em que certos atributos ou relações sincréticas são enfatizados, não necessariamente em oposição, mas complementares entre si, consistente com a forma como os antigos egípcios viam as múltiplas facetas da realidade. Ele era mais frequentemente retratado como um falcão, provavelmente um falcão lanner ou falcão peregrino, ou como um homem com uma cabeça de falcão.",
+   "depois": "Hórus, também conhecido como Heru, Har, Her, ou Hor no antigo Egito, é uma das divindades egípcias mais significativas. Ele é conhecido como o deus egípcio antigo da realeza, da cura, da proteção, do sol e do céu. Foi adorado pelo menos desde o final do Egito pré-histórico até o Reino Ptolemaico e o Egito Romano. Diferentes formas de Hórus aparecem nos registros históricos, e os egiptólogos as tratam como deuses distintos. Estas várias formas podem ser manifestações diferentes de uma mesma divindade de muitas faces, nas quais certos atributos ou relações sincréticas são enfatizados, não necessariamente em oposição, mas complementares entre si, consistente com a forma como os antigos egípcios viam as múltiplas facetas da realidade. Ele era mais frequentemente retratado como um falcão, provavelmente um falcão-lanário ou falcão-peregrino, ou como um homem com uma cabeça de falcão.",
+   "motivo": "tradução literal, concordância"
+  },
+  {
+   "id": "horus",
+   "onde": "l/1",
+   "antes": "A forma mais antiga registrada de Hórus é a divindade tutelar de Nekhen no Alto Egito, que é o primeiro deus nacional conhecido, especificamente relacionado ao faraó governante que, com o tempo, passou a ser considerado como uma manifestação de Hórus na vida e Osíris na morte. A relação familiar mais comumente encontrada descreve Hórus como o filho de Ísis e Osíris, e ele desempenha um papel fundamental no mito de Osíris como herdeiro de Osíris e o rival de Set, o assassino e irmão de Osíris. Em outra tradição, Hathor é considerada sua mãe e às vezes como sua esposa.",
+   "depois": "A forma mais antiga registrada de Hórus é a divindade tutelar de Nekhen no Alto Egito, que é o primeiro deus nacional conhecido, especialmente ligado ao faraó reinante, que, com o tempo, passou a ser considerado uma manifestação de Hórus em vida e de Osíris na morte. A relação familiar mais comumente encontrada descreve Hórus como o filho de Ísis e Osíris, e ele desempenha um papel fundamental no mito de Osíris como herdeiro de Osíris e o rival de Set, o assassino e irmão de Osíris. Em outra tradição, Hathor é considerada sua mãe e, às vezes, sua esposa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "horus",
+   "onde": "l/2",
+   "antes": "Praticando interpretação romana, Cláudio Aeliano escreveu que os egípcios chamavam o deus Apolo de \"Horus\" em sua própria língua. No entanto, Plutarco, elaborando mais sobre a mesma tradição relatada pelos gregos, especificou que o \"Horus\" que os egípcios equiparavam ao Apolo grego era de fato \"Horus, o Velho\", uma forma primordial de Hórus que Plutarco distingue tanto de Hórus quanto de Harpócrates.",
+   "depois": "O autor romano Cláudio Eliano escreveu que os egípcios chamavam o deus Apolo de \"Hórus\" em sua própria língua. Plutarco, porém, desenvolvendo a mesma tradição relatada pelos gregos, especificou que o \"Hórus\" que os egípcios equiparavam ao Apolo grego era de fato \"Hórus, o Velho\", uma forma primordial de Hórus que Plutarco distingue tanto de Hórus quanto de Harpócrates.",
+   "motivo": "tradução literal; nome, grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/0/0",
+   "antes": "Hórus é registrado em hieróglifos egípcios como Ár.w \"Falcon\", é; a pronúncia original foi reconstruída como no Antigo Egito e no início do Oriente Médio, no Egito Médio e no final do Egito. Acredita-se que significados adicionais tenham sido \"o distante\" ou \"aquele que está acima, acabou\". Como a língua mudou ao longo do tempo, apareceu em variedades coptas de várias formas como ou (é) e foi adotado no grego antigo como é H ros (pronunciado na época como ). Ele também sobrevive em formas de nome teofórico egípcio e copta, como Siese \"filho de Isis\" e Harsiese \"Horus, filho de Isis\".",
+   "depois": "Hórus é registrado em hieróglifos egípcios como ḥr.w, \"falcão\". Acredita-se que o nome também tivesse os sentidos de \"o distante\" ou \"aquele que está acima\". Com a mudança da língua ao longo do tempo, o nome apareceu no copta em várias formas e foi adotado no grego antigo como Hṓros. Também sobrevive em nomes teofóricos egípcios e coptas, como Siese, \"filho de Ísis\", e Harsiese, \"Hórus, filho de Ísis\".",
+   "motivo": "lixo de transcrição e frases cortadas (base: ḥr.w)"
+  },
+  {
+   "id": "horus",
+   "onde": "x/0/1",
+   "antes": "Horakhti ou Hor-Akhti, \"Horus dos Dois Horizontes\", era a personificação do Sol no horizonte de acordo com a mitologia egípcia.",
+   "depois": "Horakhti ou Hor-Akhti, \"Hórus dos Dois Horizontes\", era a personificação do Sol no horizonte de acordo com a mitologia egípcia.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/1/0",
+   "antes": "O faraó estava associado a muitas divindades específicas. Ele foi identificado diretamente com Hórus, que representava a realeza em si e era visto como um protetor do faraó, e ele era visto como o filho de Ra, que governava e regulava a natureza como o faraó governava e regulava a sociedade.",
+   "depois": "O faraó estava associado a muitas divindades. Era identificado diretamente com Hórus, que representava a realeza em si e era visto como protetor do faraó; e também era visto como filho de Rá, que governava e regulava a natureza como o faraó governava e regulava a sociedade.",
+   "motivo": "redação"
+  },
+  {
+   "id": "horus",
+   "onde": "x/1/1",
+   "antes": "Os textos da pirâmide (c. 2400-2300 a.C.) descrevem a natureza do faraó em diferentes personagens como Hórus e Osíris. O faraó como Hórus na vida tornou-se o faraó como Osíris na morte, onde ele estava unido com os outros deuses. Novas encarnações de Hórus sucederam o faraó falecido na Terra na forma de novos faraós. A linhagem de Hórus, o eventual produto das uniões entre os filhos de Atum, pode ter sido um meio de explicar e justificar o poder faraônico. Os deuses produzidos por Atum eram todos representativos das forças cósmicas e terrestres na vida egípcia. Ao identificar Hórus como filho dessas forças, depois identificá-lo com o próprio Atum, e finalmente identificar o Faraó com Hórus, o Faraó teologicamente tinha domínio sobre todo o mundo.",
+   "depois": "Os Textos das Pirâmides (c. 2400-2300 a.C.) descrevem a natureza do faraó em diferentes figuras, como Hórus e Osíris. O faraó como Hórus na vida tornou-se o faraó como Osíris na morte, quando se unia aos outros deuses. Novas encarnações de Hórus sucederam o faraó falecido na Terra na forma de novos faraós. A linhagem de Hórus, produto final das uniões entre os filhos de Atum, pode ter sido um meio de explicar e justificar o poder faraônico. Os deuses produzidos por Atum eram todos representativos das forças cósmicas e terrestres na vida egípcia. Ao identificar Hórus como filho dessas forças, depois identificá-lo com o próprio Atum, e por fim identificar o faraó com Hórus, o faraó tinha, em termos teológicos, domínio sobre o mundo inteiro.",
+   "motivo": "falso cognato, redação"
+  },
+  {
+   "id": "horus",
+   "onde": "x/2/0",
+   "antes": "Em um conto, Hórus nasceu depois que sua mãe Isis recuperou todas as partes do corpo desmembrado de seu marido assassinado Osíris, exceto seu pênis, que foi jogado no Nilo e comido por um bagre / Medjed ou, em alguns relatos, por um caranguejo. Contas egípcias mais antigas têm o pênis de Osíris sobrevivendo. De acordo com o relato de Plutarco, Isis usou seus poderes mágicos para ressuscitar Osíris e criar um falo para conceber seu filho. Depois de engravidar, Isis fugiu para os pântanos do Delta do Nilo para se esconder de seu irmão Set, que tinha ciosamente matado Osíris e que ela sabia que iria querer matar seu filho. Ali Isis teve um filho divino, Hórus.",
+   "depois": "Em um conto, Hórus nasceu depois que sua mãe, Ísis, recuperou todas as partes do corpo desmembrado de seu marido assassinado, Osíris, exceto seu pênis, que foi jogado no Nilo e comido por um peixe (um bagre, ou o Medjed) ou, em alguns relatos, por um caranguejo. Nos relatos egípcios mais antigos, o pênis de Osíris se conserva. De acordo com o relato de Plutarco, Ísis usou seus poderes mágicos para ressuscitar Osíris e criar um falo para conceber seu filho. Depois de engravidar, Ísis fugiu para os pântanos do Delta do Nilo para se esconder de seu irmão Set, que matara Osíris por ciúme e que ela sabia que iria querer matar seu filho. Ali Ísis teve um filho divino, Hórus.",
+   "motivo": "falso cognato (accounts), grafia, tradução literal"
+  },
+  {
+   "id": "horus",
+   "onde": "x/2/1",
+   "antes": "Como nascimento, morte e renascimento são temas recorrentes na tradição egípcia e cosmologia, não é particularmente estranho que outra forma de Hórus seja o irmão de Osíris e Ísis por Nut e Geb, juntamente com Nephthys e Set. Este Horus mais velho é chamado Heru-ur (também Hrw-wr ou Hourou'Ur) em contraste com o Horus mais jovem, Heru-pa-khered (também Hrw-P-Khrd), mais tarde adotado pelos gregos como Harpócrates.",
+   "depois": "Como nascimento, morte e renascimento são temas recorrentes na tradição e na cosmologia egípcias, não é particularmente estranho que outra forma de Hórus seja irmão de Osíris e Ísis, filho de Nut e Geb, juntamente com Néftis e Set. Esse Hórus mais velho é chamado Heru-ur (também Hrw-wr ou Hourou'Ur) em contraste com o Hórus mais jovem, Heru-pa-khered (também Hrw-P-Khrd), mais tarde adotado pelos gregos como Harpócrates.",
+   "motivo": "redação, grafia; ajuste do conferente"
+  },
+  {
+   "id": "horus",
+   "onde": "x/3/0",
+   "antes": "Como Horus era considerado o céu, ele também continha o Sol e a Lua. Os egípcios acreditavam que o Sol era seu olho direito e a Lua sua esquerda e que eles atravessaram o céu quando ele, um falcão, voou através dele. Mais tarde, a razão pela qual a Lua não era tão brilhante quanto o sol foi explicada por um conto, conhecido como As Contenções de Hórus e Seth. Neste conto, foi dito que Seth, o patrono do Alto Egito, e Horus, o patrono do Baixo Egito, lutaram pelo Egito brutalmente, sem nenhum lado vitorioso, até que, eventualmente, os deuses ficaram do lado de Horus.",
+   "depois": "Como Hórus era considerado o céu, ele também continha o Sol e a Lua. Os egípcios acreditavam que o Sol era seu olho direito e a Lua sua esquerda e que eles atravessavam o céu quando ele, um falcão, o sobrevoava. Mais tarde, a razão pela qual a Lua não era tão brilhante quanto o sol foi explicada por um conto, conhecido como As Disputas de Hórus e Seth. Neste conto, foi dito que Seth, o patrono do Alto Egito, e Hórus, o patrono do Baixo Egito, lutaram pelo Egito brutalmente, sem nenhum lado vitorioso, até que, por fim, os deuses tomaram o partido de Hórus.",
+   "motivo": "falso cognato 'eventualmente', grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/3/1",
+   "antes": "Como Hórus era o vencedor final, ele ficou conhecido como Ár.w ou \"Horus, o Grande\", mas mais comumente traduzido como \"Horus, o Velho\". Na luta, Set perdeu um testículo, e o olho de Hórus foi arrancado.",
+   "depois": "Como Hórus era o vencedor final, ele ficou conhecido como \"Hórus, o Grande\", título mais comumente traduzido como \"Hórus, o Velho\". Na luta, Set perdeu um testículo, e o olho de Hórus foi arrancado.",
+   "motivo": "lixo de transcrição; ajuste do conferente"
+  },
+  {
+   "id": "horus",
+   "onde": "x/4/h",
+   "antes": "Golden Horus Osiris",
+   "depois": "Hórus-Osíris Dourado",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "horus",
+   "onde": "x/4/0",
+   "antes": "Horus gradualmente assumiu a natureza como filho de Osíris e do próprio Osíris. Ele era chamado de Horus Osiris Dourado. No templo de Denderah, ele recebe o título real completo de Horus e Osíris. Acreditava-se que ele era o pai de si mesmo e de seu próprio filho, e alguns relatos posteriores têm Osíris sendo trazido de volta à vida por Isis.",
+   "depois": "Aos poucos, Hórus assumiu a natureza tanto de filho de Osíris quanto do próprio Osíris. Era chamado de Hórus-Osíris Dourado. No templo de Denderah, ele recebe o título real completo de Hórus e de Osíris. Acreditava-se que ele era o pai de si mesmo e de seu próprio filho, e alguns relatos posteriores têm Osíris sendo trazido de volta à vida por Ísis.",
+   "motivo": "tradução truncada, grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/5/h",
+   "antes": "Heru-ur (Horus, o Velho)",
+   "depois": "Heru-ur (Hórus, o Velho)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/5/0",
+   "antes": "Heru-ur, também conhecido como Heru-wer, Haroeris ou Horus, o Velho, era a representação madura do deus Horus. Esta manifestação de Hórus foi especialmente adorada em Letopolis, no Baixo Egito. Os gregos o identificaram com o deus grego Apolo.",
+   "depois": "Heru-ur, também conhecido como Heru-wer, Haroeris ou Hórus, o Velho, era a representação madura do deus Hórus. Esta manifestação de Hórus foi especialmente adorada em Letópolis, no Baixo Egito. Os gregos o identificaram com o deus grego Apolo.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/6/h",
+   "antes": "Heru-pa-khered (Horus a criança)",
+   "depois": "Heru-pa-khered (Hórus, o Menino)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/6/0",
+   "antes": "Heru-pa-khered (Harpócrates para os gregos ptolemaicos), também conhecido como Horus, a criança, é representado na forma de um jovem vestindo uma fechadura de cabelo (um sinal de juventude) à direita de sua cabeça enquanto chupando o dedo. Além disso, ele geralmente usa as coroas unidas do Egito, a coroa do Alto Egito e a coroa do Baixo Egito. Ele é uma forma do sol nascente, representando sua luz mais antiga.",
+   "depois": "Heru-pa-khered (Harpócrates para os gregos ptolemaicos), também conhecido como Hórus, o Menino, é representado como uma criança com uma mecha de cabelo (sinal de juventude) do lado direito da cabeça, chupando o dedo. Além disso, ele geralmente usa a coroa dupla do Egito, que une a coroa do Alto Egito e a do Baixo Egito. Ele é uma forma do sol nascente, representando sua luz mais antiga.",
+   "motivo": "tradução literal ('lock of hair')"
+  },
+  {
+   "id": "horus",
+   "onde": "x/7/h",
+   "antes": "Heru-Behdeti (Horus de Behdet)",
+   "depois": "Heru-Behdeti (Hórus de Behdet)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "horus",
+   "onde": "x/7/0",
+   "antes": "O sol alado de Hórus de Edfu é um símbolo associado à divindade, realeza e poder no antigo Egito. O sol alado foi retratado no topo de pilonas nos templos antigos em todo o Egito.",
+   "depois": "O sol alado de Hórus de Edfu é um símbolo associado à divindade, realeza e poder no antigo Egito. O sol alado foi retratado no alto dos pilones de templos antigos em todo o Egito.",
+   "motivo": "termo"
+  },
+  {
+   "id": "illyria",
+   "onde": "t",
+   "antes": "Illyria",
+   "depois": "Ilíria",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "illyria",
+   "onde": "l/0",
+   "antes": "Na antiguidade clássica e tardia, Illyria (Illyría ou, Illyrís;, Illyricum) era uma região na parte ocidental da Península Balcânica habitada por numerosas tribos de pessoas conhecidas coletivamente como os Illyrians.",
+   "depois": "Na Antiguidade clássica e tardia, a Ilíria (em grego, Illyría ou Illyrís; em latim, Illyricum) era uma região na parte ocidental da Península Balcânica, habitada por numerosas tribos conhecidas coletivamente como ilírios.",
+   "motivo": "lixo nos parênteses, forma portuguesa"
+  },
+  {
+   "id": "illyria",
+   "onde": "l/1",
+   "antes": "Os gregos antigos inicialmente usaram o termo Illyris para definir aproximadamente a área do norte e centro da atual Albânia até o vale de Aoös (atual Vjosa) e a Baía de Vlorë, incluindo na maioria dos períodos a maior parte da área do lago (Ohrid e Prespa). Correspondeu à região que os vizinhos Macedônia e Epiro. Nos tempos romanos, os termos Illyria, Illyris ou Illyricum foram estendidos do território que estava aproximadamente localizado na área da costa do Adriático do sudeste (atual Albânia e Montenegro) e seu interior (integra Bósnia e Herzegovina moderna, Sérvia Ocidental), para uma região mais ampla que se estende entre todo o leste do Adriático e o Danúbio.",
+   "depois": "Os gregos antigos usaram inicialmente o termo Illyris para designar, de modo aproximado, a área do norte e do centro da atual Albânia até o vale do rio Aoös (atual Vjosa) e a Baía de Vlorë, incluindo, na maior parte dos períodos, boa parte da região dos lagos Ohrid e Prespa. Correspondia à região vizinha da Macedônia e do Epiro. Nos tempos romanos, os termos Ilíria, Illyris e Ilírico passaram do território situado aproximadamente na costa sudeste do Adriático (atuais Albânia e Montenegro) e em seu interior (partes da atual Bósnia e Herzegovina e o oeste da Sérvia) para uma região mais ampla, entre toda a costa leste do Adriático e o Danúbio.",
+   "motivo": "frase truncada, redação (base)"
+  },
+  {
+   "id": "illyria",
+   "onde": "l/2",
+   "antes": "A partir de meados do século I a.C., o termo Ilírico foi usado pelos romanos para a província do Império que se estendia ao longo da costa oriental do Adriático ao norte do rio Drin, ao sul do qual a província romana da Macedônia começou a incluir a parte sul da região tradicional da Ilíria. A parte sudeste, ao norte da Macedônia, foi organizada na província de Moesia Superior. Entre 69 e 79 d.C., a província de Illyricum foi subsumida nas províncias da Dalmácia e da Panônia. No Império Romano tardio, o nome era usado para a prefeitura pretoriana de Illyricum.",
+   "depois": "A partir de meados do século 1 a.C., o termo Ilírico foi usado pelos romanos para a província do Império que se estendia ao longo da costa oriental do Adriático ao norte do rio Drin, ao sul do qual a província romana da Macedônia começou a incluir a parte sul da região tradicional da Ilíria. A parte sudeste, ao norte da Macedônia, foi organizada na província da Mésia Superior. Entre 69 e 79 d.C., a província do Ilírico foi absorvida nas províncias da Dalmácia e da Panônia. No Império Romano tardio, o nome era usado para a prefeitura pretoriana do Ilírico.",
+   "motivo": "século, formas portuguesas"
+  },
+  {
+   "id": "imperium",
+   "onde": "l/0",
+   "antes": "Na Roma antiga, imperium era uma forma de autoridade de um cidadão para controlar uma entidade militar ou governamental. É diferente e, tipos diferentes e geralmente inferiores de poder na República Romana e Império. Um poderia estar sobre uma unidade militar específica, ou poderia estar sobre uma província ou território. Indivíduos que receberam tal poder eram referidos como magistrados curule ou promagos. Estes incluíam o curule aedile, o pretor, o cônsul, o e o ditador. Em um sentido geral, era o alcance do poder de alguém, e poderia incluir qualquer coisa, como cargos públicos, comércio, influência política ou riqueza.",
+   "depois": "Na Roma antiga, o imperium era uma forma de autoridade de um cidadão para comandar uma força militar ou uma entidade de governo. Distinguia-se da auctoritas e da potestas, tipos de poder diferentes e geralmente inferiores, na República e no Império Romano. O imperium podia ser exercido sobre uma unidade militar específica ou sobre uma província ou território. Os indivíduos que recebiam esse poder eram chamados de magistrados curuis ou promagistrados. Entre eles estavam o edil curul, o pretor, o cônsul, o mestre da cavalaria e o ditador. Em sentido geral, era o alcance do poder de alguém, e podia incluir qualquer coisa, como cargos públicos, comércio, influência política ou riqueza.",
+   "motivo": "frases truncadas, termos (base: auctoritas, potestas, magister equitum)"
+  },
+  {
+   "id": "imperium",
+   "onde": "x/0/0",
+   "antes": "Imperium originalmente significava poder absoluto ou real - a palavra sendo derivada do verbo latino imperare (comandar) - que se tornou um pouco limitada sob a República pela colegialidade dos magistrados republicanos e o direito de recurso, ou provocação, por parte dos cidadãos. O Imperium permaneceu absoluto no exército, e o poder do imperator (comandante do exército) para punir permaneceu incurável. O título de imperator mais tarde foi mantido exclusivamente pelo imperador, como comandante das forças armadas. Na verdade, a palavra latina imperator é a raiz da palavra inglesa imperador.",
+   "depois": "Imperium originalmente significava poder absoluto ou régio — a palavra deriva do verbo latino imperare (comandar) —, poder que se tornou um tanto limitado sob a República pela colegialidade dos magistrados republicanos e pelo direito de apelação dos cidadãos, a provocatio. O imperium permaneceu absoluto no exército, e o poder do imperator (comandante do exército) para punir permaneceu sem restrições. Mais tarde, o título de imperator passou a ser usado exclusivamente pelo imperador, como comandante das forças armadas. A palavra latina imperator é a raiz da palavra \"imperador\".",
+   "motivo": "tradução literal ('uncurtailed'), redação"
+  },
+  {
+   "id": "installation-art",
+   "onde": "l/0",
+   "antes": "A arte de instalação, também chamada de \"instalações\" e às vezes \"ambientes\", é um gênero artístico de obras tridimensionais que são frequentemente específicas do local e projetadas para transformar a percepção de um espaço. Geralmente, o termo é aplicado aos espaços interiores, enquanto as intervenções exteriores são muitas vezes chamadas de arte pública, arte terrestre ou intervenção artística; no entanto, as fronteiras entre esses termos se sobrepõem.",
+   "depois": "A arte de instalação, também chamada de \"instalações\" e às vezes \"ambientes\", é um gênero artístico de obras tridimensionais que são frequentemente específicas do local e projetadas para transformar a percepção de um espaço. Geralmente, o termo é aplicado aos espaços interiores, enquanto as intervenções exteriores são muitas vezes chamadas de arte pública, land art ou intervenção artística; no entanto, as fronteiras entre esses termos se sobrepõem.",
+   "motivo": "termo"
+  },
+  {
+   "id": "installation-art",
+   "onde": "x/0/0",
+   "antes": "A arte da instalação ganhou destaque na década de 1970, mas suas raízes podem ser identificadas em artistas anteriores, como Marcel Duchamp e seu uso dos objetos de arte Merz prontos e Kurt Schwitters, ao invés de esculturas tradicionais baseadas em artesanato. A \"intenção\" do artista é primordial na arte de instalação muito mais tarde, cujas raízes estão na arte conceitual dos anos 1960. Isso é um desvio da escultura tradicional que coloca seu foco na forma. A arte inicial da instalação não ocidental inclui eventos encenados pela Associação de Arte de Gutai no Japão a partir de 1954, que influenciaram pioneiros da instalação americana como Allan Kaprow. Wolf Vostell mostra sua instalação 6 TV Dé-coll/age em 1963 na Galeria Smolin em Nova York.",
+   "depois": "A arte de instalação ganhou destaque na década de 1970, mas suas raízes podem ser encontradas em artistas anteriores, como Marcel Duchamp, com seus ready-mades, e Kurt Schwitters, com seus objetos de arte Merz, em vez da escultura tradicional baseada no ofício. A \"intenção\" do artista é primordial na arte de instalação posterior, cujas raízes estão na arte conceitual dos anos 1960. Isso se afasta da escultura tradicional, que se concentra na forma. Entre as primeiras instalações fora do Ocidente estão os eventos encenados pela Associação de Arte Gutai no Japão a partir de 1954, que influenciaram pioneiros americanos da instalação, como Allan Kaprow. Wolf Vostell expôs sua instalação 6 TV Dé-coll/age em 1963 na Galeria Smolin, em Nova York.",
+   "motivo": "termos trocados (Duchamp/Merz), redação"
+  },
+  {
+   "id": "installation-art",
+   "onde": "x/1/0",
+   "antes": "A instalação como nomenclatura para uma forma específica de arte entrou em uso recentemente; seu primeiro uso, conforme documentado pelo Dicionário de Inglês de Oxford, foi em 1969. Foi cunhado neste contexto, em referência a uma forma de arte que existia desde a pré-história, mas não era considerada uma categoria discreta até meados do século XX. Allan Kaprow usou o termo \"Ambiente\" em 1958 (Kaprow 6) para descrever seus espaços interiores transformados; mais tarde, isso se juntou a termos como \"arte de projeto\" e \"arte temporária\".",
+   "depois": "O termo \"instalação\" como nome para uma forma específica de arte entrou em uso recentemente; seu primeiro uso nesse sentido, segundo o Dicionário Oxford de inglês, foi em 1969. O termo foi cunhado em referência a uma forma de arte que existia desde a pré-história, mas não era considerada uma categoria à parte até meados do século 20. Allan Kaprow usou o termo \"Ambiente\" em 1958 para descrever seus espaços interiores transformados; mais tarde, juntaram-se a ele termos como \"arte de projeto\" e \"arte temporária\".",
+   "motivo": "tradução literal, resto de citação; ajuste do conferente"
+  },
+  {
+   "id": "it-s-a-mad-mad-mad-mad-world",
+   "onde": "t",
+   "antes": "It's a Mad, Mad, Mad, Mad World",
+   "depois": "Deu a Louca no Mundo",
+   "motivo": "título brasileiro (AdoroCinema)"
+  },
+  {
+   "id": "it-s-a-mad-mad-mad-mad-world",
+   "onde": "l/0",
+   "antes": "É um Mundo Louco, Louco, Louco, Louco é um filme de comédia épico americano de 1963 produzido e dirigido por Stanley Kramer, a partir de um roteiro de William e Tania Rose. O filme, estrelado por Spencer Tracy com um elenco de estrelas composto em grande parte de comediantes, é sobre a busca louca de uma mala cheia de dinheiro roubado por um grupo colorido de estranhos. O elenco principal é Edie Adams, Milton Berle, Sid Caesar, Buddy Hackett, Ethel Merman, Dorothy Provine, Mickey Rooney, Dick Shawn, Phil Silvers, Terry-Thomas e Jonathan Winters.",
+   "depois": "Deu a Louca no Mundo (It's a Mad, Mad, Mad, Mad World) é uma comédia épica americana de 1963, produzida e dirigida por Stanley Kramer, com roteiro de William e Tania Rose. O filme, estrelado por Spencer Tracy com um elenco formado em grande parte por comediantes, conta a busca maluca de um grupo variado de desconhecidos por uma mala cheia de dinheiro roubado. O elenco principal tem Edie Adams, Milton Berle, Sid Caesar, Buddy Hackett, Ethel Merman, Dorothy Provine, Mickey Rooney, Dick Shawn, Phil Silvers, Terry-Thomas e Jonathan Winters.",
+   "motivo": "título brasileiro, redação"
+  },
+  {
+   "id": "it-s-a-mad-mad-mad-mad-world",
+   "onde": "l/1",
+   "antes": "O filme marcou a primeira vez que Kramer dirigiu uma comédia, embora ele tenha produzido a comédia So This Is New York em 1948. Ele é mais conhecido por produzir e dirigir, em suas próprias palavras, \"drama pesado\" sobre problemas sociais. Sua primeira tentativa de dirigir um filme de comédia valeu imensamente como It's a Mad, Mad, Mad, Mad World tornou-se um sucesso comercial e foi indicado para seis Oscars, ganhando para Melhor Edição de Som, e dois Globo de Ouro.",
+   "depois": "Foi a primeira comédia dirigida por Kramer, embora ele tenha produzido a comédia So This Is New York em 1948. Ele é mais conhecido por produzir e dirigir, em suas próprias palavras, \"dramas pesados\" sobre problemas sociais. Sua primeira tentativa de dirigir uma comédia deu muito certo: Deu a Louca no Mundo foi um sucesso comercial e recebeu seis indicações ao Oscar, ganhando o de Melhor Edição de Som, além de duas indicações ao Globo de Ouro.",
+   "motivo": "frase sem sentido, redação"
+  },
+  {
+   "id": "it-s-a-mad-mad-mad-mad-world",
+   "onde": "l/2",
+   "antes": "É um Mundo Louco, Louco, Louco, Louco, que estreou em 7 de novembro de 1963, no Cinerama Dome com um tempo de execução de 192 minutos. No entanto, contra os desejos de Kramer, o filme foi cortado por seu distribuidor United Artists para reduzir o tempo de execução do filme para 163 minutos para seu lançamento geral. Em 2014, a Coleção Criterion lançou uma versão restaurada que está mais próxima do corte original de 202 minutos previsto por Kramer. O filme ficou em 40o lugar na lista do American Film Institute 100 Anos... 100 Ri.",
+   "depois": "Deu a Louca no Mundo estreou em 7 de novembro de 1963, no Cinerama Dome, com duração de 192 minutos. Contra a vontade de Kramer, porém, o filme foi cortado pela distribuidora United Artists para 163 minutos no lançamento geral. Em 2014, a Criterion Collection lançou uma versão restaurada, mais próxima do corte original de 202 minutos imaginado por Kramer. O filme ficou em 40º lugar na lista \"100 Years... 100 Laughs\", do American Film Institute.",
+   "motivo": "frase truncada, título de lista cortado"
+  },
+  {
+   "id": "john-farrow",
+   "onde": "l/0",
+   "antes": "John Villiers Farrow, KGCHS (10 de fevereiro de 1904 - 27 de janeiro de 1963) foi um diretor de cinema, produtor e roteirista australiano-americano. Ele passou uma quantidade considerável de sua carreira de cinco décadas nos Estados Unidos e foi indicado ao Oscar de Melhor Diretor em 1942 por Wake Island. Em 1957, Farrow ganhou o Oscar de melhor roteiro adaptado para A Volta ao Mundo em Oitenta Dias. Ele teve sete filhos com sua esposa, a atriz Maureen O'Sullivan, incluindo a atriz Mia Farrow.",
+   "depois": "John Villiers Farrow (10 de fevereiro de 1904 - 27 de janeiro de 1963) foi um diretor de cinema, produtor e roteirista australiano-americano. Passou boa parte de sua carreira de cinco décadas nos Estados Unidos e foi indicado ao Oscar de Melhor Diretor por Wake Island (1942). Em 1957, Farrow ganhou o Oscar de Melhor Roteiro Adaptado por A Volta ao Mundo em Oitenta Dias. Ele teve sete filhos com sua esposa, a atriz Maureen O'Sullivan, incluindo a atriz Mia Farrow.",
+   "motivo": "sigla solta, redação"
+  },
+  {
+   "id": "john-farrow",
+   "onde": "x/0/0",
+   "antes": "Farrow nasceu em Marrickville, um subúrbio de Sydney, Austrália, filho de Lucy Villiers (nascida Savage; 1881-1807), uma costureira, e Joseph Farrow (1880-1825), um aparador de alfaiate. Seus pais eram ambos descendentes de ingleses. Farrow foi educado na Newtown Public School e na Fort Street Boys' High School, e então começou uma carreira em contabilidade.",
+   "depois": "Farrow nasceu em Marrickville, subúrbio de Sydney, na Austrália, filho de Lucy Villiers (nascida Savage), costureira, e de Joseph Farrow, ajudante de alfaiate. Os pais eram ambos de ascendência inglesa. Farrow estudou na Newtown Public School e na Fort Street Boys' High School, e depois começou uma carreira em contabilidade.",
+   "motivo": "datas impossíveis dos pais (1807, 1825) cortadas; redação"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "l/0",
+   "antes": "Karl Malden (nascido Mladen George Sekulovich; 22 de março de 1912 - 1 de julho de 2009) foi um ator de teatro, cinema e televisão americano que alcançou aclamação nas produções originais da Broadway de Arthur Miller All My Sons e A Streetcar de Tennessee Williams, chamado Desire em 1946 e 1947. Recriando o papel de Mitch no filme de 1951 de Streetcar, ele ganhou o Oscar de Melhor Ator Coadjuvante.",
+   "depois": "Karl Malden (nascido Mladen George Sekulovich; 22 de março de 1912 – 1º de julho de 2009) foi um ator americano de teatro, cinema e televisão que conquistou aclamação nas montagens originais da Broadway de All My Sons, de Arthur Miller, e A Streetcar Named Desire, de Tennessee Williams, em 1946 e 1947. Ao repetir o papel de Mitch na versão para o cinema de Streetcar, de 1951, ganhou o Oscar de Melhor Ator Coadjuvante.",
+   "motivo": "título partido ao meio, redação"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "l/1",
+   "antes": "Malden foi principalmente um ator de personagens, que de acordo com Robert Berkvist, \"por mais de 60 anos trouxe uma intensidade inteligente e uma autenticidade caseira para papéis em teatro, cinema e televisão\", especialmente em filmes clássicos como A Streetcar Named Desire e On the Waterfront (1954), pelo qual ele recebeu uma segunda indicação ao Oscar de Melhor Ator Coadjuvante.",
+   "depois": "Malden foi sobretudo um ator coadjuvante que, de acordo com Robert Berkvist, \"por mais de 60 anos trouxe uma intensidade inteligente e uma autenticidade caseira para papéis em teatro, cinema e televisão\", especialmente em filmes clássicos como A Streetcar Named Desire e On the Waterfront (1954), pelo qual recebeu uma segunda indicação ao Oscar de Melhor Ator Coadjuvante.",
+   "motivo": "termo; ajuste do conferente"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "l/2",
+   "antes": "Ele também atuou em filmes de Hollywood de alto perfil, como I Confess (1953), Baby Doll (1956), The Hanging Tree (1959), Pollyanna (1960), One-Eyed Jacks (1961), Como o Ocidente foi Vencido (1962), Gypsy (1962), Cheyenne Autumn (1964), Birdman de Alcatraz (1962) e Patton (1970). De 1972 a 1977, ele interpretou o papel principal do tenente Mike Stone no drama criminal de televisão no horário nobre As ruas de São Francisco. Mais tarde, ele foi um porta-voz de publicidade da American Express.",
+   "depois": "Também atuou em filmes de Hollywood de grande destaque, como I Confess (1953), Baby Doll (1956), The Hanging Tree (1959), Pollyanna (1960), One-Eyed Jacks (1961), How the West Was Won (1962), Gypsy (1962), Cheyenne Autumn (1964), Birdman of Alcatraz (1962) e Patton (1970). De 1972 a 1977, interpretou o papel principal, o tenente Mike Stone, na série policial do horário nobre The Streets of San Francisco. Mais tarde, foi garoto-propaganda da American Express.",
+   "motivo": "títulos traduzidos ao pé da letra, redação"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "l/3",
+   "antes": "O crítico de cinema e cultura Charles Champlin descreveu Malden como \"um Everyman, mas aquele cuja escala se movia facilmente para cima e para baixo nos níveis da sociedade e da escala de QI, de heróis a pesados e caras comuns e decentes apenas tentando se dar bem\", e no momento de sua morte, Malden foi descrito como \"um dos grandes atores de caráter de seu tempo\" que criou uma série de \"performances poderosas na tela\".",
+   "depois": "O crítico de cinema e cultura Charles Champlin descreveu Malden como \"um homem comum, mas cuja escala se movia facilmente para cima e para baixo nos níveis da sociedade e da escala de QI, de heróis a vilões e caras comuns e decentes apenas tentando se dar bem\", e, quando morreu, Malden foi descrito como \"um dos grandes atores coadjuvantes de seu tempo\" que criou uma série de \"performances poderosas na tela\".",
+   "motivo": "termos ('heavies', 'character actor'), pontuação"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "f/Altura",
+   "antes": "1.85 m",
+   "depois": "1,85 m",
+   "motivo": "vírgula decimal"
+  },
+  {
+   "id": "karl-malden",
+   "onde": "f/Morte",
+   "antes": "1 de julho de 2009",
+   "depois": "1º de julho de 2009",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "lee-marvin",
+   "onde": "l/0",
+   "antes": "Lamont Warren \"Lee\" Marvin Jr. (19 de fevereiro de 1924 - 29 de agosto de 1987) foi um ator americano. Conhecido por sua voz baixa e cabelo branco prematuramente, ele é mais lembrado por interpretar personagens duros de \"cara duro\". Ele recebeu vários prêmios, incluindo um Oscar, um Globo de Ouro e dois BAFTA. Ele também foi condecorado como um fuzileiro naval dos Estados Unidos durante a Segunda Guerra Mundial. Ele também era descendente da família Lee da Virgínia.",
+   "depois": "Lamont Warren \"Lee\" Marvin Jr. (19 de fevereiro de 1924 - 29 de agosto de 1987) foi um ator americano. Conhecido pela voz grave e pelos cabelos brancos precoces, é mais lembrado por interpretar personagens durões. Recebeu vários prêmios, incluindo um Oscar, um Globo de Ouro e dois BAFTAs. Também foi condecorado como fuzileiro naval dos Estados Unidos na Segunda Guerra Mundial e era descendente da família Lee, da Virgínia.",
+   "motivo": "tradução literal, repetição"
+  },
+  {
+   "id": "lee-marvin",
+   "onde": "l/1",
+   "antes": "Embora inicialmente tipificado como o \"pesado\" Mais tarde, ele ganhou destaque por retratar anti-heróis, como o detetive Frank Ballinger na série de televisão M Squad (1957-1960). Os papéis notáveis de Marvin no filme incluem Vince Stone em The Big Heat (1953), Liberty Valance em The Man Who Shot Liberty Valance (1962), Charlie Strom em The Killers (1964), Rico Fardan em The Professionals (1966), Major John Reisman em The Dirty Dozen (1967), Walker em Point Blank (1967), Ben Rumson em Paint Your Wagon (1969), o sargento em The Big Red One (1980), e Jack Osborne Park (1983).",
+   "depois": "Embora de início fosse escalado como vilão, mais tarde ganhou destaque por retratar anti-heróis, como o detetive Frank Ballinger na série de televisão M Squad (1957-1960). Entre seus papéis marcantes no cinema estão Vince Stone em The Big Heat (1953), Liberty Valance em The Man Who Shot Liberty Valance (1962), Charlie Strom em The Killers (1964), Rico Fardan em The Professionals (1966), Major John Reisman em The Dirty Dozen (1967), Walker em Point Blank (1967), Ben Rumson em Paint Your Wagon (1969), o sargento em The Big Red One (1980), e Jack Osborne em Gorky Park (1983).",
+   "motivo": "frase partida, título cortado (base)"
+  },
+  {
+   "id": "lee-marvin",
+   "onde": "l/2",
+   "antes": "Marvin alcançou inúmeros elogios quando interpretou um papel duplo como o pistoleiro Kid Shelleen e o criminoso Tim Strawn para o filme ocidental Cat Ballou (1965), ao lado de Jane Fonda, um sucesso surpresa que lhe rendeu o Oscar de Melhor Ator, junto com um Prêmio BAFTA, um Globo de Ouro, um Prêmio NBR e o Urso de Prata de Melhor Ator.",
+   "depois": "Marvin recebeu muitos elogios ao interpretar um papel duplo como o pistoleiro Kid Shelleen e o criminoso Tim Strawn no faroeste Cat Ballou (1965), ao lado de Jane Fonda, um sucesso surpresa que lhe rendeu o Oscar de Melhor Ator, junto com um Prêmio BAFTA, um Globo de Ouro, o prêmio do National Board of Review e o Urso de Prata de Melhor Ator.",
+   "motivo": "tradução literal ('western')"
+  },
+  {
+   "id": "lew-ayres",
+   "onde": "l/0",
+   "antes": "Lewis Frederick Ayres III (28 de dezembro de 1908 - 30 de dezembro de 1996) foi um ator americano cuja carreira no cinema e na televisão durou 65 anos. Ele é mais conhecido por estrelar como soldado alemão Paul Bäumer no filme All Quiet on the Western Front (1930) e por interpretar o Dr. Kildare em nove filmes. Ele foi indicado ao Oscar de Melhor Ator por sua atuação em Johnny Belinda (1948).",
+   "depois": "Lewis Frederick Ayres III (28 de dezembro de 1908 - 30 de dezembro de 1996) foi um ator americano cuja carreira no cinema e na televisão durou 65 anos. É mais conhecido por viver o soldado alemão Paul Bäumer no filme All Quiet on the Western Front (1930) e por interpretar o Dr. Kildare em nove filmes. Foi indicado ao Oscar de Melhor Ator por sua atuação em Johnny Belinda (1948).",
+   "motivo": "redação; ajuste do conferente"
+  },
+  {
+   "id": "lew-ayres",
+   "onde": "x/0/0",
+   "antes": "Ayres nasceu em Minneapolis de Irma Bevernick e Louis Ayres, que se divorciaram quando ele tinha quatro anos. Louis, músico amador e repórter da corte, casou-se logo depois.",
+   "depois": "Ayres nasceu em Minneapolis, filho de Irma Bevernick e Louis Ayres, que se divorciaram quando ele tinha quatro anos. Louis, músico amador e estenógrafo de tribunal, casou-se de novo pouco depois.",
+   "motivo": "falso cognato ('court reporter'), sentido ('remarried')"
+  },
+  {
+   "id": "lew-ayres",
+   "onde": "x/0/1",
+   "antes": "Quando era adolescente, ele e sua mãe se mudaram com seu padrasto, William Gilmore, e meio-irmão e irmã para San Diego, Califórnia.",
+   "depois": "Na adolescência, ele e a mãe se mudaram para San Diego, na Califórnia, com o padrasto, William Gilmore, um meio-irmão e uma meia-irmã.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lew-ayres",
+   "onde": "f/Conhecido por",
+   "antes": "Todos quietos na Frente Ocidental, Johnny Belinda, Feira de Estado, Entrada dos Servos, Homem de Ferro, A Porta para o Inferno",
+   "depois": "All Quiet on the Western Front, Johnny Belinda, State Fair, Servants' Entrance, Iron Man, Doorway to Hell",
+   "motivo": "títulos traduzidos ao pé da letra; volta ao original"
+  },
+  {
+   "id": "lloyd-bridges",
+   "onde": "l/0",
+   "antes": "Lloyd Vernet Bridges Jr. (15 de janeiro de 1913 - 10 de março de 1998) foi um ator de cinema, teatro e televisão americano que estrelou uma série de séries de televisão e apareceu em mais de 150 filmes. Ele era pai de quatro filhos, incluindo os atores Beau Bridges e Jeff Bridges. Ele começou sua carreira como artista contratado para a Columbia Pictures, aparecendo em filmes como Sahara (1943), A Walk in the Sun (1945), Little Big Horn (1951) e High Noon (1952). Na televisão, ele estrelou em Sea Hunt (1958-1961). No final de sua carreira, ele se reinventou e demonstrou um talento cômico em filmes de paródia como Avião! (1980), Hot Shots! (1991) e a máfia de Jane Austen! (1998). Entre outras honras, Bridges foi duas vezes indicado ao Emmy. Ele recebeu uma estrela na Calçada da Fama de Hollywood em 1o de fevereiro de 1994.",
+   "depois": "Lloyd Vernet Bridges Jr. (15 de janeiro de 1913 - 10 de março de 1998) foi um ator de cinema, teatro e televisão americano que estrelou várias séries de televisão e apareceu em mais de 150 filmes. Era pai de quatro filhos, incluindo os atores Beau Bridges e Jeff Bridges. Começou a carreira como ator contratado da Columbia Pictures, aparecendo em filmes como Sahara (1943), A Walk in the Sun (1945), Little Big Horn (1951) e High Noon (1952). Na televisão, estrelou Sea Hunt (1958-1961). No final de sua carreira, reinventou-se e mostrou talento cômico em paródias como Airplane! (1980), Hot Shots! (1991) e Jane Austen's Mafia! (1998). Entre outras honras, Bridges foi duas vezes indicado ao Emmy. Recebeu uma estrela na Calçada da Fama de Hollywood em 1º de fevereiro de 1994.",
+   "motivo": "palavra repetida, título traduzido ao pé da letra"
+  },
+  {
+   "id": "marie-dressler",
+   "onde": "l/0",
+   "antes": "Leila Marie Koerber (9 de novembro de 1868 - 28 de julho de 1934), conhecida profissionalmente como Marie Dressler, foi uma atriz canadense de teatro e cinema, editora de roteiro, escritora e comediante. Ela era popular em Hollywood no início do cinema mudo e da era da Depressão.",
+   "depois": "Leila Marie Koerber (9 de novembro de 1868 - 28 de julho de 1934), conhecida profissionalmente como Marie Dressler, foi uma atriz canadense de teatro e cinema, revisora de roteiros, escritora e comediante. Fez sucesso em Hollywood no início do cinema mudo e nos filmes da época da Grande Depressão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marie-dressler",
+   "onde": "l/1",
+   "antes": "Depois de sair de casa aos 14 anos, Dressler construiu uma carreira no palco em trupes de teatro itinerante, e aprendeu a apreciar seu talento em fazer as pessoas rirem. Em 1892, ela começou uma carreira na Broadway que durou até a década de 1920, realizando papéis cômicos que lhe permitiram improvisar para rir. Ela logo se transformou em atriz de cinema e fez vários curtas, mas trabalhou principalmente em Nova York no palco. Durante a Primeira Guerra Mundial, junto com outras celebridades, ela ajudou a vender títulos da Liberty.",
+   "depois": "Depois de sair de casa aos 14 anos, Dressler construiu uma carreira no palco em trupes de teatro itinerante, e descobriu o valor de seu talento para fazer rir. Em 1892, ela começou uma carreira na Broadway que durou até a década de 1920, fazendo papéis cômicos em que podia improvisar para arrancar risadas. Logo passou também ao cinema e fez vários curtas, mas trabalhou principalmente nos palcos de Nova York. Durante a Primeira Guerra Mundial, junto com outras celebridades, ajudou a vender os bônus de guerra (Liberty Bonds).",
+   "motivo": "falso cognato 'realizando', tradução literal"
+  },
+  {
+   "id": "marie-dressler",
+   "onde": "l/2",
+   "antes": "Em 1914, ela interpretou o papel-título na primeira comédia de longa-metragem, Tillie's Punctured Romance (1914), ao lado de Charlie Chaplin e Mabel Normand. Em 1919, ela ajudou a organizar a primeira união para jogadores de coro de palco. Sua carreira declinou na década de 1920, e Dressler foi reduzida a viver de suas economias enquanto compartilhava um apartamento com uma amiga.",
+   "depois": "Em 1914, interpretou o papel-título na primeira comédia de longa-metragem, Tillie's Punctured Romance, ao lado de Charlie Chaplin e Mabel Normand. Em 1919, ajudou a organizar o primeiro sindicato de coristas de teatro. Sua carreira declinou na década de 1920, e Dressler foi reduzida a viver de suas economias enquanto compartilhava um apartamento com uma amiga.",
+   "motivo": "tradução literal ('chorus players')"
+  },
+  {
+   "id": "marie-dressler",
+   "onde": "l/3",
+   "antes": "Em 1927, ela voltou aos filmes aos 58 anos e experimentou uma notável série de sucessos. Por sua atuação no filme de comédia Min and Bill (1930), Dressler ganhou o Oscar de Melhor Atriz. Ela morreu de câncer em 1934, aos 65 anos.",
+   "depois": "Em 1927, voltou ao cinema aos 58 anos e emplacou uma notável série de sucessos. Por sua atuação no filme de comédia Min and Bill (1930), Dressler ganhou o Oscar de Melhor Atriz. Ela morreu de câncer em 1934, aos 65 anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/0",
+   "antes": "Memphis (Bohairic; ), ou Men-nefer, era a antiga capital de Inebu-hedj, o primeiro nome do Baixo Egito que era conhecido como mḥw (\"Norte\"). Suas ruínas estão localizadas nas proximidades da atual aldeia de Mit Rahina, em Badrashin Markaz (condado), Giza Governorate, Egito.",
+   "depois": "Mênfis, ou Men-nefer, era a antiga capital de Inebu-hedj, o primeiro nomo (província) do Baixo Egito, conhecido como mḥw (\"Norte\"). Suas ruínas ficam perto da atual aldeia de Mit Rahina, no distrito de Badrashin, província de Gizé, no Egito.",
+   "motivo": "parênteses vazio, 'nome' por nomo, forma portuguesa"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/1",
+   "antes": "Junto com os campos de pirâmide que se estendem por um planalto do deserto por mais do que em seu oeste, incluindo as famosas Pirâmides de Gizé, Memphis e sua necrópole foram listados como Patrimônio da Humanidade. O local está aberto ao público como um museu ao ar livre.",
+   "depois": "Mênfis e sua necrópole, com os campos de pirâmides que se estendem por mais de 30 quilômetros num planalto desértico a oeste da cidade, incluindo as famosas Pirâmides de Gizé, foram declaradas Patrimônio da Humanidade. O local está aberto ao público como museu a céu aberto.",
+   "motivo": "número faltando (base: mais de 30 km), redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/2",
+   "antes": "Segundo lendas relatadas no início do século III a.C. por Manetho, um sacerdote e historiador que viveu no Reino Ptolemaico durante o período helenístico da história egípcia, a cidade foi fundada pelo rei Menes. Foi a capital do antigo Egito (Kemet ou Kumat) durante o período dinástico inicial e o Antigo Reino e permaneceu uma cidade importante ao longo da história do antigo Egito. Ocupava uma posição estratégica na foz do Delta do Nilo, e era um centro de atividade movimentada. Seu principal porto, Peru-nefer (não confundir com Peru-nefer em Avaris), apresentava uma alta densidade de oficinas, fábricas e armazéns que distribuíam alimentos e mercadorias em todo o reino antigo. Durante sua idade de ouro, Memphis prosperou como um centro regional de comércio, comércio e religião.",
+   "depois": "Segundo lendas relatadas no início do século 3 a.C. por Mâneton, um sacerdote e historiador que viveu no Reino Ptolemaico durante o período helenístico da história egípcia, a cidade foi fundada pelo rei Menes. Foi a capital do antigo Egito (Kemet ou Kumat) durante o Período Dinástico Inicial e o Império Antigo e permaneceu uma cidade importante ao longo da história do antigo Egito. Ocupava uma posição estratégica na entrada do Delta do Nilo e era um centro muito movimentado. Seu principal porto, Peru-nefer (não confundir com Peru-nefer em Avaris), apresentava uma alta densidade de oficinas, fábricas e armazéns que distribuíam alimentos e mercadorias por todo o reino. Durante sua idade de ouro, Mênfis prosperou como centro regional de comércio e religião.",
+   "motivo": "palavra repetida, nomes, século"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/3",
+   "antes": "Memphis estava sob a proteção do deus Ptah, o patrono dos artesãos. Seu grande templo, Hut-ka-Ptah (que significa \"Enceramento da ka de Ptah\"), foi uma das estruturas mais proeminentes da cidade. O nome deste templo, traduzido em grego como Aἴγυπτoς (Ai-gy-ptos) por Manetho, é acreditado para ser a origem etimológica do nome moderno Inglês Egito.",
+   "depois": "Mênfis estava sob a proteção do deus Ptah, o patrono dos artesãos. Seu grande templo, Hut-ka-Ptah (que significa \"Recinto do ka de Ptah\"), foi uma das estruturas mais proeminentes da cidade. O nome deste templo, vertido para o grego como Aígyptos por Mâneton, é considerado a origem do nome moderno \"Egito\".",
+   "motivo": "tradução absurda ('Enclosure'), redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/4",
+   "antes": "A história de Memphis está intimamente ligada à da própria região. Acredita-se que sua queda tenha sido devido à perda de seu significado econômico no final da antiguidade, após a ascensão da costa de Alexandria. Seu significado religioso foi diminuído após o abandono da antiga religião após o Édito de Tessalônica (380 d.C.), que fez do cristianismo niceno a única religião do Império Romano. Na Idade Média, nas proximidades do Cairo, emergiu como um importante centro político e econômico.",
+   "depois": "A história de Mênfis está intimamente ligada à da própria região. Acredita-se que sua decadência se deva à perda de importância econômica no fim da Antiguidade, com a ascensão de Alexandria, no litoral. Sua importância religiosa diminuiu com o abandono da antiga religião após o Édito de Tessalônica (380 d.C.), que fez do cristianismo niceno a única religião do Império Romano. Na Idade Média, o vizinho Cairo já havia se tornado um importante centro político e econômico.",
+   "motivo": "sentido invertido na última frase (base), falso cognato 'significado'; ajuste do conferente"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/5",
+   "antes": "Hoje, as ruínas da antiga capital oferecem evidências fragmentadas de seu passado. Muitos de seus restos se tornaram destinos turísticos significativos.",
+   "depois": "Hoje, as ruínas da antiga capital oferecem evidências fragmentadas de seu passado. Muitos de seus vestígios se tornaram destinos turísticos importantes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/6",
+   "antes": "Memphis teve vários nomes durante sua história de quase quatro milênios. Seu nome egípcio antigo era Inebu-hedj (é, traduzido como \"as paredes brancas\").",
+   "depois": "Mênfis teve vários nomes em sua história de quase quatro milênios. Seu nome egípcio antigo era Inebu-hedj, que significa \"as muralhas brancas\".",
+   "motivo": "lixo '(é,'"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/7",
+   "antes": "Devido ao seu tamanho, a cidade também veio a ser conhecida por vários outros nomes que eram os nomes de bairros ou distritos que gozavam de considerável destaque em um momento ou outro. Por exemplo, de acordo com um texto do Primeiro Período Intermediário, era conhecido como Djed-Sut (\"lugares eternos\"), que é o nome da pirâmide de Teti.",
+   "depois": "Devido ao seu tamanho, a cidade também veio a ser conhecida por vários outros nomes que eram os nomes de bairros ou distritos que gozavam de considerável destaque em uma época ou outra. Por exemplo, de acordo com um texto do Primeiro Período Intermediário, era conhecida como Djed-Sut (\"lugares eternos\"), que é o nome da pirâmide de Teti.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/8",
+   "antes": "Em um ponto a cidade foi referida como Ankh-Tawy (que significa \"Vida das Duas Terras\"), enfatizando a posição estratégica da cidade entre o Alto Egito e o Baixo Egito. Este nome parece data do Reino do Meio (c. 2055-1640 a.C.), e é freq entemente encontrado em textos egípcios antigos. Alguns estudiosos afirmam que este nome era o de uma área que continha uma árvore sagrada, o distrito ocidental da cidade que ficava entre o grande Templo de Ptah e a necrópole de Saqqara.",
+   "depois": "Em certa época, a cidade foi chamada de Ankh-Tawy (que significa \"Vida das Duas Terras\"), enfatizando a posição estratégica da cidade entre o Alto Egito e o Baixo Egito. Esse nome parece datar do Império Médio (c. 2055-1640 a.C.), e é frequentemente encontrado em textos egípcios antigos. Alguns estudiosos afirmam que este nome era o de uma área que continha uma árvore sagrada, o distrito ocidental da cidade, que ficava entre o grande Templo de Ptah e a necrópole de Saqqara.",
+   "motivo": "erro de digitação, redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/9",
+   "antes": "No início do Novo Reino (c. 1550 a.C.), a cidade ficou conhecida como mn-nfr (anglicada como Men-nefer, que significa \"permanente e bela\"), que se tornou \"Memfi\" em Bohairic Copta. O nome \"Memphis\" é a adaptação grega do nome que eles deram à pirâmide de Pepi I, localizada a oeste da cidade.",
+   "depois": "No início do Império Novo (c. 1550 a.C.), a cidade ficou conhecida como mn-nfr (transcrito como Men-nefer, que significa \"permanente e bela\"), que se tornou \"Memfi\" no copta boaírico. O nome \"Mênfis\" vem da adaptação grega desse nome, dado à pirâmide de Pepi I, localizada a oeste da cidade.",
+   "motivo": "termos"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/10",
+   "antes": "Alguns afirmam que a moderna tribo Mit Rahina recebeu o nome do antigo egípcio nome posterior para Memphis mjt-rhnt significando \"Estrada das Esfinges Cabeça de Ram\" sendo uma referência à antiga calçada que liga Memphis e Saqqara, na qual a procissão do touro morto viajou para o enterro no Serapeu de Saqqara, mas foi rejeitada por numerosos egiptólogos com base no nome da cidade.",
+   "depois": "Alguns afirmam que a atual cidade de Mit Rahina recebeu o nome de mjt-rhnt, nome egípcio tardio de Mênfis que significaria \"Estrada das Esfinges com Cabeça de Carneiro\", referência à antiga calçada que ligava Mênfis a Saqqara, por onde passava a procissão do touro morto a caminho do sepultamento no Serapeu de Saqqara. Numerosos egiptólogos, porém, rejeitam essa ideia, com base no nome anterior da cidade.",
+   "motivo": "'tribo' por cidade, 'Ram' sem tradução, frase confusa, redação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/11",
+   "antes": "Ao tentar atrair a história egípcia antiga e elementos religiosos para a de suas próprias tradições, o poeta grego Hesíodo em sua Teogonia explicou o nome da cidade, dizendo que Memphis era uma filha do deus do rio grego Nilo e esposa de Epafo (o filho de Zeus e Io), que fundou a cidade e nomeou-o em homenagem a sua esposa.",
+   "depois": "Ao tentar incorporar a história e a religião egípcias antigas às suas próprias tradições, o poeta grego Hesíodo em sua Teogonia explicou o nome da cidade, dizendo que Mênfis era filha do deus-rio Nilo e esposa de Epafo (o filho de Zeus e Io), que fundou a cidade e lhe deu o nome da esposa.",
+   "motivo": "tradução literal, concordância"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/12",
+   "antes": "Na Bíblia, Memphis é chamada de Noph, ou Moph.",
+   "depois": "Na Bíblia, Mênfis é chamada de Noph, ou Moph.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "l/13",
+   "antes": "A tradição muçulmana adotou a etimologia copta que opera com um etimom Māfah, derivado de. Isso tornou o número significativo nas seguintes tradições relacionadas a Memphis: tinha trinta milhas de comprimento, Manqāwus o construiu para suas trinta filhas e Baysar viveu aqui com seus trinta filhos.",
+   "depois": "A tradição muçulmana adotou uma etimologia copta, Māfah, ligada à palavra copta para \"trinta\". Por isso o número trinta ganhou destaque nas tradições sobre Mênfis: a cidade tinha trinta milhas de comprimento, Manqāwus a construiu para suas trinta filhas e Baysar viveu ali com seus trinta filhos.",
+   "motivo": "frase truncada (base: 'trinta')"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "x/0/0",
+   "antes": "A cidade de Memphis fica a 20 km ao sul do Cairo, na margem oeste do Nilo. As cidades e vilas modernas de Mit Rahina, Dahshur, Abusir, Abu Gorab e Zawyet el'Arian, ao sul do Cairo, estão todas dentro das fronteiras administrativas da histórica Memphis. A cidade também foi o lugar que marcou a fronteira entre o Alto Egito e o Baixo Egito. (O 22o nome do Alto Egito e o 1o nome do Baixo Egito).",
+   "depois": "A cidade de Mênfis fica a 20 km ao sul do Cairo, na margem oeste do Nilo. As cidades e vilas modernas de Mit Rahina, Dahshur, Abusir, Abu Gorab e Zawyet el'Arian, ao sul do Cairo, estão todas dentro das fronteiras administrativas da histórica Mênfis. A cidade também marcava a fronteira entre o Alto Egito e o Baixo Egito (era o 22º nomo do Alto Egito e o 1º nomo do Baixo Egito).",
+   "motivo": "'nome' por nomo, grafia, pontuação"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "x/1/0",
+   "antes": "Hoje, a pegada da cidade antiga é desabitada. O assentamento moderno mais próximo é a cidade de Mit Rahina. Estimativas do tamanho da população histórica diferem amplamente entre as fontes. De acordo com Tertius Chandler, Memphis tinha cerca de 30.000 habitantes e era de longe o maior assentamento do mundo desde a época de sua fundação até aproximadamente 2250 a.C. e de 1557 a 1400 a.C.. K. A. Bard é mais cauteloso e estima que a população da cidade tenha contado com aproximadamente 6.000 habitantes durante o Reino Antigo.",
+   "depois": "Hoje, a área da cidade antiga é desabitada. O assentamento moderno mais próximo é a cidade de Mit Rahina. Estimativas do tamanho da população histórica diferem amplamente entre as fontes. De acordo com Tertius Chandler, Mênfis tinha cerca de 30.000 habitantes e era de longe o maior assentamento do mundo desde a época de sua fundação até aproximadamente 2250 a.C. e de 1557 a 1400 a.C. K. A. Bard é mais cauteloso e estima que a cidade tivesse cerca de 6.000 habitantes durante o Império Antigo.",
+   "motivo": "tradução literal ('footprint'), pontuação, termo"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "x/2/0",
+   "antes": "Durante o período dinástico inicial e o antigo reino, Memphis tornou-se a capital do antigo Egito por mais de seis dinastias consecutivas. A cidade alcançou um pico de prestígio sob a Sexta Dinastia como um centro para a adoração de Ptah, o deus da criação e obras de arte. A esfinge de alabastro que guarda o Templo de Ptah serve como um memorial do antigo poder e prestígio da cidade. A tríade de Memphis, composta pelo deus criador Ptah, sua consorte Sekhmet, e seu filho Nefertem, formaram o principal foco de adoração na cidade.",
+   "depois": "Durante o Período Dinástico Inicial e o Império Antigo, Mênfis foi a capital do antigo Egito por mais de seis dinastias consecutivas. A cidade alcançou um pico de prestígio sob a Sexta Dinastia como um centro para a adoração de Ptah, deus da criação e das artes. A esfinge de alabastro que guarda o Templo de Ptah serve como um memorial do antigo poder e prestígio da cidade. A tríade de Mênfis, composta pelo deus criador Ptah, sua consorte Sekhmet, e seu filho Nefertem, formava o principal foco de adoração na cidade.",
+   "motivo": "grafia, concordância"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "x/3/0",
+   "antes": "A lenda registrada por Manetho era que Menes, o primeiro rei a unir as Duas Terras, estabeleceu sua capital nas margens do Nilo, desviando o rio com diques. O historiador grego Heródoto, que conta uma história semelhante, relata que durante sua visita à cidade, os persas, naquele momento os suseranos do país, prestaram especial atenção à condição dessas barragens para que a cidade fosse salva das inundações anuais. Tem sido teorizado que Menes pode ter sido um rei mítico, semelhante a Rômulo de Roma. Alguns estudiosos sugerem que o Egito provavelmente se unificou através da necessidade mútua, desenvolvendo laços culturais e parcerias comerciais, embora seja indiscutível que a primeira capital do Egito unido foi a cidade de Memphis. Alguns egiptólogos identificaram os lendários Menes com o histórico Narmer, que está representado na Paleta de Narmer conquistando o território do Delta do Nilo no Baixo Egito e se estabelecendo como rei. Esta paleta foi datada de cerca do século 31 a.C. e, portanto, correlacionaria com a lenda da unificação do Egito por Menes. No entanto, em 2012, uma inscrição que descreve a visita do rei pré-dinástico Iry-Hor a Memphis foi descoberta no Sinai. Como Iry-Hor antecede Narmer por duas gerações, esta última não pode ter sido a fundadora da cidade. Alternativamente, Epaphus (rei do Egito, cuja esposa era Memphis) é considerado nos mitos gregos como o fundador de Memphis, Egito.",
+   "depois": "A lenda registrada por Mâneton era que Menes, o primeiro rei a unir as Duas Terras, estabeleceu sua capital nas margens do Nilo, desviando o rio com diques. O historiador grego Heródoto, que conta uma história semelhante, relata que durante sua visita à cidade, os persas, então senhores do país, prestaram especial atenção à condição dessas barragens para que a cidade fosse salva das inundações anuais. Há quem sugira que Menes tenha sido um rei mítico, semelhante a Rômulo de Roma. Alguns estudiosos sugerem que o Egito provavelmente se unificou através da necessidade mútua, desenvolvendo laços culturais e parcerias comerciais, embora seja indiscutível que a primeira capital do Egito unido foi a cidade de Mênfis. Alguns egiptólogos identificaram o lendário Menes com o histórico Narmer, que está representado na Paleta de Narmer conquistando o território do Delta do Nilo no Baixo Egito e se estabelecendo como rei. Esta paleta foi datada de cerca do século 31 a.C. e, portanto, correlacionaria com a lenda da unificação do Egito por Menes. No entanto, em 2012, uma inscrição que descreve a visita do rei pré-dinástico Iry-Hor a Mênfis foi descoberta no Sinai. Como Iry-Hor antecede Narmer em duas gerações, Narmer não pode ter sido o fundador da cidade. Nos mitos gregos, por sua vez, o fundador de Mênfis é Épafo, rei do Egito, cuja esposa se chamava Mênfis.",
+   "motivo": "concordância, grafia, gênero"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "f/Local",
+   "antes": "Mit Rahina, Badrashin, Giza Governorate, Egito",
+   "depois": "Mit Rahina, Badrashin, província de Gizé, Egito",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoação",
+   "motivo": "falso cognato ('Settlement' ≠ liquidação)"
+  },
+  {
+   "id": "menfis-egito",
+   "onde": "f/Construção",
+   "antes": "Antes do século 31 a.C",
+   "depois": "Antes do século 31 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "mr-deeds-goes-to-town",
+   "onde": "l/0",
+   "antes": "Mr. Deeds Goes to Town é um filme de 1936, produzido e dirigido por Frank Capra e estrelado por Gary Cooper e Jean Arthur em seu primeiro papel. Baseado no conto de 1935 \"Opera Hat\" de Clarence Budington Kelland, que apareceu em forma de série na revista americana, o roteiro foi escrito por Robert Riskin em sua quinta colaboração com Capra.",
+   "depois": "Mr. Deeds Goes to Town é um filme de 1936, produzido e dirigido por Frank Capra e estrelado por Gary Cooper e Jean Arthur em seu primeiro papel de destaque. Baseado no conto de 1935 \"Opera Hat\" de Clarence Budington Kelland, publicado em capítulos na revista The American Magazine, o roteiro foi escrito por Robert Riskin, em sua quinta parceria com Capra.",
+   "motivo": "base: 'first featured role', nome da revista"
+  },
+  {
+   "id": "mr-deeds-goes-to-town",
+   "onde": "x/0/0",
+   "antes": "Longfellow Deeds é co-proprietário de um trabalho de sebo, poeta de cartão de saudação em tempo parcial, e habitante de tuba da aldeia de Mandrake Falls, Vermont. Durante a Grande Depressão, ele herda 20 milhões de dólares de seu tio, Martin Semple. O advogado de Semple, John Cedar, localiza Deeds e o leva para Nova York. Cedar dá a seu cínico solucionador de problemas, o ex-jornalista Cornelius Cobb, a tarefa de manter os repórteres longe de Deeds.",
+   "depois": "Longfellow Deeds é sócio de uma fábrica de sebo, autor de versinhos para cartões comemorativos nas horas vagas e tocador de tuba na cidadezinha de Mandrake Falls, Vermont. Durante a Grande Depressão, ele herda 20 milhões de dólares de seu tio, Martin Semple. O advogado de Semple, John Cedar, localiza Deeds e o leva para Nova York. Cedar encarrega seu cínico faz-tudo, o ex-jornalista Cornelius Cobb, de manter os repórteres longe de Deeds.",
+   "motivo": "tradução absurda ('tallow works', 'tuba-playing'), pontuação"
+  },
+  {
+   "id": "mr-deeds-goes-to-town",
+   "onde": "x/1/0",
+   "antes": "Originalmente, Frank Capra pretendia fazer Lost Horizon depois de Broadway Bill (1934), mas o ator Ronald Colman não poderia sair de seus outros compromissos de filmagem. Assim, Capra começou a adaptar o Sr. Deeds vai para a cidade. Quando a produção começou, os dois atores principais foram escalados: Gary Cooper como Longfellow Deeds e Jean Arthur como Louise \"Babe\" Bennett/Mary Dawson. Cooper foi a \"primeira, última e única escolha\" de Capra para o papel central dos excêntricos Longfellow Deeds.",
+   "depois": "Originalmente, Frank Capra pretendia fazer Lost Horizon depois de Broadway Bill (1934), mas o ator Ronald Colman não conseguiu se livrar de outros compromissos de filmagem. Assim, Capra passou a adaptar Mr. Deeds Goes to Town. Quando a produção começou, os dois protagonistas já estavam escalados: Gary Cooper como Longfellow Deeds e Jean Arthur como Louise \"Babe\" Bennett/Mary Dawson. Cooper foi a \"primeira, última e única escolha\" de Capra para o papel central do excêntrico Longfellow Deeds.",
+   "motivo": "título traduzido ao pé da letra, concordância"
+  },
+  {
+   "id": "mr-deeds-goes-to-town",
+   "onde": "f/Música",
+   "antes": "Howard Jackson (musical director)",
+   "depois": "Howard Jackson (direção musical)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "mr-deeds-goes-to-town",
+   "onde": "f/Estúdio",
+   "antes": "Columbia Pictures Corp. of Calif. LTD.",
+   "depois": "Columbia Pictures",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nigel-bruce",
+   "onde": "l/0",
+   "antes": "William Nigel Ernle Bruce (4 de fevereiro de 1895 - 8 de outubro de 1953) foi um ator inglês no palco e na tela. Ele interpretou o Dr. Watson em uma série de filmes e na série de rádio The New Adventures of Sherlock Holmes, estrelando ao lado de Basil Rathbone como Sherlock Holmes em ambos. Bruce também desempenhou papéis nos filmes de Alfred Hitchcock Rebecca e Suspeita, bem como Limelight de Charlie Chaplin e o filme Lassie original.",
+   "depois": "William Nigel Ernle Bruce (4 de fevereiro de 1895 - 8 de outubro de 1953) foi um ator inglês de teatro e cinema. Interpretou o Dr. Watson em uma série de filmes e na série de rádio The New Adventures of Sherlock Holmes, estrelando ao lado de Basil Rathbone como Sherlock Holmes em ambos. Bruce também desempenhou papéis nos filmes de Alfred Hitchcock Rebecca e Suspeita, além de Limelight, de Charlie Chaplin, e do primeiro filme de Lassie.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nigel-bruce",
+   "onde": "x/0/0",
+   "antes": "Bruce era o segundo filho de Sir William Waller Bruce, 10o Baronet e sua esposa Angelica, Lady Bruce, filha do General George Selby, Artilharia Real. Ele nasceu em Ensenada, Baja California, México, enquanto seus pais estavam em turnê pelo mundo. Seu irmão mais velho era o autor e aventureiro Sir Michael Bruce.",
+   "depois": "Bruce era o segundo filho de Sir William Waller Bruce, 10º baronete, e de sua esposa, Angelica, Lady Bruce, filha do general George Selby, da Artilharia Real. Nasceu em Ensenada, Baja California, México, enquanto seus pais viajavam pelo mundo. Seu irmão mais velho era o autor e aventureiro Sir Michael Bruce.",
+   "motivo": "ordinal, pontuação; ajuste do conferente"
+  },
+  {
+   "id": "numidia",
+   "onde": "l/0",
+   "antes": "Numídia era o antigo reino líbio dos indígenas berberes no noroeste da África durante o período helenístico. Inicialmente compreendendo a parte norte do que é hoje a Argélia, Numídia expandiu-se para o oeste da Tunísia moderna e Líbia. A política foi originalmente dividida entre o estado Massylii no leste, com sua capital em Cirta, e o estado Masaesyli no oeste, com sua capital em Siga. Durante a Segunda Guerra Púnica (218-201 a.C.), Masinissa, rei dos Massylii, derrotou Syphax dos Masaesyli para unificar Numídia no primeiro estado berbere unificado no norte da África. Inicialmente um estado independente e aliado de Roma, o reino mais tarde alternava entre ser uma província romana e um estado cliente romano.",
+   "depois": "A Numídia foi um antigo reino líbio dos berberes, povo nativo do noroeste da África, durante o período helenístico. De início, abrangia a parte norte da atual Argélia; depois expandiu-se para o oeste da atual Tunísia e para a Líbia. O território era originalmente dividido entre o Estado dos massílios, a leste, com capital em Cirta, e o dos masésilos, a oeste, com capital em Siga. Durante a Segunda Guerra Púnica (218–201 a.C.), Massinissa, rei dos massílios, derrotou Sífax, dos masésilos, e unificou a Numídia no primeiro Estado berbere unificado do norte da África. Inicialmente independente e aliado de Roma, o reino passou mais tarde a alternar entre província romana e Estado cliente de Roma.",
+   "motivo": "falso cognato ('polity'), nomes portugueses, artigo"
+  },
+  {
+   "id": "numidia",
+   "onde": "l/1",
+   "antes": "Na sua fundação, Numídia foi delimitada pelo rio Moulouya a oeste. Estende-se em direção a Cirenaica, a leste, exceto onde estão os territórios cartagineses do leste da Tunísia. O Mar Mediterrâneo formou sua fronteira norte, enquanto a fronteira sul atingiu as regiões do Saara habitadas pelos gaetulianos.",
+   "depois": "Na sua fundação, a Numídia era limitada pelo rio Moulouya a oeste. Estendia-se a leste em direção à Cirenaica, exceto nos territórios cartagineses do leste da Tunísia. O Mar Mediterrâneo formava sua fronteira norte, e a fronteira sul chegava às regiões do Saara habitadas pelos getulos.",
+   "motivo": "tempo verbal, nome português"
+  },
+  {
+   "id": "numidia",
+   "onde": "x/0/0",
+   "antes": "Os númidas eram pessoas que habitavam o norte da África, especificamente as regiões que agora formam o norte da Argélia e oeste da Tunísia, durante os últimos três séculos do primeiro milênio aC. Os historiadores gregos se referiam a esses povos como é (isto é, nômades), que por interpretação latina se tornou Numidae (mas cf. também o uso correto de Nomades). O historiador Gabriel Camps, no entanto, contesta essa afirmação, favorecendo uma origem africana local para o termo.",
+   "depois": "Os númidas eram um povo que habitava o norte da África, especialmente as regiões que hoje formam o norte da Argélia e o oeste da Tunísia, nos três últimos séculos do primeiro milênio a.C. Os historiadores gregos chamavam esses povos de Nomades (isto é, nômades), palavra que, em latim, se tornou Numidae. O historiador Gabriel Camps, no entanto, contesta essa explicação e prefere uma origem africana local para o termo.",
+   "motivo": "lixo 'é', 'aC', trecho sem sentido cortado"
+  },
+  {
+   "id": "numidia",
+   "onde": "f/Capital",
+   "antes": "Cirta (today Constantine, Algeria)",
+   "depois": "Cirta (atual Constantina, Argélia)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "orpheus",
+   "onde": "l/0",
+   "antes": "Na mitologia grega, Orfeu (pronúncia clássica:) era um bardo trácio, músico lendário e profeta. Ele também era um poeta renomado e, segundo a lenda, viajou com Jason e os Argonautas em busca do Velocino de Ouro, e desceu ao submundo para recuperar sua esposa perdida, Eurydice.",
+   "depois": "Na mitologia grega, Orfeu era um bardo trácio, músico lendário e profeta. Era também um poeta renomado e, segundo a lenda, viajou com Jasão e os argonautas em busca do Velocino de Ouro, e desceu ao submundo para recuperar sua esposa perdida, Eurídice.",
+   "motivo": "parênteses vazio, nomes portugueses"
+  },
+  {
+   "id": "orpheus",
+   "onde": "l/1",
+   "antes": "As principais histórias sobre ele estão centradas em sua capacidade de encantar todas as coisas vivas e até mesmo pedras com sua música (a cena usual em mosaicos de Orfeu), sua tentativa de recuperar sua esposa Eurídice do submundo, e sua morte nas mãos das maenads de Dionísio, que se cansaram de seu luto por sua falecida esposa Eurídice. Como arquétipo do cantor inspirado, Orfeu é uma das figuras mais significativas na recepção da mitologia clássica na cultura ocidental, retratada ou aludida em inúmeras formas de arte e cultura popular, incluindo poesia, cinema, ópera, música e pintura.",
+   "depois": "As principais histórias sobre ele estão centradas em sua capacidade de encantar todas as coisas vivas e até mesmo pedras com sua música (a cena usual em mosaicos de Orfeu), sua tentativa de recuperar sua esposa Eurídice do submundo, e sua morte nas mãos das mênades de Dionísio, que se cansaram de seu luto pela esposa morta. Como arquétipo do cantor inspirado, Orfeu é uma das figuras mais significativas na recepção da mitologia clássica na cultura ocidental, retratado ou evocado em inúmeras formas de arte e cultura popular, incluindo poesia, cinema, ópera, música e pintura.",
+   "motivo": "termo, concordância, repetição"
+  },
+  {
+   "id": "orpheus",
+   "onde": "l/2",
+   "antes": "Para os gregos, Orfeu foi um fundador e profeta dos chamados mistérios \"órficos\". Foi creditado com a composição de uma série de obras, entre as quais estão uma série de teogonias agora perdidas, incluindo a teogonia comentada no papiro Derveni, bem como obras existentes como os Hinos órficos, a Argonaútica órfica e a Lítica. Santuários contendo supostas relíquias de Orfeu eram considerados oráculos.",
+   "depois": "Para os gregos, Orfeu foi um fundador e profeta dos chamados mistérios \"órficos\". Atribuíam-lhe a composição de várias obras, entre elas uma série de teogonias hoje perdidas, incluindo a teogonia comentada no papiro Derveni, além de obras conservadas, como os Hinos órficos, a Argonáutica órfica e os Lithica. Santuários contendo supostas relíquias de Orfeu eram considerados oráculos.",
+   "motivo": "repetição, grafia"
+  },
+  {
+   "id": "orpheus",
+   "onde": "x/0/0",
+   "antes": "Várias etimologias para o nome Orfeu foram propostas. Uma sugestão provável é que é derivado de uma raiz hipotética de H3órbhos, \"órfão, servo, escravo\" e, finalmente, o verbo raiz H3erbh - \"mudar lealdade, status, propriedade\". Os cognatos podem incluir é (órphn; \"escuridão\") e é (órfãos; \"sem pai, órfão\") dos quais vem o inglês \"órfão\" por meio do latim.",
+   "depois": "Várias etimologias foram propostas para o nome Orfeu. Uma hipótese provável é que derive de uma raiz hipotética h₃órbʰos, \"órfão, servo, escravo\", e, em última instância, da raiz verbal h₃erbʰ-, \"mudar de lealdade, condição ou dono\". Entre os possíveis cognatos estão as palavras gregas orphnē (\"escuridão\") e orphanós (\"sem pai, órfão\"), de onde vem, por meio do latim, a palavra \"órfão\".",
+   "motivo": "lixo 'é', redação"
+  },
+  {
+   "id": "orpheus",
+   "onde": "f/Local de nascimento",
+   "antes": "Pimpleia, Pieria",
+   "depois": "Pimpleia, Piéria",
+   "motivo": "grafia"
+  },
+  {
+   "id": "orpheus",
+   "onde": "f/Local da morte",
+   "antes": "Pangaion Hills, Odomantice",
+   "depois": "Monte Pangeu, Odomântica",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "orpheus",
+   "onde": "f/Cônjuge",
+   "antes": "Eurydice",
+   "depois": "Eurídice",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "palatine-hill",
+   "onde": "l/0",
+   "antes": "O Monte Palatino (; ), que é o centro das sete colinas de Roma, é uma das partes mais antigas da cidade; tem sido chamado de \"o primeiro núcleo do Império Romano\". O local é agora principalmente um grande museu ao ar livre e o Museu Palatino abriga muitos achados das escavações aqui e de outros locais italianos antigos.",
+   "depois": "O Monte Palatino, a colina central entre as sete colinas de Roma, é uma das partes mais antigas da cidade; tem sido chamado de \"o primeiro núcleo do Império Romano\". O local é hoje sobretudo um grande museu a céu aberto, e o Museu Palatino guarda muitos achados das escavações dali e de outros sítios antigos da Itália.",
+   "motivo": "parênteses vazio, redação"
+  },
+  {
+   "id": "palatine-hill",
+   "onde": "l/2",
+   "antes": "A colina originalmente tinha dois cumes separados por uma depressão: o cume mais alto era chamado Palatium; o Germalus inferior (ou Cermalus). Usando a Forma Urbis, seu perímetro está fechado, enquanto os Catálogos Regionais do século IV estão fechados.",
+   "depois": "A colina tinha originalmente dois cumes separados por uma depressão: o mais alto se chamava Palatium; o mais baixo, Germalus (ou Cermalus). Pela Forma Urbis, seu perímetro abrangia 25 hectares, enquanto os Catálogos Regionais do século 4 indicam 53 hectares.",
+   "motivo": "números omitidos, frase sem sentido (base)"
+  },
+  {
+   "id": "palatine-hill",
+   "onde": "x/0/0",
+   "antes": "De acordo com Livy (59 a.C. - 17 d.C.) a colina Palatina recebeu o nome dos colonos Arcadianos de Pallantium, nome de seu fundador Pallas, filho de Lycaon. Mais provavelmente, é derivado do substantivo palātum \"palato\"; Ennius usa uma vez para o \"céu\", e pode estar conectado com a palavra etrusca para céu, falad.",
+   "depois": "Segundo Tito Lívio (59 a.C. – 17 d.C.), a colina Palatina recebeu o nome dos colonos arcádios de Palanteu, cidade cujo nome vinha de seu fundador, Palas, filho de Licáon. Mais provavelmente, é derivado do substantivo palātum \"palato\"; Ênio o usa uma vez com o sentido de \"céu\", e pode estar conectado com a palavra etrusca para céu, falad.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "palatine-hill",
+   "onde": "x/0/1",
+   "antes": "O nome da colina é a origem etimológica da palavra palácio e seus cognatos em outras línguas (grego: é, palazzo, palais, espanhol: palacio, português: paço e palacio, Pfalz e Palast, palac, palača, etc.).",
+   "depois": "O nome da colina é a origem da palavra \"palácio\" e de seus equivalentes em outras línguas (em grego, palátion; em italiano, palazzo; em francês, palais; em espanhol, palacio; em português, paço e palácio; em alemão, Pfalz e Palast; em tcheco, palác; em croata, palača etc.).",
+   "motivo": "lixo 'é', línguas omitidas (base)"
+  },
+  {
+   "id": "palatine-hill",
+   "onde": "x/1/0",
+   "antes": "Dominando o local está o Palácio de Domiciano, que foi reconstruído em grande parte durante o reinado de Domiciano sobre edifícios anteriores de Nero. Imperadores posteriores, particularmente os da dinastia Severan, fizeram adições significativas aos edifícios, notadamente a Domus Severiana.",
+   "depois": "O local é dominado pelo Palácio de Domiciano, reconstruído em grande parte durante o reinado de Domiciano sobre edifícios anteriores de Nero. Imperadores posteriores, particularmente os da dinastia dos Severos, fizeram adições significativas aos edifícios, notadamente a Domus Severiana.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "paulette-goddard",
+   "onde": "l/1",
+   "antes": "Nascida em Nova York e criada em Kansas City, Missouri, Goddard começou sua carreira como modelo infantil e performer em várias produções da Broadway como uma Ziegfeld Girl. No início dos anos 1930, ela se mudou para Hollywood e ganhou notoriedade como a parceira romântica do ator e comediante Charlie Chaplin, aparecendo como sua principal dama em Modern Times (1936) e The Great Dictator (1940). Depois de assinar com a Paramount Pictures, Goddard se tornou uma das maiores estrelas do estúdio com papéis em The Cat and the Canary (1939) com Bob Hope, The Women (1939) com Norma Shearer e Joan Crawford, North West Mounted Police (1940) com Gary Cooper, Reap the Wild Wind (1942) com John Wayne e Susan Hayward, Tão Orgulhosamente Nós Saudamos! Kitty (1945) com Ray Milland, e Unconquered (1947) com Gary Cooper. Ela recebeu uma indicação para um Oscar de Melhor Atriz Coadjuvante por seu papel em Tão Orgulhosamente Nós Hail! em 1943.",
+   "depois": "Nascida em Nova York e criada em Kansas City, Missouri, Goddard começou a carreira como modelo infantil e se apresentou em várias produções da Broadway como uma das Ziegfeld Girls. No início dos anos 1930, mudou-se para Hollywood e ganhou notoriedade como a parceira romântica do ator e comediante Charlie Chaplin, contracenando com ele como par principal em Modern Times (1936) e The Great Dictator (1940). Depois de assinar com a Paramount Pictures, Goddard se tornou uma das maiores estrelas do estúdio com papéis em The Cat and the Canary (1939) com Bob Hope, The Women (1939) com Norma Shearer e Joan Crawford, North West Mounted Police (1940) com Gary Cooper, Reap the Wild Wind (1942) com John Wayne e Susan Hayward, So Proudly We Hail! (1943), Kitty (1945) com Ray Milland, e Unconquered (1947) com Gary Cooper. Recebeu uma indicação ao Oscar de Melhor Atriz Coadjuvante por seu papel em So Proudly We Hail!.",
+   "motivo": "título cortado e traduzido ao pé da letra, redação"
+  },
+  {
+   "id": "paulette-goddard",
+   "onde": "l/2",
+   "antes": "Goddard era conhecida como uma mulher ferozmente independente para o seu tempo, sendo descrita por um executivo como \"dinamite\". Os casamentos dela com Chaplin, o ator Burgess Meredith, e o escritor Erich Maria Remarque receberam atenção substancial da mídia. Após o casamento com Remarque, Goddard se mudou para a Suíça e se aposentou da atuação. Nos anos 80, ela se tornou uma socialite notável. Goddard morreu na Suíça em 1990.",
+   "depois": "Goddard era conhecida como uma mulher ferozmente independente para o seu tempo, sendo descrita por um executivo como \"dinamite\". Seus casamentos com Chaplin, o ator Burgess Meredith, e o escritor Erich Maria Remarque receberam atenção substancial da mídia. Depois de se casar com Remarque, Goddard mudou-se para a Suíça e deixou de atuar. Nos anos 1980, tornou-se uma socialite conhecida. Goddard morreu na Suíça em 1990.",
+   "motivo": "redação"
+  },
+  {
+   "id": "paulette-goddard",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, dançarina, modelo, produtora de filmes",
+   "depois": "Atriz, dançarina, modelo, produtora de cinema",
+   "motivo": "redação"
+  },
+  {
+   "id": "praetorian-guard",
+   "onde": "l/0",
+   "antes": "A Guarda Pretoriana era a guarda imperial do exército imperial romano que servia a vários papéis para o imperador romano, incluindo ser uma unidade de guarda-costas, contra-inteligência, controle de multidões e coleta de inteligência militar.",
+   "depois": "A Guarda Pretoriana era a guarda imperial do exército romano e desempenhava várias funções para o imperador, entre elas a de guarda-costas, contra-inteligência, controle de multidões e coleta de inteligência militar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "praetorian-guard",
+   "onde": "l/1",
+   "antes": "Durante a República Romana, os guardas pretorianos eram escoltas para altos funcionários políticos e guarda-costas para os oficiais superiores das legiões romanas. Em 27 a.C., após a transição de Roma da república para o império, o primeiro imperador de Roma, Augusto, designou os pretorianos como sua escolta de segurança pessoal. Durante três séculos, os guardas do imperador romano também eram conhecidos por suas intrigas no palácio; os pretorianos podiam derrubar um imperador e depois proclamar seu sucessor como o novo césar de Roma. Em 312 d.C., Constantino, o Grande, dissolveu a Guarda Pretoriana e destruiu seus quartéis na Castra Praetoria.",
+   "depois": "Durante a República Romana, os guardas pretorianos eram escoltas para altos funcionários políticos e guarda-costas para os oficiais superiores das legiões romanas. Em 27 a.C., após a transição de Roma da república para o império, o primeiro imperador de Roma, Augusto, designou os pretorianos como sua escolta de segurança pessoal. Durante três séculos, os guardas do imperador também foram conhecidos por suas intrigas palacianas: os pretorianos chegavam a derrubar um imperador e proclamar o sucessor como novo césar de Roma. Em 312 d.C., Constantino, o Grande, dissolveu a Guarda Pretoriana e destruiu seu quartel, a Castra Praetoria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "praetorian-guard",
+   "onde": "x/0/0",
+   "antes": "A Guarda Pretoriana originou-se como guarda-costas para generais romanos no período da República Romana (509-27 a.C.). Durante as campanhas mais longas do exército romano da República tardia, a unidade de guarda-costas pessoal era a norma para um comandante no campo. No acampamento, os cohors pretoria, um grupo de pretorianos que guardavam o comandante, foram colocados perto do pretório, a tenda do comandante.",
+   "depois": "A Guarda Pretoriana originou-se como guarda-costas para generais romanos no período da República Romana (509-27 a.C.). Nas campanhas mais longas do exército romano no fim da República, era comum o comandante ter em campo uma unidade de guarda-costas pessoal. No acampamento, a cohors praetoria, grupo de pretorianos que protegia o comandante, ficava perto do pretório, a tenda do comandante.",
+   "motivo": "concordância, redação"
+  },
+  {
+   "id": "roman-censor",
+   "onde": "t",
+   "antes": "Censura romana",
+   "depois": "Censor romano",
+   "motivo": "o verbete trata do magistrado"
+  },
+  {
+   "id": "roman-censor",
+   "onde": "l/1",
+   "antes": "Estabelecido sob a República Romana, o poder do censor era limitado em matéria, mas absoluto dentro de sua esfera: em assuntos reservados para os censores, nenhum magistrado poderia se opor a suas decisões, e apenas outro censor que o sucedeu poderia cancelar essas decisões. Os censores também receberam mandatos extraordinariamente longos; ao contrário de outros cargos eleitos da República, que (excluindo certos padres eleitos para a vida) tinham mandatos de 12 meses ou menos, os termos dos censores eram geralmente de 18 meses a 5 anos (dependendo da época). A censura era, portanto, altamente prestigiada, precedendo todas as outras magistraturas regulares em dignidade, se não no poder e reservadas com raras exceções para ex-cônsules. Alcançar a censura seria, portanto, considerado a coroação de um político romano no cursus honorum. No entanto, a magistratura como escritório regular não sobreviveu à transição da República para o Império.",
+   "depois": "Estabelecido sob a República Romana, o poder do censor era limitado no alcance, mas absoluto em sua esfera: em assuntos reservados para os censores, nenhum magistrado poderia se opor a suas decisões, e apenas um censor que o sucedesse poderia cancelar essas decisões. Os censores também tinham mandatos excepcionalmente longos; ao contrário de outros cargos eleitos da República, que (com exceção de certos sacerdotes vitalícios) tinham mandatos de 12 meses ou menos, os mandatos dos censores eram geralmente de 18 meses a 5 anos (dependendo da época). A censura era, portanto, um cargo de enorme prestígio, acima de todas as outras magistraturas regulares em dignidade, embora não em poder, e reservado, com raras exceções, a ex-cônsules. Alcançar a censura seria, portanto, considerado o coroamento da carreira de um político romano no cursus honorum. No entanto, a magistratura, como cargo regular, não sobreviveu à transição da República para o Império.",
+   "motivo": "falso cognato ('padres', 'escritório'), redação"
+  },
+  {
+   "id": "roman-censor",
+   "onde": "l/2",
+   "antes": "A regulação da moral pública pelo censor é a origem do significado moderno das palavras censura e censura.",
+   "depois": "A fiscalização da moral pública pelo censor é a origem do sentido moderno das palavras \"censor\" e \"censura\".",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "romulus-and-remus",
+   "onde": "t",
+   "antes": "Romulus e Remo",
+   "depois": "Rômulo e Remo",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "romulus-and-remus",
+   "onde": "l/0",
+   "antes": "Na mitologia romana, Rômulo e Remo são irmãos gêmeos cuja história conta os eventos que levaram à fundação da cidade de Roma e do Reino Romano por Rômulo, após seu fratricídio de Remo. A imagem de uma loba amamentando os gêmeos em sua infância tem sido um símbolo da cidade de Roma e dos antigos romanos desde pelo menos o século III aC. Embora o conto tenha lugar antes da fundação de Roma em 753 a.C., o mais antigo relato escrito conhecido do mito é do final do século III aC. Possíveis bases históricas para a história, e interpretações de suas variantes locais, são temas de debate em curso.",
+   "depois": "Na mitologia romana, Rômulo e Remo são irmãos gêmeos cuja história conta os eventos que levaram à fundação da cidade de Roma e do Reino Romano por Rômulo, depois de matar o irmão, Remo. A imagem de uma loba amamentando os gêmeos em sua infância tem sido um símbolo da cidade de Roma e dos antigos romanos desde pelo menos o século 3 a.C. Embora a história se passe antes da fundação de Roma em 753 a.C., o mais antigo relato escrito conhecido do mito é do final do século 3 a.C. Possíveis bases históricas da lenda e interpretações de suas variantes locais continuam em debate.",
+   "motivo": "abreviatura inglesa, século, tradução literal, pontuação"
+  },
+  {
+   "id": "romulus-and-remus",
+   "onde": "x/0/0",
+   "antes": "Romulus e Remo nasceram em Alba Longa, uma das muitas cidades latinas antigas perto das sete colinas de Roma. Sua mãe Rhea Silvia, também conhecida como Ilia, era uma Virgem Vestal e filha do ex-rei Numitor, que havia sido deslocada por seu irmão Amulius. Em algumas fontes, Rhea Silvia concebeu-os quando o deus Marte a visitou em um bosque sagrado dedicado a ele.",
+   "depois": "Rômulo e Remo nasceram em Alba Longa, uma das muitas cidades latinas antigas perto das sete colinas de Roma. Sua mãe, Reia Sílvia, também conhecida como Ília, era uma Virgem Vestal e filha do antigo rei Numitor, que havia sido deposto pelo irmão, Amúlio. Segundo algumas fontes, Reia Sílvia os concebeu quando o deus Marte a visitou em um bosque sagrado dedicado a ele.",
+   "motivo": "forma portuguesa, gênero, tradução"
+  },
+  {
+   "id": "romulus-and-remus",
+   "onde": "x/1/0",
+   "antes": "As origens dos diferentes elementos do mito da fundação de Roma são um assunto de debate em curso. Eles podem ter vindo das origens itálicas dos romanos, ou de influências helénicas que foram incluídas mais tarde. Identificar definitivamente esses elementos originais até agora tem iludido os classicistas. Historiadores romanos dataram a fundação de Roma por volta de 753 a.C., mas o mais antigo relato escrito conhecido do mito é do final do século III aC. Há um debate em andamento sobre como e quando a fábula \"completa\" se reuniu.",
+   "depois": "As origens dos diferentes elementos do mito da fundação de Roma são um assunto de debate em curso. Eles podem ter vindo das origens itálicas dos romanos, ou de influências helênicas que foram incluídas mais tarde. Até hoje, os estudiosos da Antiguidade clássica não conseguiram identificar com segurança esses elementos originais. Historiadores romanos dataram a fundação de Roma por volta de 753 a.C., mas o mais antigo relato escrito conhecido do mito é do final do século 3 a.C. Também se discute como e quando a versão \"completa\" da lenda se formou.",
+   "motivo": "falso cognato 'iludido', abreviatura, pontuação"
+  },
+  {
+   "id": "samnites",
+   "onde": "l/0",
+   "antes": "Os samnitas eram um povo itálico antigo que habitava Samnium, uma região localizada no interior moderno de Abruzzo, Molise e Campania, no centro-sul da Itália. Um povo de língua oscana, que se originou como um ramo dos Sabinos, eles formaram uma confederação composta por quatro tribos: os Hirpini, Caudini, Caraceni e Pentri. Os historiadores gregos antigos consideravam os Umbri como os ancestrais dos samnitas. A migração deles foi em direção ao sul, de acordo com o rito do ver sacro.",
+   "depois": "Os samnitas eram um povo itálico antigo que habitava Samnium, região que corresponde ao interior dos atuais Abruzos, Molise e Campânia, no centro-sul da Itália. Povo de língua osca, surgido como ramo dos sabinos, formou uma confederação composta por quatro tribos: os hirpinos, os caudinos, os caracenos e os pentros. Os historiadores gregos antigos consideravam os úmbrios os ancestrais dos samnitas. Migraram para o sul segundo o rito do ver sacrum (\"primavera sagrada\").",
+   "motivo": "formas portuguesas, redação"
+  },
+  {
+   "id": "samnites",
+   "onde": "l/1",
+   "antes": "Embora aliados contra os gauleses em 354 a.C., eles mais tarde se tornaram inimigos dos romanos e lutaram contra eles em uma série de três guerras. Apesar de uma esmagadora vitória na Batalha dos Forquilhas Caudine (321 a.C.), os samnitas foram subjugados em 290 a.C.. Embora severamente enfraquecidos, os samnitas ainda se alinhavam com os romanos, primeiro na Guerra dos Pirros e depois com Hannibal na Segunda Guerra Púnica. Eles também lutaram na Guerra Social e mais tarde na guerra civil de Sula como aliados dos cônsules romanos Papírio Carbo e Caio Mario contra Sula, que os derrotou e seu líder Pôncio Telesinus na Batalha do Portão Colline (82 a.C.). Depois, foram assimilados pelos romanos e deixaram de existir como um povo distinto.",
+   "depois": "Embora aliados dos romanos contra os gauleses em 354 a.C., mais tarde tornaram-se seus inimigos e lutaram contra eles em uma série de três guerras. Apesar de uma esmagadora vitória na Batalha das Forcas Caudinas (321 a.C.), os samnitas foram subjugados em 290 a.C. Embora severamente enfraquecidos, os samnitas ainda se aliaram contra os romanos, primeiro na Guerra Pírrica e depois com Aníbal na Segunda Guerra Púnica. Eles também lutaram na Guerra Social e mais tarde na guerra civil de Sula como aliados dos cônsules romanos Papírio Carbão e Caio Mário contra Sula, que os derrotou, junto com seu líder, Pôncio Telesino, na Batalha da Porta Colina (82 a.C.). Depois, foram assimilados pelos romanos e deixaram de existir como um povo distinto.",
+   "motivo": "sentido invertido (base: 'against the Romans'), nomes, pontuação"
+  },
+  {
+   "id": "samnites",
+   "onde": "l/2",
+   "antes": "Os samnitas tinham uma economia focada em gado e agricultura. A agricultura samnita era altamente avançada para o seu tempo, e eles praticavam transumance. Além de depender da agricultura, os samnitas exportavam mercadorias como cerâmica, bronze, ferro, azeitonas, lã, cerâmica e terracotas. Suas redes de comércio se estenderam pela Campânia, Lácio, Apúlia e Magna Grécia.",
+   "depois": "Os samnitas tinham uma economia focada em gado e agricultura. A agricultura samnita era altamente avançada para o seu tempo, e praticavam a transumância. Além de depender da agricultura, os samnitas exportavam mercadorias como cerâmica, bronze, ferro, azeitonas, lã e terracotas. Suas redes de comércio se estenderam pela Campânia, Lácio, Apúlia e Magna Grécia.",
+   "motivo": "inglês solto, palavra repetida"
+  },
+  {
+   "id": "samnites",
+   "onde": "l/3",
+   "antes": "A sociedade samnita foi estratificada em cantões. Cada cidade era um vico. Muitos vici foram agrupados em um pagus, e muitos pagi foram agrupados em um touto. Havia quatro Samnite touto, um para cada uma das tribos Samnite. Além desse sistema de governo, algumas cidades samnitas tinham entidades políticas semelhantes a um senado. Era raro, embora possível, que os samnitas se unissem sob uma coalizão; normalmente as tribos e cidades funcionavam independentemente umas das outras.",
+   "depois": "A sociedade samnita organizava-se em cantões. Cada cidade era um vicus. Vários vici formavam um pagus, e vários pagi formavam um touto. Havia quatro touto samnitas, um para cada tribo. Além desse sistema de governo, algumas cidades samnitas tinham entidades políticas semelhantes a um senado. Era raro, embora possível, que os samnitas se unissem sob uma coalizão; normalmente as tribos e cidades funcionavam independentemente umas das outras.",
+   "motivo": "inglês solto, redação; ajuste do conferente"
+  },
+  {
+   "id": "samnites",
+   "onde": "l/4",
+   "antes": "A religião samnita adorava os dois espíritos chamados numa, deuses e deusas. Os samnitas honraram seus deuses sacrificando animais vivos e usando oferendas votivas. A superstição era proeminente na religião samnita. Acreditava-se que cantos mágicos poderiam influenciar a realidade, que amuletos mágicos poderiam proteger as pessoas, e que augures poderiam ver o futuro. Sacerdotes samnitas administravam festivais religiosos e podiam ligar as pessoas a juramentos. Os santuários eram uma parte importante da religião samnita. Estes podem ter sido usados para se beneficiar de redes comerciais, podem ter marcado a fronteira entre territórios, e podem ter sido entrelaçados com o governo. Santuários samnitas também podem ter sido usados para reforçar a identidade do grupo.",
+   "depois": "A religião samnita cultuava tanto espíritos chamados numina quanto deuses e deusas. Os samnitas honravam seus deuses sacrificando animais vivos e usando oferendas votivas. A superstição era proeminente na religião samnita. Acreditava-se que cantos mágicos poderiam influenciar a realidade, que amuletos mágicos poderiam proteger as pessoas, e que os áugures podiam prever o futuro. Sacerdotes samnitas administravam festivais religiosos e podiam obrigar as pessoas por juramento. Os santuários eram uma parte importante da religião samnita. Podem ter sido usados para tirar proveito de redes comerciais, podem ter marcado a fronteira entre territórios, e podem ter sido entrelaçados com o governo. Santuários samnitas também podem ter sido usados para reforçar a identidade do grupo.",
+   "motivo": "tradução errada (base: 'both spirits called numina and gods')"
+  },
+  {
+   "id": "shirley-maclaine",
+   "onde": "l/0",
+   "antes": "Shirley MacLaine (nascida Shirley MacLean Beaty, 24 de abril de 1934) é uma atriz e autora americana. Com uma carreira de mais de 70 anos, ela recebeu inúmeros prêmios, incluindo um Oscar, um Emmy, dois BAFTA Awards, seis Globos de Ouro, dois Copas Volpi e dois Ursos de Prata. Ela foi homenageada com a Film Society of Lincoln Center Tribute em 1995, o Prêmio Cecil B. DeMille em 1998, o Prêmio AFI Life Achievement em 2012, e o Kennedy Center Honor em 2014. MacLaine é uma das últimas estrelas remanescentes da Era de Ouro de Hollywood.",
+   "depois": "Shirley MacLaine (nascida Shirley MacLean Beaty, 24 de abril de 1934) é uma atriz e autora americana. Com uma carreira de mais de 70 anos, ela recebeu inúmeros prêmios, incluindo um Oscar, um Emmy, dois BAFTA Awards, seis Globos de Ouro, duas Copas Volpi e dois Ursos de Prata. Recebeu a homenagem da Film Society of Lincoln Center em 1995, o Prêmio Cecil B. DeMille em 1998, o Prêmio AFI Life Achievement em 2012 e o Kennedy Center Honor em 2014. MacLaine é uma das últimas estrelas remanescentes da Era de Ouro de Hollywood.",
+   "motivo": "concordância, frase quebrada"
+  },
+  {
+   "id": "shirley-maclaine",
+   "onde": "l/1",
+   "antes": "Nascido em Richmond, Virginia, MacLaine fez sua estréia como atriz como uma adolescente com papéis menores nos musicais da Broadway, Eu e Julieta e O Jogo do Pajama. A carreira de MacLaine começou durante os últimos anos da Era de Ouro de Hollywood, onde ela fez sua estréia no cinema com a comédia negra de Alfred Hitchcock, The Trouble with Harry (1955), ganhando o Globo de Ouro de Nova Estrela do Ano - Atriz. Ela ganhou destaque com papéis principais em Around the World em 80 Days (1956), Some Came Running (1958), Ask Any Girl (1959), The Apartment (1960), The Children's Hour (1961), Irma la Douce (1963), e Sweet Charity (1969).",
+   "depois": "Nascida em Richmond, na Virgínia, MacLaine estreou ainda adolescente, com papéis pequenos nos musicais da Broadway Me and Juliet e The Pajama Game. A carreira de MacLaine começou durante os últimos anos da Era de Ouro de Hollywood, quando estreou no cinema com a comédia de humor negro de Alfred Hitchcock, The Trouble with Harry (1955), ganhando o Globo de Ouro de Nova Estrela do Ano - Atriz. Ela ganhou destaque com papéis principais em Around the World in 80 Days (1956), Some Came Running (1958), Ask Any Girl (1959), The Apartment (1960), The Children's Hour (1961), Irma la Douce (1963), e Sweet Charity (1969).",
+   "motivo": "gênero trocado, títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "shirley-maclaine",
+   "onde": "l/2",
+   "antes": "Um seis vezes indicado ao Oscar, MacLaine ganhou o Oscar de Melhor Atriz pelo drama de comédia Termos de Atormento (1983). Seus outros filmes proeminentes incluem The Turning Point (1977), Being There (1979), Madame Sousatzka (1988), Steel Magnolias (1989), Postcards from the Edge (1990), In Her Shoes (2005), Bernie (2011), The Secret Life of Walter Mitty (2013), Elsa & Fred (2014), e Noelle (2019).",
+   "depois": "Indicada seis vezes ao Oscar, MacLaine ganhou o de Melhor Atriz pela comédia dramática Laços de Ternura (1983). Seus outros filmes proeminentes incluem The Turning Point (1977), Being There (1979), Madame Sousatzka (1988), Steel Magnolias (1989), Postcards from the Edge (1990), In Her Shoes (2005), Bernie (2011), The Secret Life of Walter Mitty (2013), Elsa & Fred (2014), e Noelle (2019).",
+   "motivo": "gênero trocado, título brasileiro (AdoroCinema)"
+  },
+  {
+   "id": "shirley-maclaine",
+   "onde": "l/3",
+   "antes": "MacLaine estrelou a sitcom Shirley's World (1971-1972) e interpretou o designer de moda homônimo no filme biográfico de televisão Coco Chanel (2008), recebendo indicações para um Primetime Emmy Award, um Screen Actors Guild Award, e um Globo de Ouro Award para o último. Ela também fez aparições em várias séries de televisão, incluindo Downton Abbey (2012-2013), Glee (2014), e Only Murders in the Building (2022). MacLaine escreveu muitos livros sobre metafísica, espiritualidade e reencarnação, bem como um livro de memórias best-seller, Out on a Limb (1983).",
+   "depois": "MacLaine estrelou a sitcom Shirley's World (1971-1972) e interpretou a estilista Coco Chanel no filme biográfico para a televisão Coco Chanel (2008), recebendo indicações para um Primetime Emmy Award, um Screen Actors Guild Award, e um Globo de Ouro por este último. Também fez participações em várias séries de televisão, incluindo Downton Abbey (2012-2013), Glee (2014), e Only Murders in the Building (2022). MacLaine escreveu muitos livros sobre metafísica, espiritualidade e reencarnação, bem como um livro de memórias best-seller, Out on a Limb (1983).",
+   "motivo": "gênero trocado, inglês solto"
+  },
+  {
+   "id": "taranto",
+   "onde": "l/0",
+   "antes": "Taranto, historicamente também chamado de Tarent em Inglês, é uma cidade costeira em Apulia, sul da Itália, no Golfo de Taranto. É a capital da província de Taranto, servindo como um importante porto comercial, bem como a base principal da marinha italiana. Com uma população de 185.112 em 2026, Taranto é a segunda maior cidade da Apúlia.",
+   "depois": "Taranto é uma cidade costeira da Apúlia, sul da Itália, no Golfo de Taranto. É a capital da província de Taranto, servindo como um importante porto comercial, bem como a base principal da marinha italiana. Com uma população de 185.112 em 2026, Taranto é a segunda maior cidade da Apúlia.",
+   "motivo": "dado sobre o inglês, irrelevante; grafia"
+  },
+  {
+   "id": "taranto",
+   "onde": "l/1",
+   "antes": "Fundada por espartanos no século VIII a.C. durante o período da colonização grega, Taranto estava entre as mais importantes poleis da Magna Grécia, tornando-se um poder cultural, econômico e militar que deu origem a filósofos, estrategistas, escritores e atletas como Archytas, Aristoxenus, Livius Andronicus, Heracléides, Iccus, Clinias, Leonidas, Lysis e Sosibius. Em 500 a.C., a cidade estava entre as maiores do mundo, com uma população estimada em até 300.000. O governo de sete anos de Archytas marcou o ápice de seu desenvolvimento e reconhecimento de sua hegemonia sobre outras colônias gregas do sul da Itália.",
+   "depois": "Fundada por espartanos no século 8 a.C. durante o período da colonização grega, Taranto estava entre as mais importantes pólis da Magna Grécia e tornou-se uma potência cultural, econômica e militar, terra de filósofos, estrategistas, escritores e atletas como Arquitas, Aristóxeno, Lívio Andronico, Heraclides, Ico, Clínias, Leônidas, Lísis e Sosíbio. Em 500 a.C., a cidade estava entre as maiores do mundo, com uma população estimada em até 300.000. O governo de sete anos de Arquitas marcou o ápice de seu desenvolvimento e reconhecimento de sua hegemonia sobre outras colônias gregas do sul da Itália.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "taranto",
+   "onde": "l/2",
+   "antes": "Durante o período normando, tornou-se a capital do Principado de Taranto, que cobria quase todo o calcanhar de Apúlia.",
+   "depois": "Durante o período normando, tornou-se a capital do Principado de Taranto, que cobria quase todo o \"salto da bota\" italiano, na Apúlia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "taranto",
+   "onde": "l/3",
+   "antes": "Taranto é agora a terceira maior cidade continental no sul da Itália (sul de Roma, aproximadamente a metade sul da península italiana), com bem desenvolvidas fundições de aço e ferro, refinarias de petróleo, obras químicas, estaleiros navais e fábricas de processamento de alimentos. Taranto foi a cidade anfitriã dos Jogos do Mediterrâneo de 2026.",
+   "depois": "Taranto é agora a terceira maior cidade continental no sul da Itália (ao sul de Roma, aproximadamente a metade sul da península italiana), com siderúrgicas, refinarias de petróleo, indústrias químicas, estaleiros navais e fábricas de processamento de alimentos. Taranto foi a cidade anfitriã dos Jogos do Mediterrâneo de 2026.",
+   "motivo": "tradução literal ('chemical works'), redação"
+  },
+  {
+   "id": "taranto",
+   "onde": "l/4",
+   "antes": "As ilhotas de S. Pietro e S. Paolo (São Pedro e São Paulo), conhecidas coletivamente como Ilhas Cheradi, protegem a baía, chamada Mar Grande (Grande Mar), onde o porto comercial está localizado. Taranto é conhecido pela grande população de golfinhos e outros cetáceos que vivem perto dessas ilhas. Outra baía, chamada Mar Piccolo (Pequeno Mar), é formada pela península da cidade velha e é um local popular para a pesca e a agricultura de mexilhões.",
+   "depois": "As ilhotas de S. Pietro e S. Paolo (São Pedro e São Paulo), conhecidas coletivamente como Ilhas Cheradi, protegem a baía chamada Mar Grande, onde o porto comercial está localizado. Taranto é conhecida pela grande população de golfinhos e outros cetáceos que vivem perto dessas ilhas. Outra baía, o Mar Piccolo (Mar Pequeno), é formada pela península da cidade velha e é muito procurada para a pesca e a criação de mexilhões.",
+   "motivo": "concordância, tradução literal"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "t",
+   "antes": "Thessaloniki",
+   "depois": "Tessalônica",
+   "motivo": "forma portuguesa usada no Brasil"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/0",
+   "antes": "Thessaloniki (também conhecida por várias grafias e nomes) é a capital e maior cidade da região administrativa da Macedônia Central, e a segunda maior cidade da Grécia. É a maior cidade do norte da Grécia, com mais de 300.000 na cidade propriamente dita e pouco mais de um milhão de habitantes em sua área metropolitana, a capital da região geográfica da Macedônia, e a Administração Descentralizada da Macedônia e Trácia. Também é conhecida em grego como (é é), literalmente \"a co-capital\", uma referência ao seu status histórico como a cidade \"co-reinante\" (/é) do Império Bizantino ao lado de Constantinopla.",
+   "depois": "Tessalônica (também chamada de Salônica, entre outros nomes e grafias) é a capital e maior cidade da região administrativa da Macedônia Central e a segunda maior cidade da Grécia. É a maior cidade do norte do país, com mais de 300.000 habitantes na cidade propriamente dita e pouco mais de um milhão em sua área metropolitana, e é a capital da região geográfica da Macedônia e da Administração Descentralizada da Macedônia e Trácia. Em grego, também é chamada de Symprotévousa, literalmente \"a co-capital\", referência a seu status histórico de cidade \"co-reinante\" (Symvasilévousa) do Império Bizantino, ao lado de Constantinopla.",
+   "motivo": "lixo '(é é)', forma portuguesa (base)"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/1",
+   "antes": "Thessaloniki está localizada no Golfo Termânico, no canto noroeste do Mar Egeu. É delimitada a oeste pelo delta dos Axios. O município de Thessaloniki, o centro histórico, tinha uma população de 319.045 em 2021, enquanto a área metropolitana de Thessaloniki tinha 1.006.112 habitantes e a região maior tinha 1.092.919. É o segundo maior centro econômico, industrial, comercial e político da Grécia, e um importante centro de transporte para a Grécia e o sudeste da Europa, nomeadamente através do Porto de Salónica. A cidade é conhecida por seus festivais, eventos e vida cultural vibrante em geral. Eventos como a Feira Internacional de Salónica e o Festival Internacional de Cinema de Salónica são realizados anualmente. Thessaloniki foi a Capital Europeia da Juventude de 2014. A principal universidade da cidade, a Universidade Aristóteles, é a maior da Grécia e dos Bálcãs.",
+   "depois": "Tessalônica fica no Golfo Termaico, no canto noroeste do Mar Egeu. É limitada a oeste pelo delta do rio Áxio. O município de Tessalônica, o centro histórico, tinha uma população de 319.045 em 2021, enquanto a área metropolitana tinha 1.006.112 habitantes e a região maior tinha 1.092.919. É o segundo maior centro econômico, industrial, comercial e político da Grécia, e um importante centro de transporte para a Grécia e o sudeste da Europa, especialmente por meio do Porto de Tessalônica. A cidade é conhecida por seus festivais, eventos e vida cultural vibrante em geral. Eventos como a Feira Internacional de Tessalônica e o Festival Internacional de Cinema de Tessalônica são realizados anualmente. Tessalônica foi a Capital Europeia da Juventude em 2014. A principal universidade da cidade, a Universidade Aristóteles, é a maior da Grécia e dos Bálcãs.",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/2",
+   "antes": "A cidade foi fundada em 315 a.C. por Cassandro da Macedônia, que a nomeou em homenagem a sua esposa Tessalônica, filha de Filipe II da Macedônia e irmã de Alexandre, o Grande. Foi construída 40 km a sudeste de Pella, a capital do Reino da Macedônia. Uma importante metrópole no período romano, Salónica era a segunda maior e mais rica cidade do Império Bizantino. Foi conquistada pelos otomanos em 1430 e permaneceu um importante porto marítimo e metrópole multiétnica durante os quase cinco séculos de domínio turco, com igrejas, mesquitas e sinagogas coexistentes lado a lado. Do século XVI ao século XX, era a única cidade de maioria judaica na Europa. Passou do Império Otomano para o Reino da Grécia em 8 de novembro de 1912. Salónica exibe arquitetura bizantina, incluindo numerosos monumentos paleocristãos e bizantinos, um Patrimônio Mundial, e várias estruturas judaicas romanas, otomanas e sefarditas.",
+   "depois": "A cidade foi fundada em 315 a.C. por Cassandro da Macedônia, que a nomeou em homenagem a sua esposa Tessalônica, filha de Filipe II da Macedônia e irmã de Alexandre, o Grande. Foi construída 40 km a sudeste de Pella, a capital do Reino da Macedônia. Importante metrópole no período romano, Tessalônica foi a segunda maior e mais rica cidade do Império Bizantino. Foi conquistada pelos otomanos em 1430 e permaneceu um importante porto marítimo e metrópole multiétnica durante os quase cinco séculos de domínio turco, com igrejas, mesquitas e sinagogas coexistentes lado a lado. Do século 16 ao século 20, era a única cidade de maioria judaica na Europa. Passou do Império Otomano para o Reino da Grécia em 8 de novembro de 1912. A cidade conserva numerosos monumentos paleocristãos e bizantinos, declarados Patrimônio Mundial, além de várias construções romanas, otomanas e judaicas sefarditas.",
+   "motivo": "grafia, século, ordem truncada"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/3",
+   "antes": "Em 2013, a revista National Geographic incluiu Thessaloniki em seus principais destinos turísticos em todo o mundo, enquanto em 2014 a revista Financial Times FDI (Foreign Direct Investments) declarou Thessaloniki como a melhor cidade europeia de médio porte do futuro para capital humano e estilo de vida.",
+   "depois": "Em 2013, a revista National Geographic incluiu Tessalônica entre os principais destinos turísticos em todo o mundo, enquanto em 2014 a revista fDi, do Financial Times, declarou Tessalônica como a melhor cidade europeia de médio porte do futuro para capital humano e estilo de vida.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/4",
+   "antes": "O nome original da cidade era. Foi nomeado após a princesa Tessalônica da Macedônia, a meia-irmã de Alexandre, o Grande, cujo nome significa \"vitória Tessália\", de Tessalós, e \"vitória\" (Nike), honrando a vitória macedônia na Batalha de Crocus Field (353/352 a.C.). Uma lenda grega popular diz que Tessalônica se tornou uma sereia que viveu no Egeu após a morte de Alexandre, o Grande.",
+   "depois": "O nome original da cidade era Thessaloníkē. Ela recebeu o nome da princesa Tessalônica da Macedônia, meia-irmã de Alexandre, o Grande, cujo nome significa \"vitória tessália\", de Thessalós (\"tessálio\") e Nike (\"vitória\"), em honra da vitória macedônia na Batalha do Campo de Croco (353/352 a.C.). Uma lenda grega popular diz que Tessalônica se tornou uma sereia que vivia no Egeu depois da morte de Alexandre.",
+   "motivo": "nome omitido (base: Thessaloníkē), redação"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/5",
+   "antes": "Variantes menores também são encontradas, incluindo, e.",
+   "depois": "",
+   "motivo": "frase truncada sem conserto"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/6",
+   "antes": "O nome é atestado pela primeira vez em grego na Crônica da Moreia (século XIV), e é comum em canções folclóricas, mas deve ter se originado antes, como al-Idrisi chamou Salunik já no século XII. É a base para o nome da cidade em outras línguas: (Solunŭ) em eslavo da Igreja Velha, em judaico-espanhol (é antes do século XIX) em hebraico, Selanik em albanês, (Selâni) em turco otomano e em turco moderno, em italiano, Solun ou nas línguas eslavas do Sul locais e vizinhas, (Saloníki) em russo, em aromanian e em Megleno-Roman.",
+   "depois": "O nome Saloníki aparece pela primeira vez em grego na Crônica da Moreia (século 14) e é comum em canções populares, mas deve ser mais antigo, pois o geógrafo al-Idrisi já chamava a cidade de Salunik no século 12. É a base do nome da cidade em outras línguas, como Solunŭ no antigo eslavo eclesiástico, Saloniko no judeu-espanhol, Selanik em albanês e em turco, Salonicco em italiano, Solun nas línguas eslavas do sul e Saloníki em russo.",
+   "motivo": "nomes omitidos e lixo (base)"
+  },
+  {
+   "id": "thessaloniki",
+   "onde": "l/7",
+   "antes": "Em inglês, a cidade pode ser chamada de Thessaloniki, Salonika, Tessalônica, Salonica, Tessalônica, Saloniki, Tessalônica ou Tessalônica. Em textos impressos, o nome e a ortografia mais comuns até o início do século XX foi Tessalônica, combinando com o nome latino; durante a maior parte do resto do século XX, era Salônica. Por volta de 1985, o nome mais comum era Thessaloniki. As formas com os tomados juntos permanecem mais comuns do que aqueles com o fonético e muito mais comuns do que o.",
+   "depois": "Em inglês, a cidade aparece como Thessaloniki, Salonika, Salonica, Thessalonica e outras grafias. Nos textos impressos, a forma mais comum até o início do século 20 foi Thessalonica, igual ao nome latino; durante a maior parte do resto do século 20, foi Salonika; por volta de 1985, Thessaloniki passou a ser a mais comum.",
+   "motivo": "lista repetida e frase final sem sentido cortada"
+  },
+  {
+   "id": "roman-censor",
+   "onde": "l/0",
+   "antes": "O censor era um magistrado na Roma antiga que era responsável por manter o censo, supervisionar a moralidade pública e supervisionar certos aspectos das finanças do governo.",
+   "depois": "O censor era um magistrado na Roma antiga que era responsável por manter o censo, fiscalizar a moralidade pública e supervisionar certos aspectos das finanças do governo.",
+   "motivo": "repetição"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "horus",
+   "onde": "l/1",
+   "problema": "grafia do deus alterna entre Set (l/1, x/2/0) e Seth (x/3/0, x/3/1); uniformizar"
+  },
+  {
+   "id": "horus",
+   "onde": "x/4/0",
+   "problema": "'Denderah': forma usual em português é Dendera"
+  },
+  {
+   "id": "horus",
+   "onde": "f/Tipo",
+   "problema": "ficha 'Tipo: Egípcio' sem substantivo; melhor 'Divindade egípcia'"
+  },
+  {
+   "id": "orpheus",
+   "onde": "f/Tipo",
+   "problema": "ficha 'Tipo: Grego' sem substantivo; melhor 'Personagem da mitologia grega'"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "horus",
+  "illyria",
+  "imperium",
+  "installation-art",
+  "it-s-a-mad-mad-mad-mad-world",
+  "john-farrow",
+  "karl-malden",
+  "lee-marvin",
+  "lew-ayres",
+  "lloyd-bridges",
+  "marie-dressler",
+  "menfis-egito",
+  "mr-deeds-goes-to-town",
+  "nigel-bruce",
+  "numidia",
+  "orpheus",
+  "palatine-hill",
+  "paulette-goddard",
+  "praetorian-guard",
+  "roman-censor",
+  "romulus-and-remus",
+  "samnites",
+  "shirley-maclaine",
+  "taranto",
+  "thessaloniki"
+ ]
+}

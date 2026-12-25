@@ -1,0 +1,1173 @@
+{
+ "edicoes": [
+  {
+   "id": "lee-remick",
+   "onde": "l/0",
+   "antes": "além de ganhar sete indicações ao Emmy Award",
+   "depois": "além de receber sete indicações ao Emmy Award",
+   "motivo": "redação"
+  },
+  {
+   "id": "lee-remick",
+   "onde": "l/1",
+   "antes": "O Omen (1976)",
+   "depois": "A Profecia (1976)",
+   "motivo": "título brasileiro de The Omen"
+  },
+  {
+   "id": "lee-remick",
+   "onde": "l/2",
+   "antes": "Para o último papel, ela ganhou",
+   "depois": "Por este último papel, ela ganhou",
+   "motivo": "redação"
+  },
+  {
+   "id": "lee-remick",
+   "onde": "f/Conhecido por",
+   "antes": "Dias de Vinho e Rosas, Espere até Escuro, Omen",
+   "depois": "Dias de Vinho e Rosas, Wait Until Dark, A Profecia",
+   "motivo": "título inventado / inglês solto"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "l/0",
+   "antes": "tanto nas eras do cinema silencioso e sonoro.",
+   "depois": "tanto na era do cinema mudo quanto na do falado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "x/0/0",
+   "antes": "O Garrafa Pintado (1937)",
+   "depois": "The Painted Stallion (1937)",
+   "motivo": "título traduzido errado (Stallion = garanhão)"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "x/2/0",
+   "antes": "Um acidente de tiro em um filme ambientado na década de 1930 fez com que ele perdesse a visão em seu olho direito.",
+   "depois": "Um acidente com arma de fogo num set de filmagem, nos anos 1930, fez com que ele perdesse a visão do olho direito.",
+   "motivo": "sentido errado (base: on a film set in the 1930s)"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "x/2/1",
+   "antes": "Ele estava lá por 31 dias depois de sofrer um ataque cardíaco no set da Firebrand da Califórnia. Uma reportagem da Associated Press publicada em 14 de outubro de 1947, diz que Mason \"colocou em um estúdio da República na segunda-feira e morreu algumas horas depois de uma doença cardíaca\".",
+   "depois": "Ele estava internado havia 31 dias, depois de sofrer um ataque cardíaco no set de California Firebrand. Uma reportagem da Associated Press publicada em 14 de outubro de 1947 diz que Mason \"desmaiou num set da Republic na segunda-feira e morreu poucas horas depois, de um problema cardíaco\".",
+   "motivo": "título traduzido; citação sem sentido (collapsed on a Republic Studio set)"
+  },
+  {
+   "id": "leroy-mason",
+   "onde": "f/Cônjuge",
+   "antes": "Rita Carewe Bo Ling (m. 1937–his death)",
+   "depois": "Rita Carewe, Bo Ling",
+   "motivo": "inglês solto e nomes grudados"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "l/2",
+   "antes": "Como uma senhora de destaque, Caron estrelou em filmes como The Glass Slipper (1955), Daddy Long Legs (1955), Gigi (1958), Fanny (1961), Guns of Darkness (1962), The L-Shaped Room (1962), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961), Fanny (1961).",
+   "depois": "Como protagonista, Caron estrelou filmes como The Glass Slipper (1955), Daddy Long Legs (1955), Gigi (1958), Fanny (1961), Guns of Darkness (1962), The L-Shaped Room (1962), Father Goose (1964) e A Very Special Favor (1965).",
+   "motivo": "lista com Fanny repetido; 'leading lady' = protagonista; lista conforme a base"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "l/3",
+   "antes": "Paris Burning? (1966)",
+   "depois": "Is Paris Burning? (1966)",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "l/3",
+   "antes": "Dano (1992), Ossos Engraçados (1995)",
+   "depois": "Damage (1992), Funny Bones (1995)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "x/0/0",
+   "antes": "Leslie estava preparada para uma carreira de desempenho desde a infância por sua mãe, que a tirou da educação aos quatorze anos.",
+   "depois": "Leslie foi preparada pela mãe, desde a infância, para uma carreira artística.",
+   "motivo": "tradução literal; detalhe não confirmado na base"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "x/0/0",
+   "antes": "era neto de Armand Savalle, o criador global.",
+   "depois": "era neta de Armand Savalle, fabricante de alambiques de renome mundial.",
+   "motivo": "gênero; 'global still maker' mal traduzido"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "x/0/1",
+   "antes": "\"Meu avô sussurrou fortemente:",
+   "depois": "\"Meu avô sussurrou, furioso:",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "leslie-caron",
+   "onde": "x/0/2",
+   "antes": "Tendo crescido pobre, Margaret Caron ficou deprimida e alcoólatra por não ser mais rica, e cometeu suicídio em seus 60 anos.",
+   "depois": "Margaret Caron, que tinha crescido pobre, ficou deprimida e alcoólatra por não ser mais rica, e se suicidou aos sessenta e poucos anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lionel-atwill",
+   "onde": "x/1/1",
+   "antes": "deliq ência de um menor",
+   "depois": "delinquência de uma menor",
+   "motivo": "palavra partida; gênero"
+  },
+  {
+   "id": "lionel-atwill",
+   "onde": "x/1/2",
+   "antes": "investigar as acusações cobradas aos atores e outros na indústria cinematográfica",
+   "depois": "investigar as acusações contra atores e outras pessoas da indústria cinematográfica",
+   "motivo": "redação"
+  },
+  {
+   "id": "lionel-atwill",
+   "onde": "x/1/2",
+   "antes": "O grande júri se recusou a indiciar qualquer um em 1 de junho de 1941. O chefe do júri Theodore Peirce disse: \"As histórias eram fabulosas demais e a credulidade do júri foi taxada além de qualquer resistência por todas as testemunhas.\"",
+   "depois": "Em 1º de junho de 1941, o grande júri se recusou a indiciar qualquer pessoa. O presidente do júri, Theodore Peirce, disse: \"As histórias eram fantasiosas demais, e todas as testemunhas puseram a credulidade do júri à prova além de qualquer limite.\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/0",
+   "antes": "Ainda antes eles viviam mais ao norte, perto do dia de hoje em Hamburgo. Historiadores da era romana nos séculos I e 2 d.C. mencionam os lombardos como um dos povos suebianos, e relatam que vivem no Baixo Elba no início do século I.",
+   "depois": "Antes disso, viviam mais ao norte, perto da atual Hamburgo. Historiadores romanos dos séculos 1 e 2 d.C. mencionam os lombardos como um dos povos suevos e relatam que viviam no Baixo Elba já no início do século 1.",
+   "motivo": "'present-day' traduzido como 'dia de hoje'; suevos; séculos"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/0",
+   "antes": "no século V, perto",
+   "depois": "no século 5, perto",
+   "motivo": "século em algarismo arábico"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/1",
+   "antes": "no século III ou 4. Eles reaparecem em registros históricos vivendo perto do rio Danúbio no final do século V.",
+   "depois": "nos séculos 3 e 4. Eles reaparecem nos registros históricos vivendo perto do rio Danúbio no final do século 5.",
+   "motivo": "séculos"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/1",
+   "antes": "e a História mais acadêmica dos lombardos de Paul, o Diácono,",
+   "depois": "e a mais erudita História dos Lombardos, de Paulo Diácono,",
+   "motivo": "nome em português; redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/1",
+   "antes": "Os detalhes, no entanto, diferem até entrarem em \"Rugiland\" logo após a derrota de Odoacer em 487/488 d.C. dos rugii, que tinham um reino perto do que é agora Viena.",
+   "depois": "Os detalhes, porém, divergem até a chegada deles à \"Rugilândia\", logo depois que Odoacro derrotou, em 487/488 d.C., os rúgios, que tinham um reino perto da atual Viena.",
+   "motivo": "sentido truncado; nomes em português"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/2",
+   "antes": "começando com os Heruls, vizinhos dos rugiis,",
+   "depois": "começando pelos hérulos, vizinhos dos rúgios,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/2",
+   "antes": "arqueólogos desenterraram locais de enterro de homens e mulheres lombardos sendo enterrados juntos como famílias, incomuns entre os povos germânicos na época.",
+   "depois": "arqueólogos encontraram sepulturas em que homens e mulheres lombardos foram enterrados juntos, como famílias, algo incomum entre os povos germânicos da época.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/3",
+   "antes": "saxões, suevos, sarmacianos, heruls, gepids, búlgaros",
+   "depois": "saxões, suevos, sármatas, hérulos, gépidos, búlgaros",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/3",
+   "antes": "sob o governante do século VIII, Liutprand.",
+   "depois": "sob Liutprando, que reinou no século 8.",
+   "motivo": "nome e século"
+  },
+  {
+   "id": "lombards",
+   "onde": "l/3",
+   "antes": "até o século XI, quando",
+   "depois": "até o século 11, quando",
+   "motivo": "século"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/0",
+   "antes": "As formas clássicas latinas e gregas do nome (Langobardi e é) foram registradas pela primeira vez por Estrabão e Velélio Paterculus.",
+   "depois": "As formas clássicas do nome em latim (Langobardi) e em grego foram registradas pela primeira vez por Estrabão e Veleio Patérculo.",
+   "motivo": "lixo '(e é)'; nome em português"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/1",
+   "antes": "Isidoro de Sevilha afirmou no século VII que era comum dizer que os Langobards tinham seu nome",
+   "depois": "Isidoro de Sevilha afirmou, no século 7, que se costumava dizer que os langobardos tinham esse nome",
+   "motivo": "século; nome em inglês"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/1",
+   "antes": "O Origo e a História de Paul, o Diácono, conectam-no a um truque dos ancestrais dos Langobards, quando suas mulheres fingiram ser homens com barba.",
+   "depois": "A Origo e a História de Paulo Diácono ligam o nome a um truque dos antepassados dos langobardos, quando suas mulheres se fizeram passar por homens barbados.",
+   "motivo": "nome em português; redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/1",
+   "antes": "diz que o nome dos Langobards simplesmente surgiu",
+   "depois": "diz que o nome dos langobardos simplesmente surgiu",
+   "motivo": "nome em inglês"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/1",
+   "antes": "por causa de suas longas e incortadas barbas.",
+   "depois": "por causa de suas barbas longas, nunca cortadas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/2",
+   "antes": "de uma arma (barta \"axe\") ou tratá-la como um sinônimo para \"lutadores\"",
+   "depois": "de uma arma (barta, \"machado\") ou tratá-lo como sinônimo de \"lutadores\"",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/2",
+   "antes": "enquanto Langobardi começou como um nome usado por estranhos.",
+   "depois": "enquanto Langobardi teria começado como um nome dado por estrangeiros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/3",
+   "antes": "Fontes posteriores às vezes também usavam uma forma abreviada rara Bardi. Nomes como Bardengau e Bardowick, no norte da Alemanha, perto da primeira terra natal conhecida dos Langobardi, possivelmente preservam esse mesmo elemento.",
+   "depois": "Fontes posteriores às vezes também usavam uma rara forma abreviada, Bardi. Nomes como Bardengau e Bardowick, no norte da Alemanha, perto da primeira terra natal conhecida dos langobardos, talvez preservem esse mesmo elemento.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/3",
+   "antes": "esse tipo de nome de lugar Bard é comum em todo o norte da Alemanha, e aparentemente associado a áreas molhadas ou lamacentas.",
+   "depois": "nomes de lugar com Bard são comuns em todo o norte da Alemanha e parecem associados a áreas úmidas ou lamacentas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/0/4",
+   "antes": "Fröhlich inverte a ordem dos eventos em Sacerdotisa e afirma que com o culto Odin, os lombardos cresceram suas barbas em semelhança com o Odin da tradição e seu novo nome refletiu isso.",
+   "depois": "Fröhlich inverte a ordem dos acontecimentos proposta por Priester e afirma que, com o culto a Odin, os lombardos deixaram crescer a barba à semelhança do Odin da tradição, e seu novo nome refletiu isso.",
+   "motivo": "'Priester' (autor) traduzido como 'Sacerdotisa'"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/1/h",
+   "antes": "Origem Lendária",
+   "depois": "Origem lendária",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/1/0",
+   "antes": "Todos os três relatos lendários afirmam que os Langobards foram originalmente chamados Winnili, e eles começam com os Winnili sendo governados por dois irmãos, Ibor e Aio (ou Agio), cuja mãe e conselheiro se chama Gambara.",
+   "depois": "Os três relatos lendários afirmam que os langobardos se chamavam originalmente winnili e começam com os winnili governados por dois irmãos, Ibor e Aio (ou Agio), cuja mãe e conselheira se chamava Gambara.",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/1/0",
+   "antes": "uma das tribos em Scandza (Scandinavia) mencionadas por Jordanes em De origine actibusque Getarum no século VI dC.",
+   "depois": "uma das tribos de Scandza (Escandinávia) mencionadas por Jordanes em De origine actibusque Getarum, no século 6 d.C.",
+   "motivo": "inglês solto; século"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/1/1",
+   "antes": "O Origo e a História de Paulo, o Diácono, os fazem primeiro viver em uma ilha no extremo norte, que os vários manuscritos dessas obras soletram de diferentes maneiras: Scadan, Scadanan, Scadanan ou Scadinavia.",
+   "depois": "A Origo e a História de Paulo Diácono situam sua primeira morada numa ilha do extremo norte, cujo nome os vários manuscritos dessas obras grafam de maneiras diferentes: Scadan, Scandanan, Scadanan ou Scadinavia.",
+   "motivo": "grafia repetida (base: Scandanan); redação"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/1/1",
+   "antes": "diz que os lombardos partiram de um rio chamado Vindilicus na extremidade da Gália, em seguida, mudou-se para \"Scatenauga\", que era um lugar no baixo Elba, onde o primeiro século Langobardi foram atestados por autores romanos. O escritor do século VII Fredegar",
+   "depois": "diz que os lombardos partiram de um rio chamado Vindilicus, no extremo da Gália, e depois se mudaram para \"Scatenauga\", um lugar no Baixo Elba, onde os langobardos do século 1 foram registrados por autores romanos. O escritor do século 7 Fredegário",
+   "motivo": "concordância e sentido; século; nome"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/2/0",
+   "antes": "é Primeiro século: Baixo Elba é A primeira menção",
+   "depois": "A primeira menção",
+   "motivo": "lixo de subtítulo"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/2/0",
+   "antes": "pelo historiador da corte romana Velleius Paterculus",
+   "depois": "pelo historiador da corte romana Veleio Patérculo",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "lombards",
+   "onde": "x/2/0",
+   "antes": "Paterculus diz que sob Tibério o \"poder do Langobardi foi quebrado, uma raça (gens) superando até mesmo os alemães em selvageria\". Estrabão, escrevendo em cerca de 20 d.C., os trata como um ramo dos Suevos, e indica que eles já haviam vivido a oeste do Elba, mas agora foram forçados pelos romanos a permanecer no lado oriental.",
+   "depois": "Patérculo diz que, sob Tibério, \"foi quebrado o poder dos langobardos, um povo (gens) que supera até os germanos em ferocidade\". Estrabão, escrevendo por volta de 20 d.C., trata-os como um ramo dos suevos e indica que eles tinham vivido a oeste do Elba, mas haviam sido forçados pelos romanos a ficar na margem oriental.",
+   "motivo": "Germans = germanos; redação"
+  },
+  {
+   "id": "lucien-littlefield",
+   "onde": "l/0",
+   "antes": "foi um ator americano que alcançou uma longa carreira de filmes mudos para a era da televisão. Ele era conhecido por sua versatilidade, desempenhando uma ampla gama de papéis e já retratando velhos antes de ter idade para votar.",
+   "depois": "foi um ator americano que teve uma longa carreira, do cinema mudo à era da televisão. Era conhecido pela versatilidade: fez papéis muito variados e chegou a interpretar velhos antes mesmo de ter idade para votar.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mae-murray",
+   "onde": "l/0",
+   "antes": "10 de maio de 1885 23 de março de 1965",
+   "depois": "10 de maio de 1885 – 23 de março de 1965",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "mae-murray",
+   "onde": "l/0",
+   "antes": "e era conhecido como \"A Garota com Lábios de Bee-Stung\" e \"A Gardenia da Tela\".",
+   "depois": "e era conhecida como \"A Garota dos Lábios Picados de Abelha\" e \"A Gardênia da Tela\".",
+   "motivo": "gênero; inglês solto"
+  },
+  {
+   "id": "mae-murray",
+   "onde": "l/1",
+   "antes": "Marcando sua estréia na tela em To Have and to Hold (1916), Murray ganhou destaque como uma grande estrela de cinema e foi uma das principais atrizes",
+   "depois": "Depois de estrear no cinema em To Have and to Hold (1916), Murray tornou-se uma grande estrela e foi uma das principais atrizes",
+   "motivo": "redação"
+  },
+  {
+   "id": "mae-murray",
+   "onde": "x/0/0",
+   "antes": "Murray nasceu em Nova York, o segundo filho mais velho de Joseph e Mary (née Miller) Koenig.",
+   "depois": "Murray nasceu em Nova York, a segunda dos filhos de Joseph e Mary Koenig (nascida Miller).",
+   "motivo": "gênero; 'née'"
+  },
+  {
+   "id": "manumission",
+   "onde": "t",
+   "antes": "Manumission",
+   "depois": "Manumissão",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "manumission",
+   "onde": "l/0",
+   "antes": "Manumissão, concessão ou franquia é o ato de libertar escravos de seus donos.",
+   "depois": "Manumissão, ou alforria, é o ato pelo qual o dono liberta um escravo.",
+   "motivo": "'franquia' sem sentido (enfranchisement)"
+  },
+  {
+   "id": "manumission",
+   "onde": "l/0",
+   "antes": "O historiador Verene Shepherd afirma que o termo mais utilizado é a livre transmissão, \"a concessão da liberdade aos escravizados pelos escravizadores antes do fim do sistema de escravos\".",
+   "depois": "Segundo Verene Shepherd, estudiosa de história, o termo mais usado é manumissão gratuita, \"a concessão da liberdade aos escravizados pelos escravizadores antes do fim do sistema escravista\".",
+   "motivo": "'livre transmissão' sem sentido; redação"
+  },
+  {
+   "id": "manumission",
+   "onde": "l/1",
+   "antes": "Em primeiro lugar, pode se apresentar como um gesto sentimental e benevolente. Um cenário típico era a libertação da vontade do mestre de um servo dedicado após longos anos de serviço. Um oficial de justiça confiável pode ser manipulado como um gesto de gratidão. Para aqueles que trabalhavam como trabalhadores agrícolas ou em oficinas, havia pouca probabilidade de serem tão notados. Em geral, era mais comum que escravos mais velhos tivessem liberdade.",
+   "depois": "Antes de tudo, podia ser um gesto sentimental e benevolente. Um caso típico era a libertação, no testamento do senhor, de um servo dedicado depois de longos anos de serviço. Um administrador de confiança podia ser alforriado como gesto de gratidão. Quem trabalhava na lavoura ou em oficinas tinha pouca chance de ser notado assim. Em geral, era mais comum que escravos mais velhos recebessem a liberdade.",
+   "motivo": "frases sem sentido ('libertação da vontade', 'manipulado')"
+  },
+  {
+   "id": "manumission",
+   "onde": "l/2",
+   "antes": "o que sugere que ele tinha sido amplamente utilizado. Libertar escravos pode servir aos interesses pragmáticos do dono.",
+   "depois": "o que sugere que essa prática era muito comum. Libertar escravos também podia servir a interesses práticos do dono.",
+   "motivo": "redação"
+  },
+  {
+   "id": "manumission",
+   "onde": "l/2",
+   "antes": "encontrados em abundância em Delphi (Grécia)",
+   "depois": "encontrados em abundância em Delfos (Grécia)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "manumission",
+   "onde": "x/0/0",
+   "antes": "Sob a lei romana, um escravo não tinha personalidade e era protegido sob a lei principalmente como propriedade de seu mestre. Um escravo que tinha sido manumitted era um libertus (liberta feminina) e um cidadão. As manumissões estavam sujeitas a um imposto estadual.",
+   "depois": "Pela lei romana, o escravo não tinha personalidade jurídica e era protegido sobretudo como propriedade de seu senhor. O escravo alforriado tornava-se um libertus (no feminino, liberta) e cidadão. As manumissões pagavam um imposto ao Estado.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "t",
+   "antes": "Marcus Vipsanius Agrippa",
+   "depois": "Marco Vipsânio Agripa",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/0",
+   "antes": "Marcus Vipsânio Agripa (BC - 12 a.C.) foi um general romano e estadista",
+   "depois": "Marco Vipsânio Agripa (c. 63 a.C. – 12 a.C.) foi um general e estadista romano",
+   "motivo": "data quebrada 'BC'; nome"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/0",
+   "antes": "Agripa é bem conhecido por suas importantes vitórias militares, nomeadamente a Batalha de Actium",
+   "depois": "Agripa é conhecido por suas importantes vitórias militares, sobretudo a Batalha de Áccio",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/1",
+   "antes": "Nascido em uma família plebeia, em um local incerto na Itália romana, ele conheceu o futuro imperador Augusto, então conhecido como Otaviano, em Apollonia, na Ilíria.",
+   "depois": "Nascido numa família plebeia, em local incerto da Itália romana, ele conheceu o futuro imperador Augusto, então chamado Otaviano, em Apolônia, na Ilíria.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/1",
+   "antes": "Por volta dessa época, Agrippa foi eleito tribuno dos plebeus. Serviu como comandante militar, lutando ao lado do ex-general de Otaviano e César e braço direito Marcus Antonius na Batalha de Filipos.",
+   "depois": "Por essa época, Agripa foi eleito tribuno da plebe. Serviu como comandante militar e lutou na Batalha de Filipos ao lado de Otaviano e de Marco Antônio, ex-general e braço direito de César.",
+   "motivo": "frase embaralhada; nomes"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/1",
+   "antes": "contra Lúcio Antonio e Fúlvia, respectivamente, irmão e esposa de Marco Antônio.",
+   "depois": "contra Lúcio Antônio e Fúlvia, respectivamente irmão e esposa de Marco Antônio.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/1",
+   "antes": "ele derrubou uma ascensão dos aquitanianos e lutou contra as tribos germânicas. Ele foi feito cônsul por 37 a.C.,",
+   "depois": "ele reprimiu uma revolta dos aquitanos e lutou contra tribos germânicas. Foi nomeado cônsul para o ano de 37 a.C.,",
+   "motivo": "'rising' = revolta; redação"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/2",
+   "antes": "Agripa derrotou Pompeu nas batalhas de Mylae e Naulochus em 36 a.C.. Em 33 a.C., ele serviu como curule aedile. Agripa comandou a frota vitoriosa de Otávio na Batalha de Ácio em 31 a.C.. Alguns anos depois da vitória em Actium, Otaviano tornou-se imperador e tomou o título de Princeps, enquanto Agrippa permaneceu como seu amigo e tenente.",
+   "depois": "Agripa derrotou Sexto Pompeu nas batalhas de Milas e Náuloco, em 36 a.C. Em 33 a.C., foi edil curul. Comandou a frota vitoriosa de Otaviano na Batalha de Áccio, em 31 a.C. Alguns anos depois dessa vitória, Otaviano tornou-se imperador e tomou o título de Princeps, enquanto Agripa continuou sendo seu amigo e braço direito.",
+   "motivo": "nomes em português; inglês/latim solto"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/2",
+   "antes": "Ele morreu em 12 a.C., com a idade de 50-51. Augustus honrou sua memória com um funeral magnífico e passou mais de um mês de luto. Seus restos mortais foram colocados no mausoléu de Augustus.",
+   "depois": "Morreu em 12 a.C., aos 50 ou 51 anos. Augusto honrou sua memória com um funeral magnífico e passou mais de um mês de luto. Seus restos foram depositados no Mausoléu de Augusto.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/3",
+   "antes": "Agripa também era conhecida como escritora, especialmente em geografia.",
+   "depois": "Agripa também era conhecido como escritor, sobretudo de geografia.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "l/3",
+   "antes": "que foi gravado em mármore por Augustus e depois colocado na colunata construída por sua irmã Vipsania Polla. Agripa também era marido de Julia, a Anciã",
+   "depois": "que Augusto mandou gravar em mármore e expor na colunata construída pela irmã de Agripa, Vipsânia Pola. Agripa também foi marido de Júlia, a Velha",
+   "motivo": "nomes em português; ambiguidade"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "f/Nascimento",
+   "antes": "c. 63 BC",
+   "depois": "c. 63 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "f/Local de nascimento",
+   "antes": "Localização incerta, possivelmente Arpinum, Ístria ou Asisium",
+   "depois": "Local incerto, possivelmente Arpino, Ístria ou Assis",
+   "motivo": "redação; nomes"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "f/Morte",
+   "antes": "12 BC (aged 50–51)",
+   "depois": "12 a.C. (50 ou 51 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "f/Local da morte",
+   "antes": "Campania, Itália",
+   "depois": "Campânia, Itália",
+   "motivo": "grafia"
+  },
+  {
+   "id": "marcus-vipsanius-agrippa",
+   "onde": "f/Cônjuge",
+   "antes": "Caecilia Attica,, Claudia Marcella Maior,, Julia the Elder",
+   "depois": "Cecília Ática, Cláudia Marcela Maior, Júlia, a Velha",
+   "motivo": "inglês solto; vírgulas"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "l/0",
+   "antes": "e por seu papel como Ma Kettle em 10 filmes da Ma e Pa Kettle.",
+   "depois": "e pelo papel de Ma Kettle em dez filmes da série Ma e Pa Kettle.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "l/0",
+   "antes": "Main, conhecida por interpretar \"mulheres rudes, rudes e mal-humoradas\" na tela, era caracterizada como \"fala-suave, tímida\" e \"dignificada\".",
+   "depois": "Conhecida por interpretar na tela \"mulheres barulhentas, rudes e ranzinzas\", Main era descrita como \"de fala mansa, tímida\" e \"digna\".",
+   "motivo": "palavra repetida; tradução literal"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/0/0",
+   "antes": "O viúvo Stanley LeFevre Krebs, psicólogo e palestrante, casou-se em 2 de novembro de 1921. Eles se conheceram enquanto ela se apresentava no circuito de Chautauqua. A principal acompanhou Krebs",
+   "depois": "Em 2 de novembro de 1921, Main casou-se com o viúvo Stanley LeFevre Krebs, psicólogo e palestrante. Os dois se conheceram quando ela se apresentava no circuito Chautauqua. Main acompanhou Krebs",
+   "motivo": "sujeito errado; 'Main' traduzido como 'A principal'"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/0/1",
+   "antes": "Apresentou-se com companhias de turismo e em teatros de Nova York em meio período durante todo o casamento.",
+   "depois": "Durante todo o casamento, ela se apresentou em meio período com companhias itinerantes e em teatros de Nova York.",
+   "motivo": "'touring companies'; redação"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/0/1",
+   "antes": "Main alegou estar \"coração partido\" após a morte do marido, mas explicou que perdê-lo era como perder um bom amigo. Como parte da família.\"",
+   "depois": "Main disse ter ficado \"de coração partido\" com a morte do marido, mas explicou que perdê-lo foi \"como perder um bom amigo. Como alguém da família\".",
+   "motivo": "aspas quebradas; redação"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/0/2",
+   "antes": "Pelas contas de Main, o casal estava feliz, mas não particularmente perto.",
+   "depois": "Pelo relato de Main, o casal era feliz, mas não muito próximo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/0/2",
+   "antes": "\"Dr. Krebs não era um homem muito prático. Não pensei em ter que dirigir o show, estou cansado disso depois de alguns anos. Nós seguimos nossos próprios caminhos, mas ainda estávamos aos olhos da lei, homem e mulher.\"",
+   "depois": "\"O Dr. Krebs não era um homem muito prático. Eu não contava ter de comandar tudo, e me cansei disso depois de alguns anos. Cada um seguiu seu caminho, mas, aos olhos da lei, ainda éramos marido e mulher.\"",
+   "motivo": "citação mal traduzida"
+  },
+  {
+   "id": "marjorie-main",
+   "onde": "x/1/0",
+   "antes": "Main começou sua carreira profissional como performer em apresentações de Chautauqua com uma companhia de repertório de Shakespeare. Depois de se apresentar por cinco meses em uma empresa de ações em Fargo,",
+   "depois": "Main começou a carreira profissional em apresentações do circuito Chautauqua, com uma companhia de repertório shakespeariano. Depois de atuar por cinco meses numa companhia teatral fixa em Fargo,",
+   "motivo": "'stock company' traduzido como 'empresa de ações'"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "l/0",
+   "antes": "cujo trabalho em filmes começou no início da era silenciosa.",
+   "depois": "cujo trabalho no cinema começou no início da era do cinema mudo.",
+   "motivo": "'silent era'"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "x/0/0",
+   "antes": "Neilan era conhecido pela maioria como \"Mickey\". Após a morte de seu pai, o Mickey Neilan de 11 anos teve que desistir da escola para trabalhar no que pudesse encontrar para ajudar a sustentar sua mãe.",
+   "depois": "Neilan era conhecido por quase todos como \"Mickey\". Depois da morte do pai, Mickey, aos 11 anos, teve de deixar a escola e trabalhar no que encontrasse para ajudar a sustentar a mãe.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "x/0/0",
+   "antes": "em 1910 conseguiu um emprego como motorista, levando os executivos da Biograph Studios em Los Angeles a determinar a adequação da Costa Oeste como um lugar para um estúdio permanente.",
+   "depois": "em 1910 conseguiu emprego como motorista, levando pelas redondezas de Los Angeles os executivos da Biograph Studios, que avaliavam se a Costa Oeste servia para um estúdio permanente.",
+   "motivo": "sentido distorcido"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "x/1/0",
+   "antes": "casou com a atriz Gertrude Bambrick em 1913 com quem teve um filho, Marshall Neilan Jr, seu único filho.",
+   "depois": "casou-se em 1913 com a atriz Gertrude Bambrick, com quem teve seu único filho, Marshall Neilan Jr.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "marshall-neilan",
+   "onde": "x/1/0",
+   "antes": "Eles também se divorciaram em 1929.",
+   "depois": "Os dois se divorciaram em 1929.",
+   "motivo": "redação"
+  },
+  {
+   "id": "medieval-art",
+   "onde": "l/0",
+   "antes": "com mais de 1000 anos de arte na Europa",
+   "depois": "com mais de mil anos de arte na Europa",
+   "motivo": "redação"
+  },
+  {
+   "id": "medieval-art",
+   "onde": "l/0",
+   "antes": "Inclui grandes movimentos e períodos de arte, arte nacional e regional, gêneros, revivals, artesanato dos artistas e os próprios artistas.",
+   "depois": "Inclui grandes movimentos e períodos artísticos, arte nacional e regional, gêneros, retomadas de estilos antigos, o ofício dos artistas e os próprios artistas.",
+   "motivo": "inglês solto; 'crafts' mal traduzido"
+  },
+  {
+   "id": "medieval-art",
+   "onde": "l/2",
+   "antes": "A arte medieval foi produzida em muitos meios, e as obras sobrevivem em grande número em esculturas, manuscritos iluminados, vitrais, metalurgia e mosaicos, todos os quais tiveram uma taxa de sobrevivência maior do que outros meios, como pinturas em paredes a fresco, trabalho em metais preciosos ou têxteis, incluindo tapeçaria.",
+   "depois": "A arte medieval foi produzida em muitos suportes, e sobrevivem em grande número obras de escultura, manuscritos iluminados, vitrais, peças de metal e mosaicos, que se conservaram melhor do que outros tipos de obra, como a pintura mural a fresco, as peças em metais preciosos e os tecidos, entre eles as tapeçarias.",
+   "motivo": "tradução literal ('metalurgia', 'meios')"
+  },
+  {
+   "id": "medieval-art",
+   "onde": "l/2",
+   "antes": "trabalhos nas chamadas \"artes menores\" ou artes decorativas, como metalurgia, escultura em marfim, esmalte vítreo e bordados",
+   "depois": "as obras das chamadas \"artes menores\" ou artes decorativas, como peças de metal, entalhes em marfim, esmaltes e bordados",
+   "motivo": "'metalwork' ≠ metalurgia"
+  },
+  {
+   "id": "medieval-art",
+   "onde": "l/3",
+   "antes": "Além dos aspectos formais do classicismo, havia uma tradição contínua de representação realista de objetos que sobreviveram na arte bizantina durante todo o período, enquanto no Ocidente aparece intermitentemente, combinando e às vezes competindo com novas possibilidades expressionistas desenvolvidas na Europa Ocidental e no legado do Norte de elementos decorativos energéticos. O período terminou com a autopercepção da recuperação renascentista das habilidades e valores da arte clássica, e o legado artístico da Idade Média foi então depreciado por alguns séculos. Desde um renascimento do interesse e da compreensão no século XIX, tem sido visto como um período de enorme conquista que está por trás do desenvolvimento da arte ocidental posterior.",
+   "depois": "Além dos aspectos formais do classicismo, houve uma tradição contínua de representação realista dos objetos, que se manteve na arte bizantina durante todo o período; no Ocidente, ela aparece de modo intermitente, combinando-se e às vezes competindo com novas possibilidades expressivas desenvolvidas na Europa Ocidental e com o legado nórdico de elementos decorativos vigorosos. O período terminou quando o Renascimento, consciente de si, recuperou as técnicas e os valores da arte clássica, e o legado artístico da Idade Média passou alguns séculos desprezado. Desde a retomada do interesse e da compreensão, no século 19, a arte medieval é vista como um período de enorme realização, que está na base da arte ocidental posterior.",
+   "motivo": "tradução literal; frases confusas; século"
+  },
+  {
+   "id": "miniature-illuminated-manuscript",
+   "onde": "l/0",
+   "antes": "Uma miniatura (do verbo latino 'para colorir com minium', uma chumbo vermelho) é uma pequena ilustração usada para decorar um manuscrito iluminado antigo ou medieval; as ilustrações simples dos primeiros códices foram miniadas ou delineadas com esse pigmento. A escala geralmente pequena de tais imagens medievais levou à confusão etimológica com a minúcia e à sua aplicação a pequenas pinturas,",
+   "depois": "Uma miniatura (do verbo latino miniare, \"colorir com mínio\", um pigmento vermelho à base de chumbo) é uma pequena ilustração usada para decorar um manuscrito iluminado antigo ou medieval; as ilustrações simples dos primeiros códices eram pintadas ou contornadas com esse pigmento. O tamanho geralmente pequeno dessas imagens medievais levou à confusão etimológica com \"minúsculo\" e ao uso da palavra para pequenas pinturas,",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "miniature-illuminated-manuscript",
+   "onde": "l/1",
+   "antes": "Além das tradições ocidentais, bizantinas e armênias, há outro grupo de tradições asiáticas, que geralmente é mais ilustrativo na natureza, e desde as origens na decoração de livros manuscritos também se desenvolveram em pequenas pinturas de folha única a serem mantidas em álbuns, que também são chamados de miniaturas, como os equivalentes ocidentais em aquarela e outros meios de comunicação não são. Estes incluem miniaturas árabes, e seus persas, mogol, otomanos e outros ramos indianos.",
+   "depois": "Além das tradições ocidental, bizantina e armênia, há outro grupo de tradições asiáticas, em geral de caráter mais ilustrativo, que, partindo da decoração de manuscritos, também deram origem a pequenas pinturas em folha avulsa, guardadas em álbuns, igualmente chamadas de miniaturas, ao contrário de suas equivalentes ocidentais em aquarela e outras técnicas. Entre elas estão a miniatura árabe e seus ramos persa, mogol, otomano e outros ramos indianos.",
+   "motivo": "frases sem sentido ('meios de comunicação')"
+  },
+  {
+   "id": "miniature-illuminated-manuscript",
+   "onde": "x/0/h",
+   "antes": "Séculos III a VI",
+   "depois": "Séculos 3 a 6",
+   "motivo": "séculos"
+  },
+  {
+   "id": "miniature-illuminated-manuscript",
+   "onde": "x/0/0",
+   "antes": "As primeiras miniaturas existentes são uma série de desenhos de canetas não coloridas no Cronógrafo de 354,",
+   "depois": "As miniaturas mais antigas que se conhecem são uma série de desenhos a pena, sem cor, no Cronógrafo de 354,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "miniature-illuminated-manuscript",
+   "onde": "x/0/0",
+   "antes": "O Cotton Genesis foi destruído pelo fogo em Londres em 1731 e os fragmentos de Quedlinburg Itala, na maior parte destruídos na Idade Média, o velino reutilizado em encadernações.",
+   "depois": "Entre eles estão os do Gênesis Cotton, destruído pelo fogo em Londres em 1731, e os do Ítala de Quedlinburg, em grande parte destruído ainda na Idade Média, quando seu velino foi reaproveitado em encadernações.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "national-archaeological-museum-athens",
+   "onde": "l/0",
+   "antes": "contém a mais rica coleção de artefatos de antiguidade grega em todo o mundo.",
+   "depois": "contém a mais rica coleção de artefatos da Antiguidade grega do mundo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "national-archaeological-museum-athens",
+   "onde": "x/0/0",
+   "antes": "em Aigina em 1829.",
+   "depois": "em Egina, em 1829.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "national-archaeological-museum-athens",
+   "onde": "x/0/1",
+   "antes": "que doaram uma grande quantidade para a conclusão do museu.",
+   "depois": "que doaram uma grande quantia para a conclusão do museu.",
+   "motivo": "'amount' = quantia"
+  },
+  {
+   "id": "national-archaeological-museum-athens",
+   "onde": "x/2/0",
+   "antes": "Idade do Início e do Meio do Bronze (3000-2000 a.C. e 2000-1700 a.C., respectivamente), objetos classificados como arte ciclídica e micênico.",
+   "depois": "Idade do Bronze Antiga e Média (3000-2000 a.C. e 2000-1700 a.C., respectivamente), além de objetos classificados como arte cicládica e micênica.",
+   "motivo": "termos errados"
+  },
+  {
+   "id": "necropolis",
+   "onde": "l/0",
+   "antes": "Uma necrópole (: necrópoles, necrópoles, necrópoles, necrópoles) é um grande cemitério projetado de uma cidade antiga, tipicamente contendo túmulos elaborados e monumentos funerários, no entanto, alguns consistem principalmente de túmulos simples ou enterros de pedra. O nome vem da Nekropolis grega antiga.",
+   "depois": "Uma necrópole é um grande cemitério planejado de uma cidade antiga, em geral com túmulos elaborados e monumentos funerários; algumas, porém, têm sobretudo sepulturas simples. O nome vem do grego antigo nekrópolis.",
+   "motivo": "lixo de plurais; redação"
+  },
+  {
+   "id": "necropolis",
+   "onde": "l/1",
+   "antes": "o nome foi revivido no início do século XIX e aplicado a cemitérios planejados",
+   "depois": "o nome foi retomado no início do século 19 e aplicado a cemitérios planejados",
+   "motivo": "século; redação"
+  },
+  {
+   "id": "necropolis",
+   "onde": "x/0/0",
+   "antes": "O Antigo Egito é conhecido por sua necrópole múltipla e são os principais sítios arqueológicos da Egiptologia. Práticas funerárias egípcias antigas e crenças sobre a vida após a morte levaram à construção de várias necrópoles extensas para garantir e provisionar os mortos no além.",
+   "depois": "O Antigo Egito é conhecido por suas muitas necrópoles, que estão entre os principais sítios arqueológicos da egiptologia. As práticas funerárias e as crenças egípcias sobre a vida após a morte levaram à construção de várias necrópoles extensas, para abrigar os mortos e provê-los no além.",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "necropolis",
+   "onde": "x/1/h",
+   "antes": "Etruria",
+   "depois": "Etrúria",
+   "motivo": "grafia"
+  },
+  {
+   "id": "necropolis",
+   "onde": "x/1/0",
+   "antes": "O túmulo típico na necrópole Banditaccia em Cerveteri consiste em um tumulus que cobre um ou mais túmulos subterrâneos. Estes túmulos tinham várias câmaras e eram decorados como casas contemporâneas. O arranjo dos tumuli em uma grade de ruas deu-lhe uma aparência semelhante às cidades dos vivos.",
+   "depois": "O túmulo típico da necrópole da Banditaccia, em Cerveteri, é um monte de terra (tumulus) que cobre uma ou mais sepulturas subterrâneas. Essas sepulturas tinham várias câmaras e eram decoradas como as casas da época. A disposição dos montes ao longo de uma rede de ruas dava à necrópole uma aparência semelhante à das cidades dos vivos.",
+   "motivo": "latim solto; redação"
+  },
+  {
+   "id": "necropolis",
+   "onde": "x/1/0",
+   "antes": "Necropoli etruscos eram geralmente localizados em colinas ou encostas de colinas.",
+   "depois": "As necrópoles etruscas ficavam geralmente em colinas ou em suas encostas.",
+   "motivo": "italiano solto; gênero"
+  },
+  {
+   "id": "nerva",
+   "onde": "l/0",
+   "antes": "da dinastia Flaviana.",
+   "depois": "da dinastia flaviana.",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "nerva",
+   "onde": "l/1",
+   "antes": "na exposição da conspiração de 65 de Pison. Mais tarde, como um leal aos Flavianos,",
+   "depois": "na descoberta da conspiração de Pisão, em 65. Mais tarde, como fiel aliado dos flavianos,",
+   "motivo": "nome em português; redação"
+  },
+  {
+   "id": "nerva",
+   "onde": "l/2",
+   "antes": "Nerva adotou Trajan, um jovem e popular general,",
+   "depois": "Nerva adotou Trajano, um general jovem e popular,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "nerva",
+   "onde": "f/Nascimento",
+   "antes": "8 November 30 AD",
+   "depois": "8 de novembro de 30 d.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nerva",
+   "onde": "f/Morte",
+   "antes": "27 January 98 AD (aged 67)",
+   "depois": "27 de janeiro de 98 d.C. (67 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nerva",
+   "onde": "f/Local da morte",
+   "antes": "Jardins de Sallust,",
+   "depois": "Jardins de Salústio,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "norman-taurog",
+   "onde": "l/0",
+   "antes": "tornando-se a pessoa mais jovem a ganhar o prêmio por oito décadas e meia.",
+   "depois": "e foi, durante oito décadas e meia, a pessoa mais jovem a ganhar o prêmio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "norman-taurog",
+   "onde": "l/0",
+   "antes": "do século XX,",
+   "depois": "do século 20,",
+   "motivo": "século"
+  },
+  {
+   "id": "norman-taurog",
+   "onde": "l/1",
+   "antes": "na Rua Vine 1600.",
+   "depois": "no número 1600 da Vine Street.",
+   "motivo": "redação"
+  },
+  {
+   "id": "oliver-hardy",
+   "onde": "l/0",
+   "antes": "(Norvell Hardy, 18 de janeiro de 1892 - 7 de agosto de 1957) foi um ator americano de quadrinhos e metade de Laurel e Hardy, o duplo ato que começou na era dos filmes mudos e durou de 1926 a 1957. Ele apareceu com seu parceiro de comédia Stan Laurel em 107 curtas-metragens, longas-metragens e papéis especiais. Ele foi creditado com seu primeiro filme, Pai Desesperado, em 1914. Na maioria dos filmes mudos antes de se juntar ao produtor Hal Roach, ele foi anunciado na tela como Babe Hardy.",
+   "depois": "(nascido Norvell Hardy; 18 de janeiro de 1892 – 7 de agosto de 1957) foi um ator cômico americano, metade da dupla Laurel e Hardy (no Brasil, O Gordo e o Magro), que começou na era do cinema mudo e durou de 1926 a 1957. Ao lado do parceiro Stan Laurel, apareceu em 107 curtas, longas e participações especiais. Seu primeiro crédito no cinema foi em Outwitting Dad, de 1914. Na maioria dos filmes mudos que fez antes de se juntar ao produtor Hal Roach, era creditado como Babe Hardy.",
+   "motivo": "'comic actor' = 'de quadrinhos'; título inventado; redação"
+  },
+  {
+   "id": "otho",
+   "onde": "t",
+   "antes": "Otho",
+   "depois": "Otão",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "otho",
+   "onde": "l/0",
+   "antes": "Marcus Salvius Otho (28 de abril de 32 - 16 de abril de 69) foi imperador romano, governando por três meses",
+   "depois": "Marco Sálvio Otão (28 de abril de 32 – 16 de abril de 69) foi imperador romano e governou por três meses",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "otho",
+   "onde": "l/1",
+   "antes": "Membro de uma nobre família etrusca, Otho foi inicialmente um amigo e cortesão do jovem imperador Nero até que ele foi efetivamente banido para o governo da remota província de Lusitania em 58, seguindo o caso de sua esposa Poppaea Sabina com Nero. Depois de um período de domínio moderado na província, ele se aliou a Galba, o governador da vizinha Hispania Tarraconensis, durante as revoltas de 68.",
+   "depois": "Membro de uma família nobre etrusca, Otão foi a princípio amigo e cortesão do jovem imperador Nero, até ser, na prática, banido para governar a remota província da Lusitânia, em 58, depois do caso de sua esposa, Popeia Sabina, com Nero. Após governar a província com moderação, aliou-se a Galba, governador da vizinha Hispânia Tarraconense, durante as revoltas de 68.",
+   "motivo": "nomes em português; redação"
+  },
+  {
+   "id": "otho",
+   "onde": "l/2",
+   "antes": "Depois que os combates iniciais resultaram em 40.000 baixas, e um recuo de suas forças, Otho cometeu suicídio",
+   "depois": "Depois de os primeiros combates causarem 40.000 baixas e o recuo de suas tropas, Otão cometeu suicídio",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "otho",
+   "onde": "l/2",
+   "antes": "Batalha de Bedriacum",
+   "depois": "Batalha de Bedríaco",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "otho",
+   "onde": "x/0/0",
+   "antes": "Otho nasceu em 28 de abril de 32 d.C. Seu avô Marcus tinha sido senador, e Cláudio concedeu status de patrício ao pai de Otão, Lucius Salvius Otho.",
+   "depois": "Otão nasceu em 28 de abril de 32 d.C. Seu avô Marco tinha sido senador, e Cláudio concedeu ao pai de Otão, Lúcio Sálvio Otão, o status de patrício.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "otho",
+   "onde": "f/Nascimento",
+   "antes": "28 April 32",
+   "depois": "28 de abril de 32",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "otho",
+   "onde": "f/Morte",
+   "antes": "16 April 69 (aged 36)",
+   "depois": "16 de abril de 69 (36 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "otho",
+   "onde": "f/Cônjuge",
+   "antes": "Poppaea Sabina (forced by Nero to divorce her)",
+   "depois": "Popeia Sabina (Nero o obrigou a se divorciar dela)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "l/0",
+   "antes": "ele estabeleceu um nicho como um vilão encantador em filmes,",
+   "depois": "firmou-se no cinema como vilão charmoso,",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "x/0/0",
+   "antes": "Sua família era de ascendência alemã e sul-africana, ele era o sobrinho-neto",
+   "depois": "Sua família era de ascendência alemã e sul-africana; ele era sobrinho-neto",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "x/0/1",
+   "antes": "Kruger foi treinado musicalmente, mas mudou de carreira",
+   "depois": "Kruger teve formação musical, mas mudou de rumo",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "x/1/0",
+   "antes": "Em 30 de setembro de 1919, Kruger casou com",
+   "depois": "Em 30 de setembro de 1919, Kruger casou-se com",
+   "motivo": "regência"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "x/1/0",
+   "antes": "também foi atriz e primeira esposa da cineasta Gayne Rescher.",
+   "depois": "também foi atriz e foi a primeira esposa de Gayne Rescher, que trabalhava no cinema.",
+   "motivo": "gênero trocado ('da cineasta')"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "x/2/0",
+   "antes": "Kruger morreu na Casa de Campo de Cinema e Televisão em Woodland Hills,",
+   "depois": "Kruger morreu na Motion Picture & Television Country House, casa de repouso para gente do cinema e da TV em Woodland Hills,",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "otto-kruger",
+   "onde": "f/Cônjuge",
+   "antes": "Sue Kruger ( MacManamy)",
+   "depois": "Sue MacManamy",
+   "motivo": "parênteses quebrados"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/0",
+   "antes": "Greed é um filme de drama psicológico mudo americano de 1924",
+   "depois": "Ouro e Maldição (Greed) é um drama psicológico mudo americano de 1924",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/0",
+   "antes": "e Jean Hersholt como amigo de McTeague e eventual inimigo Marcus Schouler. O filme conta a história de McTeague, um dentista de São Francisco, que se casa com a namorada de seu melhor amigo, a Schouler, Trina.",
+   "depois": "e Jean Hersholt como Marcus Schouler, amigo de McTeague que acaba virando seu inimigo. O filme conta a história de McTeague, um dentista de São Francisco que se casa com Trina, namorada de seu melhor amigo, Schouler.",
+   "motivo": "falso cognato 'eventual'; frase truncada"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/1",
+   "antes": "Ganância foi um dos poucos filmes de seu tempo a ser filmado inteiramente no local, com von Stroheim filmando aproximadamente 85 horas de filmagem antes de editar. Dois meses foram gastos em Death Valley",
+   "depois": "Ouro e Maldição foi um dos poucos filmes de seu tempo rodados inteiramente em locações; von Stroheim filmou cerca de 85 horas de material antes da montagem. A equipe passou dois meses no Vale da Morte",
+   "motivo": "título; tradução literal"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/1",
+   "antes": "como cinematografia de foco profundo e montagem de edição. Ele considerava Ganância uma tragédia grega, em que o ambiente e a hereditariedade controlavam o destino dos personagens e os reduziam a primitivos bétes humaines (animais humanos), um conceito naturalista na veia de Zola.",
+   "depois": "como a fotografia com profundidade de campo e a montagem. Ele considerava o filme uma tragédia grega, em que o ambiente e a hereditariedade controlavam o destino dos personagens e os reduziam a primitivas bêtes humaines (animais humanos), um conceito naturalista à maneira de Zola.",
+   "motivo": "redação; grafia do francês"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/2",
+   "antes": "Originalmente com mais de nove horas, Greed foi editado contra os desejos de von Stroheim por cerca de duas horas e meia. Apenas doze pessoas viram a versão completa de 42 cilindros, agora perdida; alguns deles chamaram de o maior filme já feito. Von Stroheim mais tarde chamou Greed de seu trabalho mais completo e foi ferido profissionalmente e pessoalmente pela reedição do estúdio.",
+   "depois": "O filme tinha originalmente mais de nove horas e foi reduzido, contra a vontade de von Stroheim, para cerca de duas horas e meia. Apenas doze pessoas viram a versão completa, de 42 rolos, hoje perdida; algumas delas a chamaram de o maior filme já feito. Von Stroheim mais tarde chamou Ouro e Maldição de seu trabalho mais completo e ficou magoado, profissional e pessoalmente, com a remontagem feita pelo estúdio.",
+   "motivo": "'reels' = rolos; redação"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/3",
+   "antes": "A ganância foi um fracasso crítico e financeiro após o lançamento inicial, mas, na década de 1950, começou a ser considerada como um dos maiores filmes já feitos;",
+   "depois": "Ouro e Maldição foi um fracasso de crítica e de bilheteria no lançamento, mas, na década de 1950, passou a ser considerado um dos maiores filmes já feitos;",
+   "motivo": "título como substantivo comum"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/3",
+   "antes": "Em 1958, o filme foi votado como número 6 na prestigiada lista de 12 de Bruxelas na Exposição Mundial de 1958.",
+   "depois": "Em 1958, durante a Exposição Mundial de Bruxelas, o filme ficou em 6º lugar na prestigiosa Lista de Bruxelas dos 12 melhores filmes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "l/4",
+   "antes": "Em 1991, Greed foi selecionado",
+   "depois": "Em 1991, Ouro e Maldição foi selecionado",
+   "motivo": "título"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "f/Roteiro",
+   "antes": "Erich von Stroheim, Contractually credited:, June Mathis",
+   "depois": "Erich von Stroheim; June Mathis (crédito por contrato)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "f/Duração",
+   "antes": "(liberação original)",
+   "depois": "(lançamento original)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ouro-e-maldicao-1924",
+   "onde": "f/Idioma",
+   "antes": "Filme em silêncio, intertítulos ingleses",
+   "depois": "Mudo, com intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "peripatetic-school",
+   "onde": "l/0",
+   "antes": "depois de meados do século III aC,",
+   "depois": "depois de meados do século 3 a.C.,",
+   "motivo": "século"
+  },
+  {
+   "id": "peripatetic-school",
+   "onde": "x/0/0",
+   "antes": "O termo peripatético é uma transliteração da palavra grega antiga, que significa",
+   "depois": "O termo peripatético vem da palavra grega antiga peripatētikós, que significa",
+   "motivo": "palavra faltando"
+  },
+  {
+   "id": "peripatetic-school",
+   "onde": "x/0/0",
+   "antes": "A escola de Aristóteles veio a ser assim chamada por causa das passarelas, algumas cobertas ou com colunatas do Liceu, onde os membros se encontraram.",
+   "depois": "A escola de Aristóteles recebeu esse nome por causa dos passeios do Liceu, alguns cobertos ou com colunatas, onde seus membros se reuniam.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peripatetic-school",
+   "onde": "x/1/0",
+   "antes": "e Averroes (Ibn Rushd). No século XII, as obras de Aristóteles começaram a ser traduzidas para o latim (ver traduções latinas do século XII), e a filosofia escolástica gradualmente se desenvolveu sob nomes como Tomás de Aquino, tomando seu tom e compleição dos escritos de Aristóteles, os comentários de Averroes",
+   "depois": "e Averróis (Ibn Rushd). No século 12, as obras de Aristóteles começaram a ser traduzidas para o latim, e a filosofia escolástica se desenvolveu aos poucos, com nomes como Tomás de Aquino, tomando o tom e o feitio dos escritos de Aristóteles, dos comentários de Averróis",
+   "motivo": "resto de link; século; nome"
+  },
+  {
+   "id": "peripatetic-school",
+   "onde": "x/1/0",
+   "antes": "e O Livro da Cura de Avicena.",
+   "depois": "e do Livro da Cura, de Avicena.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "pierre-watkin",
+   "onde": "l/0",
+   "antes": "Ele é mais lembrado por seus papéis de Sr. Skinner o presidente do banco em The Bank Dick (1940); o sogro de Lou Gehrig, Sr. Twitchell em Pride of the Yankees (1942); e o primeiro ator a retratar Perry White",
+   "depois": "É lembrado sobretudo pelos papéis do Sr. Skinner, presidente do banco, em The Bank Dick (1940); do Sr. Twitchell, sogro de Lou Gehrig, em Pride of the Yankees (1942); e por ter sido o primeiro ator a interpretar Perry White",
+   "motivo": "pontuação; redação"
+  },
+  {
+   "id": "pierre-watkin",
+   "onde": "x/1/0",
+   "antes": "Eles permaneceram casados até sua morte em 4 de abril de 1930.",
+   "depois": "Os dois ficaram casados até a morte de Christie, em 4 de abril de 1930.",
+   "motivo": "ambiguidade (Watkin morreu em 1960)"
+  },
+  {
+   "id": "ray-bolger",
+   "onde": "l/0",
+   "antes": "foi um vaudevillian americano, dançarino excêntrico, comediante, ator e cantor mais conhecido por sua performance como o Espantalho em 1939 filme de Metro-Goldwyn-Mayer O Mágico de Oz. Ele começou a se interessar em dançar quando adolescente e, enquanto trabalhava como funcionário de banco em Boston, participou de concursos de dança e participou de apresentações musicais.",
+   "depois": "foi um artista de vaudeville, dançarino excêntrico, comediante, ator e cantor americano, mais conhecido por interpretar o Espantalho em O Mágico de Oz (1939), da Metro-Goldwyn-Mayer. Começou a se interessar por dança na adolescência e, enquanto trabalhava como funcionário de banco em Boston, participava de concursos de dança e de apresentações musicais.",
+   "motivo": "inglês solto; ordem das palavras"
+  },
+  {
+   "id": "ray-bolger",
+   "onde": "l/0",
+   "antes": "depois de ser demitido de um emprego posterior como assistente de seguros, ele formou um ato de vaudeville de curta duração, Sanford e Bolger, com Ralph Sanford. Ele passou a se apresentar em várias revistas",
+   "depois": "depois de ser demitido de um emprego numa seguradora, formou com Ralph Sanford uma dupla de vaudeville de vida curta, Sanford e Bolger. Passou então a se apresentar em várias revistas",
+   "motivo": "redação"
+  },
+  {
+   "id": "ray-bolger",
+   "onde": "l/1",
+   "antes": "Como Vaudeville declinou no início da Grande Depressão, Bolger passou para o teatro musical e cinema, interpretando papéis em Life Begins às 8:40 e The Great Ziegfeld antes de conseguir a liderança em On Your Toes.",
+   "depois": "Com o declínio do vaudeville no início da Grande Depressão, Bolger passou para o teatro musical e o cinema, com papéis em Life Begins at 8:40 e The Great Ziegfeld, antes de conseguir o papel principal em On Your Toes.",
+   "motivo": "título meio traduzido; 'lead' = papel principal"
+  },
+  {
+   "id": "ray-bolger",
+   "onde": "l/1",
+   "antes": "para interpretar o Homem de Madeira de Lata em O Mágico de Oz;",
+   "depois": "para interpretar o Homem de Lata em O Mágico de Oz;",
+   "motivo": "nome do personagem"
+  },
+  {
+   "id": "ray-bolger",
+   "onde": "f/Ocupação",
+   "antes": "Ator, dançarino, cantor, vaudevillian",
+   "depois": "Ator, dançarino, cantor, artista de vaudeville",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "rex-harrison",
+   "onde": "l/0",
+   "antes": "Ele fez sua estréia no West End em 1936, aparecendo no Terence Rattigan, interpretando French Without Tears, no que foi seu papel inovador. Ele ganhou seu primeiro Tony Award de Melhor Ator em uma peça por sua atuação como Henry VIII",
+   "depois": "Estreou no West End em 1936 e se consagrou na peça French Without Tears, de Terence Rattigan. Ganhou seu primeiro Tony Award de Melhor Ator em Peça por sua atuação como Henrique VIII",
+   "motivo": "frase embaralhada; nome em português"
+  },
+  {
+   "id": "rex-harrison",
+   "onde": "l/1",
+   "antes": "Seu primeiro papel de protagonista ao lado de Vivien Leigh foi na comédia romântica Tempestade em uma xícara de chá (1937). Recebendo elogios da crítica por sua atuação em Major Barbara (1941), que foi filmado em Londres durante a Blitz, seus papéis desde então incluiu Blithe Spirit (1945), Anna eo Rei do Sião (1946), O Fantasma e Sra. Muir (1947),",
+   "depois": "Seu primeiro papel de protagonista, ao lado de Vivien Leigh, foi na comédia romântica Storm in a Teacup (1937). Recebeu elogios da crítica por sua atuação em Major Barbara (1941), filmado em Londres durante a Blitz, e seus papéis seguintes incluíram Blithe Spirit (1945), Anna e o Rei do Sião (1946), O Fantasma e a Sra. Muir (1947),",
+   "motivo": "título traduzido ao pé da letra; concordância; erros de digitação"
+  },
+  {
+   "id": "rex-harrison",
+   "onde": "l/1",
+   "antes": "e o personagem titular em Doutor Dolittle (1967).",
+   "depois": "e o papel-título em Doutor Dolittle (1967).",
+   "motivo": "'titular'"
+  },
+  {
+   "id": "rex-harrison",
+   "onde": "l/2",
+   "antes": "Em junho de 1989, foi condecorado pela rainha Elizabeth II.",
+   "depois": "Em junho de 1989, recebeu da rainha Elizabeth II o título de cavaleiro.",
+   "motivo": "precisão (knighted)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "lee-remick",
+  "leroy-mason",
+  "leslie-caron",
+  "lionel-atwill",
+  "lombards",
+  "lucien-littlefield",
+  "mae-murray",
+  "manumission",
+  "marcus-vipsanius-agrippa",
+  "marjorie-main",
+  "marshall-neilan",
+  "medieval-art",
+  "miniature-illuminated-manuscript",
+  "national-archaeological-museum-athens",
+  "necropolis",
+  "nerva",
+  "norman-taurog",
+  "oliver-hardy",
+  "otho",
+  "otto-kruger",
+  "ouro-e-maldicao-1924",
+  "peripatetic-school",
+  "pierre-watkin",
+  "ray-bolger",
+  "rex-harrison"
+ ]
+}
