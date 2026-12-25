@@ -1,0 +1,502 @@
+[
+{
+"id": "warner-oland",
+"titulo": "Warner Oland",
+"secao": "cinema",
+"en": "Warner Oland",
+"texto": {
+"l/0": "Warner Oland (nascido Johan Verner Ölund; 3 de outubro de 1879 - 6 de agosto de 1938) foi um ator sueco-americano. Sua carreira incluiu tempo na Broadway e inúmeras aparições no cinema. Ele é mais lembrado por interpretar vários personagens chineses e chineses-americanos: Dr. Fu Manchu, Henry Chang em Shanghai Express, e, mais notavelmente, o detetive da polícia de Honolulu, tenente Charlie Chan, em 16 filmes.",
+"x/0/h": "Primeiros anos",
+"x/0/0": "Oland nasceu na aldeia de Nyby, município de Bjurholm, condado de Västerbotten, Suécia. Ele alegou que sua vaga aparência asiática era devido a possuir alguma ancestralidade mongol, embora sua ancestralidade conhecida não contenha nenhuma indicação de que isso fosse assim. Em sua terra natal, a Suécia, uma teoria (para explicar sua aparência) é que a família de Oland era possivelmente de herança Sami. De acordo com uma biografia de 2024, há muitos Sami perto do local de nascimento de Oland, mas que não há muito na árvore genealógica de Oland que sugeriria que eles eram da herança Sami.",
+"x/1/h": "Últimos anos e morte",
+"x/1/0": "Apesar de sua riqueza e sucesso, Oland sofria de alcoolismo que afetou gravemente sua saúde e seu casamento de 30 anos. Em janeiro de 1938, ele começou a filmar Charlie Chan no Ringside. No entanto, uma semana depois de filmar, ele começou a se comportar de forma irregular e, eventualmente, saiu do set, fazendo com que o filme fosse abandonado.",
+"f/Nascimento": "3 de outubro de 1879",
+"f/Local de nascimento": "Nyby, município de Bjurholm, Suécia",
+"f/Morte": "6 de agosto de 1938",
+"f/Local da morte": "Estocolmo, Suécia",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1902–1937",
+"f/Cônjuge": "Edith Gardener Shearn",
+"f/Conhecido por": "Charlie Chan"
+},
+"pistas": [
+"eventualmente: na depois de filmar, ele começou a se comportar de forma irregular e, eventualmente, saiu do set, fazendo com que o film"
+]
+},
+{
+"id": "wars-of-the-diadochi",
+"titulo": "Guerras do Diadochi",
+"secao": "antiguidade",
+"en": "Wars of the Diadochi",
+"texto": {
+"l/0": "As Guerras dos Diadochi ou Guerras dos Sucessores de Alexandre de 322-272 a.C. foram uma série de conflitos entre os generais de Alexandre, o Grande, conhecidos como Diadochi, sobre quem governaria seu império após sua morte. A luta começou quase imediatamente após sua morte em 323 a.C.. A batalha crucial de Ipsus lutou em 301 a.C., estabeleceu Ptolomeus e Seleucids como as duas grandes dinastias do mundo helenístico. A batalha de Corupédio em 281 a.C., deixou Seleuco I como o único sucessor vivo entre os Diadochi originais. No entanto, a luta sobre a Macedônia e hegemonia sobre a Grécia foi concluída em favor dos antigonidas apenas em 272 a.C. com a morte de Pirro de Epiro.",
+"x/0/h": "Fundo",
+"x/0/0": "Alexandre, o Grande, morreu em 10 de junho de 323 a.C., deixando para trás um império que se estendia da Macedônia e do resto da Grécia na Europa até o vale do Indo no sul da Ásia. O império não tinha sucessor claro, com a família Argead neste momento consistindo do meio-irmão de Alexander, Arrideu, seu filho não nascido Alexandre IV, seu filho ilegítimo Heracles, sua mãe Olímpia, sua irmã Cleópatra, e suas meias-irmãs Tessalônica e Cinane.",
+"x/1/h": "Guerra Lamiana",
+"x/1/0": "A notícia da morte de Alexandre inspirou uma revolta na Grécia, conhecida como a Guerra Lamiana. Atenas e outras cidades formaram uma coalizão e sitiaram Antipater na fortaleza de Lamia. No entanto, Antipater foi aliviado por uma força enviada por Leonnatus, que foi morto em batalha. Os atenienses foram derrotados na Batalha de Crannon em 5 de setembro de 322 a.C., por Craterus e sua frota.",
+"f/Local": "Ásia Ocidental, Egito, Grécia",
+"f/Data": "322–272 BC (50 years)"
+},
+"pistas": []
+},
+{
+"id": "3d-computer-graphics",
+"titulo": "Gráficos de computador 3D",
+"secao": "plasticas",
+"en": "3D computer graphics",
+"texto": {
+"l/0": "3D computação gráfica, às vezes chamado 3D computação gerada imagens (3D-CGI), refere-se a computação gráfica que usam uma representação tridimensional (3D) de dados geométricos (muitas vezes cartesiano) armazenados no computador para fins de realização de cálculos e renderização de imagens digitais, geralmente imagens 2D, mas às vezes imagens 3D. As imagens resultantes podem ser armazenadas para visualização posterior (possivelmente como uma animação) ou exibidas em tempo real.",
+"l/1": "Gráficos de computador 3D, ao contrário do que o nome sugere, são mais frequentemente exibidos em telas bidimensionais. Ao contrário do filme 3D e técnicas similares, o resultado é bidimensional, sem profundidade visual. Cada vez mais, os gráficos 3D também são exibidos em monitores 3D, como em sistemas de realidade virtual.",
+"l/2": "Gráficos 3D contrastam com gráficos de computador 2D que normalmente usam métodos e formatos completamente diferentes para criação e renderização.",
+"l/3": "Os gráficos de computador 3D dependem de muitos dos mesmos algoritmos que os gráficos vetoriais de computador 2D no modelo de quadro de arame e os gráficos de raster de computador 2D na exibição final renderizada. Em software de computação gráfica, aplicativos 2D podem usar técnicas 3D para alcançar efeitos como iluminação e, de forma similar, o 3D pode usar algumas técnicas de renderização 2D.",
+"l/4": "Os objetos em gráficos de computador 3D são frequentemente referidos como modelos 3D. Ao contrário da imagem renderizada, os dados de um modelo estão contidos em um arquivo de dados gráfico. Um modelo 3D é uma representação matemática de qualquer objeto tridimensional; um modelo não é tecnicamente um gráfico até que seja exibido. Um modelo pode ser exibido visualmente como uma imagem bidimensional através de um processo chamado renderização 3D, ou pode ser usado em simulações e cálculos não gráficos. Com a impressão 3D, os modelos são transformados em uma representação física 3D real de si mesmos, com algumas limitações quanto à precisão com que o modelo físico pode corresponder ao modelo virtual."
+},
+"pistas": []
+},
+{
+"id": "a-midsummer-night-s-dream-2",
+"titulo": "A Midsummer Night's Dream",
+"secao": "cinema",
+"en": "A Midsummer Night's Dream (1935 film)",
+"texto": {
+"l/0": "Sonho de uma Noite de Verão é uma adaptação de 1935 da peça de mesmo nome. É dirigido por Max Reinhardt e William Dieterle, produzido pela Warner Bros. Pictures, e estrelado por James Cagney, Mickey Rooney, Olivia de Havilland (em sua estréia no cinema), Jean Muir, Joe E. Brown, Dick Powell, Ross Alexander, Anita Louise, Victor Jory e Ian Hunter. O roteiro, escrito por Charles Kenyon e Mary C. McCall Jr., é adaptado da produção da peça do Reinhardt's Hollywood Bowl do ano anterior.",
+"l/1": "A música de Felix Mendelssohn foi amplamente utilizada, como re-orquestrado por Erich Wolfgang Korngold. As sequências de balé com as fadas foram coreografadas por Ballets Russes, a veterana Bronislava Nijinska.",
+"l/2": "O filme estreou em 9 de outubro de 1935. Inicialmente recebeu críticas mistas e foi um fracasso financeiro, mas revisões retrospectivas foram muito mais positivas, e é considerada uma das melhores versões cinematográficas da peça de Shakespeare.",
+"x/0/h": "Fundo",
+"x/0/0": "Na época da produção, o lendário diretor de palco de vanguarda Max Reinhardt tinha acabado de chegar aos Estados Unidos como refugiado da iminente tomada nazista da Áustria. Sua chegada na América seguiu uma longa e distinta carreira, \"inspirada no exemplo da participação social nos teatros gregos e medievais antigos\", de buscar \"a ponte entre a separação entre atores e audiências\".",
+"f/Direção": "Max Reinhardt, William Dieterle",
+"f/Produção": "Henry Blanke",
+"f/Roteiro": "Charles Kenyon, Mary C. McCall Jr.",
+"f/Música": "Felix Mendelssohn (re-orchestrated by Erich Wolfgang Korngold)",
+"f/Fotografia": "Hal Mohr",
+"f/Estúdio": "Warner Bros. Pictures",
+"f/Lançamento": "9 de outubro de 1935",
+"f/Duração": "133 minutos 143 minutos (com Abertura e Saída de Música)",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês"
+},
+"pistas": [
+"ingles_solto: Felix Mendelssohn (re-orchestrated by Erich Wolfgang Korngold)",
+"titulo_em_ingles: A Midsummer Night's Dream"
+]
+},
+{
+"id": "acropolis",
+"titulo": "Acrópole",
+"secao": "antiguidade",
+"en": "Acropolis",
+"texto": {
+"l/0": "Uma acrópole era o assentamento de uma parte superior de uma antiga cidade grega, especialmente uma cidadela, e frequentemente uma colina com lados precipitados, principalmente escolhidos para fins de defesa. O termo é tipicamente usado para se referir à Acrópole de Atenas, mas quase todas as cidades gregas tinham uma acrópole própria. O termo deriva da palavra grega homônima \"é\", composta de \"akron\" (é), que significa \"top\" e \"polis\" (é), que significa \"cidade\".",
+"l/1": "As Acrópoles eram usadas como centros religiosos e locais de culto, fortes e lugares onde o real e o alto status residiam. As acrópoles tornaram-se os núcleos das grandes cidades dos tempos antigos clássicos, e serviram como importantes centros de uma comunidade. Algumas acrópoles conhecidas tornaram-se centros de turismo nos dias de hoje, e são uma rica fonte de informações arqueológicas da Grécia antiga, especialmente, a Acrópole de Atenas.",
+"x/0/h": "Origem",
+"x/0/0": "O plural de acrópole (é) é acrópoles, também comumente como acropoles e acropoles, e é em grego. O termo acrópole também é usado para descrever o complexo central de estruturas sobrepostas, como praças e pirâmides, em muitas cidades maias, incluindo Tikal e Copán. Acrópole é também o termo usado por arqueólogos e historiadores para os assentamentos culturais Castro urbanas localizadas no noroeste das colinas ibéricas.",
+"x/1/h": "Usos modernos",
+"x/1/0": "As Acrópoles de hoje tornaram-se os epicentros do turismo e dos locais de atração em muitas cidades gregas modernas. A Acrópole Ateniense, em particular, é a mais famosa, e tem o melhor ponto de vista em Atenas, Grécia. Hoje, os turistas podem comprar ingressos para visitar a Acrópole Ateniense, incluindo passeios a pé, passeios turísticos e passeios de ônibus, bem como um jantar grego clássico."
+},
+"pistas": [
+"restos_codigo_lixo: ia. O termo deriva da palavra grega homônima \"é\", composta de \"akron\" (é), que significa \"top\" e \"polis\" (é), que signif",
+"restos_codigo_lixo:  homônima \"é\", composta de \"akron\" (é), que significa \"top\" e \"polis\" (é), que significa \"cidade\".",
+"restos_codigo_lixo: O plural de acrópole (é) é acrópoles, também comumente como acropoles e acropoles, e é em greg"
+]
+},
+{
+"id": "alba-longa",
+"titulo": "Alba Longa",
+"secao": "antiguidade",
+"en": "Alba Longa",
+"texto": {
+"l/0": "Alba Longa (por vezes escrita Albalonga em fontes italianas) era uma antiga cidade latina na Itália Central, nas proximidades do Lago Albano, nas Colinas de Alban. Os antigos romanos acreditavam que era o fundador e chefe da Liga Latina, antes de ser destruída pelo Reino Romano em meados do século VII aC e seus habitantes foram forçados a se estabelecer em Roma. Na lenda, Rômulo e Remo, fundadores de Roma, tinham vindo da dinastia real de Alba Longa, que na Eneida de Virgílio tinha sido a linhagem de Enéias, um filho de Vênus.",
+"l/1": "De acordo com Livy, famílias patrícias romanas como Julii, Servilii, Quinctii, Geganii, Curiatii e Cloelii se originaram em Alba Longa.",
+"x/0/h": "Arqueologia",
+"x/0/0": "Livy disse que Alba Longa foi fundada por Ascanius para aliviar a multidão em Lavinium. Ele colocou no sopé do Monte Alban e disse que tomou o nome de sua extensão ao longo de uma cordilheira. Dionísio de Halicarnasso repetiu a história, mas acrescentou que Ascanius, seguindo um oráculo dado ao pai, também coletou outras populações latinas. Observando que alba significa \"branco\" e longa significa \"longo\", ele traduziu o nome para a língua grega como \"cidade branca longa\". Dionísio colocou a cidade entre o Monte Alban e o Lago Alban, iniciando assim uma longa controvérsia sobre sua localização.",
+"f/Local": "Itália",
+"f/Região": "Alban Hills",
+"f/Tipo": "Ancião",
+"f/Construção": "1200 a.C. (mitologicamente)"
+},
+"pistas": []
+},
+{
+"id": "albert-dekker",
+"titulo": "Albert Dekker",
+"secao": "cinema",
+"en": "Albert Dekker",
+"texto": {
+"l/0": "Thomas Albert Ecke Van Dekker (20 de dezembro de 1905 - 5 de maio de 1968), mais conhecido como Albert Dekker, foi um ator e político americano. Ele estrelou em produções da Broadway como Death of a Salesman (substituindo Lee J. Cobb), An Enemy of the People, A Man for All Seasons, e The Devils. Ele também era um ator de Hollywood, notavelmente interpretando vilões memoráveis em filmes como Dr. Cyclops (1940), The Killers (1946), Kiss Me Deadly (1955) e The Wild Bunch (1969).",
+"l/1": "Como democrata, ele serviu na Assembleia Estadual da Califórnia, representando o 57o distrito por um único mandato entre 1945 e 1947.",
+"l/2": "Por suas contribuições para a indústria cinematográfica, Dekker tem uma estrela na Calçada da Fama de Hollywood.",
+"x/0/h": "Vida pessoal",
+"x/0/0": "Em 4 de abril de 1929, Dekker casou-se com a ex-atriz Esther Guerini. O casal teve dois filhos, e os nomeou John e Benjamin, e sua filha, a quem eles chamaram Jan. Eles se divorciaram em 1964.",
+"x/0/1": "Em abril de 1957, o filho de 16 anos de Dekker, John, matou-se com um rifle 22. Isso aconteceu na casa da família em Hastings-on-Hudson, Nova York. O ano inteiro ele estava trabalhando em um silenciador para o rifle. A morte foi considerada acidental.",
+"x/0/2": "Em seu livro-conta da produção de The Wild Bunch, o escritor W.K. Stratton descreve Dekker como \"completamente louco\", e possivelmente a pessoa mais problemática em um conjunto cheio de excêntricos. De acordo com o ator R.G. Armstrong, Dekker apareceu no local remoto do filme em 1968 com uma garota de 13 anos que ele descreveu como sua esposa, dizendo às pessoas (falsamente) que ele era um médico, e que depois de filmar ele se aposentaria da atuação para ajudar os africanos empobrecidos.",
+"f/Nascimento": "20 de dezembro de 1905",
+"f/Local de nascimento": "Nova York, EUA",
+"f/Morte": "5 de maio de 1968",
+"f/Local da morte": "Hollywood, Califórnia, EUA",
+"f/Ocupação": "Ator, político",
+"f/Cônjuge": "Esther Guerini"
+},
+"pistas": [
+"ingles_solto:  político americano. Ele estrelou em produções da Broadway como Death of a Salesman (substituindo Lee J. Cobb), An Enemy",
+"ingles_solto: roadway como Death of a Salesman (substituindo Lee J. Cobb), An Enemy of the People, A Man for All Seasons, e The Devils"
+]
+},
+{
+"id": "alexander-iv-of-macedon",
+"titulo": "Alexandre IV da Macedônia",
+"secao": "antiguidade",
+"en": "Alexander IV of Macedon",
+"texto": {
+"l/0": "Alexandre IV (em grego:; Verão 323 a.C. - 311/304 a.C.), às vezes chamado de Aegus, era o filho mais novo de Alexandre, o Grande (Alexandre III da Macedônia) por sua esposa Roxana de Báctria, nascida após a morte de seu pai. Como filho legítimo do seu pai, Alexandre IV herdou o trono do Império macedônio depois dele, no entanto, ele foi assassinado na adolescência, nunca exercendo o poder real.",
+"x/0/h": "Nascimento",
+"x/0/0": "Alexandre IV era filho de Alexandre, o Grande (um grego macedônio) e da esposa de Alexandre, Roxana (um Sogdiano). Ele tinha um irmão mais velho que morreu na infância em 326 a.C., bem como um meio irmão chamado Heracles que foi o resultado de uma relação informal entre Alexandre, o Grande e Barsine. A ilegitimidade de Heracles fez de Alexandre IV o sucessor primário de seu pai, apesar de ele ser mais jovem.",
+"x/1/h": "Regentes.",
+"x/1/0": "Após uma grave regência, falha militar no Egito, e motim no exército, Perdiccas foi assassinado por seus oficiais seniores em maio ou junho de 321 ou 320 a.C. (problemas com a cronologia de Diodoro tornaram o ano incerto), após o que Antipater foi nomeado como o novo regente na Partição de Triparadisus. Ele trouxe Roxana e os dois reis para a Macedônia e desistiu do pretexto de governar o Império de Alexandre, deixando as antigas províncias no Egito e na Ásia sob o controle dos sátrapas. Quando Antipater morreu em 319 a.C., ele deixou Polyperchon, um general macedônio que tinha servido sob Filipe II e Alexandre, o Grande, como seu sucessor, passando por cima de seu próprio filho, Cassander.",
+"f/Nascimento": "Summer 323 BC",
+"f/Local de nascimento": "Babylon",
+"f/Morte": "Between 311-304 BC, (aged 11-19)",
+"f/Local da morte": "Macedon"
+},
+"pistas": [
+"ingles_solto: Between 311-304 BC, (aged 11-19)"
+]
+},
+{
+"id": "alfred-stieglitz",
+"titulo": "Alfred Stieglitz",
+"secao": "plasticas",
+"en": "Alfred Stieglitz",
+"texto": {
+"l/0": "Alfred Stieglitz (1 de janeiro de 1864 - 13 de julho de 1946) foi um fotógrafo americano e promotor de arte moderna que foi fundamental ao longo de sua carreira de 50 anos em fazer da fotografia uma forma de arte aceita. Além de sua fotografia, Stieglitz era conhecido pelas galerias de arte de Nova York que ele dirigia no início do século XX, onde introduziu muitos artistas europeus de vanguarda nos EUA.",
+"x/0/h": "Início da vida e educação",
+"x/0/0": "Stieglitz nasceu em Hoboken, Nova Jersey, o primeiro filho de imigrantes judeus alemães Edward Stieglitz (1833-1909) e Hedwig Ann Werner (1845-1922). Seu pai era tenente do Exército da União e trabalhava como comerciante de lã. Ele tinha cinco irmãos, Flora (1865-1890), os gêmeos Julius (1867-1937) e Leopold (1867-1956), Agnes (1869-1852) e Selma (1871-1957). Alfred Stieglitz, vendo a estreita relação dos gêmeos, desejava ter uma alma gêmea própria durante sua infância.",
+"x/0/1": "Stieglitz frequentou o Charlier Institute, uma escola cristã em Nova York, em 1871. No ano seguinte, sua família começou a passar os verões no Lago George nas montanhas Adirondack, uma tradição que continuou na idade adulta de Stieglitz.",
+"x/1/h": "Interesse precoce em fotografia",
+"x/1/0": "Em 1884, seus pais voltaram para a América, mas Stieglitz, de 20 anos, permaneceu na Alemanha e coletou livros sobre fotografia e fotógrafos na Europa e nos EUA. Ele comprou sua primeira câmera, uma câmera de filme de 8x10 placas, e viajou pela Holanda, Itália e Alemanha. Ele tirou fotos de paisagens e trabalhadores no campo. Fotografia, ele escreveu mais tarde, \"me fascinava, primeiro como um brinquedo, depois como uma paixão, depois como uma obsessão.\"",
+"f/Nascimento": "1 de janeiro de 1864",
+"f/Local de nascimento": "Hoboken, Nova Jersey, EUA",
+"f/Morte": "13 de julho de 1946",
+"f/Local da morte": "Nova York, EUA",
+"f/Cônjuge": "Emmeline Obermayer, Georgia O'Keeffe",
+"f/Área": "Fotografia"
+},
+"pistas": []
+},
+{
+"id": "altar",
+"titulo": "Altar",
+"secao": "antiguidade",
+"en": "Altar",
+"texto": {
+"l/0": "Um altar é uma mesa ou plataforma para a apresentação de ofertas religiosas, para sacrifícios, ou para outros fins ritualísticos. Altares são encontrados em santuários, templos, igrejas e outros locais de culto. Eles são usados particularmente no cristianismo, budismo, hinduísmo e paganismo moderno. Muitas religiões medievais também fizeram uso delas, incluindo as religiões romana, grega e nórdica.",
+"x/0/h": "Etimologia",
+"x/0/0": "A palavra moderna Inglês altar foi derivado do Inglês Médio altar, do Inglês Antigo alter, tirado do latim altare (\"altar\"), provavelmente relacionado com adolere (\"queimar\"); assim, \"lugar de queima\", influenciado por altus (\"alto\"). Ele deslocou a palavra nativa do inglês antigo wēofod.",
+"x/1/h": "Altares na antiguidade",
+"x/1/0": "Na antiguidade, os altares eram usados para fazer sacrifícios às divindades; isso poderia incluir tanto libações quanto sacrifícios de animais.",
+"x/1/1": "Na religião romana antiga, os altares eram frequentemente inscritos com o nome do doador e a divindade a quem o altar era dedicado. Um dos mais importantes altares romanos sobreviventes é o Ara Pacis, dedicado por Augusto César no início da Pax Romana à deusa da paz, Pax.",
+"x/2/h": "Judaísmo",
+"x/2/0": "Os altares da Bíblia hebraica eram tipicamente feitos de terra ou pedra bruta, mas também podiam ser feitos de madeira e até mesmo portáteis, e geralmente eram erguidos em lugares visíveis. O primeiro altar registrado na Bíblia hebraica é o erigido por Noé após o dilúvio. Mais tarde, os altares foram erguidos por Abraão, Isaac, Jacó e Moisés.",
+"x/2/1": "Depois da teofania no Monte Sinai, no Tabernáculo, e depois no Templo, apenas dois altares foram usados: o Altar da Oferta Queimada, e o Altar do Incenso, ambos perto de onde a Arca da Aliança estava localizada.",
+"x/2/2": "Os restos de três altares de pedra foram descobertos na Terra de Israel: um abaixo de Tel Zorah, outro aos pés de Sebastia (antiga Samaria) e um terceiro perto de Shiloh.",
+"x/3/h": "Cristianismo",
+"x/3/0": "A palavra altar, em grego é (veja: é), aparece 24 vezes no Novo Testamento. Na teologia cristã católica e ortodoxa, a Eucaristia é uma reapresentação, no sentido literal do único sacrifício de Cristo na cruz sendo feito \"presente novamente\". Por isso, a mesa sobre a qual a Eucaristia é consagrada é chamada de altar.",
+"x/3/1": "O altar desempenha um papel central na celebração da Eucaristia, que ocorre no altar em que o pão e o vinho para consagração são colocados. Os altares ocupam um lugar de destaque na maioria das igrejas cristãs, tanto no Oriente quanto no Ocidente. Comumente entre essas igrejas, altares são colocados para uso permanente em locais designados de culto comunitário (muitas vezes chamados de \"santuários\"). Menos frequentemente, embora notáveis, os altares são colocados em espaços ocupados com menos regularidade, como ao ar livre na natureza, em cemitérios, em mausoléus / criptas e habitações familiares. Altares pessoais são aqueles colocados em um quarto privado, armário ou outro espaço geralmente ocupado por uma pessoa. São usados para práticas de piedade destinadas a uma pessoa (muitas vezes referida como uma \"devoção privada\"). Eles também são encontrados em uma minoria de locais de culto protestantes; em igrejas reformadas e anabatistas, uma mesa, muitas vezes chamada de \"mesa da comunhão\", tem uma função análoga. A área ao redor do altar é vista como dotada de maior santidade, e geralmente é fisicamente distinta do resto da igreja, seja por uma estrutura permanente, como uma iconostase, uma tela de régua, trilhos de altar, uma cortina que pode ser fechada em momentos mais solenes da liturgia (como na Igreja Apostólica Armênia e Igreja Católica Armênia), ou simplesmente pelo layout arquitetônico geral. O altar está muitas vezes em uma elevação mais alta do que o resto da igreja.",
+"x/3/2": "Igrejas geralmente têm um único altar, embora nos ramos ocidentais do cristianismo, como resultado do antigo abandono da concelebração da Missa, de modo que os sacerdotes sempre celebravam a Missa individualmente, igrejas maiores tiveram uma ou mais capelas laterais, cada uma com seu próprio altar. O altar principal também era chamado de \"\". Desde o renascimento da concelebração no Ocidente, o Missal Romano recomenda que nas novas igrejas haja apenas um altar, \"que na reunião dos fiéis significará o único Cristo e a única Eucaristia da Igreja.\" Isso não exclui altares em capelas laterais distintas, mas apenas altares separados no corpo principal da igreja. Mas a maioria das igrejas ocidentais de um período anterior, seja católica romana ou anglicana, pode ter um altar alto no corpo principal da igreja, com uma ou mais capelas adjacentes, cada uma com seu próprio altar, no qual a Eucaristia pode ser celebrada nos dias de semana.",
+"x/3/3": "Arquitetônicamente, existem dois tipos de altares: aqueles que estão ligados à parede oriental da capela-mor, e aqueles que são independentes e podem ser percorridos, por exemplo, ao incender o altar.",
+"x/3/4": "Nos primeiros dias da Igreja, a Eucaristia parece ter sido celebrada em altares portáteis criados para o propósito. Alguns historiadores sustentam que, durante as perseguições, a Eucaristia foi celebrada entre os túmulos nas Catacumbas de Roma, usando os sarcófagos dos mártires como altares para celebrar. Outros historiadores contestam isso, mas acredita-se que seja a origem da tradição de colocar relíquias sob o altar.",
+"x/3/5": "Quando o cristianismo foi legalizado sob Constantino, o Grande e Licínio, edifícios formais da igreja foram construídos em grande número, normalmente com altares independentes no meio do santuário, que em todas as primeiras igrejas construídas em Roma estava no extremo oeste da igreja. \"Quando os cristãos na Roma do século IV podiam começar a construir igrejas livremente, eles costumavam localizar o santuário no extremo oeste do edifício, imitando o santuário do Templo de Jerusalém. Embora nos dias do Templo de Jerusalém o Sumo Sacerdote tenha enfrentado o Oriente ao sacrificar em Yom Kippur, o santuário dentro do qual ele estava estava estava localizado no extremo oeste do Templo. A replicação cristã do layout e a orientação do Templo de Jerusalém ajudaram a dramatizar o significado escatológico ligado à morte sacrificial de Jesus, o Sumo Sacerdote, na Epístola aos Hebreus. Os ministros (bispo, sacerdotes, diáconos, subdiáconos, acólitos), celebraram a Eucaristia voltada para o leste, em direção à entrada. Alguns sustentam que para a parte central da celebração a congregação enfrentou o mesmo caminho. Depois do século VI, prevaleceu a orientação contrária, com a entrada para o oeste e o altar no extremo leste. Então os ministros e a congregação todos enfrentaram o leste durante toda a celebração; e na Europa Ocidental os altares começaram, na Idade Média, a ser permanentemente colocados contra a parede leste da capela.",
+"x/4/h": "Nas igrejas cristãs ocidentais",
+"x/4/0": "A maioria das rubricas, mesmo em livros do século XVII e posteriores, como o Pontificate Romanum, continuou a ver o altar como independente. O rito da Dedicação da Igreja continuou a presumir que o bispo oficiante poderia circundar o altar durante a consagração da igreja e seu altar. Apesar disso, com o aumento do tamanho e importância dos re-redos, a maioria dos altares foram construídos contra a parede ou mal separados dela."
+},
+"pistas": [
+"restos_codigo_lixo: A palavra altar, em grego é (veja: é), aparece 24 vezes no Novo Testamento. Na teologia cristã católica e o",
+"repeticao_exata: o Oriente ao sacrificar em Yom Kippur, o santuário dentro do qual ele estava estava estava localizado no extremo oeste d"
+]
+},
+{
+"id": "ancient-libya",
+"titulo": "Antiga Líbia",
+"secao": "antiguidade",
+"en": "Ancient Libya",
+"texto": {
+"l/0": "Durante a Idade do Ferro e a Antiguidade Clássica, a Líbia (do grego Libyē, que veio de berbere: Libu) se referia à área do norte da África diretamente a oeste do rio Nilo (atual Líbia, Tunísia, Argélia e Marrocos). A antiga Líbia não deve ser confundida com o país moderno da Líbia, que representa a parte oriental do território na época. A antiga Líbia era um dos três continentes do mundo antigo (Líbia, Ásia e Europa). O território também tinha parte do Mar Mediterrâneo, que recebeu o nome de Mare Libycum (que era a parte do Mediterrâneo ao sul de Creta, entre Cirene e Alexandria).",
+"l/1": "Geógrafos gregos e romanos colocaram a linha divisória entre a antiga Líbia e a Ásia no Nilo porque toda a região ao sul do Mediterrâneo e oeste do Nilo não era apenas homogênea ling isticamente (as línguas berberes eram usadas em todo o norte da África até a costa atlântica), mas também racialmente (com o povo líbio ou berberes).",
+"l/2": "Durante os tempos romanos, a área da antiga Líbia foi dividida em quatro regiões principais: Mauritânia, Numídia, África Proconsularis e Líbia (que manteve o nome original).",
+"l/3": "Posteriormente, o nome \"África\" foi posteriormente estendido para todo o continente, em homenagem à província romana da África (que ocupava partes da Tunísia moderna e da Argélia moderna)."
+},
+"pistas": []
+},
+{
+"id": "anthony-adverse",
+"titulo": "Anthony Adverse",
+"secao": "cinema",
+"en": "Anthony Adverse",
+"texto": {
+"l/0": "Anthony Adverse é um filme de drama épico americano de 1936 dirigido por Mervyn LeRoy e estrelado por Fredric March e Olivia de Havilland. O roteiro de Sheridan Gibney extrai elementos de seu enredo de oito dos nove livros do romance histórico de Hervey Allen, Anthony Adverse, de 1933. Abandonado em um convento quando criança, Anthony amadurece na tumultuada virada do século XVIII para o século XIX, a era de Napoleão. O público está a par de muitas verdades na vida de Anthony, incluindo a trágica história de suas origens e o fato de que o rico comerciante que o adota é seu avô. Mais importante de tudo, Anthony acredita que sua amada Angela o abandonou sem uma palavra, quando na verdade ela deixou um bilhete dizendo que a trupe teatral estava indo para Roma. A rajada de vento que sopra a nota é um dos muitos eventos fatais e fatídicos na história de Anthony.",
+"l/1": "O filme recebeu quatro Oscars, incluindo o primeiro Oscar de Melhor Atriz Coadjuvante, dado a Gale Sondergaard por sua atuação como a vilã Faith Paleologus.",
+"f/Direção": "Mervyn LeRoy",
+"f/Produção": "Hal B. Wallis Jack L. Warner",
+"f/Roteiro": "Sheridan Gibney Milton Krims",
+"f/Elenco": "Fredric March Olivia de Havilland",
+"f/Música": "Erich Wolfgang Korngold",
+"f/Fotografia": "Tony Gaudio",
+"f/Estúdio": "Warner Bros. Pictures",
+"f/Lançamento": "29 de julho de 1936",
+"f/Duração": "141 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês"
+},
+"pistas": []
+},
+{
+"id": "aulos",
+"titulo": "Aulos",
+"secao": "antiguidade",
+"en": "Aulos",
+"texto": {
+"l/0": "Na música grega antiga, um aulos (plural auloi) era um instrumento de sopro frequentemente representado na arte e também atestado pela arqueologia.",
+"l/1": "Embora a palavra aulos seja frequentemente traduzida como \"flute\" ou \"dupla flauta\", o instrumento era geralmente de dupla cana, e seu som - descrito como \"penetrante, insistente e emocionante\" - era mais parecido com o de instrumentos modernos de sopro, como oboés ou gaitas de fole com um chanter e (modulado) drone.",
+"l/2": "Um auleto era o músico que se apresentava em um aulos. O equivalente romano antigo era o (plural), que tocava o. O aulodo neologismo é às vezes usado por analogia com rhapsode e citharode (citarde) para se referir a um aulos-player, que também pode ser chamado de aulista; no entanto, aulodo mais comumente se refere a um cantor que cantou o acompanhamento de uma peça tocada no aulos.",
+"x/0/h": "Fundo",
+"x/0/0": "Havia vários tipos de aulos, simples ou duplos. A variedade mais comum era um instrumento de cana. Achados arqueológicos, iconografia sobrevivente e outras evidências indicam que foi de dupla cana, como o oboé moderno, mas com um bocal maior, como o duduk armênio sobrevivente. Um único tubo sem uma cana era chamado de monaulos (é, de é \"solteiro\"). Um único tubo mantido horizontalmente, como a flauta moderna, era o plagiaulos (é, de é \"sideways\"). Um tubo com um saco para permitir o som contínuo (um tubo de fole) era o askaulos (é de é askos \"pele de vinho\")."
+},
+"pistas": [
+"restos_codigo_lixo: ênio sobrevivente. Um único tubo sem uma cana era chamado de monaulos (é, de é \"solteiro\"). Um único tubo mantido horizo",
+"restos_codigo_lixo: tubo mantido horizontalmente, como a flauta moderna, era o plagiaulos (é, de é \"sideways\"). Um tubo com um saco para per"
+]
+},
+{
+"id": "aurelian",
+"titulo": "Aurelian",
+"secao": "antiguidade",
+"en": "Aurelian",
+"texto": {
+"l/0": "Aureliano (9 de setembro) foi um imperador romano de 270 a 275 durante a Crise do Terceiro Século. Durante seu reinado, ele ganhou uma série sem precedentes de vitórias militares que reuniram o Império Romano depois que ele quase se desintegrou sob a pressão de invasões bárbaras e revoltas internas. Pelo seu sucesso em restaurar a integridade territorial do Império, Aureliano foi homenageado com o título de \"Restaurador do Mundo\".",
+"l/1": "Nascido em circunstâncias modestas, provavelmente em Mésia Superior, ele entrou no exército romano em 235 e subiu nas fileiras. Ele liderou a cavalaria do imperador Galiano, até o assassinato de Galiano em 268. Depois disso, Cláudio Gótico tornou-se imperador até sua própria morte em 270. Quintillus, irmão de Cláudio, governou por três meses, antes de Aureliano tomar o império para si.",
+"l/2": "Aureliano foi escolhido imperador romano pelos Illyriciani como um deles. Durante seu reinado, ele derrotou os Alamanni depois de uma guerra devastadora. Ele também derrotou os godos, vândalos, juthungi, sarmatianos e carpi. Aureliano restaurou as províncias orientais do Império após a conquista do Império Palmyrene em 273. No ano seguinte, ele conquistou o Império Gálico no oeste, reunindo o Império em sua totalidade. Ele também foi responsável pela construção dos Muros Aurelianos em Roma, o abandono da província de Dacia, e reformas monetárias tentando conter a desvalorização da moeda romana.",
+"l/3": "Embora Domiciano, dois séculos antes, tenha sido o primeiro imperador que exigiu ser oficialmente aclamado como ('mestre e deus'), esses títulos nunca ocorreram em forma escrita em documentos oficiais até o reinado de Aureliano. Seus sucessos foram fundamentais para acabar com a crise.",
+"f/Nascimento": "9 September c. 214",
+"f/Local de nascimento": "Dacia Ripensis ou Sirmium (Pannonia)",
+"f/Morte": "c. November 275",
+"f/Local da morte": "Caenofrurium, Thracia",
+"f/Cônjuge": "Ulpia Severina"
+},
+"pistas": []
+},
+{
+"id": "aureus",
+"titulo": "Aureus",
+"secao": "antiguidade",
+"en": "Aureus",
+"texto": {
+"l/0": "O aureus (pl. aurei, 'ouro') foi a principal moeda de ouro da Roma antiga do século I a.C. ao início do século IV d.C., quando foi substituído pelo solidus. Este tipo de moeda foi esporadicamente emitida durante a República e padronizada durante o Império, originalmente avaliada em 25 denários de prata e 100 sestertii. Era do mesmo tamanho que o denário, mas mais pesado que o denário, já que o ouro é mais denso que a prata.",
+"x/0/h": "Durante a República",
+"x/0/0": "A produção de moedas romanas começou no século III a.C. e se limitava à cunhagem de jumentos de bronze; o ouro trazido de volta de despojos e indenizações de guerra era armazenado no tesouro público (Aerário). De acordo com as necessidades das finanças do estado, o ouro na reserva foi vendido por prata cunhada, na proporção de 1 a 12. A Segunda Guerra Púnica (218-201), devido às suas consideráveis necessidades de financiamento, tornou necessário recorrer às reservas de metais preciosos. Roma, portanto, emitiu denários de prata e várias séries de aurei, mas a produção de moedas de ouro cessou após a guerra. Nos anos seguintes a 87 a.C., e em circunstâncias excepcionais, o general Sulla retomou a emissão de moedas de ouro durante sua campanha na Grécia. Desconhecido pelo Senado e privado de seu apoio financeiro, ele apreendeu os tesouros dos gregos e os usou para emitir moedas de ouro ou prata com seu nome. Essas questões também serviram para propaganda durante a guerra civil que se seguiu."
+},
+"pistas": []
+},
+{
+"id": "bessie-love",
+"titulo": "Bessie Love",
+"secao": "cinema",
+"en": "Bessie Love",
+"texto": {
+"l/0": "Bessie Love (nascida Juanita Horton, 10 de setembro de 1898, 26 de abril de 1986) foi uma atriz americana-britânica que alcançou proeminência interpretando inocentes, jovens garotas e mulheres saudáveis em filmes de som silenciosos e precoces. Sua carreira de atriz durou quase sete décadas - de cinema mudo a filme de som, incluindo teatro, rádio e televisão - e sua performance em The Broadway Melody (1929) lhe rendeu uma indicação para o Oscar de Melhor Atriz.",
+"x/0/h": "Início da vida",
+"x/0/0": "O amor nasceu Juanita Horton em Midland, Texas, de John Cross Horton e Emma Jane Horton (Selvagem). Seu pai era um cowboy e barman, enquanto sua mãe trabalhava e gerenciava restaurantes. Ela frequentou a escola em Midland até a oitava série, quando sua família se mudou para Arizona, Novo México, e depois para a Califórnia, onde se estabeleceram em Hollywood. Quando em Hollywood, seu pai se tornou quiroprático, e sua mãe trabalhava na fábrica de roupas de banho e ternos de banho.",
+"f/Nascimento": "10 de setembro de 1898",
+"f/Local de nascimento": "Midland, Texas, EUA",
+"f/Morte": "26 de abril de 1986",
+"f/Local da morte": "Londres, Inglaterra",
+"f/Ocupação": "Atriz, escritora",
+"f/Anos de atividade": "1915–1983",
+"f/Cônjuge": "William Hawks"
+},
+"pistas": []
+},
+{
+"id": "betty-blythe",
+"titulo": "Betty Blythe",
+"secao": "cinema",
+"en": "Betty Blythe",
+"texto": {
+"l/0": "Betty Blythe (nascida Elizabeth Blythe Slaughter; 1 de setembro de 1893 - 7 de abril de 1972) foi uma atriz americana mais conhecida por seus papéis dramáticos em filmes mudos exóticos, como A Rainha de Sabá (1921). Ela apareceu em 63 filmes mudos e 56 filmes sonoros ao longo de sua carreira.",
+"x/0/h": "Início da vida e educação",
+"x/0/0": "Ela nasceu Elizabeth Blythe Slaughter em Los Angeles, onde frequentou a Westlake School for Girls e a Universidade do Sul da Califórnia. Betty tinha encurtado seu nome para Betty Blythe quando ela e outras três mulheres posaram para uma sessão de fotos da mais nova moda de natação para mulheres, um traje de banho. Anteriormente, esperava-se que as mulheres usassem meias com vestidos ou saias cheias na água.",
+"x/1/h": "Carreira",
+"x/1/0": "Blythe começou seu trabalho teatral em peças teatrais como So Long Letty e The Peacock Princess. Ela trabalhou em vaudeville como a \"Califórnia Nightingale\" cantando canções como \"Love Tales from Hoffman\".",
+"x/2/h": "Vida pessoal",
+"x/2/0": "Blythe foi casado com o diretor de cinema Paul Scardon de 1919 até sua morte em 1954. Ela teria feito US$ 3,5 milhões quando vendeu uma parte da terra que agora faz parte da Sunset Strip. Ela perdeu a fortuna no crash da bolsa de 1929.",
+"x/2/1": "Ela morreu de um ataque cardíaco no bairro de Woodland Hills, em Los Angeles, em 1972, aos 78 anos. Ela está enterrada no Forest Lawn Memorial Park em Glendale, Califórnia.",
+"f/Nascimento": "1 de setembro de 1893",
+"f/Local de nascimento": "Los Angeles, Califórnia, EUA",
+"f/Morte": "7 de abril de 1972",
+"f/Local da morte": "Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Atriz",
+"f/Anos de atividade": "1916–1964",
+"f/Cônjuge": "Paul Scardon"
+},
+"pistas": []
+},
+{
+"id": "billy-gilbert",
+"titulo": "Billy Gilbert",
+"secao": "cinema",
+"en": "Billy Gilbert",
+"texto": {
+"l/0": "William Gilbert Barron (12 de setembro de 1894 - 23 de setembro de 1971), conhecido profissionalmente como Billy Gilbert, foi um ator e comediante americano. Leonard Maltin elogiou Gilbert em sua Movie Encyclopedia: \"Um dos atores mais amados da tela, Billy Gilbert é lembrado por dois talentos particulares: sua habilidade como dialético e sua capacidade de esticar um simples espirro em uma rotina hilária.\" Ele apareceu em mais de 200 longas-metragens, curtas-metragens e programas de televisão, começando em 1929.",
+"f/Nascimento": "12 de setembro de 1894",
+"f/Local de nascimento": "Louisville, Kentucky, EUA",
+"f/Morte": "23 de setembro de 1971",
+"f/Local da morte": "Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Ator, comediante, diretor, escritor",
+"f/Anos de atividade": "1929–1962",
+"f/Cônjuge": "Ella McKenzie"
+},
+"pistas": []
+},
+{
+"id": "blood-and-sand",
+"titulo": "Blood and Sand",
+"secao": "cinema",
+"en": "Blood and Sand (1941 film)",
+"texto": {
+"l/0": "Blood and Sand é um filme americano de 1941 estrelado por Tyrone Power, Linda Darnell, Rita Hayworth e Nazimova. Dirigido por Rouben Mamoulian, foi produzido pela 20th Century-Fox e foi baseado no romance espanhol de 1908 Blood and Sand (Sangre y arena) de Vicente Blasco Ibá ez. O elenco de apoio apresenta Anthony Quinn, Lynn Bari, Laird Cregar, J. Carrol Naish, John Carradine e George Reeves. A voz de Rita Hayworth foi apelidada por Gracilla Pirraga.",
+"l/1": "Outras versões de Blood and Sand incluem uma versão de 1922 produzida pela Paramount Pictures e estrelada por Rudolph Valentino, uma versão de 1916 filmada por Blasco Ibanez com a ajuda de Max André, e uma versão de 1989 estrelada por Christopher Rydell e Sharon Stone.",
+"l/2": "Blood and Sand foi o quarto e último filme em que Tyrone Power e Linda Darnell trabalharam juntos. Os outros eram Day-Time Wife (1939), Brigham Young (1940) e The Mark of Zorro (1940).",
+"x/0/h": "Recepção",
+"x/0/0": "O filme foi um grande sucesso e ganhou um lucro de US $ 662.500.",
+"f/Direção": "Rouben Mamoulian",
+"f/Produção": "Associate producer: Robert T. Kane Producer: Darryl F. Zanuck",
+"f/Roteiro": "Jo Swerling",
+"f/Elenco": "Tyrone Power Linda Darnell Rita Hayworth Nazimova Anthony Quinn J. Carrol Naish Lynn Bari John Carradine Laird Cregar Monty Banks Vicente Gómez",
+"f/Música": "Alfred Newman Vicente Gómez (guitarist)",
+"f/Fotografia": "Ernest Palmer Ray Rennahan",
+"f/Estúdio": "20th Century-Fox",
+"f/Lançamento": "22 de maio de 1941",
+"f/Duração": "125 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês"
+},
+"pistas": [
+"titulo_em_ingles: Blood and Sand"
+]
+},
+{
+"id": "broderick-crawford",
+"titulo": "Broderick Crawford",
+"secao": "cinema",
+"en": "Broderick Crawford",
+"texto": {
+"l/0": "William Broderick Crawford (9 de dezembro de 1911 - 26 de abril de 1986) foi um ator americano. Conhecido por seu \"rosto de bulldog e voz latindo\", ele era inicialmente um ator de personagens muitas vezes escalado papéis de durão ou desleixado, mas ganhou aclamação generalizada por sua interpretação de Willie Stark na adaptação cinematográfica de 1949 de Todos os Homens do Rei de Robert Penn Warren. Sua performance lhe rendeu um Oscar e um Globo de Ouro de Melhor Ator. Mais tarde, ele foi conhecido por seu papel como Dan Mathews na série de televisão Highway Patrol (1955-1959).",
+"x/0/h": "Início da vida",
+"x/0/0": "Crawford nasceu na Filadélfia, Pensilvânia, filho de Lester Crawford (Lester Crawford Pendergast) e Helen Broderick, que eram ambos artistas vaudeville, como seus avós tinham sido. Lester apareceu em filmes nas décadas de 1920 e 1930. Helen Broderick teve uma carreira em comédias de Hollywood, incluindo aparições nos musicais de Fred Astaire e Ginger Rogers Top Hat e Swing Time.",
+"f/Nascimento": "9 de dezembro de 1911",
+"f/Local de nascimento": "Filadélfia, Pensilvânia, EUA",
+"f/Morte": "26 de abril de 1986",
+"f/Local da morte": "Rancho Mirage, Califórnia, EUA",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1931–1985",
+"f/Cônjuge": "Kay Griffith, Joan Tabor, Mary Alice Moore"
+},
+"pistas": []
+},
+{
+"id": "chill-wills",
+"titulo": "Chill Wills",
+"secao": "cinema",
+"en": "Chill Wills",
+"texto": {
+"l/0": "Theodore Childress \"Chill\" Wills (18 de julho de 1902 - 15 de dezembro de 1978) foi um ator americano e cantor do quarteto Avalon Boys.",
+"x/0/h": "Início da vida",
+"x/0/0": "Wills nasceu em Seagoville, Texas, em 18 de julho de 1902.",
+"x/1/h": "Carreira",
+"x/1/0": "Wills foi um artista desde a infância, formando e liderando o grupo de canto Avalon Boys na década de 1930. Ele forneceu a voz profunda para Stan Laurel na performance de \"The Trail of the Lonesome Pine\" em Way Out West (1937), em que o Quarteto Avalon Boys apareceu. Depois de aparecer em alguns westerns, ele dissolveu o grupo em 1938, e começou uma carreira solo.",
+"x/2/h": "Participação política",
+"x/2/0": "Em 1963-1964, Wills se juntou a William Lundigan, Walter Brennan e Efrem Zimbalist Jr. em fazer aparições em nome do senador Barry Goldwater, o candidato republicano na campanha contra o presidente dos EUA Lyndon B. Johnson.",
+"f/Nascimento": "18 de julho de 1902",
+"f/Local de nascimento": "Seagoville, Texas, EUA",
+"f/Morte": "15 de dezembro de 1978",
+"f/Local da morte": "Encino, Califórnia, EUA",
+"f/Ocupação": "Ator, cantor",
+"f/Anos de atividade": "1934–1978",
+"f/Cônjuge": "Hattie Chappelle, Novadeen Googe"
+},
+"pistas": []
+},
+{
+"id": "christopher-nolan",
+"titulo": "Christopher Nolan",
+"secao": "cinema",
+"en": "Christopher Nolan",
+"texto": {
+"l/0": "Sir Christopher Edward Nolan (nascido em 30 de julho de 1970) é um cineasta britânico. Conhecido por seus sucessos de Hollywood com histórias complexas, Nolan é considerado um dos principais cineastas do século XXI. Seus filmes ganharam mais de US$ 8 bilhões em todo o mundo, tornando-o o terceiro diretor de filmes com maior bilheteria de todos os tempos. Os prêmios de Nolan incluem dois Oscars, um Globo de Ouro e dois Oscars Britânicos. Ele também foi nomeado comandante do Império Britânico (CBE) em 2019 e foi nomeado cavaleiro em 2024 por suas contribuições para o cinema.",
+"l/1": "Nolan desenvolveu um interesse em cinema desde tenra idade. Depois de estudar literatura inglesa na University College London, ele fez vários curtas-metragens antes de sua estréia no cinema com Following (1998). Nolan ganhou reconhecimento internacional com seu segundo filme, Memento (2000), e fez a transição para o cinema de estúdio com Insomnia (2002). Ele se tornou um diretor de alto perfil com a trilogia O Cavaleiro das Trevas (2005-2012) e encontrou mais sucesso com The Prestige (2006), Inception (2010), Interstellar (2014) e Dunkirk (2017). Após o lançamento do Tenet (2020), Nolan se separou da distribuidora Warner Bros. Pictures por causa de sua estratégia de lançamento de streaming e assinou com a Universal Pictures para o bem-sucedido Oppenheimer (2023) e The Odyssey (2026). O primeiro ganhou o Oscar de Melhor Diretor e Melhor Filme.",
+"l/2": "Três dos filmes de Nolan foram introduzidos no Registro Nacional de Cinema dos Estados Unidos. Além disso, dois de seus filmes estão entre os mais bem-sucedidos de todos os tempos. Infundido com uma perspectiva metafísica, suas obras têm como tema a epistemologia, o existencialismo, a ética, a construção do tempo e a natureza maleável da memória e da identidade pessoal. Eles apresentam imagens e conceitos inspirados matematicamente, estruturas narrativas não convencionais, efeitos especiais práticos, paisagens sonoras experimentais, fotografia de filmes de grande formato e perspectivas materialistas. Seu entusiasmo pelo uso e preservação de câmeras analógicas e IMAX na produção de cinema, ao contrário do digital, também atraiu atenção significativa. Ele co-escreveu vários de seus filmes com seu irmão, Jonathan, e dirige a produtora Syncopy Inc. com sua esposa, Emma Thomas. Nolan é presidente da Associação de Diretores da América desde 2025.",
+"f/Nascimento": "30 de julho de 1970",
+"f/Local de nascimento": "Westminster, Londres, Inglaterra",
+"f/Ocupação": "Diretor, produtor, roteirista",
+"f/Anos de atividade": "1993–presente",
+"f/Cônjuge": "Emma Thomas"
+},
+"pistas": []
+},
+{
+"id": "cleopatra-2",
+"titulo": "Cleopatra",
+"secao": "cinema",
+"en": "Cleopatra (1934 film)",
+"texto": {
+"l/0": "Cleópatra é um filme épico americano de 1934, produzido e dirigido por Cecil B. DeMille e distribuído pela Paramount Pictures. Uma releitura da história da antiga rainha egípcia Cleópatra VII, o roteiro foi escrito por Waldemar Young e Vincent Lawrence e foi baseado na adaptação de Bartlett Cormack de material histórico. Claudette Colbert estrela como Cleópatra, Warren William como Júlio César, e Henry Wilcoxon como Marco Antônio.",
+"l/1": "A pré-produção começou em julho de 1933, enquanto DeMille estava trabalhando em outro filme. Um grupo de doze pessoas, chefiado pela roteirista Jeanie MacPherson, passou oito meses pesquisando. A produção usou 250 mil metros quadrados de espaço para os sets e empregou mais de 5.000 atores, extras e técnicos. A fotografia principal foi concluída em dois meses.",
+"l/2": "Cleópatra estreou em Nova York em 16 de agosto de 1934. Indicado para cinco Oscars, foi o primeiro filme de DeMille a receber uma indicação para Melhor Filme. Victor Milner ganhou o Oscar de melhor fotografia. É o terceiro e último filme que DeMille fez com Colbert e o primeiro que ele fez com Wilcoxon, que mais tarde se tornaria o produtor associado de DeMille.",
+"f/Direção": "Cecil B. DeMille",
+"f/Produção": "Cecil B. DeMille",
+"f/Elenco": "Claudette Colbert Warren William Henry Wilcoxon",
+"f/Música": "Rudolph G. Kopp Milan Roder (uncredited)",
+"f/Fotografia": "Victor Milner",
+"f/Lançamento": "16 de agosto de 1934",
+"f/Duração": "100 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês"
+},
+"pistas": []
+},
+{
+"id": "clifton-webb",
+"titulo": "Clifton Webb",
+"secao": "cinema",
+"en": "Clifton Webb",
+"texto": {
+"l/0": "Clifton Webb (nascido Webb Parmelee Hollenbeck; 19 de novembro de 1889 - 13 de outubro de 1966) foi um ator, cantor e dançarino americano. Originalmente treinado como dançarino de salão, ele alcançou proeminência na Broadway como uma estrela de musicais e revues, e suas aparições nas peças de Noël Coward, incluindo Blithe Spirit. Ele teve seu avanço no cinema aos 55 anos em Laura de Otto Preminger (1944), o que lhe valeu uma indicação ao Oscar de Melhor Ator Coadjuvante.",
+"l/1": "Webb foi posteriormente recebido mais duas indicações ao Oscar, Melhor Ator Coadjuvante por The Razor's Edge (1946) e Melhor Ator por Sentado Bonito (1948). Ele também ganhou um Globo de Ouro para o primeiro, com uma segunda indicação para Estrelas e Listras Para Sempre (1952).",
+"f/Nascimento": "19 de novembro de 1889",
+"f/Local de nascimento": "Indianapolis, Indiana, EUA",
+"f/Morte": "13 de outubro de 1966",
+"f/Local da morte": "Beverly Hills, Califórnia, EUA",
+"f/Ocupação": "Ator, cantor, dançarino",
+"f/Anos de atividade": "1913–1962"
+},
+"pistas": []
+},
+{
+"id": "constantius-chlorus",
+"titulo": "Constâncio Cloro",
+"secao": "antiguidade",
+"en": "Constantius Chlorus",
+"texto": {
+"l/0": "Marco Flávio Valério Constâncio (é 25 de julho de 306), também chamado Constâncio I, foi um imperador romano de 305 a 306, e foi o pai de Constantino, o Grande, o primeiro imperador cristão de Roma. Ele foi um dos quatro membros originais da Tetrarquia estabelecida por Diocleciano, primeiro servindo como césar de 293 a 305 e depois governando como augusto até sua morte. O apelido Chlorus foi popularizado pela primeira vez pelos historiadores da era bizantina e não usado durante a vida do imperador.",
+"l/1": "Como soldado de origem humilde, Constâncio teve uma carreira militar distinta e subiu aos primeiros escalões do exército. Por volta de 289, ele se divorciou de Helena, a mãe de Constantino, o Grande, para se casar com uma filha do imperador Maximiano, e em 293 foi adicionado ao colégio imperial pelo colega de Maximiano, Diocleciano. Consignado a governar a Gália, Constâncio derrotou o usurpador Carausius lá e seu sucessor Allectus na Grã-Bretanha, e fez campanha extensivamente ao longo da fronteira do Reno, derrotando os Alamanni e os Franks. Quando a perseguição Diocleciano foi anunciada em 303, Constâncio ordenou a demolição de igrejas, mas não ativamente caçar cristãos em seu domínio. Ao se tornar imperador sênior em maio de 305, Constâncio lançou uma campanha punitiva bem-sucedida contra os pictos além do Muro de Antonine. Ele morreu de repente em Eboracum (York) em julho do ano seguinte.",
+"l/2": "Após a morte de Constâncio, o exército, talvez por sua própria iniciativa, imediatamente aclamou seu filho Constantino como imperador. Este ato contribuiu para o colapso da tetrarquia Diocleciano, provocando uma série de guerras civis que terminaram apenas quando Constantino finalmente uniu todo o Império Romano sob seu governo em 324. De acordo com o Dicionário Clássico de Oxford, \"Avaliação de Constâncio por parte dos inimigos da propaganda, mas ele parece ter sido um general capaz e um governante generoso\". Seus descendentes, a dinastia Constantino, governaram o Império até a morte de seu neto Julian em 363.",
+"f/Nascimento": "31 March c. 250",
+"f/Local de nascimento": "Moesia Superior",
+"f/Morte": "25 July 306 (aged c. 56)",
+"f/Local da morte": "Eboracum, Grã-Bretanha romana (atual York, Inglaterra)",
+"f/Cônjuge": "Helena and Theodora"
+},
+"pistas": [
+"ingles_solto: 25 July 306 (aged c. 56)",
+"ingles_solto: Helena and Theodora"
+]
+}
+]

@@ -1,0 +1,427 @@
+[
+{
+"id": "chemical-formula",
+"titulo": "Fórmula química",
+"secao": "ciencias",
+"en": "Chemical formula",
+"texto": {
+"l/0": "Uma fórmula química é qualquer um dos vários tipos de notação para expressar a composição e estrutura de um composto químico. Fórmulas químicas usam símbolos de elementos para os átomos de cada elemento químico em um composto. Existem vários tipos convencionais de fórmula química que apresentam diferentes níveis de detalhe.",
+"l/1": "Uma fórmula empírica é um tipo de fórmula química que mostra as proporções de cada elemento químico, escrevendo um número inteiro subscrito para cada símbolo de elemento, como para butano, o que indica que butano contém átomos de carbono e hidrogênio em uma proporção de 2: 5. Diferentes compostos podem compartilhar a mesma fórmula empírica, como para a maioria dos carboidratos.",
+"l/2": "Uma fórmula molecular é um tipo de fórmula química que mostra o número de átomos de cada elemento contido em uma molécula de um composto, escrevendo o número como um subscrito para cada símbolo de elemento, como para butano. Há convenções para a ordem dos elementos, como o sistema Hill, para ajudar a legibilidade e fazer listas ordenadas que são prontamente pesquisadas. Fórmulas moleculares para classes de compostos e para polímeros de comprimento variável fazem uso de variáveis, como para os alcanos lineares.",
+"l/3": "Uma fórmula estrutural é um tipo de fórmula química que mostra o padrão de ligações químicas entre os átomos, seja como linhas explícitas entre os símbolos dos elementos, ou como ligações implícitas em uma notação que torna o padrão de ligação claro. Fórmulas estruturais completas (ou \"fórmulas exibidas\") mostram todos os átomos e ligações explicitamente, como na fórmula para butano retratado. Uma fórmula esquelética é uma notação gráfica compacta em que símbolos de elementos para carbono (C) e hidrogênio (H) não são mostrados e estão implícitos pelo padrão de linhas de ligação.",
+"l/4": "Uma fórmula condensada é um tipo de fórmula estrutural que é escrita como uma cadeia de texto, como para butano. Ligações duplas (e de ordem superior) são geralmente mostradas explicitamente, e ligações simples são às vezes mostradas para maior clareza, como em propileno. Parenteses são usados para envolver grupos conforme necessário para mostrar a estrutura, como em propilenoglicol. Estruturas ramificadas complexas podem ser representadas usando parênteses aninhados, mas estruturas cíclicas, exceto para pequenos grupos pré-definidos como o fenil, não podem ser representadas como fórmulas condensadas. Compostos iônicos são descritos escrevendo sequencialmente a fórmula condensada para cada grupo de átomos fortemente ligados, como sulfato de amônio, ou como para mostrar as cargas elétricas de grupos. Fórmulas condensadas distinguem isômeros estruturais, que são compostos com a mesma fórmula molecular, mas conectividade diferente. Para distinguir os estereoisômeros e para descrever compostos que são complexos demais para representar como fórmulas condensadas, fórmulas estruturais gráficas, como fórmulas esqueléticas ou desenhos em perspectiva, são usadas.",
+"l/5": "O termo fórmula de linha é ambíguo. Dependendo do contexto, é usado para significar uma fórmula condensada, porque é escrita como uma linha de texto, ou para significar uma fórmula exibida que mostra todas as ligações como linhas.",
+"l/6": "Uma fórmula química cristal expressa a composição e algumas informações estruturais para sólidos cristalinos.",
+"l/7": "Além de descrever compostos, fórmulas químicas são usadas para descrever grupos químicos (como o grupo metilo,) classes de compostos (como aminas, ), e polímeros (como polietileno, ). Os tipos de fórmula são às vezes misturados, como no uso de uma fórmula condensada para denotar compactamente um substituinte em uma fórmula esquelética.",
+"l/8": "Fórmulas químicas usam símbolos de elementos e símbolos gráficos, em contraste com nomes químicos, que usam palavras. As fórmulas químicas são destinadas a serem lidas por pessoas, em contraste com as notações de texto, como as SMILES e InCHI, que especificam estruturas químicas e podem ser manipuladas por editores de texto, mas destinam-se a ser geradas e lidas principalmente por computadores."
+},
+"pistas": [
+"parenteses_vazios: uímicas são usadas para descrever grupos químicos (como o grupo metilo,) classes de compostos (como aminas, ), e polímer",
+"parenteses_vazios: upos químicos (como o grupo metilo,) classes de compostos (como aminas, ), e polímeros (como polietileno, ). Os tipos de",
+"parenteses_vazios: ,) classes de compostos (como aminas, ), e polímeros (como polietileno, ). Os tipos de fórmula são às vezes misturados, "
+]
+},
+{
+"id": "disease",
+"titulo": "Doença",
+"secao": "ciencias",
+"en": "Disease",
+"texto": {
+"l/0": "Uma doença é uma condição anormal particular que afeta negativamente a estrutura ou função de todo ou parte de um organismo e não é imediatamente devido a qualquer lesão externa. Doenças são muitas vezes conhecidas por serem condições médicas que estão associadas a sinais e sintomas específicos. Uma doença pode ser causada por fatores externos, como patógenos ou por disfunções internas. Por exemplo, disfunções internas do sistema imunológico podem produzir uma variedade de doenças diferentes, incluindo várias formas de imunodeficiência, hipersensibilidade, alergias e distúrbios autoimunes.",
+"l/1": "Nos seres humanos, a doença é frequentemente usada de forma mais ampla para se referir a qualquer condição que cause ou possa causar dor, disfunção, angústia, problemas sociais ou morte para a pessoa afetada, ou problemas semelhantes para aqueles em contato com a pessoa. Nesse sentido mais amplo, às vezes inclui lesões, deficiências, distúrbios, síndromes, infecções, sintomas isolados, comportamentos desviantes e variações atípicas de estrutura e função, enquanto em outros contextos e para outros fins, podem ser consideradas categorias distinguíveis. Doenças podem afetar as pessoas não só fisicamente, mas também mentalmente, como contrair e viver com uma doença pode alterar a perspectiva da pessoa afetada sobre a vida.",
+"l/2": "A morte por doença é chamada de morte por causas naturais. Existem quatro tipos principais de doenças: doenças infecciosas, doenças de deficiência, doenças hereditárias e doenças fisiológicas. Doenças também podem ser classificadas de outras maneiras, como doenças transmissíveis versus não transmissíveis. As doenças mais mortais em humanos são doença cardíaca isquêmica (obstrução do fluxo sanguíneo), seguida de derrame e DPOC (uma doença pulmonar). Nos países desenvolvidos, as doenças que causam mais doenças são as condições neuropsiquiátricas, como depressão e ansiedade.",
+"l/3": "Patologia, o estudo da doença, inclui etiologia, ou o estudo da causa, por exemplo, pode-se olhar para a síndrome da imunodeficiência adquirida (AIDS) ou os agentes causais: vírus da imunodeficiência humana (HIVs)."
+},
+"pistas": []
+},
+{
+"id": "domestication",
+"titulo": "Domesticação",
+"secao": "ciencias",
+"en": "Domestication",
+"texto": {
+"l/0": "A domesticação é uma relação mutualista multigeracional em que uma espécie animal, como humanos ou formigas cortadeiras, assume o controle e o cuidado de outra espécie, como ovelhas ou fungos, para obter deles um suprimento constante de recursos, como carne, leite ou trabalho. O processo é gradual e geograficamente difuso, baseado em tentativa e erro. A domesticação afeta genes para o comportamento em animais, tornando-os menos agressivos. Nas plantas, a domesticação afeta genes para morfologia, como aumentar o tamanho das sementes e parar a quebra de cabeças de sementes de cereais. Essas mudanças tornam os organismos domesticados mais fáceis de manusear e reduzem sua capacidade de sobreviver na natureza.",
+"l/1": "Os vertebrados terrestres são os primeiros animais a serem domesticados por humanos, com a primeira domesticação de vertebrados sendo a domesticação de cães de lobos, que divergiram de seus parentes selvagens e desenvolveram uma relação comensal com os humanos do Paleolítico Superior/Mesolítico pelo menos 15.000 anos atrás durante o Pleistoceno Superior. Outros animais, incluindo cabras, ovelhas e vacas, foram domesticados há cerca de 11 mil anos. Entre as aves, a galinha foi domesticada pela primeira vez no leste da Ásia pelo menos 3.250 anos atrás. O cavalo ficou sob domesticação há cerca de 5.500 anos na Ásia Central como um animal de passeio. Para os vertebrados aquáticos (peixes), os povos aborígenes Gunditjmara no sudoeste de Victoria, Austrália, podem ter criado enguias de barbatana curta já em cerca de 4.580 a.C., e a paisagem cultural Budj Bim local (um Patrimônio Mundial) é um dos mais antigos locais de aquicultura conhecidos no mundo. A carpa comum foi cultivada na China Antiga em 2000-2100 a.C. (cerca de 4.000 anos BP) de acordo com a tradição oral, e a evidência escrita mais antiga está em uma monografia do período da primavera e outono por Fan Li chamado O Clássico da Cultura de Peixe, escrito por volta de 475 a.C. (BP). Evidências circunstanciais do sítio arqueológico de Jiahu, da China pré-histórica, também especularam possíveis locais de aquicultura que datam de 6200 a.C. (cerca de 8.200 anos aC), onde a carpa presa foi alimentada com ninfas e fezes de bicho-da-seda. Entre os invertebrados, o bicho-da-seda e a abelha-do-este foram domesticados há mais de 5.000 anos para seda e mel, respectivamente. O ramo da agricultura relativo a animais domesticados é conhecido coletivamente como criação de animais.",
+"l/2": "A domesticação das plantas começou há cerca de 13.000 a 11.000 anos com cereais como trigo e cevada no Oriente Médio, ao lado de culturas como lentilha, ervilha, grão de bico e linho. Começando há cerca de 10.000 anos, os povos indígenas nas Américas começaram a cultivar amendoim, abóbora, milho, batatas, algodão e mandioca. O arroz foi domesticado na China há 9.000 anos. Na África, culturas como o sorgo foram domesticadas. A agricultura se desenvolveu em 13 centros ao redor do mundo, domesticando diferentes culturas e animais.",
+"l/3": "Três grupos de insetos, a saber, besouros ambrosia, formigas cortadeiras e cupins que crescem fungos têm espécies domesticadas de fungos, nas quais se alimentam. No caso dos cupins, a relação é uma simbiose totalmente obrigatória em ambos os lados."
+},
+"pistas": []
+},
+{
+"id": "emi",
+"titulo": "EMI",
+"secao": "economia",
+"en": "EMI",
+"texto": {
+"l/0": "EMI Group Limited (anteriormente EMI Group plc até 2007; originalmente um initialism para Electric and Musical Industries, abreviado como EMI) foi um conglomerado transnacional britânico fundado em março de 1931 em Londres. Na época de sua aquisição pela Universal Music em 2012, era o quarto maior grupo de negócios e conglomerado de gravadoras da indústria da música, e era uma das \"Quatro Grandes\" gravadoras (mais tarde, as \"Três Grandes\"). Suas gravadoras incluíam EMI Records, Parlophone, Virgin Records e Capitol Records. Após a dissolução da EMI, a maioria foi adquirida pela Universal Music Group. O Parlophone foi adquirido pela Warner Music.",
+"l/1": "A EMI foi listada na Bolsa de Valores de Londres, e também foi um dos constituintes do Índice FTSE 100, mas enfrentou problemas financeiros e foi vendida para a Terra Firma Capital Partners em 2007. Após a aquisição, a EMI passou por uma profunda reestruturação e se tornou uma empresa privada. Durante a posse da Terra Firma, a EMI acumulou cerca de US$ 4 bilhões em dívidas. Isso levou à sua aquisição pelo Citigroup em fevereiro de 2011. A propriedade do Citigroup era temporária, como a EMI anunciou em novembro de 2011 que venderia seu braço musical para o Universal Music Group da Vivendi por US$ 1,9 bilhão e seu negócio de publicação para um consórcio Sony/ATV por cerca de US$ 2,2 bilhões. Outros membros do consórcio Sony incluem a propriedade de Michael Jackson, o Blackstone Group, e a Mubadala Development Company, de propriedade de Abu Dhabi. Após a venda, as localizações da EMI no Reino Unido, Estados Unidos e Canadá foram desinvestidas para reduzir a dívida.",
+"l/2": "A EMI Music Publishing é de propriedade da Sony Music Publishing, a divisão de publicação de música da Sony Music que comprou outra participação de 70% na EMI Music Publishing 2018.",
+"f/Setor": "Música",
+"f/Tipo": "Público (até 2007) Privado (depois de 2007)"
+},
+"pistas": []
+},
+{
+"id": "max-steiner",
+"titulo": "Max Steiner",
+"secao": "artes",
+"en": "Max Steiner",
+"texto": {
+"l/0": "Maximilian Raoul Steiner (10 de maio de 1888 - 28 de dezembro de 1971) foi um compositor e maestro austríaco que emigrou para a América e se tornou um dos maiores compositores musicais de Hollywood.",
+"l/1": "Steiner era um prodígio infantil que conduziu sua primeira opereta quando tinha doze anos e se tornou um profissional de tempo integral, proficiente em compor, organizar e conduzir, quando tinha quinze anos. Ameaçado de internamento na Inglaterra durante a Primeira Guerra Mundial, ele fugiu para a Broadway; e em 1929 ele se mudou para Hollywood, onde se tornou um dos primeiros compositores a escrever partituras para filmes. Ele é muitas vezes referido como \"o pai da música cinematográfica\", como Steiner desempenhou um papel importante na criação da tradição de escrever música para filmes, juntamente com os compositores Dimitri Tiomkin, Erich Wolfgang Korngold, Franz Waxman, Alfred Newman, Bernard Herrmann e Miklós Rózsa.",
+"l/2": "Steiner compôs mais de 300 trilhas sonoras com a RKO Pictures e a Warner Bros., e foi indicado para 24 Oscars, vencendo três: The Informer (1935); Agora, Voyager (1942); e Since You Went Away (1944). Além de suas pontuações vencedoras do Oscar, algumas das obras populares de Steiner incluem King Kong (1933), Little Women (1933), Jezebel (1938) e Casablanca (1942), embora ele não compôs seu tema de amor, \"As Time Goes By\". Além disso, Steiner marcou The Searchers (1956), A Summer Place (1959) e Gone with the Wind (1939), que ficou em segundo lugar na lista da AFI de melhores pontuações de filmes americanos, e é a pontuação de filme para o qual ele é mais conhecido.",
+"l/3": "Ele também foi o primeiro a receber o Globo de Ouro de Melhor Trilha Sonora Original, que ele ganhou por sua trilha sonora de Vida com o Pai. Steiner foi um colaborador frequente de alguns dos diretores de cinema mais conhecidos da história, incluindo Michael Curtiz, John Ford e William Wyler, e marcou muitos dos filmes com Errol Flynn, Bette Davis, Humphrey Bogart e Fred Astaire. Muitas de suas trilhas sonoras estão disponíveis como gravações separadas.",
+"f/Nascimento": "10 de maio de 1888",
+"f/Local de nascimento": "Viena, Áustria-Hungria (atual Áustria)",
+"f/Morte": "28 de dezembro de 1971",
+"f/Local da morte": "Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Compositor, arranjador, maestro",
+"f/Anos de atividade": "1907–1965",
+"f/Cônjuge": "Beatrice Steiner (m. 1912–?), Aubrey Steiner;, Louise Klos;, Leonette \"Lee\" Steiner"
+},
+"pistas": [
+"ingles_solto: so, Steiner marcou The Searchers (1956), A Summer Place (1959) e Gone with the Wind (1939), que ficou em segundo lugar n"
+]
+},
+{
+"id": "orbit",
+"titulo": "Orbit",
+"secao": "ciencias",
+"en": "Orbit",
+"texto": {
+"l/0": "Na mecânica celestial, uma órbita é a trajetória curva de um objeto sob a influência de uma força de atração. Alternativamente, é conhecida como uma revolução orbital, porque é uma rotação em torno de um eixo externo ao corpo em movimento. Exemplos de órbitas incluem a trajetória de um planeta em torno de uma estrela, um satélite natural em torno de um planeta, ou um satélite artificial em torno de um objeto ou posição no espaço, como um planeta, lua, asteróide, ou ponto de Lagrange. Normalmente, órbita refere-se a uma trajetória que se repete regularmente, embora também possa se referir a uma trajetória que não se repete. Para uma aproximação próxima, planetas e satélites seguem órbitas elípticas, com o centro de massa sendo orbitado em um ponto focal da elipse, como descrito pelas leis de Kepler do movimento planetário.",
+"l/1": "Planetas giram em torno de uma estrela, um satélite natural em torno de um planeta, ou um satélite artificial em torno de um objeto ou posição no espaço, como um planeta, lua, asteróide, ou ponto de Lagrange.",
+"l/2": "Para a maioria das situações, o movimento orbital é adequadamente aproximado pela mecânica newtoniana, o que explica a gravidade como uma força obedecendo a uma lei do quadrado inverso. No entanto, a teoria geral da relatividade de Albert Einstein, que explica a gravidade como devido à curvatura do espaço-tempo, com órbitas seguindo a geodésica, fornece um cálculo mais preciso e compreensão da mecânica exata do movimento orbital."
+},
+"pistas": []
+},
+{
+"id": "prehistory",
+"titulo": "Pré-história",
+"secao": "arqueologia",
+"en": "Prehistory",
+"texto": {
+"l/0": "A pré-história, às vezes referida como história pré-literária, é o período da história humana entre o primeiro uso conhecido de ferramentas de pedra por hominídeos há milhões de anos e o início da história registrada com a invenção de sistemas de escrita. O uso de símbolos, marcas e imagens aparece muito cedo entre os humanos, mas os primeiros sistemas de escrita conhecidos apareceram anos atrás. A adoção da escrita em todo o mundo foi um processo gradual, de modo que o fim da pré-história ocorreu em diferentes momentos em diferentes lugares, e o termo é menos usado na discussão de sociedades onde a pré-história terminou relativamente recentemente. O período em que uma cultura é escrita por outros, mas não desenvolveu seu próprio sistema de escrita, é muitas vezes conhecido como a proto-história da cultura.",
+"l/1": "A pré-história humana difere da história não só em termos de cronologia, mas também na forma como lida com as atividades das culturas arqueológicas, em vez de nações ou indivíduos nomeados. Restrito a processos materiais, restos e artefatos, em vez de registros escritos, a pré-história é anônima. Por causa disso, termos de referência que os prehistoriadores usam, como \"Neanderthal\" ou \"Iron Age\", são rótulos modernos com definições às vezes sujeitas a debate. Na maioria dos casos, no entanto, e em particular, como se vai mais longe no tempo, estes rótulos atribuídos são a única maneira de distinguir grupos de povos pré-históricos e transmitir informações sobre eles no presente.",
+"l/2": "Por definição, não há registros escritos da pré-história humana, que só podem ser conhecidos a partir de evidências arqueológicas e antropológicas materiais: materiais pré-históricos e restos humanos. Estes foram inicialmente compreendidos pela coleção do folclore e por analogia com sociedades pré-alfabetizadas observadas nos tempos modernos.",
+"x/0/h": "História do termo",
+"x/0/0": "A noção de \"pré-história\" surgiu durante o Iluminismo no trabalho de antiquários que usaram a palavra \"primitivo\" para descrever sociedades que existiam antes de registros escritos. A palavra \"pré-história\" apareceu pela primeira vez em inglês em 1836 na revista Foreign Quarterly.",
+"x/0/1": "A escala de tempo geológico para períodos de tempo pré-humanos, e o sistema de três idades para a pré-história humana, foram sistematizados durante o século XIX no trabalho de antropólogos, arqueólogos e antiquários britânicos, franceses, alemães e escandinavos. Uma concepção inicial de \"pré-história\" surgiu sugerindo que sem registros escritos não poderia haver história e nenhuma maneira de falar significativamente sobre as pessoas que deixaram para trás nenhuma escrita. A concepção mais comum hoje é que a história é baseada em uma ampla gama de evidências, e enquanto alguns historiadores se sentem desconfortáveis com o uso da pré-história como um termo, o conceito de pré-história foi questionado, mas não descartado. Os arqueólogos em particular vêem o termo como uma distinção significativa e necessária do tipo de trabalho que fazem e as histórias que podem transmitir sobre o passado.",
+"x/1/h": "Meios de pesquisa",
+"x/1/0": "A principal fonte de informação para a pré-história é o registro arqueológico, frequentemente estudado em contexto com pesquisas de outras disciplinas, como as ciências naturais.",
+"x/1/1": "Os principais pesquisadores da pré-história humana são antropólogos (arqueólogos e antropólogos físicos) que usam escavações, pesquisas geológicas e geográficas, e outras análises científicas para revelar e interpretar a natureza e o comportamento de povos pré-alfabetizados e não-alfabetizados. Geneticistas da população humana e linguistas históricos também estão fornecendo informações valiosas. Antropólogos culturais ajudam a fornecer contexto para interações sociais, através das quais objetos de origem humana passam entre as pessoas, permitindo uma análise de qualquer artigo que surja em um contexto pré-histórico humano. Portanto, os dados sobre a pré-história são fornecidos por uma ampla variedade de ciências naturais e sociais, como antropologia, arqueologia, arqueoastronomia, linguística comparativa, biologia, geologia, genética molecular, paleontologia, palinologia, antropologia física e muitos outros.",
+"x/1/2": "O passo chave para entender as evidências pré-históricas é o datação, e técnicas confiáveis de datação se desenvolveram constantemente desde o século XIX. A mais comum dessas técnicas de namoro é a datação por radiocarbono. Mais evidências vieram da reconstrução de línguas faladas antigas. Técnicas mais recentes incluem análise química forense para revelar o uso e proveniência de materiais, e análise genética de ossos para determinar parentesco e características físicas de povos pré-históricos.",
+"x/2/h": "Início e fim",
+"x/2/0": "O início da pré-história é normalmente considerado como marcado por seres humanos aparecendo na Terra. A data que marca o seu fim é tipicamente definida como o advento do registro histórico escrito contemporâneo.",
+"x/2/1": "Ambas as datas variam muito de região para região. Por exemplo, a pré-história africana começa há 2,5 milhões de anos, enquanto a pré-história da Ásia remonta a 1,8 milhões de anos atrás; e a pré-história europeia começa há 1,3 milhões de anos, após a primeira chegada dos humanos à região. Dependendo da data em que os registros relevantes se tornam um recurso acadêmico útil, sua data final também varia. Por exemplo, no Egito é geralmente aceito que a pré-história terminou por volta de 3100 a.C., enquanto na Nova Guiné o fim da era pré-histórica é definido muito mais recentemente, na década de 1870, quando o antropólogo russo Nicholai Miklukho-Maklai passou vários anos vivendo entre os povos nativos, e descreveu seu modo de vida em um tratado abrangente. Na Europa, as culturas clássicas relativamente bem documentadas da Grécia Antiga e da Roma Antiga tinham culturas vizinhas, incluindo os celtas e os etruscos, com pouca escrita. Historiadores debatem quanto peso dar aos relatos às vezes tendenciosos dessas culturas proto-históricas encontradas na literatura grega e romana.",
+"x/3/h": "Períodos de tempo",
+"x/3/0": "Ao dividir a pré-história humana na Eurásia, os historiadores normalmente usam o sistema de três idades, enquanto os estudiosos dos períodos de tempo pré-humanos normalmente usam o registro geológico bem definido e sua base de estrato internacionalmente definida dentro da escala de tempo geológico. O sistema de três idades é a periodização da pré-história humana em três períodos consecutivos, nomeado por suas tecnologias predominantes de fabricação de ferramentas: Idade da Pedra, Idade do Bronze e Idade do Ferro. Em algumas áreas, há também um período de transição entre a Idade da Pedra e a Idade do Bronze, a Idade Calcolítica ou a Idade do Cobre.",
+"x/3/1": "No início da Idade do Bronze, Suméria na Mesopotâmia, a Civilização do Vale do Indo e o antigo Egito foram as primeiras civilizações a desenvolver seus próprios roteiros e manter registros históricos, com seus vizinhos seguindo. A maioria das outras civilizações chegou ao fim da pré-história durante a seguinte Idade do Ferro. A divisão de três idades da pré-história na Idade da Pedra, Idade do Bronze e Idade do Ferro permanece em uso em grande parte da Eurásia e do Norte da África, mas não é geralmente usada nas partes do mundo onde o trabalho de metais duros chegou abruptamente do contato com culturas eurasianas, como Oceania, Australásia, grande parte da África Subsaariana e partes das Américas. Com algumas exceções nas civilizações pré-colombianas nas Américas, essas áreas não desenvolveram sistemas de escrita antes da chegada dos eurasianos, então sua pré-história atinge períodos relativamente recentes; por exemplo, 1788 é geralmente tomada como o fim da pré-história da Austrália. Para a pré-história das Américas, veja a era pré-colombiana.",
+"x/4/h": "Idade da Pedra",
+"x/4/0": "O conceito de \"Era da Pedra\" é encontrado útil na arqueologia da maior parte do mundo, embora na arqueologia das Américas seja chamado por nomes diferentes e comece com um estágio líttico, ou às vezes Paleo-índio. As subdivisões descritas abaixo são usadas para a Eurásia, e não de forma consistente em toda a área."
+},
+"pistas": []
+},
+{
+"id": "bengali-language",
+"titulo": "Língua bengali",
+"secao": "ideias",
+"en": "Bengali language",
+"texto": {
+"l/0": "Bengali, também conhecido por seu endonimismo Bangla, é uma língua indo-ariana pertencente ao ramo indo-iraniano da família de línguas indo-europeias. É falado principalmente pelo povo bengali, nativo da região de Bengala (Bangladesh e Bengala Ocidental da Índia), bem como no Vale Barak em Assam e Tripura no sul da Ásia. Com mais de 242 milhões de falantes nativos e outros 43 milhões como falantes de segunda língua a partir de 2025, o bengali é a sexta língua nativa mais falada e a sétima língua mais falada pelo número total de falantes no mundo.",
+"l/1": "Bengali é a língua oficial, nacional e mais falada de Bangladesh, com 98% dos bengaleses usando bengaleses como sua primeira língua. É a segunda língua mais falada na Índia. É a língua oficial dos estados indianos de Bengala Ocidental, Tripura e da região de Barak Valley, no estado de Assam. É também a segunda língua oficial do estado indiano de Jharkhand desde setembro de 2011. É a língua mais falada nas ilhas Andaman e Nicobar, na Baía de Bengala, e é falada por populações significativas em outros estados, incluindo Bihar, Arunachal Pradesh, Delhi, Chhattisgarh, Meghalaya, Mizoram, Nagaland, Odisha e Uttarakhand. Bengali também é falado pelas diásporas bengalis (Bangladeshi diáspora e bengalis indianos) em toda a Europa, América do Norte, Oriente Médio e outras regiões.",
+"l/2": "Bengali foi concedido o status de uma língua clássica pelo governo da Índia em 3 de outubro de 2024. É a segunda língua mais falada e quinta língua de crescimento mais rápido na Índia, seguindo hindi, caxemira, gujarati e meitei (Manipuri), de acordo com o censo de 2011 da Índia.",
+"l/3": "Bengali se desenvolveu há mais de 1.400 anos. A literatura bengali, com sua história literária milenar, foi amplamente desenvolvida durante o Renascimento bengali e é uma das tradições literárias mais prolíficas e diversas da Ásia. O movimento de língua bengali de 1948 a 1956 exigindo que o bengali seja uma língua oficial do Paquistão promoveu o nacionalismo bengali no leste de Bengala levando ao surgimento de Bangladesh em 1971. Em 1999, a UNESCO reconheceu 21 de fevereiro como Dia Internacional da Língua Materna em reconhecimento ao movimento linguístico.",
+"f/Data": "2011–2023"
+},
+"pistas": []
+},
+{
+"id": "brittany",
+"titulo": "Brittany",
+"secao": "paises",
+"en": "Brittany",
+"texto": {
+"l/0": "A Bretanha é uma península, região histórica e área cultural no noroeste da França moderna, cobrindo a parte ocidental do que era conhecido como na Gália Romana. Tornou-se um reino independente e depois um ducado antes de ser unido ao Reino da França em 1532 como uma província governada como uma nação separada sob a coroa. Brittany é a terra natal tradicional do povo bretão e é uma das seis nações celtas, mantendo uma identidade cultural distinta que reflete sua história.",
+"l/1": "Brittany também tem sido referido como Little Britain (em oposição à Grã-Bretanha, com o qual compartilha uma etimologia). Faz fronteira com o Canal da Mancha ao norte, Normandia ao nordeste, leste ao sudeste, a Baía da Biscaia ao sul, e o Mar Celta e o Oceano Atlântico a oeste. Sua área de terra é de 34.023 km2.",
+"l/2": "Brittany é o local de algumas das arquiteturas mais antigas do mundo, lar do Cairn de Barnenez, do Tumulus Saint-Michel e outros, que datam do início do quinto milênio aC. A província histórica da Bretanha está dividida entre cinco departamentos franceses: Finistère, no oeste, Côtes-d'Armor, no norte, Ille-et-Vilaine, no nordeste, Morbihan, no sul, e Loire-Atlantique, no sudeste. Loire-Atlantique agora pertence à região de Pays de la Loire, enquanto os outros quatro departamentos compõem a região da Bretanha.",
+"l/3": "Em 2026, a população da Bretanha histórica foi estimada em 4.997.670. Em 2017, as maiores áreas metropolitanas foram Nantes (934.165 habitantes), Rennes (733.320 habitantes) e Brest (321.364 habitantes).",
+"l/4": "Um movimento nacionalista busca maior autonomia dentro da República Francesa, ou independência dela. A reunificação da Bretanha é apoiada por metade dos habitantes da Bretanha e do Loire-Atlântico, e é considerada um pré-requisito para uma maior autonomia.",
+"f/Tipo": "Província histórica"
+},
+"pistas": []
+},
+{
+"id": "butter",
+"titulo": "Manteiga",
+"secao": "cotidiano",
+"en": "Butter",
+"texto": {
+"l/0": "A manteiga é um produto lácteo feito a partir dos componentes de gordura e proteína do creme torrado. É uma emulsão semi-sólida à temperatura ambiente, composta por aproximadamente 81% de gordura de manteiga. É usado à temperatura ambiente como um espalhamento, derretido como um condimento, e usado como uma gordura no cozimento, na fabricação de molho, na frigideira e em outros procedimentos de cozimento.",
+"l/1": "Mais frequentemente feita de leite de vaca, a manteiga também pode ser fabricada a partir do leite de outros mamíferos, incluindo ovelhas, cabras, búfalos e iaques. É feito com leite ou creme para separar os glóbulos gordos do leitelho. O sal foi adicionado à manteiga desde a antiguidade para ajudar a preservá-lo, particularmente quando transportado; o sal ainda pode desempenhar um papel de preservação, mas é menos importante hoje, pois toda a cadeia de suprimentos é geralmente refrigerada. Nos tempos modernos, o sal pode ser adicionado para o sabor e corante alimentar para a cor. Renderizar manteiga, remover a água e os sólidos do leite, produz manteiga clarificada (incluindo ghee), que é quase inteiramente gordura de manteiga.",
+"l/2": "A manteiga é um gel. Manteiga permanece firme quando refrigerada, mas suaviza a uma consistência esparsa à temperatura ambiente e derrete a uma consistência líquida fina. A densidade da manteiga é. Geralmente tem uma cor amarelo pálido, mas varia de amarelo profundo a quase branco. Sua cor natural e não modificada depende da alimentação e genética do animal de origem, mas o processo de fabricação comercial às vezes altera isso com corantes alimentares como o anato ou o caroteno.",
+"l/3": "Em 2023, a produção mundial de manteiga feita de leite de vaca era de 6 milhões de toneladas, liderada pelos Estados Unidos, com 16% do total."
+},
+"pistas": []
+},
+{
+"id": "cavalo",
+"titulo": "Cavalo",
+"secao": "animais",
+"en": "Horse",
+"texto": {
+"l/0": "O cavalo (Equus ferus caballus) é um mamífero domesticado, de um dedo, casco. Pertence à família taxonômica Equidae e é uma das duas subespécies existentes de Equus ferus. O cavalo evoluiu ao longo dos últimos 45 a 55 milhões de anos de uma pequena criatura de vários dedos, Eohippus, para o grande animal de um único dedo de hoje, originalmente na América do Norte. Os humanos começaram a domesticar cavalos por volta de 4000 a.C. na Ásia Central, principalmente associados à cultura Botai; acredita-se que sua domesticação tenha sido generalizada em 3000 a.C.. No entanto, evidências genéticas contemporâneas indicam que as raças modernas domesticadas não descendem dessa linhagem, apontando para as estepes da Eurásia Ocidental na região do Baixo Volga-Don como a terra natal dos cavalos domésticos modernos. A raça de cavalos moderna substituiu as populações locais através de sua rápida expansão pela Eurásia de 2000 a.C.. Cavalos da subespécie caballus são domesticados, embora algumas populações domesticadas vivam na natureza como cavalos selvagens. Essas populações selvagens não são verdadeiros cavalos selvagens, que são cavalos que nunca foram domesticados. Há um vocabulário extenso e especializado usado para descrever conceitos relacionados a equinos, abrangendo tudo, desde anatomia até estágios da vida, tamanho, cores, marcas, raças, locomoção e comportamento.",
+"l/1": "Cavalos são adaptados para correr, permitindo-lhes escapar rapidamente predadores, e possuem um bom senso de equilíbrio e uma forte resposta de luta ou fuga. Relacionado a essa habilidade de fugir de predadores na natureza é uma característica incomum: cavalos são capazes de dormir tanto em pé quanto deitado, com cavalos mais jovens tendendo a dormir significativamente mais do que adultos. Cavalos fêmeas, chamados éguas, carregam seus filhotes por aproximadamente 11 meses e um jovem cavalo, chamado potro, pode ficar de pé e correr logo após o nascimento. A maioria dos cavalos domesticados começa a treinar sob uma sela ou em um chicote entre as idades de dois e quatro anos. Eles atingem o desenvolvimento adulto completo aos cinco anos, e têm uma vida média entre 25 e 30 anos.",
+"l/2": "Raças de cavalos são amplamente classificadas em três categorias baseadas no temperamento: cavalos espirituosos \"de sangue quente\", conhecidos por sua velocidade e resistência; cavalos \"de sangue frio\", como cavalos de tração e alguns pôneis, adequados para trabalhos lentos e pesados; e \"sangue quente\", desenvolvidos pela travessia de cavalos de sangue quente e sangue frio, e muitas vezes criados para fins específicos de equitação, particularmente na Europa. Mais de 300 raças de cavalos existem em todo o mundo, tendo sido desenvolvidas para uma ampla gama de usos.",
+"l/3": "Cavalos e humanos interagem em uma ampla variedade de competições esportivas e atividades recreativas não competitivas, bem como em atividades de trabalho, como trabalho policial, agricultura, entretenimento e terapia. Os cavalos eram historicamente usados na guerra, a partir do qual uma grande variedade de técnicas de pilotagem e condução se desenvolveu, usando muitos estilos diferentes de equipamentos e métodos de controle. Muitos produtos são derivados de cavalos, incluindo carne, leite, couro, cabelo, osso e produtos farmacêuticos extraídos da urina de éguas grávidas.",
+"f/Conservação (IUCN)": "Domesticada",
+"f/Nome científico": "Equus ferus"
+},
+"pistas": []
+},
+{
+"id": "dissolution-of-the-soviet-union",
+"titulo": "Dissolução da União Soviética",
+"secao": "historia",
+"en": "Dissolution of the Soviet Union",
+"texto": {
+"l/0": "Em 26 de dezembro de 1991, a União Soviética foi formalmente dissolvida e deixou de existir como um estado soberano. Também pôs fim ao governo federal da União Soviética e aos esforços do líder soviético Mikhail Gorbachev para reformar o sistema político e econômico soviético, numa tentativa de parar um período de estagnação política e econômica.",
+"l/1": "O colapso da União Soviética em 1991 resultou de vários fatores: estagnação econômica crônica, o fardo financeiro insustentável da corrida armamentista com os Estados Unidos e conflitos estrangeiros, nacionalismo étnico intenso e separatismo dentro de suas repúblicas sindicais, e os efeitos desestabilizadores das reformas de Gorbachev (particularmente glasnost e perestroika).",
+"l/2": "O processo começou com a crescente agitação nas repúblicas sindicais do país, tornando-se um conflito político e legislativo incessante entre elas e o governo central. Até seus últimos anos, a União Soviética era composta de 15 repúblicas sindicais que serviam como pátrias de diferentes grupos étnicos. A Estônia foi a primeira república sindical a declarar soberania do Estado em 16 de novembro de 1988. A Lituânia foi a primeira república a declarar independência, em março de 1990.",
+"l/3": "Durante o fracassado golpe de agosto de 1991, os radicais comunistas tentaram derrubar Gorbachev e reverter suas reformas. No entanto, a turbulência fez com que o governo central em Moscou perdesse influência, levando muitas repúblicas a declarar independência nos dias e meses seguintes. Em 8 de dezembro de 1991, os líderes de suas três repúblicas fundadoras - a RSS russa, a RSS bielorrussa e a RSS ucraniana - assinaram os Acordos de Belovezha e declararam que a União Soviética não existia mais. Mais oito repúblicas aderiram à declaração pouco depois. Os Acordos de Belovezha também estabeleceram a Comunidade de Estados Independentes (CIS) para substituir a União Soviética como uma comunidade. O Cazaquistão foi a última república a declarar independência, em 16 de dezembro. Todos os estados pós-soviéticos, com exceção da Geórgia e dos estados bálticos, se juntaram à CEI em 21 de dezembro assinando o Protocolo Alma-Ata. A Rússia, como de longe a maior e mais populosa república, tornou-se o reconhecido Estado sucessor da União Soviética.",
+"l/4": "Em 25 de dezembro de 1991, Gorbachev renunciou e transferiu seus poderes presidenciais - incluindo o controle dos códigos de lançamento nuclear - para o presidente russo Boris Yeltsin. Naquela noite, a bandeira soviética foi baixada do Kremlin de Moscou pela última vez e substituída pela tricolor russa. No dia seguinte, o Soviete das Repúblicas, a câmara alta do Soviete Supremo da União Soviética, dissolveu formalmente a União Soviética, adotando a Declaração no 142-N. A dissolução marcou o culminar das revoluções de 1989 e o fim da Guerra Fria.",
+"l/5": "No rescaldo da Guerra Fria, vários estados pós-soviéticos mantiveram laços estreitos com a Rússia e formaram organizações multilaterais como a CEI e a Organização do Tratado de Segurança Coletiva (CSTO). Alguns, notadamente os estados bálticos, saíram da esfera de influência russa e se dirigiram para o Ocidente.",
+"f/Data": "(3 years, 1 month, and 10 days)"
+},
+"pistas": [
+"ingles_solto: (3 years, 1 month, and 10 days)"
+]
+},
+{
+"id": "groundwater",
+"titulo": "Água subterrânea",
+"secao": "ecologia",
+"en": "Groundwater",
+"texto": {
+"l/0": "Água subterrânea é a água presente sob a superfície da Terra em rocha e solo espaços de poros e nas fraturas de formações rochosas. Cerca de 30% de toda a água doce disponível no mundo é subterrânea. Uma unidade de rocha ou um depósito não consolidado é chamado de aquífero quando pode produzir uma quantidade utilizável de água. A profundidade em que os espaços de poros do solo ou fraturas e vazios na rocha ficam completamente saturados com água é chamada de mesa de água. A água subterrânea é recarregada da superfície, pode descarregar da superfície naturalmente em nascentes e verrugas, e pode formar oásis ou zonas úmidas. Água subterrânea também é muitas vezes retirada para uso agrícola, municipal e industrial, construindo e operando poços de extração. O estudo da distribuição e movimento das águas subterrâneas é hidrogeologia, também chamada de hidrologia das águas subterrâneas.",
+"l/1": "Normalmente, a água subterrânea é considerada como água fluindo através de aquíferos rasos, mas, no sentido técnico, também pode conter umidade do solo, permafrost (solo congelado), água imóvel em rocha de baixa permeabilidade e água geotérmica profunda ou de formação de óleo. A água subterrânea é hipoteticamente para fornecer lubrificação que pode influenciar o movimento de falhas. É provável que grande parte da subsuperfície da Terra contenha um pouco de água, que pode ser misturada com outros fluidos em alguns casos.",
+"l/2": "Água subterrânea é muitas vezes mais barata, mais conveniente e menos vulnerável à poluição do que a água da superfície. Portanto, é comumente usado para abastecimento público de água potável. Por exemplo, a água subterrânea fornece a maior fonte de armazenamento de água utilizável nos Estados Unidos, e a Califórnia retira anualmente a maior quantidade de água subterrânea de todos os estados. Os reservatórios subterrâneos contêm muito mais água do que a capacidade de todos os reservatórios de superfície e lagos nos EUA, incluindo os Grandes Lagos. Muitos abastecimentos de água municipais são derivados exclusivamente de águas subterrâneas. Mais de 2 bilhões de pessoas confiam nela como sua principal fonte de água em todo o mundo.",
+"l/3": "O uso humano de água subterrânea causa problemas ambientais. Por exemplo, águas subterrâneas poluídas são menos visíveis e mais difíceis de limpar do que poluição em rios e lagos. A poluição das águas subterrâneas geralmente resulta de descarte indevido de resíduos em terra. As principais fontes incluem produtos químicos industriais e domésticos e aterros de lixo, fertilizantes e pesticidas usados na agricultura, lagoas de resíduos industriais, rejeitos e águas residuais de minas, fracking industrial, poços de salmoura de campo de petróleo, vazamento de tanques e oleodutos subterrâneos de armazenamento de petróleo, lamas de esgoto e sistemas sépticos. Além disso, as águas subterrâneas são suscetíveis à intrusão de água salgada em áreas costeiras e podem causar subsidência de terras quando extraídas insustentáveis, levando a cidades afundadas (como Bangkok) e perda de altitude (como os múltiplos metros perdidos no Vale Central da Califórnia). Essas questões são mais complicadas pelo aumento do nível do mar e outros efeitos das mudanças climáticas, particularmente aqueles no ciclo da água. A inclinação axial da Terra mudou por causa do bombeamento de água subterrânea humana.",
+"x/0/h": "Definição",
+"x/0/0": "Água subterrânea é água doce localizada no espaço de poros subterrâneos do solo e das rochas. Também é água que flui dentro de aquíferos abaixo da mesa de água. Às vezes é útil fazer uma distinção entre águas subterrâneas que está intimamente associada com a água da superfície, e águas subterrâneas profundas em um aquífero (chamado de \"água fóssil\" se ele se infiltrou no solo milênios atrás).",
+"x/1/h": "Papel no ciclo da água",
+"x/1/0": "Água subterrânea pode ser pensada nos mesmos termos que a água de superfície: entradas, saídas e armazenamento. A entrada natural para a água subterrânea é a infiltração da água superficial, que deve então se infiltrar para baixo para chegar à água subterrânea. As saídas naturais das águas subterrâneas são nascentes e infiltrações para os oceanos. O armazenamento de água subterrânea pode ser muito maior (em volume) em comparação com suas entradas do que a água da superfície e tem uma taxa de rotatividade mais lenta, embora isso dependa das características do aquífero. Essa diferença torna mais fácil para os humanos usar água subterrânea insustentável por um longo tempo sem consequências severas. No entanto, a longo prazo, a taxa média de infiltração acima de uma fonte de água subterrânea, mais a entrada de córregos, é o limite superior para o consumo médio de água dessa fonte.",
+"x/1/1": "A água subterrânea é naturalmente reabastecida pela água da superfície da precipitação, riachos e rios quando esta recarga chega à mesa de água.",
+"x/1/2": "A água subterrânea pode ser um \"reservatório\" de longo prazo do ciclo natural da água (com tempos de residência de dias a milênios), em oposição a reservatórios de água de curto prazo, como a atmosfera e a água de superfície fresca (que têm tempos de residência de minutos a anos). A água subterrânea profunda (que está muito distante da recarga da superfície) pode levar muito tempo para completar seu ciclo natural. Água subterrânea pode influenciar a distribuição espacial da fotossíntese terrestre, com a força dessa relação variando entre os tipos de vegetação.",
+"x/1/3": "A Grande Bacia Artesiana no centro e leste da Austrália é um dos maiores sistemas de aquíferos confinados do mundo, estendendo-se por quase 2 milhões de km2. Analisando os oligoelementos na água provenientes do subsolo profundo, os hidrogeólogos conseguiram determinar que a água extraída desses aquíferos pode ter mais de 1 milhão de anos.",
+"x/1/4": "Ao comparar a idade das águas subterrâneas obtidas de diferentes partes da Grande Bacia Artesiana, os hidrogeólogos descobriram que ela aumenta em idade através da bacia. Onde a água recarrega os aquíferos ao longo da Divisão Oriental, as idades são jovens. é medida que a água subterrânea flui para o oeste através do continente, ela aumenta em idade, com as águas subterrâneas mais antigas ocorrendo nas partes ocidentais. Isso significa que, para ter viajado quase 1000 km da fonte de recarga em 1 milhão de anos, a água subterrânea que flui através da Grande Bacia Artesiana viaja a uma taxa média de cerca de 1 metro por ano.",
+"x/2/h": "Temperatura",
+"x/2/0": "A alta capacidade térmica específica da água e o efeito isolante do solo e da rocha podem mitigar os efeitos do clima e manter a água subterrânea a uma temperatura relativamente estável. Em alguns lugares onde as temperaturas das águas subterrâneas são mantidas por este efeito a cerca de 10 ° C, as águas subterrâneas podem ser usadas para controlar a temperatura dentro das estruturas da superfície. Por exemplo, durante o tempo quente, águas subterrâneas relativamente frias podem ser bombeadas através de radiadores em uma casa e depois retornadas ao solo em outro poço. Durante as estações frias, por ser relativamente quente, a água pode ser usada da mesma forma que uma fonte de calor para bombas de calor que é muito mais eficiente do que usar ar.",
+"x/3/h": "Disponibilidade",
+"x/3/0": "A água subterrânea representa cerca de 30% do suprimento mundial de água doce, que é cerca de 0,76% da água do mundo inteiro, incluindo oceanos e gelo permanente. Cerca de 99% da água doce líquida do mundo é subterrânea. O armazenamento global de água subterrânea é aproximadamente igual à quantidade total de água doce armazenada na neve e no gelo, incluindo os pólos norte e sul. Isso faz com que seja um recurso importante que pode atuar como um armazenamento natural que pode proteger contra a escassez de água superficial, como em tempos de seca.",
+"x/4/h": "Quantidades",
+"x/4/0": "A água subterrânea é a fonte de água doce mais acessada em todo o mundo, inclusive como água potável, irrigação e fabricação. A água subterrânea é responsável por cerca de metade da água potável do mundo, 40% da água de irrigação e um terço da água para fins industriais."
+},
+"pistas": []
+},
+{
+"id": "johannes-brahms",
+"titulo": "Johannes Brahms",
+"secao": "artes",
+"en": "Johannes Brahms",
+"texto": {
+"l/0": "Johannes Brahms (7 de maio de 1833 - 3 de abril de 1897) foi um compositor, pianista e maestro alemão do período romano médio. Sua música apresenta contraponto expressivo, dissonância mais livre, vitalidade rítmica e formas tradicionais. Suas obras incluem quatro sinfonias, quatro concertos, um Requiem, muita música de câmara, e centenas de arranjos de música folclórica e (canções de arte alemãs).",
+"l/1": "Nascido em Hamburgo, numa família musical, Brahms compôs e se apresentou localmente em sua juventude antes de visitar a Europa Central como pianista, estreando seus próprios trabalhos e conhecendo Franz Liszt em Weimar. Ele trabalhou com Ede Reményi e, através de Joseph Joachim, ganhou o apoio e orientação de Robert e Clara Schumann. Ele morava com Clara em Düsseldorf, devotando-se a ela em meio ao compromisso voluntário de Robert. Após a morte de Robert, eles permaneceram amigos íntimos. Brahms nunca se casou, focando em seu trabalho como compositor propenso a autocrítica.",
+"l/2": "Embora inovador, ele foi considerado conservador na Guerra dos Românticos, na qual ele lamentou seu envolvimento. Mas suas obras foram bem sucedidas, ganhando um círculo de apoiadores, amigos e músicos. Eduard Hanslick os saudou como música absoluta, e Hans von Bülow o nomeou herdeiro de Johann Sebastian Bach e Ludwig van Beethoven, que Richard Wagner zombou. Em Viena, ele liderou o Singakademie e Gesellschaft der Musikfreunde, programando a música precoce e muitas vezes \"séria\" que ele estudou. Ele pensou em se aposentar da composição tarde da vida, mas continuou escrevendo música de câmara para músicos premiados.",
+"l/3": "Ele compartilhou admiração mútua com Antonín Dvořák e Johann Strauss II. Uma nova geração, incluindo Max Reger e Alexander Zemlinsky, misturou seu estilo com o de Wagner. Assim como Arnold Schoenberg, enfatizando a coerência estrutural \"progressiva\" (que desenvolve variação) da música de Brahms. Continua sendo um marco do repertório de concertos, influenciando compositores do século XXI.",
+"x/0/h": "Abraçando",
+"x/0/0": "O pai de Brahms, Johann Jakob Brahms, era da cidade de Heide, em Holstein. Contra a vontade da família, Johann Jakob seguiu carreira na música, chegando em Hamburgo aos 19 anos. Ele encontrou trabalho tocando contrabaixo, ele também tocou em um sexteto no Alster-pavilhão em Jungfernstieg de Hamburgo. Em 1830, Johann Jakob foi nomeado como um chifre na milícia de Hamburgo. Casou-se com Johanna Henrika Christiane Nissen no mesmo ano. Uma costureira de classe média 17 anos mais velha, ela gostava de escrever cartas e ler, apesar de uma educação aparentemente limitada.",
+"x/0/1": "Johannes Brahms nasceu em 1833. Sua irmã Elisabeth (Elise) nasceu em 1831 e um irmão mais novo Fritz Friedrich nasceu em 1835. A família então morava em apartamentos pobres em Gängeviertel (Hamburgo) e lutava economicamente. (Johann Jakob até considerou emigrar para os Estados Unidos quando um empresário, reconhecendo o talento de Johannes, prometeu-lhes fortuna lá.) Eventualmente Johann Jakob se tornou um músico na Philharmonisches Staatsorchester Hamburg tocando contrabaixo, chifre e flauta. Para diversão, ele tocou primeiro violino em quartetos de cordas. A família mudou-se ao longo dos anos para uma acomodação melhor em Hamburgo.",
+"x/1/h": "Treino",
+"x/1/0": "Johann Jakob deu ao filho seu primeiro treinamento musical; Johannes também aprendeu a tocar violino e os fundamentos de tocar violoncelo. Desde 1840 estudou piano com Otto Friedrich Willibald Cossel. Cossel reclamou em 1842 que Brahms \"poderia ser um bom jogador, mas ele não vai parar sua composição interminável.\"",
+"x/1/1": "Aos 10 anos, Brahms fez sua estréia como intérprete em um concerto privado, incluindo Quinteto para Piano e Winds Op de Beethoven. 16 e um quarteto de piano de Mozart. Ele também tocou como um trabalho solo, uma étude de Henri Herz. Em 1845, ele tinha escrito uma sonata de piano em G menor. Seus pais desaprovaram seus primeiros esforços como compositor, sentindo que ele tinha melhores perspectivas de carreira como intérprete.",
+"x/1/2": "De 1845 a 1848 Brahms estudou com o professor de Cossel, o pianista e compositor Eduard Marxsen. Marxsen tinha sido um conhecido pessoal de Beethoven e Schubert, admirava as obras de Mozart e Haydn, e era um devoto da música de J. S. Bach. Marxsen transmitiu a Brahms a tradição desses compositores e garantiu que as próprias composições de Brahms fossem fundamentadas nessa tradição.",
+"x/2/h": "Recitais",
+"x/2/0": "Em 1847, Brahms fez sua primeira aparição pública como pianista solo em Hamburgo, tocando uma fantasia de Sigismund Thalberg. Seu primeiro recital completo de piano, em 1848, incluiu uma fuga de Bach, bem como obras de Marxsen e virtuosis contemporâneos, como Jacob Rosenhain. Um segundo recital em abril de 1849 incluiu a sonata Waldstein de Beethoven e uma fantasia de valsa de sua própria composição e recebeu críticas favoráveis de jornais.",
+"x/2/1": "Histórias persistentes de adolescentes pobres Brahms tocando em bares e bordéis têm apenas proveniência anedótica, e muitos estudiosos modernos os descartam; a família Brahms era relativamente próspera, e a legislação de Hamburgo proibia estritamente a música em, ou a admissão de menores a bordéis.",
+"x/3/h": "Juvenilia.",
+"x/3/0": "A Juvenilia de Brahms era composta por piano, música de câmara e trabalha para coro de vozes masculinas. Sob o pseudônimo de G. W. Marks, alguns arranjos de piano e fantasias foram publicados pela firma de Hamburgo de Cranz em 1849. A primeira obra de Brahms que ele reconheceu. 4 e a música Heimkehr Op. 7 No. 6) datam de 1851. No entanto, Brahms foi mais tarde assíduo em eliminar todas as suas juvenilias. Mesmo em 1880, ele escreveu para sua amiga Elise Giesemann para enviar-lhe seus manuscritos de música coral para que eles pudessem ser destruídos.",
+"x/4/h": "Colaboração e viagens",
+"x/4/0": "Em 1850 Brahms conheceu o violinista húngaro Ede Reményi e o acompanhou em vários recitais nos próximos anos. Esta foi sua introdução à música \"estilo cigano\", como as csardas, que mais tarde viriam a provar a fundação de suas composições mais lucrativas e populares, os dois conjuntos de danças húngaras (1869 e 1880). 1850 também marcou o primeiro contato de Brahms (embora um fracassado) com Robert Schumann; durante a visita de Schumann a Hamburgo naquele ano, amigos persuadiram Brahms a enviar ao primeiro algumas de suas composições, mas o pacote foi devolvido sem abrir.",
+"x/4/1": "Em 1853, Brahms fez uma turnê com Reményi, visitando o violinista e compositor Joseph Joachim em Hanôver, em maio. Brahms já tinha ouvido Joachim tocando solo no Concerto de Violino de Beethoven e ficou profundamente impressionado. Brahms tocou algumas de suas próprias peças de piano solo para Joachim, que se lembrou cinq enta anos depois: \"Nunca no curso da vida do meu artista eu estive mais completamente sobrecarregado\". Este foi o começo de uma amizade que durou toda a vida, embora temporariamente descarrilou quando Brahms tomou o lado da esposa de Joachim em seus processos de divórcio de 1883.",
+"x/5/h": "Os Schumanns e Leipzig",
+"x/5/0": "Brahms visitou Düsseldorf em outubro de 1853, e, com uma carta de apresentação de Joachim, foi recebido pelos Schumanns. Robert, muito impressionado e encantado com o talento do jovem de 20 anos, publicou um artigo intitulado \"Neue Bahnen\" (\"Novos Caminhos\") na edição de 28 de outubro da revista Neue Zeitschrift für Musik nomeando Brahms como alguém que estava \"falhado em dar expressão aos tempos da maneira mais alta e ideal\".",
+"f/Nascimento": "7 de maio de 1833",
+"f/Local de nascimento": "Hamburgo",
+"f/Morte": "3 de abril de 1897",
+"f/Local da morte": "Viena",
+"f/Ocupação": "Compositor, maestro, pianista"
+},
+"pistas": [
+"eventualmente: sário, reconhecendo o talento de Johannes, prometeu-lhes fortuna lá.) Eventualmente Johann Jakob se tornou um músico na "
+]
+},
+{
+"id": "russian-civil-war",
+"titulo": "Guerra Civil Russa",
+"secao": "historia",
+"en": "Russian Civil War",
+"texto": {
+"l/0": "A Guerra Civil Russa foi uma guerra civil multipartidária no antigo Império Russo, que durou de 1917 a 1922, provocada pela derrubada do Governo Provisório Russo na Revolução de Outubro, como muitas facções disputaram para determinar o futuro político da Rússia. Isso resultou na formação da República Socialista Federativa Soviética Russa e mais tarde da União Soviética na maior parte de seu território. Seu final marcou o fim da Revolução Russa, que foi um dos principais eventos do século XX.",
+"l/1": "A monarquia russa terminou com a abdicação do czar Nicolau II durante a Revolução de Fevereiro, e a Rússia estava em um estado de fluxo político. Um verão tenso culminou na Revolução de Outubro, onde os bolcheviques derrubaram o governo provisório da nova República Russa. A tomada do poder pelos bolcheviques não foi universalmente aceita, e o país entrou em um conflito que se tornou uma guerra civil em grande escala em maio-junho de 1918. Os dois maiores combatentes foram o Exército Vermelho, lutando pelo estabelecimento de um Estado socialista liderado pelos bolcheviques liderado por Vladimir Lenin, e as forças conhecidas como o movimento branco (e seu Exército Branco), lideradas principalmente pelos oficiais de direita do Império Russo, unidos em torno da figura de Alexander Kolchak. Além disso, socialistas militantes rivais, notadamente os anarquistas ucranianos dos Makhnovshchina e socialistas-revolucionários de esquerda, estavam envolvidos em conflito contra os bolcheviques. Eles, assim como exércitos verdes não ideológicos, se opuseram aos bolcheviques, aos brancos e aos intervencionistas estrangeiros. Treze estados estrangeiros intervieram contra o Exército Vermelho, notadamente a intervenção aliada, cujo objetivo principal era restabelecer a Frente Oriental da Primeira Guerra Mundial. Três estados estrangeiros das Potências Centrais também intervieram, rivalizando com a intervenção aliada com o objetivo principal de manter o território que haviam recebido no Tratado de Brest-Litovsk com a Rússia Soviética.",
+"l/2": "Os bolcheviques inicialmente consolidaram o controle sobre a maior parte do antigo império. O Tratado de Brest-Litovsk foi uma paz de emergência com o Império Alemão, que havia capturado vastas áreas do território russo durante o caos da revolução. Em maio de 1918, a Legião Checoslovaca na Rússia se revoltou na Sibéria. Em reação, os Aliados começaram suas intervenções no norte da Rússia e na Sibéria. Isso, combinado com a criação do Governo Provisório de Toda a Rússia, viu a redução do território controlado pelos bolcheviques para a maior parte da Rússia Europeia e partes da Ásia Central. Em 1919, o Exército Branco lançou várias ofensivas do leste em março, do sul em julho e do oeste em outubro. Os avanços foram posteriormente verificados pela Frente Oriental contra-ofensiva, a Frente Sul contra-ofensiva, e a derrota do Exército do Noroeste.",
+"l/3": "Em 1919, os exércitos brancos estavam em retirada e no início de 1920 foram derrotados em todas as três frentes. Embora os bolcheviques fossem vitoriosos, a extensão territorial do Estado russo havia sido reduzida, pois muitos grupos étnicos não russos usaram a desordem para pressionar pela independência nacional. Em março de 1921, durante uma guerra relacionada contra a Polônia, a Paz de Riga foi assinada, dividindo territórios disputados na Bielorrússia e na Ucrânia entre a República da Polônia de um lado e a Rússia Soviética e a Ucrânia Soviética do outro. A Rússia soviética invadiu todas as nações recém-independentes do antigo império ou apoiou as forças bolcheviques e socialistas lá, embora o sucesso de tais invasões fosse limitado. Estónia, Letónia e Lituânia repeliram invasões soviéticas, Ucrânia e Bielorrússia foram divididos (como resultado da Guerra Polaco-Soviética), enquanto Armênia, Azerbaijão e Geórgia foram ocupadas pelo Exército Vermelho. Em 1921, os bolcheviques haviam derrotado os movimentos nacionais na Ucrânia e no Cáucaso, embora as revoltas anti-bolcheviques na Ásia Central durassem até o final dos anos 1920.",
+"l/4": "Os exércitos sob Kolchak foram forçados a recuar em massa para o leste. As forças bolcheviques avançaram para o leste, apesar de encontrar resistência em Chita, Yakut e Mongólia. Logo o Exército Vermelho dividiu os exércitos Don e Voluntário, forçando evacuações em Novorossiysk em março e Crimeia em novembro de 1920. Depois disso, a luta foi esporádica até que a guerra terminou com a captura de Vladivostok em outubro de 1922, mas a resistência anti-bolchevique continuou com o movimento muçulmano Basmachi na Ásia Central e Khabarovsk Krai até 1934. Houve cerca de 7 a 12 milhões de baixas durante a guerra, a maioria civis.",
+"f/Local": "Antigo Império Russo - República Russa",
+"f/Data": "7 de novembro de 1917–25 de outubro de 1922"
+},
+"pistas": []
+},
+{
+"id": "shia-islam",
+"titulo": "Shia Islam",
+"secao": "ideias",
+"en": "Shia Islam",
+"texto": {
+"l/0": "O Islã xiita é o segundo maior ramo do Islã. Está enraizada na crença de que o profeta islâmico Muhammad explicitamente designou seu primo e genro Ali ibn Abi Talib como seu legítimo sucessor político (califa) e o líder espiritual divinamente guiado da comunidade muçulmana (imam). Muçulmanos xiitas afirmam que o direito divino de Ali à liderança foi injustamente usurpado na reunião de Saqifa, onde certos companheiros de Maomé aparentemente agiram contra o mandato do Profeta para nomear Abu Bakr como califa. Enquanto os muçulmanos sunitas aceitam o governo de Abu Bakr, Umar e Uthman, os muçulmanos xiitas permanecem firmes em honrar o que eles percebem ser os desejos do Profeta, reconhecendo Ali sozinho como o verdadeiro e legítimo sucessor de Muhammad.",
+"l/1": "Os muçulmanos xiitas acreditam que o imamato continuou legitimamente através dos filhos de Ali, Hasan e Husayn, após o qual vários ramos xiitas surgiram para seguir as linhas dos verdadeiros imãs. Central para a devoção xiita é uma profunda reverência para a, a família purificada de Muhammad, que são reconhecidos como os herdeiros infalíveis de seu conhecimento divinamente concedido e autoridade espiritual. Locais sagrados xiitas incluem o santuário de Ali em Najaf, o santuário de Husayn em Karbala, e outros mausoléus dos reverenciados.",
+"l/2": "Os muçulmanos xiitas constituem uma estimativa de 10 a 3% da população muçulmana do mundo, totalizando aproximadamente 200 a 260 milhões de seguidores fiéis a partir de 2026. Os três principais ramos xiitas são o Twelverismo, o Isma'ilismo e o Zaidismo. Muçulmanos xiitas formam a maioria no Irã, Iraque e Azerbaijão, enquanto compõem quase metade da população muçulmana do Líbano e Bahrein. Comunidades xiitas substanciais também existem na Turquia, Iêmen, Arábia Saudita, Afeganistão e no sul da Ásia. O Irã continua sendo o único país do mundo onde o Islã xiita serve oficialmente como a base de seu quadro legal e sistema de governança."
+},
+"pistas": []
+},
+{
+"id": "slovakia",
+"titulo": "Eslováquia",
+"secao": "paises",
+"en": "Slovakia",
+"texto": {
+"l/0": "A Eslováquia, oficialmente a República Eslovaca, é um país sem litoral na Europa Central. Faz fronteira com a Polônia, ao norte, a Ucrânia, ao leste, a Hungria, ao sul, a Áustria, ao oeste, e a República Tcheca, ao noroeste. O território montanhoso da Eslováquia se estende por cerca de 5,4 milhões de habitantes. A capital e maior cidade é Bratislava, enquanto a segunda maior cidade é Košice.",
+"l/1": "Os eslavos chegaram ao território da atual Eslováquia nos séculos V e VI. Desde o final do século VI, partes da Eslováquia moderna foram incorporadas ao Khaganate Avar. No século VII, os eslavos desempenharam um papel significativo na criação do Império de Samo. Quando o Khaganate Avar se dissolveu no século IX, os eslavos estabeleceram o Principado de Nitra antes de ser anexado pelo Principado da Morávia, que mais tarde se tornou a Grande Morávia. Quando a Grande Morávia caiu no século X, o território foi integrado ao Principado da Hungria no final do século IX, que mais tarde se tornou o Reino da Hungria em 1000. Em 1241 e 1242, após a invasão mongol da Europa, grande parte do território foi destruído, mas foi recuperado em grande parte graças ao rei húngaro Béla IV. Durante os séculos XVI e 17, porções do sul da atual Eslováquia foram incorporadas às províncias do Império Otomano. As áreas controladas pelos otomanos foram cedidas aos Habsburgos na virada do século XVIII. A declaração de independência húngara em 1848 foi seguida no mesmo ano pela Revolta Eslovaca através da criação do Conselho Nacional Eslovaco. Embora a revolta não tenha alcançado seu objetivo, desempenhou um papel importante na cimentação de uma identidade nacional eslovaca. As guerras de independência húngaras acabaram resultando em um compromisso que estabeleceu o Império Austro-Húngaro.",
+"l/2": "Durante a Primeira Guerra Mundial, o Conselho Nacional da Checoslováquia lutou com sucesso pela independência em meio ao colapso do Império Austro-Húngaro, e o estado da Checoslováquia foi proclamado em 1918. As fronteiras foram estabelecidas pelo Tratado de Saint Germain em 1919 e pelo Tratado de Trianon em 1920. A Tchecoslováquia incorporou o território da atual Eslováquia, que era inteiramente parte do Reino da Hungria. Na preparação para a Segunda Guerra Mundial, os partidos fascistas locais gradualmente chegaram ao poder nas terras eslovacas, e a primeira República Eslovaca foi estabelecida em 1939 como um estado cliente fascista clerical de partido único sob o controle da Alemanha nazista. Em 1940, o país se juntou ao Eixo quando seus líderes assinaram o Pacto Tripartite. A Tchecoslováquia foi restabelecida após a libertação do país no final da guerra em 1945. Após o golpe de 1948 apoiado pelos soviéticos, a Tchecoslováquia tornou-se um estado comunista dentro do Bloco Oriental, um estado satélite da União Soviética por trás da Cortina de Ferro e membro do Pacto de Varsóvia. Tentativas de liberalizar o comunismo culminaram na Primavera de Praga, que foi suprimida pela invasão da Tchecoslováquia pelo Pacto de Varsóvia em agosto de 1968. Em 1989, a Revolução de Veludo terminou pacificamente o domínio comunista na Tchecoslováquia. A Eslováquia tornou-se um estado democrático independente em 1 de janeiro de 1993 após a dissolução pacífica da Tchecoslováquia, às vezes referida como o divórcio de Veludo.",
+"l/3": "A Eslováquia é um país desenvolvido com uma economia avançada de alta renda. O país mantém uma combinação de economia de mercado com um sistema de segurança social abrangente, proporcionando aos cidadãos cuidados de saúde universais, educação gratuita, uma das menores idades de aposentadoria na Europa e uma das licenças parentais mais pagas na OCDE. A Eslováquia é membro da União Europeia, da zona do euro, do Espaço Schengen, das Nações Unidas, da OTAN, do CERN, da OCDE, da OMC, do Conselho da Europa, do Grupo Visegrád e da OSCE. A Eslováquia também abriga oito Patrimônios Mundiais da UNESCO. Conhecida como a \"Detroit Europeia\" devido à sua densa concentração de fabricação automotiva, a Eslováquia é a maior produtora de carros per capita do mundo. O país fabricou um total de 1,08 milhão de carros em 2023, com o setor automotivo representando 44% de sua produção industrial total.",
+"f/Capital": "Bratislava",
+"f/Maior cidade": "capital",
+"f/Línguas oficiais": "Eslovaco",
+"f/População": "5,403,009",
+"f/Área (km²)": "49,035",
+"f/Moeda": "Euro (é)",
+"f/Fundação": "28 de outubro de 1918"
+},
+"pistas": []
+},
+{
+"id": "technology",
+"titulo": "Tecnologia",
+"secao": "ciencias",
+"en": "Technology",
+"texto": {
+"l/0": "A tecnologia é a aplicação do conhecimento conceitual para alcançar objetivos práticos, especialmente de forma reproduzível. A palavra tecnologia também pode significar os produtos resultantes de tais esforços, incluindo produtos tangíveis, como ferramentas ou máquinas, e intangíveis, como software. A tecnologia desempenha um papel crítico na ciência, engenharia e vida cotidiana.",
+"l/1": "Avanços tecnológicos levaram a mudanças significativas na sociedade. A mais antiga tecnologia conhecida é a ferramenta de pedra, usada durante a pré-história, seguida pelo controle do fogo - que por sua vez contribuiu para o crescimento do cérebro humano e o desenvolvimento da linguagem durante a Idade do Gelo, de acordo com a hipótese da culinária. A invenção da roda na Idade do Bronze permitiu uma maior viagem e a criação de máquinas mais complexas. Invenções tecnológicas mais recentes, incluindo a imprensa, telefone e internet, reduziram barreiras à comunicação e inauguraram a economia do conhecimento.",
+"l/2": "Enquanto a tecnologia contribui para o desenvolvimento econômico e melhora a prosperidade humana, também pode ter impactos negativos, como poluição e esgotamento de recursos, e pode causar danos sociais, como desemprego tecnológico resultante da automação. Como resultado, debates filosóficos e políticos sobre o papel e o uso da tecnologia, a ética da tecnologia e as maneiras de mitigar suas desvantagens estão em andamento."
+},
+"pistas": []
+},
+{
+"id": "frequency",
+"titulo": "Frequência",
+"secao": "ciencias",
+"en": "Frequency",
+"texto": {
+"l/0": "Frequência é o número de ocorrências de um evento repetido por unidade de tempo. A frequência é um parâmetro importante usado na ciência e na engenharia para especificar a taxa de fenômenos oscilatórios e vibratórios, como vibrações mecânicas, sinais de áudio (som), ondas de rádio e luz.",
+"l/1": "O intervalo de tempo entre os eventos é chamado de período. É a recíproca da frequência. Por exemplo, se um coração bate a uma frequência de 120 vezes por minuto (2 hertz), seu período é de meio segundo.",
+"l/2": "Definições especiais de frequência são usadas em certos contextos, como a frequência angular em propriedades rotacionais ou cíclicas, quando a taxa de progresso angular é medida. Frequência espacial é definida para propriedades que variam ou ocorrem repetidamente em geometria ou espaço.",
+"l/3": "A unidade de medida de frequência no Sistema Internacional de Unidades (SI) é o hertz, tendo o símbolo Hz."
+},
+"pistas": []
+},
+{
+"id": "immanuel-kant",
+"titulo": "Immanuel Kant",
+"secao": "ideias",
+"en": "Immanuel Kant",
+"texto": {
+"l/0": "Immanuel Kant (nascido Emanuel Kant; 22 de abril de 1724 - 12 de fevereiro de 1804) foi um filósofo alemão. Nascido em Königsberg, no Reino da Prússia, ele é considerado um dos pensadores centrais do Iluminismo. Seus trabalhos abrangentes e sistemáticos em epistemologia, metafísica, lógica, ética, estética, teoria política e filosofia da religião fizeram dele uma das figuras mais influentes e altamente discutidas na filosofia ocidental moderna.",
+"l/1": "A filosofia de Kant é centrada no sujeito humano e motivada pelo desejo de garantir a possibilidade de conhecimento e moralidade contra as ameaças do ceticismo e determinismo. Na Crítica da Razão Pura (1781/1787), Kant defende o idealismo transcendental, a doutrina de que o espaço e o tempo são meras \"formas de intuição\" que estruturam toda a experiência e que temos conhecimento apenas de \"aparências\" e não da natureza das coisas em si mesmas. Kant traçou um paralelo com a Revolução Copernicana em sua proposta de pensar nos objetos da experiência como conformando-se às formas espaciais e temporais de intuição das pessoas e às categorias do entendimento, em vez do método tradicional de mostrar como a mente poderia se conformar com seus objetos.",
+"l/2": "Kant acreditava que a razão é a fonte da moralidade e que o imperativo categórico liga todos os agentes racionais. Ele acreditava que a estética surge de uma faculdade de julgamento desinteressado. Kant esperava que a paz perpétua pudesse ser assegurada através de uma federação internacional de estados republicanos e cooperação internacional. Kant acreditava que a verdadeira religião é baseada na moralidade. A natureza exata de suas visões religiosas é uma questão de disputa.",
+"f/Nascimento": "22 de abril de 1724",
+"f/Local de nascimento": "Königsberg, Prússia",
+"f/Morte": "12 de fevereiro de 1804",
+"f/Local da morte": "Königsberg, Prússia",
+"f/Região": "Filosofia ocidental"
+},
+"pistas": []
+},
+{
+"id": "international-astronomical-union",
+"titulo": "União Astronômica Internacional",
+"secao": "economia",
+"en": "International Astronomical Union",
+"texto": {
+"l/0": "A União Astronômica Internacional (IAU;, UAI) é uma organização não-governamental internacional (INGO) com o objetivo de avançar a astronomia em todos os aspectos, incluindo a promoção da pesquisa astronômica, divulgação, educação e desenvolvimento através da cooperação global. Foi fundada em 28 de julho de 1919 em Bruxelas, Bélgica, e está sediada em Paris, França.",
+"l/1": "A UAI é composta de membros individuais, que incluem tanto astrônomos profissionais e cientistas juniores, e membros nacionais, como associações profissionais, sociedades nacionais ou instituições acadêmicas. Membros individuais são organizados em divisões, comitês e grupos de trabalho centrados em subdisciplinas, assuntos ou iniciativas particulares. a União tinha 85 membros nacionais e 12.734 membros individuais, abrangendo 90 países e territórios.",
+"l/2": "Entre as principais atividades da UAI está servindo como um fórum para conferências científicas. Ele patrocina nove simpósios anuais e realiza uma Assembleia Geral trianual que define políticas e inclui várias reuniões científicas. A União é mais conhecida por ser a principal autoridade na atribuição de nomes oficiais e designações para objetos astronômicos, e para definir definições uniformes para princípios astronômicos. Também coordena com parceiros nacionais e internacionais, como a UNESCO, para cumprir sua missão.",
+"l/3": "A UAI é membro do Conselho Internacional de Ciências, que é composto por instituições acadêmicas e científicas internacionais e academias nacionais de ciências.",
+"f/Sede": "Paris, França",
+"f/Tipo": "INGO"
+},
+"pistas": [
+"repeticao_radical: ção de nomes oficiais e designações para objetos astronômicos, e para definir definições uniformes para princípios astro"
+]
+},
+{
+"id": "international-space-station",
+"titulo": "Estação Espacial Internacional",
+"secao": "ciencias",
+"en": "International Space Station",
+"texto": {
+"l/0": "A Estação Espacial Internacional (ISS) é uma estação espacial em órbita baixa da Terra (LEO). É o produto do programa da Estação Espacial Internacional e é operado por cinco agências espaciais parceiras: NASA (Estados Unidos), Roscosmos (Rússia), ESA (Europa), JAXA (Japão) e CSA (Canadá). É a primeira estação espacial construída, mantida e tripulada através da cooperação internacional e a maior nave espacial humana já construída. É uma estação de pesquisa orbital, onde experimentos científicos em microgravidade são conduzidos e o ambiente espacial é estudado. Desde 2 de novembro de 2000, ele tem hospedado a mais longa presença humana contínua no espaço. Junto com Tiangong, é uma das duas estações espaciais atualmente operacionais.",
+"l/1": "A estação orbita entre 5164° norte e sul, aproximadamente acima da Terra, abaixo dos cinturões de radiação de Van Allen e da maioria dos detritos espaciais. Sua órbita leva-o a aproximadamente cada 93 minutos ao redor da Terra, vezes por dia. Medindo (com painéis solares) por, é tão grande quanto um futebol de tamanho real ou campo de futebol, e tem um volume interno pressurizado de 1.005 m3, comparável a um avião Boeing 747.",
+"l/2": "A estação é uma estação espacial modular dividida em duas seções principais: o Segmento Orbital Russo (ROS), desenvolvido pela Roscosmos, e o Segmento Orbital dos EUA (USOS), construído pela NASA, ESA, JAXA e CSA. A Estrutura Integrada de Truss conecta o vasto sistema de painéis solares e radiadores da estação aos seus 16 principais módulos pressurizados. Esses módulos apoiam pesquisas científicas, habitação da tripulação, armazenamento, controle de naves espaciais e operações de trava de ar. A ISS tem oito portos de atracação e atracação para visitar naves espaciais. No total, a estação é composta por 43 módulos e elementos diferentes. Tripulações visitam através da nave Soyuz e Crew Dragon, e anteriormente o ônibus espacial. As embarcações de carga incluem Progress, Cargo Dragon, Cygnus, Automated Transfer Vehicle e HTV-X.",
+"l/3": "A ISS é o produto político do desenvolvimento da cooperação internacional no espaço ao longo da era espacial. A estação combina duas estações tripuladas de órbita terrestre: a Estação Espacial Liberdade dos Estados Unidos e a União Soviética MIR-2. O primeiro módulo da ISS foi lançado em 1998, com os principais componentes entregues pelos veículos de lançamento Proton, Soyuz e Space Shuttle. Ocupação de longo prazo começou com a chegada da tripulação Expedição 1 em 2 de novembro de 2000. Desde então, a ISS tem permanecido continuamente habitada, a mais longa presença humana contínua no espaço. 290 indivíduos de 26 países visitaram a estação.",
+"l/4": "Os planos futuros para a ISS incluem a adição de pelo menos um módulo, o Módulo Térmico de Energia de Carga por Axiom Space, formando o segmento comercial da estação. A estação deve permanecer operacional até o final de 2030, com partes dela para serem usadas para a Estação Axiom e a Estação Orbital Russa. Depois disso, a ISS está planejada para ser desorbitada usando o Veículo de Débito dos EUA, mas a crítica a este plano e a proposta de estacionar a estação em uma órbita mais estável e mais alta reuniu apoio do Congresso."
+},
+"pistas": []
+},
+{
+"id": "introduced-species",
+"titulo": "Espécie introduzida",
+"secao": "ecologia",
+"en": "Introduced species",
+"texto": {
+"l/0": "Uma espécie introduzida, espécies exóticas, espécies adventistas, espécies imigrantes, espécies estrangeiras, espécies não indígenas ou espécies não nativas é uma espécie que vive fora de sua distribuição nativa, mas que chegou lá por atividade humana, direta ou indiretamente, e deliberada ou acidentalmente. Espécies não nativas podem ter vários efeitos no ecossistema local. Espécies introduzidas que se estabelecem e se espalham além do local de introdução são consideradas naturalizadas. O processo de introdução humana distingue-se da colonização biológica, em que as espécies se espalham para novas áreas através de \"naturais\" Significa, como tempestades e rafting. A expressão latina neobiota captura a característica de que essas espécies são novas biotas para o seu ambiente em termos de relações de rede biológica estabelecida (por exemplo, food web). Neobiota pode ser dividida em neozoa (também: neozoons, cante. neozoon, ou seja, animais) e neophyta (plantas).",
+"l/1": "O impacto das espécies introduzidas é altamente variável. Alguns têm um efeito negativo substancial em um ecossistema local (caso em que eles também são classificados mais especificamente como uma espécie invasora), enquanto outras espécies introduzidas podem ter pouco ou nenhum impacto negativo (sem invasividade), integrar bem no ecossistema a que foram introduzidas, e geralmente não são consideradas invasivas. Algumas espécies foram introduzidas intencionalmente para combater pragas. Eles são chamados de biocontroles e podem ser considerados como benéficos como uma alternativa aos pesticidas na agricultura, por exemplo. Em alguns casos, o potencial de ser benéfico ou prejudicial a longo prazo permanece desconhecido. Os efeitos das espécies introduzidas em ambientes naturais ganharam muito escrutínio de cientistas, governos, agricultores e outros."
+},
+"pistas": []
+},
+{
+"id": "jordan",
+"titulo": "Jordan",
+"secao": "paises",
+"en": "Jordan",
+"texto": {
+"l/0": "Jordan, oficialmente o Reino Hachemita da Jordânia, é um país na região do Levante do Sul da Ásia Ocidental. A Jordânia é limitada pela Síria ao norte, Iraque ao leste, Arábia Saudita ao sul, e tanto Israel e Palestina (Banco Ocidental) a oeste. O rio Jordão, fluindo para o Mar Morto, está localizado ao longo da fronteira ocidental do país dentro do Vale do Rift Jordan. A Jordânia tem uma pequena costa ao longo do Mar Vermelho, no sudoeste, separada pelo Golfo de Aqaba do Egito. Amã é a capital e maior cidade do país, bem como a cidade mais populosa do Levante.",
+"l/1": "Habitados por humanos desde o período paleolítico, três reinos se desenvolveram na Transjordânia durante a Idade do Ferro: Amon, Moabe e Edom. No terceiro século aC, os árabes Nabateus estabeleceram seu reino centrado em Petra. O período greco-romano viu o estabelecimento de várias cidades na Transjordânia que compreendiam a Decápolis. Após o fim do domínio bizantino, a região tornou-se parte dos califados islâmicos dos Rashidun, Omíada, Abássida e Otomano. Após a Grande Revolta Árabe de 1916 durante a Primeira Guerra Mundial, a antiga Síria otomana foi dividida, levando ao estabelecimento do Emirado da Transjordânia em 1921, que se tornou um protetorado britânico. Em 1946, a Jordânia ganhou a independência e tornou-se oficialmente conhecido como o Reino Hachemita da Jordânia. A Jordânia capturou e anexou a Cisjordânia durante a guerra palestina de 1948 até que foi ocupada por Israel em 1967. A Jordânia renunciou à sua reivindicação ao território aos palestinos em 1988 e assinou um tratado de paz com Israel em 1994.",
+"l/2": "A Jordânia é um país semiárido, cobrindo uma área de 11,5 milhões de habitantes, tornando-se o décimo primeiro país árabe mais populoso. A maioria dominante, ou cerca de 95% da população do país, é muçulmana sunita, com o resto sendo principalmente árabe cristão. A Jordânia ficou praticamente ilesa com a violência que varreu a região após a Primavera Árabe em 2010. Desde 1948, a Jordânia aceitou refugiados de vários países vizinhos em conflito. Estima-se que 2,1 milhões de refugiados palestinos, a maioria dos quais possui cidadania jordaniana, e 1,4 milhão de refugiados sírios, residiam na Jordânia em 2015. O reino também é um refúgio para milhares de cristãos iraquianos fugindo da perseguição. Enquanto a Jordânia continua a aceitar refugiados, o grande influxo sírio durante a década de 2010 colocou pressão substancial sobre os recursos e infra-estrutura nacionais.",
+"l/3": "O Estado soberano é uma monarquia semiconstitucional, mas o rei tem amplos poderes executivos e legislativos. Jordan é um membro fundador da Liga Árabe e da Organização de Cooperação Islâmica. Jordan tem um alto Índice de Desenvolvimento Humano, ocupando o 100o lugar, e é considerado uma economia de renda média baixa. A economia jordaniana, uma das menores economias da região, é atraente para investidores estrangeiros com base em uma força de trabalho qualificada. A Jordânia é um importante destino turístico, atraindo também o turismo médico com seu setor de saúde bem desenvolvido. No entanto, a falta de recursos naturais, o grande fluxo de refugiados e a turbulência regional têm dificultado o crescimento econômico.",
+"f/Capital": "Amman",
+"f/Maior cidade": "capital",
+"f/Línguas oficiais": "Árabe",
+"f/População": "11,484,805",
+"f/Área (km²)": "89.342",
+"f/Moeda": "Dinar jordaniano",
+"f/Fundação": "11 de abril de 1921"
+},
+"pistas": []
+},
+{
+"id": "samurai",
+"titulo": "Samurai",
+"secao": "historia",
+"en": "Samurai",
+"texto": {
+"l/0": "Os membros da classe guerreira profissional no Japão pré-industrial, que serviram como retentores para os senhores. Esses homens vieram de famílias guerreiras e treinados desde tenra idade em artes militares através de instrução privada. Espadachim, arco e flecha e equitação eram as principais habilidades marciais; e muitas vezes na história japonesa, apenas samurais tinham o direito de possuir essas armas. Essas armas exigiam anos de treinamento para dominar, e esse compromisso fez o samurai superior aos recrutas e milícias, os últimos que normalmente recebiam apenas dias de treinamento. Os samurais também estudaram literatura, caligrafia e filosofia confucionista, condizentes com seus papéis como burocratas sob os xoguns.",
+"l/1": "O papel dos samurais mudou com o tempo. No período medieval, os guerreiros estavam intimamente associados ao serviço militar, posse de terras, laços senhor-vassalo e autoridade local. Sob o xogunato Tokugawa, a paz prolongada e o governo de domínio transformaram a propriedade guerreira em um status hereditário e classe administrativa. Muitos samurais serviram como oficiais, policiais, professores ou administradores de domínio, mantendo privilégios como bolsas, distinção de status, acesso ao escritório e o direito de portar armas. Após a Restauração Meiji, a abolição dos domínios, o recrutamento, a comutação e abolição de estipêndios hereditários, e a remoção de privilégios como o uso de espadas desmantelou a base institucional do status de samurai; ex-senhores feudais samurais foram reorganizados como kazoku (nobreza) junto com nobres da corte, enquanto a maioria dos ex-guerreiros se tornou shizoku. Essas classes permaneceram legalmente reconhecidas até 1947; no censo de 1918, kazoku e shizoku representavam aproximadamente 0,01% e 4,06% da população, respectivamente."
+},
+"pistas": []
+}
+]

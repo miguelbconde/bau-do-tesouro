@@ -1,0 +1,391 @@
+[
+{
+"id": "weather-front",
+"titulo": "Frente do tempo",
+"secao": "ecologia",
+"en": "Weather front",
+"texto": {
+"l/0": "Uma frente de tempo é um limite que separa massas de ar para as quais várias características diferem, como densidade do ar, vento, temperatura e umidade. O clima instável e perturbado devido a essas diferenças muitas vezes surge ao longo da fronteira. Por exemplo, frentes frias podem trazer faixas de tempestades e precipitação de cumulonimbus ou ser precedidas por linhas de squall, enquanto frentes quentes são geralmente precedidas por precipitação e nevoeiro estratosforme. No verão, gradientes de umidade mais sutis conhecidos como linhas secas podem desencadear um clima severo. Algumas frentes não produzem precipitação e pouca nebulosidade, embora haja invariavelmente uma mudança de vento.",
+"l/1": "Frentes frias geralmente se movem de oeste para leste, enquanto frentes quentes se movem para a direção do pólo, embora qualquer direção seja possível. Frentes ocluídas são uma mistura híbrida das duas, e frentes estacionárias estão paradas em seu movimento. Frentes frias e oclusões frias se movem mais rápido que frentes quentes e oclusões quentes porque o ar denso atrás delas pode levantar, bem como empurrar o ar mais quente. Montanhas e corpos de água podem afetar o movimento e as propriedades das frentes, além das condições atmosféricas. Quando o contraste de densidade diminuiu entre as massas de ar, por exemplo, depois de fluir sobre um oceano uniformemente quente, a frente pode degenerar em uma mera linha que separa regiões de diferentes velocidades do vento conhecidas como linha de cisalhamento. Isso é mais comum no oceano aberto.",
+"x/0/h": "Análise do tempo de superfície",
+"x/0/0": "1. frente fria 2. frente quente 3. frente estacionária 4. ocluída frente 5. superfície calha 6. linha de cisalhamento 7. linha seca 8. onda tropical 9. calha ]]",
+"x/0/1": "Uma análise do tempo de superfície é um tipo especial de mapa meteorológico que fornece uma visão superior dos elementos meteorológicos sobre uma área geográfica em um horário especificado com base em informações de estações meteorológicas terrestres. Mapas meteorológicos são criados detectando, traçando e traçando os valores de quantidades relevantes, como pressão do nível do mar, temperatura e cobertura de nuvens em um mapa geográfico para ajudar a encontrar características de escala sinótica, como frentes climáticas. As análises meteorológicas de superfície têm símbolos especiais que mostram sistemas frontais, cobertura de nuvens, precipitação ou outras informações importantes. Por exemplo, um H pode representar uma área de alta pressão, implicando um clima justo ou claro. Um L, por outro lado, pode representar baixa pressão, que freq entemente acompanha precipitação e tempestades. A baixa pressão também cria ventos superficiais que derivam de zonas de alta pressão e vice-versa. Vários símbolos são usados não apenas para zonas frontais e outros limites de superfície em mapas meteorológicos, mas também para descrever o clima atual em vários locais no mapa meteorológico. Além disso, áreas de precipitação ajudam a determinar o tipo e a localização frontal.",
+"x/0/2": "Existem dois significados diferentes usados na meteorologia para descrever o clima em torno de uma zona frontal. O termo \"anafront\" descreve limites que mostram instabilidade, significando que o ar sobe rapidamente ao longo e ao longo da fronteira para causar mudanças climáticas significativas e precipitação pesada. Uma \"katafront\" é mais fraca, trazendo menores mudanças de temperatura e umidade, bem como chuvas limitadas.",
+"x/1/h": "Frente fria",
+"x/1/0": "Uma frente fria está localizada ao longo e nos limites do lado quente de um gradiente de temperatura bem embalado. Nos gráficos de análise de superfície, esse gradiente de temperatura é visível em isotermas e às vezes também pode ser identificado usando isobars, já que frentes frias geralmente se alinham com um vale de superfície. Nos mapas meteorológicos, a posição da superfície da frente fria é marcada por uma linha azul com triângulos apontando na direção onde o ar frio viaja e é colocado na borda da massa de ar mais fria. Frentes frias muitas vezes trazem chuva, e às vezes fortes tempestades também. Frentes frias podem produzir mudanças mais nítidas e intensas no clima e se mover a uma taxa que é até duas vezes mais rápida que frentes quentes, já que o ar frio é mais denso que o ar quente, levantando, bem como empurrando o ar quente que precede a fronteira. O movimento de elevação muitas vezes cria uma linha estreita de chuveiros e tempestades se houver umidade suficiente enquanto o ar úmido e úmido se condensa. O conceito de \"tecido\" de ar mais frio e denso sob o ar mais quente menos denso é muito simplista, já que o movimento ascendente é realmente parte de um processo de manutenção do equilíbrio geostrófico na Terra rotativa em resposta à frontogênese.",
+"x/2/h": "Frente quente",
+"x/2/0": "Frentes quentes estão na borda de uma massa de ar quente homogênea, que está localizada na borda equatorial do gradiente em isotermas, e estão dentro de vales mais amplos de baixa pressão do que frentes frias. Uma frente quente se move mais lentamente do que a frente fria que geralmente segue porque o ar frio é mais denso e mais difícil de levantar da superfície da Terra.",
+"x/2/1": "Isso também força as diferenças de temperatura em frentes quentes a serem mais amplas em escala. Nuvens que aparecem à frente da frente quente são principalmente estratosfiformes, e a precipitação aumenta mais gradualmente à medida que a frente se aproxima. A neblina também pode ocorrer antes de uma passagem frontal quente. A limpeza e o aquecimento são geralmente rápidos após a passagem frontal. Se a massa de ar quente é instável, tempestades podem ser incorporadas entre as nuvens estratiformes à frente, e depois de passagem frontal trovoadas ainda podem continuar. Nos mapas meteorológicos, a localização da superfície de uma frente quente é marcada com uma linha vermelha de semicírculos apontando na direção em que a massa de ar está viajando.",
+"x/3/h": "Frente ocluída",
+"x/3/0": "Uma frente ocluída é formada quando uma frente fria ultrapassa uma frente quente, e geralmente se forma em torno de áreas maduras de baixa pressão, incluindo ciclones. As frentes frias e quentes curvam-se naturalmente para o ponto de oclusão, que também é conhecido como o ponto triplo. Está dentro de um vale afiado, mas a massa de ar atrás do limite pode ser quente ou fria. Em uma oclusão fria, a massa de ar ultrapassando a frente quente é mais fria do que a massa de ar frio recuando da frente quente e arados sob ambas as massas de ar. Em uma oclusão quente, a massa de ar frio ultrapassando a frente quente é mais quente do que a massa de ar frio recuando da frente quente e cavalga sobre o ar mais frio enquanto levanta o ar quente."
+},
+"pistas": [
+"restos_codigo_lixo: alha 6. linha de cisalhamento 7. linha seca 8. onda tropical 9. calha ]]"
+]
+},
+{
+"id": "westerlies",
+"titulo": "Westerlies",
+"secao": "ecologia",
+"en": "Westerlies",
+"texto": {
+"l/0": "Os westerlies, anti-comércios, ou westerlies predominantes, são ventos predominantes do oeste para o leste nas latitudes médias entre 30 e 60 graus de latitude. Eles se originam das áreas de alta pressão nas latitudes dos cavalos (cerca de 30 graus) e tendem para os pólos e dirigem ciclones extratropicais dessa maneira geral. Ciclones tropicais que cruzam o eixo subtropical da crista para as regiões oeste se repetem devido ao aumento do fluxo de oeste. Os ventos são predominantemente do sudoeste no Hemisfério Norte e do noroeste no Hemisfério Sul.",
+"l/1": "Eles são criados por ventos alísios no hemisfério de verão e quando as pressões são maiores sobre os pólos. Os westerlies são particularmente fortes, especialmente no Hemisfério Sul (chamado também de \"ventos do oeste bravo\" em atingir Chile, Argentina, Tasmânia e Nova Zelândia), em áreas onde a terra está ausente, porque a terra amplifica o padrão de fluxo, tornando o atual mais norte-sul orientado, retardando os westerlies. Os ventos mais fortes do oeste nas latitudes médias podem vir nos quarenta estrondosos, entre 40 e 50 graus de latitude sul. Os westerlies desempenham um papel importante em transportar as águas quentes e equatoriais e ventos para as costas ocidentais dos continentes, especialmente no hemisfério sul por causa de sua vasta extensão oceânica."
+},
+"pistas": []
+},
+{
+"id": "western-new-guinea",
+"titulo": "Oeste da Nova Guiné",
+"secao": "paises",
+"en": "Western New Guinea",
+"texto": {
+"l/0": "A Nova Guiné Ocidental, também conhecida como Papua, Nova Guiné Indonésia e Papua Indonésia, é a metade ocidental da ilha da Nova Guiné, antigamente holandesa e concedida à Indonésia em 1962. Dada a ilha é alternativamente chamado Papua, a região também é chamado Papua Ocidental. É uma das sete unidades geográficas da Indonésia na ISO 3166-2:ID.",
+"l/1": "Deitado a oeste da Papua Nova Guiné e geograficamente uma parte do continente australiano, o território é quase inteiramente no Hemisfério Sul e inclui os arquipélagos de Biak e Raja Ampat. A região é predominantemente coberta de floresta tropical onde vivem os povos tradicionais, incluindo os Dani do Vale de Baliem. Uma grande proporção da população vive em áreas costeiras ou perto. A maior cidade é Jayapura.",
+"l/2": "A ilha da Nova Guiné tem sido povoada por dezenas de milhares de anos. Comerciantes europeus começaram a frequentar a região por volta do final do século XVI devido ao comércio de especiarias. No final, o Império Holandês emergiu como o líder dominante na guerra das especiarias, anexando a parte ocidental da Nova Guiné à colônia das Índias Orientais Holandesas. Os holandeses permaneceram na Nova Guiné até 1962, embora outras partes da antiga colônia tivessem declarado a independência como a República da Indonésia em 1945. Após negociações e conflitos com o governo indonésio, os holandeses transferiram a Nova Guiné Ocidental para uma Autoridade Executiva Temporária das Nações Unidas (UNTEA) em 1962, que foi novamente transferida para a Indonésia após o controverso Ato de Livre Escolha em 1969.",
+"l/3": "O interior é predominantemente povoado por povos étnicos da Papua, enquanto as cidades costeiras são habitadas por descendentes de casamentos entre papuas, melanésias e austronésias, incluindo outros grupos étnicos indonésios. Migrantes do resto da Indonésia também tendem a habitar as regiões costeiras. A província também abriga alguns povos isolados. Os mares que cercam a Nova Guiné historicamente faziam parte de redes de comércio marítimo mais amplas do Sudeste Asiático que ligavam o arquipélago indonésio aos mundos do Pacífico e do Oceano Índico.",
+"l/4": "Em 2020, a região tinha uma população censitária de 5.437.775, a maioria dos quais são indígenas; a estimativa oficial em meados de 2022 era de 5.601.888. Atualmente é governada como seis províncias autônomas da Indonésia. A língua oficial é o indonésio, com o malaio papuá, a língua franca mais usada. As estimativas do número de línguas locais na região variam de 200 a mais de 700, com as mais faladas incluindo Dani, Yali, Ekari e Biak. A religião oficial predominante é o cristianismo, seguido pelo islamismo. As principais indústrias incluem agricultura, pesca, produção de petróleo e mineração. A província tem um grande potencial em recursos naturais, como ouro, níquel, petróleo, etc.",
+"f/População": "5,601,888",
+"f/Tipo": "Região"
+},
+"pistas": []
+},
+{
+"id": "wikileaks",
+"titulo": "WikiLeaks",
+"secao": "economia",
+"en": "WikiLeaks",
+"texto": {
+"l/0": "WikiLeaks é uma organização de mídia sem fins lucrativos e editora de documentos vazados. É financiado por doações e parcerias de mídia. Publicou documentos classificados e outros meios de comunicação fornecidos por fontes anônimas. Foi fundada em 2006 por Julian Assange. Kristinn Hrafnsson é a editora-chefe. Seu site afirma que ele lançou mais de dez milhões de documentos e análises associadas. A publicação mais recente de documentos originais do WikiLeaks foi em 2019, e sua publicação mais recente foi em 2021. A partir de novembro de 2022, vários documentos no site da organização tornaram-se inacessíveis. Em 2023, Assange disse que WikiLeaks não era mais capaz de publicar devido à sua prisão e ao efeito que a vigilância do governo dos EUA e as restrições de financiamento do WikiLeaks estavam tendo sobre potenciais denunciantes.",
+"l/1": "WikiLeaks divulgou documentos e mídia que expuseram graves violações dos direitos humanos e liberdades civis por vários governos. Ele divulgou imagens do ataque aéreo de Bagdá de 12 de julho de 2007, titulando-o de assassinato colateral, no qual jornalistas da Reuters iraquiana e vários outros civis foram mortos por uma tripulação de helicóptero dos EUA. Publicou milhares de registros militares dos EUA da guerra no Afeganistão e Iraque, telegramas diplomáticos dos Estados Unidos e Arábia Saudita, e e-mails dos governos da Síria e Turquia. WikiLeaks também publicou documentos expondo a corrupção no Quênia e em Samherji, guerra cibernética e ferramentas de vigilância criadas pela CIA, e vigilância do presidente francês pela Agência de Segurança Nacional dos EUA. Durante a campanha presidencial de 2016, o WikiLeaks divulgou e-mails do Comitê Nacional Democrata (DNC) e do gerente de campanha de Hillary Clinton, mostrando que o comitê nacional do partido tinha efetivamente atuado como um braço da campanha de Clinton durante as primárias, buscando minar a campanha de Bernie Sanders. Essas liberações resultaram na renúncia da presidente do DNC e causaram danos significativos à campanha de Clinton.",
+"l/2": "WikiLeaks ganhou inúmeros prêmios e foi elogiado por organizações de mídia, organizações da sociedade civil e líderes mundiais por expor segredos estatais e corporativos, aumentar a transparência, ajudar a liberdade de imprensa e melhorar o discurso democrático enquanto desafia instituições poderosas. A organização tem sido alvo de campanhas para desacreditar, incluindo as abortadas por Palantir e HBGary. WikiLeaks também teve seus sistemas de doação interrompidos por processadores de pagamento. Em resposta, a Fundação Wau Holland ajuda a processar as doações do WikiLeaks.",
+"l/3": "A organização foi criticada por curadoria inadequada de conteúdo e violação de privacidade pessoal. WikiLeaks, por exemplo, revelou números de segurança social, informações médicas, números de cartão de crédito e detalhes de tentativas de suicídio. Organizações de notícias, ativistas, jornalistas e ex-membros criticaram o WikiLeaks por alegações de preconceito anti-Clinton e pró-Trump e falta de transparência interna. Alguns jornalistas alegaram que tinha associações com o governo russo. Jornalistas também criticaram a organização pela promoção de teorias da conspiração, e o que eles descrevem como descrições exageradas e enganosas do conteúdo de vazamentos. A CIA e o Congresso dos Estados Unidos caracterizaram a organização como um \"serviço de inteligência hostil não estatal\" após o lançamento de ferramentas da CIA para hackear eletrônicos de consumo no Vault 7.",
+"f/Idioma": "Inglês",
+"f/Fundador": "Julian Assange"
+},
+"pistas": []
+},
+{
+"id": "world-news",
+"titulo": "Notícias do mundo",
+"secao": "cotidiano",
+"en": "World news",
+"texto": {
+"l/0": "Notícias mundiais ou internacionais ou mesmo cobertura estrangeira é o jargão da mídia para notícias do exterior, sobre um país ou um assunto global. Para o jornalismo, é uma agência que lida com notícias enviadas por correspondentes estrangeiros ou agências de notícias, ou - mais recentemente - informações que são coletadas ou pesquisadas através de tecnologias de comunicação à distância, como telefone, TV via satélite ou internet.",
+"l/1": "Embora na maior parte do mundo de língua inglesa este campo não seja geralmente considerado como uma especialização específica para jornalistas, é assim em quase todo o mundo. Particularmente nos Estados Unidos, há uma distinção turva entre notícias mundiais e notícias \"nacionais\" quando elas incluem diretamente o governo nacional ou instituições nacionais, como guerras nas quais os EUA estão envolvidos ou cúpulas de organizações multilaterais nas quais os EUA são membros.",
+"l/2": "No nascimento do jornalismo moderno, a maioria das notícias eram estrangeiras, como registrado pelos courantes do século XVII na Europa Ocidental e Central, como o Daily Courant (Inglaterra), o Nieuwe Tijudinger (Antwerp), a Relação (Estrasburgo), o Avisa Relation oder Zeitung (Wolfenbüttel) e o Courante Uyt Italien (Amtland). Como esses papéis eram destinados a banqueiros e comerciantes, eles traziam principalmente notícias de outros mercados, o que geralmente significava outras nações. De qualquer forma, é digno de nota que os estados-nação ainda eram incipientes na Europa do século XVII.",
+"l/3": "A partir do século XIX, com jornais já estabelecidos na Europa, nos Estados Unidos e em alguns outros países, inovações em telecomunicações, como o telégrafo, tornaram as notícias do exterior mais fáceis de serem divulgadas. As primeiras agências de notícias foram então fundadas, como AFP (França), Reuters (Reino Unido), Wolff (atualmente DPA, Alemanha) e a AP (EUA).",
+"l/4": "O jornalismo de guerra é um dos subcampos mais conhecidos das notícias mundiais (embora a cobertura da guerra possa ser nacional para a mídia dos próprios países beligerantes)."
+},
+"pistas": []
+},
+{
+"id": "wound",
+"titulo": "Ferido",
+"secao": "ciencias",
+"en": "Wound",
+"texto": {
+"l/0": "Uma ferida é qualquer interrupção ou dano ao tecido vivo, como pele, membranas mucosas ou órgãos. As feridas podem ser o resultado súbito de trauma direto (mecânico, térmico, químico), ou podem se desenvolver lentamente ao longo do tempo devido a processos de doença subjacentes, como diabetes mellitus, insuficiência venosa / arterial ou doença imunológica. As feridas podem variar muito em sua aparência, dependendo da localização da ferida, mecanismo de lesão, profundidade da lesão, tempo de início (aguda vs crônica), e esterilidade da ferida, entre outros fatores. As estratégias de tratamento para feridas variam com base na classificação da ferida, portanto é essencial que as feridas sejam cuidadosamente avaliadas por um profissional de saúde para uma gestão adequada. Em fisiologia normal, todas as feridas passarão por uma série de etapas conhecidas coletivamente como processo de cicatrização de feridas, que incluem hemostasia, inflamação, proliferação e remodelação de tecidos. Idade, oxigenação tecidual, estresse, condições médicas subjacentes e certos medicamentos são apenas alguns dos muitos fatores conhecidos por afetar a taxa de cicatrização de feridas.",
+"f/Área": "Medicina de emergência, cirurgia plástica"
+},
+"pistas": []
+},
+{
+"id": "wu-zetian",
+"titulo": "Wu Zetian",
+"secao": "vidas",
+"en": "Wu Zetian",
+"texto": {
+"l/0": "O Imperador Zetian (17 de fevereiro de 624 - 16 de dezembro de 705 d.C.), nome pessoal Wu Zhao, foi a única mulher soberana indiscutível na história da China. Ela já tinha ocupado o poder como a consorte imperatriz do Imperador Gaozong da dinastia Tang de 660 a 683 e como imperatriz durante os reinados de seus filhos, os imperadores Zhongzong e Ruizong, entre 683 e 690. Ela era a única governante da dinastia Zhou de 690 a 705.",
+"l/1": "Em sua infância, Wu serviu como concubina do Imperador Taizong. Após sua morte, ela se casou com seu sucessor, o Imperador Gaozong, tornando-se imperatriz em 655. Wu exerceu influência política substancial antes mesmo de sua elevação e gradualmente passou a dominar os assuntos da corte. Depois que Gaozong sofreu um derrame debilitante em 660, ela efetivamente administrou o império em seu nome até sua morte em 683. Rompendo com o precedente, Wu consolidou o poder e impediu seus filhos de governar. Em 690, ela proclamou a dinastia Zhou no lugar do Tang e coroou-se imperador.",
+"l/2": "Durante seu governo de fato de 45 anos sobre a China, Wu institucionalizou o uso de informantes e impôs medidas legais rigorosas, expurgou membros da casa real Tang e oficiais veteranos de administrações anteriores, reformou o sistema de serviço civil para promover o mérito, patrocinou o budismo, bem como a literatura e as artes, e conduziu campanhas militares contra incursões turcas e tibetanas. Seu governo fazia parte do período do Alto Tang, um pico histórico no poder político e influência cultural da China. Em seus últimos anos, seu governo tornou-se cada vez mais autocrático e extravagante. Ela foi removida do poder na, que aboliu a dinastia Zhou e restaurou o Tang, e ela morreu alguns meses depois.",
+"f/Nascimento": "17 de fevereiro de 624",
+"f/Local de nascimento": "Lizhou",
+"f/Morte": "16 de dezembro de 705",
+"f/Local da morte": "Luoyang"
+},
+"pistas": []
+},
+{
+"id": "xylophone",
+"titulo": "Xylophone",
+"secao": "artes",
+"en": "Xylophone",
+"texto": {
+"l/0": "O xilofone é um instrumento musical da família da percussão que consiste em barras de madeira atingidas por mallets. Cada bar é um idiofone sintonizado a uma escala musical, pentatônica ou heptatônica no caso de muitos instrumentos africanos e asiáticos, diatônico em muitos instrumentos infantis ocidentais, ou cromático para uso orquestral.",
+"l/1": "O termo xilofone pode ser usado em geral, para incluir todos os instrumentos como o marimba, balafon e até mesmo o semântron. No entanto, na orquestra, o termo xilofone se refere especificamente a um instrumento cromático de alcance de passo um pouco mais alto e timbre mais seco do que o marimba, e esses dois instrumentos não devem ser confundidos. Uma pessoa que toca xilofone é conhecida como xilofonista ou simplesmente um xilofonista.",
+"l/2": "O termo também é popularmente usado para se referir a instrumentos similares dos tipos litofone e metalofone. Por exemplo, o Pixifone e muitos brinquedos similares descritos pelos fabricantes como xilofones têm barras de metal em vez de madeira, e assim são em organologia considerados como glockenspiels em vez de xilofones.",
+"x/0/h": "Construção de xilofones",
+"x/0/0": "O xilofone ocidental moderno tem barras de pau-rosa, padauk, cocobolo, ou vários materiais sintéticos, como fibra de vidro ou plástico reforçado com fibra de vidro, que permite um som mais alto. Alguns podem ser tão pequenos quanto 2/1/2 oitavas, mas os xilofones de concerto são tipicamente 3/1/2 ou 4 oitavas. Como o glockenspiel, o xilofone é um instrumento de transposição: suas partes são escritas uma oitava abaixo das notas sonoras. Os xilofones de concerto têm ressonadores de tubo abaixo das barras para melhorar o tom e sustentar. Os quadros são feitos de madeira ou tubos de aço baratos: xilofones mais caros apresentam ajuste de altura e mais estabilidade no suporte. Em outras culturas musicais, algumas versões têm cabaças que atuam como ressonadores de Helmholtz. Outros são xilofones \"trough\" com um único corpo oco que atua como ressonador para todas as barras. Métodos antigos consistiam em arranjar as barras em feixes amarrados de palha, e, ainda hoje, é praticado, colocando as barras adjacentes umas às outras em um layout de escada. Mallets antigos eram feitos de madeira de salgueiro com tigelas semelhantes a colheres nas extremidades batidas.",
+"x/1/h": "Mallets",
+"x/1/0": "Xilofones devem ser jogados com borracha muito dura, polibolismo ou mallets acrílicos. Às vezes, mallets de borracha média a dura, núcleo muito duro ou mallets de fio são usados para efeitos mais suaves. Tons mais claros podem ser criados em xilofones usando mallets de madeira feitos de pau-rosa, ébano, bétula ou outras madeiras duras.",
+"x/2/h": "História",
+"x/2/0": "O instrumento tem origens antigas obscuras. Nettl propôs que se originou no sudeste da Ásia e veio para a África c. 500 d.C. quando um grupo de povos falantes de austronésio migraram para a África, e compararam as orquestras xilofones da África Oriental e as orquestras de gamelãs javaneses e balinesas. Esta hipótese foi desafiada pelo etnomusicólogo e linguista Roger Blench, que postula uma origem independente do xilofone na África, citando, entre as evidências para a invenção local, características distintas dos xilofones africanos e a maior variedade de tipos de xilofone e instrumentos proto-xilofones na África.",
+"x/3/h": "Xilofone asiático",
+"x/3/0": "A evidência mais antiga de um verdadeiro xilofone é do século IX no sudeste da Ásia, enquanto um instrumento de madeira pendurado semelhante, um tipo de harmônica, é dito pela Biblioteca Sinfônica de Viena ter existido em 2000 a.C. no que é agora parte da China. O ranat xilofone-like foi usado em regiões hindus (kashta tharang). Na Indonésia, poucas regiões têm seu próprio tipo de xilofones. Em North Sumatra, o povo Toba Batak usa xilofones de madeira conhecidos como Garantung (grafado: \"garattung\"). Java e Bali usam xilofones (chamados gambang, Rindik e Tingklik) em conjuntos de gamelan. Eles ainda têm significado tradicional na Malásia, Melanésia, Indonésia, Tailândia, Mianmar e regiões das Américas. Em Mianmar, o xilofone é conhecido como Pattala e é tipicamente feito de bambu.",
+"x/4/h": "Xilofone africano",
+"x/4/0": "O termo marimba também é aplicado a vários instrumentos populares tradicionais, como o balafon da África Ocidental. Formas antigas foram construídas de barras em cima de uma cabaça. A madeira é assada primeiro em torno de um incêndio antes de moldar a chave para alcançar o tom desejado. O ressonador é ajustado para a chave através de escolha cuidadosa do tamanho do ressonador, ajuste do diâmetro da boca do ressonador usando cera de vespa e ajuste da altura da chave acima do ressonador. Um fabricante habilidoso pode produzir uma amplificação surpreendente. Os mallets costumavam tocar dibinda e mbila... cabeças feitas de borracha natural, retiradas de uma planta selvagem. \"Interlocking\" ou ritmo alternado na música xilofonista da África Oriental, como a do Makonde dimbila, o Yao mangolongondo ou o Shirima mangwilo, no qual a opacha, a primeira chamada, é respondida por outro jogador, o wakulela. Isso geralmente dobra um pulso rítmico já rápido que também pode coexistir com um contra-ritmo.",
+"x/5/h": "Mbila.",
+"x/5/0": "O mbila (plural \"timbila\") está associado com o povo Chopi da Província de Inhambane, no sul de Moçambique. Não deve ser confundido com o mbira. O estilo de música tocada nele é acreditado para ser o método mais sofisticado de composição já encontrado entre os povos pré-literados. A mbila de Moçambique, ressonada em cabaça, com relação igual, é tipicamente tocada em grandes conjuntos em uma dança coreografada, talvez representando um drama histórico. Os conjuntos consistem em cerca de dez xilofones de três ou quatro tamanhos. Uma orquestra completa teria dois instrumentos de baixo chamados com três ou quatro chaves de madeira tocadas em pé usando mallets pesados com cabeças de borracha sólidas, três tenor, com dez chaves e tocadas sentadas, e o próprio mbila, que tem até dezenove chaves das quais até oito podem ser tocadas simultaneamente. Os usos de cabaças e as conchas de maçã e Masala como ressonadores. Eles acompanham a dança com longas composições chamadas ou e consistem em cerca de 10 peças de música agrupadas em 4 movimentos separados, com uma abertura, em diferentes tempos e estilos. O líder do conjunto serve como poeta, compositor, maestro e performer, criando um texto, improvisando uma melodia parcialmente baseada nas características da linguagem de tom Chopi e compondo uma segunda linha contrapontística. Os músicos do conjunto improvisam parcialmente suas partes. O compositor então consulta o coreógrafo da cerimônia e ajustes são feitos. O mais longo e importante deles é o \"Mzeno\", que incluirá uma canção contando sobre uma questão de importância local ou até mesmo zombando de uma figura proeminente na comunidade! Entre os artistas estão Eduardo Durão e Venancio Mbande.",
+"x/6/h": "Gyil.",
+"x/6/0": "O giro é um instrumento pentatônico comum às populações de língua Gur em Gana, Burkina Faso, Mali e Costa do Marfim na África Ocidental. O Gyil é o principal instrumento tradicional do povo Dagara do norte de Gana e Burkina Faso, e do Lobi de Gana, sul de Burkina Faso e Costa do Marfim. O giro geralmente é tocado em pares, acompanhado por um tambor de cabaça chamado kuor. Também pode ser tocado por uma pessoa com o tambor e a parte de pau como acompanhamento, ou por um solista. Os duetos de Gyil são a música tradicional dos funerais de Dagara. O instrumento é geralmente tocado por homens, que aprendem a tocar enquanto jovens, no entanto, não há restrição de gênero."
+},
+"pistas": []
+},
+{
+"id": "yogyakarta",
+"titulo": "Yogyakarta",
+"secao": "paises",
+"en": "Yogyakarta",
+"texto": {
+"l/0": "Yogyakarta é a capital da Região Especial de Yogyakarta, na Indonésia, na parte centro-sul da ilha de Java. Como a única cidade real indonésia ainda governada por uma monarquia, Yogyakarta é considerada um importante centro de artes plásticas e cultura javanesa clássica, como balé, têxteis batik, teatro, literatura, música, poesia, ourivesaria, artes visuais e marionetes wayang. Reconhecida como um centro de educação indonésia, Yogyakarta é o lar de uma grande população estudantil e dezenas de escolas e universidades, incluindo a Universidade Gadjah Mada, o maior instituto de ensino superior do país e um dos mais prestigiados.",
+"l/1": "Yogyakarta é a capital do Sultanato de Yogyakarta e serviu como capital da Indonésia de 1946 a 1948 durante a Revolução Nacional da Indonésia, com Gedung Agung como o escritório do presidente. Um dos distritos no sudeste de Yogyakarta, Kota, foi a capital do Sultanato de Mataram entre 1587 e 1613.",
+"l/2": "A população da cidade era de 388.627 no censo de 2010, e 373.589 no censo de 2020; a estimativa oficial em meados de 2023 era de 37699, composta por 182.840 homens e 192.859 mulheres. A maior área metropolitana inclui a cidade de Magelang e 65 distritos em Sleman, Klaten, Bantul, Kulon Progo e Magelang regências e foi o lar de 4.010.436 habitantes em 2010. Yogyakarta tem o maior IDH (Índice de Desenvolvimento Humano) de todas as regiões e cidades indonésias, com uma pontuação de 0,887.",
+"f/População": "375.699",
+"f/Tipo": "Capital especial da região",
+"f/Altitude (m)": "113"
+},
+"pistas": []
+},
+{
+"id": "yongle-emperor",
+"titulo": "Yongle Emperor",
+"secao": "vidas",
+"en": "Yongle Emperor",
+"texto": {
+"l/0": "O Imperador Yongle (2 de maio de 1360 - 12 de agosto de 1424), nome pessoal Zhu Di, foi o terceiro imperador da dinastia Ming da China, reinando de 1402 a 1424. Ele era o quarto filho do Imperador Hongwu, o fundador da dinastia.",
+"l/1": "Em 1370, Zhu Di recebeu o título de Príncipe de Yan. Em 1380, ele se mudou para Beiping (atual Pequim) e foi responsável por proteger as fronteiras do nordeste. Nos anos 1380 e 1390, ele provou ser um líder militar qualificado, ganhando popularidade entre os soldados e alcançando sucesso como estadista. Em 1399, ele se rebelou contra seu sobrinho, o Imperador Jianwen, e lançou uma guerra civil conhecida como a campanha de Jingnan. Depois de três anos de intensa luta, ele saiu vitorioso e se declarou imperador em 1402.",
+"l/2": "Depois de ascender ao trono, o Imperador Yongle elevou Beiping ao status de segunda capital, diminuindo a importância de Nanjing. A construção da nova capital entre 1407 e 1420 empregou centenas de milhares de trabalhadores. Ele também supervisionou a reconstrução do Grande Canal, essencial para o fornecimento de Pequim e os exércitos do norte. O Imperador apoiou fortemente tanto o Confucionismo quanto o Budismo e patrocinou a compilação da vasta Enciclopédia Yongle, empregando cerca de dois mil estudiosos. Ele também ordenou que textos neoconfucionistas fossem sistematizados e usados como livros didáticos para treinar oficiais. Os exames do serviço público, realizados a cada três anos, produziam candidatos qualificados para o serviço do governo. Ao contrário de seu pai, ele evitava expurgos frequentes, resultando em mais mandatos ministeriais e uma administração mais profissional e estável.",
+"l/3": "O Imperador fez esforços consideráveis para reforçar a posição hegemônica do império no Leste da Ásia através de uma política externa ativa. Missões diplomáticas e expedições militares foram enviadas para regiões próximas e distantes, incluindo a Manchúria, Coréia, Japão, Filipinas e o Império Timúrida na Ásia Central. Expedições marítimas lideradas pelo almirante eunuco Zheng He se estenderam ainda mais, chegando às margens do Sudeste Asiático, Índia, Pérsia e África Oriental. Os mongóis, incluindo o sudeste de Uriankhai, o leste mongóis e oeste Oirats, permaneceram a maior ameaça de segurança do império, levando a corte Ming a apoiar alternadamente e enfrentar os vários grupos. O Imperador liderou pessoalmente cinco campanhas na Mongólia, e sua decisão de transferir o governo de Nanjing para Pequim foi impulsionada pela necessidade de monitorar de perto a instável fronteira norte. Embora um líder militar qualificado, suas guerras não tiveram sucesso, como a campanha em Ói Việt durou até o final de seu reinado e suas campanhas mongóis não conseguiram garantir a fronteira norte da China.",
+"f/Nascimento": "2 de maio de 1360",
+"f/Local de nascimento": "Prefeitura de Yingtian, dinastia Yuan",
+"f/Morte": "12 de agosto de 1424",
+"f/Local da morte": "Yumuchuan, dinastia Ming",
+"f/Cônjuge": "Empress Renxiaowen"
+},
+"pistas": []
+},
+{
+"id": "zhengzhou",
+"titulo": "Zhengzhou",
+"secao": "paises",
+"en": "Zhengzhou",
+"texto": {
+"l/0": "Zhengzhou, anteriormente romanizado como Chengchow, é a capital e a maior cidade da província de Henan, na China. Com uma população de 12,6 milhões de pessoas em 2021, é a 11a maior cidade da China em população. Zhengzhou está situada na província de Henan, no centro-norte, no sopé oriental das montanhas Xiong'er e na margem sul do rio Amarelo, onde seu vale se alarga para a planície do norte da China. Zhengzhou é uma grande cidade dentro da região de Zhongyuan, uma área que tem sido continuamente habitada por mais de 4.000 anos, e é considerada um berço da civilização chinesa. É uma das nove cidades centrais nacionais da China, servindo como um importante centro político, econômico e de transporte. A área metropolitana de Zhengzhou, incluindo Zhengzhou e Kaifeng, é a área central da Zona Econômica Central das Planícies.",
+"l/1": "Originalmente um centro urbano da dinastia Shang, a área que agora é Zhengzhou era o local da capital Shang Áo (é) ou Bó (é) (c. 1600-1046 a.C.). Após a dinastia Shang, Zhengzhou permaneceu uma importante cidade regional devido à sua localização estratégica nas planícies do norte da China, e a cidade se tornou a sede de uma administração municipal em 587 d.C. na dinastia Sui. No período republicano, as forças nacionalistas violaram os diques em Huayuankou em junho de 1938, ao norte de Zhengzhou, para impedir o avanço japonês durante a Segunda Guerra Sino-Japonesa. A inundação resultante inundava grandes áreas das províncias de Henan, Anhui e Jiangsu; o Rio Amarelo não retornou ao seu curso original até 1947.",
+"l/2": "Na década de 1990, após a reforma da China e a abertura apoiada por Deng Xiaoping, a economia de Zhengzhou expandiu-se rapidamente: seu produto interno bruto cresceu de é 2,03 bilhões em 1978 para mais de é 100 bilhões em 2003. é medida que as reformas do monopólio do Estado avançavam ao longo desta década, Zhengzhou foi pioneiro em reformas comerciais entre as regiões do interior, com numerosos mercados atacadistas se formando perto de estações de transporte ferroviário de mercadorias para facilitar o crescimento de empresas privadas. A cidade tinha um PIB total de 1.524 trilhões (RMB) em 2025. É a casa da Bolsa de Commodities Zhengzhou, a primeira bolsa de futuros aprovada pelo Conselho de Estado da China em outubro de 1990. A primeira Zona Econômica do Aeroporto na China foi estabelecida na Zona Econômica do Aeroporto de Zhengzhou. Zhengzhou foi classificada como uma cidade Beta (global de segunda linha) juntamente com outras nove cidades na China, incluindo Chongqing, Xiamen, Nanjing e Jinan pela Globalization e World Cities Research Network. A Grande Zhengzhou foi nomeada como uma das 13 megacidades emergentes na China em um relatório de julho de 2012 pela Economist Intelligence Unit, e foi oficialmente nomeada como a oitava Cidade Central Nacional em 2017 pelo governo central em Pequim. A cidade tem o título de Cidade Civilizada Nacional, e também é uma Cidade Nacional Famosa, Histórica e Cultural.",
+"l/3": "Zhengzhou também é uma grande cidade para pesquisa científica, muitas vezes aparecendo entre as 60 melhores cidades do mundo, conforme rastreado pelo Índice de Natureza. A cidade é o lar de vários institutos de ensino superior, nomeadamente a Universidade de Zhengzhou, Universidade Henan, Universidade Agrícola Henan, Universidade Henan de Medicina Chinesa, e Universidade Henan de Tecnologia. Há dois Patrimônios Mundiais em Zhengzhou e um Geoparque Global da UNESCO em Songshan, Dengfeng. A cidade é o lar da sede da Yutong Bus, a maior fabricante de ônibus do mundo em volume de vendas.",
+"f/População": "12.600.574",
+"f/Tipo": "Cidade em nível de prefeitura"
+},
+"pistas": [
+"restos_codigo_lixo: a Shang, a área que agora é Zhengzhou era o local da capital Shang Áo (é) ou Bó (é) (c. 1600-1046 a.C.). Após a dinastia",
+"restos_codigo_lixo:  área que agora é Zhengzhou era o local da capital Shang Áo (é) ou Bó (é) (c. 1600-1046 a.C.). Após a dinastia Shang, Zh"
+]
+},
+{
+"id": "zombie",
+"titulo": "Zumbi",
+"secao": "ideias",
+"en": "Zombie",
+"texto": {
+"l/0": "Um zumbi (Haitian French:;; Kikongo: zumbi) é um lendário morto-vivo sendo criado através da reanimação de um cadáver, uma manifestação corpórea do tipo revenant. Na cultura popular moderna, zumbis aparecem frequentemente em obras de gênero de terror. O termo vem do folclore haitiano, no qual um zumbi é um corpo morto reanimado através da magia por um feiticeiro. Representações modernas da mídia da reanimação dos mortos muitas vezes não envolvem magia, mas sim métodos ficcionais científicos, como fungos, radiação, gases, infecção, doenças, plantas, bactérias, vírus, etc.",
+"l/1": "A palavra inglesa zombie foi registrada pela primeira vez no século XVIII; dicionários traçam suas origens para línguas bantu, como Kimbundu. Um dos primeiros livros a expor a cultura ocidental ao conceito de zumbi vodu foi A Ilha Mágica (1929) de W. B. Seabrook, que inclui um relato paranormal supostamente verdadeiro de zumbis sendo forçados a trabalhar em uma plantação de açúcar no Haiti.",
+"l/2": "Uma nova versão do zumbi, diferente da descrita no folclore haitiano, surgiu na cultura popular durante a segunda metade do século XX. Esta interpretação do zumbi, como uma pessoa morta-viva que ataca e come a carne de pessoas vivas, é extraída em grande parte do filme de George A. Romero, Night of the Living Dead (1968), que foi parcialmente inspirado pelo romance de Richard Matheson, I Am Legend (1954). A palavra zumbi não é usada em Night of the Living Dead, mas foi aplicada mais tarde pelos fãs. Após o lançamento de filmes zumbis como Dawn of the Dead (1978) e The Return of the Living Dead (1985) - o último dos quais introduziu o conceito de zumbis que comem cérebros - bem como o videoclipe de Michael Jackson, Thriller (1983), o gênero diminuiu por alguns anos.",
+"l/3": "Em meados da década de 1990, Resident Evil e The House of the Dead foram introduzidos, dois sucessos de jogos de vídeo com inimigos zumbis que mais tarde se tornariam altamente influentes e bem conhecidos. Esses jogos foram inicialmente seguidos por uma onda de filmes de zumbis asiáticos de baixo orçamento, como a comédia zumbi Bio Zombie (1998) e o filme de ação Versus (2000), e depois uma nova onda de filmes populares de zumbis ocidentais no início dos anos 2000, os filmes Resident Evil e House of the Dead, o remake de 2004 Dawn of the Dead e a comédia zumbi britânica Shaun of the Dead (2004). O conceito de \"apocalipse zumbi\", no qual o mundo civilizado é derrubado por uma infestação zumbi global, tornou-se um grampo da mídia zumbi moderna, vista em meios como a franquia The Walking Dead.",
+"l/4": "O final dos anos 2000 e 2010 viu a humanização e romantização do arquétipo zumbi, com os zumbis cada vez mais retratados como amigos e interesses amorosos para os humanos. Exemplos notáveis deste último incluem filmes Warm Bodies e Zombies, romances American Gods de Neil Gaiman, Generation Dead de Daniel Waters, e Bone Song de John Meaney, filme animado Corpse Bride, séries de TV iZombie e Santa Clarita Diet, mangá série Sankarea: Undying Love, e o romance leve Is This a Zombie? Neste contexto, os zumbis são muitas vezes vistos como substitutos para grupos discriminados que lutam pela igualdade, e o relacionamento romântico humano-zombie é interpretado como uma metáfora para a libertação sexual e quebra de tabus (dado que os zumbis estão sujeitos a desejos selvagens e livres de convenções sociais)."
+},
+"pistas": [
+"ingles_solto: vivas, é extraída em grande parte do filme de George A. Romero, Night of the Living Dead (1968), que foi parcialmente in",
+"ingles_solto: rd Matheson, I Am Legend (1954). A palavra zumbi não é usada em Night of the Living Dead, mas foi aplicada mais tarde pe",
+"ingles_solto: da mais tarde pelos fãs. Após o lançamento de filmes zumbis como Dawn of the Dead (1978) e The Return of the Living Dead",
+"ingles_solto: lançamento de filmes zumbis como Dawn of the Dead (1978) e The Return of the Living Dead (1985) - o último dos quais int",
+"ingles_solto: Em meados da década de 1990, Resident Evil e The House of the Dead foram introduzidos, dois sucessos de jogos de vídeo c",
+"ingles_solto: s ocidentais no início dos anos 2000, os filmes Resident Evil e House of the Dead, o remake de 2004 Dawn of the Dead e a",
+"ingles_solto: 0, os filmes Resident Evil e House of the Dead, o remake de 2004 Dawn of the Dead e a comédia zumbi britânica Shaun of t",
+"ingles_solto: , o remake de 2004 Dawn of the Dead e a comédia zumbi britânica Shaun of the Dead (2004). O conceito de \"apocalipse zumb"
+]
+},
+{
+"id": "zoning",
+"titulo": "Zoning",
+"secao": "paises",
+"en": "Zoning",
+"texto": {
+"l/0": "No planejamento urbano, o zoneamento é um método no qual um município ou outro nível de governo divide a terra em uso da terra e a construção de \"zonas\", cada uma das quais tem um conjunto de regulamentos para novos desenvolvimentos que diferem de outras zonas. Zonas podem ser definidas para um único uso (por exemplo, residencial, industrial), podem combinar várias atividades compatíveis por uso, ou no caso de zoneamento baseado em forma, os regulamentos diferentes podem governar a densidade, tamanho e forma dos edifícios permitidos, qualquer que seja o seu uso. As regras de planejamento para cada zona determinam se a permissão de planejamento para um determinado desenvolvimento pode ser concedida. Zoning pode especificar uma variedade de usos diretos e condicionais da terra. Pode indicar o tamanho e as dimensões dos lotes em que a terra pode ser subdividida, ou a forma e escala dos edifícios. Essas diretrizes são definidas para orientar o crescimento e o desenvolvimento urbano.",
+"l/1": "O zoneamento é o método de planejamento urbano regulatório mais comum usado pelos governos locais em países desenvolvidos. Exceções incluem o Reino Unido e a cidade de Houston, Texas. A maioria dos sistemas de zoneamento tem um procedimento para conceder variâncias (exceções às regras de zoneamento), geralmente por causa de algumas dificuldades percebidas causadas pela natureza particular da propriedade em questão."
+},
+"pistas": []
+},
+{
+"id": "zoo",
+"titulo": "Zoo",
+"secao": "cotidiano",
+"en": "Zoo",
+"texto": {
+"l/0": "Um zoológico (abreviação de jardim zoológico; também chamado de parque zoológico, parque animal ou zoológico) é uma instalação onde os animais são mantidos dentro de recintos para exposição e muitas vezes criados para fins de conservação. Os zoológicos variam muito em tamanho, desde pequenos recintos urbanos de alguns acres até enormes reservas de habitat natural e de alcance aberto, abrangendo milhares de acres.",
+"l/1": "O termo jardim zoológico refere-se à zoologia, o estudo dos animais. O termo é derivado do grego antigo, \"animal\", e o sufixo, \"estudo de\". A abreviatura zoo foi usada pela primeira vez dos Jardins Zoológicos de Londres, que foi aberto para estudo científico em 1828, e para o público em 1847. O primeiro zoológico moderno foi o Tierpark Hagenbeck de Carl Hagenbeck, na Alemanha. Só nos Estados Unidos, os zoológicos são visitados por mais de 181 milhões de pessoas anualmente.",
+"l/2": "No entanto, organizações de bem-estar animal expressaram críticas aos zoológicos e às condições em que os animais são mantidos. Preocupações foram levantadas sobre o impacto dos zoológicos no bem-estar animal, incluindo as condições de moradia e os efeitos do comportamento dos visitantes. Nas últimas décadas, foram feitos esforços para melhorar as condições em zoológicos.",
+"x/0/h": "Império Britânico",
+"x/0/0": "O zoológico moderno que surgiu no século XIX no Reino Unido estava focado em fornecer estudos científicos e exposições educacionais posteriores ao público para entretenimento e inspiração."
+},
+"pistas": []
+},
+{
+"id": "2004-indian-ocean-earthquake-and-tsunami",
+"titulo": "2004 Terremoto no Oceano Índico e tsunami",
+"secao": "historia",
+"en": "2004 Indian Ocean earthquake and tsunami",
+"texto": {
+"l/0": "Em 26 de dezembro de 2004, às 07:58:53 hora local (UTC + 7), um terremoto 9.2-9.3 atingiu seu epicentro na costa oeste de Aceh, no norte de Sumatra, Indonésia. O terremoto de mega-ferrugem submarina, conhecido na comunidade científica como o terremoto de Sumatra-Andaman, foi causado por uma ruptura ao longo da fronteira de falha entre a placa de Birmânia e a placa indiana, e atingiu uma intensidade máxima de Mercalli IX em algumas áreas.",
+"l/1": "O terremoto causou um tsunami maciço com ondas até altas, referido pela mídia britânica e da Commonwealth como o tsunami do Boxing Day, após o feriado do Boxing Day, ou o tsunami asiático, que devastou comunidades ao longo das costas circundantes do Oceano Índico, matando cerca de 227.898 pessoas em 14 países, especialmente em Aceh na Indonésia, Sri Lanka, Tamil Nadu na Índia e Khao Lak na Tailândia. O resultado direto foi uma grave interrupção nas condições de vida e comércio nas províncias costeiras desses e de outros países vizinhos. É o tsunami mais mortal da história, o desastre natural mais mortal do século XXI, e um dos desastres naturais mais mortais da história registrada. É também o pior desastre natural da história da Indonésia, Maldivas, Sri Lanka e Tailândia.",
+"l/2": "O terremoto em si é o terremoto mais poderoso já registrado na Ásia, o mais forte do século XXI, e o segundo ou terceiro mais poderoso globalmente desde que a sismografia moderna começou em 1900. Teve a maior ruptura de falhas já observada, entre, e teve a maior duração de falhas já observada, com duração de pelo menos dez minutos. Suas ondas sísmicas causaram vibrações mensuráveis em todo o planeta, com deslocamentos de até, e também provocaram terremotos remotamente tão distantes quanto o Alasca. Seu epicentro estava localizado entre Simeulue e Sumatra continental. A situação das pessoas e países afetados levou a uma resposta humanitária mundial, com doações totalizando mais de US$ 14 bilhões (equivalente a US$ bilhões em moeda).",
+"f/Tipo": "Megathrust"
+},
+"pistas": [
+"indiano_por_indigena: ra ao longo da fronteira de falha entre a placa de Birmânia e a placa indiana, e atingiu uma intensidade máxima de Merca"
+]
+},
+{
+"id": "a-priori-and-a-posteriori",
+"titulo": "Priori e a posteriori",
+"secao": "ideias",
+"en": "A priori and a posteriori",
+"texto": {
+"l/0": "Na epistemologia, a priori (do anterior) e a posteriori (do posterior) são as duas categorias de conhecimento, justificação ou argumento, determinando se uma proposição depende ou não da experiência sensorial externa. Em termos gerais, uma proposição é conhecida ou justificada a priori se for conhecida ou justificada independentemente de qualquer experiência (além da experiência necessária para entender a proposição). É conhecido ou justificado a posteriori se seu conhecimento e/ou justificação depende de evidências empíricas. Por exemplo, a proposição \"É ensolarado em Londres hoje\" pode ser conhecida (se for verdade) a posteriori, enquanto a proposição \"Ou é ensolarado ou não é ensolarado em Londres hoje\" pode ser conhecida a priori.",
+"l/1": "Campos de conhecimento onde a justificação a priori é predominante são, por exemplo, matemática e lógica formal; em contraste, a maioria das ciências geralmente envolvem a justificação a posteriori. Na história da filosofia, a distinção a priori apareceu pela primeira vez nos escritos do lógico Albert da Saxônia do século XIV, onde as frases foram usadas para distinguir entre argumentos \"de causas a efeitos\" (a priori) e \"de efeitos a causas\" (a posteriori). Como uma distinção epistemológica, tornou-se proeminente com a Crítica da Razão Pura de Immanuel Kant, onde sua relação com a distinção analítico-sintética é discutida.",
+"l/2": "Na linguística e na construção da linguagem, os dois termos descrevem se o conteúdo linguístico é derivado de qualquer idioma preexistente ou não."
+},
+"pistas": []
+},
+{
+"id": "abidjan",
+"titulo": "Abidjan",
+"secao": "paises",
+"en": "Abidjan",
+"texto": {
+"l/0": "Abidjan (N'ko: é) é a sede do governo, maior cidade e antiga capital da Costa do Marfim. Segundo o censo de 2021, a população de Abidjan era de 6,3 milhões, o que representa 21,5% da população total do país, tornando-se a sexta cidade mais populosa da África, depois de Lagos, Cairo, Kinshasa, Dar es Salaam e Joanesburgo. Uma encruzilhada cultural da África Ocidental, Abidjan é caracterizada por um alto nível de industrialização e urbanização. É a cidade de língua francesa mais populosa da África Ocidental.",
+"l/1": "A cidade expandiu-se rapidamente após a construção de um novo cais em 1931, seguido por sua designação como a capital da então colônia francesa em 1933. A conclusão do Canal Vridi em 1951 permitiu que Abidjan se tornasse um importante porto marítimo. Abidjan permaneceu a capital da Costa do Marfim após a sua independência da França em 1960. Em 1983, a cidade de Yamoussoukro foi designada como a capital política oficial da Costa do Marfim. No entanto, Abidjan foi oficialmente designada como a \"capital econômica\" do país, porque é a maior cidade do país e o centro de sua atividade econômica. Muitas instituições políticas e embaixadas estrangeiras continuam localizadas em Abidjan também. O Distrito Autônomo de Abidjan, que abrange a cidade e alguns de seus subúrbios, é um dos 14 distritos da Costa do Marfim.",
+"f/População": "6,321,017",
+"f/Tipo": "Cidade e distrito autônomo",
+"f/Altitude (m)": "18"
+},
+"pistas": [
+"restos_codigo_lixo: Abidjan (N'ko: é) é a sede do governo, maior cidade e antiga capital da Costa do Marfim"
+]
+},
+{
+"id": "abuja",
+"titulo": "Abuja",
+"secao": "paises",
+"en": "Abuja",
+"texto": {
+"l/0": "Abuja é a capital da Nigéria, estrategicamente situada no ponto central geográfico do país dentro do Território da Capital Federal (FCT). Como sede do Governo Federal da Nigéria, ele abriga instituições nacionais, marcos e edifícios espalhados por seus mais de 50 distritos. Substituiu Lagos (a cidade mais populosa da Nigéria) como a capital em 12 de dezembro de 1991.",
+"l/1": "A geografia de Abuja é definida por Aso Rock, um monólito deixado pela erosão da água. O Complexo Presidencial, a Assembleia Nacional, a Suprema Corte, e grande parte da cidade se estende para o sul da rocha. Zuma Rock, um monólito, fica ao norte da cidade na via expressa para Kaduna.",
+"l/2": "No censo de 2006, a cidade de Abuja tinha uma população de 776.298 e 179.674 domicílios, tornando-se uma das dez cidades mais populosas da Nigéria (oitavo lugar em 2006). De acordo com as Nações Unidas, Abuja cresceu 139,7% entre 2000 e 2010, tornando-se a cidade que mais cresce no mundo., A cidade está experimentando um crescimento anual de pelo menos 35%, mantendo sua posição como a cidade que mais cresce no continente africano e uma das que mais cresce no mundo.",
+"l/3": "Os principais locais religiosos incluem a Mesquita Nacional Nigeriana e o Centro Nacional Cristão Nigeriano. A cidade é servida pelo Aeroporto Internacional Nnamdi Azikiwe. Abuja é conhecida por ser uma das poucas capitais construídas propositadamente na África, além de ser uma das mais ricas.",
+"l/4": "Abuja é a capital administrativa e política da Nigéria. É também uma capital chave no continente africano devido à influência geopolítica da Nigéria nos assuntos regionais. Abuja também é um centro de conferências e hospeda várias reuniões anuais, como a reunião de Chefes de Governo da Commonwealth de 2003 e as reuniões do Fórum Econômico Mundial (África) de 2014. Abuja ingressou na Rede Global de Cidades de Aprendizagem da UNESCO em 2016.",
+"f/População": "2.057.985",
+"f/Fundação": "1 de outubro de 1984",
+"f/Tipo": "Capital federal e área do governo local",
+"f/Altitude (m)": "360"
+},
+"pistas": []
+},
+{
+"id": "action-comics",
+"titulo": "Action Comics",
+"secao": "bau",
+"en": "Action Comics",
+"texto": {
+"l/0": "Action Comics é uma série de quadrinhos e revistas que apresentou Superman, um dos primeiros grandes personagens de super-heróis. O editor era originalmente conhecido como Detective Comics Inc., que mais tarde se fundiu com a National Comics Publications (mais tarde National Periodical Publications), antes de assumir seu nome atual de DC Comics. Sua encarnação original foi de 1938 a 2011 e se destaca como uma das histórias em quadrinhos mais antigas com números consecutivos. O segundo volume da Action Comics começando com a Edição #1 foi lançado de 2011 a 2016. Action Comics voltou à sua numeração original começando com a edição #957 (agosto de 2016).",
+"x/0/h": "A Idade da Prata",
+"x/0/0": "Sob o editor Mort Weisinger, o título da Action Comics viu uma expansão da mitologia do Superman. O escritor Jerry Coleman e Wayne Boring criaram a Fortaleza da Solidão na edição #241 (junho de 1958) e Otto Binder e Al Plastino estrearam o vilão Brainiac e a Cidade das Garrafas de Kandor na edição seguinte no mês seguinte.",
+"f/Editora": "DC Comics"
+},
+"pistas": []
+},
+{
+"id": "afro-brazilians",
+"titulo": "Afro-brasileiros",
+"secao": "arqueologia",
+"en": "Afro-Brazilians",
+"texto": {
+"l/0": "Os afro-brasileiros, também conhecidos como negros brasileiros, são brasileiros de ascendência total ou predominantemente subsaariana. A maioria dos brasileiros multirraciais também tem diferentes faixas de ascendência africana. Brasileiros cujas características africanas são mais evidentes são geralmente vistos por outros como negros e podem se identificar como tal usando o termo preto, por exemplo. Aqueles com características africanas menos visíveis podem não ser vistos como tal, mas, no entanto, escolhem se identificar usando o termo pardo, negro ou afrodescendente. No entanto, os brasileiros raramente usam o termo afro-brasileiro como um termo de identidade étnica e nunca em discurso informal.",
+"l/1": "Preto (\"preto\") e pardo (\"marrom/misturado\") estão entre as cinco categorias étnicas usadas pelo Instituto Brasileiro de Geografia e Estatística (IBGE), juntamente com branco (\"branco\"), amarelo (\"amarelo\", étnico do leste asiático), e indígena (indígena). No censo de 2022, 20,7 milhões de brasileiros (10,2% da população) identificaram-se como preto, enquanto 92,1 milhões (45,3% da população) identificaram-se como pardo, juntos, representando 55,5% da população brasileira. O termo preto é geralmente usado para se referir àqueles com a cor da pele mais escura, então, como resultado, muitos brasileiros de ascendência africana se identificam como pardos. O Movimento Negro Brasileiro considera pretos e pardos juntos como parte de uma única categoria: negros. Em 2010, essa perspectiva ganhou reconhecimento oficial quando o Congresso Brasileiro aprovou uma lei que cria o Estatuto da Igualdade Racial. No entanto, esta definição é contestada, já que uma parte dos pardos são povos indígenas aculturados ou povos com ascendência indígena e europeia, em vez de africana, especialmente no norte do Brasil. Uma pesquisa de 2002 revelou que se a categoria pardo fosse removida do censo, pelo menos metade das pessoas que se identificam como pardo escolheriam se identificar como negras. Outra pesquisa de 2024 mostrou que apenas 40% dos pardos se consideram negros.",
+"l/2": "Durante o período da escravidão entre os séculos XVI e 19, o Brasil recebeu aproximadamente 4-5 milhões de africanos, que constituíam cerca de 40% de todos os africanos trazidos para as Américas. Muitos africanos que escaparam da escravidão fugiram para quilombos, comunidades onde poderiam viver livremente e resistir à opressão. Em 1850, o Brasil determinou a proibição definitiva do tráfico transatlântico de escravos e em 1888 o país aboliu a escravidão, tornando-se o último nas Américas a fazê-lo. Com a maior população afrodescendente fora da África, a paisagem cultural, social e econômica do Brasil foi profundamente moldada pelos afro-brasileiros. Suas contribuições são especialmente notáveis em esportes, culinária, literatura, música e dança, com elementos como samba e capoeira refletindo sua herança. Nos tempos atuais, os afro-brasileiros ainda enfrentam disparidades socioeconômicas e discriminação racial e continuam a luta pela igualdade racial e justiça social."
+},
+"pistas": []
+},
+{
+"id": "alhos-e-cebolas-genero-allium",
+"titulo": "Alhos e cebolas (gênero Allium)",
+"secao": "plantas",
+"en": "Allium",
+"texto": {
+"l/0": "Allium é um grande gênero de plantas monocotiledóneas com flores com 1112 espécies aceitas, tornando Allium o maior gênero da família Amaryllidaceae e entre os maiores gêneros de plantas do mundo. Muitas das espécies são comestíveis, e algumas têm uma longa história de cultivo e consumo humano, como cebola, alho, cebolinha, chalotas, alho-poró e cebolinha.",
+"l/1": "Espécies de Allium ocorrem em climas temperados do Hemisfério Norte, exceto por algumas espécies que ocorrem no Chile (como A. juncifolium), Brasil (A. sellovianum) e África tropical (A. spathaceum). Eles variam em altura entre. As flores formam um umbel no topo de um talo sem folhas. As lâmpadas variam em tamanho entre as espécies, de pequenas (cerca de 2 a 3 mm de diâmetro) a bastante grandes (8 a 10 cm). Algumas espécies (como a cebola galesa A. fistulosum e alho-poró (A. ampeloprasum)) desenvolvem bases de folhas espessas em vez de formar bulbos como tal.",
+"l/2": "Carlos Lineu descreveu pela primeira vez o gênero Allium em 1753. O nome genérico Allium é a palavra latina para alho, e a espécie do gênero é Allium sativum que significa \"alho cultivado\". A decisão de incluir uma espécie no gênero Allium é taxonomicamente difícil, e os limites da espécie não são claros. Estimativas do número de espécies são tão baixas quanto 260, e tão altas quanto 979. No sistema de classificação APG III, Allium é colocado na família Amaryllidaceae, subfamília Allioideae (anteriormente a família Alliaceae). Em alguns dos sistemas de classificação mais antigos, Allium foi colocado em Liliaceae. Estudos filogenéticos moleculares mostraram que esta circunscrição de Liliaceae não é monofilética.",
+"l/3": "Várias espécies de Allium foram cultivadas desde os primeiros tempos. Cerca de uma dúzia de espécies são economicamente importantes como culturas, ou hortaliças, e um número crescente de espécies são importantes como plantas ornamentais. Plantas pertencentes a este gênero produzem compostos de organosulfur derivados de cisteína, que conferem um sabor e aroma distintivos de cebola ou alho. Muitos são usados como plantas alimentícias, embora nem todos os membros do gênero sejam igualmente saborosos. Na maioria dos casos, tanto a lâmpada quanto as folhas são comestíveis. O sabor característico do Allium depende do teor de sulfato do solo em que a planta cresce. Na rara ocorrência de condições de crescimento empobrecidas em enxofre, todas as espécies de Allium perdem completamente seus odores e sabores habituais.",
+"f/Nome científico": "Allium"
+},
+"pistas": []
+},
+{
+"id": "allotropy",
+"titulo": "Alotropia",
+"secao": "ciencias",
+"en": "Allotropy",
+"texto": {
+"l/0": "Alotropia ou alotropismo é a propriedade de alguns elementos químicos existirem em duas ou mais formas diferentes, no mesmo estado físico, conhecidos como alotrópicos dos elementos. Os alótropos são diferentes modificações estruturais de um elemento: os átomos do elemento são ligados de maneiras diferentes. Por exemplo, os alótropos de carbono incluem diamante (os átomos de carbono são ligados para formar uma rede cúbica de tetraedros), grafite (os átomos de carbono são ligados em folhas de uma rede hexagonal), grafeno (folhas únicas de grafite) e fulerenos (os átomos de carbono são ligados em formações esféricas, tubulares ou elipsoidais).",
+"l/1": "O termo alotropia é usado apenas para elementos, não para compostos. O termo mais geral, usado para qualquer composto, é polimorfismo, embora seu uso seja geralmente restrito a materiais sólidos, como cristais. A alotropia refere-se apenas a diferentes formas de um elemento dentro da mesma fase física (o estado da matéria, ou seja, plasmas, gases, líquidos ou sólidos). As diferenças entre esses estados da matéria não seriam exemplos de alotropia. Alótropos de elementos químicos são freq entemente referidos como polimorfos ou como fases do elemento.",
+"l/2": "Para alguns elementos, os alótropos têm diferentes fórmulas moleculares ou diferentes estruturas cristalinas, bem como uma diferença na fase física; por exemplo, dois alótropos de oxigênio (dioxigênio, O2 e ozônio, O3) podem existir nos estados sólido, líquido e gasoso. Outros elementos não mantêm alótropos distintos em diferentes fases físicas; por exemplo, o fósforo tem numerosos alótropos sólidos, que todos revertem para a mesma forma P4 quando fundidos ao estado líquido."
+},
+"pistas": []
+},
+{
+"id": "amman",
+"titulo": "Amã",
+"secao": "paises",
+"en": "Amman",
+"texto": {
+"l/0": "Amã é a capital e a maior cidade da Jordânia, e o centro econômico, político e cultural do país. Com uma população de 5 milhões em 2026, Amã é a cidade primata da Jordânia e é a maior cidade da região do Levante, a sétima maior cidade do mundo árabe, e a oitava maior área metropolitana do Oriente Médio.",
+"l/1": "Assentamento em Amã data do oitavo milênio aC em 'Ain Ghazal, lar das estátuas humanas mais antigas do mundo. Durante a Idade do Ferro, Rabat Aman era a capital do Reino Amonita. No século III a.C., a cidade foi conquistada pelos gregos e renomeada Filadélfia, mais tarde parte dos Nabateus, e os reinos romanos. No século VII, Filadélfia foi conquistada pelo Califado Rashidun, que restaurou seu nome original. Durante a maior parte da era islâmica, Amã alternava entre períodos de relativa prosperidade e devastação. A cidade foi abandonada durante o período otomano do século XV até 1878, quando os circassianos foram reassentados lá. Amã cresceu depois que foi ligado à ferrovia Hejaz, e a subsequente formação de seu primeiro conselho municipal em 1909.",
+"l/2": "Amã testemunhou um rápido crescimento após a sua designação como capital da Transjordânia em 1921, recebendo migrações de diferentes cidades jordanianas e levantinas, e mais tarde várias ondas sucessivas de refugiados: palestinos em 1948 e 1967; iraquianos em 1990 e 2003; e sírios desde 2011. Foi inicialmente construída em sete colinas, mas agora abrange mais de 19 colinas, combinando 22 áreas, que são administradas pelo Município de Amman. Áreas de Amã ganharam seus nomes das colinas (jabal) ou dos vales (wadi) que ocupam, como Jabal al-Luweibdeh e Wadi Abdoun. Amã Oriental é predominantemente repleta de locais históricos que freq entemente hospedam atividades culturais, enquanto Amã Ocidental é mais moderna e serve como o centro econômico da cidade.",
+"l/3": "Aproximadamente um milhão de visitantes chegaram a Amã em 2018, o que a tornou a 89a cidade mais visitada do mundo e a 12a cidade árabe mais visitada. Amã tem uma economia em crescimento relativamente rápido e é classificada como uma cidade global Beta pela Globalization and World Cities Research Network. Além disso, foi nomeada uma das melhores cidades do Oriente Médio e Norte da África de acordo com fatores econômicos, trabalhistas, ambientais e socioculturais. A cidade está entre os locais mais populares do mundo árabe para corporações multinacionais criarem seus escritórios regionais, ao lado de Doha e apenas atrás de Dubai. Amã tem uma rede de ônibus, incluindo um sistema de Trânsito Rápido de Ônibus (BRT) que serve a cidade e a conecta com a vizinha Zarqa. Amã é servida por dois aeroportos.",
+"f/População": "4,920,100 (1st)",
+"f/Tipo": "Cidade capital"
+},
+"pistas": []
+},
+{
+"id": "analytical-chemistry",
+"titulo": "Química analítica",
+"secao": "ciencias",
+"en": "Analytical chemistry",
+"texto": {
+"l/0": "A química analítica (ou análise química) é o ramo da química preocupado com o desenvolvimento e aplicação de métodos para identificar a composição química dos materiais e quantificar as quantidades de componentes em misturas. Ele se concentra em métodos para identificar compostos desconhecidos, possivelmente em uma mistura ou solução, e quantificar a presença de um composto em termos de quantidade de substância (em qualquer fase), concentração (em fase aquosa ou solução), porcentagem em massa ou número de moles em uma mistura de compostos (ou pressão parcial no caso de fase gasosa).",
+"l/1": "Ela engloba técnicas clássicas (por exemplo, titulação, análise gravimétrica) e abordagens instrumentais modernas (por exemplo, espectroscopia, cromatografia, espectrometria de massa, métodos eletroquímicos). A química analítica moderna está profundamente entrelaçada com a análise de dados e a quimiometria, e é cada vez mais moldada por tendências como automação, miniaturização e detecção em tempo real, com aplicações em campos tão diversos como bioquímica, química medicinal, ciência forense, arqueologia, ciência nutricional, química agrícola, síntese química, metalurgia, engenharia química e ciência dos materiais.",
+"l/2": "Na era do \"big data\", a química analítica, juntamente com a quimiometria e a bioinformática, tornou-se central para interpretar resultados complexos de técnicas de alta produtividade, como a espectrometria de massa de cromatografia gasosa (GCMS), cromatografia líquida de alto desempenho, espectrometria de massa de plasma indutivamente acoplado e espectrometria de massa de alta resolução. Há também uma forte tendência para miniaturização, automação e desenvolvimento de sensores de diagnóstico em tempo real."
+},
+"pistas": [
+"repeticao_radical: ação de métodos para identificar a composição química dos materiais e quantificar as quantidades de componentes em mistu"
+]
+},
+{
+"id": "andre-marie-ampere",
+"titulo": "André-Marie Ampère",
+"secao": "ciencias",
+"en": "André-Marie Ampère",
+"texto": {
+"l/0": "André-Marie Ampère (20 de janeiro de 177510 junho de 1836) foi um físico e matemático francês que foi um dos fundadores da ciência do eletromagnetismo clássico, a qual ele se referiu como eletrodinâmica. Ele também fez contribuições importantes em química e filosofia. Ele também é o inventor de inúmeras aplicações, como o solenóide (um termo cunhado por ele) e o telégrafo elétrico. Como autodidata, Ampère era membro da Academia Francesa de Ciências e professor da École Polytechnique e do Collège de France.",
+"l/1": "A unidade SI de corrente elétrica, o ampere (A), é nomeado após ele. Seu nome é também um dos 72 nomes inscritos na Torre Eiffel. O termo cinemático é a versão inglesa de sua cinématique, que ele construiu a partir do cinema grego (\"movimento, movimento\"), ele próprio derivado de cineína (\"mover\").",
+"f/Nascimento": "20 de janeiro de 1775",
+"f/Local de nascimento": "Lyon, Reino da França",
+"f/Morte": "10 de junho de 1836",
+"f/Local da morte": "Marselha, Reino da França",
+"f/Área": "Matemática Física"
+},
+"pistas": []
+}
+]

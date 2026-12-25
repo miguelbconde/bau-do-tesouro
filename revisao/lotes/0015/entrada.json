@@ -1,0 +1,536 @@
+[
+{
+"id": "alphabet",
+"titulo": "Alphabet",
+"secao": "antiguidade",
+"en": "Alphabet",
+"texto": {
+"l/0": "Um alfabeto é um sistema de escrita que usa um conjunto padrão de símbolos chamados grafemas, mais comumente conhecidos como letras para representar mais ou menos sons particulares em uma língua falada. Especificamente, esses grafemas correspondem em grande parte aos fonemas, que são os menores segmentos de som que podem distinguir uma palavra de outra em uma determinada língua. Nem todos os sistemas de escrita representam a linguagem desta forma: um silabário atribui símbolos a sílabas faladas, enquanto as logografias atribuem símbolos a palavras, morfemas ou outras unidades semânticas.",
+"l/1": "As primeiras letras foram inventadas no Antigo Egito para servir como ajuda na escrita de hieróglifos egípcios; estes são referidos como sinais uniliterais egípcios por lexicógrafos. Este sistema foi usado até o século V dC, e fundamentalmente diferiu adicionando dicas de pronúncia aos hieróglifos existentes que anteriormente não carregavam informações de pronúncia. Mais tarde, esses símbolos fonêmicos foram usados para transcrever palavras estrangeiras. O primeiro roteiro totalmente fonêmico foi o Proto-Sinaitic, também descendente de hieróglifos egípcios, que mais tarde foi modificado para criar o alfabeto fenício. O sistema fenício é considerado o primeiro alfabeto verdadeiro e é o ancestral final de muitos scripts modernos, incluindo árabe, cirílico, grego, hebraico, latim e possivelmente brâmane.",
+"l/2": "Peter T. Daniels distingue alfabetos verdadeiros - que usam letras para representar consoantes e vogais - de abugidas e abjads, que só precisam de letras para consoantes. Abugidas os representam com diacríticos adicionados às letras, enquanto abjads geralmente não têm indicadores vocálicos. Nesse sentido mais restrito, o alfabeto grego foi o primeiro alfabeto verdadeiro; foi originalmente derivado do alfabeto fenício, que era um abjad.",
+"l/3": "Alfabetos geralmente têm um pedido padrão para suas cartas. Isso faz dos alfabetos uma ferramenta útil na agrupamento, pois as palavras podem ser listadas em uma ordem bem definida - comumente conhecida como ordem alfabética. Isso também significa que as letras podem ser usadas como um método de \"numeração\" de itens ordenados. Alguns sistemas demonstram acrofonia, um fenômeno onde cartas receberam nomes distintos de suas pronúncias. Sistemas com acrofonia incluem grego, árabe, hebraico e siríaco; sistemas sem incluem o alfabeto latino.",
+"x/0/h": "Etimologia",
+"x/0/0": "A palavra inglesa alfabeto veio para o inglês médio da palavra latina alfabeto, que por sua vez se originou no grego é; foi feita a partir das duas primeiras letras do alfabeto grego, alfa (é) e beta (é). Os nomes das letras gregas, por sua vez, vieram das duas primeiras letras do alfabeto fenício: aleph, a palavra para boi, e aposto, a palavra para casa.",
+"x/1/h": "Alfabetos relacionados ao fenício",
+"x/1/0": "O sistema de escrita egípcio antigo tinha um conjunto de 24 hieróglifos que são chamados uniliterais, que são glifos que fornecem um som. Esses glifos foram usados como guias de pronúncia para logogramas, para escrever inflexões gramaticais, e, mais tarde, para transcrever palavras de empréstimo e nomes estrangeiros. O roteiro foi usado em uma quantidade razoável no século IV dC. No entanto, depois que os templos pagãos foram fechados, foi esquecido no século V até a descoberta da Pedra de Roseta. Também havia cuneiformes, usados principalmente para escrever várias línguas antigas, incluindo sumérios. O último uso conhecido de cuneiforme foi em 75 d.C., após o qual o roteiro caiu fora de uso. Na Idade do Bronze Médio, um sistema aparentemente alfabético conhecido como o script proto-sinaítico apareceu em minas de turquesa egípcias na Península do Sinai em 1840 a.C., aparentemente deixado por trabalhadores cananeus. Orly Goldwasser conectou a teoria do grafite de mineradores de turquesa analfabetos com a origem do alfabeto. Em 1999, os egiptólogos americanos John e Deborah Darnell descobriram uma versão anterior deste primeiro alfabeto no vale Wadi el-Hol. O roteiro datado de 1800 a.C. e mostra evidências de ter sido adaptado de formas específicas de hieróglifos egípcios que poderiam ser datados de 2000 a.C., sugerindo fortemente que o primeiro alfabeto tinha se desenvolvido naquela época. O roteiro era baseado em letras e nomes, que se acredita serem baseados em hieróglifos egípcios. Este roteiro não tinha caracteres representando vogais. Originalmente, provavelmente era um silabário - um script onde sílabas são representadas com caracteres - com símbolos que não precisavam ser removidos. O alfabeto mais bem atestado da Idade do Bronze é o Ugarítico, inventado em Ugarit antes do século XV aC. Este foi um alfabeto cuneiforme com 30 sinais, incluindo três que indicam a seguinte vogal. Este roteiro não foi usado após a destruição de Ugarit em 1178 a.C.. O alfabeto proto-sinaítico eventualmente se desenvolveu no alfabeto fenício, convencionalmente chamado de proto-cananita, antes de 1050 a.C.. O texto mais antigo em escrita fenícia é uma inscrição no sarcófago do rei Ahiram c. 1000 a.C.. Este script é o roteiro principal de todos os alfabetos ocidentais. No século X aC, duas outras formas se distinguem, Cananeu e Aramaico. O aramaico deu origem ao alfabeto hebraico.",
+"x/1/1": "O alfabeto da Arábia do Sul, uma escrita irmã do alfabeto fenício, é o script do qual o script de Geʽez foi descendente. Abugidas são sistemas de escrita com caracteres que compõem sequências consoante-voga. Alfabetos sem vogais obrigatórias são chamados de abjads, com exemplos sendo árabe, hebraico e siríaco. A omissão de vogais nem sempre foi uma solução satisfatória devido à necessidade de preservar textos sagrados. Consonas fracas são usadas para indicar vogais. Essas letras têm uma dupla função, pois também podem ser usadas como consoantes puras.",
+"x/1/2": "O script proto-sinaítico e o script ugarítico foram os primeiros scripts com um número limitado de sinais em vez de usar muitos sinais diferentes para palavras, em contraste com os hieróglifos cuneiformes, egípcios e Linear B. O script fenício foi provavelmente o primeiro script fonêmico, e continha apenas cerca de duas dúzias de letras distintas, tornando-se um script simples o suficiente para os comerciantes aprenderem. Outra vantagem do alfabeto fenício era que ele poderia escrever línguas diferentes, já que gravava palavras fonemicamente.",
+"x/1/3": "O roteiro fenício foi espalhado pelo Mediterrâneo pelos fenícios. O alfabeto grego foi o primeiro em que as vogais tinham formas de letras independentes separadas das consoantes. Os gregos escolheram letras representando sons que não existiam em grego para representar vogais. O silabário linear B, usado pelos gregos micênicos do século XVI aC, tinha 87 símbolos, incluindo cinco vogais. Nos seus primeiros anos, havia muitas variantes do alfabeto grego, fazendo com que muitos alfabetos diferentes evoluíssem a partir dele.",
+"x/2/h": "Alfabetos europeus",
+"x/2/0": "O alfabeto grego, em forma euboeana, foi transportado pelos colonos gregos para a península italiana c. 800-600 a.C. dando origem a muitos alfabetos diferentes usados para escrever as línguas itálicas, como o alfabeto etrusco. Um deles se tornou o alfabeto latino, que se espalhou pela Europa enquanto os romanos expandiram sua república. Após a queda do Império Romano do Ocidente, o alfabeto sobreviveu em obras intelectuais e religiosas. Veio a ser usado para as línguas românicas que descendiam do latim e da maioria das outras línguas da Europa Ocidental e Central. Hoje, é o roteiro mais usado no mundo."
+},
+"pistas": [
+"eventualmente:  após a destruição de Ugarit em 1178 a.C.. O alfabeto proto-sinaítico eventualmente se desenvolveu no alfabeto fenício, ",
+"restos_codigo_lixo:  foi feita a partir das duas primeiras letras do alfabeto grego, alfa (é) e beta (é). Os nomes das letras gregas, por su",
+"restos_codigo_lixo: a partir das duas primeiras letras do alfabeto grego, alfa (é) e beta (é). Os nomes das letras gregas, por sua vez, vier"
+]
+},
+{
+"id": "byzantine-art",
+"titulo": "Arte bizantina",
+"secao": "plasticas",
+"en": "Byzantine art",
+"texto": {
+"l/0": "A arte bizantina compreende o corpo de produtos artísticos do Império Bizantino, assim como as nações e estados que herdaram culturalmente do império. Embora o próprio império tenha surgido do declínio da Roma ocidental e durado até a Conquista de Constantinopla em 1453, a data de início do período bizantino é mais clara na história da arte do que na história política, se ainda imprecisa. Muitos estados ortodoxos orientais na Europa Oriental, bem como, em algum grau, os estados islâmicos do Mediterrâneo Oriental, preservaram muitos aspectos da cultura e da arte do império por séculos depois.",
+"l/1": "Vários estados contemporâneos com o Império Bizantino foram culturalmente influenciados por ele sem realmente fazer parte dele (a \"comunidade bizantina\"). Estes incluíam a Rus' de Kiev, bem como alguns estados não-ortodoxos como a República de Veneza, que se separou do Império Bizantino no século X, e o Reino da Sicília, que tinha laços estreitos com o Império Bizantino e também tinha sido um território bizantino até o século X com uma grande população de língua grega persistindo no século XII. Outros estados que tinham uma tradição artística bizantina, tinham oscilado durante toda a Idade Média entre ser parte do Império Bizantino e ter períodos de independência, como Sérvia e Bulgária. Após a queda da capital bizantina de Constantinopla em 1453, a arte produzida pelos cristãos ortodoxos orientais que viviam no Império Otomano era muitas vezes chamada de \"pós-bizantina\". Certas tradições artísticas que se originaram no Império Bizantino, particularmente no que diz respeito à pintura de ícones e arquitetura da igreja, são mantidas na Grécia, Chipre, Sérvia, Bulgária, Romênia, Rússia e outros países ortodoxos orientais até os dias atuais."
+},
+"pistas": []
+},
+{
+"id": "charles-boyer",
+"titulo": "Charles Boyer",
+"secao": "cinema",
+"en": "Charles Boyer",
+"texto": {
+"l/0": "Charles Boyer (28 de agosto de 1899 - 26 de agosto de 1978) foi um ator franco-americano que apareceu em mais de 80 filmes entre 1920 e 1976. Depois de receber uma educação em teatro, Boyer começou no palco, mas ele encontrou seu sucesso em filmes americanos durante a década de 1930. Suas performances memoráveis foram entre as mais elogiadas da época, em dramas românticos como O Jardim de Alá (1936), Argel (1938), e Love Affair (1939), bem como o thriller de mistério Gaslight (1944). Ele recebeu quatro indicações ao Oscar de Melhor Ator. Ele também apareceu como ele mesmo na sitcom da CBS, I Love Lucy.",
+"x/0/h": "Vida e carreira",
+"x/0/0": "Boyer nasceu em Figeac, Lot, França, filho de Augustine Louise Durand e Maurice Boyer, um comerciante. Boyer era um tímido garoto de cidade pequena que descobriu os filmes e teatro aos onze anos.",
+"x/1/h": "Início da carreira de ator",
+"x/1/0": "Boyer fez esboços cômicos para soldados enquanto trabalhava como hospital durante a Primeira Guerra Mundial. Ele começou os estudos brevemente na Sorbonne, e estava esperando uma chance de estudar atuação no Conservatório de Paris.",
+"f/Nascimento": "28 de agosto de 1899",
+"f/Local de nascimento": "Figeac, França",
+"f/Morte": "26 de agosto de 1978",
+"f/Local da morte": "Phoenix, Arizona, EUA",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1920–1976",
+"f/Cônjuge": "Pat Paterson",
+"f/Conhecido por": "O Jardim de Alá, Argel, Caso de Amor, Liliom, Gaslight"
+},
+"pistas": []
+},
+{
+"id": "colonia-roman",
+"titulo": "Colonia (romano)",
+"secao": "antiguidade",
+"en": "Colonia (Roman)",
+"texto": {
+"l/0": "Uma colônia romana era originalmente um assentamento de cidadãos romanos, estabelecendo um posto romano em território federado ou conquistado, com o objetivo de preservá-lo. Eventualmente, no entanto, o termo passou a denotar o status mais alto de uma cidade romana. É também a origem do termo moderno \"colônia\".",
+"x/0/h": "Características",
+"x/0/0": "Sob a República Romana, que não tinha exército permanente, seus próprios cidadãos foram plantados em cidades conquistadas como uma espécie de guarnição. Havia dois tipos:",
+"x/0/1": "Em ambos os casos, três magistrados (triumviri) foram nomeados para gerenciar o projeto.",
+"x/0/2": "Depois de 133 a.C., os tribunos introduziram reformas para apoiar os pobres urbanos a se tornarem agricultores novamente em novas colônias como assentamentos agrícolas (como Tarentum em 122 a.C.).",
+"x/0/3": "Sob César e na era imperial, a partir de Augusto, milhares de veteranos legionários romanos receberam terras em muitas colônias do império e foram responsáveis pela romanização de muitos territórios (principalmente na disseminação da língua latina e das leis e costumes romanos).",
+"x/1/h": "História",
+"x/1/0": "De acordo com Lívio, as primeiras colônias de Roma foram estabelecidas em cerca de 752 a.C. em Antemnae e Crustúmerium, ambas em Lácio."
+},
+"pistas": [
+"eventualmente: em território federado ou conquistado, com o objetivo de preservá-lo. Eventualmente, no entanto, o termo passou a denota"
+]
+},
+{
+"id": "computer-generated-imagery",
+"titulo": "Imagens geradas por computador",
+"secao": "plasticas",
+"en": "Computer-generated imagery",
+"texto": {
+"l/0": "CGI (Computer-Generated Image) é uma aplicação específica de computação gráfica para criar ou melhorar imagens em arte, mídia impressa, simuladores, vídeos e videogames. Estas imagens são estáticas (ou seja, imagens estáticas) ou dinâmicas (ou seja, imagens em movimento). CGI refere-se tanto a computação gráfica 2D e (mais frequentemente) computação gráfica 3D com o objetivo de projetar personagens, mundos virtuais, ou cenas e efeitos especiais (em filmes, programas de televisão, comerciais, etc.). A aplicação de CGI para criar ou melhorar animações é chamada de animação por computador (ou animação CGI).",
+"x/0/h": "Imagens estáticas e paisagens",
+"x/0/0": "Imagens animadas não só fazem parte de imagens geradas por computador; paisagens de aparência natural (como paisagens fractais) também são geradas através de algoritmos de computador. Uma maneira simples de gerar superfícies fractais é usar uma extensão do método de malha triangular, contando com a construção de algum caso especial de uma curva de Rham, por exemplo, deslocamento de ponto médio. Por exemplo, o algoritmo pode começar com um triângulo grande, então recursivamente zoom, dividindo-o em quatro triângulos Sierpinski menores, em seguida, interpolar a altura de cada ponto de seus vizinhos mais próximos. A criação de uma superfície browniano pode ser alcançado não só adicionando ruído como novos nós são criados, mas adicionando ruído adicional em vários níveis da malha. Assim, um mapa topográfico com níveis variados de altura pode ser criado usando algoritmos fractais relativamente simples. Alguns fractais típicos, fáceis de programar usados em CGI são o fractal plasmático e o fractal de falha mais dramático."
+},
+"pistas": []
+},
+{
+"id": "coptic-language",
+"titulo": "Língua copta",
+"secao": "antiguidade",
+"en": "Coptic language",
+"texto": {
+"l/0": "Copta é uma língua afro-asiática adormecida. É um grupo de dialetos egípcios intimamente relacionados, representando os desenvolvimentos mais recentes da língua egípcia, e historicamente falados pelos egípcios, a partir do século III dC no Egito romano. Copta foi suplantada pelo árabe como a principal língua falada do Egito após a conquista árabe do Egito e foi lentamente substituída ao longo dos séculos.",
+"l/1": "Copta não tem falantes nativos modernos, e não falantes fluentes, além de um número de sacerdotes, embora permaneça em uso diário como a linguagem litúrgica da Igreja Ortodoxa Copta e da Igreja Católica Copta. Está escrito com o alfabeto copta, uma forma unicial modificada do alfabeto grego com sete letras adicionais emprestadas do alfabeto egípcio demótico.",
+"l/2": "Os principais dialetos coptas são saédico, bohairico, akhmimic, fayyumic, lycopolitano (asyútico) e oxirrinchita. Sahidic Copta foi falado entre as cidades de Asyut e Oxyrhynchus e floresceu como uma língua literária em todo o Egito no período AD. Os textos gnósticos na biblioteca de Nag Hammadi são escritos principalmente no dialeto saédico. No entanto, alguns textos também contêm elementos do dialeto Subakhmimic (Lycopolitan), que também foi usado no Alto Egito. Bohairic, o dialeto do Baixo Egito, ganhou destaque no século IX e é o dialeto usado pela Igreja Copta liturgicamente.",
+"x/0/h": "Nome",
+"x/0/0": "Em copta, a língua é chamada de \"egípcio\" ou \"língua egípcia\". Copta também possuía o termo \"egípcio\", derivado do grego. Isto foi emprestado para o árabe como, e de lá para as línguas da Europa, dando origem a palavras como francês copte, de onde o Copta Inglês."
+},
+"pistas": []
+},
+{
+"id": "early-muslim-conquests",
+"titulo": "Primeiras conquistas muçulmanas",
+"secao": "antiguidade",
+"en": "Early Muslim conquests",
+"texto": {
+"l/0": "As primeiras conquistas muçulmanas, ou as primeiras conquistas islâmicas, também conhecidas como conquistas árabes, foram uma série de guerras iniciadas pelo profeta islâmico Muhammad, e continuadas pelos primeiros muçulmanos. Em 622, ele estabeleceu o primeiro Estado islâmico em Medina, com exércitos muçulmanos expandindo rapidamente para fora da Arábia sob o sucessor Califado Rashidun e, em seguida, o Califado Omíada, culminando com o domínio muçulmano sendo estabelecido em toda a maior parte do Oriente Médio e Norte da África, partes do Sul da Ásia e Ásia Central, e partes do sul da Europa ao longo do século seguinte. De acordo com o historiador escocês James Buchan: \"Em velocidade e extensão, as primeiras conquistas árabes foram combinadas apenas pelas de Alexandre, o Grande, e foram mais duradouras.\" No auge da expansão, estima-se que o território governado pelos muçulmanos sob os califados tenha coberto, estendendo-se do subcontinente indiano (em Sind) no leste até a Península Ibérica (até Septimania) no oeste.",
+"l/1": "Entre outras mudanças sócio-políticas, as primeiras conquistas muçulmanas causaram uma ruptura no status quo dominado pelo Império Sassânida no leste e pelo Império Bizantino no oeste; exércitos muçulmanos invadiram os sassânidas e confinaram os bizantinos, que ficaram com parte da Anatólia e do sudeste da Europa. Explicações detalhadas para o sucesso das campanhas muçulmanas têm sido difíceis de descobrir, em grande parte porque apenas fontes fragmentárias sobreviveram ao período. O estudioso americano Fred Donner sugere que o estabelecimento de Muhammad do primeiro Estado islâmico, juntamente com a coerência ideológica e mobilização, constituiu o principal fator que impulsionou sua comunidade a estabelecer com sucesso um dos maiores impérios da história. A maioria dos historiadores também concorda que, como outro fator primário que favoreceu o esforço de guerra muçulmano, os sassânidas e os bizantinos foram tornados militar e economicamente exaustos de décadas de guerra uns contra os outros, com a guerra civil sassânida de 628-632 acelerando ainda mais o colapso político.",
+"l/2": "Acredita-se também que judeus e alguns cristãos em ambos os territórios sassânidas e bizantinos podem ter ficado insatisfeitos com o estado dos dois impérios e ou bem-vindos ou indiferentes às tropas muçulmanas invasoras. No entanto, confederações árabes cristãs, como os gassânidas, inicialmente se aliaram aos bizantinos. Houve também casos de alianças de trabalho sendo estabelecidas entre os sassânidas e os bizantinos, apesar de suas hostilidades anteriores, como quando eles combinaram forças contra o exército Rashidun durante a Batalha de Firaz em 633/634. Uma parte significativa das terras que os bizantinos perderam para ofensivas muçulmanas na Síria e no Egito foram retiradas da ocupação sassânida apenas alguns anos antes.",
+"x/0/h": "Arábia pré-islâmica",
+"x/0/0": "A Arábia era uma região que abrigava várias culturas, algumas urbanas e outras nômades beduínos. A sociedade árabe estava dividida em linhas tribais e de clã, com as divisões mais importantes sendo entre as associações tribais \"sul\" e \"norte\". Ambos os impérios bizantino e sassânida competiram pela influência na Arábia patrocinando clientes; por sua vez, tribos árabes buscaram o patrocínio dos dois impérios rivais para reforçar suas próprias ambições. O reino Lakhmid, que cobria partes do que é agora o sul do Iraque e norte da Arábia Saudita era um cliente da Pérsia, e em 602 os persas depuseram os Lakhmids para assumir a defesa da fronteira sul. Isso deixou os persas expostos e sobrecarregados, ajudando a preparar o cenário para o colapso do Império Persa mais tarde naquele século.",
+"x/0/1": "O sul da Arábia tinha sido, por milhares de anos, uma região rica no centro de uma rede comercial internacional, proeminentemente incluindo o comércio de especiarias, ligando a Eurásia, África, Europa, Oriente Médio, Índia e até mesmo de tão longe quanto a China. Por sua vez, os iemenitas eram marinheiros habilidosos, viajando pelo Mar Vermelho até o Egito e através do Oceano Índico até a Índia e pela costa leste da África. No interior, os vales do Iêmen foram cultivados por um sistema de irrigação que havia sido recuado quando a represa de Marib foi destruída por um terremoto em cerca de 450 d.C.. O incenso e a mirra foram muito valorizados na região do Mediterrâneo, sendo usados em cerimônias religiosas. No entanto, a conversão do mundo mediterrâneo ao cristianismo reduziu significativamente a demanda por essas commodities, causando uma grande recessão econômica no sul da Arábia, o que ajudou a criar a impressão de que a Arábia era uma região atrasada.",
+"x/1/h": "Guerras bizantino-sassânidas",
+"x/1/0": "As prolongadas e crescentes guerras bizantino-sassânidas dos séculos VI e 7 e os recorrentes surtos de peste bubônica (Plaga de Justiniano) deixou ambos os impérios exaustos e enfraquecidos em face do súbito surgimento e expansão dos árabes. A última dessas guerras terminou com a vitória dos bizantinos: o imperador Heráclio recuperou todos os territórios perdidos e restaurou a Verdadeira Cruz para Jerusalém em 629. A guerra contra a Pérsia Zoroastriana, cujo povo reverenciava o fogo como um símbolo do poder divino, tinha sido retratada por Heráclio como uma guerra santa em defesa da fé cristã e da madeira da Santa Cruz, como talas de madeira ditas ser da Cruz Verdadeira eram conhecidas, tinha sido usada para inspirar o zelo de combate cristão. A ideia de uma guerra santa contra os \"cultores do fogo\", como os cristãos chamavam os zoroastrianos, despertou muito entusiasmo, levando a um esforço total para derrotar os persas sassânidas.",
+"x/1/1": "No entanto, nenhum império teve chance de se recuperar, pois em poucos anos eles foram invadidos pelos avanços dos árabes (recém-unidos pelo Islã), que, de acordo com James Howard-Johnston, \"só podem ser comparados a um tsunami humano\". De acordo com George Liska, o \"conflito bizantino-persa, sem necessidade, abriu o caminho para o Islã\".",
+"x/2/h": "Conquista da Península Arábica",
+"x/2/0": "Segundo a tradição islâmica, Maomé, um comerciante de Meca, começou a receber revelações de Deus através do arcanjo Gabriel, enfatizando a adoração de um Deus e justiça social. Depois de entrar em conflito e perseguição pela elite de Meca, ele migrou para a cidade de Yathrib (Medina), onde estabeleceu o primeiro estado islâmico. Por volta de 630, ele e seus seguidores voltaram e conquistaram Meca. Já, no final da vida de Muhammad, as primeiras escaramuças muçulmano-bizantinas ocorreram, como durante a Batalha de Mu'tah em 629. Em 632, Muhammad morreu e foi sucedido pelo primeiro califa, Abu Bakr, que uniu a Península Arábica após as Guerras Ridda.",
+"x/3/h": "Fatores que promovem o sucesso das conquistas",
+"x/3/0": "Muitas das condições materiais da Península Arábica pré-islâmica e do antigo Oriente Próximo permitiram o sucesso das conquistas. Primeiro, ao longo do sexto e início do sétimo século, todas as principais potências estatais e militares da Península Arábica se dissolveram, deixando para trás um vácuo de poder. Para os impérios bizantino e persa, cada um deles projetava poder na península Arábica através de alianças com dois grandes reinos árabes, os Ghassânidas e os Lakhmids. A principal função desses reinos, para os impérios, era servir como estados tampão protegendo os impérios de incursões militares por nômades árabes, e para travar guerras por procuração uns contra os outros. No entanto, no final do século VI, ambos os impérios buscaram controle direto sobre suas fronteiras com a Península, e depuseram seus respectivos reinos clientes no processo, alguns anos antes do início das guerras bizantino-sanas. A única outra força militar principal na Península, o Reino Himiarita da Arábia do Sul, já havia se dissolvido em meados do século VI, devido a uma combinação de fatores militares, climáticos e econômicos.",
+"f/Local": "Oriente Médio e Norte da África, Ásia Central, Sul da Ásia, Europa Meridional",
+"f/Data": "622–750 CE"
+},
+"pistas": []
+},
+{
+"id": "george-sanders",
+"titulo": "George Sanders",
+"secao": "cinema",
+"en": "George Sanders",
+"texto": {
+"l/0": "George Henry Sanders (3 de julho de 1906 - 25 de abril de 1972) foi um ator e cantor britânico nascido na Rússia cuja carreira durou mais de 40 anos. Seu sotaque inglês pesado e de classe alta e sua voz baixa suave o levaram a ser escalado como personagens sofisticados, mas vilões. Ele é lembrado por seus papéis como o perverso Jack Favell em Rebecca (1940), Scott Ffolliott em Foreign Correspondent (1940, uma parte heróica rara), O Rei de Gaza em Sansão e Delilah (1949, o filme mais popular do ano), crítico de teatro Addison DeWitt em All About Eve (1950, pelo qual ele ganhou o Oscar de Melhor Ator Coadjuvante), Sir Brian De BoisGuil. Ele também estrelou como Simon Templar, em cinco dos oito filmes da série The Saint (1939-1941), e como um combatente do crime semelhante ao Saint nos primeiros quatro dos dezesseis filmes The Falcon (1941-1942).",
+"f/Nascimento": "3 de julho de 1906",
+"f/Local de nascimento": "São Petersburgo, Rússia",
+"f/Morte": "25 de abril de 1972",
+"f/Local da morte": "Castelldefels, Barcelona, Espanha",
+"f/Ocupação": "Ator, cantor",
+"f/Anos de atividade": "1929–1972",
+"f/Cônjuge": "Susan Larson, Zsa Zsa Gabor, Benita Hume, Magda Gabor"
+},
+"pistas": []
+},
+{
+"id": "jack-holt",
+"titulo": "Jack Holt",
+"secao": "cinema",
+"en": "Jack Holt (actor)",
+"texto": {
+"l/0": "Charles John Holt Jr. (31 de maio de 1888 - 18 de janeiro de 1951) foi um ator americano de cinema que foi proeminente em ambos os filmes mudos e sonoros, particularmente os ocidentais.",
+"x/0/h": "Início da vida",
+"x/0/0": "Holt nasceu em 1888 na seção Fordham do Bronx, Nova York, filho de um padre episcopal na Igreja de St. James. Quando em Manhattan, ele frequentou a Trinity School. Ele foi aceito no Instituto Militar da Virgínia em 1909, mas expulso por mau comportamento em seu segundo semestre lá.",
+"x/0/1": "Após a morte do pai de Holt, a família se mudou para Manhattan, onde Jack, sua mãe e seu irmão Marshall moravam com sua irmã casada, Frances.",
+"x/1/h": "Serviço militar",
+"x/1/0": "Holt foi impedido de servir na Primeira Guerra Mundial por causa de \"problemas crônicos nos pés\" de congelamento quando ele estava no Alasca. Em 28 de janeiro de 1943, Holt se apresentou para o serviço com o posto de capitão no Corpo de Mestres do Quartel-General do Exército. Ele começou a treinar em Fort Francis E. Warren.",
+"x/2/h": "Vida pessoal",
+"x/2/0": "Holt se casou com a divorciada Margaret Wood em 1918. Ela obteve um divórcio no México em 1932, mas, em 9 de janeiro de 1940, um juiz em Los Angeles decidiu que o divórcio era inválido. Seu pai, o magnata Henry Morton Stanley-Wood, a deserdou porque ela se casou com um ator; eles mais tarde fizeram as pazes depois que seu pai perdeu a maior parte do dinheiro na Grande Depressão. Ela já tinha uma filha quando se casou com Holt, e juntos tiveram um filho, Charles John Holt III, e uma filha, Elizabeth Marshall Holt. Mais conhecidos como Tim e Jennifer, respectivamente, ambos se tornaram atores em filmes ocidentais. Holt foi membro vitalício da Sociedade de Guerras Coloniais, admitido na Sociedade da Califórnia em 13 de julho de 1928.",
+"x/3/h": "Morte",
+"x/3/0": "Holt morreu em 1951 de um ataque cardíaco, aos 62 anos. Ele foi enterrado no Cemitério Nacional de Los Angeles.",
+"f/Nascimento": "31 de maio de 1888",
+"f/Local de nascimento": "Bronx, Nova York, EUA",
+"f/Morte": "18 de janeiro de 1951",
+"f/Local da morte": "Sawtelle, Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1914–1951",
+"f/Cônjuge": "Margaret Woods"
+},
+"pistas": []
+},
+{
+"id": "julio-claudian-dynasty",
+"titulo": "Dinastia Julio-Claudiana",
+"secao": "antiguidade",
+"en": "Julio-Claudian dynasty",
+"texto": {
+"l/0": "A dinastia Júlio-Claudiana compreendia os cinco primeiros imperadores romanos: Augusto, Tibério, Calígula, Cláudio e Nero.",
+"l/1": "Esta linha de imperadores governou o Império Romano, desde a sua formação (sob Augusto, em 27 a.C.) até o último da linha, o Imperador Nero, cometeu suicídio (em 68 d.C.).",
+"l/2": "O nome Julio-Claudiano é um termo historiográfico, derivado das duas famílias que compõem a dinastia imperial: os Júlio César e Cláudio Nerones.",
+"x/0/h": "Nomenclatura",
+"x/0/0": "Júlio e Cláudio eram dois nomes de família romanos; no latim clássico, eles ficaram em segundo lugar. Os nomes de família romana eram herdados de pai para filho, mas um aristocrata romano poderia - durante sua vida ou em seu testamento - adotar um herdeiro se ele não tivesse um filho natural. De acordo com as convenções de nomeação romanas, o filho adotivo substituiria seu nome de família original pelo nome de sua família adotiva. Um exemplo famoso desse costume é a adoção de Júlio César de seu sobrinho-neto, Gaius Octavius.",
+"x/0/1": "Primogenitura está notavelmente ausente na história da dinastia Julio-Claudiana. Augustus, Calígula e Nero não conseguiram gerar filhos biológicos e legítimos. O filho de Tibério, Druso, morreu antes dele. Só Cláudio sobreviveu ao seu filho, Britannicus, embora ele tenha optado por promover seu filho adotivo Nero como seu sucessor ao trono. A adoção acabou se tornando uma ferramenta que a maioria dos imperadores Julio-Claudianos usou para promover seu herdeiro escolhido para a frente da sucessão. Augusto, ele próprio um filho adotivo de seu tio-avô, o ditador romano Júlio César, adotou seu enteado Tibério como seu filho e herdeiro. Tibério foi, por sua vez, obrigado a adotar seu sobrinho Germanicus, o pai de Calígula e irmão de Cláudio. Calígula adotou seu primo Tibério Gemellus (neto do imperador Tibério) pouco antes de executá-lo. Cláudio adotou seu sobrinho-neto e enteado Nero, que, sem um filho natural ou adotado, terminou o reinado da dinastia Júlio-Claudiana com sua queda do poder e subsequente suicídio.",
+"x/0/2": "Augustus (Imperador César Divi Filius Augustus), como filho adotivo de César e herdeiro, descartou o nome de família de seu pai natural e inicialmente renomeou-se \"Gaius Júlio César\" após seu pai adotivo. Também era costume o filho adotivo reconhecer sua família original adicionando um nome extra no final de seu novo nome. Como tal, o nome adotado de Augusto teria sido \"Gaius Julius Caesar Octavianus\". No entanto, não há evidências de que ele tenha usado o nome Octavianus.",
+"x/0/3": "Após a ascensão de Augusto como o primeiro imperador do Império Romano em 27 a.C., sua família tornou-se uma casa real de fato, conhecida na historiografia como a \"Dinastia Júlio-Claudiana\". Por várias razões, os Julio-Claudians seguiram o exemplo de Júlio César e Augusto, utilizando a adoção como uma ferramenta para a sucessão dinástica. Os quatro imperadores seguintes estavam intimamente relacionados através de uma combinação de relação de sangue, casamento e adoção.",
+"x/0/4": "Tibério (Tibério César Divi Augusti Filius Augustus), um Claudiano de nascimento, tornou-se enteado de Augusto após o casamento deste com Lívia, que se divorciou do pai natural de Tibério no processo. A ligação de Tibério com o lado juliano da família imperial se aproximou quando ele se casou com a única filha de Augusto, Julia, a Anciã. Ele finalmente sucedeu Augusto como imperador em 14 d.C. depois de se tornar o filho e herdeiro adotivo de seu padrasto.",
+"x/0/5": "Calígula (Gaius Júlio César Augusto Germanicus) nasceu nos ramos Juliano e Cláudio da família Imperial, tornando-o o primeiro imperador \"Julio-Claudiano\" real. Seu pai, Germanicus, era filho de Nero Cláudio Druso e Antonia Menor, filho de Lívia e filha de Otávia Menor, respectivamente. Germanicus também era sobrinho-neto de Augusto do lado de sua mãe e sobrinho de Tibério do lado de seu pai. Sua esposa, Agripina, a Anciã, era neta de Augusto. Através de Agripina, os filhos de Germanicus, incluindo Calígula, eram bisnetos de Augusto. Quando Augusto adotou Tibério, este último foi obrigado a adotar o filho mais velho de seu irmão, permitindo assim que o lado de Germanicus da família imperial herdasse os nomes de Júlio.",
+"x/0/6": "Cláudio (Tiberius Cláudio César Augusto Germânico), o irmão mais novo de Germânico, era um Claudiano ao lado de seu pai, Nero Cláudio Druso, irmão mais novo de Tibério. No entanto, ele também era parente do ramo Juliano da família Imperial através de sua mãe, Antonia Minor. Como filho de Antonia, Cláudio era sobrinho de Augusto. Além disso, ele também era o bisneto de Augustus, devido ao fato de que seu pai era um enteado de Augustus. Ao contrário de Tibério e Germânico, ambos nascidos como Claudianos e adotados Julianos, Cláudio não foi adotado na família Juliana. Ao se tornar imperador, no entanto, ele acrescentou o cognome filiado a Julian César ao seu nome completo.",
+"x/0/7": "Nero (Nero Cláudio César Augusto Germânico) foi um trineto de Augusto e Lívia através de sua mãe, Agripina, o Jovem. O mais novo Agripina era filha de Germanicus e Agripina, o Velho, assim como a irmã de Calígula. Através de sua mãe, Nero era parente de sangue dos ramos Juliano e Claudiano da família Imperial. No entanto, ele nasceu no Domitii Ahenobarbi do lado de seu pai. Nero tornou-se um Claudiano no nome como resultado do casamento de Agripina com seu tio, Cláudio, que finalmente adotou seu filho como seu. Ele sucedeu Cláudio em 54 d.C., tornando-se o último descendente direto de Augusto a governar o Império Romano. Em um ano do suicídio de Nero em 68 d.C., a dinastia Júlio-Claudiana foi suplantada pelos imperadores flavianos após uma breve guerra civil sobre o trono imperial vago.",
+"x/1/h": "Augustus.",
+"x/1/0": "Sem nenhum filho e herdeiro, Augustus casou com sua única filha, Julia, com seu sobrinho Marcus Cláudio Marcellus. Marcellus, no entanto, morreu de intoxicação alimentar em 23 a.C.. Augustus então casou sua filha viúva com seu amigo leal, Marcus Vipsanius Agrippa, anteriormente casado com a sobrinha de Augustus, a irmã de Marcellus. Este casamento produziu cinco filhos, três filhos e duas filhas: Caio César, Lúcio César, Júlia, a Jovem, Agripina, a Anciã, e Agripa Póstumo.",
+"x/1/1": "Gaius e Lucius, os dois primeiros filhos de Julia e Agrippa, foram adotados por Augusto e se tornaram herdeiros do trono; no entanto, Augusto também mostrou grande favor para os dois filhos de sua esposa Lívia de seu primeiro casamento: Tibério e Druso. Eles eram líderes militares bem sucedidos que lutaram contra as tribos bárbaras germânicas.",
+"x/2/h": "Tibério.",
+"x/2/0": "Em 19 de agosto de 14, Augusto morreu. Tibério já havia sido estabelecido como Príncipe em todos os nomes, e sua posição como herdeiro foi confirmada no testamento de Augusto.",
+"x/3/h": "Calígula",
+"x/3/0": "Embora os planos de sucessão de Augusto tenham sido arruinados devido à morte de mais de vários membros da família, incluindo muitos de seus próprios descendentes, no final, Tibério permaneceu fiel aos desejos de seu antecessor de que o próximo imperador viesse do lado juliano da família imperial. Assim, Tibério foi sucedido por Caio Júlio César Augusto Germânico, o único filho remanescente de seu sobrinho e filho adotivo Germânico. O novo imperador era neto de Augusto através de sua mãe Agripina, o Velho, tornando-o um Juliano, mas também era um Claudiano através de seu pai Germanicus, sendo filho do filho mais novo de Lívia, Druso, o Velho. Mais comumente lembrado na história por seu apelido de infância Calígula, ele foi o terceiro imperador romano a governar de 37 a 41 d.C..",
+"f/País": "Império Romano",
+"f/Fundação": "27 BC",
+"f/Fundador": "Augustus",
+"f/Tipo": "Antiga dinastia romana"
+},
+"pistas": []
+},
+{
+"id": "kingdom-of-sicily",
+"titulo": "Reino da Sicília",
+"secao": "antiguidade",
+"en": "Kingdom of Sicily",
+"texto": {
+"l/0": "O Reino da Sicília () foi um estado que existiu na Sicília e no sul da península italiana, bem como, por um tempo, no norte da África, desde a sua fundação por Roger II da Sicília em 1130 até 1816. Foi um estado sucessor do Condado da Sicília, que tinha sido fundada em 1071 durante a conquista normanda da península sul. A ilha foi dividida em três regiões: Val di Mazara, Val Demone e Val di Noto.",
+"l/1": "Depois de uma breve regra de Carlos de Anjou, uma revolta em 1282 conhecida como Vésperas da Sicília jogou fora o domínio de Angevin na ilha da Sicília. Os Angevins conseguiram manter o controle na parte continental do reino, que se tornou uma entidade separada também denominada Reino da Sicília, embora seja informalmente e retrospectivamente referido como o Reino de Nápoles. O Reino da Sicília na ilha (também conhecido como Reino da Trinacria entre 1282 e 1442 e Reino da Sicília do outro lado do Farol entre 1282 e 1816), por outro lado, tornou-se um vice-reinado semi-independente governado por parentes da Casa de Barcelona, e foi então adicionado permanentemente à Coroa de Aragão como resultado do Compromisso de Caspe de 1412, mantendo um grau de sua autonomia anterior. Após a união dinástica das coroas de Castela e Aragão (1469-1479), o controle espanhol sobre a Sicília se fortaleceu, permitindo que a Inquisição espanhola eliminasse mais facilmente as populações não católicas em todos os domínios espanhóis. Durante a Guerra da Sucessão Espanhola (1700-1714), a ilha foi tomada pela Casa de Sabóia. Em 1720, Savoy o deu à Áustria em troca da Sardenha. Mais tarde, a ilha foi governada por um ramo dos Bourbons. Após o período napoleônico, o Reino da Sicília foi formalmente fundido com o Reino de Nápoles para formar o Reino das Duas Sicílias, que em 1861 tornou-se parte do novo Reino unificado da Itália.",
+"x/0/h": "História",
+"x/0/0": "No século XI, as potências do sul da Lombardia e do Império Bizantino contratavam mercenários normandos, descendentes de vikings no norte da França. Foram os normandos sob Roger I que conquistaram a Sicília, tirando-a dos muçulmanos sicilianos. Depois de tomar Apúlia e Calábria, Roger ocupou Messina com um exército de 700 cavaleiros. Em 1068, Roger I da Sicília e seus homens derrotaram os muçulmanos em Misilmeri, mas a batalha mais crucial foi o Cerco de Palermo, que levou a Sicília a estar completamente sob controle normando em 1091.",
+"x/0/1": "Em 1130, Roger II convocou as Curiae Generales no Palácio Real em Palermo para proclamar o primeiro rei da Sicília, que poderia ser considerado o primeiro parlamento no sentido moderno. Assim, o Reino da Sicília foi criado e nascido. O primeiro rei da Sicília recebeu a dignidade real através da sanção do Parlamento, e este evento impôs a regra - embora não codificada - que todos os soberanos subsequentes do Reino da Sicília que conseguiram o trono tiveram que obter o consentimento (em vez da aprovação) do Parlamento.",
+"x/0/2": "O Reino Normando foi sancionado no dia de Natal, 1130, por Roger II da Sicília, com o acordo do Antipapa Anacletus II. Roger II uniu as terras que herdou de seu pai, Roger I da Sicília. Estas áreas incluíam o Arquipélago Maltês, que foi conquistado dos árabes dos Emirados da Sicília; o Ducado da Apúlia e o Condado da Sicília, que pertenciam a seu primo Guilherme II, Duque da Apúlia, até a morte de Guilherme em 1127; e os outros vassalos normandos. Roger declarou seu apoio ao Antipapa Anacletus II, que o entronizou como Rei da Sicília no dia de Natal de 1130.",
+"x/0/3": "Em 1136, o rival de Anacleto, Papa Inocêncio II, convenceu Lotário III, Sacro Imperador Romano a atacar o Reino da Sicília com a ajuda do imperador bizantino João II Comneno. Dois exércitos principais, um liderado por Lotário, o outro por Henrique X, Duque da Baviera, invadiram a Sicília. No rio Tronto, Guilherme de Loritello se rendeu a Lotário e abriu os portões de Termoli para ele. Isto foi seguido pelo Conde Hugh II de Molise. Os dois exércitos estavam unidos em Bari, de onde em 1137 continuaram sua campanha. Roger ofereceu-se para dar Apulia como um feudo ao Império, que Lothair recusou depois de ser pressionado por Inocêncio. No mesmo período, o exército de Lothair se revoltou.",
+"x/0/4": "Lotário, que esperava a conquista completa da Sicília, então deu Capua e Apúlia do Reino da Sicília aos inimigos de Roger. Inocente protestou, alegando que Apulia caiu sob reivindicações papais. Lotário virou para o norte, mas morreu enquanto atravessava os Alpes em 4 de dezembro de 1137. No Segundo Concílio de Latrão, em abril de 1139, Inocêncio excomungou Roger por manter uma atitude cismática. Em 22 de março de 1139, em Galluccio, o filho de Roger, Roger III, Duque de Apulia, emboscou as tropas papais com mil cavaleiros e capturou o papa. Em 25 de março de 1139, Inocêncio foi forçado a reconhecer a realeza e posses de Roger com o Tratado de Mignano.",
+"x/0/5": "Foi através de seu almirante Jorge de Antioquia que Roger conquistou o litoral de Ifriqiya dos Zirids, tomando o título não oficial de \"Rei da África\" e marcando a fundação do Reino Normando da África. Ao mesmo tempo, a frota de Roger também atacou o Império Bizantino, fazendo da Sicília uma potência marítima líder no Mar Mediterrâneo por quase um século.",
+"x/1/h": "Período Hohenstaufen (11981266)",
+"x/1/0": "Em 1197, a ascensão de Frederico, uma criança que também se tornaria o Sacro Imperador Romano Frederico II em 1220, afetou muito o futuro imediato da Sicília. Para uma terra tão acostumada à autoridade real centralizada, a idade do rei causou um sério vácuo de poder. Seu tio Filipe da Suábia se mudou para garantir a herança de Frederico nomeando Markward von Anweiler, marquês de Ancona, regente em 1198. Enquanto isso, o Papa Inocêncio III reafirmou a autoridade papal na Sicília, mas reconheceu os direitos de Frederico. O papa deveria ver o poder papal diminuir constantemente na próxima década e não tinha certeza sobre qual lado apoiar em muitas conjunturas.",
+"f/Capital": "Palermo",
+"f/Maior cidade": "Palermo",
+"f/Línguas oficiais": "Latim (burocracia), siciliano, italiano",
+"f/Moeda": "Piastra siciliana"
+},
+"pistas": [
+"restos_codigo_lixo: Período Hohenstaufen (11981266)",
+"parenteses_vazios: O Reino da Sicília () foi um estado que existiu na Sicília e no sul da península italiana, "
+]
+},
+{
+"id": "marion-davies",
+"titulo": "Marion Davies",
+"secao": "cinema",
+"en": "Marion Davies",
+"texto": {
+"l/0": "Marion Davies (nascida Marion Cecilia Douras; 3 de janeiro de 1897 - 22 de setembro de 1961) foi uma atriz, produtora, roteirista e filantropa americana. Educado em um convento religioso, Davies deixou a escola para seguir carreira como coroeira. Quando adolescente, ela apareceu em vários musicais da Broadway e um filme, Runaway Romany (1917). Ela logo se tornou uma artista de destaque nas Ziegfeld Follies. Enquanto se apresentava nas Follies de 1916, Marion, de 19 anos, conheceu o magnata do jornal William Randolph Hearst, de 53 anos, e se tornou sua amante. Hearst assumiu a gestão da carreira de Davies e a promoveu como atriz de cinema.",
+"l/1": "Hearst financiou as fotos de Davies e promoveu sua carreira extensivamente em seus jornais e jornais Hearst. Ele fundou a Cosmopolitan Pictures para produzir seus filmes. Em 1924, Davies se classificou como a principal estrela de bilheteria feminina em Hollywood por causa da popularidade de When Knighthood Was in Flower e Little Old New York, dois dos maiores sucessos de bilheteria de seus respectivos anos. Durante o auge da Era do Jazz, Davies tornou-se conhecido como a anfitriã de suspiras pródigas para atores de Hollywood e elites políticas. Em 1924, seu nome ficou ligado a escândalo quando o produtor de cinema Thomas Ince morreu em uma festa a bordo do iate de Hearst.",
+"l/2": "Após o declínio de sua carreira no cinema durante a Grande Depressão, Davies lutou contra o alcoolismo. Ela se aposentou da tela em 1937 para se dedicar a um Hearst doente e trabalho de caridade. Nos anos de declínio de Hearst, Davies permaneceu seu companheiro firme até sua morte em 1951. Onze semanas após a morte de Hearst, ela se casou com o capitão do mar Horace Brown. O casamento durou até a morte de Davies aos 64 anos, por osteomielite maligna (câncer ósseo) da mandíbula em 1961.",
+"l/3": "Na época de sua morte, sua associação popular com a personagem de Susan Alexander Kane no filme Cidadão Kane (1941) ofuscou o legado de Davies como uma talentosa atriz. Muitos espectadores presumiram que Davies inspirou a segunda esposa do personagem-título - uma cantora atraente, mas sem talento, que ele tenta promover. No entanto, muitos comentaristas, incluindo o escritor-diretor Orson Welles, defenderam o registro de Davies como uma atriz talentosa e comediante a quem o patrocínio de Hearst fez mais mal do que bem. Em seus últimos anos, Welles tentou corrigir os equívocos generalizados que o filme havia criado sobre a popularidade e os talentos de Davies como atriz.",
+"f/Nascimento": "3 de janeiro de 1897",
+"f/Local de nascimento": "Brooklyn, Nova York, EUA",
+"f/Morte": "22 de setembro de 1961",
+"f/Local da morte": "Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Atriz, produtora, roteirista, filantropa",
+"f/Anos de atividade": "1914–1937",
+"f/Cônjuge": "Horace G. Brown"
+},
+"pistas": []
+},
+{
+"id": "maureen-o-hara",
+"titulo": "Maureen O'Hara",
+"secao": "cinema",
+"en": "Maureen O'Hara",
+"texto": {
+"l/0": "Maureen O'Hara (17 de agosto de 1920 - 24 de outubro de 2015) foi uma atriz e cantora irlandesa e americana que se tornou bem sucedida em Hollywood desde a década de 1940 até a década de 1960. Ela era uma ruiva natural que era conhecida por interpretar heroínas apaixonadas, mas sensatas, muitas vezes em filmes de aventura e westerns. Ela trabalhou com o diretor John Ford e o amigo de longa data John Wayne em vários projetos.",
+"l/1": "O'Hara nasceu em uma família católica e cresceu em Dublin, Irlanda. Ela aspirava se tornar uma atriz desde muito jovem. Ela treinou com a Companhia de Teatro Rathmines a partir dos 10 anos e no Abbey Theatre a partir dos 14 anos. Ela foi submetida a um teste de tela, que foi considerado insatisfatório, mas Charles Laughton viu potencial nela e arranjou para ela co-estrelar com ele na Jamaica Inn de Alfred Hitchcock em 1939. Laughton insistiu que ela mudasse o sobrenome de FitzSimons contra seus desejos, e ela se tornou \"O'Hara\". Ela se mudou para Hollywood no mesmo ano para aparecer com ele na produção de O Corcunda de Notre Dame, e recebeu um contrato da RKO Pictures. A partir daí, ela passou a desfrutar de uma longa e bem sucedida carreira, e adquiriu o apelido de \"a rainha de Technicolor\".",
+"l/2": "Ela apareceu em filmes como How Green Was My Valley (1941) (sua primeira colaboração com John Ford), The Black Swan com Tyrone Power (1942), The Spanish Main (1945), Sinbad the Sailor (1947), o clássico de Natal Miracle on 34th Street (1947) com John Payne e Natalie Wood, e Comanche Territory (1950). O'Hara fez seu primeiro filme com John Wayne, o ator com quem ela está mais intimamente associada, em Rio Grande (1950); este foi seguido por The Quiet Man (1952), As Asas das Águias (1957), McLintock! (1963) e Big Jake (1971). Tal era sua forte química com Wayne que muitos assumiram que eram casados ou em um relacionamento. Na década de 1960, O'Hara cada vez mais se voltou para papéis mais maternais como ela envelhecida, aparecendo em filmes como The Deadly Companions (1961), The Parent Trap (1961) e The Rare Breed (1966). Ela se aposentou da indústria em 1971, mas voltou 20 anos depois para aparecer com John Candy em Only the Lonely (1991).",
+"l/3": "No final dos anos 1970, O'Hara ajudou a administrar o negócio de voo de seu terceiro marido, Charles F. Blair Jr., em Saint Croix, nas Ilhas Virgens dos Estados Unidos, e editou uma revista, mas depois vendeu-os para passar mais tempo em Glengarriff, na Irlanda. Ela foi casada três vezes, e teve uma filha, Bronwyn, com seu segundo marido. Sua autobiografia, Tis Herself, publicada em 2004, tornou-se um bestseller do New York Times. Em 2009, o The Guardian a nomeou uma das melhores atrizes que nunca recebeu uma indicação ao Oscar. Em novembro de 2014, ela recebeu um Oscar Honorário com a inscrição \"Para Maureen O'Hara, uma das estrelas mais brilhantes de Hollywood, cujas performances inspiradoras brilhavam com paixão, calor e força\". Em 2020, ela foi classificada como número um na lista dos maiores atores de cinema da Irlanda.",
+"f/Nascimento": "17 de agosto de 1920",
+"f/Local de nascimento": "Dublin, Irlanda",
+"f/Morte": "24 de outubro de 2015",
+"f/Local da morte": "Boise, Idaho, EUA",
+"f/Ocupação": "Atriz, cantora",
+"f/Anos de atividade": "1938–1973, 1991–2000",
+"f/Cônjuge": "George H. Brown, William Houston Price, Charles F. Blair Jr."
+},
+"pistas": []
+},
+{
+"id": "noun",
+"titulo": "Nome",
+"secao": "antiguidade",
+"en": "Noun",
+"texto": {
+"l/0": "Em gramática, um substantivo é uma palavra que denota uma entidade concreta ou abstrata, como criaturas vivas, lugares, ações, eventos, qualidades, estados de existência e ideias. Para resumir isso, substantivos significam um objeto ou ideia. Um substantivo pode servir como objeto ou sujeito dentro de uma frase, cláusula ou sentença.",
+"l/1": "Em linguística, substantivos constituem uma categoria lexical (parte do discurso) definida de acordo com a forma como seus membros se combinam com membros de outras categorias lexicais. A ocorrência sintática de substantivos difere entre as línguas.",
+"l/2": "Em inglês, substantivos prototípicos são substantivos comuns ou substantivos próprios que podem ocorrer com determinantes, artigos e adjetivos atributivos, e podem funcionar como a cabeça de uma frase de substantivo. De acordo com a classificação tradicional e popular, os pronomes são distintos dos substantivos, mas em muita teoria moderna eles são considerados uma subclasse de substantivos. Cada língua tem várias distinções linguísticas e gramaticais entre substantivos e verbos.",
+"l/3": "As aulas de palavras (partes do discurso) foram descritas por gramáticos sânscritos pelo menos do século V a.C.. Em Y ska Nirukta, o substantivo (nāma) é uma das quatro principais categorias de palavras definidas.",
+"l/4": "O equivalente grego antigo era ónoma (é), referido por Platão no Cratilo, e mais tarde listado como uma das oito partes do discurso em A Arte da Gramática, atribuída a Dionísio Thrax (2o século aC). O termo usado na gramática latina era nōmen. Todos esses termos para \"nome\" também eram palavras que significavam \"nome\". A palavra substantivo é derivada do termo latino, através do nome anglo-normando (outras formas incluem nomme, e o próprio substantivo).",
+"l/5": "As classes de palavras foram definidas em parte pelas formas gramaticais que elas tomam. Em sânscrito, grego e latim, por exemplo, substantivos são categorizados por gênero e inflexíveis para caso e número. Porque adjetivos compartilham essas três categorias gramaticais, adjetivos tipicamente eram colocados na mesma classe que substantivos.",
+"l/6": "Da mesma forma, o termo latino nōmen inclui substantivos (substantivos) e adjetivos, como originalmente fez a palavra em inglês substantivo, os dois tipos sendo distinguidos como substantivo substantivo e substantivos adjetivo (ou substantivos substantivos e adjetivos substantivos, ou simplesmente substantivos e adjetivos). (A palavra nominal é usada às vezes para denotar uma classe que inclui substantivos e adjetivos.)",
+"l/7": "Muitas línguas europeias usam um cognato da palavra substantivo como o termo básico para substantivo (por exemplo, sustantivo espanhol, \"nome\"). Os substantivos nos dicionários de tais línguas são marcados pela abreviatura s. ou sb. em vez de n., que pode ser usado para substantivos apropriados ou substantivos neutros. Em inglês, alguns autores modernos usam a palavra substantivo para se referir a uma classe que inclui substantivos (palavras simples) e frases de substantivos (unidades de palavras múltiplas que às vezes são chamadas de equivalentes de substantivos). Também pode ser usado como contrapartida ao atributivo ao distinguir entre um substantivo sendo usado como a cabeça (palavra principal) de uma frase de substantivo e um substantivo sendo usado como um adjunto de substantivo. Por exemplo, o substantivo joelho pode ser usado substancialmente em minhas dores de joelho, mas atributivamente no paciente precisava de substituição do joelho.",
+"x/0/h": "Exemplos",
+"x/0/0": "Um substantivo pode co-ocorrer com um artigo ou um adjetivo atributivo. Verbos e adjetivos não podem. A seguir, um asterisco (*) na frente de um exemplo significa que este exemplo é não gramatical.",
+"x/1/h": "Caracterização e definição",
+"x/1/0": "Os substantivos têm sido às vezes caracterizados em termos das categorias gramaticais pelas quais podem ser variados (por exemplo, gênero, caso e número). Tais definições tendem a ser específicas de linguagem, já que diferentes idiomas podem aplicar diferentes categorias.",
+"x/1/1": "Os substantivos são frequentemente definidos, particularmente em contextos informais, em termos de suas propriedades semânticas (seus significados). Os substantivos são descritos como palavras que se referem a uma pessoa, lugar, coisa, evento, substância, qualidade, quantidade, etc., mas esse modo de definição tem sido criticado como não informativo.",
+"x/1/2": "Vários substantivos ingleses não têm um referente intrínseco próprio: em nome (como em nome de), gent (por unt de) e sake (por causa de). Além disso, outras partes da fala podem ter propriedades de referência: os verbos para chover ou para a mãe, ou adjetivos como vermelho; e há pouca diferença entre o advérbio alegremente e a frase preposicional com alegria.",
+"x/1/3": "Uma abordagem funcional define um substantivo como uma palavra que pode ser a cabeça de uma frase nominal, ou seja, uma frase com função referencial, sem a necessidade de passar por transformação morfológica.",
+"x/2/h": "Classificação",
+"x/2/0": "Os substantivos podem ter várias propriedades diferentes e são frequentemente sub-categorizados com base em vários desses critérios, dependendo da sua ocorrência em um idioma. Os substantivos podem ser classificados de acordo com propriedades morfológicas, como quais prefixos ou sufixos eles tomam, e também suas relações em sintaxe - como eles se combinam com outras palavras e expressões de vários tipos.",
+"x/2/1": "Muitas dessas classificações são específicas da linguagem, dadas as diferenças óbvias na sintaxe e morfologia. Em inglês, por exemplo, pode-se notar que substantivos são palavras que podem co-ocorrer com artigos definidos (como declarado no início deste artigo), mas isso não poderia ser aplicado em russo, que não tem artigos definidos.",
+"x/3/h": "Sexo",
+"x/3/0": "Em algumas línguas, substantivos comuns e próprios têm gênero gramatical, tipicamente masculino, feminino e neutro. O gênero de um substantivo (bem como seu número e caso, quando aplicável) muitas vezes exigirá um acordo em palavras que modificam ou são usadas junto com ele. Em francês, por exemplo, a forma singular do artigo definido é le para substantivos masculinos e la para feminino; adjetivos e certas formas verbais também mudam (às vezes com a simples adição de -e para feminino). Gênero gramatical muitas vezes se correlaciona com a forma do substantivo e o padrão de inflexão que segue; por exemplo, em italiano e romeno a maioria dos substantivos que terminam em -a são femininos. O gênero também pode se correlacionar com o sexo ou gênero social do substantivo, particularmente no caso de substantivos que denotam pessoas (e às vezes animais), embora com exceções (o substantivo francês feminino pode se referir a um homem ou uma pessoa feminina).",
+"x/3/1": "No inglês moderno, até mesmo substantivos comuns como galinha e princesa e substantivos próprios como Alicia não têm gênero gramatical (sua feminilidade não tem relevância na sintaxe), embora denotem pessoas ou animais de um sexo específico. O gênero de um pronome deve ser apropriado para o item referido: \"A garota disse que o anel era do novo namorado dela, mas ele negou que fosse dele\" (três substantivos, e três pronomes de gênero, ou quatro, se isso for contado como um pronome possessivo).",
+"x/4/h": "Nomes apropriados e comuns.",
+"x/4/0": "Um substantivo próprio (às vezes chamado de nome próprio, embora os dois termos normalmente tenham significados diferentes) é um substantivo que representa uma entidade única (Índia, Pegasus, Júpiter, Confúcio, Pequod) - como distinto de substantivos comuns (ou substantivos apelativos), que descrevem uma classe de entidades (país, animal, planeta, pessoa, navio). No inglês moderno, os substantivos mais próprios - ao contrário da maioria dos substantivos comuns - são capitalizados independentemente do contexto (Albania, Newton, Pasteur, América), assim como muitas das formas que são derivadas deles (o substantivo comum em \"ele é um albanês\"; as formas adjetivas em \"ele é de herança albanesa\" e \"física newtoniana\", mas não em \"leite pasteurizado\"; o segundo verbo em \"eles para nos procurar\")."
+},
+"pistas": [
+"restos_codigo_lixo: O equivalente grego antigo era ónoma (é), referido por Platão no Cratilo, e mais tarde listado como uma das oi",
+"repeticao_exata:  palavra em inglês substantivo, os dois tipos sendo distinguidos como substantivo substantivo e substantivos adjetivo (o",
+"repeticao_exata: distinguidos como substantivo substantivo e substantivos adjetivo (ou substantivos substantivos e adjetivos substantivos"
+]
+},
+{
+"id": "phoenician-alphabet",
+"titulo": "Alfabeto fenício",
+"secao": "antiguidade",
+"en": "Phoenician alphabet",
+"texto": {
+"l/0": "O Script Fenício é um abjad (alfabeto consonantal) que foi usado em toda a civilização mediterrânea da Fenícia durante a maior parte do primeiro milênio aC. Foi um dos primeiros alfabetos, atestado em inscrições cananeus e aramaicas encontradas na bacia do Mediterrâneo. Na história dos sistemas de escrita, o script fenício também foi o primeiro a ter uma direção de escrita fixa - enquanto os sistemas anteriores eram multidirecionais, o fenício foi escrito horizontalmente, da direita para a esquerda. Ele se desenvolveu diretamente a partir do script proto-sinaítico usado durante a Idade do Bronze, que foi derivado de hieróglifos egípcios.",
+"l/1": "O alfabeto fenício foi usado para escrever línguas cananéias faladas durante a Idade do Ferro, sub-categorizadas por historiadores como fenício, hebraico, moabita, amonita e edomita. Foi amplamente disseminado fora da esfera cananéia por comerciantes fenícios através do Mediterrâneo, onde foi adotado e adaptado por outras culturas. O alfabeto fenício foi usado na Cartago Antiga até o século II a.C., quando foi usado para escrever a língua púnica. Seus escritos descendentes diretos incluem os alfabetos aramaico e samaritano, vários alfabetos da Ásia Menor, e os alfabetos gregos arcaicos.",
+"l/2": "O script fenício usa 22 letras consoantes - como um abjad usado para escrever uma língua semítica, deixa sons de vogais implícitos - embora variedades tardias às vezes usadas para denotar algumas vogais. Como suas letras foram originalmente incised usando uma caneta, suas formas são angulares e retas, embora cursive formas aumentaram em uso ao longo do tempo, culminando com o alfabeto Neo-Punic usado no norte da África romana.",
+"x/0/h": "Origem",
+"x/0/0": "As primeiras inscrições proto-alfabéticas conhecidas são o roteiro proto-sinaítico esporadicamente atestado na Península do Sinai e em Canaã no final da Idade Média e do Bronze. O roteiro não foi amplamente utilizado até a ascensão dos estados siro-hititas nos séculos XIII e 12 a.C..",
+"x/0/1": "O roteiro fenício é uma continuação direta do roteiro \"Proto-Cananita\" do período de colapso da Idade do Bronze. As inscrições encontradas nas pontas de flechas fenícias em al-Khader, perto de Belém e datada de 1100 a.C., ofereciam aos epígrafes o \"elo perdido\" entre os dois. O epitáfio de Ahiram, cuja data é controversa, gravado no sarcófago do rei Ahiram em Byblos, Líbano, uma das cinco inscrições reais conhecidas de Biblian, mostra essencialmente o script fenício totalmente desenvolvido, embora o nome \"Phoenician\" seja por convenção dado a inscrições que começam em meados do século XI aC.",
+"x/1/h": "Spread e adaptações",
+"x/1/0": "A partir do século IX a.C., adaptações do alfabeto fenício prosperou, incluindo grego, itálico antigo e anatólia scripts. A atraente inovação do alfabeto era sua natureza fonética, em que um som era representado por um símbolo, o que significava apenas algumas dúzias de símbolos para aprender. Os outros roteiros da época, hieróglifos cuneiformes e egípcios, empregavam muitos personagens complexos e exigiam treinamento profissional longo para alcançar proficiência; que restringia a alfabetização a uma pequena elite.",
+"x/1/1": "Outra razão para o seu sucesso foi a cultura de comércio marítimo de comerciantes fenícios, que espalharam o alfabeto em partes do norte da África e do sul da Europa. Inscrições fenícias foram encontradas em sítios arqueológicos em várias antigas cidades e colônias fenícias ao redor do Mediterrâneo, como Byblos (no atual Líbano) e Cartago no norte da África. Achados posteriores indicam uso anterior no Egito.",
+"x/1/2": "O alfabeto teve efeitos a longo prazo sobre as estruturas sociais das civilizações que entraram em contato com ele. Sua simplicidade não só permitiu sua fácil adaptação a vários idiomas, mas também permitiu que as pessoas comuns aprendessem a escrever. Isso perturbou o status de longa data da alfabetização como uma conquista exclusiva das elites reais e religiosas, escribas que usaram seu monopólio da informação para controlar a população comum. O aparecimento dos fenícios desintegrou muitas dessas divisões de classe, embora muitos reinos do Oriente Médio, como Assíria, Babilônia e Adiabene, continuassem a usar cuneiformes para assuntos legais e litúrgicos até a Era Comum.",
+"x/1/3": "De acordo com Heródoto, o príncipe fenício Cadmus foi acreditado com a introdução do alfabeto fenício - \"cartas fenícias\" - para os gregos, que o adaptaram para formar seu alfabeto grego. Heródoto afirma que os gregos não sabiam do alfabeto fenício antes de Cadmus. Ele estima que Cadmus viveu 1600 anos antes de seu tempo, enquanto a adoção histórica do alfabeto pelos gregos foi apenas 350 anos antes de Heródoto.",
+"x/1/4": "O alfabeto fenício era conhecido pelos sábios judeus da era do Segundo Templo, que o chamavam de \"Old Hebrew\" (Paleo-hebraico) roteiro.",
+"x/2/h": "Redescoberta moderna",
+"x/2/0": "A escrita fenícia foi decifrada em 1758 por Jean-Jacques Barthélemy, mas sua relação com os fenícios permaneceu desconhecida até o século XIX. Inicialmente, acreditava-se que o roteiro era uma variação direta dos hieróglifos egípcios, que foram decifrados por Champollion no início do século XIX.",
+"x/2/1": "No entanto, os estudiosos não conseguiram encontrar nenhuma ligação entre os dois sistemas de escrita, nem hierática ou cuneiforme. As teorias da criação independente variaram da ideia de um único indivíduo concebendo-o, até o povo hicsos formando-o de egípcio corrupto. Descobriu-se que o alfabeto proto-sinaítico foi inspirado pelo modelo de hieróglifos.",
+"x/3/h": "Tabela de letras",
+"x/3/0": "As cartas mostram a evolução gráfica das letras fenícias em outros scripts. Os valores sonoros também mudaram significativamente, tanto na criação inicial de novos scripts quanto nas mudanças de pronúncia gradual que não levaram imediatamente a mudanças ortográficas. As formas de letras fenícias mostradas são idealizadas: a escrita fenícia real é menos uniforme, com variações significativas por época e região.",
+"x/4/h": "Nomes de letras",
+"x/4/0": "Fenício usou um sistema de acrofonia para nomear letras: uma palavra foi escolhida com cada som inicial consoante, e tornou-se o nome da letra para esse som. Esses nomes não eram arbitrários: cada letra fenícia era baseada em um hieróglifo egípcio representando uma palavra egípcia; esta palavra foi traduzida em fenício (ou uma linguagem semítica intimamente relacionada), então o som inicial da palavra traduzida tornou-se o valor fenício da letra. Por exemplo, a segunda letra do alfabeto fenício foi baseada no hieróglifo egípcio para \"casa\" A palavra semítica para \"casa\" foi apostada, daí a letra fenícia foi chamada de \"aposta\" e tinha o valor sonoro b.",
+"f/Tipo": "Abjad"
+},
+"pistas": []
+},
+{
+"id": "principate",
+"titulo": "Principe",
+"secao": "antiguidade",
+"en": "Principate",
+"texto": {
+"l/0": "O Principado foi o período inicial do Império Romano, começando com o reinado de Augusto como o primeiro imperador romano em 27 a.C. e convencionalmente durando até o final do terceiro século, muitas vezes ligado à Crise do Terceiro Século. O Principado como termo é inspirado pela posição que existia durante a República Romana anterior. Augusto remodelou o conceito de um ('cidadão líder' ou 'primeiro cidadão') que já havia se aplicado à nobreza romana, mas agora se tornou um título para o único governante de Roma. Imperadores romanos posteriores também contribuíram para definir o papel do na sociedade romana.",
+"l/1": "Proposto no século XIX pelo estudioso alemão Theodor Mommsen, ele via o Principado como um sistema constitucional no qual a autoridade imperial era formalmente incorporada dentro das instituições republicanas antes de sua ruptura com o Dominado. Desde o início do século XX, os estudiosos têm cada vez mais rejeitado esta visão, chamando o Principado de uma variante da monarquia e colocando mais ênfase no Principado de Augusto sobre o Dominado. Principado continua a ser usado como um esquema de periodização do domínio romano.",
+"x/0/h": "Terminologia",
+"x/0/0": "Durante a era republicana, o príncipe senatus era o membro mais influente do Senado Romano. Foi abolida por Sula e revivida por Augusto em 28 a.C.. Com o tempo, Augusto evoluiu a posição, como princeps ('cidadão líder' ou 'primeiro cidadão'), de modo que este, o \"primeiro ou chefe do estado\", tinha hierarquia sobre outras posições republicanas."
+},
+"pistas": []
+},
+{
+"id": "republic-of-genoa",
+"titulo": "República de Gênova",
+"secao": "antiguidade",
+"en": "Republic of Genoa",
+"texto": {
+"l/0": "A República de Gênova foi uma república marítima medieval e moderna dos anos 1099-1797 na Ligúria, na costa do noroeste da Itália. Durante o final da Idade Média, foi uma grande potência comercial no Mediterrâneo e no Mar Negro. Entre os séculos XVI e 17, foi um dos principais centros financeiros da Europa.",
+"l/1": "Ao longo de sua história, a República Genovês estabeleceu numerosas colônias em todo o Mediterrâneo e o Mar Negro, incluindo a Córsega de 1347 a 1768, Mônaco, Crimeia Meridional de 1266 a 1475, e as ilhas de Lesbos e Chios do século XIV a 1462 e 1566, respectivamente. Com a chegada do início do período moderno, a República perdeu muitas de suas colônias, e mudou seu foco para o setor bancário. Isto foi bem sucedido para Gênova, que permaneceu um centro do capitalismo, com bancos altamente desenvolvidos e empresas comerciais. A república tornou-se um parceiro duradouro do Império Espanhol, levando a uma expansão global de sua atividade.",
+"l/2": "Gênova era conhecida como \"O Supremo\", \"O Dominante\", \"O Dominante dos Mares\" e \"A República dos Magníficos\". Do século XI a 1528, era oficialmente conhecida como a República mais serena de Gênova e de 1580 como a \"República mais serena de Gênova\". De 1339 até a extinção do estado em 1797, o governante da república era o doge, originalmente eleito para a vida, depois de 1528 eleito para mandatos de dois anos; na prática, a república era uma oligarquia governada por um pequeno grupo de famílias mercantes, de quem os doges foram selecionados.",
+"l/3": "A marinha genovês desempenhou um papel fundamental na riqueza e poder da República ao longo dos séculos e sua importância foi reconhecida em toda a Europa. Até hoje, seu legado como fator-chave no triunfo da República Genovês ainda é reconhecido, e seu brasão de armas é retratado na bandeira da Marinha italiana. Em 1284, Genoa lutou vitoriosamente contra a República de Pisa na Batalha de Meloria pelo domínio sobre o Mar Tirreno, e foi um eterno rival de Veneza pelo domínio no Mediterrâneo como um todo.",
+"l/4": "A república começou quando Gênova se tornou uma comuna autogovernada no século XI e terminou quando foi conquistada pela Primeira República Francesa sob Napoleão e substituída pela República da Ligúria. A República da Ligúria foi anexada pelo Primeiro Império Francês em 1805; sua restauração foi brevemente proclamada em 1814 após a derrota de Napoleão, mas foi anexada pelo Reino da Sardenha em 1815.",
+"x/0/h": "Nome",
+"x/0/0": "Do século XI a 1528, era oficialmente conhecida como Compagna Communis Ianuensis e de 1580 como Serenìscima Repùbrica de Zêna (a \"República Mais Serena de Gênova\") ou também Repubblica di Genova (Res Publica Ianuensis, República de Zêna). Foi apelidado por Petrarca de La Superba, em referência à sua glória e marcos impressionantes. Por mais de oito séculos, a república também era conhecida como la Dominante ('O Dominante'), la Dominante dei mari ('O Dominante dos Mares') e la Repubblica dei magnifici ('A República dos Magníficos').",
+"x/1/h": "História",
+"x/1/0": "Após a queda do Império Romano do Ocidente, a cidade de Gênova foi invadida por tribos germânicas. O Império Romano do Oriente durante o reinado do imperador Justiniano, o Grande, capturou a cidade em 537 sob o general Belisário como parte da Renovatio imperii. Cerca de 643, Génova e outras cidades da Ligúria foram capturadas pelo Reino Lombardo sob o rei Rothari. Em 773, o Reino foi anexado pelo Império Franco; o primeiro conde carolíngio de Gênova foi Ademarus, a quem foi dado o título de pretofectus civitatis Genuensis. Durante este tempo e no século seguinte, Gênova era pouco mais que um pequeno centro, lentamente construindo sua frota mercante, que se tornaria o principal transportador comercial do Mediterrâneo Ocidental. Em 93435 a cidade foi completamente saqueada e queimada por uma frota fatímida sob Ya'qub ibn Ishaq al-Tamimi. Isso levou a discussão sobre se Gênova do início do século X era \"dificilmente mais do que uma vila de pescadores\" ou uma cidade comercial vibrante que vale a pena atacar.",
+"x/1/1": "Em 958, um diploma concedido por Berengário II da Itália deu plena liberdade legal à cidade de Gênova, garantindo a posse de suas terras na forma de senhorios de terras. No final do século XI, o município adotou uma constituição, em uma reunião composta pelas associações comerciais da cidade (compagnie) e dos senhores dos vales e costas circundantes. A nova cidade-estado foi chamada de Compagna Communis. A organização local permaneceu política e socialmente significativa por séculos. Em 1382, os membros do Grande Conselho foram classificados tanto pela compagnia a que pertenciam quanto pela facção política deles (\"nobre\" versus \"popular\").",
+"x/2/h": "Levante-se.",
+"x/2/0": "Antes de 1100, Génova emergiu como uma cidade-estado independente, uma das várias cidades-estado italianas durante este período. Nominalmente, o Sacro Imperador Romano-Germânico era senhor supremo e o Bispo de Gênova era presidente da cidade; no entanto, o poder real era exercido por um número de \"consules\" eleitos anualmente pela assembleia popular. Naquela época, invasores muçulmanos estavam atacando cidades costeiras no Mar Tirreno. Muçulmanos invadiram Pisa em 1000, e em 1015 eles escalaram seus ataques, invadindo Luni. Mujahid al-Siqlabi, o Emir da Taifa de Denia atacou a Sardenha com uma frota de 125 navios. Em 1016, as tropas aliadas de Génova e Pisa defenderam a Sardenha. Em 1066, a guerra irrompeu entre Génova e Pisa, possivelmente sobre o controle da Sardenha.",
+"x/2/1": "A república era uma das chamadas \"Repúblicas Marítimas\" (Republiche Marinare), juntamente com Veneza, Pisa, Amalfi, Gaeta, Ancona e Ragusa.",
+"x/2/2": "Na campanha de Mahdia de 1087, apoiada pelo Papa Victor III, as forças italianas lideradas por Hugh de Pisa atacaram os vassalos do norte da África do Califado Fatímida. Frotas genoveses e Pisanas, acompanhadas por tropas de Amalfi, Salerno e Gaeta, capturaram a capital zirid, mas não conseguiram segurá-la. Os genoveses e Pisanos queimaram a frota no porto da cidade e se retiraram. A destruição da frota árabe deu o controle do Mediterrâneo Ocidental a Génova, Veneza e Pisa. Isso permitiu que a Europa Ocidental fornecesse as tropas da Primeira Cruzada de 1096-1099 por mar.",
+"x/2/3": "Em 1092, Gênova e Pisa, em colaboração com Alfonso VI de Leão e Castela, atacaram a Taifa muçulmana de Valência. Eles também sem sucesso sitiaram Tortosa com o apoio das tropas de Sancho Ramírez, rei de Aragão.",
+"x/3/h": "Séculos 13 e 14",
+"x/3/0": "A rivalidade comercial e cultural entre Génova e Veneza se estendeu ao longo do século XIII. A República de Veneza desempenhou um papel significativo na Quarta Cruzada, desviando as energias \"latinas\" para a ruína de seu antigo patrono e atual rival comercial, Constantinopla. Como resultado, o apoio veneziano ao recém-criado Império Latino significou que os direitos comerciais venezianos foram aplicados, e Veneza ganhou o controle de uma grande parte do comércio do Mediterrâneo Oriental.",
+"f/Capital": "Genoa",
+"f/Maior cidade": "Genoa",
+"f/Línguas oficiais": "Genoveses, latim, italiano",
+"f/População": "650,000 in the early 17th century"
+},
+"pistas": [
+"ingles_solto: 650,000 in the early 17th century"
+]
+},
+{
+"id": "susan-hayward",
+"titulo": "Susan Hayward",
+"secao": "cinema",
+"en": "Susan Hayward",
+"texto": {
+"l/0": "Susan Hayward (nascida Edythe Marrener, 30 de junho de 1917 14 de março de 1975) foi uma atriz americana mais conhecida por seus retratos de mulheres que foram baseados em histórias verdadeiras.",
+"l/1": "Depois de trabalhar como modelo para a Agência de Modelos Walter Thornton, Hayward viajou para Hollywood em 1937 para fazer uma audição para o papel de Scarlett O'Hara. Ela conseguiu um contrato de filme e desempenhou vários pequenos papéis de apoio nos próximos anos.",
+"l/2": "No final dos anos 1940, a qualidade de seus papéis no cinema melhorou, e ela alcançou reconhecimento por suas habilidades dramáticas com a primeira de cinco indicações ao Oscar de Melhor Atriz por sua atuação como alcoólatra em Smash-Up, The Story of a Woman (1947). O sucesso de Hayward continuou até a década de 1950, quando ela recebeu indicações para My Foolish Heart (1949), With a Song in My Heart (1952), e I'll Cry Tomorrow (1955), ganhando o Oscar por sua interpretação da detenta Barbara Graham em I Want to Live! (1958). Por sua atuação em \"I'll Cry Tomorrow\", ela ganhou o prêmio de melhor atriz do Festival de Cannes.",
+"l/3": "Após o segundo casamento de Hayward e subsequente mudança para a Geórgia, suas aparições no cinema tornaram-se raras, embora ela continuou atuando no cinema e na televisão até 1972. Ela morreu em 1975 de câncer no cérebro.",
+"f/Nascimento": "30 de junho de 1917",
+"f/Local de nascimento": "Nova York, EUA",
+"f/Morte": "14 de março de 1975",
+"f/Local da morte": "Beverly Hills, Califórnia, EUA",
+"f/Ocupação": "Atriz",
+"f/Anos de atividade": "1937–1972",
+"f/Cônjuge": "Jess Barker, Floyd Eaton Chalkley",
+"f/Obras notáveis": "Lista completa"
+},
+"pistas": [
+"ingles_solto: e Melhor Atriz por sua atuação como alcoólatra em Smash-Up, The Story of a Woman (1947). O sucesso de Hayward continuou "
+]
+},
+{
+"id": "the-king-of-kings",
+"titulo": "The King of Kings",
+"secao": "cinema",
+"en": "The King of Kings (1927 film)",
+"texto": {
+"l/0": "O Rei dos Reis é um filme épico mudo americano de 1927, produzido e dirigido por Cecil B. DeMille. Estrelado por H. B. Warner no papel principal, retrata eventos na vida de Jesus, desde o exorcismo de Maria Madalena até a crucificação e ressurreição. O roteiro foi escrito por Jeanie MacPherson e inclui versos dos Evangelhos de Mateus, Marcos, Lucas e João.",
+"l/1": "As filmagens ocorreram em 1926 na Ilha Santa Catalina e nos estúdios DeMille em Culver City, Califórnia. As cenas de abertura e ressurreição foram filmadas em duas cores Technicolor, outras sequências foram coloridas sépia ou amarelo, e as chamas da tocha na cena azulada da prisão de Jesus foram coloridas à mão.",
+"l/2": "O Rei dos Reis estreou em Nova York em 19 de abril de 1927, e mais tarde abriu em Los Angeles em 18 de maio. O filme é o segundo da trilogia bíblica de DeMille, precedida por Os Dez Mandamentos (1923) e seguida por O Sinal da Cruz (1932).",
+"f/Direção": "Cecil B. DeMille",
+"f/Produção": "Cecil B. DeMille",
+"f/Elenco": "H. B. Warner Dorothy Cumming Ernest Torrence Joseph Schildkraut Jacqueline Logan Rudolph Schildkraut Victor Varconi",
+"f/Música": "Hugo Riesenfeld (1927) Josiah Zuro (1928)",
+"f/Fotografia": "J. Peverell Marley F.J. Westerberg",
+"f/Lançamento": "19 de abril de 1927",
+"f/Duração": "155 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Intertítulos em inglês silenciosos"
+},
+"pistas": [
+"titulo_em_ingles: The King of Kings"
+]
+},
+{
+"id": "tony-curtis",
+"titulo": "Tony Curtis",
+"secao": "cinema",
+"en": "Tony Curtis",
+"texto": {
+"l/0": "Tony Curtis (nascido Bernard Schwartz; 3 de junho de 1925, 29 de setembro de 2010) foi um ator americano com uma carreira que durou seis décadas, alcançando o auge de sua popularidade nos anos 1950 e início dos anos 1960. Atuou em mais de 100 filmes, em papéis que cobrem uma ampla gama de gêneros. Em seus últimos anos, Curtis fez inúmeras aparições na televisão.",
+"l/1": "Ele alcançou seu primeiro grande reconhecimento como ator dramático em Sweet Smell of Success (1957) com a co-estrela Burt Lancaster. No ano seguinte, ele foi indicado para o Oscar de Melhor Ator por The Defiant Ones (1958) ao lado de Sidney Poitier (que também foi nomeado na mesma categoria). Isto foi seguido pelas comédias Some Like It Hot e Operação Petticoat em 1959. Em 1960, Curtis desempenhou um papel de apoio no épico drama histórico Spartacus.",
+"l/2": "O estrelato e a carreira cinematográfica de Curtis diminuíram consideravelmente depois de 1960. Posteriormente, sua parte dramática mais significativa veio em 1968, quando ele estrelou o drama da vida real The Boston Strangler. Curtis também assumiu o papel do cossaco ucraniano Andrei no épico histórico de ação e romance Taras Bulba em 1962 e estrelou a série de TV ITC The Persuaders! (1971-1972), interpretando Danny Wilde, um milionário americano.",
+"l/3": "Curtis se casou seis vezes e teve seis filhos. Ele é o pai das atrizes Kelly Curtis e Jamie Lee Curtis com sua primeira esposa, a atriz Janet Leigh, e dois filhos, incluindo a atriz Allegra Curtis com sua segunda esposa, a atriz Christine Kaufmann. Ele teve dois filhos com sua terceira esposa, Leslie Allen, um dos quais o prefaiseou. De 1998 até sua morte, ele era casado com Jill Vandenberg, uma treinadora de cavalos.",
+"f/Nascimento": "3 de junho de 1925",
+"f/Local de nascimento": "Nova York, EUA",
+"f/Morte": "29 de setembro de 2010",
+"f/Local da morte": "Henderson, Nevada, EUA",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1948–2008",
+"f/Cônjuge": "Janet Leigh, Christine Kaufmann, Leslie Allen, Andrea Savio, Lisa Deutsch, Jill Vandenberg"
+},
+"pistas": []
+},
+{
+"id": "van-johnson",
+"titulo": "Van Johnson",
+"secao": "cinema",
+"en": "Van Johnson",
+"texto": {
+"l/0": "Charles Van Dell Johnson (25 de agosto de 1916 - 12 de dezembro de 2008) foi um ator, cantor e dançarino americano. Ele teve uma carreira prolífica no cinema, televisão, teatro e rádio, que durou mais de 50 anos, de 1940 a 1992. Ele era uma grande estrela em Metro-Goldwyn-Mayer durante e após a Segunda Guerra Mundial, conhecido por sua personalidade de tela otimista e \"all-American\", muitas vezes tocando jovens militares, ou em musicais.",
+"l/1": "Originalmente um dançarino da Broadway, Johnson conseguiu seu avanço interpretando um piloto de bombardeiro novato em A Guy Named Joe (1943). Ao longo dos anos de guerra, ele se tornou uma estrela popular de Hollywood, como a personificação da \"saudabilidade do garoto ao lado\" interpretando \"o soldado ruivo, sardas, marinheiro, ou piloto de bombardeiro que costumava viver na rua\" em filmes como The Human Comedy (também 1943) e Thirty Seconds Over Tokyo (1944). Após a Segunda Guerra Mundial, ele continuou a interpretar personagens militares e de coração semelhantes, partes iguais em dramas sérios como The Caine Mutiny (1954), e em musicais leves como Brigadoon (1954).",
+"l/2": "Após o fim de seu contrato com a MGM, ele fez a transição para a televisão, embora ele continuasse a fazer aparições regulares no cinema em destaque e partes de apoio, ganhando uma indicação ao Emmy por sua atuação na minissérie Rich Man, Poor Man. Ele continuou a manter uma presença regular no teatro musical, principalmente como Professor Harold Hill, o Homem da Música no West End, e Georges em La Cage aux Folles na Broadway, antes de se aposentar de atuar no início dos anos 1990. Na época de sua morte em 2008, ele era um dos últimos sobreviventes ídolos matinê da Era de Ouro de Hollywood.",
+"f/Nascimento": "25 de agosto de 1916",
+"f/Local de nascimento": "Newport, Rhode Island, EUA",
+"f/Morte": "12 de dezembro de 2008",
+"f/Local da morte": "Nyack, Nova York, EUA",
+"f/Ocupação": "Ator, cantor, dançarino",
+"f/Anos de atividade": "1935–1992",
+"f/Cônjuge": "Eve Lynn Abbott Wynn"
+},
+"pistas": []
+},
+{
+"id": "buck-jones",
+"titulo": "Buck Jones",
+"secao": "cinema",
+"en": "Buck Jones",
+"texto": {
+"l/0": "Buck Jones (nascido Charles Frederick Gebhart; 12 de dezembro de 1891 - 30 de novembro de 1942) foi um ator americano, conhecido por seu trabalho em muitos filmes ocidentais populares. Em suas primeiras aparições no cinema, ele foi creditado como Charles Jones.",
+"x/0/h": "Início da vida, serviço militar",
+"x/0/0": "Jones nasceu Charles Frederick Gebhart nos arredores de Vincennes, Indiana, em 12 de dezembro de 1891. Algumas fontes indicam 4 de dezembro de 1889, mas sua licença de casamento e registros militares confirmam a data de 1891. Em 1907, ele se juntou ao Exército dos Estados Unidos um mês após seu 16o aniversário: sua mãe assinou um termo de consentimento que deu sua idade de 18 anos. Ele foi designado para a Tropa G, 6o Regimento de Cavalaria, e foi enviado para as Filipinas em outubro de 1907, onde serviu em combate e foi ferido durante a Rebelião Moro. Ao retornar aos EUA em dezembro de 1909, ele foi dispensado em Fort McDowell, Califórnia.",
+"f/Nascimento": "12 de dezembro de 1891",
+"f/Local de nascimento": "Vincennes, Indiana, EUA",
+"f/Morte": "30 de novembro de 1942",
+"f/Local da morte": "Boston, Massachusetts, EUA",
+"f/Ocupação": "Ator",
+"f/Anos de atividade": "1914–1942",
+"f/Cônjuge": "Odille Osborne"
+},
+"pistas": []
+},
+{
+"id": "byzantium",
+"titulo": "Bizâncio",
+"secao": "antiguidade",
+"en": "Byzantium",
+"texto": {
+"l/0": "Bizâncio ou Bizâncio era uma antiga cidade grega na antiguidade clássica que ficou conhecida como Constantinopla no final da antiguidade e Istambul nos tempos modernos. O nome grego Bizâncio e sua latinização Bizâncio continuou a ser usado como um nome de Constantinopla esporadicamente e em graus variados durante a existência milenar do Império Romano do Oriente, que também se tornou conhecido pelo antigo nome da cidade como o Império Bizantino. Bizâncio foi colonizado pelos gregos de Megara no século VII aC e permaneceu principalmente de língua grega até sua conquista pelo Império Otomano em 1453.",
+"x/0/h": "Etimologia",
+"x/0/0": "A etimologia de Bizâncio é desconhecida. Tem sido sugerido que o nome é de origem trácio. Pode ser derivado do nome pessoal trácio Byzas que significa \"cabra-cabeça\". A lenda grega antiga refere-se ao rei grego Byzas, o líder dos colonos megarianos e fundador (Oikistes) da cidade. O nome Lygos para a cidade, que provavelmente corresponde a um assentamento trácio anterior, é mencionado por Plínio, o Velho em sua História Natural.",
+"x/1/h": "Emblema",
+"x/1/0": "No final do período helenístico ou início do período romano (1o século aC), o motivo estrela e crescente foi associado a algum grau com Bizâncio; mesmo que se tornou mais amplamente utilizado como o emblema real de Mithradates VI Eupator (que por um tempo incorporou a cidade em seu império).",
+"f/Local": "Fatih, Istambul, Turquia",
+"f/Região": "Região de Mármara",
+"f/Tipo": "Cidade antiga",
+"f/Culturas": "Grego antigo, romano",
+"f/Construção": "667 a.C"
+},
+"pistas": []
+},
+{
+"id": "deanna-durbin",
+"titulo": "Deanna Durbin",
+"secao": "cinema",
+"en": "Deanna Durbin",
+"texto": {
+"l/0": "Edna Mae Durbin (4 de dezembro de 1921 - 17 de abril de 2013), conhecida profissionalmente como Deanna Durbin, foi uma soprano lírica canadense-americana e atriz, que se mudou para os Estados Unidos com sua família na infância. Ela apareceu em filmes musicais nas décadas de 1930 e 1940. Além disso, ela realizou principalmente concertos clássicos e recitais, bem como concertos com música semi-clássica e popular. Ela se especializou em óperas, música de arte e canções semi-clássicas, que hoje é conhecida como crossover clássico.",
+"l/1": "Durbin foi uma atriz infantil que fez sua primeira aparição no cinema com Judy Garland em Every Sunday (1936), e posteriormente assinou um contrato com a Universal Pictures. Ela alcançou o sucesso como a filha ideal adolescente em filmes como Three Smart Girls (1936) e Cem Homens e uma Garota (1937). Seu trabalho foi creditado por salvar o estúdio da falência, e levou Durbin a ser premiado com o Prêmio Juvenil da Academia em 1938.",
+"l/2": "Enquanto ela amadureceu, Durbin ficou insatisfeita com os papéis de garota ao lado atribuídos a ela e tentou se mudar para papéis sofisticados não musicais com o filme noir Christmas Holiday (1944) e a mulher de quem ela estava em um trem (1945). Esses filmes, produzidos por colaborador frequente e segundo marido Felix Jackson, não foram tão bem sucedidos; e ela continuou em papéis musicais. Após sua aposentadoria e divórcio de Jackson em 1949, Durbin se casou com o produtor-diretor Charles Henri David e se mudou para uma fazenda perto de Paris. Ela se retirou da vida pública, concedendo apenas uma entrevista em sua carreira em 1983.",
+"f/Nascimento": "4 de dezembro de 1921",
+"f/Local de nascimento": "Winnipeg, Manitoba, Canadá",
+"f/Morte": "17 de abril de 2013",
+"f/Local da morte": "Paris, França",
+"f/Ocupação": "Atriz, cantora",
+"f/Anos de atividade": "1935–1949",
+"f/Cônjuge": "Vaughn Paul, Felix Jackson, Charles Henri David"
+},
+"pistas": []
+},
+{
+"id": "dutch-golden-age-painting",
+"titulo": "Pintura holandesa da Idade de Ouro",
+"secao": "plasticas",
+"en": "Dutch Golden Age painting",
+"texto": {
+"l/0": "A pintura da Idade de Ouro holandesa é a pintura da Idade de Ouro holandesa, um período na história holandesa que abrange aproximadamente o século XVII, durante e após a última parte da Guerra dos Oitenta Anos (1568-1648) pela independência holandesa.",
+"l/1": "A nova República Holandesa era a nação mais próspera da Europa e liderou o comércio e a ciência europeus. As províncias neerlandesas do norte que compunham o novo estado tradicionalmente eram centros artísticos menos importantes do que cidades em Flandres, no sul. As revoltas e transferências em larga escala da população da guerra, e a ruptura com as antigas tradições monárquicas e culturais católicas, significaram que a arte holandesa teve que se reinventar quase inteiramente, uma tarefa em que foi muito bem sucedida. A pintura de assuntos religiosos diminuiu muito acentuadamente, mas um grande mercado novo para todos os tipos de assuntos seculares cresceu.",
+"l/2": "Embora a pintura holandesa da Idade de Ouro esteja incluída no período europeu geral da pintura barroca, e muitas vezes mostre muitas de suas características, a maioria não tem a idealização e o amor pelo esplendor típico de muito trabalho barroco, incluindo o da vizinha Flandres. A maioria dos trabalhos, incluindo aqueles para os quais o período é mais conhecido, reflete as tradições do realismo detalhado herdado da pintura neerlandesa primitiva. Uma característica distintiva do período é a proliferação de gêneros distintos de pinturas, com a maioria dos artistas produzindo a maior parte de seu trabalho dentro de um desses. O desenvolvimento completo desta especialização é visto a partir do final da década de 1620, e o período desde então até a invasão francesa de 1672 é o núcleo da pintura da Idade de Ouro. Artistas passavam a maior parte de suas carreiras pintando apenas retratos, cenas de gênero, paisagens, paisagens e navios, ou naturezas-mortas, e muitas vezes um subtipo particular dentro dessas categorias. Muitos desses tipos de assuntos eram novos na pintura ocidental, e a maneira como os holandeses os pintaram nesse período foi decisiva para seu desenvolvimento futuro."
+},
+"pistas": []
+}
+]

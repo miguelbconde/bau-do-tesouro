@@ -1,0 +1,366 @@
+[
+{
+"id": "electric-potential",
+"titulo": "Potencial elétrico",
+"secao": "ciencias",
+"en": "Electric potential",
+"texto": {
+"l/0": "O potencial elétrico, também conhecido como potencial eletrostático ou potencial de campo elétrico, é um campo de quantidades escalares através do espaço, muitas vezes denotado com a letra ou, que dá, para cada ponto no espaço, a energia potencial elétrica por unidade de carga elétrica que uma carga pontual teria se estivesse localizada naquele ponto: em cada ponto, uma partícula de carga teria a energia potencial elétrica. A diferença na energia potencial elétrica U, que uma partícula carregada de carga teria entre dois pontos e em um campo elétrico estático, é igual a diferença dos potenciais elétricos em A e B:. Mais precisamente, o potencial elétrico é a quantidade de trabalho necessária para mover uma carga de teste de um ponto de referência para um ponto específico em um campo elétrico estático, normalizado para uma unidade de carga. A carga de teste usada é pequena o suficiente para que a perturbação das cargas produtoras de campo seja imperceptível, e seu movimento em todo o campo deve prosseguir com aceleração insignificante, de modo a evitar a carga de teste adquirindo energia cinética ou produzindo radiação. Por definição, o potencial elétrico no ponto de referência é zero unidades. Normalmente, o ponto de referência é a terra ou um ponto no infinito, embora qualquer ponto possa ser usado.",
+"l/1": "Na eletrostática clássica, o campo eletrostático é uma quantidade vetorial expressa como o gradiente do potencial eletrostático, que é uma quantidade escalar denotada por ou ocasionalmente, igual à energia potencial elétrica de qualquer partícula carregada em qualquer local (medida em joules) dividida pela carga dessa partícula (medida em coulombs). Ao dividir a carga na partícula, obtém-se um quociente que é uma propriedade do próprio campo elétrico. Em suma, um potencial elétrico é a energia potencial elétrica por unidade de carga.",
+"l/2": "Este valor pode ser calculado em um campo elétrico estático (invariante no tempo) ou dinâmico (variante no tempo) em um tempo específico com a unidade joules per coulomb (JC1) ou volt (V). O potencial elétrico no infinito é considerado zero.",
+"l/3": "Na eletrodinâmica, quando campos variáveis estão presentes, o campo elétrico não pode ser expresso apenas como um potencial escalar. Em vez disso, o campo elétrico pode ser expresso tanto como o potencial elétrico escalar quanto o potencial vetorial magnético. O potencial elétrico e o potencial magnético do vetor formam um vetor de quatro, de modo que os dois tipos de potencial são misturados sob transformações de Lorentz.",
+"l/4": "Praticamente, o potencial elétrico é uma função contínua em todo o espaço, porque uma derivada espacial de um potencial elétrico descontínuo produz um campo elétrico de magnitude infinita impossivelmente. Notavelmente, o potencial elétrico devido a uma carga de ponto idealizada (proporcional a, com a distância da carga de ponto) é contínuo em todo o espaço, exceto na localização da carga de ponto. Embora o campo elétrico não seja contínuo através de uma carga de superfície idealizada, não é infinito em nenhum ponto. Portanto, o potencial elétrico é contínuo através de uma carga de superfície idealizada. Além disso, uma linha de carga idealizada tem potencial elétrico (proporcional a, com a distância radial da linha de carga) é contínua em todos os lugares, exceto na linha de carga."
+},
+"pistas": []
+},
+{
+"id": "electricity-generation",
+"titulo": "Geração de eletricidade",
+"secao": "minerio",
+"en": "Electricity generation",
+"texto": {
+"l/0": "Geração de eletricidade é o processo de geração de energia elétrica a partir de fontes de energia primária. Para as concessionárias da indústria de energia elétrica, é o estágio anterior à sua entrega (transmissão, distribuição, etc.) para os usuários finais ou seu armazenamento, usando, por exemplo, o método de armazenamento bombeado.",
+"l/1": "A eletricidade consumível não está disponível livremente na natureza, então deve ser \"produzido\", transformando outras formas de energia em eletricidade. A produção é realizada em usinas, também chamadas de \"power plants\". A eletricidade é mais frequentemente gerada em uma usina por geradores eletromecânicos, impulsionados principalmente por motores de calor alimentados por combustão ou fissão nuclear, mas também por outros meios, como a energia cinética da água e do vento. Outras fontes de energia incluem energia solar fotovoltaica e geotérmica. Existem métodos exóticos e especulativos para recuperar energia, como projetos de reatores de fusão propostos que visam extrair energia diretamente de campos magnéticos intensos gerados por partículas carregadas em movimento rápido geradas pela reação de fusão (ver magnetohidrodinâmica).",
+"l/2": "A eliminação progressiva de usinas a carvão e, eventualmente, usinas a gás, ou, se for prático, a captura de suas emissões de gases de efeito estufa, é uma parte importante da transformação de energia necessária para limitar as mudanças climáticas. Prevê-se que mais energia solar e eólica sejam necessárias, com a demanda de eletricidade aumentando fortemente com a eletrificação adicional de transporte, casas e indústria. No entanto, em 2023, foi relatado que o fornecimento global de eletricidade estava se aproximando do pico de emissões de CO2 graças ao crescimento da energia solar e eólica."
+},
+"pistas": [
+"eventualmente: A eliminação progressiva de usinas a carvão e, eventualmente, usinas a gás, ou, se for prático, a captura de suas emissõ"
+]
+},
+{
+"id": "engine",
+"titulo": "Motor",
+"secao": "ciencias",
+"en": "Engine",
+"texto": {
+"l/0": "Um motor ou motor é uma máquina projetada para converter uma ou mais formas de energia em energia mecânica.",
+"l/1": "As fontes de energia disponíveis incluem energia potencial (por exemplo, energia do campo gravitacional da Terra como explorada na geração de energia hidrelétrica), energia térmica (por exemplo, geotérmica), energia química, potencial elétrico e energia nuclear (de fissão nuclear ou fusão nuclear). Muitos desses processos geram calor como uma forma de energia intermediária; assim, os motores de calor têm uma importância especial. Alguns processos naturais, como células de convecção atmosférica, convertem calor ambiental em movimento (por exemplo, na forma de correntes de ar ascendentes). A energia mecânica é de particular importância no transporte, mas também desempenha um papel em muitos processos industriais, como corte, moagem, esmagamento e mistura.",
+"l/2": "Motores de calor mecânicos convertem calor em trabalho através de vários processos termodinâmicos. O motor de combustão interna é talvez o exemplo mais comum de um motor de calor mecânico em que o calor da combustão de um combustível provoca rápida pressurização dos produtos de combustão gasosa na câmara de combustão, fazendo com que eles se expandam e acionem um pistão, que gira um virabrequim. Ao contrário dos motores de combustão interna, um motor de reação (como um motor a jato) produz impulso expulsando a massa da reação, de acordo com a terceira lei de Newton.",
+"l/3": "Além dos motores de calor, os motores elétricos convertem energia elétrica em movimento mecânico, os motores pneumáticos usam ar comprimido e os motores de relógio em brinquedos de vento usam energia elástica. Em sistemas biológicos, motores moleculares, como miosinas nos músculos, usam energia química para criar forças e, finalmente, movimento (um motor químico, mas não um motor térmico).",
+"l/4": "Motores de calor químicos que empregam ar (gás atmosférico ambiente) como parte da reação de combustível são considerados motores de respiração. Motores de calor químicos projetados para operar fora da atmosfera da Terra (por exemplo, foguetes, submarinos profundamente submersos) precisam transportar um componente de combustível adicional chamado oxidante (embora existam super-oxidantes adequados para uso em foguetes, como flúor, um oxidante mais poderoso do que o próprio oxigênio); ou a aplicação precisa obter calor por meios não químicos, como por meio de reações nucleares."
+},
+"pistas": []
+},
+{
+"id": "fluorite",
+"titulo": "Fluorita",
+"secao": "minerio",
+"en": "Fluorite",
+"texto": {
+"l/0": "Fluorita (também chamada de fluorspato) é a forma mineral do fluoreto de cálcio, CaF2. Pertence aos minerais de haleto. Cristaliza em hábito cúbico isométrico, embora formas isométricas octaédricas e mais complexas não sejam incomuns.",
+"l/1": "A escala de dureza mineral de Mohs, baseada na comparação de dureza de riscos, define o valor 4 como fluorita.",
+"l/2": "O fluorita puro é incolor e transparente, tanto na luz visível quanto ultravioleta, mas as impurezas geralmente o tornam um mineral colorido e a pedra tem usos ornamentais e lapidares. Industrialmente, o fluorita é usado como um fluxo para fundição, e na produção de certos óculos e esmaltes. Os graus mais puros de flúor são uma fonte de flúor para a fabricação de ácido fluorídrico, que é a fonte intermediária da maioria dos produtos químicos finos contendo flúor. Fluorita transparente opticamente clara tem dispersão parcial anômala, ou seja, seu índice de refração varia com o comprimento de onda da luz de uma maneira que difere do dos óculos comumente usados, então a fluorita é útil na fabricação de lentes apocromáticas e particularmente valiosa em óptica fotográfica. Óptica de flúor também é utilizável nas faixas ultravioleta e infravermelho médio, onde os óculos convencionais são muito opacos para uso. A fluorita também tem baixa dispersão, e um alto índice de refração para sua densidade.",
+"f/Fórmula": "CaF2",
+"f/Categoria": "Mineral de halogeneto",
+"f/Cor": "Incolor, embora as amostras sejam frequentemente coloridas devido a impurezas; Roxo, lilás, amarelo dourado, verde, azul, rosa, champanhe, marrom",
+"f/Dureza (Mohs)": "4 (defining mineral)"
+},
+"pistas": []
+},
+{
+"id": "food-web",
+"titulo": "Food web",
+"secao": "ecologia",
+"en": "Food web",
+"texto": {
+"l/0": "Uma rede alimentar é a interconexão natural das cadeias alimentares e uma representação gráfica do que come-o que em uma comunidade ecológica. Posição na teia alimentar, ou nível trófico, é usado em ecologia para classificar amplamente organismos como autotróficos ou heterotróficos. Esta é uma classificação não-binária; alguns organismos (como plantas carnívoras) ocupam o papel de mixotróficos, ou autotróficos que adicionalmente obtêm matéria orgânica de fontes não-atmosféricas.",
+"l/1": "As ligações em uma teia de alimentos ilustram as vias de alimentação, como onde os heterotróficos obtêm matéria orgânica alimentando-se de autotróficos e outros heterotróficos. A teia de alimentos é uma ilustração simplificada dos vários métodos de alimentação que ligam um ecossistema a um sistema unificado de troca. Existem diferentes tipos de interações de recursos de consumo que podem ser divididas em herbívoro, carnívoro, limpeza e parasitismo. Parte da matéria orgânica consumida por heterotróficos, como açúcares, fornece energia. Os autróficos e os heterotróficos vêm em todos os tamanhos, desde microscópicos a muitas toneladas - de cianobactérias a sequóias gigantes, e de vírus e bdellovibrio a baleias azuis.",
+"l/2": "Charles Elton foi pioneiro no conceito de ciclos alimentares, cadeias alimentares e tamanho de alimentos em seu clássico livro de 1927 \"Ecologia Animal\"; o \"ciclo alimentar\" de Elton foi substituído por \"rede alimentar\" em um texto ecológico subsequente. Elton organizou espécies em grupos funcionais, que foi a base para o clássico e marco de Raymond Lindeman em 1942 sobre dinâmica trófica. Lindeman enfatizou o importante papel dos organismos decompositores em um sistema trófico de classificação. A noção de uma teia de alimentos tem uma base histórica nos escritos de Charles Darwin e sua terminologia, incluindo um \"banco emaranhado\", \"teia da vida\", \"teia de relações complexas\", e em referência às ações de decomposição de minhocas ele falou sobre \"o movimento contínuo das partículas da terra\". Ainda mais cedo, em 1768, John Bruckner descreveu a natureza como \"uma teia contínua de vida\".",
+"l/3": "As teias alimentares são representações limitadas de ecossistemas reais, pois necessariamente agregam muitas espécies em espécies tróficas, que são grupos funcionais de espécies que têm os mesmos predadores e presas em uma teia alimentar. Os ecologistas usam essas simplificações em modelos quantitativos (ou de representação matemática) de dinâmicas tróficas ou de sistemas de recursos de consumo. Usando esses modelos, eles podem medir e testar padrões generalizados na estrutura de redes de alimentos reais. Ecologistas identificaram propriedades não aleatórias na estrutura topológica das teias de alimentos. Exemplos publicados que são usados na meta-análise são de qualidade variável com omissões. No entanto, o número de estudos empíricos em teias comunitárias está em ascensão e o tratamento matemático de teias alimentares usando a teoria da rede identificou padrões que são comuns a todos. Leis de escala, por exemplo, prevêem uma relação entre a topologia de ligações de presas de predadores de redes alimentares e níveis de riqueza de espécies."
+},
+"pistas": []
+},
+{
+"id": "forge",
+"titulo": "Forge",
+"secao": "minerio",
+"en": "Forge",
+"texto": {
+"l/0": "Uma forja é um tipo de lareira usada para aquecer metais, ou o local de trabalho (ferreiro) onde tal lareira está localizada. A forja é usada pelo ferreiro para aquecer um pedaço de metal a uma temperatura em que se torna mais fácil de moldar forjando, ou ao ponto em que o endurecimento do trabalho não ocorre mais. O metal (conhecido como \"obra\") é transportado de e para a forja usando pinças, que também são usadas para segurar a peça na bigorna da ferraria enquanto o ferreiro trabalha com um martelo. Às vezes, como quando endurece aço ou resfria o trabalho para que ele possa ser manuseado com as mãos nuas, a peça é transportada para a banheira frouxa, o que rapidamente resfria a peça em um grande corpo de água. No entanto, dependendo do tipo de metal, pode exigir uma têmpera de óleo ou uma salmoura de sal; muitos metais exigem mais do que o endurecimento da água. A banheira frouxa também fornece água para controlar o fogo na forja.",
+"x/0/h": "Tipos",
+"x/0/0": "Uma forja normalmente usa carvão betuminoso, coque industrial ou carvão vegetal como combustível para aquecer metal. Os desenhos dessas forjas variaram ao longo do tempo, mas se o combustível é carvão, coque ou carvão, o projeto básico permaneceu o mesmo."
+},
+"pistas": []
+},
+{
+"id": "frost",
+"titulo": "Frost",
+"secao": "ecologia",
+"en": "Frost",
+"texto": {
+"l/0": "O gelo é uma camada de gelo em uma superfície sólida, que se forma a partir do vapor de água que deposita em uma superfície congelada. Gelo se forma quando o ar contém mais vapor de água do que normalmente pode conter a uma temperatura específica. O processo é semelhante à formação de orvalho, exceto que ocorre abaixo do ponto de congelamento da água, normalmente sem atravessar um estado líquido.",
+"l/1": "O ar sempre contém uma certa quantidade de vapor de água, dependendo da temperatura. O ar mais quente pode conter mais do que o ar mais frio. Quando a atmosfera contém mais água do que pode conter a uma temperatura específica, sua umidade relativa sobe acima de 100% tornando-se supersaturada, e o excesso de vapor de água é forçado a depositar em qualquer superfície próxima, formando cristais de sementes. A temperatura em que se formará é chamada de ponto de orvalho, e depende da umidade do ar. Quando a temperatura do ar cai abaixo do ponto de orvalho, o excesso de vapor de água é forçado a sair da solução, resultando em uma mudança de fase diretamente do vapor de água (um gás) para o gelo (um sólido). é medida que mais moléculas de água são adicionadas às sementes, o crescimento de cristais ocorre, formando cristais de gelo. Os cristais podem variar em tamanho e forma, de uma camada uniforme de numerosas sementes microscópicas a cristais menos, mas muito maiores, variando de cristais dendríticos longos (como árvores) crescendo em uma superfície, cristais aciculares (como agulhas) crescendo para fora da superfície, cristais em forma de floco de neve, ou mesmo grandes lâminas de gelo que cobrem um objeto, o que depende de muitos fatores, como temperatura, pressão do ar, movimento e turbulência, nível de superfície. Por exemplo, o vapor de água absorve o vidro muito bem, então as janelas dos automóveis geralmente geam antes da pintura, e grandes cristais de roupão-gelo podem crescer muito rapidamente quando o ar está muito frio, calmo e saturado, como durante uma névoa de gelo.",
+"l/2": "O gelo pode ocorrer quando o ar quente e úmido entra em contato com uma superfície fria, resfriando-a abaixo do ponto de orvalho, como a respiração quente em uma janela de congelamento. Na atmosfera, ocorre mais frequentemente quando tanto o ar quanto a superfície estão abaixo de congelamento, quando o ar experimenta uma queda na temperatura, trazendo-o abaixo de seu ponto de orvalho, por exemplo, quando a temperatura cai após o pôr do sol. Em climas temperados, aparece mais comumente em superfícies próximas ao solo como cristais brancos frágeis; em climas frios, ocorre em uma maior variedade de formas. A propagação da formação de cristais ocorre pelo processo de nucleação, em específico, nucleação de água, que é o mesmo fenômeno responsável pela formação de nuvens, neblina, neve, chuva e outros fenômenos meteorológicos.",
+"l/3": "Os cristais de gelo de gelo se formam como resultado do desenvolvimento do processo fractal. A profundidade dos cristais de geada varia dependendo da quantidade de tempo que eles têm acumulado, e a concentração do vapor de água (umidade). Cristais de geada podem ser invisíveis (preto), claros (translúcidos), ou, se uma massa de cristais de geada dispersar luz em todas as direções, o revestimento de geada parece branco.",
+"l/4": "Tipos de geada incluem cristalina (geada ou geada de radiação) de deposição de vapor de água do ar de baixa umidade, geada branca em condições úmidas, geada de janela em superfícies de vidro, geada de advecção de vento frio sobre superfícies frias, geada preta sem gelo visível em baixas temperaturas e umidade muito baixa, e rime em condições úmidas superresfriadas.",
+"l/5": "Plantas que evoluíram em climas mais quentes sofrem danos quando a temperatura cai o suficiente para congelar a água nas células que compõem o tecido da planta. O dano tecidual resultante deste processo é conhecido como \"dano de congelamento\". Os agricultores das regiões onde se sabe que os danos causados pela geada afetam suas culturas, muitas vezes investem em meios substanciais para proteger suas culturas de tais danos.",
+"x/0/h": "Formação",
+"x/0/0": "Se uma superfície sólida for refrigerada abaixo do ponto de orvalho do ar úmido circundante, e a superfície em si for mais fria que o congelamento, o gelo se formará nela. Se a água se deposita como um líquido que congela, forma um revestimento que pode parecer vítreo, opaco ou cristalino, dependendo do seu tipo. Dependendo do contexto, esse processo também pode ser chamado de gelo atmosférico. O gelo que produz difere de certa forma da geada cristalina, que consiste em espículas de gelo que normalmente se projetam a partir da superfície sólida em que crescem.",
+"x/0/1": "A principal diferença entre os revestimentos de gelo e as espículas de gelo surge porque as espículas cristalinas crescem diretamente da dessublimação do vapor de água do ar, e a dessublimação não é um fator na cobertura de superfícies congelantes. Para que a dessublimação prossiga, a superfície deve estar abaixo do ponto de geada do ar, o que significa que é suficientemente frio para o gelo se formar sem passar pela fase líquida. O ar deve estar úmido, mas não suficientemente úmido para permitir a condensação de água líquida, ou a cobertura resultará em vez de dessublimação. O tamanho dos cristais depende em grande parte da temperatura, da quantidade de vapor de água disponível e de quanto tempo eles estão crescendo sem serem perturbados.",
+"x/0/2": "Como regra geral, exceto em condições em que as gotas super-resfriadas estão presentes no ar, a geada só se formará se a superfície de deposição for mais fria que o ar circundante. Por exemplo, geada pode ser observada em torno de rachaduras em calçadas de madeira fria quando o ar úmido escapa do solo mais quente abaixo. Outros objetos em que a geada geralmente se forma são aqueles com baixo calor específico ou alta emissividade térmica, como metais enegrecidos, daí o acúmulo de geada nas cabeças de pregos enferrujados.",
+"x/0/3": "A ocorrência aparentemente irregular de geada em localidades adjacentes é em parte devido às diferenças de elevação, as áreas inferiores se tornando mais frias em noites calmas. Onde o ar estático se instala acima de uma área de terra na ausência de vento, a absorvência e o calor específico do solo influenciam fortemente a temperatura que o ar preso atinge.",
+"x/1/h": "Tipos",
+"x/1/0": "Gross Hoar horfrost_anchor Gelo Hoar, também hoarfrost, geada de radiação, ou pruina, refere-se a cristais de gelo branco depositados no chão ou frouxamente ligados a objetos expostos, como fios ou folhas. Eles se formam em noites frias e claras, quando as condições são tais que o calor irradia para o espaço exterior mais rápido do que pode ser substituído por objetos quentes próximos ou trazido pelo vento. Sob circunstâncias adequadas, objetos esfriam abaixo do ponto de geada do ar circundante, bem abaixo do ponto de congelamento da água. Tal congelamento pode ser promovido por efeitos como a geada ou o bolso de gelo. Estes ocorrem quando a radiação do nível do solo esfria o ar até que ele flui para baixo e se acumula em bolsões de ar muito frio em vales e cavidades. Gelo de roupão pode congelar em ar frio, mesmo quando a temperatura do ar a poucos metros acima do solo está bem acima de zero."
+},
+"pistas": []
+},
+{
+"id": "galena",
+"titulo": "Galena",
+"secao": "minerio",
+"en": "Galena",
+"texto": {
+"l/0": "Galena, também chamada de olhar de chumbo, é a forma mineral natural de sulfeto de chumbo (II) (PbS). É o minério mais importante de chumbo e uma importante fonte de prata.",
+"l/1": "Galena é um dos minerais sulfeto mais abundantes e amplamente distribuídos. Cristaliza no sistema de cristal cúbico, muitas vezes mostrando formas octaédricas. É frequentemente associado com os minerais esfalite, calcita e fluorita.",
+"l/2": "Como um espécime puro na mão, sob temperatura e pressão padrão, a galena é insolúvel em água e por isso é quase não tóxica. Manuseio de galena sob estas condições específicas (como em um museu ou como parte da instrução geológica) não representa praticamente nenhum risco; no entanto, como o sulfeto de chumbo (II) é razoavelmente reativo em uma variedade de ambientes, pode ser altamente tóxico se engolido ou inalado, particularmente sob exposição prolongada ou repetida.",
+"x/0/h": "Ocorrência",
+"x/0/0": "Galena é o principal minério de chumbo, usado desde os tempos antigos, já que o chumbo pode ser fundido a partir de galena em um fogo de madeira comum. Galena é tipicamente encontrada em veias hidrotermais em associação com esfalerita, marcasita, chalcopirita, cerussita, anglesite, dolomita, calcita, quartzo, barita e fluorita. Também é encontrado em associação com esfalerita em depósitos de chumbo-zinco de baixa temperatura em leitos de calcário. Pequenas quantidades são encontradas em zonas metamórficas de contato, em pegmatitas, e disseminadas em rochas sedimentares.",
+"f/Fórmula": "PbS",
+"f/Categoria": "Mineral sulfureto",
+"f/Cor": "Chumbo cinza e prateado",
+"f/Dureza (Mohs)": "2.5–2.75"
+},
+"pistas": []
+},
+{
+"id": "giant-planet",
+"titulo": "Planeta gigante",
+"secao": "ciencias",
+"en": "Giant planet",
+"texto": {
+"l/0": "Um planeta gigante é um tipo diverso de planeta muito maior que a Terra. Às vezes é referido como um planeta joviano, com Jove sendo outro nome para o deus romano Júpiter. Planetas gigantes são geralmente compostos principalmente de materiais de baixo ponto de ebulição (voláteis), ao invés de rocha ou outra matéria sólida, mas mega-Terras também existem. Existem quatro planetas gigantes no Sistema Solar: Júpiter, Saturno, Urano e Netuno. Muitos planetas gigantes extra-solares foram identificados.",
+"l/1": "Planetas gigantes são conhecidos como gigantes gasosos, mas muitos astrônomos agora aplicam o termo apenas a Júpiter e Saturno, classificando Urano e Netuno, que têm composições diferentes, como gigantes de gelo. Ambos os nomes são potencialmente enganosos; os planetas gigantes do Sistema Solar consistem principalmente de fluidos acima de seus pontos críticos, onde fases distintas de gás e líquido não existem. Júpiter e Saturno são feitos principalmente de hidrogênio e hélio, enquanto Urano e Netuno consistem de água, amônia e metano.",
+"l/2": "As diferenças entre uma anã marrom de massa muito baixa e um gigante gasoso maciço são debatidas. Uma escola de pensamento é baseada na formação planetária; a outra, na física do interior dos planetas. Parte do debate diz respeito a anãs marrons terem, por definição, experimentado fusão nuclear em algum momento de sua história."
+},
+"pistas": []
+},
+{
+"id": "grain-size",
+"titulo": "Tamanho do grão",
+"secao": "minerio",
+"en": "Grain size",
+"texto": {
+"l/0": "O tamanho da partícula (ou granulação) é o diâmetro de grãos individuais de sedimentos, ou partículas líticas em rochas clásticas. O termo também pode ser aplicado a outros materiais granulares. Isso é diferente do tamanho do cristalito, que se refere ao tamanho de um único cristal dentro de uma partícula ou grão. Um único grão pode ser composto de vários cristais. O material granular pode variar de partículas coloidais muito pequenas, até argila, lodo, areia, cascalho e pedras, até pedregulhos.",
+"l/1": "Escalas de tamanho definem limites de classes que são dadas nomes na escala de Wentworth (ou escala de Udden-Wentworth, em homenagem aos geólogos Chester K. Wentworth e Johan A. Udden) usados nos Estados Unidos. A escala Krumbein phi (é), uma modificação da escala Wentworth criada por W. C. Krumbein em 1934, é uma escala logarítmica calculada pela equação: onde: é a escala Krumbein phi, é o diâmetro da partícula ou grão em milímetros (equação de Krumbein e Monk) e: é um diâmetro de referência, igual a 1 mm (para fazer a equação consistente). Esta equação pode ser reorganizada para encontrar diâmetro usando é:",
+"l/2": "Em alguns esquemas, o cascalho é qualquer coisa maior que a areia (compreendendo grânulo, seixo, seixo e pedra na mesa acima)."
+},
+"pistas": [
+"restos_codigo_lixo: th e Johan A. Udden) usados nos Estados Unidos. A escala Krumbein phi (é), uma modificação da escala Wentworth criada po"
+]
+},
+{
+"id": "gravitational-wave",
+"titulo": "Onda gravitacional",
+"secao": "ciencias",
+"en": "Gravitational wave",
+"texto": {
+"l/0": "Ondas gravitacionais são ondas de curvatura do espaço-tempo produzidas pelo movimento relativo de massas gravitacionais e que se propagam à velocidade da luz. Eles foram previstos pela primeira vez por Albert Einstein como consequência de sua teoria geral da relatividade, aparecendo como \"vímulos na curvatura do espaço-tempo\". Centenas dessas ondas gravitacionais foram observadas desde então, primeiro indiretamente usando observações de pulsares binários e, desde 2015, diretamente através de observatórios dedicados.",
+"l/1": "As ondas gravitacionais transportam energia como radiação gravitacional, uma forma de energia radiante semelhante à radiação eletromagnética. A lei de Newton da gravitação universal, parte da mecânica clássica, não prevê sua existência, afirmando que a gravidade tem efeito instantâneo em todos os lugares. As ondas gravitacionais, portanto, permanecem como um importante fenômeno relativista que está ausente da física newtoniana.",
+"l/2": "A astronomia de ondas gravitacionais tem a vantagem de que, ao contrário da radiação eletromagnética, as ondas gravitacionais não são afetadas pela matéria intermédia. Fontes que podem ser estudadas desta forma incluem sistemas binários de estrelas compostas por anãs brancas, estrelas de nêutrons e buracos negros; eventos como supernovas; e a formação do universo inicial logo após o Big Bang.",
+"l/3": "A primeira evidência indireta da existência de ondas gravitacionais veio em 1974 da decadência orbital observada do pulsar binário Hulse-Taylor, que correspondeu à decadência prevista pela relatividade geral para a energia perdida para a radiação gravitacional. Em 1993, Russell Alan Hulse e Joseph Hooton Taylor Jr. receberam o Prêmio Nobel de Física por esta descoberta.",
+"l/4": "A primeira observação direta de ondas gravitacionais foi feita em setembro de 2015, quando um sinal gerado pela fusão de dois buracos negros foi recebido pelos detectores de ondas gravitacionais LIGO em Livingston, Louisiana, e em Hanford, Washington. O Prêmio Nobel de Física de 2017 foi posteriormente concedido a Rainer Weiss, Kip Thorne e Barry Barish por seu papel na detecção direta de ondas gravitacionais."
+},
+"pistas": []
+},
+{
+"id": "green",
+"titulo": "Verde",
+"secao": "ciencias",
+"en": "Green",
+"texto": {
+"l/0": "Verde é a cor entre ciano e amarelo no espectro visível. Tem 295-350 tons diferentes. É evocado pela luz que tem um comprimento de onda dominante de aproximadamente 495570 nm. Em sistemas de cores subtrativas, usados na pintura e impressão de cores, é criado por uma combinação de amarelo e ciano; no modelo de cores RGB, usado em telas de televisão e computador, é uma das cores primárias aditivas, juntamente com vermelho e azul, que são misturados em combinações diferentes para criar todas as outras cores. De longe, o maior contribuinte para o verde na natureza é a clorofila, a substância química pela qual as plantas fotossintetizam e convertem a luz solar em energia química. Muitas criaturas se adaptaram ao seu ambiente verde, assumindo um tom verde como camuflagem. Vários minerais têm uma cor verde, incluindo a esmeralda, que é colorida verde pelo seu teor de cromo.",
+"l/1": "Durante a Europa pós-clássica e moderna, o verde era a cor comumente associada à riqueza, comerciantes, banqueiros e a nobreza, enquanto o vermelho era reservado para a nobreza. Por esta razão, o traje da Mona Lisa de Leonardo da Vinci e os bancos da Câmara dos Comuns Britânica são verdes, enquanto os da Câmara dos Lordes são vermelhos. Também tem uma longa tradição histórica como a cor da Irlanda e da cultura gaélica. É a cor histórica do Islã, representando a vegetação exuberante do Paraíso. Era a cor da bandeira de Maomé, e é encontrada nas bandeiras de quase todos os países islâmicos.",
+"l/2": "Em pesquisas feitas em países americanos, europeus e islâmicos, o verde é a cor mais comumente associada à natureza, vida, saúde, juventude, primavera, esperança e inveja. Na União Europeia e nos Estados Unidos, o verde também é associado com toxicidade e saúde precária, mas na China e na maior parte da Ásia, suas associações são muito positivas, como símbolo de fertilidade e felicidade. Por causa de sua associação com a natureza, é a cor do movimento ambiental. Grupos políticos que defendem a proteção ambiental e a justiça social se descrevem como parte do movimento Verde, alguns se autodenominando Partidos Verdes. Isso levou a campanhas semelhantes em publicidade, como as empresas venderam produtos verdes ou ecológicos. Verde também é a cor tradicional de segurança e permissão; um sinal verde significa ir em frente, um cartão verde permite residência permanente nos Estados Unidos."
+},
+"pistas": []
+},
+{
+"id": "hermann-von-helmholtz",
+"titulo": "Hermann von Helmholtz",
+"secao": "ciencias",
+"en": "Hermann von Helmholtz",
+"texto": {
+"l/0": "Hermann Ludwig Ferdinand von Helmholtz (31 de agosto de 1821 - 8 de setembro de 1894; \"von\" de 1883) foi um físico e médico alemão que fez contribuições significativas em vários campos científicos, particularmente a estabilidade hidrodinâmica. A Associação Helmholtz, a maior associação alemã de instituições de pesquisa, foi nomeada em sua honra. Helmholtz é lembrado por seu trabalho inovador na ciência natural, ligando teoria e trabalho prático de pesquisa. Ele recebeu o von em seu sobrenome pelo imperador William II.",
+"l/1": "Nos campos da fisiologia e psicologia, Helmholtz é conhecido por sua matemática sobre o olho, teorias da visão, idéias sobre a percepção visual do espaço, pesquisa da visão de cores, a sensação de tom, percepções do som e empirismo na fisiologia da percepção. Em física, ele é conhecido por suas teorias sobre a conservação de energia e na camada dupla elétrica, trabalho em eletrodinâmica, termodinâmica química, e em uma base mecânica da termodinâmica. Embora o crédito seja compartilhado com Julius von Mayer, James Joule e Daniel Bernoulli - entre outros - pelos princípios de conservação de energia que eventualmente levaram à primeira lei da termodinâmica, ele é creditado com a primeira formulação do princípio de conservação de energia em sua forma geral máxima.",
+"l/2": "Como filósofo, ele é conhecido por sua filosofia da ciência, idéias sobre a relação entre as leis da percepção e as leis da natureza, a ciência da estética e idéias sobre o poder civilizador da ciência. No final do século XIX, o desenvolvimento de Helmholtz de uma metodologia amplamente kantiana, incluindo a determinação a priori da variedade de possíveis orientações no espaço perceptual, inspirou novas leituras de Kant e contribuiu para o movimento neo-kantianismo moderno tardio na filosofia.",
+"f/Nascimento": "31 de agosto de 1821",
+"f/Local de nascimento": "Potsdam, Província de Brandemburgo, Reino da Prússia, Confederação Alemã",
+"f/Morte": "8 de setembro de 1894",
+"f/Local da morte": "Charlottenburg, Reino da Prússia, Império Alemão",
+"f/Cônjuge": "Anna von Mohl",
+"f/Área": "Fisiologia Física"
+},
+"pistas": [
+"eventualmente: oulli - entre outros - pelos princípios de conservação de energia que eventualmente levaram à primeira lei da termodinâm"
+]
+},
+{
+"id": "hibernation",
+"titulo": "Hibernação",
+"secao": "animais",
+"en": "Hibernation",
+"texto": {
+"l/0": "A hibernação é um estado de atividade mínima e redução metabólica introduzida por algumas espécies animais. A hibernação é uma heterotermia sazonal caracterizada por baixa temperatura corporal, respiração lenta e frequência cardíaca, e baixa taxa metabólica. É mais comumente usado para passar pelos meses de inverno - chamado de inverno.",
+"l/1": "Embora tradicionalmente reservado para hibernadores \"profundos\", como roedores, o termo foi redefinido para incluir animais como ursos e agora é aplicado com base na supressão metabólica ativa, em vez de qualquer declínio absoluto na temperatura corporal. Muitos especialistas acreditam que os processos de torpor e hibernação diárias formam um continuum e usam mecanismos semelhantes. O equivalente durante os meses de verão é a aestivação.",
+"l/2": "Funções de hibernação para conservar energia quando não há comida suficiente. Para conseguir essa economia de energia, um animal endotérmico diminui sua taxa metabólica e, assim, sua temperatura corporal. A hibernação pode durar dias, semanas ou meses, dependendo da espécie, temperatura ambiente, época do ano e condição corporal do indivíduo. Antes de entrar em hibernação, os animais precisam armazenar energia suficiente para durar a duração de seu período dormente, possivelmente até um inverno inteiro. Espécies maiores se tornam hiperfágicas, comendo uma grande quantidade de comida e armazenando a energia em seus corpos na forma de depósitos de gordura. Em muitas espécies pequenas, o armazenamento de alimentos substitui comer e engordar.",
+"l/3": "Algumas espécies de mamíferos hibernam enquanto são gestantes jovens, que nascem enquanto a mãe hiberna ou logo depois. Por exemplo, ursos negros fêmeas entram em hibernação durante os meses de inverno para dar à luz seus descendentes. As mães grávidas aumentam significativamente a massa corporal antes da hibernação, e esse aumento se reflete ainda mais no peso da prole. A acumulação de gordura permite que eles forneçam um ambiente suficientemente quente e nutritivo para seus recém-nascidos. Durante a hibernação, eles perdem 15-27% do seu peso pré-hibernação usando suas gorduras armazenadas para energia.",
+"l/4": "Animais ectotérmicos também passam por períodos de supressão metabólica e dormência, que em muitos invertebrados é referido como diapausa. Alguns pesquisadores e membros do público usam o termo brumate para descrever a dormência de inverno de répteis, mas o termo mais geral é considerado adequado para se referir a qualquer dormência de inverno. Muitos insetos, como a vespa Polistes exclamans e o besouro Bolitotherus, exibem períodos de dormência que muitas vezes têm sido referidos como hibernação, apesar de sua ectotermia. Os botânicos podem usar o termo \"hibernação de sementes\" para se referir a uma forma de dormência de sementes."
+},
+"pistas": []
+},
+{
+"id": "mass-energy-equivalence",
+"titulo": "Equivalência massa-energia",
+"secao": "ciencias",
+"en": "Mass–energy equivalence",
+"texto": {
+"l/0": "Na física, equivalência massa-energia é a relação entre massa e energia no quadro de repouso de um sistema. Os dois diferem apenas por uma constante multiplicativa e as unidades de medida. O princípio é descrito pela fórmula do físico Albert Einstein: A fórmula define a energia, de uma partícula em seu quadro de repouso como o produto da massa, com a velocidade da luz, ao quadrado. Como a velocidade da luz é um grande número e é ao quadrado, a fórmula implica que uma pequena quantidade de massa corresponde a uma enorme quantidade de energia. Em um quadro de referência onde o sistema está se movendo, sua energia relativista e massa relativista (em vez de massa de repouso) obedecem à mesma fórmula.",
+"l/1": "Massa de repouso, também chamada de massa invariante, é uma propriedade física fundamental da matéria, independente da velocidade. Partículas sem massa, como fótons, têm massa invariante zero, mas partículas livres sem massa têm tanto impulso quanto energia.",
+"l/2": "O princípio da equivalência implica que quando a massa é perdida em reações químicas ou reações nucleares, uma quantidade correspondente de energia será liberada. A energia pode ser liberada para o ambiente (fora do sistema sendo considerado) como energia radiante, como a luz, ou como energia térmica. O princípio é fundamental para muitos campos da física, incluindo física nuclear e de partículas.",
+"l/3": "Alguma relação entre massa e energia foi explorada no final dos anos 1800 sob o termo massa eletromagnética. A equivalência massa-energia surgiu da relatividade especial como um paradoxo descrito pelo polímata francês Henri Poincaré (1854-1912). Einstein foi o primeiro a propor a equivalência de massa e energia como um princípio geral e uma consequência das simetrias de espaço e tempo. O princípio apareceu pela primeira vez em \"A inércia de um corpo depende de seu conteúdo energético?\", um de seus documentos Annus Mirabilis, publicado em 21 de novembro de 1905. A fórmula e sua relação com o momento, como descrito pela relação energia-momento, foram posteriormente desenvolvidas por outros físicos."
+},
+"pistas": []
+},
+{
+"id": "noble-gas",
+"titulo": "Gás nobre",
+"secao": "ciencias",
+"en": "Noble gas",
+"texto": {
+"l/0": "Os gases nobres (historicamente os gases inertes, às vezes referidos como aerogênios) são os membros do grupo 18 da tabela periódica: hélio (He), néon (Ne), argônio (Ar), krypton (Kr), xenônio (Xe), radônio (Rn) e, em alguns casos, oganesson (Og). Sob condições padrão, os primeiros seis elementos são gases inodoros, incolores, monoatômicos com baixa reatividade química e pontos de ebulição criogênicos. As propriedades do oganesson são incertas.",
+"l/1": "A força intermolecular entre átomos de gás nobres é a força de dispersão de Londres muito fraca, então seus pontos de ebulição são todos criogênicos, abaixo.",
+"l/2": "A inércia dos gases nobres, ou a tendência de não reagir com outras substâncias químicas, resulta de sua configuração eletrônica: sua camada externa de elétrons de valência está \"cheia\", dando-lhes pouca tendência para participar de reações químicas. Sabe-se que existem apenas algumas centenas de compostos de gás nobres. A inércia dos gases nobres os torna úteis sempre que reações químicas são indesejadas. Por exemplo, o argônio é usado como um gás de proteção na soldagem e como um gás de enchimento em lâmpadas incandescentes. O hélio é usado para fornecer flutuabilidade em dirigíveis e balões. Hélio e néon também são usados como refrigerantes devido aos seus baixos pontos de ebulição. Quantidades industriais dos gases nobres, exceto o radônio, são obtidas separando-os do ar usando os métodos de liquefação de gases e destilação fracionada. O hélio também é um subproduto da mineração de gás natural. O radônio é geralmente isolado da decomposição radioativa de compostos de rádio dissolvido, tório ou urânio.",
+"l/3": "O sétimo membro do grupo 18 é oganesson, um elemento sintético instável cuja química ainda é incerta porque apenas cinco átomos de vida muito curta (t1/2 é 0,69 ms) já foram sintetizados. IUPAC usa o termo \"gás nobre\" alternadamente com \"grupo 18\" e, portanto, inclui oganesson; no entanto, devido aos efeitos relativísticos, oganesson é previsto para ser um sólido sob condições padrão e reativo o suficiente para não se qualificar funcionalmente como \"nobre\".",
+"l/4": "Vários layouts de tabelas periódicas mais antigas identificaram esta coluna como grupo 0 ou grupo 8 (às vezes como grupo VIIIA ou grupo VIIIB), mas a recomendação formal da IUPAC tem sido o grupo 18 desde 1988."
+},
+"pistas": []
+},
+{
+"id": "nuclide",
+"titulo": "Nuclide",
+"secao": "ciencias",
+"en": "Nuclide",
+"texto": {
+"l/0": "Nuclídeos (ou núcleos, do núcleo; também conhecidos como espécies nucleares) são uma classe de átomos caracterizada pelo seu número de prótons, Z, seu número de nêutrons, N, e seu estado de energia nuclear.",
+"l/1": "A palavra nuclídeo foi cunhada pelo físico nuclear americano Truman P. Kohman em 1947. Kohman definiu nuclídeo como uma \"espécie de átomo caracterizada pela constituição de seu núcleo\" contendo um certo número de nêutrons e prótons. O termo, portanto, originalmente focado no núcleo.",
+"x/0/h": "Tipos de nuclídeos",
+"x/0/0": "Embora as palavras nuclídeo e isótopo sejam frequentemente usadas de forma intercambiável, ser isótopos é na verdade apenas uma relação entre nuclídeos. A tabela a seguir menciona outras relações."
+},
+"pistas": []
+},
+{
+"id": "ocean-acidification",
+"titulo": "Acidificação dos oceanos",
+"secao": "ecologia",
+"en": "Ocean acidification",
+"texto": {
+"l/0": "A acidificação dos oceanos é a diminuição contínua do pH do oceano da Terra. Entre 1950 e 2026, o pH médio da superfície do oceano caiu de aproximadamente 8,15 para 8,05. As emissões de dióxido de carbono das atividades humanas são a principal causa da acidificação dos oceanos, com níveis de dióxido de carbono atmosférico superiores a 422 ppm. da atmosfera é absorvida pelos oceanos. Esta reação química produz ácido carbônico que se dissocia em um íon bicarbonato e um íon hidrogênio. A presença de íons de hidrogênio livre reduz o pH do oceano, aumentando a acidez (isso não significa que a água do mar ainda é ácida; ainda é alcalina, com um pH maior que 8). Organismos calcificantes marinhos, como moluscos e corais, são especialmente vulneráveis porque dependem de carbonato de cálcio para construir conchas e esqueletos.",
+"l/1": "Uma mudança no pH em 0,1 representa um aumento de 26% na concentração de íons de hidrogênio nos oceanos do mundo (a escala de pH é logarítmica, então uma mudança de um em unidades de pH é equivalente a uma mudança de dez vezes na concentração de íons de hidrogênio). O pH da superfície do mar e os estados de saturação de carbonato variam dependendo da profundidade e localização do oceano. Águas mais frias e de latitude mais alta são capazes de absorver mais. Isso pode fazer com que a acidez aumente, diminuindo os níveis de pH e saturação de carbonato nessas áreas. Vários outros fatores influenciam a troca atmosfera-oceano, e assim a acidificação oceânica local. Estes incluem correntes oceânicas e zonas de ressurgência, proximidade a grandes rios continentais, cobertura de gelo marinho e troca atmosférica com nitrogênio e enxofre da queima de combustíveis fósseis e agricultura.",
+"l/2": "Um pH oceânico mais baixo tem uma gama de efeitos potencialmente prejudiciais para organismos marinhos. Cientistas observaram, por exemplo, calcificação reduzida, respostas imunes reduzidas e energia reduzida para funções básicas, como reprodução. A acidificação dos oceanos pode afetar os ecossistemas marinhos que fornecem comida e meios de subsistência para muitas pessoas. Cerca de um bilhão de pessoas dependem total ou parcialmente dos serviços de pesca, turismo e gestão costeira fornecidos pelos recifes de coral. A acidificação contínua dos oceanos pode, portanto, ameaçar as cadeias alimentares ligadas aos oceanos.",
+"l/3": "Uma das únicas soluções que resolveriam a causa da acidificação dos oceanos é reduzir as emissões de dióxido de carbono. Este é um dos principais objetivos das medidas de mitigação das mudanças climáticas. A remoção de dióxido de carbono da atmosfera também ajudaria a reverter a acidificação dos oceanos. Além disso, existem alguns métodos específicos de mitigação baseados no oceano, por exemplo, aumento da alcalinidade oceânica e melhor intemperismo. Essas estratégias estão sob investigação, mas geralmente têm um baixo nível de prontidão tecnológica e muitos riscos.",
+"l/4": "A acidificação dos oceanos já aconteceu antes na história geológica da Terra. O colapso ecológico resultante nos oceanos teve efeitos duradouros no ciclo global de carbono e no clima."
+},
+"pistas": []
+},
+{
+"id": "pacific-plate",
+"titulo": "Placa do Pacífico",
+"secao": "minerio",
+"en": "Pacific plate",
+"texto": {
+"l/0": "A placa do Pacífico é uma placa tectônica oceânica que se encontra sob o Oceano Pacífico. É a maior placa tectônica.",
+"l/1": "A placa surgiu pela primeira vez como uma microplaca há 190 milhões de anos, na junção tripla entre as placas Farallon, Phoenix e Izanagi. A placa do Pacífico cresceu para onde está na maior parte da bacia do Oceano Pacífico. Isso reduziu a placa de Farallon a alguns remanescentes ao longo da costa oeste das Américas e a placa de Phoenix a um pequeno remanescente perto da Passagem de Drake, e destruiu a placa de Izanagi por subducção sob a Ásia.",
+"l/2": "A placa do Pacífico contém um ponto quente interior formando as ilhas havaianas.",
+"x/0/h": "Limites",
+"x/0/0": "O lado nordeste é um limite divergente com a placa Explorer, a placa Juan de Fuca e a placa Gorda formando respectivamente a Explorer Ridge, a Juan de Fuca Ridge e a Gorda Ridge. No meio do lado leste há uma fronteira de transformação com a placa norte-americana ao longo da falha de San Andreas, e uma fronteira divergente com a placa de Cocos. O lado sudeste é um limite divergente com a placa de Nazca formando a Ascensão do Pacífico Leste.",
+"x/1/h": "Paleogeologia da placa do Pacífico",
+"x/1/0": "A placa do Pacífico é quase inteiramente crosta oceânica, mas contém alguma crosta continental na Nova Zelândia, Baja California e costa da Califórnia.",
+"f/Tipo": "Major"
+},
+"pistas": []
+},
+{
+"id": "qi",
+"titulo": "Qi",
+"secao": "ideias",
+"en": "Qi",
+"texto": {
+"l/0": "Na Sinosfera e filosofia chinesa, o Qi é uma força vital que tradicionalmente se acredita ser parte de todas as entidades vivas. Literalmente significa \"vapor\", \"ar\", \"gás\", ou \"respiração\", a palavra qi é polissema, muitas vezes traduzida como \"energia vital\", \"força vital\", \"energia material\", ou simplesmente \"energia\". Qi também é um conceito na medicina tradicional chinesa e nas artes marciais chinesas. A tentativa de cultivar e equilibrar o Qi é chamada de Qigong.",
+"l/1": "Os crentes em Qi descrevem-no como uma força vital, com a boa saúde exigindo que seu fluxo seja desimpedido. Originalmente pré-científico, hoje é um conceito pseudocientífico, ou seja, não corresponde ao conceito de energia como usado nas ciências físicas.",
+"l/2": "Deuses chineses e imortais, especialmente deuses antropomórficos, às vezes são pensados para ter qi e ser um reflexo do microcosmo do qi em humanos, ambos tendo qi que podem se concentrar em certas partes do corpo."
+},
+"pistas": []
+},
+{
+"id": "redshift",
+"titulo": "Redshift",
+"secao": "ciencias",
+"en": "Redshift",
+"texto": {
+"l/0": "Na física, um desvio para o vermelho é um aumento no comprimento de onda, ou equivalentemente, uma diminuição na frequência, da radiação eletromagnética (como a luz). A mudança oposta, uma diminuição no comprimento de onda e aumento na frequência e energia, é conhecida como um deslocamento azul.",
+"l/1": "Três formas de desvio para o vermelho ocorrem na astronomia e cosmologia: desvios para o vermelho Doppler devido aos movimentos relativos de fontes de radiação, desvio para o vermelho gravitacional como radiação escapa de potenciais gravitacionais, e desvios para o vermelho cosmológicos causados pela expansão do universo. O valor de um desvio para o vermelho é muitas vezes denotado pela letra, correspondente à mudança fracionária no comprimento de onda (positivo para desvios para o vermelho, negativo para desvios para o azul), e pela razão de comprimento de onda (que é maior que 1 para desvios para o vermelho e menos que 1 para desvios para o azul). Pesquisas automatizadas de desvios astronômicos são uma ferramenta importante para aprender sobre a estrutura em larga escala do universo. Redshift e blueshift também podem estar relacionados à energia do fóton e, através da lei de Planck, a uma temperatura correspondente do corpo negro.",
+"l/2": "Exemplos de desvio para o vermelho são raios gama percebidos como raios-X, ou luz inicialmente visível percebida como ondas de rádio. A radiação inicial de 3000 kelvin (K) do Big Bang mudou para o fundo cósmico de microondas 3K. Redshifts sutis são vistos nas observações espectroscópicas de objetos astronômicos, e são usados em tecnologias terrestres, como radar Doppler e armas de radar. Ondas gravitacionais, que também viajam à velocidade da luz, estão sujeitas aos mesmos fenômenos de desvio para o vermelho.",
+"l/3": "Existem outros processos físicos que podem levar a uma mudança na frequência da radiação eletromagnética, incluindo espalhamento e efeitos ópticos; no entanto, as mudanças resultantes são distinguíveis do desvio para o vermelho (astronômico) e geralmente não são referidas como tal."
+},
+"pistas": []
+},
+{
+"id": "robotics",
+"titulo": "Robótica",
+"secao": "ciencias",
+"en": "Robotics",
+"texto": {
+"l/0": "Robótica é o estudo interdisciplinar e prática do projeto, construção, operação e uso de robôs. Um robotista é alguém especializado em robótica. A robótica geralmente combina quatro aspectos do trabalho de design: uma fonte de energia (por exemplo, uma bateria), construção mecânica, um sistema de controle (circuitos elétricos) e software (gerido por controle remoto ou inteligência artificial).",
+"l/1": "O objetivo da maioria dos robôs é projetar máquinas que possam ajudar humanos em vários campos, como agricultura, construção, trabalho doméstico, processamento de alimentos, gerenciamento de estoques, manufatura, medicina, militar, mineração, exploração espacial e transporte.",
+"l/2": "Robôs impactam humanos deslocando trabalhadores. Alguns esperam que isso ocorra em um ritmo crescente, levando a soluções propostas, como renda básica. A robótica é um negócio lucrativo que cria carreiras, especialmente para pós-graduados. Roboticistas muitas vezes visam criar máquinas que parecem interagir naturalmente com os seres humanos. O campo está sob pesquisa e desenvolvimento ativos, com áreas de interesse incluindo cinemática robótica e robótica quântica."
+},
+"pistas": []
+},
+{
+"id": "roe",
+"titulo": "Roe",
+"secao": "cotidiano",
+"en": "Roe",
+"texto": {
+"l/0": "Roe, ou roe duro, é a massa de ovos internos totalmente maduros nos ovários, ou as massas de ovos externos liberados, de peixes e certos animais marinhos, como camarão, vieira, ouriços do mar e lulas. Como frutos do mar, a ovelha é usada tanto como ingrediente cozido em muitos pratos, quanto como ingrediente cru para iguarias como caviar.",
+"l/1": "A ovelha de animais marinhos, como a ovelha de lumpusucker, pescada, muleta, salmão, bonito do Atlântico, cavala, lula e chocos são fontes especialmente ricas de ácidos graxos ômega-3, mas ômega-3 estão presentes em todas as ovelhas de peixe. Além disso, uma quantidade significativa de vitamina B12 está entre os nutrientes presentes nas ovas de peixe.",
+"l/2": "Roe de um esturjão, ou às vezes outros peixes como a mullet cinza, é o produto base cru a partir do qual o caviar é feito.",
+"l/3": "O termo \"ovelha mole\" ou \"ovelha branca\" denota \"multícia de peixe\", não \"ovos de peixe\".",
+"x/0/h": "África do Sul",
+"x/0/0": "As pessoas em KwaZulu-Natal consomem ovas de peixe na forma de curry levemente azedo ou maltratado e frito.",
+"x/1/h": "Américas",
+"x/1/0": "No sul do Brasil, em particular nas partes litorais do estado de Santa Catarina (da colonização açoriana), as escaras de mullet são consumidas fritas ou seladas pelos moradores locais.",
+"x/2/h": "Canadá",
+"x/2/0": "Roe é extraído de esturjão, salmão, ouriços do mar, etc. Sacos de roe Herring também são extraídos principalmente para exportação para o Japão (como kazunoko q.v.). Mas a ovelha de arenque também era comida tradicional para os povos indígenas da Colúmbia Britânica."
+},
+"pistas": []
+},
+{
+"id": "sail",
+"titulo": "Vela",
+"secao": "ciencias",
+"en": "Sail",
+"texto": {
+"l/0": "Uma vela é uma estrutura de tração, que é feita de tecido ou outros materiais de membrana, que usa energia eólica para impulsionar embarcações, incluindo veleiros, veleiros, windsurfistas, barcos de gelo e até mesmo veículos terrestres movidos a vela. As velas podem ser feitas de uma combinação de materiais tecidos, incluindo lona ou pano de poliéster, membranas laminadas ou filamentos ligados, geralmente em forma de três ou quatro lados.",
+"l/1": "Uma vela fornece força propulsora através de uma combinação de elevação e arrasto, dependendo do ângulo de ataque, seu ângulo em relação ao vento aparente. O vento aparente é a velocidade do ar experimentada na nave em movimento e é o efeito combinado da velocidade do vento verdadeiro e da velocidade da nave à vela. Ângulo de ataque é muitas vezes limitado pela orientação da nave de vela para o vento ou ponto de vela. Em pontos de vela onde é possível alinhar a borda da vela com o vento aparente, a vela pode atuar como um aerofólio, gerando força propulsora à medida que o ar passa ao longo de sua superfície, assim como uma asa de avião gera elevação, que predomina sobre o arrasto aerodinâmico retardando o movimento para a frente. Quanto mais o ângulo de ataque diverge do vento aparente quando uma embarcação de vela vira para baixo, mais o arrasto aumenta e o levantamento diminui como forças propulsoras, até que uma vela indo para baixo é predominante por forças de arrasto. As velas não conseguem gerar força propulsora se estiverem alinhadas demais com o vento.",
+"l/2": "Velas podem ser presas a um mastro, lança ou outra armadura ou podem ser presas a um fio que é suspenso por um mastro. Eles são tipicamente levantados por uma linha, chamada de halyard, e seu ângulo em relação ao vento é geralmente controlado por uma linha, chamada de folha. Em uso, eles podem ser projetados para serem curvos em ambas as direções ao longo de sua superfície, muitas vezes como resultado de suas bordas curvas. Os morcegos podem ser usados para estender a borda de uma vela além da linha de seus pontos de fixação.",
+"l/3": "Outros aerofólios não rotativos que navegam incluem a vela de asas, que são estruturas rígidas semelhantes a asas, e pipas que alimentam navios com cabos de pipa, mas não empregam um mastro para suportar o aerofólio e estão além do escopo deste artigo."
+},
+"pistas": []
+},
+{
+"id": "sheet-metal",
+"titulo": "Folha de metal",
+"secao": "minerio",
+"en": "Sheet metal",
+"texto": {
+"l/0": "O metal de folha é formado em pedaços finos e planos, geralmente por um processo industrial.",
+"l/1": "Espessuras podem variar significativamente; folhas extremamente finas são consideradas folhas ou folhas, e pedaços mais grossos do que 6 mm (0,25 pol) são considerados chapas, como chapas de aço, uma classe de aço estrutural.",
+"l/2": "Folha de metal está disponível em pedaços planos ou tiras enroladas. As bobinas são formadas por uma folha contínua de metal através de uma fenda de rolo.",
+"l/3": "Na maior parte do mundo, a espessura da chapa metálica é consistentemente especificada em milímetros. Nos EUA, a espessura da chapa metálica é comumente especificada por uma medida tradicional, não linear, conhecida como seu medidor. Quanto maior o número do medidor, mais fino o metal. A chapa de aço usada geralmente varia de 30 a 7 calibres. A medida difere entre metais ferrosos (ferrosos) e metais não ferrosos, como alumínio ou cobre. A espessura do cobre, por exemplo, é tradicionalmente medida em onças nos EUA, representando o peso do cobre contido em uma área de um metro quadrado. As peças fabricadas a partir de chapas metálicas devem manter uma espessura uniforme para obter resultados ideais.",
+"l/4": "Existem muitos metais diferentes que podem ser transformados em chapas metálicas, como alumínio, latão, cobre, aço, estanho, níquel e titânio. Para usos decorativos, alguns metais importantes incluem prata, ouro e platina (platina também é utilizada como catalisador). Essas chapas metálicas são processadas através de diferentes tecnologias de processamento, principalmente incluindo laminação a frio e laminação a quente. Às vezes, o processo de galvanização a quente é adotado conforme necessário para evitar que enferruje devido à exposição constante ao ar livre. Às vezes, uma camada de revestimento de cor é aplicada à superfície da folha laminada a frio para obter uma folha de metal decorativa e protetora, geralmente chamada de folha de metal revestida a cores.",
+"l/5": "Folha de metal é usado em automóveis e caminhões (combustíveis), grandes aparelhos, fuselagens de aviões e asas, estanho para latas, telhados para edifícios (arquitetura), e muitas outras aplicações. Folha de ferro e outros materiais com alta permeabilidade magnética, também conhecidos como núcleos de aço laminado, tem aplicações em transformadores e máquinas elétricas. Historicamente, um uso importante de chapas metálicas era em armaduras usadas pela cavalaria, e chapas metálicas continuam a ter muitos usos decorativos, inclusive em tachões de cavalo. Trabalhadores de chapas metálicas também são conhecidos como \"tin bashers\" (ou \"tin knockers\"), um nome derivado da martelagem de costuras de painel ao instalar telhados de estanho."
+},
+"pistas": []
+}
+]

@@ -1,0 +1,407 @@
+[
+{
+"id": "radio-network",
+"titulo": "Rede de rádio",
+"secao": "bau",
+"en": "Radio network",
+"texto": {
+"l/0": "Uma rede de rádio é um sistema que distribui sinais de rádio para múltiplos receptores ou permite a comunicação bidirecional entre estações e unidades móveis. Em todo o mundo, as redes de rádio incluem redes de transmissão, como a BBC Radio no Reino Unido e a NPR nos Estados Unidos, que transmitem sinais de notícias, entretenimento e informações públicas; redes de rádio bidirecionais, usadas pela polícia, bombeiros, táxis e frotas de entrega para comunicação operacional; e redes celulares, como Verizon, Vodafone e China Mobile, que fornecem telefonia móvel e serviços de dados usando duplexing de frequência ou divisão de tempo. Enquanto todos dependem de tecnologia de radiofrequência como transmissores, receptores e antenas, suas arquiteturas de rede, protocolos e estruturas regulatórias diferem substancialmente entre aplicações e regiões.",
+"l/1": "O tipo bidirecional de rede de rádio compartilha muitas das mesmas tecnologias e componentes que a rede de rádio tipo broadcast, mas geralmente é configurada com pontos de transmissão fixos (transmissores) com receptores co-localizados e receptores/transmissores móveis ou transceptores. Desta forma, tanto as unidades fixas quanto as móveis podem se comunicar entre si em grandes regiões geográficas, variando em tamanho de pequenas cidades individuais a estados inteiros/províncias ou países. Há muitas maneiras pelas quais vários locais fixos de transmissão/receita podem ser interconectados para alcançar a gama de cobertura exigida pela jurisdição ou autoridade que implementa o sistema: links sem fio convencionais em inúmeras bandas de frequência, links de fibra óptica ou links de microondas. Em todos esses casos, os sinais são tipicamente retroaproveitados para um interruptor central de algum tipo onde a mensagem de rádio é processada e ressentida (repetida) para todos os locais de transmissão onde é necessário ser ouvida.",
+"l/2": "Em sistemas de rádio bidirecionais contemporâneos, um conceito chamado de trunking é comumente usado para obter melhor eficiência no uso do espectro de rádio. Ele fornece uma ampla gama de cobertura, sem a necessidade de mudar os canais de rádio móvel, enquanto ele percorre a cobertura do sistema. Apertar o rádio bidirecional é idêntico ao conceito usado para sistemas de telefonia celular onde cada rádio fixo e móvel é especificamente identificado para o controlador do sistema e sua operação é trocada pelo controlador."
+},
+"pistas": []
+},
+{
+"id": "radio-personality",
+"titulo": "Personalidade de rádio",
+"secao": "bau",
+"en": "Radio personality",
+"texto": {
+"l/0": "Uma personalidade de rádio é uma pessoa que tem uma posição no ar na radiodifusão. Uma personalidade de rádio que hospeda um programa de rádio também é conhecida como apresentador de rádio (inglês norte-americano), apresentador de rádio (inglês britânico) ou rádio jockey. Personalidades de rádio que apresentam e tocam seleções individuais de música gravada são conhecidas como disc jockeys ou \"DJs\" para abreviar. Personalidades de rádio de transmissão podem incluir apresentadores de rádio de conversa, anfitriões de programas de rádio AM / FM, e anfitriões de programas de rádio por satélite, e não-contribuintes de programas de rádio, como repórteres.",
+"x/0/h": "Descrição",
+"x/0/0": "Uma personalidade de rádio pode ser alguém que apresenta e discute gêneros de música; apresenta um programa de rádio que pode receber ligações de ouvintes; entrevista celebridades ou convidados; ou dá notícias, clima, esportes ou informações de trânsito. A personalidade do rádio pode transmitir ao vivo ou usar técnicas de rastreamento de voz. Cada vez mais na década de 2010, espera-se que as personalidades de rádio complementem seu trabalho no ar postando informações on-line, como em um blog ou em outro fórum na web. Isso pode ser para gerar receita adicional ou se conectar com os ouvintes. Com exceção de estações de rádio pequenas ou rurais, grande parte da transmissão de rádio musical é feita por automação de transmissão, uma lista de reprodução controlada por computador que transmite arquivos de áudio MP3 que contêm todo o programa composto por música, comerciais e comentários pré-gravados de um locutor de rádio."
+},
+"pistas": []
+},
+{
+"id": "radio-program",
+"titulo": "Programa de rádio",
+"secao": "bau",
+"en": "Radio program",
+"texto": {
+"l/0": "Um programa de rádio, programa de rádio ou programa de rádio é um segmento de conteúdo destinado a ser transmitido no rádio. Pode ser uma produção única, ou parte de uma série periódica. Um único programa em uma série é chamado de episódio.",
+"x/0/h": "Redes de rádio",
+"x/0/0": "Uma rede de rádio é um sistema complexo projetado para a transmissão de dados, informações ou sinais através de ondas de rádio. Essas redes são parte integrante das telecomunicações modernas, permitindo a comunicação entre vários dispositivos e serviços em distâncias variáveis. As redes de rádio evoluíram significativamente desde o início, com vários tipos e tecnologias surgindo para atender a diversas necessidades e aplicações.",
+"x/1/h": "Rádio internacional",
+"x/1/0": "Na década de 1950, um pequeno mas crescente grupo de fãs de rock e música pop, insatisfeitos com a produção da BBC, ouviriam a Rádio Luxemburgo - mas apenas até certo ponto e provavelmente não o suficiente para ter qualquer impacto no monopólio da BBC; e invariavelmente apenas à noite, quando o sinal de Luxemburgo poderia ser recebido mais facilmente. Durante o período pós-1964, a transmissão de rádio offshore de navios em âncora ou fortalezas abandonadas (como a Rádio Caroline) ajudou a suprir a demanda na Europa Ocidental por música pop e rock. A BBC lançou sua própria estação de música pop, BBC Radio 1, em 1967."
+},
+"pistas": []
+},
+{
+"id": "radiohead",
+"titulo": "Radiohead",
+"secao": "artes",
+"en": "Radiohead",
+"texto": {
+"l/0": "Radiohead é uma banda de rock inglesa formada em Abingdon, Oxfordshire, em 1985. Os membros são Thom Yorke (vocais, guitarra, teclados); os irmãos Jonny Greenwood (guitarra, teclados) e Colin Greenwood (baixo); Ed O'Brien (guitarra, backing vocals); e Philip Selway (bateria). Eles trabalharam com o produtor Nigel Godrich e o artista de capa Stanley Donwood desde 1994. A abordagem experimental do Radiohead é creditada com o avanço do som do rock alternativo.",
+"l/1": "Radiohead assinou com a EMI em 1991 e lançou seu álbum de estréia, Pablo Honey, em 1993. Seu single de estréia, \"Creep\", foi um sucesso mundial, e sua popularidade e posição crítica subiram com The Bends em 1995. Seu terceiro álbum, OK Computer (1997), é aclamado como um registro histórico e um dos maiores álbuns da música popular, com produção complexa e temas de alienação moderna. Seu quarto álbum, Kid A (2000), marcou uma mudança dramática no estilo, incorporando influências da música eletrônica, jazz, música clássica e krautrock. Embora os ouvintes tenham dividido, foi mais tarde nomeado o melhor álbum da década por vários meios. Seguiu-se Amnesiac (2001), gravado nas mesmas sessões. O último álbum do Radiohead para a EMI, Hail to the Thief (2003), mistura de rock e música eletrônica, com letras que abordam a guerra ao terror.",
+"l/2": "Radiohead lançou seu sétimo álbum, In Rainbows (2007), como um download para o qual os clientes poderiam definir seu próprio preço, para o sucesso crítico e comercial. Seu oitavo álbum, The King of Limbs (2011), uma exploração do ritmo, foi desenvolvido usando looping e amostragem. Uma piscina em forma de lua (2016) apresentou os arranjos orquestrais de Jonny Greenwood. Quatro dos membros lançaram álbuns solo, e em 2021, Yorke e Jonny Greenwood estrearam uma nova banda, The Smile. Depois de um hiato, Radiohead viajou pela Europa em 2025.",
+"l/3": "Em 2011, o Radiohead vendeu mais de 30 milhões de álbuns em todo o mundo. Seus prêmios incluem seis prêmios Grammy e quatro prêmios Ivor Novello, e eles têm cinco indicações ao Mercury Prize, o maior de todos os atos. Sete singles do Radiohead alcançaram o top 10 no UK Singles Chart: \"Creep\" (1992), \"Espírito da rua (Desaparecer)\" (1996), \"Paranoid Android\" (1997), \"Pulência Karma\" (1997), \"Sem surpresas\" (1998), \"Pyramid Song\" (2001) e \"Lá\" (2003). \"Creep\" e \"Nude\" (2008) alcançou o top 40 na Billboard Hot 100 dos EUA. A Rolling Stone nomeou Radiohead um dos 100 maiores artistas e incluiu cinco álbuns do Radiohead em suas listas dos 500 maiores álbuns. Radiohead foi introduzido no Rock and Roll Hall of Fame em 2019.",
+"f/Gênero": "Art rock, rock alternativo, electronica, rock experimental, art pop",
+"f/Anos de atividade": "1985–presente",
+"f/Gravadora": "EMI, XL, Ticker Tape Ltd., Hostess, TBD, Parlophone, Capitol"
+},
+"pistas": []
+},
+{
+"id": "raia",
+"titulo": "Raia",
+"secao": "animais",
+"en": "Skate (fish)",
+"texto": {
+"l/0": "Skates são peixes cartilaginosos pertencentes à família Rajidae na superordem Batoidea de raios. Mais de 150 espécies foram descritas, em 17 gêneros. Patins de nariz mole e patins pigmeus eram tratados anteriormente como subfamílias de Rajidae (Arhynchobatinae e Gurgesiellinae), mas agora são considerados como famílias distintas. Alternativamente, o nome \"skate\" é usado para se referir a toda a ordem de Rajiformes (famílias Anacanthobatidae, Arhynchobatidae, Gurgesilidae e Rajidae).",
+"l/1": "Membros de Rajidae são distinguidos por um focinho rígido e uma tribuna que não é reduzida.",
+"f/Nome científico": "Rajidae"
+},
+"pistas": []
+},
+{
+"id": "raizes-1977",
+"titulo": "Raízes (1977)",
+"secao": "bau",
+"en": "Roots (1977 miniseries)",
+"texto": {
+"l/0": "Roots é uma minissérie de televisão americana de 1977 baseada no romance de Alex Haley, Roots: A Saga de uma Família Americana, ambientado durante e após a era da escravidão nos Estados Unidos. A série foi ao ar pela primeira vez na ABC em janeiro de 1977, durante oito noites consecutivas.",
+"l/1": "Um sucesso de crítica e audiência ao longo de sua carreira, Roots recebeu 37 indicações ao Emmy e ganhou nove. Também ganhou um Globo de Ouro e um Prêmio Peabody. Recebeu classificações sem precedentes da Nielsen para o final, que detém o recorde de terceiro episódio mais bem avaliado para qualquer tipo de série de televisão, e o terceiro final mais assistido da história da televisão americana.",
+"l/2": "Uma sequência, Roots: The Next Generations, exibida pela primeira vez em 1979, e uma segunda sequência, Roots: The Gift, um filme de televisão de Natal, estrelado por LeVar Burton e Louis Gossett Jr., exibido pela primeira vez em 1988. Um filme relacionado, A Rainha de Alex Haley, é baseado na vida da rainha Jackson Haley, que era a avó paterna de Alex Haley.",
+"l/3": "Em 2016, um remake da minissérie original, com o mesmo título, foi encomendado pelo History Channel e exibido pelo canal no Memorial Day.",
+"x/0/h": "Enredo",
+"x/0/0": "Na Gâmbia, África Ocidental, em 1750, Kunta Kinte nasceu de Omoro Kinte, um guerreiro Mandinka, e sua esposa Binta. Ele é criado em uma família muçulmana. Quando Kunta atinge a idade de 15 anos, ele e outros garotos passam por um ritual tribal semi-secretivo de passagem, sob o Kintango, que inclui luta livre, circuncisão, filosofia, artes de guerra e habilidades de caça.",
+"f/Direção": "Marvin J. Chomsky, John Erman, David Greene, Gilbert Moses",
+"f/Produção": "Stan Margulies",
+"f/Roteiro": "Alex Haley, James Lee",
+"f/Elenco": "John Amos, Ben Vereen, LeVar Burton, Louis Gossett Jr., Leslie Uggams, Georg Stanford Brown",
+"f/Fotografia": "Stevan Larner, ASC",
+"f/Duração": "4590 minutos por episódio",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês",
+"f/Gênero": "Drama histórico",
+"f/Estreia": "23 de janeiro de 1977",
+"f/Emissora": "ABC"
+},
+"pistas": []
+},
+{
+"id": "ramanuja",
+"titulo": "Ramanuja",
+"secao": "vidas",
+"en": "Ramanuja",
+"texto": {
+"l/0": "Ramanuja (em tâmil médio: Rāmāṉujam; em sânscrito clássico: Rāmānuja; 1077 1157), também conhecido como Rāmānujācārya, foi um filósofo hindu indiano, guru e reformador social. Ele é um dos expoentes mais importantes da tradição Sri Vaishnavism no hinduísmo. Seus fundamentos filosóficos para a prática devocional foram influentes no movimento Bhakti.",
+"l/1": "O guru de Ramanuja era Yādava Prakāśa, um estudioso que, tradicionalmente, é dito ter pertencido à tradição Advaita Vedānta, mas provavelmente era um estudioso Bhedabheda. Sri Vaishnava tradição sustenta que Ramanuja discordou com seu guru e o não-dualista Advaita Vedānta, e em vez seguiu os passos da tradição Tamil Alvārs, os estudiosos Nāthamuni e Yamunāchārya. Ramanuja é famoso como o principal proponente da escola Vishishtadvaita de Vedānta, e seus discípulos eram provavelmente autores de textos como o Shatyayaniya Upanishad. O próprio Ramanuja escreveu textos influentes, como o sânscrito bhāsyas nos sutras de Brahma e no Bhagavad Gita.",
+"l/2": "Sua filosofia Vishishtadvaita (qualificado não dualismo) competiu com a filosofia Dvaita (dualismo teísta) de Madhvāchārya, e a filosofia Advaita (não dualismo) de Ādi Shankara, juntos as três filosofias mais influentes do 2o milênio. Ramanuja apresentou a importância epistêmica e soteriológica de bhakti, ou a devoção a um Deus pessoal (Vishnu no caso de Ramanuja) como um meio para a libertação espiritual. Sua ontologia afirma uma relação inseparável (apṛthak-siddhi) entre īśvara (Brahman/Vishnu), cit (almas conscientes individuais) e acit (matéria insensível). Na doutrina da salvação de Ramanuja, o eu individual mantém sua existência distinta e sua agência na libertação (moksha), enquanto realiza a comunhão com Brahman através do serviço devocional eterno (kaiṅkarya) em oposição à identidade ontológica.",
+"f/Nascimento": "1077",
+"f/Local de nascimento": "Sriperumbudur, Império Chola, (atual Tamil Nadu, Índia)",
+"f/Local da morte": "Srirangam, Império Chola, (atual Tamil Nadu, Índia)",
+"f/Obras notáveis": "Tradicionalmente 9 textos em sânscrito, incluindo Vedarthasamgraha, Sri Bhashya, Gita Bhashya",
+"f/Movimento": "Bhakti"
+},
+"pistas": []
+},
+{
+"id": "rashi",
+"titulo": "Rashi",
+"secao": "vidas",
+"en": "Rashi",
+"texto": {
+"l/0": "Shlomo Yitzchaki (13 de julho de 1105), comumente conhecido pelo acrônimo rabínico Rashi, foi um rabino e comentarista francês que escreveu comentários abrangentes sobre o Talmud e a Bíblia hebraica.",
+"l/1": "Nascido em Troyes, Rashi estudou Torá em Worms sob o rabino alemão Yaakov ben Yakar e o rabino francês Isaac ben Eliezer Halevi, ambos alunos do famoso estudioso Gershom ben Judah. Depois de voltar a Troyes, Rashi se juntou ao grupo, começou a responder perguntas haláchicas e depois serviu como cabeça após a morte de Zerach ben Abraham.",
+"l/2": "Rashi é geralmente considerado um exegeta bíblico na Idade Média. Aclamado por sua habilidade de apresentar o significado básico do texto de uma forma concisa e lúcida, os comentários de Rashi apelam tanto para estudiosos eruditos quanto para estudantes iniciantes, e suas obras continuam sendo uma peça central do estudo contemporâneo da Torá. Uma grande fração da literatura rabínica publicada desde a Idade Média discute Rashi, usando sua visão como evidência de apoio ou debatendo contra ela. Seu comentário sobre o Talmud, que cobre quase todo o Talmude Babilônico, foi incluído em todas as edições do Talmud desde sua primeira impressão por Daniel Bomberg na década de 1520. Seus comentários sobre o Tanakh - especialmente seu comentário sobre o Chumash (os \"Cinco Livros de Moisés\") - serve como base de mais de 300 \"supercomentários\" que analisam a escolha de Rashi de linguagem e citações, escrito por alguns dos maiores nomes da literatura rabínica.",
+"f/Nascimento": "c. 1040",
+"f/Local de nascimento": "Troyes, Condado de Champagne, França",
+"f/Morte": "13 de julho de 1105",
+"f/Local da morte": "Troyes, Condado de Champagne, França",
+"f/Ocupação": "Rabino, enólogo (de acordo com a tradição)",
+"f/Conhecido por": "Comentários sobre o Talmud e a Bíblia Hebraica",
+"f/Obras notáveis": "Comentário sobre o Talmud; Comentário sobre o Tanakh (o Chumash); Responsa; Selichot"
+},
+"pistas": []
+},
+{
+"id": "ratazana",
+"titulo": "Ratazana",
+"secao": "animais",
+"en": "Brown rat",
+"texto": {
+"l/0": "O rato marrom (Rattus norvegicus), também conhecido como rato comum, rato de rua, rato de esgoto, rato de cais, rato de Hanover, rato da Noruega e rato norueguês, é uma espécie comum de rato. Um dos maiores muróides, é um roedor marrom ou cinza com um comprimento corporal de até muito tempo, e uma cauda um pouco mais curta que isso. Pesa entre eles. Pensa-se que se originou no norte da China e áreas vizinhas, agora se espalhou por todos os continentes, exceto a Antártida, e é o rato dominante na Europa e grande parte da América do Norte, tendo se naturalizado em todo o mundo. Com raras exceções, o rato marrom vive onde os humanos vivem, particularmente em áreas urbanas. É onívora, reproduz-se rapidamente, e pode ser um vetor para várias doenças humanas.",
+"l/1": "A criação seletiva do rato marrom produziu o rato chique (ratos mantidos como animais de estimação), bem como o rato de laboratório (ratos usados como organismos modelo em pesquisa biológica). Tanto ratos de fantasia quanto ratos de laboratório são da subespécie domesticada Rattus norvegicus domestica. Estudos de ratos selvagens em Nova York mostraram que populações que vivem em bairros diferentes podem desenvolver perfis genômicos distintos ao longo do tempo, lentamente acumulando diferentes características.",
+"f/Conservação (IUCN)": "Pouco preocupante",
+"f/Nome científico": "Rattus norvegicus"
+},
+"pistas": []
+},
+{
+"id": "rationing",
+"titulo": "Racionamento",
+"secao": "economia",
+"en": "Rationing",
+"texto": {
+"l/0": "Racionamento é a distribuição controlada de recursos, bens, serviços, especialmente quando escasso, ou uma restrição artificial da demanda. Racionamento controla o tamanho da ração, que é uma parte permitida dos recursos sendo distribuídos em um determinado dia ou em um determinado momento. Existem muitas formas de racionamento, embora racionamento por preço seja mais prevalente.",
+"l/1": "Racionamento é feito frequentemente para manter o preço abaixo do preço de compensação de mercado determinado pelo processo de oferta e demanda em um mercado livre. Assim, racionamento pode ser complementar ao controle de preços. Um exemplo de racionamento em face do aumento dos preços ocorreu nos vários países onde houve racionamento da gasolina durante a crise energética de 1973.",
+"l/2": "Uma razão para definir o preço mais baixo do que limparia o mercado pode ser que haja uma alta entrada, o que levaria o preço de mercado muito alto. Preços altos, especialmente no caso de necessidades, são indesejáveis em relação àqueles que não podem pagar. No entanto, os economistas apontam que os altos preços agem para reduzir o desperdício do recurso escasso, ao mesmo tempo em que fornecem incentivo para produzir mais.",
+"l/3": "Racionar usando selos de ração é apenas um tipo de racionamento sem preço. Por exemplo, produtos escassos podem ser racionados usando filas. Isso é visto, por exemplo, em parques de diversões, onde se paga um preço para entrar e então não precisa pagar nenhum preço para ir nas corridas. Da mesma forma, na ausência de preços de estradas, o acesso às estradas é racionado em um primeiro momento, primeiro servido processo de fila, levando ao congestionamento.",
+"l/4": "Autoridades que introduzem racionamentos muitas vezes têm que lidar com os bens racionados sendo vendidos ilegalmente no mercado negro. Apesar do fato de que os sistemas de racionamento são às vezes necessários como a única opção viável para as sociedades que enfrentam grave escassez de bens de consumo, eles são geralmente extremamente impopulares com o público em geral, pois impõem limites ao consumo individual."
+},
+"pistas": []
+},
+{
+"id": "rattan-palhinha",
+"titulo": "Rattan (palhinha)",
+"secao": "plantas",
+"en": "Rattan",
+"texto": {
+"l/0": "Rattan, também escrito ratan (do malaio: rotan), é o nome de cerca de 600 espécies de palmeiras do Velho Mundo pertencentes à subfamília Calamoideae. A maior diversidade de espécies e gêneros de palmeiras de ratos está nas florestas tropicais de crescimento antigo e de canopy fechado do sudeste da Ásia, embora também possam ser encontradas em outras partes da Ásia tropical e da África. A maioria das palmeiras são ecologicamente consideradas lianas devido aos seus hábitos de escalada, ao contrário de outras espécies de palmeiras. Algumas espécies também têm hábitos arbóreos ou arbustivos.",
+"l/1": "Cerca de 20% das espécies de palmeiras de rattan são economicamente importantes e tradicionalmente usadas no sudeste da Ásia na produção de móveis de vime, cestas, canas, tapetes tecidos, cordas e outros artesanatos. As canas de rattan são um dos produtos florestais mais valiosos do mundo. Algumas espécies de rattan também têm frutas comestíveis escamas e coração de palma. Apesar das tentativas crescentes nos últimos 30 anos de cultivo comercial, quase todos os produtos de rattan ainda vêm de plantas de colheita selvagem. Os suprimentos de Rattan estão ameaçados devido ao desmatamento e à superexploração. Rattan também eram historicamente conhecidos como cana de Manila ou cana de Malaca, com base em suas origens comerciais, bem como inúmeros outros nomes comerciais para espécies individuais."
+},
+"pistas": []
+},
+{
+"id": "reading",
+"titulo": "Leitura",
+"secao": "ideias",
+"en": "Reading",
+"texto": {
+"l/0": "A leitura é o processo de tomar o sentido ou significado dos símbolos da linguagem escrita, por meio da visão (ou, em alguns casos, do toque). A capacidade de ler (e escrever) é chamada de alfabetização.",
+"l/1": "Para educadores e pesquisadores, a leitura é um processo multifacetado envolvendo áreas como reconhecimento de palavras, ortografia (pele), pontuação, alfabeto, fonética, consciência fonêmica, vocabulário, compreensão, fluência e motivação.",
+"l/2": "Outros tipos de leitura e escrita, como pictogramas (por exemplo, um símbolo de perigo ou um emoji), não são baseados em sistemas de escrita baseados em fala. O elo comum é a interpretação de símbolos para extrair o significado das notações visuais ou sinais táteis (por exemplo, braille).",
+"l/3": "Há um crescente corpo de evidências que ilustra a importância da leitura para fins educacionais e para o desenvolvimento pessoal."
+},
+"pistas": []
+},
+{
+"id": "reductionism",
+"titulo": "Reducionismo",
+"secao": "ideias",
+"en": "Reductionism",
+"texto": {
+"l/0": "Reducionismo é qualquer uma das várias idéias filosóficas relacionadas com as associações entre fenômenos que podem ser descritos em termos de fenômenos mais simples ou mais fundamentais. Também é descrita como uma posição intelectual e filosófica que interpreta um sistema complexo como a soma de suas partes, ao contrário do holismo. O reducionismo tende a se concentrar nos pequenos detalhes previsíveis de um sistema e é frequentemente associado a várias filosofias como o surgimento, o materialismo e o determinismo.",
+"x/0/h": "Reducionismo metodológico",
+"x/0/0": "Em um contexto biológico, reducionismo metodológico significa tentar explicar todos os fenômenos biológicos em termos de seus processos bioquímicos e moleculares subjacentes.",
+"x/1/h": "Na religião",
+"x/1/0": "Os antropólogos Edward Burnett Tylor e James George Frazer empregaram alguns argumentos reducionistas religiosos."
+},
+"pistas": []
+},
+{
+"id": "religion-in-pre-islamic-arabia",
+"titulo": "Religião na Arábia pré-islâmica",
+"secao": "ideias",
+"en": "Religion in pre-Islamic Arabia",
+"texto": {
+"l/0": "Na Arábia pré-islâmica, a prática religiosa dominante era a do politeísmo árabe, que se baseava na veneração de várias divindades e espíritos, como o deus Hubal e as deusas al-Lāt, al-'Uzzā e Manāt. A adoração era centrada em santuários e templos locais, como a Kaaba em Meca e o Templo de Awwam no Iêmen. As divindades eram veneradas e invocadas através de peregrinações, adivinhação e sacrifício ritual, entre outras tradições. Muitas das descrições físicas dos deuses e deusas pré-islâmicos são atribuídas a ídolos, especialmente perto da Caaba, que se diz ter contido até 360 deles.",
+"l/1": "Outras religiões, especialmente o cristianismo e o judaísmo, também foram representados na região, especialmente no quarto ao sétimo séculos. A influência do Império Romano e do Reino de Aksum permitiu a criação de comunidades cristãs no noroeste, nordeste e sul da Arábia. Nas outras áreas da Península Arábica, o cristianismo não tinha tanta presença, embora assegurasse alguns convertidos, e com exceção do nestorianismo no nordeste e ao redor do Golfo Pérsico, a forma dominante da religião era o miafisismo. Desde o início da era romana, a migração judaica para a Arábia tornou-se cada vez mais frequente, resultando no estabelecimento de uma proeminente comunidade judaica da diáspora, que foi complementada por convertidos locais. Com o tempo, o judaísmo formou grandes comunidades em todo o sul da Arábia e no noroeste de Hejaz.",
+"l/2": "A influência dos impérios persas, incluindo os partos e sassânidas, ajudou a uma disseminação limitada do zoroastrismo, especialmente no leste e sul da Arábia. Especula-se que o zoroastrismo pode ter sido praticado por alguns habitantes do Reino Himiarita, que era o lar de uma comunidade árabe-persa mista chamada al-Abnāʾ em árabe. Evidências tentativas também podem apoiar a presença de maniqueísmo ou mazdakismo em partes da península."
+},
+"pistas": []
+},
+{
+"id": "rift-lake",
+"titulo": "Lago Rift",
+"secao": "ecologia",
+"en": "Rift lake",
+"texto": {
+"l/0": "Um lago de fenda é um lago formado como resultado de subsidência relacionada ao movimento em falhas dentro de uma zona de fenda, uma área de tectônicas extensionais na crosta continental. Eles são frequentemente encontrados dentro de vales de fenda e podem ser muito profundos. Lagos de fenda podem ser delimitados por grandes penhascos íngremes ao longo das margens da falha. Lagos de fenda podem abrigar uma variedade de formas de vida, e podem ser valiosos para a amostragem do núcleo."
+},
+"pistas": []
+},
+{
+"id": "rings-of-jupiter",
+"titulo": "Anéis de Júpiter",
+"secao": "ciencias",
+"en": "Rings of Jupiter",
+"texto": {
+"l/0": "Os anéis de Júpiter são um sistema de anéis planetários fracos. Os anéis de Júpiter foram o terceiro sistema de anéis a ser descoberto no Sistema Solar, depois dos de Saturno e Urano. O anel principal foi descoberto em 1979 pela sonda espacial Voyager 1 e o sistema foi mais minuciosamente investigado na década de 1990 pelo orbitador Galileo. O anel principal também foi observado pelo Telescópio Espacial Hubble e da Terra por vários anos. A observação terrestre dos anéis requer os maiores telescópios disponíveis.",
+"l/1": "O sistema de anéis Jovian é fraco e consiste principalmente de poeira. Tem quatro componentes principais: um toro interno espesso de partículas conhecido como o \"anel de halo\"; um \"anel principal\" relativamente brilhante e excepcionalmente fino; e dois \"anels de góssamo\" externos largos, grossos e fracos, nomeados pelas luas de cujo material são compostos: Amalteia e Tebe.",
+"l/2": "Os anéis principal e halo consistem em poeira ejetada das luas Metis, Adrastea e talvez corpos menores, não observados, como resultado de impactos de alta velocidade. Imagens de alta resolução obtidas em fevereiro e março de 2007 pela nave espacial New Horizons revelaram uma estrutura fina e rica no anel principal.",
+"l/3": "Na luz visível e no infravermelho próximo, os anéis têm uma cor avermelhada, exceto o anel halo, que é neutro ou de cor azul. O tamanho da poeira nos anéis varia, mas a área da seção transversal é maior para partículas não esféricas de raio cerca de 15 Ém em todos os anéis, exceto o halo. O anel de halo é provavelmente dominado por poeira submicrométrica. A massa total do sistema de anéis (incluindo corpos de pais não resolvidos) é mal limitada, mas provavelmente está na faixa de 1011 a 1016 kg. A idade do sistema de anéis também não é conhecida, mas é possível que ele tenha existido desde a formação de Júpiter.",
+"l/4": "Um arco de anel ou anel parece existir perto da órbita da lua Himalia. Uma explicação é que uma pequena lua recentemente colidiu com Himalia e a força do impacto ejetou o material que forma o anel."
+},
+"pistas": []
+},
+{
+"id": "rinoceronte-indiano",
+"titulo": "Rinoceronte-indiano",
+"secao": "animais",
+"en": "Indian rhinoceros",
+"texto": {
+"l/0": "O rinoceronte indiano (Rhinoceros unicornis), também conhecido como o rinoceronte de um chifre maior, o grande rinoceronte indiano ou rinoceronte indiano, é uma espécie de rinoceronte nativa do subcontinente indiano. É o segundo maior rinoceronte vivo e o maior da Ásia, com machos adultos pesando e fêmeas adultas. Sua pele grossa é marrom-cinzento com dobras de pele rosadas. Tem um único chifre em seu focinho que cresce até muito. Suas pernas e ombros estão cobertos de verrugas, e é quase sem pêlos, além dos cílios, franjas de orelha e escova de cauda.",
+"l/1": "O rinoceronte indiano ocorre na planície indo-gangética em 12 áreas protegidas no norte da Índia e sul do Nepal. É um grazer, comendo principalmente grama, mas também galhos, folhas, galhos, arbustos, flores, frutas e plantas aquáticas. É um animal solitário, só se associando na época de reprodução e na criação de bezerros. As fêmeas dão à luz um único bezerro após uma gestação de 15,7 meses. O intervalo de nascimento é de 34 a 51 meses. Indivíduos cativos podem viver até 47 anos. É suscetível a doenças como o antraz, e aquelas causadas por parasitas como sanguessugas, carrapatos e nematoides.",
+"l/2": "O rinoceronte indiano está listado como Vulnerável na Lista Vermelha da IUCN, já que a população está fragmentada e restrita a menos de. A caça excessiva e o desenvolvimento agrícola reduziram drasticamente seu alcance. No início dos anos 90, a população global foi estimada entre 1.870 e 1.895 indivíduos. Desde então, a população aumentou devido a medidas de conservação tomadas pelos governos. Em março de 2025, estimava-se que compreendesse 4.075 indivíduos. No entanto, a caça furtiva continua sendo uma ameaça contínua.",
+"f/Conservação (IUCN)": "Vulnerável",
+"f/Nome científico": "Rhinoceros unicornis"
+},
+"pistas": []
+},
+{
+"id": "robert-crumb",
+"titulo": "Robert Crumb",
+"secao": "bau",
+"en": "Robert Crumb",
+"texto": {
+"l/0": "Robert Dennis Crumb (nascido em 30 de agosto de 1943), conhecido profissionalmente como R. Crumb, é um artista de quadrinhos americano. Seu trabalho mostra uma nostalgia pela cultura popular americana do final do século XIX e início do século XX, e sátira da cultura americana contemporânea.",
+"l/1": "Crumb contribuiu para muitas das obras seminais do movimento de comix subterrâneo na década de 1960, incluindo ser um dos fundadores da primeira publicação de comix subterrâneo bem sucedida, Zap Comix, contribuindo para todas as 16 edições. Ele também contribuiu para o East Village Other e muitas outras publicações, incluindo uma variedade de quadrinhos únicos e antologia. Durante esse tempo, inspirado em psicodélicos e desenhos animados dos anos 1920 e 1930, ele introduziu uma grande variedade de personagens que se tornaram extremamente populares, incluindo ícones contraculturais Fritz, o Gato e o Sr. Natural, e as imagens de sua tira Keep On Truckin. Temas sexuais abundavam em todos esses projetos, muitas vezes sombreando em quadrinhos escatológicos e pornográficos. Em meados da década de 1970, ele contribuiu para a antologia Arcade; após o declínio do underground, ele se moveu em direção a assuntos biográficos e autobiográficos, enquanto refinava seu estilo de desenho, um estilo de caneta e tinta fortemente cruzado inspirado no final do século XIX e início do século XX. Grande parte de seu trabalho apareceu em uma revista que ele fundou, Weirdo (1981-1993), que foi uma das publicações mais proeminentes da era dos quadrinhos alternativos. é medida que sua carreira progredia, seu trabalho em quadrinhos se tornou mais autobiográfico.",
+"l/2": "Em 1991, Crumb foi introduzido no Hall da Fama da revista em quadrinhos Will Eisner, e em 1994, o filme de Terry Zwigoff Crumb explorou sua carreira artística e vida pessoal. Ele era casado com a cartunista Aline Kominsky-Crumb, com quem ele colaborava frequentemente. A filha deles, Sophie Crumb, também seguiu uma carreira de desenho animado.",
+"f/Nascimento": "30 de agosto de 1943",
+"f/Local de nascimento": "Filadélfia, Pensilvânia, EUA",
+"f/Cônjuge": "Dana Morgan, Aline Kominsky-Crumb"
+},
+"pistas": []
+},
+{
+"id": "robert-falcon-scott",
+"titulo": "Robert Falcon Scott",
+"secao": "vidas",
+"en": "Robert Falcon Scott",
+"texto": {
+"l/0": "Capitão Robert Falcon Scott (6 de junho de 1868) foi um oficial naval britânico e explorador que liderou duas expedições às regiões da Antártida: a Expedição Discovery de 1901-1904 e a Expedição Terra Nova de 1910-1913.",
+"l/1": "Na primeira expedição, Scott estabeleceu um novo recorde ao marchar para a latitude 82°S e descobriu o Planalto Antártico, no qual o Pólo Sul está localizado. No segundo empreendimento, Scott liderou um grupo de cinco que chegou ao Pólo Sul em 17 de janeiro de 1912, menos de cinco semanas após a expedição do Pólo Sul de Amundsen. Na viagem de volta do Polo, uma reunião planejada com equipes de apoio de cães do acampamento base falhou, apesar das instruções escritas de Scott, e à distância de seu acampamento base em Hut Point e aproximadamente do próximo depósito, Scott e seus companheiros morreram. Quando os corpos de Scott e seu partido foram descobertos, eles tinham em sua posse os primeiros fósseis da Antártida descobertos. Os fósseis foram determinados como sendo da árvore Glossopteris e provaram que a Antártida já foi florestada e se juntou a outros continentes.",
+"l/2": "Antes de sua nomeação para liderar a Expedição Discovery, Scott teve uma carreira como oficial da Marinha Real. Em 1899, ele teve um encontro casual com Sir Clements Markham, o presidente da Royal Geographical Society (RGS), e soube de uma expedição planejada na Antártida, que ele logo se ofereceu para liderar. Seu nome tornou-se inseparavelmente associado com a Antártida, o campo de trabalho ao qual ele permaneceu comprometido durante os últimos anos de sua vida.",
+"l/3": "Após a notícia de sua morte, Scott se tornou um herói célebre, um status refletido por memoriais erguidos em todo o Reino Unido. No entanto, nas últimas décadas do século XX, foram levantadas questões sobre sua competência e caráter. Os comentaristas do século XXI consideraram Scott mais positivamente depois de avaliar a queda de temperatura abaixo em março de 1912, e depois de redescobrir as ordens escritas de Scott de outubro de 1911, nas quais ele instruiu as equipes de cães a encontrá-lo e ajudá-lo na viagem de volta.",
+"f/Nascimento": "6 de junho de 1868",
+"f/Local de nascimento": "Plymouth, Devon, Inglaterra",
+"f/Morte": "c. 29 de março de 1912",
+"f/Local da morte": "Ross Ice Shelf, Antártida",
+"f/Cônjuge": "Kathleen Bruce"
+},
+"pistas": []
+},
+{
+"id": "robert-mugabe",
+"titulo": "Robert Mugabe",
+"secao": "vidas",
+"en": "Robert Mugabe",
+"texto": {
+"l/0": "Robert Gabriel Mugabe (21 de fevereiro de 1924 - 6 de setembro de 2019) foi um revolucionário e político do Zimbábue que liderou o Zimbábue de 1980 a 2017. Ele serviu como primeiro-ministro do país de 1980 a 1987 e como segundo presidente de 1987 a 2017. Ele também liderou a União Nacional Africana do Zimbábue (ZANU) de 1975 a 1980 e depois seu partido político sucessor, a ZANU - Frente Patriótica (ZANU-PF), de 1980 a 2017. Ideologicamente um nacionalista africano, durante os anos 1970 e 1980 ele identificou como um Marxista-Leninista, e a partir dos anos 1990 como um socialista.",
+"l/1": "Mugabe nasceu em uma família pobre de Shona em Kutama, Rodésia do Sul. Educado no Kutama College e na Universidade de Fort Hare, ele trabalhou como professor. Irritado com o governo da minoria branca de sua terra natal dentro do Império Britânico, Mugabe abraçou o marxismo e se juntou aos nacionalistas africanos pedindo um Estado independente controlado pela maioria negra. Depois de fazer comentários antigovernamentais, ele foi condenado por sedição e preso entre 1964 e 1974. Ao ser libertado, ele fugiu para Moçambique, estabeleceu sua liderança no ZANU, e supervisionou seu papel na Guerra de Bush da Rodésia, lutando contra o governo predominantemente branco de Ian Smith. Ele relutantemente participou de negociações de paz no Reino Unido que resultaram no Acordo de Lancaster House, terminando a guerra. Na eleição geral de 1980, Mugabe liderou o ZANU-PF à vitória, tornando-se primeiro-ministro quando o país, agora renomeado Zimbábue, ganhou independência reconhecida internacionalmente no final daquele ano. A administração de Mugabe expandiu a saúde e a educação e, apesar de seu desejo declarado de uma sociedade socialista, aderiu em grande parte às políticas econômicas convencionais.",
+"l/2": "Os apelos de Mugabe para a reconciliação racial não conseguiram conter a crescente emigração branca, enquanto as relações com a União do Povo Africano do Zimbábue (ZAPU) de Joshua Nkomo também se deterioraram. Na Gukurahundi de 1982-1987, a 5a Brigada de Mugabe esmagou a oposição ligada à ZAPU em Matabeleland em uma campanha que matou pelo menos 20.000 pessoas. Internacionalmente, ele enviou tropas para a Segunda Guerra do Congo e presidiu o Movimento dos Não-Alinhados (1986-1989), a Organização da Unidade Africana (1997-1998) e a União Africana (2015-2016). Perseguindo a descolonização, Mugabe enfatizou a redistribuição de terras controladas por fazendeiros brancos para negros sem terra; a partir de 2000 ele encorajou os zimbabuanos negros a aproveitar violentamente fazendas de propriedade branca. A produção de alimentos foi severamente afetada, levando à fome, hiperinflação, declínio econômico e sanções estrangeiras. A oposição a Mugabe cresceu, mas ele foi reeleito em 2002, 2008 e 2013 através de campanhas dominadas pela violência, fraude eleitoral e apelos nacionalistas à sua base eleitoral rural de Shona. Em 2017, membros do partido o depuseram em um golpe, substituindo-o pelo ex-vice-presidente Emmerson Mnangagwa. Mugabe morreu em Cingapura dois anos depois.",
+"l/3": "Tendo dominado a política do Zimbábue por quase quatro décadas, Mugabe foi uma figura controversa. Ele foi elogiado como um herói revolucionário da luta de libertação africana que ajudou a libertar o Zimbábue do colonialismo britânico, imperialismo e governo da minoria branca. Os críticos acusaram Mugabe de ser um ditador responsável pela má gestão econômica e corrupção generalizada e abusos dos direitos humanos, incluindo racismo anti-branco, crimes contra a humanidade e genocídio.",
+"f/Nascimento": "21 de fevereiro de 1924",
+"f/Local de nascimento": "Kutama, Rodésia do Sul",
+"f/Morte": "6 de setembro de 2019",
+"f/Local da morte": "Região Central, Singapura",
+"f/Cônjuge": "Sally Hayfron, Grace Marufu"
+},
+"pistas": []
+},
+{
+"id": "rock-cut-architecture",
+"titulo": "Arquitetura rupestre",
+"secao": "arqueologia",
+"en": "Rock-cut architecture",
+"texto": {
+"l/0": "Arquitetura de corte de rocha é a criação de estruturas, edifícios e esculturas escavando rocha sólida onde ocorre naturalmente. Intensamente trabalhoso quando usando ferramentas e métodos antigos, a arquitetura de corte de rocha foi presumivelmente combinada com a pedreira da rocha para uso em outros lugares. Na Índia e na China, os termos caverna e caverna são frequentemente aplicados a esta forma de arquitetura feita pelo homem, mas cavernas e cavernas que começaram em forma natural não são consideradas arquiteturas de corte rochoso, mesmo que extensivamente modificadas.",
+"l/1": "Embora as estruturas de corte de rocha diferem das estruturas tradicionalmente construídas de muitas maneiras, muitas estruturas de corte de rocha são feitas para replicar a fachada ou o interior das formas arquitetônicas tradicionais. Os interiores eram geralmente esculpidos começando no telhado do espaço planejado e depois trabalhando para baixo. Esta técnica impede que as pedras caiam sobre os trabalhadores abaixo. Os três principais usos da arquitetura de corte de rocha eram templos (como os da Índia), túmulos e habitações (como os da Capadócia).",
+"l/2": "Um termo relacionado, arquitetura monolítica, refere-se a estruturas independentes feitas de um único pedaço de material. A arquitetura monolítica é muitas vezes cortada em rochas, como no Templo de Ellora Kailasanathar, mas estruturas monolíticas também podem ser fundidas em material artificial, como concreto. A maior estátua monolítica do mundo, a estátua de Bahubali em Shravanabelagola, no estado indiano de Karnataka, foi esculpida em 983 CE a partir de um único bloco de granito.",
+"l/3": "Alguma arquitetura de pedra cortada é escavada inteiramente em câmaras sob a superfície de rocha relativamente nivelada. Isto é especialmente comum em túmulos de pedra. Escavações feitas ao lado de um penhasco ou encosta íngreme podem apresentar uma fachada impressionante, como em túmulos de Licia, Petra e as Cavernas de Ajanta. A arquitetura mais laboriosa e imponente é a escavação de estruturas monolíticas altas e independentes inteiramente abaixo do nível superficial da rocha circundante, em um grande buraco escavado ao redor da estrutura. Ellora na Índia e a Lalibela construída em Zagwe na Etiópia fornecem alguns dos exemplos mais famosos de tais estruturas. Muitas partes do mundo apresentam relevos de rocha, esculturas de relevo esculpidas em rostos de rocha, muitas vezes fora de cavernas."
+},
+"pistas": []
+},
+{
+"id": "roda-da-fortuna-programa-americano",
+"titulo": "Roda da Fortuna (programa americano)",
+"secao": "bau",
+"en": "Wheel of Fortune (American game show)",
+"texto": {
+"l/0": "Wheel of Fortune (muitas vezes conhecido simplesmente como Wheel) é um programa de televisão americano criado por Merv Griffin. O programa foi ao ar continuamente desde 6 de janeiro de 1975. Os concorrentes resolvem quebra-cabeças de palavras, semelhantes aos de carrasco, para ganhar dinheiro e prêmios determinados girando uma roda de carnaval gigante. A versão atual da série, que vai ao ar em sindicação noturna, estreou em 19 de setembro de 1983. Desde 9 de setembro de 2024, o show foi apresentado por Ryan Seacrest e Vanna White.",
+"l/1": "A versão original de Wheel foi uma série diurna que foi exibida na NBC de 6 de janeiro de 1975 a 30 de junho de 1989, e posteriormente foi ao ar na CBS de 17 de julho de 1989 a 11 de janeiro de 1991; retornou à NBC em 14 de janeiro de 1991 e foi cancelada naquele ano, terminando em 20 de setembro de 1991. As versões diurnas e noturnas da rede foram ao ar simultaneamente de 1983 até a conclusão da primeira. Chuck Woolery e Susan Stafford foram os anfitriões originais da versão diurna da rede. Woolery saiu em 1981, e foi substituído por Pat Sajak. Sajak deixou a versão da rede em janeiro de 1989 para apresentar seu próprio talk show. Sucedendo Sajak na versão diurna foi Rolf Benirschke, que por sua vez foi substituído por Bob Goen quando o programa de rede mudou-se para a CBS. Stafford saiu em 1982 e foi substituído por Vanna White, que permaneceu no programa de TV pelo resto de sua vida. Sajak e White sediou a roda noturna juntos desde sua estréia até junho de 2024, quando Sajak se aposentou e foi substituído por Seacrest. Charlie O'Donnell, Jack Clark e M.G. Kelly serviram como locutores antes de Jim Thornton assumir o cargo em 2011; Thornton foi demitido do show em setembro de 2026.",
+"l/2": "Atualmente em sua 44a temporada, Wheel of Fortune classifica como o mais antigo show de jogos sindicados nos Estados Unidos, com 8.000 episódios gravados e exibidos em 7 de junho de 2024. Além disso, Wheel of Fortune é o segundo game show mais longo dos Estados Unidos, atrás de The Price is Right, que foi ao ar continuamente desde setembro de 1972 e agora está em sua 55a temporada. O TV Guide nomeou Wheel of Fortune a \"série sindicada mais bem avaliada\" em um artigo de 2008, e em 2013, a revista classificou-a em segundo lugar em sua lista dos 60 maiores programas de jogos de todos os tempos. O programa também ganhou seguidores em todo o mundo com 60 adaptações internacionais. Duas versões spin-off também existiram: uma versão infantil chamada Wheel 2000, que foi ao ar simultaneamente na CBS e Game Show Network em 1997 e 1998; e Celebrity Wheel of Fortune, que começou a ser exibida na ABC em 2021 e apresenta uma versão modificada do formato.",
+"f/Direção": "Jeff Goldstein, Dick Carson, Mark Corwin, Bob Cisneros, Robert Ennis, Alex Van Wagner",
+"f/Produção": "See below",
+"f/Duração": "aproximadamente 22 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês",
+"f/Gênero": "Game show",
+"f/Criação": "Merv Griffin",
+"f/Estreia": "6 de janeiro de 1975",
+"f/Emissora": "NBC",
+"f/Temporadas": "syndication: 43"
+},
+"pistas": []
+},
+{
+"id": "rowing-sport",
+"titulo": "Remo (esporte)",
+"secao": "ecologia",
+"en": "Rowing (sport)",
+"texto": {
+"l/0": "Remo, muitas vezes chamado de tripulação nos Estados Unidos, é o esporte de barcos de corrida usando remos. Difere de remar esportes em que remos de remo (chamados lâminas no Reino Unido) são anexados ao barco usando remadores, enquanto pás não estão conectadas ao barco. O remo é dividido em duas disciplinas: esculpir e varrer. Em sculling, cada remador (ou remador) segura dois remos, um em cada mão, enquanto em varrer cada remador segura um remador com as duas mãos. Existem várias classes de barcos em que os atletas podem competir, desde sculls individuais, ocupados por uma pessoa, até conchas com oito remadores e um coxswain, chamados oitos. Há uma grande variedade de tipos de cursos e formatos de corrida, mas a maioria das corridas de elite e campeonato é conduzida em cursos de água calma com várias pistas marcadas usando boias.",
+"l/1": "O remo moderno como esporte competitivo pode ser rastreado até o início do século XVII, quando os profissionais da água realizaram corridas (regatas) no rio Tâmisa, em Londres, Inglaterra. Muitas vezes, prêmios eram oferecidos pelas Guildas de Londres e Livery Companies. A competição amadora começou no final do século XVIII com a chegada de \"clubes de barcos\" nas escolas públicas britânicas, sendo a mais antiga delas o Clube de Barcos da Escola de Westminster, com registros que remontam a 1813. Da mesma forma, clubes foram formados em faculdades dentro de Oxford e Cambridge no início do século XIX. Clubes públicos de remo começavam ao mesmo tempo na Inglaterra, Alemanha e Estados Unidos. O primeiro clube de remo da faculdade americana foi formado em 1843 no Yale College.",
+"l/2": "Remo é um dos mais antigos esportes olímpicos. Embora estivesse no programa para os jogos de 1896, as corridas não aconteceram devido ao mau tempo. Os homens remadores competem desde os Jogos Olímpicos de Verão de 1900. O remo feminino foi adicionado ao programa olímpico em 1976. Hoje, há 14 aulas de barco que correm nas Olimpíadas. Além disso, o órgão de governo do esporte, a Federação Mundial de Remo, realiza o Campeonato Mundial de Remo anual com 22 classes de barcos.",
+"l/3": "Em seis continentes, 150 países agora têm federações de remo que participam do esporte. As principais competições nacionais acontecem em nações dominantes de remo e incluem a Corrida de Barcos e a Regata Real Henley no Reino Unido, os Campeonatos de Remo Australianos na Austrália, a Regata Harvard-Yale e Chefe da Regata Charles nos Estados Unidos, e a Regata Real Canadense Henley no Canadá. Muitas outras competições existem para corridas entre clubes, escolas e universidades em cada nação.",
+"x/0/h": "História",
+"x/0/0": "Uma inscrição funerária egípcia de 1430 a.C. registra que o guerreiro Amenhotep (Amenophis) II também era famoso por suas façanhas de remo, embora haja algum desacordo entre os estudiosos sobre se havia disputas de remo no antigo Egito. Na Eneida, Virgílio menciona remo fazendo parte dos jogos funerários organizados por Eneas em homenagem ao pai. No século XIII, festivais venezianos chamados regata incluíam corridas de barco entre outros.",
+"x/0/1": "As primeiras corridas de remo \"modernas\" conhecidas começaram com a competição entre os profissionais de água do Reino Unido que ofereciam serviço de balsa e táxi no rio Tâmisa, em Londres. Os prêmios para as corridas de apostas eram muitas vezes oferecidos pelas Guildas de Londres e Livery Companies ou ricos proprietários de casas ribeirinhas. O mais velho sobrevivente dessa raça, o casaco e o emblema de Doggett foi disputado pela primeira vez em 1715 e ainda é realizado anualmente da Ponte de Londres para Chelsea. Durante o século XIX, essas raças se tornaram numerosas e populares, atraindo grandes multidões. Os prêmios entre os profissionais também se tornaram populares em outros rios da Grã-Bretanha no século XIX, notavelmente no Tyne. Na América, a raça mais antiga conhecida remonta a 1756 em Nova York, quando um pettiauger derrotou um baleeiro Cape Cod em uma corrida.",
+"x/0/2": "A competição amadora na Inglaterra começou no final do século XVIII, antes da tecnologia. Provas documentais deste período são escassas, mas sabe-se que o Monarch Boat Club do Eton College e o Isis Club da Westminster School existiam na década de 1790. O Clube das Estrelas e o Clube das Setas em Londres para cavalheiros amadores também existiam antes de 1800. Na Universidade de Oxford, as corridas de colisão foram organizadas pela primeira vez em 1815, quando os clubes de barcos Brasenose College e Jesus College tiveram a primeira corrida anual, enquanto em Cambridge as primeiras corridas registradas foram em 1827. Brasenose venceu Jesus para ganhar o primeiro cabeça do rio da Universidade de Oxford; os dois clubes afirmam ser os mais antigos clubes de barco estabelecidos no mundo. A Corrida de Barcos entre a Universidade de Oxford e a Universidade de Cambridge ocorreu pela primeira vez em 1829, e foi o segundo evento esportivo intercolegial (após o primeiro Varsity Cricket Match em 2 anos). O interesse na primeira Corrida de Barcos e nos jogos subsequentes levou a cidade de Henley-on-Thames a começar a sediar uma regata anual em 1839.",
+"x/0/3": "Fundado em 1818, o Leander Club é o mais antigo clube de remo público do mundo. O segundo clube mais antigo que ainda existe é o Clube Der Hamburger und Germania Ruder, fundado em 1836 e que marcou o início do remo como um esporte organizado na Alemanha. Durante o século XIX, como na Inglaterra, jogos de apostas na América do Norte entre profissionais tornaram-se muito populares atraindo grandes multidões. O Narragansett Boat Club foi fundado em 1838 exclusivamente para remo. Durante um desfile em Providence, R.I., um grupo de barqueiros estava puxando um barco sobre rodas, que carregava o mais antigo sobrevivente vivo da Gaspee Raid de 1772. Eles se vangloriavam da multidão de que eram a tripulação de remo mais rápida da Baía. Um grupo de moradores de Providence se desfez com isso e os desafiou a correr, que o grupo de Providence venceu sumariamente. O núcleo de seis homens desse grupo foi em 1838 para fundar o Narragansett Boat Club. O Detroit Boat Club foi fundado em 1839 e é o segundo clube de remo mais antigo operado continuamente nos EUA em 1843, o primeiro clube de remo da faculdade americana foi formado na Universidade de Yale. A Regata Harvard-Yale é o mais antigo evento esportivo intercolegial nos Estados Unidos, tendo sido contestada todos os anos desde 1852 (exceto interrupções para guerras e pandemia COVID-19).",
+"x/1/h": "História do remo feminino",
+"x/1/0": "Mulheres rema em todas as classes de barcos, de scull solteiro a oitos, nas mesmas faixas etárias e padrões que os homens, de amador júnior a nível universitário a atleta de elite. Normalmente homens e mulheres competem em equipes separadas, embora equipes mistas e eventos de equipe mista também ocorram. Coaching para mulheres é semelhante ao dos homens. A primeira equipe de remo feminina do mundo foi formada em 1896 no Furnivall Sculling Club em Londres. O clube, com cores de assinatura, uma murta e ouro muito distintos, começou como um clube feminino, mas acabou permitindo a admissão de homens em 1901.",
+"f/Categoria": "Esporte aquático, ao ar livre",
+"f/Estreia": "1715"
+},
+"pistas": []
+},
+{
+"id": "rudolf-hess",
+"titulo": "Rudolf Hess",
+"secao": "vidas",
+"en": "Rudolf Hess",
+"texto": {
+"l/0": "Rudolf Walter Richard Hess (Heß, 26 de abril de 1894 - 17 de agosto de 1987) foi um político alemão, um dos principais membros do Partido Nazista na Alemanha, e um criminoso condenado da Segunda Guerra Mundial. Nomeado deputado do Führer (Stellvertreter des Führers) em 1933, Hess manteve essa posição até 1941, quando voou sozinho para a Escócia na tentativa de negociar a saída do Reino Unido da Segunda Guerra Mundial. Ele foi feito prisioneiro e condenado por crimes contra a paz e conspiração. Ele ainda estava cumprindo sua sentença de prisão perpétua aos 93 anos quando cometeu suicídio em 1987.",
+"l/1": "Hess se alistou como um soldado de infantaria no Exército Imperial Alemão na eclosão da Primeira Guerra Mundial. Ele foi ferido várias vezes durante a guerra e foi premiado com a Cruz de Ferro, 2a Classe, em 1915. Pouco antes da guerra terminar, ele se matriculou para treinar como aviador, mas não viu nenhuma ação nesse papel. Ele deixou as forças armadas em dezembro de 1918 com o posto de. Em 1919, ele se matriculou na Ludwig-Maximilians-Universität München (LMU), onde estudou geopolítica sob Karl Haushofer, um defensor do conceito de \"espaço vivo\", que se tornou um dos pilares da ideologia nazista. Ele se juntou ao Partido Nazista em 1 de julho de 1920 e estava ao lado de Hitler em 8 de novembro de 1923 para o Putsch Beer Hall, uma tentativa nazista fracassada de tomar o controle do governo da Baviera. Enquanto cumpria uma sentença de prisão por esta tentativa de golpe, ele ajudou Hitler, que se tornou uma fundação da plataforma política do Partido Nazista.",
+"l/2": "Depois que Hitler se tornou chanceler em janeiro de 1933, Hess foi nomeado vice-f hrer do Partido Nazista em abril do mesmo ano. Ele foi eleito para as eleições de março, foi feito um do Partido Nazista em junho, e em dezembro de 1933, ele se tornou Ministro sem Portfólio no gabinete de Hitler. Além de aparecer em nome de Hitler em palestras e comícios, Hess assinou a lei de grande parte da legislação do governo, incluindo as Leis de Nuremberg de 1935, que despojaram os judeus da Alemanha de seus direitos na preparação para o Holocausto. Hess também foi nomeado em 1938 para o Conselho Secreto de Gabinete e para o Conselho de Ministros para a Defesa do Reich em agosto de 1939. Hitler decretou sobre a eclosão da guerra em 1 de setembro de 1939 que Hermann Göring era seu sucessor oficial, e nomeou Hess como o próximo na linha.",
+"f/Nascimento": "26 de abril de 1894",
+"f/Local de nascimento": "Alexandria, Quedivato do Egito",
+"f/Morte": "17 de agosto de 1987",
+"f/Local da morte": "Prisão Spandau, Berlim Ocidental, Alemanha Ocidental",
+"f/Cônjuge": "Ilse Pröhl"
+},
+"pistas": []
+},
+{
+"id": "rudolf-nureyev",
+"titulo": "Rudolf Nureyev",
+"secao": "artes",
+"en": "Rudolf Nureyev",
+"texto": {
+"l/0": "Rudolf Khametovich Nureyev (17 de março de 1938, 6 de janeiro de 1993) foi um bailarino e coreógrafo soviético. Nureyev é amplamente considerado como o bailarino masculino proeminente do século XX, bem como um dos maiores bailarinos de todos os tempos.",
+"l/1": "Nureyev nasceu em um trem transiberiano perto do Lago Baikal, na Sibéria, União Soviética. Ele começou sua carreira em Leningrado com a companhia que na era soviética era chamada de Ballet Kirov. Em 1961, ele desertou para o Ocidente, apesar dos esforços da KGB para detê-lo. Esta foi a primeira deserção de um artista soviético durante a Guerra Fria, e criou uma sensação internacional.",
+"l/2": "Ele passou a dançar com o Royal Ballet em Londres e se tornou uma estrela global. Conhecido por seu carisma, brilhantismo técnico e intensa presença no palco, Nureyev ajudou a elevar o papel do dançarino masculino no balé. De 1983 a 1989, ele dirigiu o Paris Opera Ballet e se tornou seu coreógrafo chefe. Ele também produziu suas próprias interpretações de numerosas obras clássicas, incluindo Swan Lake, Giselle e La Bayadère.",
+"x/0/h": "Início da vida e educação",
+"x/0/0": "O avô de Nureyev, Nurakhmet Fazlievich Fazliev, e seu pai, Khamit Fazleevich Nureyev (1903-1985), eram de Asanovo no volost Sharipov do distrito de Ufa do Governorate Ufa (agora o distrito de Ufa da República de Bashkortostan). Sua mãe, Farida Agliullovna Nureyeva (Agliullova) (1907-1987), nasceu na aldeia de Tatarskoye Tyugulbaevo, Kuznechikhinsky volost, Kazan Governorate (agora Alkeyevsky District da República do Tartaristão).",
+"x/0/1": "Nureyev nasceu em um trem transiberiano perto do Lago Baikal, na Sibéria, enquanto sua mãe Farida viajava para Vladivostok, onde seu pai Khamet, um comissário político do Exército Vermelho, estava estacionado. Ele foi criado como o único filho com três irmãs mais velhas em uma família muçulmana tártara. Em sua autobiografia, Nureyev comentou sobre sua herança tártara: \"Minha mãe nasceu na bela cidade antiga de Kazan. Somos muçulmanos. O pai nasceu em uma pequena aldeia perto de Ufa, a capital da República da Bashkiria. Assim, em ambos os lados, nossos parentes são tártaros e bashkirs. Não posso definir exatamente o que significa para mim ser um tártaro, e não um russo, mas sinto essa diferença em mim mesmo. Nosso sangue tártaro flui de alguma forma mais rápido e está sempre pronto para ferver.\"",
+"x/1/h": "Educação na Academia Vaganova",
+"x/1/0": "Quando sua mãe levou Nureyev e suas irmãs para uma apresentação do balé Song of the Cranes, ele se apaixonou pela dança. Quando criança, ele foi encorajado a dançar em apresentações populares Bashkir e sua precocidade foi logo notada por professores que o encorajaram a treinar em Leningrado (agora São Petersburgo). Em uma parada em Moscou com uma companhia de balé local, Nureyev fez uma audição para a companhia de balé Bolshoi e foi aceito. No entanto, ele sentiu que a escola de balé Mariinsky era a melhor, então ele deixou a empresa de turismo local e comprou um bilhete para Leningrado.",
+"x/1/1": "Devido à ruptura da vida cultural soviética causada pela Segunda Guerra Mundial, Nureyev não conseguiu se matricular em uma grande escola de balé até 1955, aos 17 anos, quando foi aceito pela Academia Vaganova de Ballet Russo de Leningrado, a escola associada do Ballet Mariinsky. O mestre de balé Alexander Ivanovich Pushkin se interessou por ele profissionalmente e permitiu que Nureyev vivesse com ele e sua esposa.",
+"x/2/h": "Carreira",
+"x/2/0": "é O Ballet Kirov Após sua graduação em 1958, Nureyev se juntou ao Ballet Kirov (agora Mariinsky). Ele se moveu imediatamente além do nível do corpo, e foi dado papéis solo como dançarino principal desde o início. Nureyev fazia parceria com Natalia Dudinskaya, bailarina sênior da empresa e esposa de seu diretor, Konstantin Sergeyev. Dudinskaya, que tinha 26 anos de idade, escolheu-o como seu parceiro no balé Laurencia.",
+"x/2/1": "Em pouco tempo, Nureyev se tornou um dos dançarinos mais conhecidos da União Soviética. De 1958 a 1961, em seus três anos com os Kirov, ele dançou 15 papéis, geralmente em frente ao parceiro dele, Ninel Kurgapkina, com quem ele estava muito bem emparelhado, embora ela fosse quase uma década mais velha do que ele. Nureyev e Kurgapkina foram convidados a dançar em um encontro na dacha de Khrushchev, e em 1959 eles foram autorizados a viajar para fora da União Soviética, dançando em Viena no Festival Internacional da Juventude. Pouco tempo depois, foi informado pelo Ministério da Cultura que não seria autorizado a ir para o exterior novamente. Num incidente memorável, Nureyev interrompeu uma apresentação de Dom Quixote por 40 minutos, insistindo em dançar de calças justas e não de calças habituais. Ele cedeu no final, mas seu código de vestimenta preferido foi adotado em apresentações posteriores.",
+"x/3/h": "Defeção da União Soviética",
+"x/3/0": "No final dos anos 1950, Nureyev se tornou uma sensação na União Soviética. Embora o caráter rebelde de Nureyev e a atitude não conformista o tornassem um candidato improvável para a turnê com o Ballet Kirov, tornou-se mais essencial que ele se junte à turnê que o governo soviético considerou crucial para suas ambições de demonstrar sua \"supremacia cultural\" sobre o Ocidente.",
+"x/3/1": "Além disso, as tensões estavam aumentando entre Nureyev e o diretor artístico do Kirov, Konstantin Sergeyev, que também era marido da ex-parceira de dança de Nureyev, Natalia Dudinskaya. Depois que um representante dos organizadores da turnê francesa viu Nureyev dançar em Leningrado em 1960, os organizadores franceses pediram às autoridades soviéticas que o deixassem dançar em Paris, e ele foi autorizado a ir. Em Paris, suas performances eletrizaram audiências e críticos.",
+"x/3/2": "Nureyev foi visto quebrando as regras sobre se misturar com estrangeiros e supostamente frequentava bares gays em Paris, o que alarmou a administração do Kirov e os agentes da KGB observando-o. A KGB queria mandá-lo de volta para a União Soviética. Em 16 de junho de 1961, quando a companhia Kirov se reuniu no aeroporto de Le Bourget, em Paris, para voar para Londres, Sergeyev levou Nureyev de lado e disse que ele deveria voltar a Moscou para uma apresentação especial no Kremlin, em vez de ir para Londres com o resto da empresa. Nureyev ficou desconfiado e recusou.",
+"x/3/3": "Em seguida, foi informado que sua mãe havia ficado gravemente doente e ele precisava ir para casa imediatamente para vê-la. Nureyev recusou de novo, acreditando que ao retornar à URSS ele provavelmente seria preso. Com a ajuda da polícia francesa e de uma amiga da socialite parisiense, Clara Saint, que tinha sido noiva de Vincent Malraux, filho do ministro da Cultura francês, André Malraux, Nureyev escapou de seus pais da KGB e pediu asilo. Sergeyev e a KGB tentaram dissuadi-lo, mas ele escolheu ficar em Paris. As autoridades soviéticas fizeram o pai, a mãe e o professor de dança de Nureyev, Pushkin, escrever cartas para ele, pedindo-lhe para voltar, sem efeito.",
+"x/4/h": "O Ballet Real",
+"x/4/0": "Como convidado do Royal Ballet, Nureyev dançou com Fonteyn em 21 de fevereiro de 1962. Nureyev recebeu uma recepção tão calorosa que recebeu um contrato para ficar com o Royal Ballet por mais alguns meses e se tornou um dançarino principal. Ele rapidamente se tornou um dançarino favorito entre os britânicos e ganhou seguidores de jovens admiradores. Críticos de Londres o chamavam de \"versão russa de James Dean\". Richard Buckle, crítico de ballet, escreveu para o The Sunday Times: \"Uma dançarina pop - é o que temos - uma dançarina pop, finalmente. O que a televisão fez pela arte, o que Billy Graham fez pela religião e o que o duque de Bedford fez pela arquitetura, Nureyev fez pelo balé.\"",
+"f/Nascimento": "17 de março de 1938",
+"f/Local de nascimento": "Perto do Lago Baikal, Rússia, URSS",
+"f/Morte": "6 de janeiro de 1993",
+"f/Local da morte": "Levallois-Perret, França",
+"f/Ocupação": "Dançarino, coreógrafo, diretor de balé",
+"f/Anos de atividade": "1958–1992",
+"f/Altura": "173 cm"
+},
+"pistas": [
+"ingles_solto: sua mãe levou Nureyev e suas irmãs para uma apresentação do balé Song of the Cranes, ele se apaixonou pela dança. Quando"
+]
+}
+]

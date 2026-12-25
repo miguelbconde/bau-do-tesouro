@@ -1,0 +1,382 @@
+[
+{
+"id": "equatorial-coordinate-system",
+"titulo": "Sistema de coordenadas equatoriais",
+"secao": "ciencias",
+"en": "Equatorial coordinate system",
+"texto": {
+"l/0": "O sistema de coordenadas equatoriais é um sistema de coordenadas celestes amplamente utilizado para especificar as posições dos objetos celestes. Pode ser implementado em coordenadas esféricas ou retangulares, ambas definidas por uma origem no centro da Terra, um plano fundamental que consiste na projeção do equador da Terra na esfera celeste (formando o equador celeste), uma direção primária em direção ao equinócio de março e uma convenção destra.",
+"l/1": "A origem no centro da Terra significa que as coordenadas são geocêntricas, isto é, vistas do centro da Terra como se fossem transparentes. O plano fundamental e a direção primária significam que o sistema de coordenadas, enquanto alinhado com o equador e o pólo da Terra, não gira com a Terra, mas permanece relativamente fixo contra as estrelas de fundo. Uma convenção destro significa que as coordenadas aumentam para o norte e para o leste em torno do plano fundamental."
+},
+"pistas": []
+},
+{
+"id": "ethnology",
+"titulo": "Etnologia",
+"secao": "arqueologia",
+"en": "Ethnology",
+"texto": {
+"l/0": "Etnologia (da, significando \"nação\") é um campo acadêmico e disciplina que compara e analisa as características de diferentes povos e as relações entre eles (compare antropologia cultural, social ou sociocultural).",
+"x/0/h": "Disciplina científica",
+"x/0/0": "Comparado à etnografia, o estudo de grupos individuais através do contato direto com a cultura, etnologia leva a pesquisa que etnógrafos compilaram e, em seguida, compara e contrasta culturas diferentes.",
+"x/0/1": "O termo etnologia (etnologia) é creditado a Adam Franz Kollár (1718-1783) que usou e definiu em sua Historiae ivrisqve pvblici Regni Vngariae amenitates, publicado em Viena em 1783, como: \"a ciência das nações e povos, ou, que o estudo de homens instruídos em que eles investigam as origens, línguas, costumes e instituições de várias nações, e finalmente, melhor ordem.\"",
+"x/0/2": "O interesse de Kollár pela diversidade linguística e cultural foi despertado pela situação em seu reino multiétnico e multilíngue nativo da Hungria e suas raízes entre os eslovacos, e pelas mudanças que começaram a surgir após a retirada gradual do Império Otomano nos Balcãs mais distantes.",
+"x/0/3": "Entre os objetivos da etnologia estão a reconstrução da história humana, a formulação de invariantes culturais, como o tabu do incesto e a mudança cultural, e a formulação de generalizações sobre a \"natureza humana\", um conceito que tem sido criticado desde o século XIX por vários filósofos (Hegel, Marx, estruturalismo, etc.). Em algumas partes do mundo, a etnologia se desenvolveu ao longo de caminhos independentes de investigação e doutrina pedagógica, com a antropologia cultural se tornando dominante especialmente nos Estados Unidos, e a antropologia social na Grã-Bretanha. A distinção entre os três termos é cada vez mais desfocada. A etnologia tem sido considerada um campo acadêmico desde o final do século XVIII, especialmente na Europa e às vezes é concebida como qualquer estudo comparativo de grupos humanos.",
+"x/0/4": "A exploração da América no século XV por exploradores europeus teve um papel importante na formulação de novas noções do Ocidente (o mundo ocidental), como a noção do \"Outro\". Este termo foi usado em conjunto com \"selvagens\", que era visto como um brutal bárbaro, ou, alternativamente, como o \"nobre selvagem\". Assim, a civilização se opunha de maneira dualista ao barbárie, uma oposição clássica constitutiva do etnocentrismo ainda mais comumente compartilhado. O progresso da etnologia, por exemplo, com a antropologia estrutural de Claude Lévi-Strauss, levou à crítica de concepções de um progresso linear, ou a pseudo-oposição entre \"sociedades com histórias\" e \"sociedades sem histórias\", julgadas muito dependentes de uma visão limitada da história como constituídas por um crescimento acumulativo.",
+"x/0/5": "Lévi-Strauss muitas vezes se referia ao ensaio de Montaigne sobre canibalismo como um exemplo inicial de etnologia. Lévi-Strauss visava, através de um método estrutural, descobrir invariantes universais na sociedade humana, entre os quais ele acreditava ser o tabu do incesto. No entanto, as reivindicações de tal universalismo cultural têm sido criticadas por vários pensadores sociais do século XIX e 20, incluindo Marx, Nietzsche, Foucault, Derrida, Althusser e Deleuze.",
+"x/0/6": "A escola francesa de etnologia foi particularmente significativa para o desenvolvimento da disciplina, desde o início dos anos 1950. Figuras importantes neste movimento incluíram Lévi-Strauss, Paul Rivet, Marcel Griaule, Germaine Dieterlen e Jean Rouch."
+},
+"pistas": []
+},
+{
+"id": "experiment",
+"titulo": "Experimentar",
+"secao": "ciencias",
+"en": "Experiment",
+"texto": {
+"l/0": "Um experimento é um procedimento realizado para apoiar ou refutar uma hipótese, ou determinar a eficácia ou probabilidade de algo anteriormente não experimentado. Experimentos fornecem informações sobre causa e efeito, demonstrando qual resultado ocorre quando um fator específico é manipulado. As experiências variam muito em objetivo e escala, mas sempre dependem de procedimentos repetíveis e análise lógica dos resultados. Também existem estudos experimentais naturais.",
+"l/1": "Uma criança pode realizar experimentos básicos para entender como as coisas caem no chão, enquanto equipes de cientistas podem levar anos de investigação sistemática para avançar sua compreensão de um fenômeno. Experiências e outros tipos de atividades práticas são muito importantes para o aprendizado dos alunos na sala de aula de ciências. Experimentos podem aumentar as pontuações dos testes e ajudar um aluno a se envolver e se interessar pelo material que está aprendendo, especialmente quando usado ao longo do tempo. Experimentos podem variar de comparações pessoais e informais (por exemplo, provar uma variedade de chocolates para encontrar um favorito), a altamente controlados (por exemplo, testes que exigem aparelhos complexos supervisionados por muitos cientistas que esperam descobrir informações sobre partículas subatômicas). O uso de experimentos varia consideravelmente entre as ciências naturais e humanas.",
+"l/2": "As experiências normalmente incluem controles, que são projetados para minimizar os efeitos de variáveis diferentes da variável independente única. Isso aumenta a confiabilidade dos resultados, muitas vezes através de uma comparação entre as medidas de controle e as outras medições. Controles científicos são parte do método científico. Idealmente, todas as variáveis em um experimento são controladas (responsáveis pelas medições de controle) e nenhuma é descontrolada. Em tal experimento, se todos os controles funcionarem como esperado, é possível concluir que o experimento funciona como pretendido, e que os resultados são devidos ao efeito das variáveis testadas."
+},
+"pistas": []
+},
+{
+"id": "facade",
+"titulo": "Fachada",
+"secao": "ciencias",
+"en": "Façade",
+"texto": {
+"l/0": "Uma fachada ou fachada é a parte da frente ou exterior de um edifício. É um empréstimo dos franceses, que significa \"frontagem\" ou \"cara\".",
+"l/1": "Na arquitetura, a fachada de um edifício é muitas vezes o aspecto mais importante do ponto de vista do design, pois define o tom para o resto do edifício. Do ponto de vista da engenharia, a fachada também é de grande importância devido ao seu impacto na eficiência energética. Para fachadas históricas, muitas regulamentações locais de zoneamento ou outras leis restringem ou até proíbem sua alteração.",
+"l/2": "Fora da arquitetura, \"fachada\" é usada para descrever uma aparência exterior enganosa."
+},
+"pistas": []
+},
+{
+"id": "fog",
+"titulo": "Nevoeiro",
+"secao": "ecologia",
+"en": "Fog",
+"texto": {
+"l/0": "A neblina é um aerossol visível que consiste em pequenas gotas de água ou cristais de gelo mantidos no ar perto da superfície da Terra. A neblina pode ser considerada um tipo de nuvem baixa, geralmente parecida com estratos, e é fortemente influenciada por corpos de água, topografia e condições de vento próximos. Por sua vez, a neblina afeta muitas atividades humanas, como transporte, viagens e guerra. Pesquisas atmosféricas recentes indicam que a neblina também funciona como um ecossistema aquático ativo. As gotículas de neblina abrigam microbiomas onde as bactérias crescem, se dividem e interagem ativamente com a química atmosférica.",
+"l/1": "A neblina aparece quando o vapor de água (água em sua forma gasosa) se condensa. Durante a condensação, moléculas de vapor de água se combinam para fazer pequenas gotas de água que pendem no ar. A névoa do mar, que aparece perto de corpos de água salina, é formada como vapor de água condensa em pedaços de sal. A névoa é semelhante, mas menos transparente que a névoa.",
+"x/0/h": "Definição",
+"x/0/0": "O termo nevoeiro é tipicamente distinto da nuvem mais genérica termo em que a névoa é baixa, e a umidade na névoa é muitas vezes gerada localmente (como a partir de um corpo próximo de água, como um lago ou oceano, ou de solo úmido ou pântanos próximos). Por definição, a neblina reduz a visibilidade para menos de 1 km, enquanto a neblina causa menor prejuízo de visibilidade.",
+"x/1/h": "Formação",
+"x/1/0": "A neblina se forma quando a diferença entre a temperatura do ar e o ponto de orvalho é menor que 2,5 C-mudança. A neblina começa a se formar quando o vapor de água se condensa em pequenas gotas de água que estão suspensas no ar. Alguns exemplos de maneiras pelas quais o vapor de água é condensado incluem a convergência do vento em áreas de movimento ascendente; precipitação ou virga caindo de cima; aquecimento diurno evaporando a água da superfície dos oceanos, corpos d'água ou terra molhada; transpiração de plantas; ar frio ou seco se movendo sobre a água mais quente; e levantando ar sobre as montanhas. O vapor de água normalmente começa a condensar em núcleos de condensação, como poeira, gelo e sal, a fim de formar nuvens. A neblina, como seu primo elevado, é um deck de nuvens estável que tende a se formar quando uma massa de ar estável e fria é presa sob uma massa de ar quente.",
+"x/1/1": "A neblina normalmente ocorre em uma umidade relativa próxima de 100%. Isso ocorre a partir de umidade adicionada no ar, ou queda da temperatura do ar ambiente. No entanto, a névoa pode se formar em umidades mais baixas e às vezes pode falhar em se formar com umidade relativa em 100%. A 100% de umidade relativa, o ar não pode conter umidade adicional, assim o ar ficará supersaturado se umidade adicional for adicionada.",
+"x/1/2": "A neblina geralmente produz precipitação na forma de chuvisco ou neve muito leve. A chuvisco ocorre quando a umidade atinge 100% e as gotículas de nuvens minúsculas começam a se fundir em gotículas maiores. Isso pode ocorrer quando a camada de névoa é levantada e resfriada o suficiente, ou quando é forçadamente comprimido de cima por ar descendente. A chuvisca fica congelando quando a temperatura na superfície cai abaixo do ponto de congelamento.",
+"x/1/3": "A espessura de uma camada de névoa é determinada pela altitude do limite de inversão, que em localidades costeiras ou oceânicas também é o topo da camada marinha, acima da qual a massa de ar é mais quente e seca. O limite de inversão varia sua altitude principalmente em resposta ao peso do ar acima dele, que é medido em termos de pressão atmosférica. A camada marinha, e qualquer banco de neblina que possa conter, será \"esmagado\" quando a pressão estiver alta e, inversamente, pode se expandir para cima quando a pressão acima dela estiver diminuindo.",
+"x/2/h": "Microbioma de neblina e ecologia",
+"x/2/0": "Enquanto a atmosfera é conhecida por transportar microorganismos, pesquisas sobre névoas de radiação terrestre demonstram que as gotículas de nevoeiro servem como um microhabitat ativo. A água da neblina contém concentrações bacterianas semelhantes às dos corpos de água continentais ou marinhos.",
+"x/2/1": "A composição do microbioma de névoa é diferente do microbioma de aerossol seco. É enriquecido com táxons bacterianos específicos, principalmente por espécies de metilobactéria foto-heterotróficas de pigmentação rosa. As bactérias da água de nevoeiro também foram encontradas para aumentar o volume celular e exibir maiores taxas de divisão celular ativa em comparação com aqueles no ar seco, indicando crescimento biológico in situ. Após a dissipação da névoa, a concentração dessas bactérias no aerobioma local pode aumentar em uma média de 45%.",
+"x/3/h": "Tipos",
+"x/3/0": "As neblinas são classificadas em vários tipos com base no processo que as formou.",
+"x/3/1": "A névoa de radiação é formada pelo resfriamento da superfície da Terra e da atmosfera mais baixa após o pôr do sol, em condições claras e calmas. O solo irradia calor absorvido durante o dia, esfriando devido à perda de calor. O solo arrefece, então, o ar adjacente por condução, fazendo com que a temperatura do ar caia e seja mais fria que o ar imediatamente acima dele, uma condição conhecida como inversão. Quando o ar sob a camada de inversão estiver suficientemente úmido e atingir o ponto de orvalho, a névoa se formará. Vento moderado a forte tende a evitar a formação de nevoeiro, circulando o ar e evitando o efeito de resfriamento. É mais provável que a névoa se forme em uma brisa leve, pois a turbulência pode espalhar o ar de superfície resfriado. Isso pode produzir uma camada de névoa com centenas de metros de profundidade, acima da qual o ar permanece quente. Baixa condutividade térmica do solo também contribui para a formação de névoa de radiação, limitando o fluxo ascendente de calor para a superfície e permitindo que o processo de resfriamento radiativo domine. A umidade do solo pode aumentar a umidade logo acima do solo, contribuindo para a formação de neblina. A névoa de radiação ocorre mais frequentemente em terrenos pantanosos e em vales onde o ar frio entra e se acumula no fundo. Geralmente cobre uma área ampla, mas não pode se formar sobre uma superfície de água. A névoa de radiação se forma principalmente à noite, mas a formação geralmente começa no final da tarde. A névoa de radiação é mais espessa logo após o nascer do sol, quando a energia do sol aumenta a turbulência do ar e, portanto, a névoa mais espessa, antes que seja forte o suficiente para evaporar as gotas de névoa no ar aquecido. Durante o verão, dias mais longos significam que a superfície da Terra é aquecida em maior grau e há menos oportunidade para o resfriamento radiativo ocorrer. Além disso, há menos umidade na superfície do solo. A névoa de radiação geralmente ocorre no final do outono e inverno, em condições mais frias com noites mais longas. A névoa de radiação pode persistir o dia todo nos meses de inverno, especialmente em áreas delimitadas por terrenos altos. Um exemplo de nevoeiro de radiação é nevoeiro de tule.",
+"x/3/2": "A névoa do solo é uma névoa que obscurece menos de 60% do céu e não se estende até a base de nenhuma nuvem acima. No entanto, o termo é geralmente um sinônimo de nevoeiro de radiação superficial; em alguns casos, a profundidade da névoa está na ordem de dezenas de centímetros sobre certos tipos de terreno com a ausência de vento.",
+"x/4/h": "Condições de congelamento",
+"x/4/0": "A névoa congelante ocorre quando as gotículas de névoa líquida congelam em superfícies, formando gelo branco macio ou duro. Isso é muito comum no topo das montanhas, que são expostos a nuvens baixas. É equivalente a chuva gelada e essencialmente o mesmo gelo que se forma dentro de um freezer que não é do tipo \"sem gelo\" ou \"sem gelo\". O termo \"nevoeiro congelador\" também pode se referir a névoa onde o vapor de água é super-resfriado, enchendo o ar com pequenos cristais de gelo semelhantes à neve muito leve. Parece que a névoa é \"tangível\", como se pudéssemos \"agarrar um punhado\"."
+},
+"pistas": []
+},
+{
+"id": "gdansk",
+"titulo": "Gdańsk",
+"secao": "paises",
+"en": "Gdańsk",
+"texto": {
+"l/0": "Gdańsk, historicamente conhecida em inglês como Danzig, é uma cidade na costa báltica do norte da Polônia, e a capital da Voivodia Pomeriana. Com uma população de 486.492, é a sexta maior cidade da Polônia e seu principal porto marítimo. Gdańsk fica na foz do rio Motława e está situado na borda sul da Baía de Gdańsk, perto da cidade de Gdynia e da cidade turística de Sopot; estes formam uma área metropolitana chamada Tricity (Trójmiasto), com uma população de aproximadamente 1,5 milhão.",
+"l/1": "Gdańsk foi mencionado pela primeira vez em 997 como parte do Ducado da Polônia, e depois cresceu em uma cidade comercial sob as dinastias Piast e Samboride. Mudando entre o controle polonês e teutônico durante a Idade Média, ele se juntou à Liga Hanseática e, com considerável autonomia, serviu como o principal porto marítimo da Coroa Polonesa e maior cidade até o início do século XVIII. Com as Partições da Polônia, a cidade foi anexada pela Prússia em 1793, e foi integrada ao Império Alemão em 1871. Era uma cidade livre de 1807 a 1814 e de 1920 a 1939. Em 1 de setembro de 1939, foi o local de um confronto militar em Westerplatte, um dos primeiros eventos da Segunda Guerra Mundial. A cidade contemporânea foi moldada por extensas mudanças na fronteira, a fuga e expulsão da população alemã e o reassentamento polonês após 1945. Na década de 1980, Gdańsk foi o berço do sindicato Solidariedade e movimento, que ajudou a precipitar o colapso do comunismo na Europa.",
+"l/2": "A cidade é o lar da Universidade de Gdańsk, da Universidade de Tecnologia de Gdańsk, do Museu Nacional, do Teatro Shakespeare de Gdańsk, do Museu da Segunda Guerra Mundial, da Filarmônica do Báltico Polonês, da Agência Espacial Polonesa e do Centro Europeu de Solidariedade. Entre os marcos históricos mais notáveis de Gda sk estão a Câmara Municipal, o Portão Verde, o Tribunal de Artus, a Fonte de Netuno e a Igreja de Santa Maria, uma das maiores igrejas de tijolos do mundo. A cidade é servida pelo Aeroporto Gdańsk Lech Wałęsa, o terceiro aeroporto mais movimentado do país e o mais importante aeroporto internacional no norte da Polônia.",
+"l/3": "Gdańsk é uma das cidades mais visitadas da Polônia, tendo recebido 4,5 milhões de turistas em 2024, especialmente da Escandinávia e Alemanha. A cidade hospeda a Feira de São Domingos, que remonta a 1260, e é considerada um dos maiores eventos comerciais e culturais da Europa. Em uma pesquisa de qualidade de vida de 2019, Gdańsk ficou em primeiro lugar entre as cidades polonesas. Seu centro histórico foi listado como um dos monumentos nacionais da Polônia. Em 2025, Gdańsk tornou-se uma cidade da literatura da UNESCO.",
+"f/População": "487.371 (6th)",
+"f/Tipo": "Condado da cidade"
+},
+"pistas": []
+},
+{
+"id": "george-harrison",
+"titulo": "George Harrison",
+"secao": "artes",
+"en": "George Harrison",
+"texto": {
+"l/0": "George Harrison (25 de fevereiro de 1943 - 29 de novembro de 2001) foi um músico inglês que alcançou fama internacional com os Beatles, no qual ele inicialmente tocava guitarra e mais tarde adotou instrumentos de ritmo e baixo, órgão e não-ocidental. Conhecido como \"o Beatle silencioso\", Harrison desempenhou um papel significativo na formação da direção musical da banda e estabeleceu uma carreira solo de sucesso, particularmente através de seu interesse em influências musicais orientais.",
+"l/1": "Embora a maioria das músicas da banda foram escritas por John Lennon e Paul McCartney, a maioria dos álbuns dos Beatles continha pelo menos uma composição de Harrison. Estes incluíram \"Taxman\", \"Dentro de você sem você\", \"Enquanto minha guitarra chora suavemente\", \"Algo\" e \"Aqui vem o sol\". As primeiras influências musicais de Harrison incluíram George Formby e Django Reinhardt; influências subsequentes foram Carl Perkins, Chet Atkins e Chuck Berry. Em 1965, ele começou a liderar os Beatles no folk rock através de seu interesse em Bob Dylan e os Byrds, e em direção à música clássica indiana através do uso de instrumentos indianos, como a sitar, que ele havia conhecido no set do filme Help!. Ele tocou sitar em várias músicas dos Beatles, começando com \"Norwegian Wood (This Bird Has Flown)\". Tendo iniciado o abraço da banda à Meditação Transcendental em 1967, ele posteriormente desenvolveu uma associação com o movimento Hare Krishna. O primeiro casamento de Harrison, com Pattie Boyd, modelo, em 1966, terminou em divórcio em 1977. No ano seguinte, casou-se com Olivia Arias, com quem teve um filho, Dhani.",
+"l/2": "Depois que os Beatles se separaram, Harrison lançou o álbum triplo All Things Must Pass, um trabalho aclamado pela crítica que produziu seu single de maior sucesso, \"My Sweet Lord\", e introduziu o som característico de seus esforços solo: a guitarra deslizante. Ele também organizou o Concerto para Bangladesh de 1971 com o músico indiano Ravi Shankar, um precursor para beneficiar concertos como Live Aid. Em seu papel como produtor musical e de cinema, Harrison produziu atos assinados com a gravadora dos Beatles, a Apple, antes de fundar a Dark Horse Records em 1974. Ele co-fundou HandMade Films em 1978, inicialmente para produzir o filme de comédia Monty Python, The Life of Brian (1979).",
+"l/3": "Harrison lançou vários singles e álbuns como um artista solo. Em 1988, ele co-fundou o supergrupo de platina que vendeu os Traveling Wilburys. Um prolífico artista de gravação, ele foi apresentado como guitarrista convidado nas faixas de Badfinger, Ronnie Wood e Billy Preston, e colaborou em músicas e músicas com Dylan, Eric Clapton, Ringo Starr e Tom Petty. A revista Rolling Stone o classificou como o número 31 em sua lista de 2023 dos maiores guitarristas de todos os tempos. Ele é duas vezes Rock and Roll Hall of Fame induzido - como membro dos Beatles em 1988, e postumamente por sua carreira solo em 2004. Um fumante de longa data, Harrison morreu de câncer em 2001 aos 58 anos.",
+"f/Nascimento": "25 de fevereiro de 1943",
+"f/Local de nascimento": "Liverpool, Inglaterra",
+"f/Morte": "29 de novembro de 2001",
+"f/Local da morte": "Los Angeles, Califórnia, EUA",
+"f/Ocupação": "Músico, cantor, compositor, produtor musical e cinematográfico",
+"f/Anos de atividade": "1958–2001",
+"f/Cônjuge": "Pattie Boyd, Olivia Arias"
+},
+"pistas": []
+},
+{
+"id": "health-care",
+"titulo": "Cuidados de saúde",
+"secao": "ciencias",
+"en": "Health care",
+"texto": {
+"l/0": "Cuidados de saúde, ou cuidados de saúde, é a melhoria ou manutenção da saúde através da prevenção, diagnóstico, tratamento, melhoria ou cura de doenças, doenças, lesões e outros problemas físicos e mentais nas pessoas. A assistência médica é entregue por profissionais de saúde e campos de saúde aliados. Medicina, odontologia, farmácia, obstetrícia, enfermagem, optometria, audiologia, psicologia, terapia ocupacional, fisioterapia, treinamento atlético e outras profissões de saúde, todos constituem cuidados de saúde. O termo inclui trabalho feito na prestação de cuidados primários, cuidados secundários, terciários, cuidados de saúde mental e saúde pública.",
+"l/1": "O acesso à assistência médica pode variar entre países, comunidades e indivíduos, influenciados pelas condições sociais e econômicas e políticas de saúde. Prestar serviços de saúde significa \"o uso oportuno de serviços de saúde pessoais para alcançar os melhores resultados possíveis de saúde\". Fatores a considerar em termos de acesso à saúde incluem limitações financeiras (como cobertura de seguro), barreiras geográficas e logísticas (como custos adicionais de transporte e a capacidade de tirar folga do trabalho para usar esses serviços), expectativas socioculturais e limitações pessoais (falta de capacidade de se comunicar com provedores de saúde, baixa alfabetização em saúde, baixa renda). Limitações aos serviços de saúde afetam negativamente o uso de serviços médicos, a eficácia dos tratamentos e o resultado geral (bem-estar, taxas de mortalidade).",
+"l/2": "Os sistemas de saúde são as organizações estabelecidas para atender às necessidades de saúde das populações-alvo. De acordo com a Organização Mundial da Saúde (OMS), um sistema de saúde que funcione bem requer um mecanismo de financiamento, uma força de trabalho bem treinada e adequadamente paga, informações confiáveis sobre as quais basear decisões e políticas e instalações de saúde bem mantidas para fornecer medicamentos e tecnologias de qualidade.",
+"l/3": "Um sistema de saúde eficiente pode contribuir para uma parte significativa da economia, desenvolvimento e industrialização de um país. A saúde é um determinante importante na promoção da saúde física e mental geral e bem-estar das pessoas em todo o mundo. Um exemplo disso foi a erradicação mundial da varíola em 1980, declarada pela OMS, como a primeira doença na história humana a ser eliminada por intervenções deliberadas de cuidados de saúde."
+},
+"pistas": []
+},
+{
+"id": "hiv",
+"titulo": "HIV",
+"secao": "ciencias",
+"en": "HIV",
+"texto": {
+"l/0": "Vírus da imunodeficiência humana (HIVs) são duas espécies de lentivírus (um subgrupo de retrovírus) que infectam humanos. Com o tempo, eles causam síndrome de imunodeficiência adquirida (AIDS), uma condição em que a falha progressiva do sistema imunológico permite que infecções oportunistas e cânceres com risco de vida prosperem. Sem tratamento, o tempo médio de sobrevivência após a infecção pelo HIV é estimado entre 9 e 11 anos, dependendo do subtipo do HIV.",
+"l/1": "Na maioria dos casos, o HIV é uma infecção sexualmente transmissível e é transmitida pelo contato ou transferência de sangue, pré-ejaculação, sêmen e fluidos vaginais. A transmissão não sexual pode ocorrer de uma mãe infectada para o bebê durante a gravidez, durante o parto por exposição ao sangue ou fluido vaginal, e através do leite materno. Dentro desses fluidos corporais, o HIV está presente como partículas de vírus livres e vírus dentro de células imunes infectadas. Pesquisas mostraram (para casais do mesmo sexo e do sexo oposto) que o HIV não é contagioso durante a relação sexual sem preservativo se o parceiro HIV positivo tiver uma carga viral consistentemente indetectável.",
+"l/2": "O HIV infecta células vitais no sistema imunológico humano, como células T auxiliares (especificamente células T CD4 +), macrófagos e células dendríticas. A infecção pelo HIV leva a baixos níveis de células T CD4 + através de uma série de mecanismos, incluindo piroptose de células T infectadas abortivamente, apoptose de células externas não infectadas, morte viral direta de células infectadas e morte de células T CD4 + infectadas por linfócitos citotóxicos CD8 + que reconhecem células infectadas. Quando os números de células T CD4+ diminuem abaixo de um nível crítico, a imunidade mediada por células é perdida, e o corpo se torna progressivamente mais suscetível a infecções oportunistas, levando ao desenvolvimento da AIDS."
+},
+"pistas": []
+},
+{
+"id": "hotel",
+"titulo": "Hotel",
+"secao": "cotidiano",
+"en": "Hotel",
+"texto": {
+"l/0": "Um hotel é um estabelecimento que oferece hospedagem paga em curto prazo. Instalações fornecidas dentro de um quarto de hotel podem variar de um colchão de qualidade modesta em um quarto pequeno a grandes suítes com camas maiores e de alta qualidade, uma cômoda, uma geladeira e outras instalações de cozinha, cadeiras estofadas, uma televisão e banheiros privativos. Hotéis pequenos e de baixo preço podem oferecer apenas os serviços e instalações mais básicos para hóspedes. Hotéis maiores e de preço mais alto podem fornecer instalações adicionais para hóspedes, como piscina, centro de negócios com computadores, impressoras e outros equipamentos de escritório, creches, instalações para conferências e eventos, quadras de tênis ou basquete, ginásio, restaurantes, spa e serviços de função social. Os quartos de hotel são geralmente numerados (ou nomeados em alguns hotéis menores e B&Bs) para permitir que os hóspedes identifiquem seu quarto. Alguns hotéis boutique e de alto padrão têm quartos decorados sob medida. Alguns hotéis oferecem refeições como parte de um arranjo de quarto e pensão.",
+"l/1": "As operações do hotel variam em tamanho, função, complexidade e custo. A maioria dos hotéis e das principais empresas de hospitalidade estabeleceram padrões da indústria para classificar os tipos de hotéis. Uma instalação de serviço completo de luxo oferece amenidades de luxo, acomodações de serviço completo, um restaurante no local e o mais alto nível de serviço personalizado, como um concierge, serviço de quarto e equipe de passar roupa. Os hotéis de serviço completo geralmente contêm instalações de serviço completo de alto nível com muitas acomodações de serviço completo, um restaurante de serviço completo no local e uma variedade de amenidades no local. Hotéis boutique são pequenos hotéis independentes, não-marcas que muitas vezes contêm instalações de luxo. Pequenos e médios estabelecimentos hoteleiros oferecem uma quantidade limitada de comodidades no local. Hotéis econômicos são estabelecimentos de pequeno e médio porte que oferecem acomodações básicas com poucos ou nenhum serviço. Os hotéis de estadia prolongada são hotéis de pequeno e médio porte que oferecem acomodações de serviço completo de longo prazo em comparação com um hotel tradicional.",
+"l/2": "O precursor do hotel moderno foi a pousada da Europa medieval. Por um período de cerca de 200 anos a partir de meados do século XVII, as pousadas de treinamento serviram como um lugar para hospedagem para viajantes de ônibus. Estalagens começaram a atender a clientes mais ricos em meados do século XVIII. Um dos primeiros hotéis em sentido moderno foi inaugurado em Exeter em 1768. Hotéis proliferaram por toda a Europa Ocidental e América do Norte no início do século XIX, e hotéis de luxo começaram a surgir no final do século XIX, particularmente nos Estados Unidos. A maioria dos estabelecimentos hoteleiros é administrada por um gerente geral que serve como diretor executivo (muitas vezes referido como o \"gerente hoteleiro\"), chefes de departamento que supervisionam vários departamentos dentro de um hotel (por exemplo, serviço de alimentação), gerentes intermediários, funcionários administrativos e supervisores de nível de linha. O mapa organizacional e o volume de cargos e hierarquia variam de acordo com o tamanho, a função e a classe do hotel, e muitas vezes é determinado pela propriedade do hotel e pelas empresas de gestão."
+},
+"pistas": []
+},
+{
+"id": "human-migration",
+"titulo": "Migração humana",
+"secao": "economia",
+"en": "Human migration",
+"texto": {
+"l/0": "Migração humana é o movimento de pessoas de um lugar para outro, com a intenção de se estabelecer, permanente ou temporariamente, em um novo local (região geográfica). O movimento ocorre frequentemente a longas distâncias e de um país para outro (migração externa), mas a migração interna (dentro de um único país) é a forma dominante de migração humana globalmente.",
+"l/1": "A migração é frequentemente associada a um melhor capital humano, tanto a nível individual quanto doméstico, e com melhor acesso às redes de migração, facilitando um possível segundo movimento. Tem um alto potencial para melhorar o desenvolvimento humano, e alguns estudos confirmam que a migração é a rota mais direta para sair da pobreza. A idade também é importante para o trabalho e a migração não-trabalho. As pessoas podem migrar como indivíduos, em unidades familiares ou em grandes grupos. Existem quatro formas principais de migração: invasão, conquista, colonização e emigração/imigração.",
+"l/2": "Pessoas que se mudam de casa devido a deslocamento forçado (como um desastre natural ou perturbação civil) podem ser descritas como pessoas deslocadas ou, se permanecerem no país de origem, pessoas deslocadas internamente. Pessoas que fogem para um país diferente devido a perseguição política, religiosa ou de outros tipos em seu país de origem podem formalmente pedir abrigo no país de acolhimento. Essas pessoas são comumente referidas como requerentes de asilo. Se o pedido for aprovado, a classificação legal deles muda para a dos refugiados."
+},
+"pistas": []
+},
+{
+"id": "hypnosis",
+"titulo": "Hipnose",
+"secao": "ideias",
+"en": "Hypnosis",
+"texto": {
+"l/0": "A hipnose é uma condição humana que envolve atenção focada (a hipótese de atenção seletiva / desatenção seletiva, SASI), redução da consciência periférica e uma capacidade aprimorada de responder a sugestões.",
+"l/1": "Há teorias concorrentes explicando hipnose e fenômenos relacionados. Teorias de estados alterados vêem a hipnose como um estado alterado de mente ou transe, marcado por um nível de consciência diferente do estado comum de consciência. Em contraste, teorias não estatais vêem a hipnose como, de várias formas, um tipo de efeito placebo, uma redefinição de uma interação com um terapeuta ou uma forma de representação imaginativa.",
+"l/2": "Durante a hipnose, diz-se que uma pessoa tem foco e concentração elevados e uma resposta aumentada às sugestões. A hipnose geralmente começa com uma indução hipnótica envolvendo uma série de instruções preliminares e sugestões. O uso da hipnose para fins terapêuticos é referido como \"hipnoterapia\", enquanto seu uso como forma de entretenimento para uma audiência é conhecido como \"hipnose de estágio\", uma forma de mentalismo.",
+"l/3": "O uso da hipnose como forma de terapia para recuperar e integrar trauma precoce é controverso dentro da corrente científica. Pesquisas indicam que hipnotizar um indivíduo pode ajudar na formação de falsas memórias. Hipnose médica é muitas vezes considerada pseudociência ou charlatanismo.",
+"l/4": "Uma pessoa que pratica hipnose é chamada de hipnotizador."
+},
+"pistas": []
+},
+{
+"id": "idealism",
+"titulo": "Idealismo",
+"secao": "ideias",
+"en": "Idealism",
+"texto": {
+"l/0": "Idealismo na filosofia, também conhecido como idealismo filosófico ou idealismo metafísico, é o conjunto de perspectivas metafísicas afirmando que, mais fundamentalmente, consciência ou espírito são equivalentes ao tipo mais elevado de realidade ou têm a maior pretensão de ser considerado \"real\". Porque existem diferentes tipos de idealismo, é difícil definir o termo uniformemente.",
+"l/1": "A filosofia indiana contém algumas das primeiras defesas do idealismo, como em Vedanta e em Shaiva Pratyabhijña. Esses sistemas de pensamento defendem uma consciência que permeia tudo como a verdadeira natureza e fundamento da realidade. Idealismo também é encontrado em alguns fluxos do Budismo Mahayana, como na escola Yogācāra, que defendia um \"somente mente\" Filosofia sobre uma análise da experiência subjetiva. No Ocidente, o idealismo remonta a Platão na Grécia antiga, que propôs que as ideias absolutas, imutáveis e intemporais constituem a forma mais elevada da realidade: o idealismo platônico. Isso foi revivido e transformado no início do período moderno pelos argumentos de Immanuel Kant de que nosso conhecimento da realidade é completamente baseado em estruturas mentais: idealismo transcendental.",
+"l/2": "Epistemológicamente, o idealismo é acompanhado por uma rejeição da possibilidade de saber a existência de qualquer coisa independente da mente. Ontologicamente, o idealismo afirma que a existência de todas as coisas depende da mente; assim, o idealismo ontológico rejeita as perspectivas do fisicalismo e do dualismo. Em contraste com o materialismo, o idealismo afirma a primazia da consciência como a origem e pré-requisito de todos os fenômenos.",
+"l/3": "Em alguns contextos, o idealismo é contrastado com o realismo. O idealismo foi atacado por defensores da filosofia analítica, como G. E. Moore e Bertrand Russell, mas seus críticos também incluíram os novos realistas e marxistas. No entanto, muitos aspectos e paradigmas do idealismo ainda têm uma grande influência na filosofia subsequente."
+},
+"pistas": []
+},
+{
+"id": "inner-mongolia",
+"titulo": "Mongólia Interior",
+"secao": "paises",
+"en": "Inner Mongolia",
+"texto": {
+"l/0": "Mongólia Interior, oficialmente Região Autônoma da Mongólia Interior (IMAR), é uma região autônoma da China. Sua fronteira inclui dois terços do comprimento da fronteira da China com o país da Mongólia, bem como uma pequena seção com a Rússia (Zabaykalsky Krai). Sua capital é Hohhot; outras grandes cidades incluem Baotou, Chifeng, Tongliao e Ordos.",
+"l/1": "A região autônoma foi estabelecida em 1947, incorporando as áreas das antigas províncias da República da China de Suiyuan, Chahar, Rehe, Liaobei e Xing'an, juntamente com as partes do norte de Gansu e Ningxia.",
+"l/2": "Sua área faz dela a terceira maior subdivisão administrativa chinesa, constituindo aproximadamente 12% da área total da China. Devido ao seu longo período de leste a oeste, a Mongólia Interior está geograficamente dividida em divisões leste e oeste. A divisão oriental é frequentemente incluída no nordeste da China (Dongbei), com grandes cidades, incluindo Tongliao, Chifeng, Hailar e Ulanhot. A divisão ocidental está incluída no norte da China, com grandes cidades, incluindo Baotou e Hohhot. Ele registrou uma população de 24.706.321 no censo de 2010, representando 1,84% da população total da China continental. A Mongólia Interior é a 23a divisão mais populosa do país. Os chineses Han compõem a maioria da população da região; os mongóis constituem uma minoria significativa com mais de 4 milhões de pessoas, tornando-se a maior população mongol do mundo (maior que a da Mongólia do país). A Mongólia Interior é uma das províncias mais desenvolvidas economicamente na China, com PIB anual per capita em US$ 14.343 (2022), classificada em 8o lugar no país. A partir de 2021, o mandarim é a única língua oficial da região. Na região, o mongol é escrito no alfabeto tradicional mongol, ao contrário do alfabeto cirílico mongol, que é usado ao lado do alfabeto tradicional no país da Mongólia (anteriormente descrito como Mongólia Exterior)."
+},
+"pistas": []
+},
+{
+"id": "international-court-of-justice",
+"titulo": "Tribunal Internacional de Justiça",
+"secao": "economia",
+"en": "International Court of Justice",
+"texto": {
+"l/0": "O Tribunal Internacional de Justiça (CIJ), ou coloquialmente o Tribunal Mundial, é o principal órgão judicial das Nações Unidas (ONU). Resolve disputas legais submetidas pelos Estados e fornece pareceres consultivos sobre questões legais encaminhadas por outros órgãos da ONU e agências especializadas. O Tribunal Internacional de Justiça é o único tribunal internacional que julga disputas gerais entre países, com suas decisões e opiniões servindo como fontes primárias do direito internacional. É um dos seis principais órgãos das Nações Unidas.",
+"l/1": "Estabelecida em junho de 1945 pela Carta das Nações Unidas, a corte começou a trabalhar em abril de 1946. É o sucessor do Tribunal Permanente de Justiça Internacional (PCIJ), que foi estabelecido pela Liga das Nações em 1920. Seu estatuto de fundação é parte integrante da Carta da ONU e se baseia fortemente no de seu antecessor. Todos os estados membros da ONU são automaticamente partes do Estatuto da CIJ. No entanto, a jurisdição do tribunal em casos contenciosos é fundada com o consentimento dos estados partes em uma disputa, que pode ser dada através de acordos especiais ou declarações que aceitam a jurisdição obrigatória do tribunal.",
+"l/2": "O tribunal é composto por um painel de 15 juízes eleitos pela Assembleia Geral da ONU e pelo Conselho de Segurança para mandatos de nove anos. A composição do banco é necessária para representar as \"principais formas de civilização e os principais sistemas jurídicos do mundo\", e não há dois juízes podem ser nacionais do mesmo país. O ICJ está sentado no Palácio da Paz em Haia, Holanda, tornando-se o único órgão principal da ONU não localizado em Nova York. Suas línguas oficiais de trabalho são inglês e francês.",
+"l/3": "Desde que o primeiro caso foi apresentado em 1947, o tribunal já recebeu 201 casos em setembro de 2025. Embora seus julgamentos sejam vinculativos para as partes e finais, o ICJ não possui nenhum mecanismo formal de execução. A aplicação de suas decisões é, em última análise, uma questão política para o Conselho de Segurança da ONU, onde está sujeito ao poder de veto dos cinco membros permanentes.",
+"f/Local": "Haia, Holanda"
+},
+"pistas": []
+},
+{
+"id": "international-organization-for-standardization",
+"titulo": "Organização Internacional para Padronização",
+"secao": "economia",
+"en": "International Organization for Standardization",
+"texto": {
+"l/0": "A Organização Internacional de Normalização (ISO), (a pronúncia oficial preferida do nome organizacional é:) é uma organização independente, não governamental, internacional de desenvolvimento de padrões composta por representantes das organizações nacionais de padrões dos países membros.",
+"l/1": "Os requisitos de adesão são dados no artigo 3o dos Estatutos da ISO.",
+"l/2": "A ISO foi fundada em 23 de fevereiro de 1947, e publicou mais de 26.116 padrões internacionais, cobrindo quase todos os aspectos da tecnologia e da fabricação. Tem mais de 849 comitês técnicos (TCs) e subcomitês (SCs) para cuidar do desenvolvimento de padrões.",
+"l/3": "A organização desenvolve e publica normas internacionais em áreas técnicas e não técnicas, incluindo tudo, desde produtos manufaturados e tecnologia até segurança alimentar, transporte, TI, agricultura e saúde. Tópicos mais especializados, como engenharia elétrica e eletrônica, são tratados pela Comissão Eletrotécnica Internacional. Está sediada em Vernier, Suíça. As três línguas oficiais da ISO são o inglês, o francês e o russo.",
+"x/0/h": "Nome e abreviaturas",
+"x/0/0": "A Organização Internacional de Normalização em francês é a Organização Internacional de Normalização e em russo, é é é é é.",
+"x/1/h": "História",
+"x/1/0": "Em outubro de 1946, delegados da ISA e do UNSCC de 25 países se reuniram em Londres e concordaram em unir forças para criar a Organização Internacional para Padronização. A organização iniciou oficialmente suas operações em 23 de fevereiro de 1947.",
+"x/2/h": "Estrutura e organização",
+"x/2/0": "A ISO é uma organização voluntária cujos membros são autoridades reconhecidas em padrões, cada um representando um país. Os membros se reúnem anualmente em uma Assembleia Geral para discutir os objetivos estratégicos da ISO. A organização é coordenada por um secretariado central, com sede em Vernier, no Cantão de Genebra.",
+"f/Sede": "Vernier, Suíça",
+"f/Tipo": "Organização não governamental"
+},
+"pistas": [
+"restos_codigo_lixo:  em francês é a Organização Internacional de Normalização e em russo, é é é é é."
+]
+},
+{
+"id": "johannes-kepler",
+"titulo": "Johannes Kepler",
+"secao": "ciencias",
+"en": "Johannes Kepler",
+"texto": {
+"l/0": "Johannes Kepler (27 de dezembro de 1571 - 15 de novembro de 1630) foi um polímata alemão que foi astrônomo, matemático, astrólogo, filósofo natural e teórico da música. Ele é uma figura-chave na Revolução Científica do século XVII, mais conhecido por suas leis do movimento planetário, e seus livros Astronomia nova, Harmonice Mundi, e Epitome Astronomiae Copernicanae. A variedade e o impacto de seu trabalho fizeram de Kepler um dos fundadores e pais da astronomia moderna, o método científico, a ciência natural e a ciência moderna. Ele foi descrito como o \"pai da ficção científica\" por seu romance Somnium.",
+"l/1": "Kepler era professor de matemática em uma escola de seminário em Graz, onde se tornou associado do príncipe Hans Ulrich von Eggenberg. Mais tarde, tornou-se assistente do astrônomo Tycho Brahe em Praga, e eventualmente o matemático imperial do imperador Rudolf II e seus dois sucessores Matthias e Ferdinand II. Ele também ensinou matemática em Linz, e foi conselheiro do General Wallenstein.",
+"l/2": "Kepler viveu numa era em que não havia distinção clara entre astronomia e astrologia, mas havia uma forte divisão entre astronomia (um ramo da matemática dentro das artes liberais) e física (um ramo da filosofia natural). Kepler também incorporou argumentos religiosos e raciocínio em seu trabalho, motivado pela convicção religiosa e crença de que Deus criou o mundo de acordo com um plano inteligível que é acessível através da luz natural da razão. Kepler descreveu sua nova astronomia como \"física celestial\", como \"uma excursão à metafísica de Aristóteles\", e como \"um suplemento à \"Sobre os Céus\" de Aristóteles, transformando a antiga tradição da cosmologia física, tratando a astronomia como parte de uma física matemática universal. Além disso, ele fez um trabalho fundamental no campo da óptica, sendo nomeado o pai da óptica moderna, em particular por sua Astronomiae pars optica. Ele também inventou uma versão melhorada do telescópio refrator, o telescópio Kepleriano, que se tornou a base do telescópio refrator moderno, enquanto também melhorou o projeto do telescópio por Galileu Galilei, que mencionou as descobertas de Kepler em seu trabalho. Ele postulou a conjectura de Kepler. Kepler influenciou Isaac Newton, fornecendo uma das bases para sua teoria da gravitação universal.",
+"f/Nascimento": "27 de dezembro de 1571",
+"f/Local de nascimento": "Cidade Imperial Livre de Weil der Stadt, Sacro Império Romano",
+"f/Morte": "15 de novembro de 1630",
+"f/Local da morte": "Cidade Imperial Livre de Regensburg, Sacro Império Romano",
+"f/Conhecido por": "As leis de Kepler do movimento planetário, conjectura de Kepler, equação de Kepler, Tabelas Rudolphinas",
+"f/Área": "Astronomia, astrologia, matemática, filosofia natural"
+},
+"pistas": [
+"eventualmente: Mais tarde, tornou-se assistente do astrônomo Tycho Brahe em Praga, e eventualmente o matemático imperial do imperador R"
+]
+},
+{
+"id": "kosovo",
+"titulo": "Kosovo",
+"secao": "paises",
+"en": "Kosovo",
+"texto": {
+"l/0": "Kosovo, oficialmente República do Kosovo, é um país sem litoral no sudeste da Europa com reconhecimento diplomático parcial. Faz fronteira com a Albânia, a sudoeste, Montenegro, a oeste, Sérvia, a norte e leste, e Macedônia do Norte, a sudeste. Abrange uma área de e tem uma população de quase 1,6 milhões, dos quais a grande maioria (aproximadamente 92%) são albaneses étnicos. Kosovo tem um terreno variado, com planícies altas, juntamente com colinas e montanhas, alguns dos quais têm uma altitude mais. Seu clima é principalmente continental, com algumas influências mediterrâneas e alpinas. A capital e cidade mais populosa do Kosovo é Pristina; outras grandes cidades e áreas urbanas incluem Prizren, Ferizaj, Gjilan e Peja.",
+"l/1": "Kosovo formou o território central dos Dardani, um povo Ilírio, atestado em fontes clássicas do século IV aC. Os Dardani estabeleceram o Reino de Dardania, com seu centro político e cultural provavelmente localizado perto do atual Lipjan (antigo Ulpiana). O reino foi incorporado ao Império Romano no século I a.C.; mais tarde, no século III d.C., foi transformado em uma província romana separada. Durante o período bizantino, a região foi eventualmente organizada como parte do Tema da Dardânia e permaneceu sob controle imperial, enfrentando migrações eslavas nos séculos VI e VII dC. O controle mudou entre os bizantinos e o Primeiro Império Búlgaro. No século XIII, Kosovo tornou-se parte integrante do estado medieval sérvio e do estabelecimento do Patriarcado sérvio. A expansão otomana nos Balcãs no final dos séculos XIV e XV levou ao declínio e queda do Império Sérvio; a Batalha do Kosovo de 1389, na qual uma coalizão liderada pela Sérvia de várias etnias lutou contra o Império Otomano, é considerada um dos momentos decisivos.",
+"l/2": "Várias dinastias, principalmente os Brankovich, governaram Kosovo durante a maior parte do período após a batalha. O Império Otomano conquistou totalmente o Kosovo após a Segunda Batalha do Kosovo, governando por quase cinco séculos até 1912. Kosovo foi o centro do Renascimento albanês e experimentou as revoltas albanesas de 1910 e 1912. Após as Guerras dos Balcãs (1912-1913), foi cedido ao Reino da Sérvia, e após a Segunda Guerra Mundial, tornou-se uma província autônoma dentro da Iugoslávia. As tensões entre as comunidades albanesa e sérvia do Kosovo ferveram durante o século XX e ocasionalmente irromperam em grande violência, culminando na Guerra do Kosovo de 1998 e 1999, que resultou na retirada do Exército Iugoslavo e no estabelecimento da Missão de Administração Interina das Nações Unidas no Kosovo.",
+"l/3": "Kosovo declarou unilateralmente sua independência da Sérvia em 17 de fevereiro de 2008 e desde então ganhou reconhecimento diplomático por pelo menos 110 Estados membros das Nações Unidas. A Sérvia não reconhece oficialmente o Kosovo como um Estado soberano e continua a reivindicá-lo como sua Província Autônoma constituinte do Kosovo e Metohija; no entanto, aceita a autoridade governamental das instituições do Kosovo como parte do Acordo de Bruxelas de 2013.",
+"l/4": "Kosovo é um país em desenvolvimento com uma economia de renda média-alta. Ele tem experimentado um crescimento econômico significativo ao longo da última década, medido por instituições financeiras internacionais, desde o início da crise financeira de 2008. Kosovo é membro do Fundo Monetário Internacional, do Grupo do Banco Mundial, do Banco Europeu para a Reconstrução e Desenvolvimento, da Comissão de Veneza e do Comitê Olímpico Internacional, e tem pedido para ser membro do Conselho da Europa, da UNESCO e da Interpol, bem como status de observador na Organização de Cooperação Islâmica. Em dezembro de 2022, Kosovo apresentou um pedido formal para se tornar um membro da União Europeia.",
+"f/Capital": "Pristina",
+"f/Maior cidade": "capital",
+"f/Línguas oficiais": "Albanês, sérvio",
+"f/População": "1,585,566",
+"f/Área (km²)": "10,887",
+"f/Moeda": "Euro (é)",
+"f/Fundação": "1455"
+},
+"pistas": [
+"eventualmente:  província romana separada. Durante o período bizantino, a região foi eventualmente organizada como parte do Tema da Dar"
+]
+},
+{
+"id": "krill",
+"titulo": "Krill",
+"secao": "animais",
+"en": "Krill",
+"texto": {
+"l/0": "Krill (Euphausiids) (: krill) são pequenos crustáceos exclusivamente marinhos da ordem Euphausiacea, encontrados em todos os oceanos do mundo. O nome \"krill\" vem da palavra norueguesa krill, que significa \"pequenos peixes\", que também é muitas vezes atribuído a espécies de peixes.",
+"l/1": "Krill é considerado uma importante conexão trófica perto do fundo da cadeia alimentar. Eles se alimentam de fitoplâncton e, em menor grau, zooplâncton, e também são a principal fonte de alimento para muitos animais maiores. No Oceano Antártico, uma espécie, o krill antártico, compõe uma biomassa estimada em cerca de 379 milhões de toneladas (418 milhões de toneladas), tornando-se uma das espécies com a maior biomassa total. Mais da metade dessa biomassa é consumida por baleias, focas, pinguins, aves marinhas, lulas e peixes a cada ano. A maioria das espécies de krill exibe grandes migrações verticais diárias, fornecendo alimento para predadores perto da superfície à noite e em águas mais profundas durante o dia.",
+"l/2": "Krill é pescado comercialmente no Oceano Antártico e nas águas ao redor do Japão. A colheita global total equivale a anualmente, principalmente do Mar da Escócia. A maioria das capturas de krill é usada para aquacultura e aquário, como isca na pesca esportiva, ou na indústria farmacêutica. Krill também é usado para consumo humano em vários países. Eles são conhecidos como no Japão, enquanto nas Filipinas eles são chamados de alamang e são usados para fazer uma pasta salgada chamada bagoong.",
+"l/3": "Krill também é o principal alimento para baleias-baleia, incluindo a baleia azul.",
+"f/Nome científico": "Euphausiacea"
+},
+"pistas": []
+},
+{
+"id": "mamiferos-marinhos",
+"titulo": "Mamíferos marinhos",
+"secao": "animais",
+"en": "Marine mammal",
+"texto": {
+"l/0": "Mamíferos marinhos são mamíferos que dependem de ecossistemas marinhos para sua existência. Eles incluem animais como cetáceos, pinípedes, sirenianos, lontras marinhas, lontras marinhas e ursos polares. Eles são um grupo informal, unificados apenas pela sua dependência de ambientes marinhos para alimentação e sobrevivência.",
+"l/1": "A adaptação dos mamíferos marinhos a um estilo de vida aquático varia consideravelmente entre as espécies. Tanto os cetáceos quanto os sirenianos são totalmente aquáticos e, portanto, são moradores de água obrigatórios. Pinípedes são semi-aquáticos, passam a maior parte do tempo na água, mas precisam voltar para a terra para atividades importantes, como acasalamento, reprodução e muda. As lontras marinhas tendem a viver em florestas de algas e estuários. Em contraste, o urso polar é principalmente terrestre e só vai para a água em ocasiões de necessidade, e são, portanto, muito menos adaptados à vida aquática. As dietas dos mamíferos marinhos variam consideravelmente também; alguns comem zooplâncton, outros comem peixe, lula, marisco ou capim-marinho, e alguns comem outros mamíferos. Enquanto o número de mamíferos marinhos é pequeno em comparação com os encontrados em terra, seus papéis em vários ecossistemas são grandes, especialmente no que diz respeito à manutenção dos ecossistemas marinhos, através de processos, incluindo a regulação das populações de presas. Este papel na manutenção dos ecossistemas os torna particularmente preocupantes, já que 23% das espécies de mamíferos marinhos estão atualmente ameaçadas.",
+"l/2": "Os mamíferos marinhos foram caçados pela primeira vez por povos aborígenes por comida e outros recursos. Muitos também foram alvo da indústria comercial, levando a um declínio acentuado em todas as populações de espécies exploradas, como baleias e focas. A caça comercial levou à extinção da vaca-do-mar Steller, do mar mink, do leão-marinho japonês e do monge-marinho-do-caribe, e possivelmente do Baiji. Depois que a caça comercial terminou, algumas espécies, como a baleia cinzenta e o selo do elefante do norte, se recuperaram em números; inversamente, outras espécies, como a baleia-direita do Atlântico Norte, estão criticamente ameaçadas. Além de serem caçados, os mamíferos marinhos podem ser mortos como capturas acessórias da pesca, onde, por exemplo, podem se envolver em redes e se afogar ou morrer de fome. O aumento do tráfego oceânico causa colisões entre embarcações oceânicas rápidas e grandes mamíferos marinhos. A degradação do habitat também ameaça os mamíferos marinhos e sua capacidade de encontrar e pegar alimentos. A poluição sonora, por exemplo, pode afetar negativamente a ecolocalização de mamíferos, e os efeitos contínuos do aquecimento global degradam os ambientes árticos."
+},
+"pistas": []
+},
+{
+"id": "marsupial",
+"titulo": "Marsupial",
+"secao": "animais",
+"en": "Marsupial",
+"texto": {
+"l/0": "Marsupiais são um grupo diversificado de mamíferos pertencentes à infraclasse Marsupialia. São encontrados na Australásia, Wallacea e nas Américas. Uma das características únicas dos marsupiais é a estratégia reprodutiva: os jovens nascem em um estado relativamente subdesenvolvido e depois são nutridos dentro de uma bolsa no abdômen de sua mãe. Marsupiais distantes abrangem muitas espécies, incluindo cangurus, coalas, gambás, gambás, demônios da Tasmânia, vombats, wallabies e bandicoots.",
+"l/1": "Marsupiais constituem um clado derivado do último ancestral comum da Metateria existente, que abrange todos os mamíferos mais intimamente relacionados aos marsupiais do que às placentas. A divisão evolutiva entre placentários e marsupiais ocorreu 125-160 milhões de anos atrás no período Jurássico Médio-Crítico.",
+"l/2": "Atualmente, cerca de 70% das 334 espécies marsupiais existentes estão concentradas no continente australiano, incluindo a Austrália continental, Tasmânia, Nova Guiné e ilhas próximas. Os 30% restantes estão distribuídos pelas Américas, principalmente na América do Sul, com treze espécies na América Central e uma única espécie, o gambá da Virgínia, habitando a América do Norte ao norte do México. Os tamanhos marsupiais variam de alguns gramas na planigale de cauda longa, a várias toneladas no extinto Diprotodon.",
+"l/3": "A palavra marsupial vem do marsupium, o termo técnico para a bolsa abdominal. Por sua vez, é emprestado do latim e, finalmente, do grego antigo, que significa \"pouch\".",
+"f/Nome científico": "Marsupialia"
+},
+"pistas": []
+},
+{
+"id": "masonry",
+"titulo": "Alvenaria",
+"secao": "ciencias",
+"en": "Masonry",
+"texto": {
+"l/0": "A Maçonaria é a arte de construir uma estrutura com pedra, tijolo, concreto ou material similar, incluindo argamassa reboco, que são muitas vezes colocados em, amarrados e colados juntos por argamassa. O termo alvenaria também pode se referir às próprias unidades de construção (pedras, tijolos, blocos de concreto, etc.).",
+"l/1": "Os materiais comuns de construção de alvenaria são tijolos e pedra de construção; rochas como granito, mármore e calcário; pedra fundida, blocos de concreto, blocos de vidro e adobe. A Maçonaria é geralmente uma forma de construção altamente durável. No entanto, os materiais usados, a qualidade da argamassa e da obra, e o padrão em que as unidades são montadas podem afetar substancialmente a durabilidade da construção geral da alvenaria.",
+"l/2": "Uma pessoa que constrói alvenaria é chamada de pedreiro ou pedreiro, ou em alguns lugares coloquialmente um \"brickie\". Ambos são classificados como comércios de construção."
+},
+"pistas": []
+},
+{
+"id": "metallicity",
+"titulo": "Metalicidade",
+"secao": "ciencias",
+"en": "Metallicity",
+"texto": {
+"l/0": "Em astronomia, metalicidade é a abundância de elementos presentes em um objeto que é mais pesado que hidrogênio e hélio. A maior parte da matéria normal atualmente detectável (ou seja, não escura) no universo é hidrogênio ou hélio, e os astrônomos usam a palavra metais como uma abreviação conveniente para todos os elementos, exceto hidrogênio e hélio. Este uso de palavras é distinto da definição química ou física convencional de um metal como um elemento condutor elétrico. Estrelas e nebulosas com abundância relativamente alta de elementos mais pesados são chamadas de ricas em metal em discussões de metalicidade, mesmo que muitos desses elementos sejam chamados de não-metais em química.",
+"l/1": "A presença de elementos mais pesados é o resultado da nucleossíntese estelar. A maioria dos elementos que são mais pesados que o hidrogênio e o hélio no Universo são formados nos núcleos das estrelas à medida que evoluem. Com o tempo, os ventos estelares e as supernovas depositam esses metais mais pesados no ambiente circundante, o que enriquece o meio interestelar e fornece material para o nascimento de novas estrelas. Gerações mais antigas de estrelas formaram-se em um estágio inicial pobre em metal do Universo, então segue-se que elas têm metalicidades menores do que as gerações mais jovens de estrelas que se formaram em um Universo mais rico em metal.",
+"l/2": "A metalicidade de uma estrela é mais frequentemente expressa em termos de [Fe/H], o que representa a relação logarítmica de ferro para hidrogênio em relação ao valor do Sol. Há várias razões que compõem por que esta escala se tornou adotada como padrão: a abundância de ferro em uma galáxia aumenta aproximadamente linearmente com o tempo através de sucessivas gerações de nucleossíntese estelar e enriquecimento de supernovas, o ferro tem um espectro rico que cria centenas de linhas de calibração em toda a faixa óptica, tornando as linhas de ferro extremamente proeminentes ao mapear o espectro solar e, finalmente, o ferro foi reconhecido como o elemento de referência padrão em meados do século XX, devido à confiabilidade que poderia ser medida, hoje."
+},
+"pistas": []
+},
+{
+"id": "modern-english",
+"titulo": "Inglês moderno",
+"secao": "ideias",
+"en": "Modern English",
+"texto": {
+"l/0": "O inglês moderno, às vezes chamado de Novo Inglês (NE) ou Inglês atual (PDE) em oposição ao inglês médio e antigo, é a forma da língua inglesa que tem sido falada desde a Grande Mudança Vogal na Inglaterra, que começou no final do século XIV e foi concluída no século XVII.",
+"l/1": "Com algumas diferenças de vocabulário, textos que datam do início do século XVII, como as obras de William Shakespeare e da Bíblia King James, são considerados Inglês Moderno, ou mais especificamente, Inglês Moderno ou Inglês Elizabethano. Através da colonização, o Império Britânico espalhou o inglês para muitas regiões do mundo, como a Anglo-América, o subcontinente indiano, África, Austrália e Nova Zelândia.",
+"l/2": "O inglês moderno tem muitos dialetos falados em muitos países do mundo, às vezes coletivamente referidos como o mundo de língua inglesa. Esses dialetos incluem inglês americano, australiano, britânico (contendo inglês anglo-inglês, inglês escocês e inglês galês), canadense, neozelandês, caribenho, hiberno-inglês (incluindo inglês Ulster), indiano, cingalês, paquistanês, nigeriano, filipino, cingapuriano e inglês sul-africano.",
+"l/3": "De acordo com o Ethnologue, há quase um bilhão de falantes de inglês como primeira ou segunda língua. O inglês é falado como primeira ou segunda língua em muitos países, com a maioria dos falantes nativos sendo nos Estados Unidos, Reino Unido, Austrália, Canadá, Nova Zelândia e Irlanda. \"tem mais falantes não nativos do que qualquer outra língua, está mais amplamente dispersa em todo o mundo e é usada para mais propósitos do que qualquer outra língua\". Seu grande número de falantes, além de sua presença mundial, fizeram do inglês uma língua comum (língua franca) \"das companhias aéreas, do mar e do transporte marítimo, da tecnologia da computação, da ciência e, de fato, da comunicação (global) em geral\".",
+"f/Região": "Mundo de língua inglesa"
+},
+"pistas": []
+},
+{
+"id": "moscow-state-university",
+"titulo": "Universidade Estatal de Moscou",
+"secao": "cotidiano",
+"en": "Moscow State University",
+"texto": {
+"l/0": "A Universidade Estatal de Moscou (MSU), oficialmente M. V. Lomonosov Universidade Estatal de Moscou, é uma universidade pública de pesquisa em Moscou, Rússia. A universidade inclui 15 institutos de pesquisa, 43 faculdades, mais de 300 departamentos e seis filiais. Os ex-alunos da universidade incluem líderes anteriores da União Soviética e outros governos. A partir de 2019, 13 ganhadores do Prêmio Nobel, 6 vencedores da Medalha Fields e 1 vencedor do Prêmio Turing eram afiliados à universidade.",
+"x/0/h": "Universidade Imperial de Moscou",
+"x/0/0": "Ivan Shuvalov e Mikhail Lomonosov promoveram a ideia de uma universidade em Moscou, e a imperatriz russa Elizabeth decretou sua criação.",
+"x/0/1": "As primeiras palestras foram dadas. Universidade Estadual de São Petersburgo e MSU cada um reivindica ser a universidade mais antiga da Rússia. Embora a Universidade Estatal de Moscou tenha sido fundada em 1755, São Petersburgo, que tem uma existência contínua como uma \"universidade\" desde 1819, vê-se como o sucessor de uma academia estabelecida em 1724, por um decreto de Pedro, o Grande.",
+"x/1/h": "Universidade Estatal de Moscou",
+"x/1/0": "Após a Revolução de outubro de 1917, a instituição começou a admitir filhos do proletariado e do campesinato. Em 1919, a universidade aboliu as propinas, e estabeleceu uma instalação preparatória para ajudar as crianças da classe trabalhadora a se prepararem para os exames de admissão. Durante a implementação do primeiro plano de cinco anos de Joseph Stalin (1928-1932), a universidade foi expandida.",
+"f/País": "Rússia",
+"f/Idioma": "Russo",
+"f/Tipo": "Universidade de pesquisa pública",
+"f/Cidade": "Moscou"
+},
+"pistas": []
+}
+]

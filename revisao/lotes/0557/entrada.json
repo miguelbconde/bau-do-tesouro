@@ -1,0 +1,391 @@
+[
+{
+"id": "stress-mechanics",
+"titulo": "Estresse (mecânico)",
+"secao": "ciencias",
+"en": "Stress (mechanics)",
+"texto": {
+"l/0": "Na mecânica contínua, o estresse é uma quantidade física que descreve as forças presentes durante a deformação. Por exemplo, um objeto sendo separado, como uma faixa elástica esticada, está sujeito a tensão de tração e pode sofrer alongamento. Um objeto sendo empurrado junto, como uma esponja amassada, está sujeito a estresse compressivo e pode sofrer encurtamento. Quanto maior a força e menor a área transversal do corpo em que atua, maior o estresse. O estresse tem dimensão de força por área, com unidades SI de newtons por metro quadrado (N/m2) ou pascal (Pa).",
+"l/1": "O estresse expressa as forças internas que partículas vizinhas de um material contínuo exercem umas sobre as outras, enquanto a tensão é a medida da deformação relativa do material. Por exemplo, quando uma barra vertical sólida suporta um peso, cada partícula na barra empurra as partículas imediatamente abaixo dela. Quando um líquido está em um recipiente fechado sob pressão, cada partícula é empurrada por todas as partículas circundantes. As paredes do recipiente e a superfície indutora de pressão (como um pistão) empurram contra eles em reação (newtoniana). Essas forças macroscópicas são na verdade o resultado de um grande número de forças intermoleculares e colisões entre as partículas nessas moléculas. O estresse é frequentemente representado por uma letra grega minúscula sigma (é).",
+"l/2": "A tensão dentro de um material pode surgir por vários mecanismos, como estresse aplicado por forças externas ao material em massa (como a gravidade) ou à sua superfície (como forças de contato, pressão externa ou atrito). Qualquer tensão (deformação) de um material sólido gera um estresse elástico interno, análogo à força de reação de uma mola, que tende a restaurar o material ao seu estado original não deformado. Em líquidos e gases, apenas deformações que alteram o volume geram estresse elástico persistente. Se a deformação mudar gradualmente com o tempo, mesmo nos fluidos, geralmente haverá algum estresse viscoso, opondo-se a essa mudança. Estresses elásticos e viscosos são geralmente combinados sob o nome de estresse mecânico.",
+"l/3": "Estresse significativo pode existir mesmo quando a deformação é insignificante ou inexistente (uma suposição comum ao modelar o fluxo de água). O estresse pode existir na ausência de forças externas; tal estresse embutido é importante, por exemplo, em concreto pré-esforçado e vidro temperado. O estresse também pode ser imposto a um material sem a aplicação de forças líquidas, por exemplo, por mudanças na temperatura ou composição química, ou por campos eletromagnéticos externos (como em materiais piezoelétricos e magnetostritivos).",
+"l/4": "A relação entre estresse mecânico, tensão e taxa de tensão pode ser bastante complicada, embora uma aproximação linear possa ser adequada na prática se as quantidades forem suficientemente pequenas. Estresse que excede certos limites de força do material resultará em deformação permanente (como fluxo de plástico, fratura, cavitação) ou até mesmo mudar sua estrutura cristalina e composição química."
+},
+"pistas": [
+"restos_codigo_lixo: sse é frequentemente representado por uma letra grega minúscula sigma (é)."
+]
+},
+{
+"id": "tel-aviv",
+"titulo": "Tel Aviv",
+"secao": "paises",
+"en": "Tel Aviv",
+"texto": {
+"l/0": "Tel Aviv, oficialmente Tel Aviv-Yafo, e também conhecida como Tel Aviv-Jaffa, é a cidade mais populosa da área metropolitana de Gush Dan, em Israel. Localizado na costa mediterrânea israelense e com uma população de, é o centro econômico e tecnológico do país e um centro global de alta tecnologia. Se Jerusalém Oriental é considerada parte de Israel, Tel Aviv é a segunda cidade mais populosa do país, depois de Jerusalém; se não, Tel Aviv é a cidade mais populosa, à frente de Jerusalém Ocidental.",
+"l/1": "Tel Aviv é governada pelo município de Tel Aviv-Yafo, liderado pelo prefeito Ron Huldai, e é o lar da maioria das embaixadas estrangeiras de Israel. É uma cidade mundial beta e está em 53o lugar no Índice de Centros Financeiros Globais de 2022. Tel Aviv tem a terceira ou quarta maior economia e a maior economia per capita do Oriente Médio. Tel Aviv é classificada como o 4o maior centro global de ecossistemas de startups. A cidade tem o maior custo de vida do mundo. Tel Aviv recebe mais de 2,5 milhões de visitantes internacionais anualmente. Tel Aviv é o lar da Universidade de Tel Aviv, a maior universidade do país com mais de 30.000 alunos.",
+"l/2": "A cidade foi fundada em 1909 pelos Yishuv (residentes judeus) e inicialmente recebeu o nome hebraico Ahuzat Bayit ('House Estate' ou 'Homestead'), homônimo da associação judaica que estabeleceu o bairro como uma propriedade habitacional moderna nos arredores da antiga cidade portuária de Jaffa (Yafo em hebraico), então parte do Mutasarrifate de Jerusalém dentro do Império Otomano. Seu nome foi mudado no ano seguinte para Tel Aviv, após o nome bíblico Tel Abib ( \"Tell of Spring\") adotado por Nahum Sokolow como o título para sua tradução hebraica do romance de Theodor Herzl em 1902, Altneuland (\"Old New Land\"). Outros subúrbios judeus de Jaffa foram estabelecidos antes de Tel Aviv, sendo o mais antigo Neve Tzedek. Nas décadas seguintes, Tel Aviv começou a se desenvolver e se expandir rapidamente, sob a liderança de Meir Dizengoff. Tel Aviv recebeu status de município dentro do município de Jaffa em 1921, e eventualmente tornou-se independente de Jaffa em 1934. Acelerar a imigração judaica, em grande parte da Alemanha nazista, fez com que o crescimento de Tel Aviv logo superasse o de Jaffa, que tinha uma população majoritária árabe na época. Em 1948, a Declaração de Independência de Israel foi proclamada na cidade, e as funções do governo foram realizadas lá até que se mudaram para Jerusalém nos anos seguintes. Após a guerra palestina de 1947-1949, Tel Aviv começou a anexação municipal de partes de Jaffa, sendo totalmente reunificada com Jaffa sob o nome de Tel Aviv em abril de 1950, antes de uma renomeação para Tel Aviv-Yafo em agosto de 1950.",
+"l/3": "A Cidade Branca de Tel Aviv, designada Patrimônio Mundial da UNESCO em 2003, compreende a maior concentração mundial de edifícios de estilo internacional, incluindo Bauhaus e outros estilos arquitetônicos modernistas relacionados. As atrações populares incluem Old Jaffa, o Museu Eretz Israel, o Museu de Arte, Yarkon Park, e o passeio marítimo e a praia da cidade.",
+"f/Tipo": "Cidade",
+"f/Altitude (m)": "5"
+},
+"pistas": [
+"eventualmente: v recebeu status de município dentro do município de Jaffa em 1921, e eventualmente tornou-se independente de Jaffa em 1"
+]
+},
+{
+"id": "the-andy-griffith-show",
+"titulo": "The Andy Griffith Show",
+"secao": "bau",
+"en": "The Andy Griffith Show",
+"texto": {
+"l/0": "Andy Griffith Show é uma série de televisão americana que foi ao ar na CBS de 3 de outubro de 1960 a 1 de abril de 1968, com um total de 249 episódios de meia hora abrangendo oito temporadas - 159 em preto e branco e 90 em cores.",
+"l/1": "A série se originou de um episódio do The Danny Thomas Show. Andy Griffith é Andy Taylor, o xerife viúvo de Mayberry, Carolina do Norte, uma comunidade fictícia de cerca de 2.000 a 5.000 pessoas. Outros personagens importantes incluem o amigo de Andy (e primo), o bem-intencionado e entusiasmado, mas desajeitado deputado, Barney Fife (Don Knotts), tia e governanta de Andy, Bee Taylor (Frances Bavier) e o filho de Andy, Opie (Ron Howard). Os moradores da cidade completam o elenco regular. Em relação ao tom do show, Griffith disse que, apesar de um cenário contemporâneo, o show evocava nostalgia, dizendo em uma entrevista de hoje, \"Bem, embora nunca tenhamos dito, e embora tenha sido filmado nos anos 60, tinha uma sensação dos anos 30. Foi quando estávamos fazendo isso, de um tempo passado.\"",
+"l/2": "A série nunca foi colocada abaixo do sétimo lugar na classificação Nielsen, terminando sua última temporada no número um. Os únicos outros shows que terminaram suas corridas no topo da audiência foram I Love Lucy (1957) e Seinfeld (1998). Em ocasiões separadas, foi classificada pelo TV Guide como a 9a e 13a melhor série da história da televisão americana. Embora nem Griffith nem o show tenham ganhado prêmios durante sua temporada de oito, os co-estrelas Knotts e Bavier acumularam um total combinado de seis prêmios Emmy. A série gerou seu próprio spin-off, \"Gomer Pyle\", \"U.S.M.C.\" (1964-1969) e um telefilme de reunião, \"Return to Mayberry\" (1986).",
+"l/3": "Após a oitava temporada, quando Griffith deixou a série, foi renomeado Mayberry, R.F.D., com Ken Berry e Buddy Foster substituindo Griffith e Howard em novos papéis. No novo formato, ele teve 78 episódios, terminando em 1971, após três temporadas. Reprises do Andy Griffith Show são frequentemente exibidos na TV Land, MeTV, The CW e SundanceTV. Nesses canais, os episódios são editados para dar espaço para mais comerciais, no entanto, SundanceTV às vezes ao ar as versões completas não cortadas. A série completa está disponível em DVD e Blu-ray e intermitentemente em serviços de streaming de vídeo como Amazon Prime e Paramount +. Mayberry Days, um festival anual que celebra a sitcom, é realizado todos os anos na cidade natal de Griffith, Mount Airy, Carolina do Norte.",
+"x/0/h": "Origem",
+"x/0/0": "Sheldon Leonard, produtor do The Danny Thomas Show, e Danny Thomas contrataram o veterano escritor de comédia Arthur Stander (que escreveu muitos dos episódios de Danny Thomas) para criar um programa piloto para Griffith, apresentando-o como justiça da paz e editor de jornal em uma pequena cidade. Na época, a Broadway, o cinema e a estrela de rádio Griffith estavam interessados em tentar um papel na televisão, e a Agência William Morris disse a Leonard que o passado rural de Griffith e as caracterizações rústicas anteriores eram adequadas para o papel. Depois de conferências entre Leonard e Griffith em Nova York, Griffith voou para Los Angeles e filmou o episódio. Em 15 de fevereiro de 1960, o episódio \"Danny Meets Andy Griffith\" foi ao ar. No episódio, Griffith interpretou o xerife fictício Andy Taylor de Mayberry, Carolina do Norte, que prende Danny Williams (personagem de Thomas) por executar um sinal de parada. Futuros jogadores do The Andy Griffith Show, Bavier e Howard, apareceram no episódio como os habitantes da cidade Henrietta Perkins e Opie Taylor (filho do xerife), respectivamente. A General Foods, patrocinadora do Danny Thomas Show, teve acesso ao spin-off e se comprometeu com ele imediatamente. Em 3 de outubro de 1960, às 21h30, o Andy Griffith Show fez sua estréia.",
+"x/1/h": "Produção",
+"x/1/0": "A equipe de produção da sitcom incluiu os produtores Aaron Ruben (1960-1965) e Bob Ross (1965-1968). Escritores da primeira temporada (muitos dos quais trabalharam em pares) incluíam Jack Elinson, Charles Stewart, Arthur Stander e Frank Tarloff (como \"David Adler\"), Benedict Freedman e John Fenton Murray, Leo Solomon e Ben Gershman, e Jim Fritzell e Everett Greenbaum. Durante a sexta temporada, Greenbaum e Fritzell deixaram o show. Ruben partiu para Gomer Pyle, U.S.M.C., um show que ele possuía em parte. O escritor Harvey Bullock saiu depois da sexta temporada. Bob Sweeney dirigiu as três primeiras temporadas, exceto a estréia. O show foi filmado no Desilu Studios, com exteriores filmados em Forty Acres em Culver City, Califórnia. Locales Woodsy foram filmados ao norte de Beverly Hills em Franklin Canyon, incluindo os créditos de abertura e encerramento com Andy e Opie andando de e para \"o buraco de pesca\". Don Knotts, que conhecia Griffith profissionalmente (eles apareceram juntos nas versões da Broadway e do filme de No Time for Sergeants) e tinha visto o episódio do Danny Thomas Show, chamado Griffith durante os estágios de desenvolvimento do show e sugeriu que o personagem do xerife precisava de um vice e sideman cômico; Griffith concordou. Knotts fez o teste para o criador e produtor executivo do programa, Sheldon Leonard, e foi oferecido um contrato de cinco anos interpretando Barney Fife. A música tema do show foi composta por Earle Hagen, que também realizou o assobio nos créditos de abertura e encerramento. Herbert Spencer foi creditado pelo IMC como \"co-compositor\", mas não estava envolvido com a composição do tema. Em 1961, o ator Everett Sloane, que também estrelou como Jubal Foster no episódio \"The Keeper of the Flame\", escreveu letras para o tema depois que ele soube que não tinha nenhuma. Esta versão vocal do tema foi renomeada \"The Fishin' Hole\" e apareceu pela primeira vez em um álbum de LP de música do show. Uma das músicas do show, \"The Mayberry March\", foi retrabalhada várias vezes em diferentes ritmos, estilos e orquestrações como música de fundo. O único patrocinador do show foi a General Foods, com a consideração promocional paga (na forma de carros) pela Ford Motor Company (mencionada nos créditos).",
+"x/2/h": "O desenvolvimento de Andy Taylor por Griffith",
+"x/2/0": "Inicialmente, Griffith interpretou Taylor como um homem de mão pesada, um país sem vida, sorrindo de orelha a orelha e falando de uma maneira hesitante, frenética, mas amigável. O estilo lembrava que ele usava na entrega de seus monólogos populares como \"O que era, era futebol\". Ele gradualmente abandonou o \"Taylor rústico\" e desenvolveu uma caracterização séria e pensativa. O produtor Aaron Ruben lembrou: Ele estava sendo aquele personagem maravilhosamente engraçado de No Time for Sergeants, Will Stockdale [um papel que Griffith interpretou no palco e no filme]... Um dia ele disse: \"Meu Deus, acabei de perceber que sou o homem hétero. Estou jogando direto para todos esses malucos ao meu redor.\" Ele não gostava de si mesmo... e na próxima temporada ele mudou, tornando-se esse personagem Lincolnesco. Quando Griffith parou de retratar alguns traços de caráter e maneirismos mais sofisticados do xerife, criar seus próprios problemas e problemas era impossível, à maneira de outros personagens centrais de comédia, como Lucy em I Love Lucy ou Archie Bunker em All in the Family, cujos problemas eram o resultado de seus temperamentos, filosofias e atitudes. Conseq entemente, os personagens em torno de Taylor foram empregados para criar os problemas e problemas, com o sólido Taylor entrando como solucionador de problemas, mediador, conselheiro, disciplinador e conselheiro.",
+"f/Elenco": "Andy Griffith, Ronny Howard, Don Knotts, Frances Bavier",
+"f/Duração": "2526 minutos",
+"f/País": "Estados Unidos",
+"f/Idioma": "Inglês",
+"f/Gênero": "Sitcom",
+"f/Criação": "Sheldon Leonard",
+"f/Estreia": "3 de outubro de 1960",
+"f/Emissora": "CBS",
+"f/Temporadas": "8",
+"f/Local": "Desilu Culver (1960-1967), Paramount Studios (1967-1968)"
+},
+"pistas": []
+},
+{
+"id": "the-buddha",
+"titulo": "The Buddha",
+"secao": "vidas",
+"en": "The Buddha",
+"texto": {
+"l/0": "Siddhartha Gautama, mais comumente referido como o Buda, era um professor religioso errante que viveu nas planícies indo-angéticas orientais durante o século VI ou V aC e fundou o budismo. Segundo as lendas budistas, ele nasceu em Lumbini, no que é hoje o Nepal, para pais reais do clã Shakya, mas renunciou sua vida em casa para viver como um asceta errante. Depois de levar uma vida de mendicancia, ascetismo e meditação, ele alcançou o nirvana em Bodh Gaya no que é hoje Bihar, na Índia. O Buda então vagueou pela planície indo-angética inferior, ensinando e construindo uma ordem monástica (sangha). A tradição budista sustenta que ele morreu em Kushinagar (no atual Uttar Pradesh, Índia) e alcançou o parinirvana (\"libertação final da existência condicionada\").",
+"l/1": "De acordo com a tradição budista, o Buda ensinou um Caminho do Meio entre a indulgência sensual e o ascetismo severo, levando à libertação da ignorância, desejo, renascimento e sofrimento. Seus ensinamentos centrais estão resumidos nas Quatro Nobres Verdades e no Nobre Caminho ctuplo, um treinamento da mente que inclui treinamento ético e bondade para com os outros, e práticas meditativas como contenção dos sentidos, atenção plena e dhyana (meditação adequada). Outro elemento chave de seus ensinamentos são os conceitos dos cinco skandhas e origem dependente, descrevendo como todos os dharmas (tanto estados mentais quanto \"coisas\" concretas) surgem e deixam de ser, dependendo de outros dharmas, sem uma existência por conta própria (svabhava).",
+"l/2": "Enquanto nos Nikayas, ele frequentemente se refere a si mesmo como o Tathagata; o mais antigo atestado do título Buda é do século III aC, que significa \"Despertado\" ou \"Iluminado\". Seus ensinamentos foram compilados pela comunidade budista no Vinaya Piṭaka, contendo códigos para disciplina monástica, e o Sūtra Piṭaka, uma coleção de discursos atribuídos a ele. Estes foram transmitidos em dialetos indo-arianos através de uma tradição oral. Gerações posteriores compuseram textos adicionais, como tratados sistemáticos conhecidos como Abhidharma, biografias do Buda, coleções de histórias sobre suas vidas passadas conhecidas como contos de Jataka, e discursos adicionais, ou seja, os sutras de Mahāyāna.",
+"l/3": "O budismo evoluiu para uma variedade de tradições e práticas, representadas por Theravāda, Mahāyāna e Vajrayāna, e se espalhou para além do subcontinente indiano. Enquanto o budismo declinou na Índia, e desapareceu em grande parte após o século VIII dC devido à perda de apoio popular e econômico, ele se tornou mais proeminente no Sudeste e no Leste da Ásia.",
+"f/Nascimento": "c. 563 or 480 BCE",
+"f/Local de nascimento": "Lumbini, República Shakya (de acordo com a tradição budista)",
+"f/Morte": "c. 483 or 400 BCE (aged 80)",
+"f/Local da morte": "Kushinagar, República Malla (de acordo com a tradição budista)",
+"f/Cônjuge": "Yaśodharā",
+"f/Conhecido por": "Estabelecendo o Budismo"
+},
+"pistas": [
+"ingles_solto: c. 483 or 400 BCE (aged 80)"
+]
+},
+{
+"id": "tigre",
+"titulo": "Tigre",
+"secao": "animais",
+"en": "Tiger",
+"texto": {
+"l/0": "O tigre (Panthera tigris) é um grande gato e membro do gênero Panthera nativo da Ásia. Tem um corpo poderoso, musculoso, com uma cabeça grande e patas, uma cauda longa e pele laranja que se desvanece para branco em partes, com listras pretas, principalmente verticais. É tradicionalmente classificada em nove subespécies, embora alguns reconheçam apenas duas subespécies, o tigre asiático continental e o tigre das Ilhas Sunda.",
+"l/1": "Em toda a sua extensão, habita principalmente florestas, de florestas coníferas e temperadas e florestas mistas no Extremo Oriente e Nordeste da Rússia, até florestas tropicais e subtropicais úmidas de folhas largas no subcontinente indiano e no sudeste da Ásia. O tigre é um predador de ápice e ataca principalmente mamíferos de casco, que é levado por emboscada. Vive uma vida solitária e defende seu alcance de indivíduos do mesmo sexo. O alcance de um tigre macho se sobrepõe ao de várias tigres fêmeas com quem ele acasala. Tigres fêmeas dão à luz a dois ou três filhotes que ficam com a mãe por cerca de dois anos. Quando se tornam independentes, deixam o alcance de suas mães e estabelecem o seu próprio.",
+"l/2": "Desde o início do século XX, as populações de tigres perderam pelo menos 93% de sua área histórica e estão localmente extintas na Ásia Ocidental e Central, em grandes áreas da China e nas ilhas de Java e Bali. Hoje, o alcance do tigre está severamente fragmentado. Está listado como em perigo na Lista Vermelha da IUCN, já que acredita-se que seu alcance tenha diminuído em 53% a 68% desde o final dos anos 90. As principais ameaças aos tigres são a destruição e fragmentação do habitat devido ao desmatamento, caça furtiva e o comércio ilegal de partes do corpo para fins medicinais. Os tigres também são vítimas de conflitos entre humanos e vida selvagem, enquanto atacam e atacam gado em áreas onde a presa natural é escassa. O tigre está legalmente protegido em todos os países. Medidas nacionais de conservação consistem em planos de ação, patrulhas anti-caça furtiva e esquemas para monitorar populações de tigres. Em vários países, corredores de vida selvagem foram estabelecidos e reintrodução de tigre está planejada.",
+"l/3": "O tigre está entre os mais populares da megafauna carismática do mundo. Tem sido mantido em cativeiro desde os tempos antigos e tem sido treinado para se apresentar em circos e outros shows de entretenimento. O tigre se destacou na mitologia antiga e folclore das culturas ao longo de sua gama histórica e continuou a aparecer na cultura em todo o mundo.",
+"f/Nome científico": "Panthera tigris",
+"f/Conservação (IUCN)": "Em perigo"
+},
+"pistas": []
+},
+{
+"id": "toho",
+"titulo": "Toho",
+"secao": "economia",
+"en": "Toho",
+"texto": {
+"l/0": "é uma produtora de cinema, distribuidora e companhia de exibição de teatro japonesa. Está sediada em Chiyoda, Tóquio, e é uma das principais empresas do grupo Hankyu Hanshin Toho, com sede em Osaka. Toho é mais conhecido por produzir e distribuir muitos dos filmes de kaiju e tokusatsu de Ishirō Honda e Eiji Tsuburaya, bem como os filmes de Akira Kurosawa e os filmes de animação produzidos pelo Studio Ghibli, Studio Pierrot, Production I.G, Shin-Ei Animation, TMS Entertainment (exceto Anpanman), Madhouse, Inc., CoMix Wave Films e OLM, Inc. A série de filmes Doraemon, distribuída pela Toho desde 1980, é a série de filmes de maior bilheteria e séries de filmes de animação no Japão. É também uma das séries de filmes de língua não inglesa com maior bilheteria.",
+"l/1": "A criação mais famosa de Toho é Godzilla, apresentada em 36 filmes da empresa. Godzilla, Rodan, Mothra, King Ghidorah e Mechagodzilla são descritos como os Cinco Grandes do Toho devido às suas numerosas aparições em toda a franquia Godzilla, incluindo os Showa, Heisei, Millennium, Reiwa e as eras americanas do Monstroverso, bem como spin-offs. Toho também esteve envolvido na produção de vários títulos de anime. Suas subsidiárias atuais incluem a Toho Studios, a Toho International, a Toho Cinemas, (distribuidora teatral japonesa de filmes da Universal Pictures desde 2007) e (distribuidora teatral japonesa de filmes da Paramount Pictures desde 2016 e filmes da Warner Bros. Pictures desde 2026). A empresa é a maior acionista (7.96%) da Fuji Media Holdings Inc.",
+"l/2": "Toho é um dos quatro membros da Associação de Produtores de Cinema do Japão (MPPAJ), é o maior dos estúdios de cinema Big Four do Japão, e é o único estúdio de cinema que é um componente do índice Nikkei 225.",
+"f/Fundação": "(as Tokyo-Takarazuka Theatre Company)",
+"f/Fundador": "Ichizō Kobayashi",
+"f/Setor": "Mídia, entretenimento",
+"f/Produtos": "Filmes Programas de televisão Videojogos",
+"f/Tipo": "Público"
+},
+"pistas": []
+},
+{
+"id": "trench-warfare",
+"titulo": "Trench Warfare",
+"secao": "historia",
+"en": "Trench warfare",
+"texto": {
+"l/0": "A guerra de trincheiras é um tipo de guerra terrestre usando linhas ocupadas, em grande parte, compreendendo trincheiras militares, em que os combatentes estão bem protegidos do fogo do inimigo e são substancialmente protegidos da artilharia. Embora usado na antiguidade, desenvolveu-se completamente no século XVII. Durante a Guerra Civil Americana (1861-1865), particularmente durante os cercos de Vicksburg e Petersburg, o poder de fogo moderno entrou em confronto com táticas de infantaria desatualizadas. Soldados começaram a cavar para evitar o bombardeio mortal. Esta mudança tática sinalizou o fim das clássicas batalhas de campo aberto. Este desenvolvimento finalmente atingiu sua forma mais extrema e mortal na Primeira Guerra Mundial (1914-1918). Através do uso combinado de metralhadoras, artilharia de fogo rápido e arame farpado, as linhas de frente - particularmente na Frente Ocidental - ficaram congeladas em um sistema de trincheiras de um quilômetro de comprimento e profundamente escalonado. A trincheira não era mais apenas um meio de cerco, mas, como uma infra-estrutura defensiva, determinou todo o curso da guerra industrializada de atrito."
+},
+"pistas": []
+},
+{
+"id": "united-nations-security-council",
+"titulo": "Conselho de Segurança das Nações Unidas",
+"secao": "economia",
+"en": "United Nations Security Council",
+"texto": {
+"l/0": "O Conselho de Segurança das Nações Unidas é um dos seis principais órgãos das Nações Unidas, e é o poder executivo das Nações Unidas, tendo a responsabilidade primária pela manutenção da paz e segurança internacionais. Seus poderes, descritos na Carta da ONU, incluem o estabelecimento de operações de manutenção da paz, a autorização de ação militar e a imposição de sanções internacionais. Sob o Capítulo VII da Carta da ONU, o Conselho pode identificar ameaças à paz internacional, determinar violações dessa paz, e autorizar respostas até e incluindo o uso da força. É o único órgão da ONU com autoridade para adotar leis internacionais vinculantes, emitindo resoluções vinculantes a todos os Estados membros. O conselho também recomenda a admissão de novos Estados membros na Assembleia Geral da ONU, e aprova mudanças na Carta. É liderado pelo presidente do Conselho de Segurança, que preside suas reuniões e gira entre os atuais membros mensalmente e o secretário-geral das Nações Unidas que atua como seu diretor executivo supervisionando a implementação de suas decisões e mandatos. O secretário-geral da ONU está habilitado pela Carta da ONU para \"levar a atenção do Conselho de Segurança qualquer assunto que, em sua opinião, possa ameaçar a manutenção da paz e segurança internacionais\".",
+"l/1": "O Conselho de Segurança é composto por 15 membros: cinco membros permanentes - Rússia, China, Estados Unidos, Reino Unido e França - e dez membros não permanentes eleitos pela Assembleia Geral para mandatos de dois anos. Os cinco membros permanentes, que eram as grandes potências entre os Aliados da Segunda Guerra Mundial ou seus reconhecidos estados sucessores, cada um detém poder de veto sobre resoluções substantivas, permitindo que qualquer um deles bloqueie a adoção de um projeto de resolução independentemente do nível de apoio entre outros membros. Este direito de veto não é transferido para assuntos da Assembleia Geral ou votos, que não são vinculativos. A presidência gira mensalmente entre os quinze membros em ordem alfabética em inglês.",
+"l/2": "Criado em 1945 após a Segunda Guerra Mundial para suceder a Liga das Nações na manutenção da ordem internacional, o conselho realizou sua primeira sessão em 17 de janeiro de 1946 na Church House, Westminster, em Londres. Durante a Guerra Fria, foi em grande parte paralisado pela rivalidade entre os Estados Unidos e a União Soviética, embora tenha autorizado intervenções na Guerra da Coreia e na Crise do Congo e implantado forças de paz em Chipre e na Península do Sinai. Após a dissolução da União Soviética em 1991, a manutenção da paz expandiu dramaticamente: o conselho autorizou grandes operações no Kuwait, Namíbia, Camboja, Bósnia e Somália, entre outros. Na década de 2020, o conselho enfrentou uma paralisia renovada, com vetos repetidos da Rússia sobre a guerra na Ucrânia e dos Estados Unidos sobre a guerra em Gaza, provocando novos apelos para uma reforma estrutural.",
+"l/3": "As resoluções do Conselho de Segurança são aplicadas em parte através de missões de paz da ONU, compostas por militares, policiais e civis voluntariamente fornecidos pelos Estados membros., Havia 11 missões de paz ativas com aproximadamente 70.000 funcionários de mais de 120 países contribuintes, financiados por meio de um orçamento anual aprovado de aproximadamente.",
+"f/Sede": "Nova York, EUA",
+"f/Tipo": "Órgão principal"
+},
+"pistas": []
+},
+{
+"id": "upper-class",
+"titulo": "Classe alta",
+"secao": "economia",
+"en": "Upper class",
+"texto": {
+"l/0": "A classe alta nas sociedades modernas é a classe social composta de pessoas que possuem o mais alto status social. Normalmente, estes são os membros mais ricos da sociedade de classes, e exercem o maior poder político. De acordo com essa visão, a classe alta é geralmente distinguida pela imensa riqueza que é passada de geração em geração. Antes do século XX, a ênfase era na aristocracia, que enfatizava gerações de status nobre herdado, não apenas riqueza recente.",
+"l/1": "Porque as classes altas de uma sociedade podem não mais governar a sociedade em que estão vivendo, elas são frequentemente referidas como as classes altas antigas, e são muitas vezes culturalmente distintas das classes médias recém-ricas que tendem a dominar a vida pública nas democracias sociais modernas. De acordo com a última visão defendida pelas classes altas tradicionais, nenhuma quantidade de riqueza individual ou fama faria uma pessoa de um fundo indistinto em um membro da classe alta como se deve nascer em uma família dessa classe e criada de uma maneira particular para entender e compartilhar valores de classe alta, tradições e normas culturais. O termo é frequentemente usado em conjunto com termos como classe média alta, classe média e classe trabalhadora como parte de um modelo de estratificação social."
+},
+"pistas": []
+},
+{
+"id": "utilitarianism",
+"titulo": "Utilitarismo",
+"secao": "ideias",
+"en": "Utilitarianism",
+"texto": {
+"l/0": "O utilitarismo é uma família de teorias da ética normativa que prescrevem ações que maximizam a felicidade e o bem-estar de todos os indivíduos afetados. Em outras palavras, as ideias utilitárias encorajam ações que levam ao maior bem para o maior número. Embora diferentes variedades de utilitarismo admitam diferentes caracterizações, a ideia básica que sustenta todos eles é, em certo sentido, maximizar a utilidade, que é muitas vezes definida em termos de bem-estar ou conceitos relacionados. Por exemplo, Jeremy Bentham, o fundador do utilitarismo, descreveu a utilidade como a capacidade de ações ou objetos para produzir benefícios, como prazer, felicidade e bem, ou para evitar danos, como dor e infelicidade, para os afetados.",
+"l/1": "O utilitarismo é uma versão do consequencialismo, que afirma que as consequências de qualquer ação são o único padrão de certo e errado. Ao contrário de outras formas de consequencialismo, como o egoísmo e o altruísmo, o utilitarismo igualitário considera os interesses de toda a humanidade ou de todos os seres sencientes igualmente. Os defensores do utilitarismo discordaram em uma série de questões, como se as ações devem ser escolhidas com base em seus resultados prováveis (utilitarismo de ação), ou se os agentes devem estar em conformidade com regras que maximizam a utilidade (utilitarismo de regra). Há também discordância sobre se a utilidade total (utilitarismo total) ou a utilidade média (utilitarismo médio) devem ser maximizadas.",
+"l/2": "As sementes da teoria podem ser encontradas nos hedonistas Aristippus e Epicuro que viam a felicidade como o único bem, o consequencialismo estatal do antigo filósofo chinês Mozi que desenvolveu uma teoria para maximizar o benefício e minimizar o dano, e no trabalho do filósofo indiano medieval Shantideva. A tradição do utilitarismo moderno começou com Jeremy Bentham, e continuou com filósofos como John Stuart Mill, Henry Sidgwick, R. M. Hare e Peter Singer. O conceito tem sido aplicado à economia do bem-estar social, questões de justiça, a crise da pobreza global, a ética de criar animais para alimentação, e a importância de evitar riscos existenciais para a humanidade."
+},
+"pistas": []
+},
+{
+"id": "varanasi",
+"titulo": "Varanasi",
+"secao": "paises",
+"en": "Varanasi",
+"texto": {
+"l/0": "Varanasi (também Benares, Banaras), ou Kashi, é uma cidade no rio Ganges, no norte da Índia, que tem um lugar central nas tradições de peregrinação, morte e luto no mundo hindu. A cidade também tem uma tradição sincrética de artesanato islâmico que sustenta seu turismo religioso. Localizado no vale do meio de Gangues, na parte sudeste do estado de Uttar Pradesh, Varanasi fica na margem esquerda do rio. É para o sudeste da capital da Índia, Nova Délhi, e para o sudeste da capital do estado, Lucknow. Fica a jusante de Prayagraj, onde a confluência com o rio Yamuna é outro importante local de peregrinação hindu.",
+"l/1": "Varanasi é uma das cidades mais antigas do mundo continuamente habitadas. Kashi, seu antigo nome, foi associado a um reino de mesmo nome no primeiro milênio aC. A capital do Leão de Ashoka, nas proximidades de Sarnath, foi interpretada como uma comemoração do primeiro sermão do Buda lá no século V aC. No século VIII, Adi Shankara estabeleceu a adoração de Shiva como uma seita oficial de Varanasi. Em meados do segundo milênio, várias figuras do movimento Bhakti nasceram aqui. Eles incluíam Kabir, Ravidas e Tulsidas. Kabir passou a influenciar tradições no hinduísmo, sikhismo e sufismo. Tulsidas escreveu seu épico de língua Awadhi, o Ramcharitmanas, que é uma popular reformulação vernacular do Ramayana sânscrito. No século XVI, Rajput nobres a serviço do imperador Mughal Akbar, patrocinado trabalho em templos hindus na cidade. Em 1740, Benares Estate, uma propriedade zamindari, foi estabelecida nas proximidades da cidade na província Mughal semi-autônoma de Awadh. Em 1775, a Companhia das Índias Orientais adquiriu a cidade de Benares sob o Tratado de Faizabad. Posteriormente, a cidade tornou-se parte da Divisão Benares das Províncias Ceda e Conquistada da Índia Britânica em 1805, das Províncias do Noroeste em 1836, das Províncias Unidas em 1902, e do estado de Uttar Pradesh, na República da Índia, em 1950.",
+"l/2": "Tecelagem de seda, tapetes, artesanato e turismo empregam um número significativo da população local, assim como as obras de Locomotiva Banaras e a Elétrica Pesada Bharat. A cidade é conhecida mundialmente por seus muitos ghats - passos que levam à margem íngreme do rio até a água - onde os peregrinos realizam rituais. De particular destaque são o Dashashwamedh Ghat, o Panchganga Ghat, o Manikarnika Ghat, e o Harishchandra Ghat, os dois últimos sendo onde os hindus cremam seus mortos. Os registros de genealogia hindu em Varanasi são mantidos aqui. Entre os templos notáveis em Varanasi estão o Templo Kashi Vishwanath de Shiva, o Templo Sankat Mochan Hanuman e o Templo Durga.",
+"l/3": "A cidade tem sido um centro educacional e musical. Em 1791, a mais antiga faculdade de sânscrito da Índia, o Benares Sânscrito College, foi fundada por Jonathan Duncan, o residente da Companhia das Índias Orientais. A educação moderna em Benares foi muito influenciada pela ascensão do nacionalismo indiano no final do século XIX. Annie Besant fundou o Colégio Hindu Central em 1898. Em 1916, ela e Madan Mohan Malviya fundaram a Universidade Hindu Banaras, a primeira universidade residencial moderna da Índia. Kashi Vidyapith foi criada em 1921, uma resposta ao movimento de não cooperação de Mahatma Gandhi. O estilo Benares Gharana de tocar o instrumento de percussão indiano, o Tabla, foi desenvolvido aqui. No século XX, o escritor Hindi-Urdu Premchand e o jogador shehnai Bismilah Khan estavam associados à cidade.",
+"f/População": "1.212.610",
+"f/Tipo": "Metrópolis",
+"f/Altitude (m)": "80.71"
+},
+"pistas": []
+},
+{
+"id": "wall-street-crash-of-1929",
+"titulo": "Acidente de Wall Street em 1929",
+"secao": "historia",
+"en": "Wall Street crash of 1929",
+"texto": {
+"l/0": "O crash de Wall Street de 1929, também conhecido como o Grande Crash, foi um grande crash da bolsa de valores nos Estados Unidos, que começou em outubro de 1929 com um declínio acentuado nos preços na Bolsa de Valores de Nova York (NYSE). Isso desencadeou uma rápida erosão da confiança no sistema bancário dos EUA e marcou o que mais tarde iria cair na Grande Depressão mundial que durou até que os Estados Unidos entraram na Segunda Guerra Mundial em 8 de dezembro de 1941, tornando-se o acidente mais devastador da história do país. É mais associado com 24 de outubro de 1929, conhecido como \"Black Thursday\", quando um recorde de 12,9 milhões de ações foram negociadas na bolsa, e 29 de outubro de 1929, ou \"Black Tuesday\", quando cerca de 16,4 milhões de ações foram negociadas.",
+"l/1": "Os \"Roaring Twenties\" da década anterior tinham sido um tempo de expansão industrial nos EUA, e grande parte do lucro tinha sido investido em especulação, inclusive em ações. Muitos membros do público, decepcionados com as baixas taxas de juros oferecidas em seus depósitos bancários, comprometeram suas quantias relativamente pequenas aos corretores de ações. No ano de 1929, a economia dos EUA estava mostrando sinais de problemas; o setor agrícola estava deprimido devido à superprodução e queda de preços, forçando muitos agricultores a dívidas, e os fabricantes de bens de consumo também tinham produção não vendável devido a baixos salários e, portanto, baixo poder de compra. Os donos de fábricas cortaram a produção e despediram os funcionários, reduzindo ainda mais a demanda. Apesar dessas tendências, os investidores continuaram comprando ações em partes da economia onde a produção estava caindo e o desemprego estava subindo, empurrando os preços das ações muito acima de seu valor subjacente.",
+"l/2": "Em setembro de 1929, acionistas mais experientes perceberam que os preços não podiam continuar subindo e começaram a se livrar de suas participações, o que fez com que os valores das ações parassem e caíssem, incentivando mais a vender. Enquanto os investidores entravam em pânico, a venda ficou frenética. Depois da Black Thursday, os principais banqueiros uniram forças para comprar ações a preços acima do valor de mercado, uma estratégia usada durante o Pânico de 1907. Isso encorajou uma breve recuperação antes da Terça-feira Negra. Mais ações não conseguiram deter a queda, que continuou até 8 de julho de 1932; até então, o mercado de ações havia perdido cerca de 90% de seu valor pré-crash.",
+"l/3": "O Congresso respondeu aos eventos aprovando a Lei Bancária de 1933 (Lei Glass-Steagall), que separava o banco comercial e de investimento, e a Lei de Valores Mobiliários de 1933 e a Lei de Valores Mobiliários de 1934, que criou a Comissão de Valores Mobiliários dos EUA, autorizou a criação de seus regulamentos de divulgação e proibiu a manipulação do mercado, o comércio interno e as práticas de investimento especulativo que precipitaram o acidente. As bolsas de valores introduziram uma prática de suspender a negociação quando os preços caíram rapidamente para limitar a venda de pânico. Estudiosos discordam sobre o papel do acidente na Grande Depressão. Alguns argumentam que as variações de preços não foram, por si só, severas o suficiente para desencadear um grande colapso do sistema financeiro. Outros afirmam que o crash, combinado com outros problemas econômicos nos EUA na década de 1920, deve ser entendido como um estágio de um ciclo de negócios mais amplo que afeta as economias capitalistas.",
+"f/Local": "Nova York, Estados Unidos",
+"f/Tipo": "Crise da bolsa de valores / Crise financeira"
+},
+"pistas": [
+"duplicado: mesma base que crise-de-1929 (wall street crash of 1929)"
+]
+},
+{
+"id": "war-crime",
+"titulo": "Crime de guerra",
+"secao": "historia",
+"en": "War crime",
+"texto": {
+"l/0": "Um crime de guerra é uma violação grave das leis e costumes aplicáveis em conflitos armados, conhecido como Direito Internacional Humanitário (DIH) e o Direito da Guerra, que dá origem à responsabilidade criminal sob o direito internacional. Exemplos de ações cometidas por combatentes na condução da guerra que podem dar origem à responsabilidade criminal individual incluem, mas não estão limitados a: matar intencionalmente civis, torturar, tomar reféns, destruir desnecessariamente propriedade civil, enganar por perfídia, violência sexual em tempo de guerra, pilhar, conceder nenhum quarto apesar da rendição, o recrutamento de crianças nas forças armadas, ordenando qualquer tentativa de cometer assassinatos em massa (incluindo genocídio ou limpeza étnica), e desrespeitar os requisitos de distinção, proporcionalidade e militar.",
+"l/1": "O conceito formal de crimes de guerra surgiu de países que lutam e da codificação do direito internacional consuetudinário que se aplicava à guerra entre estados soberanos, como o Código Lieber do Exército da União de 1863 na Guerra Civil Americana e as Convenções de Haia de 1899 e 1907 para a guerra internacional. No rescaldo da Segunda Guerra Mundial, os julgamentos de crimes de guerra dos líderes das potências do Eixo estabeleceram os princípios de Nuremberg, como o direito penal internacional que define o que é um crime de guerra. Em 1899, as Convenções de Genebra definiram legalmente novos crimes de guerra e estabeleceram que os estados poderiam exercer jurisdição universal sobre criminosos de guerra. No final do século XX e início do século XXI, os tribunais internacionais extrapolaram e definiram categorias adicionais de crimes de guerra aplicáveis a uma guerra civil."
+},
+"pistas": []
+},
+{
+"id": "wind-shear",
+"titulo": "Tesoura do vento",
+"secao": "ecologia",
+"en": "Wind shear",
+"texto": {
+"l/0": "O cisalhamento do vento (também escrito winshear), às vezes chamado de gradiente do vento, é uma diferença na velocidade do vento e / ou direção em uma distância relativamente curta na atmosfera. O cisalhamento atmosférico é normalmente descrito como cisalhamento vertical ou horizontal. O cisalhamento vertical do vento é uma mudança na velocidade do vento ou direção com uma mudança de altitude. O cisalhamento horizontal do vento é uma mudança na velocidade do vento com uma mudança na posição lateral para uma determinada altitude.",
+"l/1": "O cisalhamento do vento é um fenômeno meteorológico de microescala que ocorre em uma distância muito pequena, mas pode ser associado a características meteorológicas de mesoescala ou escala sinótica, como linhas de squall e frentes frias. É comumente observado perto de microbursts e downbursts causados por tempestades, frentes, áreas de ventos locais de baixo nível, referidos como jatos de baixo nível, perto de montanhas, inversões de radiação que ocorrem devido a céus claros e ventos calmos, edifícios, turbinas eólicas e veleiros. O cisalhamento do vento tem efeitos significativos no controle de uma aeronave, e tem sido a única ou a causa contribuinte de muitos acidentes de aeronaves.",
+"l/2": "O movimento do som através da atmosfera é afetado pelo cisalhamento do vento, que pode dobrar a frente da onda, fazendo com que os sons sejam ouvidos onde normalmente não fariam. Forte cisalhamento vertical do vento dentro da troposfera também inibe o desenvolvimento de ciclones tropicais, mas ajuda a organizar tempestades individuais em ciclos de vida mais longos que podem produzir clima severo. O conceito de vento térmico explica como as diferenças na velocidade do vento em diferentes alturas dependem das diferenças de temperatura horizontais e explica a existência da corrente de jato.",
+"x/0/h": "Definição",
+"x/0/0": "O cisalhamento do vento refere-se à variação da velocidade do vento em distâncias horizontais ou verticais. Pilotos de aviões geralmente consideram que o cisalhamento de vento significativo é uma mudança horizontal na velocidade do ar de 30 nós para aeronaves leves, e perto de 45 nós para aviões em altitude de voo. Mudanças de velocidade vertical maiores que 4,9 nós também se qualificam como cisalhamento de vento significativo para aeronaves. Baixo nível de cisalhamento do vento pode afetar a velocidade do avião durante a decolagem e pouso de forma desastrosa, e pilotos de aviões são treinados para evitar todo o cisalhamento do vento microburst (perda de vento superior a 30 nós). A razão para essa cautela adicional inclui: * intensidade de microburst pode dobrar em um minuto ou menos, * os ventos podem mudar para ventos cruzados excessivos, * 40-50 nó é o limiar para a sobrevivência em alguns estágios de operações de baixa altitude, e * vários dos acidentes históricos de cisalhamento do vento envolvidos 35-45 nó microbursts. O cisalhamento do vento também é um fator chave na formação de tempestades severas. O risco adicional de turbulência é frequentemente associado ao cisalhamento do vento.",
+"x/1/h": "Ocorrência",
+"x/1/0": "Situações meteorológicas onde o cisalhamento é observado incluem: Um cisalhamento significativo é observado quando a diferença de temperatura na frente é de 5 C ou mais, e a frente se move a 30 nós ou mais rápido. Porque as frentes são fenômenos tridimensionais, a cisalhamento frontal pode ser observado em qualquer altitude entre a superfície e tropopausa, e pode, portanto, ser visto tanto horizontalmente e verticalmente. O cisalhamento vertical do vento acima das frentes quentes é mais uma preocupação da aviação do que perto e atrás das frentes frias devido à sua maior duração. Associado a correntes de jato de nível superior é um fenômeno conhecido como turbulência de ar livre (CAT), causada por cisalhamento de vento vertical e horizontal conectado ao gradiente de vento na borda das correntes de jato. O CAT é mais forte no lado anticiclônico do jato, geralmente ao lado ou logo abaixo do eixo do jato. Quando um jato noturno de baixo nível se forma durante a noite acima da superfície da Terra, à frente de uma frente fria, um significativo cisalhamento vertical de baixo nível pode se desenvolver perto da parte inferior do jato de baixo nível. Isso também é conhecido como cisalhamento de vento não-convectivo, pois não é devido a tempestades próximas. Quando em uma noite clara e calma, uma inversão de radiação é formada perto do solo, a fricção não afeta o vento acima do topo da camada de inversão. A mudança de vento pode ser de 90 graus de direção e 40 nós de velocidade. Até mesmo um jato noturno (durante a noite) de baixo nível pode ser observado. Tende a ser mais forte em direção ao nascer do sol. Diferenças de densidade causam problemas adicionais à aviação. Quando um limite de saída se forma devido a uma camada rasa de ar arrefecido pela chuva se espalhando perto do nível do solo pela tempestade pai, tanto a velocidade quanto o cisalhamento direcional do vento podem resultar na borda da fronteira tridimensional. Quanto mais forte for o limite de saída, mais forte será o cisalhamento vertical do vento resultante.",
+"x/2/h": "Componente horizontal",
+"x/2/0": "As frentes meteorológicas são fronteiras entre duas massas de ar de diferentes densidades, ou diferentes propriedades de temperatura e umidade, que normalmente são zonas de convergência no campo do vento e são a principal causa de tempo significativo. Dentro das análises meteorológicas superficiais, elas são representadas usando várias linhas coloridas e símbolos. As massas de ar geralmente diferem em temperatura e também podem diferir em umidade. O cisalhamento do vento na horizontal ocorre perto desses limites. Frentes frias apresentam faixas estreitas de tempestades e clima severo e podem ser precedidas por linhas de escamas e linhas secas. Frentes frias são limites superficiais mais nítidos com mais cisalhamento horizontal do vento do que frentes quentes. Quando uma frente se torna estacionária, ela pode degenerar em uma linha que separa regiões de diferentes velocidades do vento, conhecida como linha de cisalhamento, embora a direção do vento através da frente normalmente permaneça constante. Nos trópicos, as ondas tropicais se movem de leste a oeste através das bacias do Atlântico e do Pacífico oriental. O cisalhamento direcional e de velocidade pode ocorrer através do eixo de ondas tropicais mais fortes, como ventos setentrionais precedem o eixo de onda e ventos do sudeste são vistos atrás do eixo de onda. O cisalhamento horizontal do vento também pode ocorrer ao longo dos limites da brisa terrestre e da brisa marítima.",
+"x/3/h": "Perto da costa.",
+"x/3/0": "A magnitude dos ventos em alto mar é quase o dobro da velocidade do vento observada em terra. Isto é atribuído às diferenças de atrito entre massas de terra e águas costeiras. Às vezes, há até diferenças direcionais, especialmente se a brisa do mar local mudar o vento na costa durante o dia.",
+"x/4/h": "Componente vertical",
+"x/4/0": "Vento térmico é um termo meteorológico que não se refere a um vento real, mas a uma diferença no vento geostrófico entre dois níveis de pressão e, em essência, cisalhamento do vento. Só está presente em uma atmosfera com mudanças horizontais de temperatura (ou em um oceano com gradientes horizontais de densidade), ou seja, baroclinicidade. Em uma atmosfera barotropic, onde a temperatura é uniforme, o vento geostrófico é independente da altura. O nome deriva do fato de que esse vento flui em torno de áreas de baixa (e alta) temperatura da mesma maneira que o vento geostrófico flui em torno de áreas de baixa (e alta) pressão.",
+"x/5/h": "Efeitos em ciclones tropicais",
+"x/5/0": "Ciclones tropicais são, em essência, motores de calor que são alimentados pelo gradiente de temperatura entre a superfície quente do oceano tropical e a atmosfera superior mais fria. O desenvolvimento de ciclones tropicais requer valores relativamente baixos de cisalhamento vertical do vento para que seu núcleo quente possa permanecer acima do centro de circulação da superfície, promovendo assim a intensificação. Ciclones tropicais fortemente tosquiados enfraquecem à medida que a circulação superior é soprada para longe do centro de baixo nível."
+},
+"pistas": []
+},
+{
+"id": "windsor-castle",
+"titulo": "Castelo de Windsor",
+"secao": "artes",
+"en": "Windsor Castle",
+"texto": {
+"l/0": "O Castelo de Windsor é uma residência real em Windsor, no condado inglês de Berkshire, a oeste do centro de Londres. Está fortemente associada com a família real inglesa e britânica, e incorpora quase um milênio de história arquitetônica.",
+"l/1": "O castelo original foi construído no século XI, após a invasão normanda da Inglaterra por Guilherme, o Conquistador. Desde a época de Henrique I (que reinou entre 1100 e 135), tem sido usado pelo monarca e é o palácio mais ocupado da Europa. Os luxuosos apartamentos do castelo no início do século XIX foram descritos pelo historiador de arte Hugh Roberts como \"uma sequência soberba e incomparável de salas amplamente consideradas como a melhor e mais completa expressão do gosto georgiano posterior\". Dentro das muralhas do castelo está a Capela de São Jorge do século XV, considerada pelo historiador John Martin Robinson como \"uma das realizações supremas do design gótico perpendicular inglês\".",
+"l/2": "Originalmente projetado para projetar o domínio normando nos arredores de Londres e supervisionar uma parte estrategicamente importante do rio Tâmisa, o Castelo de Windsor foi construído como um motte-and-bailey, com três alas em torno de um monte central. Gradualmente substituído por fortificações de pedra, o castelo resistiu a um cerco prolongado durante a Primeira Guerra dos Barões no início do século XIII. Henrique III encomendou um luxuoso palácio real dentro do castelo durante a metade do século, e Eduardo III foi mais longe, reconstruindo o palácio para fazer um conjunto ainda maior de edifícios no que se tornaria \"o projeto secular mais caro de toda a Idade Média na Inglaterra\". O projeto central de Edward durou o período Tudor, durante o qual Henrique VIII e Isabel I fizeram uso crescente do castelo como uma corte real e centro de entretenimento diplomático.",
+"l/3": "O Castelo de Windsor sobreviveu ao período tumultuado da Guerra Civil Inglesa, quando foi usado como quartel-general militar pelas forças parlamentares e uma prisão para Carlos I. Na Restauração da monarquia em 1660, Carlos II reconstruiu grande parte do Castelo de Windsor com a ajuda do arquiteto Hugh May, criando um conjunto de interiores barrocos extravagantes. Após um período de negligência durante o século XVIII, George III e George IV tiveram o palácio de Charles II renovado e reconstruído a um custo colossal, produzindo o atual design dos apartamentos do estado, cheio de móveis rococó, gótico e barroco. A Rainha Vitória fez algumas pequenas mudanças no castelo, que se tornou o centro de entretenimento real durante grande parte de seu reinado. Durante a Primeira Guerra Mundial, a propriedade histórica inspirou a nomeação da Casa Real de Windsor. No reinado de Jorge VI, foi usado como refúgio pela família real durante as campanhas de bombardeio da Luftwaffe na Segunda Guerra Mundial. Uma extensa restauração de várias salas estaduais ocorreu depois que o castelo sobreviveu a um incêndio em 1992. É uma atração turística popular, um local para visitas ao estado, e foi a principal residência de Elizabeth II de 2011 a 2022.",
+"f/País": "Inglaterra",
+"f/Local": "Windsor, Berkshire",
+"f/Tipo": "Três alas de bailey com uma guarda redonda"
+},
+"pistas": []
+},
+{
+"id": "akhenaten",
+"titulo": "Akhenaten",
+"secao": "vidas",
+"en": "Akhenaten",
+"texto": {
+"l/0": "Akhenaton (pronuncia-se), também escrito Akhenaton, Echnaton, e Khuenaton (é-né-y ty, significando \"Efetivo para o Aton\"), foi um faraó egípcio antigo reinando ou 1351-1334 a.C., o décimo governante da Décima Décima Dinastia. Originalmente chamado Amenhotep IV (que significa \"Amon está satisfeito\", helenizado como Amenophis IV), no quinto ano de seu reinado, ele adotou o nome \"Akhenaton\".",
+"l/1": "Como faraó, Akhenaton é conhecido por abandonar a tradicional e politeísta religião egípcia antiga, e introduzir o Atenismo, ou adoração centrada em torno de Aton. As opiniões dos egiptólogos diferem quanto a se a política religiosa era absolutamente monoteísta, ou se era monolatrística, sincretista ou henoteísta. Essa mudança de cultura longe da religião tradicional foi revertida após sua morte. Os monumentos de Akhenaton foram desmantelados e escondidos, suas estátuas foram destruídas, e seu nome foi excluído das listas de governantes compiladas por faraós posteriores. A prática religiosa tradicional foi gradualmente restaurada, notavelmente sob seu sucessor Tutankhamon, que mudou seu nome de Tutankhaten no início de seu reinado. Quando, uns doze anos depois, governantes sem direitos claros de sucessão da XVIII Dinastia fundaram uma nova dinastia, eles desacreditaram Akhenaton e seus sucessores imediatos e se referiram a ele como \"o inimigo de Akhetaton\", \"o inimigo\" ou \"aquele criminoso\" em registros de arquivo.",
+"l/2": "Akhenaton estava quase perdido para a história até a descoberta de Amarna, ou Akhetaton, no final do século XIX, a nova capital que ele construiu para a adoração de Aton. Além disso, em 1907, uma múmia que poderia ser Akhenaton foi desenterrada do túmulo KV55 no Vale dos Reis por Edward R. Ayrton. Testes genéticos determinaram que o homem enterrado em KV55 era o pai de Tutancâmon, mas sua identificação como Akhenaton foi questionada.",
+"l/3": "A redescoberta de Akhenaton e as primeiras escavações de Flinders Petrie em Amarna despertaram grande interesse público no faraó e sua rainha Nefertiti. Ele tem sido descrito como \"enigmático\", \"misterioso\", \"revolucionário\", \"o maior idealista do mundo\", e \"o primeiro indivíduo da história\", mas também como \"herético\", \"fanático\", \"possivelmente insano\" e \"louco\". O fascínio público e acadêmico por Akhenaton vem de sua conexão com Tutancâmon, do estilo único e da alta qualidade das artes pictóricas que ele patrocinou, e da religião que ele tentou estabelecer, prenunciando o monoteísmo.",
+"f/Morte": "1336 BC or 1334 BC (aged c. 38)"
+},
+"pistas": [
+"ingles_solto: 1336 BC or 1334 BC (aged c. 38)"
+]
+},
+{
+"id": "algerian-war",
+"titulo": "Guerra argelina",
+"secao": "historia",
+"en": "Algerian War",
+"texto": {
+"l/0": "A Guerra Argelina, também conhecida como Revolução Argelina, Guerra Franco-Argélia ou Guerra de Independência da Argélia, foi um conflito armado entre a França e a Frente de Libertação Nacional da Argélia (FLN) de 1954 a 1962, que levou a Argélia a conquistar sua independência da França. Uma importante guerra de descolonização, foi um conflito complexo caracterizado por guerra de guerrilha e crimes de guerra. O conflito também se tornou uma guerra civil entre as diferentes comunidades e dentro das comunidades. A guerra ocorreu principalmente no território da Argélia francesa, com repercussões na França metropolitana.",
+"l/1": "Efetivamente iniciado por membros da FLN em 1 de novembro de 1954, durante o \"Dia de Todos os Santos Vermelhos\", o conflito levou a graves crises políticas na França, fazendo com que a queda da Quarta República (1946-1958), a ser substituído pela Quinta República com uma presidência reforçada. A brutalidade dos métodos empregados pelas forças francesas não conseguiu conquistar corações e mentes na Argélia, alienou o apoio na França metropolitana e desacreditava o prestígio francês no exterior. Enquanto a guerra se arrastava, o público francês lentamente se voltou contra ele e muitos dos principais aliados da França, incluindo os Estados Unidos, mudaram de apoiar a França para se abster no debate da ONU sobre a Argélia. Depois de grandes manifestações em Argel e várias outras cidades em favor da independência (1960) e uma resolução das Nações Unidas reconhecendo o direito à independência, Charles de Gaulle, o primeiro presidente da Quinta República, decidiu abrir uma série de negociações com a FLN. Estes concluíram com a assinatura dos Acordos Évianos em março de 1962. Um referendo ocorreu em 8 de abril de 1962 e o eleitorado francês aprovou os Acordos Évianos. O resultado final foi 91% a favor da ratificação deste acordo e em 1o de julho, os Acordos foram submetidos a um segundo referendo na Argélia, onde 99,72% votaram pela independência e apenas 0,28% contra.",
+"l/2": "A retirada francesa planejada levou a uma crise de estado. Isso incluiu várias tentativas de assassinato em De Gaulle, bem como algumas tentativas de golpes militares. A maioria das primeiras foram realizadas pela OEA, uma organização subterrânea formada principalmente por militares franceses que apoiavam uma Argélia francesa, que cometeu um grande número de atentados e assassinatos, tanto na Argélia quanto na pátria, para impedir a independência planejada.",
+"l/3": "A guerra causou a morte de entre 400.000 e 1,5 milhões de argelinos, 25.600 soldados franceses e 6.000 europeus. Crimes de guerra cometidos durante a guerra incluíram massacres de civis, estupro e tortura; os franceses destruíram mais de 8.000 aldeias, usaram armas químicas contra combatentes e civis e transferiram mais de 2 milhões de argelinos para campos de concentração. Após a independência em 1962, 900.000 europeus-alemães fugiram para a França em poucos meses por medo da vingança da FLN. O governo francês não estava preparado para receber um número tão grande de refugiados, o que causou tumulto na França. A maioria dos muçulmanos argelinos que trabalhavam para os franceses foram desarmados e deixados para trás, como o acordo entre as autoridades francesas e argelinas declarou que nenhuma ação poderia ser tomada contra eles. No entanto, os Harkis em particular, tendo servido como auxiliares do exército francês, eram considerados traidores e pela FLN ou por multidões de linchamento, muitas vezes depois de serem sequestrados e torturados. Cerca de 20.000 famílias Harki (cerca de 90.000 pessoas) conseguiram fugir para a França, algumas com a ajuda de seus oficiais franceses agindo contra as ordens, e hoje eles e seus descendentes formam uma parte significativa da população de argelinos na França.",
+"f/Local": "Argélia Francesa; transborda para a França Metropolitana",
+"f/Data": "1 de novembro de 1954 – 19 de março de 1962"
+},
+"pistas": []
+},
+{
+"id": "andromeda-galaxy",
+"titulo": "Galáxia de Andrômeda",
+"secao": "ciencias",
+"en": "Andromeda Galaxy",
+"texto": {
+"l/0": "A Galáxia de Andrômeda é uma galáxia espiral barrada e é a galáxia maior mais próxima da Via Láctea. Foi originalmente chamada de Nebulosa de Andrômeda e é catalogada como Messier 31, M31 e NGC 224. Andrômeda tem um diâmetro isofótico D25 de aproximadamente e é aproximadamente da Terra. O nome da galáxia deriva da área do céu da Terra em que aparece, a constelação de Andrômeda, que em si é nomeado após a princesa que era a esposa de Perseu na mitologia grega.",
+"l/1": "A massa viral da Galáxia de Andrômeda é da mesma ordem de magnitude que a da Via Láctea, em. A massa de qualquer galáxia é difícil de estimar com qualquer precisão, mas pensava-se que a galáxia de Andrômeda era mais massiva que a Via Láctea por uma margem de cerca de 25% a 50%. No entanto, isso tem sido questionado por estudos do início do século XXI, indicando uma massa possivelmente menor para a Galáxia de Andrômeda e uma massa maior para a Via Láctea. A Galáxia de Andrômeda tem um diâmetro de aproximadamente, tornando-se o maior membro do Grupo Local de galáxias em termos de extensão.",
+"l/2": "As galáxias Via Láctea e Andrômeda têm cerca de 50% de chance de colidir entre si nos próximos 10 bilhões de anos, potencialmente se fundindo para formar uma galáxia elíptica gigante ou uma grande galáxia lenticular.",
+"l/3": "Com uma magnitude aparente de 3.44, a Galáxia de Andrômeda está entre os objetos mais brilhantes de Messier, e é visível a olho nu da Terra nas noites de lua nova, mesmo quando visto de áreas com poluição luminosa moderada.",
+"f/Tipo": "SAB(s)b"
+},
+"pistas": []
+},
+{
+"id": "argument",
+"titulo": "Argumento",
+"secao": "ideias",
+"en": "Argument",
+"texto": {
+"l/0": "Um argumento é uma ou mais premissas - frases, declarações ou proposições - direcionadas para chegar a uma conclusão lógica. O propósito de um argumento é dar razões para o pensamento e a compreensão de alguém através de justificação, explicação ou persuasão. Como uma série de passos lógicos, os argumentos são destinados a determinar ou mostrar o grau de verdade ou aceitabilidade de uma conclusão lógica.",
+"l/1": "O processo de elaboração ou de apresentação de argumentos, argumentação, pode ser estudado a partir de três perspectivas principais: através da lógica, da dialética e da perspectiva retórica.",
+"l/2": "Na lógica, um argumento é geralmente expresso não em linguagem natural, mas em uma linguagem formal simbólica, e pode ser definido como qualquer grupo de proposições das quais se pretende seguir dos outros através de inferências dedutivamente válidas que preservam a verdade das premissas até a conclusão. Essa perspectiva lógica sobre o argumento é relevante para campos científicos como matemática e ciência da computação. Lógica é o estudo das formas de raciocínio em argumentos e o desenvolvimento de padrões e critérios para avaliar argumentos. Argumentos dedutivos podem ser válidos, e os válidos podem ser sólidos: em um argumento válido, premissas requerem a conclusão, mesmo que uma ou mais das premissas seja falsa e a conclusão seja falsa; em um argumento sólido, premissas verdadeiras exigem uma conclusão verdadeira. Argumentos indutivos, por outro lado, podem ter diferentes graus de força lógica: quanto mais forte ou mais convincente o argumento, maior a probabilidade de que a conclusão seja verdadeira, mais fraco o argumento, menor a probabilidade. Os padrões para avaliar argumentos não-dedutivos podem se basear em critérios diferentes ou adicionais da verdade - por exemplo, a persuasão das chamadas \"reivindicações de indispensabilidade\" em argumentos transcendentais, a qualidade das hipóteses em retrodução, ou mesmo a divulgação de novas possibilidades de pensar e agir.",
+"l/3": "Na dialética, e também em um sentido mais coloquial, um argumento pode ser concebido como um meio social e verbal de tentar resolver, ou pelo menos lutar com, um conflito ou diferença de opinião que surgiu ou existe entre duas ou mais partes. Para a perspectiva retórica, o argumento está constitutivamente ligado ao contexto, em particular com o tempo e o lugar em que o argumento está localizado. A partir dessa perspectiva, o argumento é avaliado não apenas por dois partidos (como em uma abordagem dialética), mas também por uma audiência. Tanto na dialética quanto na retórica, os argumentos são usados não através de linguagem formal, mas através da linguagem natural. Desde a antiguidade clássica, filósofos e retóricos desenvolveram listas de tipos de argumentos em que premissas e conclusões estão conectadas de maneiras informais e defeituosas."
+},
+"pistas": []
+},
+{
+"id": "australia-continent",
+"titulo": "Austrália (continente)",
+"secao": "paises",
+"en": "Australia (continent)",
+"texto": {
+"l/0": "O continente da Austrália, às vezes conhecido em contextos técnicos como Sahul, Austrália-Nova Guiné, Australínea ou Meganesia para distingui-lo do país da Austrália, está localizado dentro dos hemisférios sul e leste, perto do Sudeste Marítimo da Ásia. O continente inclui a Austrália continental, a Tasmânia, a ilha da Nova Guiné (Papua Nova Guiné e Nova Guiné Ocidental), as Ilhas Aru, as Ilhas Ashmore e Cartier, a maioria das Ilhas do Mar de Coral e algumas outras ilhas próximas. Situada na região geográfica da Oceania, mais especificamente na sub-região da Australásia, a Austrália é o menor dos sete continentes tradicionais.",
+"l/1": "O continente inclui uma plataforma continental sobreposta por mares rasos que o dividem em várias massas de terra - o Mar de Arafura e o Estreito de Torres entre a Austrália continental e a Nova Guiné, e o Estreito de Bass entre a Austrália continental e a Tasmânia. Quando o nível do mar foi mais baixo durante a era glacial do Pleistoceno, incluindo o Último Máximo Glacial, cerca de 18 mil a.C., eles foram conectados por terra seca à massa de terra combinada de Sahul. O nome \"Sahul\" deriva da Prateleira Sahul, que faz parte da plataforma continental do continente australiano. Durante os últimos 18 mil a 10 mil anos, o aumento do nível do mar transbordou as terras baixas e separou o continente no árido de hoje para o continente semiárido e as duas ilhas montanhosas da Nova Guiné e Tasmânia. Com uma área total de terra, o continente australiano é o menor, mais baixo, mais plano e o segundo continente mais seco (depois da Antártida) na Terra. Como o país da Austrália é principalmente em uma única massa de terra, e compreende a maior parte do continente, às vezes é informalmente referido como um continente insular, cercado por oceanos.",
+"l/2": "Papua Nova Guiné, um país dentro do continente, é um dos países mais cultural e linguisticamente diversos do mundo. É também uma das mais rurais, pois apenas 18% de sua população vive em centros urbanos. Papua Ocidental, uma região na Indonésia, é o lar de cerca de 44 grupos tribais isolados. A Austrália, a maior massa de terra do continente, é altamente urbanizada, e tem a 12a maior economia do mundo, com um dos maiores índices de desenvolvimento humano do mundo."
+},
+"pistas": [
+"repeticao_radical:  nome \"Sahul\" deriva da Prateleira Sahul, que faz parte da plataforma continental do continente australiano. Durante os "
+]
+},
+{
+"id": "bahrain",
+"titulo": "Bahrein",
+"secao": "paises",
+"en": "Bahrain",
+"texto": {
+"l/0": "O Bahrein, oficialmente o Reino do Bahrein, é um país insular na parte oriental da Península Arábica na Ásia Ocidental. Situado perto da costa ocidental do Golfo Pérsico, o país compreende um pequeno arquipélago de 33 ilhas naturais e mais 50 ilhas artificiais, centradas na Ilha do Bahrein, que compõe cerca de 80% da massa terrestre do país. Bahrein está situado entre o Qatar e a costa nordeste da Arábia Saudita, a que está ligado pelo Rei Fahd Causeway. A população é de 1.588.670 em 2024, dos quais 739.736 (46,6% da população) são cidadãos do Bahrein, e 848.934 são expatriados (53,4% da população). O Bahrein abrange alguns e é a terceira menor nação da Ásia depois das Maldivas e Cingapura. A capital e maior cidade é Manama.",
+"l/1": "A área que se estende pelo território atual do Bahrein já foi o local da antiga civilização Dilmun. É famosa desde a antiguidade por sua pesca de pérolas, que foram consideradas as melhores do mundo no século XIX. O Bahrein foi uma das primeiras áreas a ser influenciada pelo Islã, durante a vida de Maomé em 628. Após um período de domínio árabe, o Bahrein foi governado pelo Império Português de 1521 até 1602, quando foram expulsos pelo xá Abbas, o Grande do Safávida Irã. Em 1783, os Bani Utbah e tribos aliadas capturaram o Bahrein de Nasr Al-Madhkur. Desde então, foi governada pela família real Al Khalifa, com Ahmed al Fateh como o primeiro hakim do Bahrein.",
+"l/2": "No final do século XIX, seguindo sucessivos tratados com os britânicos, Bahrein tornou-se um protetorado do Reino Unido. Em 1971, declarou independência. Anteriormente um emirado, o Bahrein foi declarado uma monarquia semiconstitucional em 2002, e o artigo 2 da Constituição fez da sharia uma fonte principal de legislação. Em 2011, o país experimentou protestos inspirados na Primavera Árabe regional. A família real sunita Al Khalifa tem sido criticada por violar os direitos humanos de grupos incluindo dissidentes, figuras da oposição política e sua população muçulmana xiita.",
+"l/3": "O Bahrein é conhecido como uma das primeiras economias pós-petrolíferas do Golfo Pérsico, resultado de décadas de investimentos nos setores bancário e turístico. Muitas das maiores instituições financeiras do mundo têm presença em Manama, mas as receitas do petróleo ainda constituem uma parte significativa de seu orçamento governamental. É reconhecido pelo Banco Mundial como uma economia de alta renda. O Bahrein é membro das Nações Unidas, do Movimento dos Não-Alinhados, da Liga Árabe, da Organização de Cooperação Islâmica e do Conselho de Cooperação do Golfo. É um parceiro de diálogo da Organização de Cooperação de Xangai.",
+"f/Capital": "Manama",
+"f/Maior cidade": "Manama",
+"f/População": "1,501,635",
+"f/Área (km²)": "786.8",
+"f/Moeda": "Dinar do Bahrein",
+"f/Fundação": "1783"
+},
+"pistas": []
+},
+{
+"id": "banknote",
+"titulo": "Nota",
+"secao": "economia",
+"en": "Banknote",
+"texto": {
+"l/0": "Uma nota ou nota bancária também chamada de conta (inglês norte-americano) ou simplesmente nota é um tipo de papel-moeda que é feito e distribuído (\"emitido\") por um banco de emissão, a pagar ao portador sob demanda. As notas foram emitidas originalmente por bancos comerciais, que eram legalmente obrigados a resgatar as notas para curso legal (geralmente moeda de ouro ou prata) quando apresentadas ao caixa principal do banco de origem. Essas notas comerciais só foram negociadas pelo valor nominal no mercado servido pelo banco emissor. As notas comerciais foram substituídas principalmente por notas nacionais emitidas por bancos centrais ou autoridades monetárias.",
+"l/1": "Por extensão, a palavra \"nota\" é usada às vezes (inclusive por colecionadores) para se referir mais geralmente ao papel-moeda, mas em um sentido estrito notas que não foram emitidas por bancos, por exemplo, notas do governo, não são notas.",
+"l/2": "As notas nacionais são muitas vezes, mas nem sempre, legais, o que significa que os tribunais são obrigados a reconhecê-las como pagamento satisfatório de dívidas em dinheiro. Historicamente, os bancos procuraram garantir que sempre pudessem pagar clientes em moedas quando apresentassem notas para pagamento. Esta prática de \"apoiar\" notas com algo de substância é a base para a história dos bancos centrais apoiando suas moedas em ouro ou prata. Hoje, a maioria das moedas nacionais não tem apoio em metais preciosos ou commodities e tem valor apenas por fiat. Exceto para não-circulação de alto valor ou metais preciosos, moedas são usadas para unidades monetárias de menor valor, enquanto notas são usadas para valores mais altos."
+},
+"pistas": []
+},
+{
+"id": "bebida",
+"titulo": "Bebida",
+"secao": "cotidiano",
+"en": "Drink",
+"texto": {
+"l/0": "Uma bebida ou bebida é um líquido destinado ao consumo humano. Água é a base comum para bebidas. Além de sua função vital de satisfazer a sede, as bebidas desempenham papéis importantes na cultura humana. Os tipos comuns de bebidas incluem água potável, leite, suco, smoothies e refrigerantes. Tradicionalmente, bebidas quentes englobam café, chá e chocolate quente. Bebidas com cafeína que contêm cafeína estimulante foram consumidas por séculos.",
+"l/1": "Além disso, bebidas alcoólicas como vinho, cerveja e bebidas alcoólicas, que contêm a substância psicoativa etanol, fazem parte da cultura humana há mais de 8.000 anos. Bebidas não alcoólicas normalmente se referem a bebidas que são tradicionalmente alcoólicas, mas são produzidas com um teor de álcool muito baixo em volume ou o álcool é removido.",
+"x/0/h": "Biologia",
+"x/0/0": "Quando o corpo humano fica desidratado, uma pessoa experimenta sede. Esse desejo por fluidos resulta em uma necessidade instintiva de beber. A sede é regulada pelo hipotálamo em resposta a mudanças sutis nos níveis de eletrólitos do corpo, e também como resultado de mudanças no volume de sangue circulando. A privação completa de bebidas (ou seja, água) resultará em morte mais rápido do que a remoção de qualquer outra substância além do oxigênio. Água e leite (um fluido à base de água) foram bebidas básicas ao longo da história. Como a água é essencial para a vida, também tem sido portadora de muitas doenças."
+},
+"pistas": []
+},
+{
+"id": "bicycle",
+"titulo": "Bicicleta",
+"secao": "ciencias",
+"en": "Bicycle",
+"texto": {
+"l/0": "Uma bicicleta, também chamada de pedal, bicicleta, push-bike ou ciclo, é um veículo de pedal, motorizado, assistido por humanos, com duas rodas presas a um quadro, uma atrás da outra. A é chamado de ciclista ou ciclista.",
+"l/1": "A bicicleta foi inventada na Europa no século XIX. No início do século XXI, havia mais de 1 bilhão de bicicletas. Bicicletas são o principal meio de transporte em muitas regiões. Eles também são populares para recreação, e foram adaptados para uso como brinquedos infantis. Bicicletas são usadas para deslocamento, compras, fitness, aplicações militares e policiais, serviços de correio, corridas de bicicleta e ciclismo artístico.",
+"l/2": "A forma básica e configuração de uma bicicleta típica de pé ou \"segurança\", mudou pouco desde que o primeiro modelo de corrente foi desenvolvido por volta de 1885. No entanto, muitos detalhes foram melhorados, especialmente desde o advento dos materiais modernos e do design assistido por computador. Estes permitiram uma proliferação de projetos especializados para muitos tipos de ciclismo. No século XXI, as bicicletas elétricas tornaram-se populares.",
+"l/3": "A invenção da bicicleta teve um enorme efeito na sociedade, tanto em termos de cultura quanto de avanços nos métodos industriais modernos. Vários componentes que desempenharam um papel fundamental no desenvolvimento do carro foram inicialmente inventados para uso na bicicleta, incluindo rolamentos de esferas, pneus pneumáticos, rodas dentadas acionadas por correntes e rodas com tensão."
+},
+"pistas": []
+},
+{
+"id": "black-market",
+"titulo": "Mercado negro",
+"secao": "economia",
+"en": "Black market",
+"texto": {
+"l/0": "Um mercado negro é um mercado clandestino ou uma série de transações que tem algum aspecto de ilegalidade dentro de uma jurisdição legal; também pode não estar em conformidade com um conjunto institucional de regras. Se a regra define o conjunto de bens e serviços cuja produção e distribuição são proibidas ou restritas por lei, o não cumprimento da regra constitui um comércio de mercado negro, já que a transação em si é ilegal. Tais transações incluem o tráfico ilegal de drogas, prostituição (onde proibido), transações ilegais de moeda e tráfico de pessoas.",
+"l/1": "Os participantes costumam esconder o comportamento ilegal das autoridades governamentais ou reguladores. Dinheiro continua sendo o meio preferido de troca por transações ilegais, pois é mais difícil de rastrear. Razões comuns para se envolver em atividade no mercado negro incluem a negociação de contrabando, evitando impostos ou regulamentos, ou evitando controles de preços e racionamento. Tais atividades são geralmente referidas usando o artigo definido, por exemplo, \"o mercado negro em carne de arbusto\".",
+"l/2": "O mercado negro é distinto do mercado cinza, no qual as mercadorias são distribuídas através de canais que, embora legais, não são oficiais, não autorizadas ou não intencionais pelo fabricante original, e o mercado branco, no qual o comércio é legal e oficial.",
+"l/3": "Dinheiro negro é o produto de uma transação ilegal, na qual a renda e outros impostos não foram pagos. O dinheiro negro é frequentemente associado à lavagem de dinheiro, um processo usado para esconder a fonte ilegítima do dinheiro. Devido à natureza clandestina da economia negra, não é possível determinar seu tamanho e escopo."
+},
+"pistas": []
+}
+]

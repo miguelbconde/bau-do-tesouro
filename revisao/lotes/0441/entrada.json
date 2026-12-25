@@ -1,0 +1,349 @@
+[
+{
+"id": "siderite",
+"titulo": "Siderite",
+"secao": "minerio",
+"en": "Siderite",
+"texto": {
+"l/0": "Siderite é um mineral composto de carbonato de ferro (II) (FeCO3). Seu nome vem da palavra grega antiga, que significa \"ferro\". Um valioso minério de ferro, consiste em 48% de ferro e não tem enxofre e fósforo. Zinco, magnésio e manganês geralmente substituem o ferro, resultando na série de soluções sólidas siderite-ferrsonita, siderite-magnesite e siderite-rodocrosite.",
+"l/1": "Siderite tem dureza de Mohs de 3,75 a 4,25, uma gravidade específica de 3,96, uma faixa branca e um brilho vítreo ou perolado. Siderite é antiferromagnética abaixo da temperatura de Néel, que pode ajudar na sua identificação.",
+"l/2": "Cristaliza no sistema de cristal trigonal; cristais são de forma romboédrica, tipicamente com faces curvas e estriadas. Também ocorre em massa. A cor varia de amarelo a marrom escuro ou preto, sendo este último devido à presença de manganês.",
+"l/3": "Siderite é comumente encontrada em veias hidrotermais, e está associada com barita, fluorita, galena e outros. É também um mineral diagenético comum em xistos e arenitos, onde às vezes forma concreções, que podem envolver fósseis preservados tridimensionalmente. Em rochas sedimentares, siderite geralmente se forma em profundidades de enterro rasas e sua composição elementar é muitas vezes relacionada ao ambiente deposicional dos sedimentos circundantes. Além disso, vários estudos recentes usaram a composição isotópica de oxigênio de esfaerosiderita (um tipo associado a solos) como um proxy para a composição isotópica de água meteórica logo após a deposição. Evidências da presença de siderite em Marte estão sendo interpretadas como um possível indicador da presença de água abundante no início da história climática daquele planeta.",
+"f/Fórmula": "FeCO3",
+"f/Categoria": "Mineral de carbonato",
+"f/Cor": "Amarelo pálido a castanho, cinza, marrom, verde, vermelho, preto e às vezes quase incolor",
+"f/Dureza (Mohs)": "3.75–4.25"
+},
+"pistas": []
+},
+{
+"id": "spring-device",
+"titulo": "Primavera (dispositivo)",
+"secao": "ciencias",
+"en": "Spring (device)",
+"texto": {
+"l/0": "Uma mola é um dispositivo que consiste em um material elástico, mas em grande parte rígido (normalmente metal) dobrado ou moldado em uma forma (especialmente uma bobina) que pode retornar à forma depois de ser comprimido, estendido ou torcido. As molas podem armazenar energia quando comprimidas, quando estendidas e/ou quando torcidas. No uso diário, o termo mais frequentemente se refere a molas de bobina, mas há muitos projetos de molas diferentes. As molas modernas são tipicamente fabricadas a partir de aço de mola. Um exemplo de uma mola não metálica é o arco, feito tradicionalmente de madeira de teixo flexível, que quando desenhada armazena energia para impulsionar uma flecha.",
+"l/1": "Quando uma mola convencional, sem características de variabilidade de rigidez, é comprimida ou esticada de sua posição de repouso, ela exerce uma força oposta aproximadamente proporcional à sua mudança de comprimento (esta aproximação se quebra para deflexões maiores). A taxa ou constante de mola de uma mola é a mudança na força que ela exerce, dividida pela mudança na deflexão da mola. Ou seja, é o gradiente da curva força versus deflexão. Uma taxa de mola de extensão ou compressão é expressa em unidades de força divididas por distância, por exemplo, N/m ou lbf/in. Uma mola de torção é uma mola que funciona por torção; quando ela é torcida em torno de seu eixo por um ângulo, produz um torque proporcional ao ângulo. A taxa de uma mola de torção é em unidades de torque divididas por ângulo, como N Ém/rad ou ft lbf/degree. A taxa inversa da mola é a conformidade, isto é: se uma mola tem uma taxa de 10 N/mm, tem uma conformidade de 0,1 mm/N. A rigidez (ou taxa) das molas em paralelo é aditiva, assim como a conformidade das molas em série.",
+"l/2": "As molas são feitas de uma variedade de materiais elásticos, sendo o aço de mola o mais comum. Pequenas molas podem ser feridas de estoque pré-endurecidos, enquanto as maiores são feitas de aço recozido e endurecido após a fabricação. Alguns metais não ferrosos também são usados, incluindo bronze fosforescente e titânio para peças que requerem resistência à corrosão, e cobre de berílio de baixa resistência para molas que transportam corrente elétrica."
+},
+"pistas": []
+},
+{
+"id": "steam-turbine",
+"titulo": "Turbina a vapor",
+"secao": "minerio",
+"en": "Steam turbine",
+"texto": {
+"l/0": "Uma turbina a vapor ou motor de turbina a vapor é uma máquina ou motor de calor que extrai energia térmica do vapor pressurizado e usa-a para fazer trabalho mecânico utilizando um eixo de saída rotativo. Sua forma moderna foi inventada por Sir Charles Parsons em 1884 e revolucionou a propulsão e navegação marítima. A fabricação de uma turbina a vapor moderna envolve metalurgia avançada para formar ligas de aço de alta qualidade em peças de precisão usando tecnologias que se tornaram disponíveis no século XX; os avanços contínuos na durabilidade e eficiência das turbinas a vapor permanecem centrais para a economia de energia do século XXI. A maior turbina a vapor já construída é a aerogeradora Arabelle de 1.770 MW, construída pela Arabelle Solutions (anteriormente GE Steam Power), duas unidades serão instaladas na Central Nuclear de Hinkley Point C, na Inglaterra.",
+"l/1": "A turbina a vapor é uma forma de motor térmico que deriva muito de sua melhoria na eficiência termodinâmica do uso de múltiplos estágios na expansão do vapor, o que resulta em uma aproximação ao processo de expansão reversível ideal. Como a turbina gera movimento rotativo, pode ser acoplada a um gerador para aproveitar seu movimento para a eletricidade. Esses turbogeradores são o núcleo das usinas térmicas que podem ser alimentadas por combustíveis fósseis, combustíveis nucleares, geotérmica ou energia solar. Cerca de 42% de toda a geração de eletricidade nos Estados Unidos em 2022 foi pelo uso de turbinas a vapor. Desafios técnicos incluem desequilíbrio do rotor, vibração, desgaste do rolamento e expansão desigual (várias formas de choque térmico).",
+"f/Setor": "Energia"
+},
+"pistas": []
+},
+{
+"id": "surface-tension",
+"titulo": "Tensão superficial",
+"secao": "ciencias",
+"en": "Surface tension",
+"texto": {
+"l/0": "Tensão superficial é a energia por unidade de área devido a ter uma superfície em um líquido. Tem a dimensão de força por unidade de comprimento, ou energia por unidade de área. Os dois são equivalentes, mas quando se refere à energia por unidade de área, é comum usar o termo energia superficial, que é um termo mais geral no sentido de que se aplica também aos sólidos. A tensão superficial é usada para líquidos, enquanto a tensão superficial e a energia superficial são mais comumente usadas para sólidos.",
+"l/1": "Um exemplo de sua relevância é a tendência de superfícies líquidas em repouso encolherem para a área mínima possível. Devido à atração relativamente alta de moléculas de água entre si através de uma rede de ligações de hidrogênio, a água tem uma tensão superficial maior (72,8 milinewtons (mN) por metro a 20 ° C) do que a maioria dos outros líquidos. Isso permite que objetos com uma densidade maior do que a água, como lâminas de barbear e insetos (por exemplo, estridentes de água) flutuem em uma superfície de água sem ficarem parcialmente submersos.",
+"l/2": "A magnitude da tensão superficial está conectada às forças entre as moléculas na superfície. Portanto, os surfactantes são frequentemente usados para reduzi-lo, então há mais contato entre o líquido e outro material, por exemplo, detergentes. Também pode levar à pressão dentro de bolhas de água, assim como muitos outros fenômenos; é uma propriedade clássica e bem estudada comum a todos os líquidos."
+},
+"pistas": []
+},
+{
+"id": "zirconium",
+"titulo": "Zircônio",
+"secao": "ciencias",
+"en": "Zirconium",
+"texto": {
+"l/0": "Zircônio é um elemento químico, tem símbolo Zr e número atômico 40. Identificado pela primeira vez em 1789, isolado em forma impura em 1824, e fabricado em escala em 1925, o zircônio puro é um metal de transição brilhante com uma cor branco-acinzentado que se assemelha ao háfnio e, em menor grau, ao titânio. É sólido à temperatura ambiente, dúctil, maleável e resistente à corrosão. O nome zircônio é derivado do nome do mineral zircônio, a fonte mais importante de zircônio. A palavra está relacionada com zargun persa (zircão; zar-gun, \"como ouro\" ou \"como ouro\"). Além do zircônio, o zircônio ocorre em mais de 140 outros minerais, incluindo baddeleyite e eudialyte; a maioria do zircônio é produzido como um subproduto de minerais extraídos para titânio e estanho.",
+"l/1": "O zircônio forma uma variedade de compostos inorgânicos, como dióxido de zircônio, e compostos organometálicos, como o dicloreto de zircônio. Cinco isótopos ocorrem naturalmente, quatro dos quais são estáveis. O metal e suas ligas são usados principalmente como refratários e opacificadores; ligas de zircônio são usadas para hastes de combustível nuclear folheadas devido à sua baixa absorção de nêutrons e forte resistência à corrosão, e em veículos espaciais e pás de turbina onde alta resistência ao calor é necessária. Zircônio também encontra usos em flashbulbs, aplicações biomédicas, tais como implantes dentários e próteses, desodorante, e sistemas de purificação de água.",
+"l/2": "Os compostos de zircônio não têm papel biológico conhecido, embora o elemento seja amplamente distribuído na natureza e apareça em pequenas quantidades em sistemas biológicos sem efeitos adversos. Não há indicação de zircônio como carcinógeno. Os principais perigos colocados pelo zircônio são a inflamabilidade em forma de pó e a irritação dos olhos."
+},
+"pistas": []
+},
+{
+"id": "aquatic-ecosystem",
+"titulo": "Ecossistema aquático",
+"secao": "ecologia",
+"en": "Aquatic ecosystem",
+"texto": {
+"l/0": "Um ecossistema aquático é um ecossistema encontrado dentro e ao redor de um corpo de água, em contraste com ecossistemas terrestres terrestres. Ecossistemas aquáticos contêm comunidades de organismos - vida aquática - que são dependentes uns dos outros e de seu ambiente. Os dois principais tipos de ecossistemas aquáticos são ecossistemas marinhos e ecossistemas de água doce. Ecossistemas de água doce podem ser lentáticos (água lenta, incluindo piscinas, lagoas e lagos); lóticos (água movente mais rápida, por exemplo, riachos e rios); e zonas úmidas (áreas onde o solo está saturado ou inundado por pelo menos parte do tempo).",
+"x/0/h": "Funções",
+"x/0/0": "Ecossistemas aquáticos desempenham muitas funções ambientais importantes. Por exemplo, eles reciclam nutrientes, purificam água, atenuam inundações, recarregam água subterrânea e fornecem habitats para a vida selvagem. A biota de um ecossistema aquático contribui para sua autopurificação, principalmente microorganismos, fitoplâncton, plantas superiores, invertebrados, peixes, bactérias, protistas, fungos aquáticos e muito mais. Esses organismos estão ativamente envolvidos em múltiplos processos de autopurificação, incluindo destruição de matéria orgânica e filtração de água. É crucial que os ecossistemas aquáticos sejam automantidos de forma confiável, pois também fornecem habitats para espécies que residem neles.",
+"x/1/h": "Organismos autotróficos",
+"x/1/0": "Organismos autotróficos são produtores que geram compostos orgânicos a partir de material inorgânico. As algas usam a energia solar para gerar biomassa a partir de dióxido de carbono e são possivelmente os organismos autotróficos mais importantes em ambientes aquáticos. Quanto mais rasa a água, maior a contribuição de biomassa dos vasos de plantas enraizadas e flutuantes. Essas duas fontes se combinam para produzir a produção extraordinária de estuários e zonas úmidas, como esta biomassa autotrófica é convertida em peixes, pássaros, anfíbios e outras espécies aquáticas."
+},
+"pistas": [
+"repeticao_exata:  dentro e ao redor de um corpo de água, em contraste com ecossistemas terrestres terrestres. Ecossistemas aquáticos cont"
+]
+},
+{
+"id": "atomic-orbital",
+"titulo": "Orbital atômico",
+"secao": "ciencias",
+"en": "Atomic orbital",
+"texto": {
+"l/0": "Na mecânica quântica, um orbital atômico é uma função que descreve a localização e o comportamento de onda de um elétron em um átomo. Esta função descreve a distribuição de carga de um elétron em torno do núcleo do átomo, e pode ser usada para calcular a probabilidade de encontrar um elétron em uma região específica em torno do núcleo.",
+"l/1": "Cada orbital em um átomo é caracterizado por um conjunto de valores de três números quânticos, e, que correspondem respectivamente à energia de um elétron, seu momento angular orbital, e seu momento angular orbital projetado ao longo de um eixo escolhido. Os orbitais com um número quântico magnético bem definido são geralmente de valor complexo. Orbitais de valor real podem ser formados como combinações lineares de orbitais, e são frequentemente rotulados usando polinômios harmônicos associados (por exemplo, xy, ) que descrevem sua estrutura angular.",
+"l/2": "Um orbital pode ser ocupado por um máximo de dois elétrons, cada um com sua própria projeção de rotação. Os nomes simples orbital, orbital p, orbital d e orbital f referem-se a orbitais com o número quântico do momento angular e, respectivamente. Esses nomes, juntamente com seus valores n, são usados para descrever configurações eletrônicas de átomos. São derivados de descrições iniciais de certas séries de linhas espectroscópicas de metais alcalinos como afiadas, principais, difusas e fundamentais. Orbitals para continuar alfabeticamente (g, h, i, k,...), omitindo j porque algumas línguas não distinguem entre as letras \"i\" e \"j\".",
+"l/3": "Os orbitais atômicos são blocos básicos do modelo orbital atômico (ou modelo de nuvem de elétrons ou mecânica de ondas), uma estrutura moderna para visualizar o comportamento submicroscópico de elétrons na matéria. Neste modelo, a nuvem de elétrons de um átomo pode ser vista como sendo construída (em aproximação) em uma configuração de elétrons que é um produto de orbitais atômicos semelhantes a hidrogênio. A periodicidade de repetição de blocos de 2, 6, 10 e 14 elementos dentro de seções da tabela periódica surge naturalmente do número total de elétrons que ocupam um conjunto completo de orbitais s, p, d e f, respectivamente, embora para valores mais elevados de número quântico, particularmente quando o átomo carrega uma carga positiva, as energias de certas sub-conchas se tornam muito semelhantes e, portanto, a ordem em que eles são ditos serem povoados por elétrons (por exemplo, C4)."
+},
+"pistas": [
+"parenteses_vazios: nte rotulados usando polinômios harmônicos associados (por exemplo, xy, ) que descrevem sua estrutura angular."
+]
+},
+{
+"id": "bellows",
+"titulo": "Bellows",
+"secao": "minerio",
+"en": "Bellows",
+"texto": {
+"l/0": "Os fole são um dispositivo construído para expulsar uma explosão de ar controlada. O tipo mais simples consiste em uma bolsa flexível composta por um par de placas rígidas com alças unidas por lados de couro flexíveis, envolvendo uma cavidade aproximadamente hermética que pode ser expandida e contraída operando as alças, e equipada com uma válvula que permite que o ar preencha a cavidade quando expandido, e com um tubo através do qual o ar é forçado para fora em um fluxo quando a cavidade é comprimida. Tem muitas aplicações, em particular soprando em um fogo para fornecê-lo com ar.",
+"l/1": "O termo \"sola\" é usado por extensão para uma bolsa flexível cujo volume pode ser alterado por compressão ou expansão, mas não usado para entregar ar. Por exemplo, a bolsa hermética (mas não hermética) que permite que a distância entre a lente e o filme de uma câmera fotográfica dobrável seja variada é chamada de fole.",
+"x/0/h": "Etimologia",
+"x/0/0": "\"Bellows\" é usado apenas no plural. O nome em inglês antigo para \"belows\" era blestb Él(i)g, blest-b Él(i)g 'blast-bag', 'blowing-bag'; o prefixo foi descartado e no século XI o simples bęlg, bylg, bylig ('bag') foi usado. A palavra é cognato com \"barriga\". Há palavras semelhantes em nórdico antigo, sueco, dinamarquês e holandês (blaasbalg), mas a derivação não é certa. \"Bellows\" parece não ser cognato com a folise latina superficialmente semelhante."
+},
+"pistas": []
+},
+{
+"id": "biological-dispersal",
+"titulo": "Dispersão biológica",
+"secao": "ecologia",
+"en": "Biological dispersal",
+"texto": {
+"l/0": "A dispersão biológica refere-se tanto ao movimento de indivíduos (animais, plantas, fungos, bactérias, etc.) de seu local de nascimento para seu local de reprodução ('dispersão natal') e o movimento de um local de reprodução para outro ('dispersão de reprodução'). O termo também engloba o movimento de propágulos, como sementes e esporos. Tecnicamente, dispersão é definida como qualquer movimento que tem o potencial de levar ao fluxo gênico. O ato de dispersão envolve três fases: partida, transferência e assentamento. Cada fase está associada a custos e benefícios distintos. Simplesmente movendo-se de um habitat para outro, a dispersão de um indivíduo pode influenciar não apenas sua própria aptidão, mas também processos mais amplos, como dinâmica populacional, genética populacional e distribuição de espécies. Compreender a dispersão e suas consequências, tanto para estratégias evolutivas em nível de espécie quanto para processos em nível de ecossistema, requer compreensão sobre o tipo de dispersão, a faixa de dispersão de uma dada espécie e os mecanismos de dispersão envolvidos. Dispersão biológica pode ser correlacionada com a densidade populacional. A gama de variações da localização de uma espécie determina a faixa de expansão.",
+"l/1": "A dispersão biológica pode ser contrastada com a geodispersão, que se refere à mistura de populações previamente isoladas (ou biotas inteiras) após a erosão das barreiras geográficas para a dispersão ou fluxo gênico.",
+"l/2": "A dispersão pode ser distinguida da migração animal (tipicamente movimento sazonal de ida e volta), embora dentro da genética da população, os termos \"migração\" e \"dispersão\" sejam frequentemente usados de forma intercambiável.",
+"l/3": "Além disso, a dispersão biológica é afetada e limitada por diferentes condições ambientais e individuais. Isso leva a uma ampla gama de consequências sobre os organismos presentes no ambiente e sua capacidade de adaptar seus métodos de dispersão a esse ambiente."
+},
+"pistas": []
+},
+{
+"id": "bismuth",
+"titulo": "Bismuth",
+"secao": "ciencias",
+"en": "Bismuth",
+"texto": {
+"l/0": "Bismuto é um elemento químico, tem símbolo Bi e número atômico 83. É um metal pós-transição e um dos pnictogênios, com propriedades químicas que se assemelham ao seu grupo mais leve 15 irmãos arsênico e antimônio. O bismuto elementar ocorre naturalmente, e suas formas de sulfeto e óxido são minérios comerciais importantes. O elemento livre é 86% tão denso quanto o chumbo. É um metal frágil com uma cor branco-prateada quando produzido na hora. A oxidação superficial geralmente dá amostras do metal um pouco rosado. Mais oxidação sob calor pode dar ao bismuto uma aparência vividamente iridescente devido à interferência de película fina. O bismuto é o elemento mais diamagnético e de todos os metais, está entre os mais resistentes eletricamente e menos condutores térmicos conhecidos.",
+"l/1": "Bismuth era anteriormente entendido como o elemento com a maior massa atômica cujos núcleos não decaem espontaneamente, mas em 2003, foi encontrado muito ligeiramente radioativo. O único isótopo primordial do metal, bismuto-209, sofre decaimento alfa com uma meia-vida cerca de um bilhão de vezes maior do que a idade estimada do universo.",
+"l/2": "O metal bismuto é conhecido desde os tempos antigos. Antes dos métodos analíticos modernos, as semelhanças metalúrgicas do bismuto para chumbo e estanho muitas vezes o levaram a ser confundido com esses metais. A etimologia de \"bismuto\" é incerta. O nome pode vir de traduções neo-latinas do século XVI das palavras alemãs ou, que significa \"massa branca\", que foram traduzidas como ou.",
+"l/3": "Compostos de bismuto representam cerca de metade da produção global de bismuto. Eles são usados em cosméticos, pigmentos e alguns produtos farmacêuticos, principalmente subsalicilato de bismuto pode ser usado para tratar diarréia. A propensão incomum de Bismuth para expandir enquanto se solidifica é responsável por alguns de seus usos, como na fundição do tipo de impressão. Bismuth, quando em sua forma elementar, tem uma toxicidade incomumente baixa para um metal pesado. Como a toxicidade do chumbo e o custo de sua remediação ambiental se tornaram mais aparentes durante o século XX, ligas de bismuto adequadas ganharam popularidade como substitutos para o chumbo. Atualmente, cerca de um terço da produção global de bismuto é dedicada a necessidades anteriormente atendidas pelo chumbo."
+},
+"pistas": []
+},
+{
+"id": "black-body-radiation",
+"titulo": "Radiação de corpo negro",
+"secao": "ciencias",
+"en": "Black-body radiation",
+"texto": {
+"l/0": "Um invólucro perfeitamente isolado que está em equilíbrio térmico internamente contém radiação do corpo negro e irá emiti-lo através de um buraco feito em sua parede, desde que o buraco seja pequeno o suficiente para ter um efeito insignificante sobre o equilíbrio. A radiação térmica emitida espontaneamente por muitos objetos comuns pode ser aproximada como radiação do corpo negro.",
+"l/1": "De particular importância, embora planetas e estrelas (incluindo a Terra e o Sol) não estejam em equilíbrio térmico com seus arredores nem corpos negros perfeitos, a radiação do corpo negro ainda é uma boa primeira aproximação para a energia que eles emitem.",
+"l/2": "Um corpo negro à temperatura ambiente irradia principalmente no espectro infravermelho, que não pode ser percebido pelo olho humano, mas pode ser sentido por alguns répteis. é medida que o objeto aumenta de temperatura, o espectro de emissão fica mais forte e se estende para a faixa visual humana, e o objeto parece vermelho. é medida que sua temperatura aumenta ainda mais, emite mais e mais luz laranja, amarela, verde e azul (e, finalmente, além da violeta, ultravioleta).",
+"l/3": "O termo corpo negro foi introduzido por Gustav Kirchhoff em 1860. A radiação do corpo negro também é chamada de radiação térmica, radiação da cavidade, radiação completa ou radiação de temperatura."
+},
+"pistas": []
+},
+{
+"id": "bog",
+"titulo": "Bog",
+"secao": "ecologia",
+"en": "Bog",
+"texto": {
+"l/0": "Um pântano ou pântano é uma zona úmida que acumula turfa como um depósito de materiais de plantas mortas, muitas vezes musgos, tipicamente musgo de esfagno. É um dos quatro principais tipos de zonas úmidas. Outros nomes para pântanos incluem lama, musgos, migmire e mosquete; as lamas alcalinas são chamadas de fens. Um bayhead é outro tipo de pântano encontrado na floresta dos estados da Costa do Golfo nos Estados Unidos. Eles são frequentemente cobertos de arbustos de urze ou de banha enraizada no musgo e na turfa do esfagno. A acumulação gradual de material vegetal em decomposição em um pântano funciona como um sumidouro de carbono.",
+"l/1": "Bogs ocorrem onde a água na superfície do solo é ácida e pobre em nutrientes. Um pântano geralmente é encontrado em um solo macio de água doce esponjoso que é composto de matéria vegetal decaída que é conhecida como turfa. Eles são geralmente encontrados em climas mais frios do norte e são formados em bacias de lago mal drenadas. Em contraste com os fenos, eles derivam a maior parte de sua água da precipitação, em vez de água subterrânea ou superficial rica em minerais. A água que flui dos pântanos tem uma cor marrom característica, que vem de taninos de turfa dissolvidos. Em geral, a baixa fertilidade e o clima frio resultam em um crescimento relativamente lento das plantas, mas a deterioração é ainda mais lenta devido aos baixos níveis de oxigênio em solos saturados. Assim, a turfa se acumula. Grandes áreas da paisagem podem ser cobertas com muitos metros de profundidade em turfa.",
+"l/2": "Os pântanos têm assembléias distintas de espécies animais, fúngicas e vegetais, e são de alta importância para a biodiversidade, particularmente em paisagens que são de outra forma estabelecidas e cultivadas.",
+"x/0/h": "Distribuição e extensão",
+"x/0/0": "Os bóias são amplamente distribuídos em climas frios e temperados, principalmente em ecossistemas boreais no Hemisfério Norte. A maior zona úmida do mundo é o pântano das planícies siberianas ocidentais na Rússia, que cobrem mais de um milhão de quilômetros quadrados. Grandes turfeiras também ocorrem na América do Norte, particularmente na Baía de Hudson e na Bacia do Rio Mackenzie. São menos comuns no Hemisfério Sul, sendo a maior a Moorland de Magalhães, que compreende cerca de 44 mil km2 no sul da América do Sul. Os pântanos de esfagnum eram comuns no norte da Europa, mas muitas vezes foram limpos e drenados para a agricultura. Um artigo liderado por Graeme T. Swindles em 2019 mostrou que as turfeiras em toda a Europa sofreram secagem rápida nos últimos séculos devido a impactos humanos, incluindo drenagem, corte de turfa e queima. Uma expedição de 2014 saindo da aldeia de Itanga, na República do Congo, descobriu um pântano de turfa \"tão grande quanto a Inglaterra\", que se estende até a vizinha República Democrática do Congo. A geografia da Irlanda já foi coberta de pântanos antes do desmatamento em massa durante os anos 1800.",
+"x/1/h": "Definição",
+"x/1/0": "Como todas as zonas húmidas, é difícil definir rigidamente os pântanos por várias razões, incluindo variações entre os pântanos, a natureza intermédia das zonas húmidas como um intermediário entre os ecossistemas terrestres e aquáticos, e definições variáveis entre os sistemas de classificação das zonas húmidas. No entanto, há características comuns a todos os pântanos que fornecem uma definição ampla:",
+"x/1/1": "Porque todos os pântanos têm turfa, eles são um tipo de turfa. Como um ecossistema produtor de turfa, eles também são classificados como miras, juntamente com fenos. Os rãs diferem dos fens, em que os fens recebem água e nutrientes da superfície rica em minerais ou águas subterrâneas, enquanto os rãs recebem água e nutrientes da precipitação. Como os fenos são abastecidos com água rica em minerais, eles tendem a variar de ligeiramente ácidas a ligeiramente básicas, enquanto os pântanos são sempre ácidos porque a precipitação não possui os minerais dissolvidos (por exemplo, cálcio, magnésio, carbonato) que atuam para amortecer a acidez natural do dióxido de carbono atmosférico. Geografia e geologia tanto impactam a hidrologia: como o conteúdo mineral das águas subterrâneas reflete a geologia do leito, pode haver grande variabilidade em alguns íons comuns (por exemplo, manganês, ferro), enquanto a proximidade das áreas costeiras está associada a maiores concentrações de sulfato e sódio.",
+"x/2/h": "Ecologia e proteção",
+"x/2/0": "Há muitos animais, fungos e plantas altamente especializados associados ao habitat de pântano. A maioria é capaz de tolerar a combinação de baixos níveis de nutrientes e alagamento. O esfagno é geralmente abundante, junto com arbustos ericáceos. Os arbustos são muitas vezes perenes, o que pode ajudar na conservação de nutrientes. Em locais mais secos, árvores perenes podem ocorrer, caso em que o pântano se mistura com as extensões circundantes da floresta boreal perene. As sebes são uma das espécies herbáceas mais comuns. Plantas carnívoras, como as sundews (Drosera) e as plantas de jarro (por exemplo, Sarracena purpurea) se adaptaram às condições de baixo teor de nutrientes usando invertebrados como fonte de nutrientes. As orquídeas se adaptaram a essas condições através do uso de fungos micorrízicos para extrair nutrientes. Alguns arbustos, como Myrica gale (mirota de pântano) têm nódulos radiculares nos quais ocorre a fixação de nitrogênio, fornecendo outra fonte suplementar de nitrogênio. Os pântanos são reconhecidos como um tipo de habitat significativo/específico por várias agências governamentais e de conservação. Eles podem fornecer habitat para mamíferos, como caribus, alces e castores, bem como para espécies de aves costeiras, como grou-siberiano e yellowlegs. Os bogs contêm espécies de reptilianos vulneráveis, como a tartaruga-bog. Os bósons ingleses dão lar a uma mosca amarela chamada mosca do canário peludo (Phaonia jaroschewskii), e os bósons na América do Norte são habitat para uma borboleta chamada cobre bog (Lycaena epixanthe). Na Irlanda, o lagarto viviparoso, o único réptil conhecido no país, mora na Boglândia.",
+"x/2/1": "O Reino Unido em seu Plano de Ação para a Biodiversidade estabelece habitats de pântano como prioridade para a conservação. A Rússia tem um grande sistema de reserva na planície siberiana ocidental. O status mais alto de proteção ocorre em Zapovedniks (categoria IV da IUCN); Gydansky e Yugansky são dois exemplos proeminentes.",
+"x/3/h": "Tipos",
+"x/3/0": "Os habitats de Bog podem se desenvolver em várias situações, dependendo do clima e da topografia.",
+"x/4/h": "Por localização e fonte de água",
+"x/4/0": "Os bósons podem ser classificados em sua topografia, proximidade com a água, método de recarga e acúmulo de nutrientes.",
+"x/5/h": "Vale bog",
+"x/5/0": "Estes se desenvolvem em vales ou cavidades suavemente inclinados. Uma camada de turfa enche a parte mais profunda do vale, e um riacho pode correr através da superfície do pântano. Os pântanos do vale podem se desenvolver em climas relativamente secos e quentes, mas como dependem de água subterrânea ou superficial, eles só ocorrem em substratos ácidos.",
+"x/6/h": "Raised bog",
+"x/6/0": "Estes se desenvolvem a partir de um lago ou área pantanosa plana, sobre substratos não ácidos ou ácidos. Ao longo dos séculos, há uma progressão de lago aberto, a um pântano, a um fen (ou, em substratos ácidos, vale bog), a um carr, como lodo ou turfa se acumula dentro do lago. Eventualmente, a turfa se acumula a um nível onde a superfície da terra é muito plana para a água do solo ou da superfície para alcançar o centro da área úmida. Esta parte, portanto, torna-se totalmente alimentada com chuva (ombrótrofe), e as condições ácidas resultantes permitem o desenvolvimento de pântano (mesmo que o substrato não seja ácido). O pântano continua a formar turfa, e com o tempo uma cúpula rasa de turfa se desenvolve em um pântano elevado. A cúpula é tipicamente alguns metros de altura no centro e é muitas vezes cercada por tiras de erva-doce ou outra vegetação de zonas húmidas nas bordas ou ao longo de córregos onde as águas subterrâneas podem se infiltrar na zona húmida."
+},
+"pistas": [
+"eventualmente: , vale bog), a um carr, como lodo ou turfa se acumula dentro do lago. Eventualmente, a turfa se acumula a um nível onde "
+]
+},
+{
+"id": "carbonate-rock",
+"titulo": "Rocha de carbonato",
+"secao": "minerio",
+"en": "Carbonate rock",
+"texto": {
+"l/0": "Rochas de carbonato são uma classe de rochas sedimentares compostas principalmente de minerais de carbonato. Os dois tipos principais são calcário, que é composto de calcita ou aragonita (diferentes formas cristalinas de CaCO3), e rocha de dolomita (também conhecida como dolostone), que é composta de dolomita (CaMg(CO3)2). Eles são geralmente classificados com base na textura e tamanho de grão. É importante ressaltar que as rochas de carbonato também podem existir como rochas metamórficas e ígneas. Quando as rochas de carbonato recristalizadas são metamorfoseadas, o mármore é criado. Rochas de carbonato ígneas raras existem como carbonatites intrusivas e, ainda mais raro, existe lava de carbonato vulcânico.",
+"l/1": "Rochas de carbonato também são componentes cruciais para entender a história geológica devido a processos como a diagênese, em que os carbonatos sofrem mudanças composicionais baseadas em efeitos cinéticos. A correlação entre essa mudança de composição e a temperatura pode ser explorada para reconstruir o clima passado, como é feito na paleoclimatologia. Rochas de carbonato também podem ser usadas para entender vários outros sistemas, como descrito abaixo.",
+"x/0/h": "Calcário",
+"x/0/0": "O calcário é a rocha mais comum de carbonato e é uma rocha sedimentar feita de carbonato de cálcio com dois polimorfos principais: calcita e aragonita. Enquanto a composição química desses dois minerais é a mesma, suas propriedades físicas diferem significativamente devido à sua forma cristalina diferente. A forma mais comum encontrada no fundo do mar é calcita, enquanto a aragonita é mais encontrada em organismos biológicos."
+},
+"pistas": []
+},
+{
+"id": "ceres-dwarf-planet",
+"titulo": "Ceres (planeta anão)",
+"secao": "ciencias",
+"en": "Ceres (dwarf planet)",
+"texto": {
+"l/0": "Ceres é um planeta anão no cinturão de asteroides entre as órbitas de Marte e Júpiter. Foi o primeiro objeto identificado no cinturão de asteroides, descoberto em 1 de janeiro de 1801 por Giuseppe Piazzi no Observatório Astronômico de Palermo, na Sicília, e anunciado como um novo planeta. Ceres foi mais tarde classificado como um asteroide, e mais recentemente como o único planeta anão confirmado dentro do cinturão de asteroides, e o maior sem uma lua. É também o único planeta anão reconhecido no sistema solar cuja órbita está dentro da de Netuno. No sistema de numeração de planetas menores, sua designação é 1 Ceres ou (1) Ceres.",
+"l/1": "O diâmetro de Ceres é de cerca de um quarto da Lua. Seu tamanho pequeno significa que mesmo em seu ponto mais brilhante, é muito escuro para ser visto a olho nu, exceto sob céus extremamente escuros. Sua magnitude aparente varia de 6,7 a 9,3, atingindo o pico de oposição (quando está mais próximo da Terra) uma vez a cada 15 a 16 meses período sinodal. Como resultado, suas características de superfície são pouco visíveis, mesmo com os telescópios mais poderosos, e pouco se sabia sobre isso até que a espaçonave robótica Dawn da NASA se aproximou de Ceres para sua missão orbital em 2015.",
+"l/2": "Dawn achou a superfície de Ceres uma mistura de água, gelo e minerais hidratados, como carbonatos e argila. Dados de gravidade sugerem que Ceres seja parcialmente diferenciado em um manto/núcleo lamacento e uma crosta menos densa, mas mais forte, que é no máximo trinta por cento de gelo por volume. Embora Ceres provavelmente tenha um oceano interno de água líquida, as salmouras ainda fluem através do manto externo e atingem a superfície, permitindo que criovulcões como Ahuna Mons se formem a cada cinq enta milhões de anos. Isso faz de Ceres o corpo criovulcanicamente ativo mais próximo do Sol. Ceres tem uma atmosfera extremamente tênue e transitória de vapor de água, ventilado de fontes localizadas em sua superfície.",
+"f/Tipo": "planeta anão",
+"f/Descoberta": "1 de janeiro de 1801"
+},
+"pistas": []
+},
+{
+"id": "continental-drift",
+"titulo": "Fuga continental",
+"secao": "minerio",
+"en": "Continental drift",
+"texto": {
+"l/0": "A deriva continental é o movimento dos continentes da Terra em relação uns aos outros ao longo do tempo geológico. Quando inicialmente proposta como uma teoria científica no início do século XX, a ideia de que os continentes poderiam se mover foi amplamente rejeitada. No entanto, a deriva continental foi subsequentemente amplamente validada e é incorporada à ciência da tectônica de placas, que estuda o movimento dos continentes enquanto eles cavalgam em placas da litosfera da Terra.",
+"l/1": "A especulação de que os continentes poderiam ter \"se afogado\" foi apresentada pela primeira vez por Abraham Ortelius em 1596. Um pioneiro da visão moderna do movimento foi o geólogo austríaco Otto Ampferer. O conceito foi desenvolvido de forma independente e mais completa por Alfred Wegener em 1912, e expandido em forma de livro com sua publicação de 1915, Die Entstehung der Kontinente und Ozeane (A Origem dos Continentes e Oceanos). No entanto, naquela época, sua hipótese foi rejeitada por muitos, em grande parte porque não havia nenhum mecanismo geológico conhecido que pudesse impulsionar movimentos tão massivos. Em 1931, o geólogo inglês Arthur Holmes propôs convecção do manto para esse mecanismo, que agora é conhecido por ser alimentado por decaimento radioativo e calor primordial e uma quantidade muito menor de calor do aquecimento das marés.",
+"x/0/h": "História antiga",
+"x/0/0": "Abraham Ortelius, Theodor Christoph Lilienthal (1756), Alexander von Humboldt (1801 e 1845), Antonio Snider-Pellegrini, e outros tinham notado anteriormente que as formas dos continentes em lados opostos do Oceano Atlântico (mais notavelmente, África e América do Sul) parecem se encaixar. W. J."
+},
+"pistas": []
+},
+{
+"id": "cosmic-microwave-background",
+"titulo": "Fundo de microondas cósmico",
+"secao": "ciencias",
+"en": "Cosmic microwave background",
+"texto": {
+"l/0": "O fundo cósmico de microondas (CMB, CMBR), ou radiação de relíquia, é radiação de microondas que preenche todo o espaço no universo observável. Com um telescópio óptico padrão, o espaço de fundo entre estrelas e galáxias é quase completamente escuro. No entanto, um radiotelescópio suficientemente sensível detecta um brilho de fundo fraco que é quase uniforme e não está associado a nenhuma estrela, galáxia ou outro objeto. Este brilho é mais forte na região de microondas do espectro eletromagnético. Sua densidade de energia excede a de todos os fótons emitidos por todas as estrelas na história do universo. A descoberta acidental da CMB em 1964 pelos astrônomos de rádio americanos Arno Allan Penzias e Robert Woodrow Wilson foi o culminar do trabalho iniciado na década de 1940.",
+"l/1": "A CMB é a evidência experimental chave da teoria do Big Bang para a origem do universo. Nos modelos cosmológicos do Big Bang, durante os primeiros períodos, o universo estava cheio de uma névoa opaca de plasma quente e denso de partículas subatômicas. é medida que o universo se expandia, este plasma arrefeceu ao ponto onde prótons e elétrons se combinaram para formar átomos neutros de hidrogênio. Ao contrário do plasma, esses átomos não podiam espalhar radiação térmica pela dispersão de Thomson, e assim o universo tornou-se transparente. Conhecido como época da recombinação, este evento de dissociação liberou fótons para viajar livremente pelo espaço. No entanto, os fótons ficaram menos energéticos devido ao desvio para o vermelho cosmológico associado à expansão do universo. A superfície da última dispersão refere-se a uma concha na distância certa no espaço, então fótons são recebidos e emitidos originalmente no momento da dissociação.",
+"l/2": "O CMB é muito suave e uniforme, mas mapas por detectores sensíveis detectam pequenas, mas importantes variações de temperatura. Experiências terrestres e espaciais como COBE, WMAP e Planck foram usadas para medir essas inomogeneidades de temperatura. A estrutura da anisotropia é influenciada por várias interações de matéria e fótons até o ponto de desacoplamento, o que resulta em um padrão característico de pequenas ondulações que varia com a escala angular. A distribuição da anisotropia pelo céu tem componentes de frequência que podem ser representados por um espectro de energia exibindo uma sequência de picos e vales. Os valores máximos deste espectro contêm informações importantes sobre as propriedades físicas do universo primordial: o primeiro pico determina a curvatura geral do universo, enquanto o segundo e terceiro pico detalham a densidade da matéria normal e a chamada matéria escura, respectivamente. Extrair detalhes finos dos dados da CMB pode ser um desafio, já que a emissão sofreu modificações por características de primeiro plano, como aglomerados de galáxias."
+},
+"pistas": []
+},
+{
+"id": "dark-energy",
+"titulo": "Energia escura",
+"secao": "ciencias",
+"en": "Dark energy",
+"texto": {
+"l/0": "Na cosmologia física e astronomia, a energia escura é uma forma proposta de energia que afeta o universo em suas maiores escalas. Seu efeito principal é impulsionar a expansão acelerada do universo. Também diminui a taxa de formação da estrutura. Assumindo que o modelo de cosmologia lambda-CDM está correto, a energia escura domina o universo, contribuindo com 68% da energia total de massa no universo observável atual, enquanto a matéria escura e a matéria comum (bariônica) contribuem com 27% e 5%, respectivamente, e outros componentes, como neutrinos e fótons, são quase insignificantes. A densidade da energia escura é muito baixa: (em massa-energia), muito menor do que a densidade da matéria comum ou matéria escura dentro das galáxias. No entanto, domina o conteúdo de energia de massa do universo porque é uniforme no espaço.",
+"l/1": "A primeira evidência observacional da existência da energia escura veio de medições de supernovas. As supernovas do tipo Ia têm luminosidade constante, o que significa que podem ser usadas para medir com precisão as distâncias. Comparando essa distância com o desvio para o vermelho (que mede a velocidade com que a supernova está recuando) mostra que a expansão do universo está acelerando. Antes desta observação, os cientistas pensavam que a atração gravitacional da matéria e energia no universo faria com que a expansão do universo diminuísse com o tempo. Desde a descoberta da expansão acelerada, várias linhas independentes de evidência foram descobertas que apoiam a existência de energia escura.",
+"l/2": "A natureza exata da energia escura permanece um mistério, e muitas explicações possíveis foram teorizadas. Os principais candidatos são uma constante cosmológica (representando um espaço de enchimento constante densidade de energia de forma homogênea) e campos escalares (quantidades dinâmicas com densidades de energia que variam no tempo e espaço), como quintessência ou moduli. Uma constante cosmológica permaneceria constante através do tempo e do espaço, enquanto os campos escalares podem variar. No entanto, outras possibilidades são a interação de energia escura (veja a seção), um efeito observacional, acoplamento cosmológico e cosmologia de ondas de choque (veja a seção)."
+},
+"pistas": []
+},
+{
+"id": "data",
+"titulo": "Dados",
+"secao": "ciencias",
+"en": "Data",
+"texto": {
+"l/0": "Os dados são comumente usados em pesquisas científicas, economia e praticamente em qualquer outra forma de atividade organizacional humana. Exemplos de conjuntos de dados incluem índices de preços (como o índice de preços ao consumidor), taxas de desemprego, taxas de alfabetização e dados do censo. Neste contexto, os dados representam os fatos e números brutos dos quais informações úteis podem ser extraídas.",
+"l/1": "Os dados são coletados usando técnicas como medição, observação, consulta ou análise, e normalmente são representados como números ou caracteres que podem ser processados posteriormente. Dados de campo são dados coletados em um ambiente in-situ não controlado. Dados experimentais são dados gerados no curso de um experimento científico controlado. Os dados são analisados usando técnicas como cálculo, raciocínio, discussão, apresentação, visualização ou outras formas de pós-análise. Antes da análise, os dados brutos (ou dados não processados) são normalmente limpos: os valores discrepantes são removidos e os erros óbvios de entrada de instrumentos ou dados são corrigidos.",
+"l/2": "Os dados podem ser vistos como a menor unidade de informação factual que pode ser usada como base para cálculo, raciocínio ou discussão. Os dados podem variar de ideias abstratas a medições concretas, incluindo, mas não se limitando a, estatísticas. Dados relacionados tematicamente apresentados em algum contexto relevante podem ser vistos como informações. Peças de informação contextualmente conectadas podem ser descritas como insights de dados ou inteligência. O estoque de insights e inteligência que se acumulam ao longo do tempo, resultante da síntese de dados em informação, pode então ser descrito como conhecimento. Dados têm sido descritos como \"o novo petróleo da economia digital\". Dados, como um conceito geral, refere-se ao fato de que algumas informações ou conhecimentos existentes são representados ou codificados de alguma forma adequada para melhor uso ou processamento.",
+"l/3": "Avanços em tecnologias de computação levaram ao advento do big data, que geralmente se refere a grandes quantidades de dados, tipicamente na escala de petabytes. Se restrito aos métodos tradicionais de análise de dados e computação, trabalhar com conjuntos de dados tão grandes (e crescentes) é difícil, até mesmo impossível. Em resposta, o campo relativamente novo da ciência de dados usa métodos de aprendizado de máquina (e outras inteligências artificiais) que permitem aplicações eficientes de métodos analíticos para big data."
+},
+"pistas": []
+},
+{
+"id": "dielectric",
+"titulo": "Dielétrico",
+"secao": "ciencias",
+"en": "Dielectric",
+"texto": {
+"l/0": "No eletromagnetismo, um dielétrico (ou meio dielétrico) é um isolador elétrico que pode ser polarizado por um campo elétrico aplicado. Quando um material dielétrico é colocado em um campo elétrico, as cargas elétricas não fluem através do material como em um condutor elétrico, porque não têm elétrons frouxamente ligados ou livres que podem derivar através do material, mas em vez disso, eles se deslocam, apenas ligeiramente, de suas posições médias de equilíbrio, causando polarização dielétrica. Por causa da polarização dielétrica, cargas positivas são deslocadas na direção do campo e cargas negativas mudam na direção oposta ao campo. Isso cria um campo elétrico interno que reduz o campo total dentro do próprio dielétrico. Se um dielétrico é composto de moléculas fracamente ligadas, essas moléculas não só se tornam polarizadas, mas também reorientadas para que seus eixos de simetria se alinhem ao campo.",
+"l/1": "O estudo das propriedades dielétricas diz respeito ao armazenamento e dissipação de energia elétrica e magnética em materiais. Os dielétricos são importantes para explicar vários fenômenos em eletrônica, óptica, física de estado sólido e biofísica celular."
+},
+"pistas": []
+},
+{
+"id": "dietary-supplement",
+"titulo": "Suplemento dietético",
+"secao": "ciencias",
+"en": "Dietary supplement",
+"texto": {
+"l/0": "Um suplemento dietético é um produto fabricado destinado a complementar a dieta de uma pessoa na forma de uma pílula, cápsula, comprimido, pó ou líquido. Um suplemento pode fornecer nutrientes que são extraídos de fontes alimentares ou sintetizados (para aumentar a quantidade de seu consumo). As classes de compostos nutrientes em suplementos incluem vitaminas, minerais, fibras, ácidos graxos e aminoácidos. Suplementos dietéticos também podem conter substâncias que não foram confirmadas como essenciais para a vida, como pigmentos vegetais ou polifenóis, e assim, por definição, não são necessariamente nutrientes. No entanto, eles ainda podem ser comercializados como tendo um efeito biológico benéfico. Os animais também podem ser uma fonte de ingredientes de suplementos; por exemplo, o colágeno pode ser extraído de galinhas ou peixes. Suplementos são vendidos em doses múltiplas, variando de uso único a cursos inteiros. Eles também podem ser enriquecidos com ingredientes nutricionais.",
+"l/1": "Nos Estados Unidos, a indústria de suplementos foi estimada em US $ 151,9 bilhões em 2021. Existem mais de 95.000 produtos dietéticos comercializados nos Estados Unidos, e cerca de 60% da população adulta americana consome suplementos dietéticos, 74% entre os americanos com mais de 60 anos. As multivitaminas são o produto mais comumente usado entre os tipos de suplementos dietéticos. O Instituto Nacional de Saúde dos Estados Unidos (NIH) afirma que alguns suplementos podem ajudar a fornecer nutrientes essenciais ou apoiar a saúde geral e o desempenho para aqueles com variedade dietética limitada.",
+"l/2": "Nos Estados Unidos, é contra os regulamentos federais que fabricantes de suplementos alegam que seus produtos previnem ou tratam qualquer doença. As empresas podem usar o que é chamado de \"estrutura/função\" se houver comprovação de evidências científicas para um suplemento que forneça um potencial efeito sobre a saúde. Um exemplo seria \"_______ ajuda a manter articulações saudáveis\", mas o rótulo deve ter uma isenção de responsabilidade que a Food and Drug Administration (FDA) \"não avaliou a alegação\" e que o suplemento dietético não se destina a \"diagnosticar, tratar, curar ou prevenir qualquer doença\", porque apenas um medicamento pode legalmente fazer tal afirmação. A FDA aplica esses regulamentos, bem como proíbe a venda de suplementos e ingredientes de suplementos que são perigosos, ou suplementos não feitos de acordo com boas práticas de fabricação padronizadas (GMPs).",
+"l/3": "A Comissão Europeia estabeleceu regras harmonizadas para ajudar a garantir que os suplementos alimentares na União Europeia sejam seguros e apropriadamente rotulados."
+},
+"pistas": []
+},
+{
+"id": "electrical-grid",
+"titulo": "Rede elétrica",
+"secao": "minerio",
+"en": "Electrical grid",
+"texto": {
+"l/0": "Uma rede elétrica (ou rede elétrica) é uma rede interconectada para a entrega de eletricidade dos produtores aos consumidores. As redes elétricas consistem em centrais elétricas, subestações elétricas para aumentar ou diminuir a tensão, transmissão de energia elétrica para transportar energia por longas distâncias e, finalmente, distribuição de energia elétrica para os clientes. Nesse último passo, a tensão é descarregada novamente para a tensão de serviço necessária. As centrais elétricas são tipicamente construídas perto de fontes de energia e longe de áreas densamente povoadas. As redes elétricas variam em tamanho e podem cobrir países ou continentes inteiros. De pequeno a grande, há microrredes, grades síncronas de área ampla e superrredes. A rede combinada de transmissão e distribuição faz parte da distribuição de eletricidade, conhecida como rede elétrica.",
+"l/1": "As grades são quase sempre sincronizadas, o que significa que todas as áreas de distribuição operam com frequências de corrente alternada (AC) de três fases sincronizadas (para que as oscilações de tensão ocorram quase ao mesmo tempo). Isso permite a transmissão de energia AC em toda a área, conectando os geradores de eletricidade com os consumidores. As redes podem permitir mercados de eletricidade mais eficientes.",
+"l/2": "Embora as redes elétricas sejam generalizadas, 1,4 bilhão de pessoas em todo o mundo não estavam conectadas a uma rede elétrica. é medida que a eletrificação aumenta, o número de pessoas com acesso à eletricidade da rede está crescendo. Cerca de 840 milhões de pessoas (principalmente na África), que é cerca de 11% da população mundial, não tinham acesso à eletricidade da rede em 2017, abaixo dos 1,2 bilhão em 2010.",
+"l/3": "Redes elétricas podem ser propensas a invasão ou ataque malicioso; Assim, há uma necessidade de segurança da rede elétrica. Também como redes elétricas modernizar e introduzir tecnologia de computador, ameaças cibernéticas começam a se tornar um risco de segurança. Preocupações particulares se relacionam com os sistemas de computador mais complexos necessários para gerenciar as grades."
+},
+"pistas": []
+},
+{
+"id": "electromotive-force",
+"titulo": "Força eletromotriz",
+"secao": "ciencias",
+"en": "Electromotive force",
+"texto": {
+"l/0": "Em eletromagnetismo e eletrônica, a força eletromotriz (emf, ou EMF) ou eletromotância, denotada, é uma transferência de energia para um circuito elétrico por unidade de carga elétrica, medida em volts. Dispositivos chamados transdutores elétricos fornecem um emf convertendo outras formas de energia em energia elétrica. Outros tipos de equipamentos elétricos também produzem um emf, como baterias, que convertem energia química, e geradores, que convertem energia mecânica. Essa conversão de energia é alcançada pelas forças físicas aplicando trabalho físico em cargas elétricas. No entanto, a força eletromotriz em si não é uma força física, e os padrões ISO / IEC têm depreciado o termo em favor da tensão de fonte ou tensão de fonte em vez disso (denotado).",
+"l/1": "Uma analogia eletro-hidráulica pode ver o emf como o trabalho mecânico feito com água por uma bomba, o que resulta em uma diferença de pressão (análogo à tensão).",
+"l/2": "Na indução eletromagnética, o emf pode ser definido em torno de um circuito fechado de um condutor como o trabalho eletromagnético que seria feito em uma carga elétrica elementar (como um elétron) se ele viaja uma vez ao redor do circuito.",
+"l/3": "Para dispositivos de dois terminais modelados como um circuito equivalente a Thévenin, um emf equivalente pode ser medido como a tensão de circuito aberto entre os dois terminais. Este emf pode conduzir uma corrente elétrica se um circuito externo estiver ligado aos terminais, caso em que o dispositivo se torna a fonte de tensão desse circuito.",
+"l/4": "Embora um emf dê origem a uma tensão e possa ser medido como uma tensão e às vezes informalmente pode ser chamado de \"tensão\", eles não são o mesmo fenômeno (ver )."
+},
+"pistas": []
+},
+{
+"id": "environmental-issues",
+"titulo": "Questões ambientais",
+"secao": "ecologia",
+"en": "Environmental issues",
+"texto": {
+"l/0": "Questões ambientais são interrupções na função usual dos ecossistemas. Além disso, essas questões podem ser causadas por humanos (impacto humano no meio ambiente) ou podem ser naturais. Essas questões são consideradas sérias quando o ecossistema não pode se recuperar na situação atual, e catastróficas se o ecossistema for projetado para certamente entrar em colapso.",
+"l/1": "Proteção ambiental é a prática de proteger o ambiente natural nos níveis individual, organizacional ou governamental, para o benefício do meio ambiente e dos seres humanos. O ambientalismo é um movimento social e ambiental que aborda questões ambientais através da advocacia, educação em legislação e ativismo.",
+"l/2": "A destruição ambiental causada pelos humanos é um problema global e contínuo. A poluição da água também causa problemas à vida marinha. Alguns estudiosos acreditam que a população global projetada de cerca de 9 a 10 bilhões de pessoas poderia viver de forma sustentável dentro dos ecossistemas da Terra se os humanos trabalhassem para viver de forma sustentável dentro dos limites planetários. A maior parte dos impactos ambientais são causados pelo consumo excessivo de bens industriais pelas populações mais ricas do mundo. O Programa Ambiental da ONU, em seu \"Fazendo a Paz com a Natureza\" Relatório em 2021, encontrado abordando as principais crises planetárias, como poluição, mudança climática e perda de biodiversidade, foi possível se as partes trabalharem para abordar os Objetivos de Desenvolvimento Sustentável.",
+"l/3": "Em resposta aos desafios sem precedentes das mudanças climáticas, do aquecimento global e da degradação ambiental, governos e instituições em todo o mundo estão procurando maneiras de reduzir as emissões de carbono dos setores de energia, industrial, transporte e do sistema alimentar global.",
+"l/4": "Nas últimas décadas, a produção e o consumo de carne aumentaram drasticamente. Para atender a essa crescente demanda, a pecuária e a indústria de carne se expandiram em uma escala sem precedentes, resultando em desmatamento, consumo excessivo de água, degradação da terra, poluição do ar e da água e emissões significativas de gases de efeito estufa. Estudos científicos identificam o setor pecuário como um dos principais contribuintes para as emissões globais de gases de efeito estufa. Cerca de metade de todas as emissões de gases de efeito estufa são produzidas por estoques vivos de ruminantes. Em particular, metano e óxido nitroso, liberados em grandes quantidades através da produção de gado, possuem um potencial de aquecimento global muito maior do que o dióxido de carbono."
+},
+"pistas": []
+},
+{
+"id": "escape-velocity",
+"titulo": "Velocidade de escape",
+"secao": "ciencias",
+"en": "Escape velocity",
+"texto": {
+"l/0": "Na mecânica celestial, a velocidade de escape ou a velocidade de fuga é a velocidade mínima necessária para um objeto escapar do contato ou órbita de um corpo primário, assumindo: * trajetória balística - nenhuma outra força está agindo sobre o objeto, como propulsão e atrito * Não existem outros objetos produtores de gravidade.",
+"l/1": "Embora o termo velocidade de escape seja comum, é mais precisamente descrito como uma velocidade do que como uma velocidade porque é independente da direção. Porque a força gravitacional entre dois objetos depende da massa combinada, a velocidade de escape também depende da massa. Para satélites artificiais e pequenos objetos naturais, a massa do objeto faz uma contribuição insignificante para a massa combinada, e assim é muitas vezes ignorada.",
+"l/2": "A velocidade de fuga varia com a distância do centro do corpo primário, assim como a velocidade de um objeto viajando sob a influência gravitacional do primário. Se um objeto estiver em uma órbita circular ou elíptica, sua velocidade é sempre menor que a velocidade de escape em sua distância atual. Em contraste, se estiver em uma trajetória hiperbólica, sua velocidade será sempre maior que a velocidade de fuga em sua distância atual. (Ele vai desacelerar à medida que chega a uma distância maior, mas faz isso assintoticamente se aproximando de uma velocidade positiva.) Um objeto em uma trajetória parabólica sempre estará viajando exatamente a velocidade de fuga em sua distância atual. Ele tem precisamente equilibrada energia cinética positiva e energia potencial gravitacional negativa; ele sempre vai estar desacelerando, assintoticamente se aproximando de velocidade zero, mas nunca parar.",
+"l/3": "Cálculos de velocidade de escape são tipicamente usados para determinar se um objeto permanecerá na esfera gravitacional de influência de um determinado corpo. Por exemplo, na exploração do sistema solar, é útil saber se uma sonda continuará orbitando a Terra ou escapará para uma órbita heliocêntrica. Também é útil saber o quanto uma sonda precisará desacelerar para ser capturada gravitacionalmente pelo corpo de destino. Os foguetes não precisam atingir a velocidade de escape em uma única manobra, e os objetos também podem usar um auxílio gravitacional para desviar a energia cinética de grandes corpos.",
+"l/4": "Cálculos precisos de trajetórias exigem que se leve em conta pequenas forças como arrasto atmosférico, pressão de radiação e vento solar. Um foguete sob impulso contínuo ou intermitente (ou um objeto escalando um elevador espacial) pode alcançar a fuga em qualquer velocidade não-zero, mas a quantidade mínima de energia necessária para fazê-lo é sempre a mesma."
+},
+"pistas": []
+},
+{
+"id": "estresse-biologia",
+"titulo": "Estresse (biologia)",
+"secao": "ciencias",
+"en": "Stress (biology)",
+"texto": {
+"l/0": "O estresse, seja fisiológico, biológico ou psicológico, é a resposta de um organismo a um estressor, como uma condição ambiental ou mudança nas circunstâncias da vida. Quando estressado por estímulos que alteram o ambiente de um organismo, vários sistemas respondem por todo o corpo. Em humanos e na maioria dos mamíferos, o sistema nervoso autônomo e o eixo hipotálamo-hipófise-adrenal (HPA) são os dois principais sistemas que respondem ao estresse. Dois hormônios conhecidos que os humanos produzem em situações estressantes são adrenalina e cortisol.",
+"l/1": "O eixo medular simpato-adrenalar (SAM) pode ativar a resposta de luta ou fuga através do sistema nervoso simpático, que dedica energia a sistemas corporais mais relevantes para adaptação aguda ao estresse, enquanto o sistema nervoso parassimpático retorna o corpo à homeostase.",
+"l/2": "O segundo maior centro fisiológico de resposta ao estresse, o eixo HPA, regula a liberação de cortisol, que influencia muitas funções corporais, como funções metabólicas, psicológicas e imunológicas. Os eixos SAM e HPA são regulados por várias regiões do cérebro, incluindo o sistema límbico, córtex pré-frontal, amígdala, hipotálamo e estria terminal. Através desses mecanismos, o estresse pode alterar as funções de memória, recompensa, função imunológica, metabolismo e suscetibilidade a doenças.",
+"l/3": "O risco de doença é particularmente pertinente para doenças mentais, em que o estresse crônico ou grave continua sendo um fator de risco comum para várias doenças mentais."
+},
+"pistas": []
+}
+]
