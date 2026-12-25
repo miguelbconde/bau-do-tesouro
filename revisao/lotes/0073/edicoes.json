@@ -1,0 +1,1145 @@
+{
+ "edicoes": [
+  {
+   "id": "william-garwood",
+   "onde": "l/0",
+   "antes": "foi um ator de cinema e cinema americano e diretor da era do cinema mudo na década de 1910.",
+   "depois": "foi um ator e diretor de cinema americano da era do cinema mudo, ativo na década de 1910.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "william-garwood",
+   "onde": "l/1",
+   "antes": "uma série de adaptações iniciais de filmes populares, incluindo",
+   "depois": "uma série das primeiras adaptações de obras populares para o cinema, entre elas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "william-garwood",
+   "onde": "l/1",
+   "antes": "A Pied Piper de Hamelin (1911)",
+   "depois": "O Flautista de Hamelin (1911)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "william-garwood",
+   "onde": "l/1",
+   "antes": "O Mercador de Veneza (1912), e Little Dorrit (1913), e Robin Hood (1913).",
+   "depois": "O Mercador de Veneza (1912), Little Dorrit (1913) e Robin Hood (1913).",
+   "motivo": "conjunção repetida"
+  },
+  {
+   "id": "william-garwood",
+   "onde": "x/1/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "william-garwood",
+   "onde": "x/1/0",
+   "antes": "em 1919, em Um Marido Proxy, que ele também dirigiu depois do qual se aposentou. Garwood supostamente viveu da fortuna que fez através de vários investimentos.",
+   "depois": "em 1919, em *A Proxy Husband*, que também dirigiu, e depois se aposentou. Ao que consta, Garwood viveu da fortuna que fez com vários investimentos.",
+   "motivo": "título inventado; sintaxe"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "t",
+   "antes": "Wuthering Heights",
+   "depois": "O Morro dos Ventos Uivantes (1939)",
+   "motivo": "título brasileiro (pt.wikipedia [bra])"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/0",
+   "antes": "Wuthering Heights é um filme de 1939 de drama romântico americano dirigido",
+   "depois": "*O Morro dos Ventos Uivantes* (*Wuthering Heights*) é um filme americano de drama romântico de 1939, dirigido",
+   "motivo": "título; ordem"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/0",
+   "antes": "baseado no romance de 1847 Wuthering Heights de Emily Brontë.",
+   "depois": "baseado no romance *O Morro dos Ventos Uivantes* (1847), de Emily Brontë.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/0",
+   "antes": "O elenco de apoio apresenta Flora Robson",
+   "depois": "O elenco de apoio inclui Flora Robson",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/1",
+   "antes": "com cenas filmadas no Parque Regional Wildwood",
+   "depois": "com cenas rodadas no Parque Regional Wildwood",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/2",
+   "antes": "O filme ganhou o Prêmio de Críticas de Cinema de Nova York de 1939 de Melhor Filme. Ele ganhou oito indicações no 12o Oscar,",
+   "depois": "O filme ganhou o prêmio de Melhor Filme do Círculo de Críticos de Cinema de Nova York de 1939. Recebeu oito indicações na 12ª cerimônia do Oscar,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/2",
+   "antes": "foi nomeada para a trilha sonora original, mas perdeu para O Mágico de Oz.",
+   "depois": "foi indicada ao Oscar de Melhor Trilha Sonora Original, mas perdeu para *O Mágico de Oz*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "l/3",
+   "antes": "Em 2007, Wuthering Heights foi selecionado",
+   "depois": "Em 2007, o filme foi selecionado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "wuthering-heights",
+   "onde": "f/Roteiro",
+   "antes": "John Huston (uncredited)",
+   "depois": "John Huston (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ziegfeld-follies",
+   "onde": "l/0",
+   "antes": "Outros diretores que dizem ter feito contribuições não creditadas",
+   "depois": "Outros diretores que teriam feito contribuições não creditadas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ziegfeld-follies",
+   "onde": "l/1",
+   "antes": "queria criar um filme ao longo das linhas dos shows da Broadway Ziegfeld Follies, e assim o filme é composto por uma sequência de números musicais luxuosos e esboços de comédia. Alguns deles, como Pagar os Dois Dólares, se originaram nos Escândalos de George White.",
+   "depois": "queria criar um filme nos moldes dos espetáculos *Ziegfeld Follies* da Broadway; por isso o filme é composto por uma sequência de números musicais luxuosos e esquetes cômicos. Alguns deles, como *Pay the Two Dollars*, vieram da revista *George White's Scandals*.",
+   "motivo": "tradução literal; títulos inventados"
+  },
+  {
+   "id": "ziegfeld-follies",
+   "onde": "l/2",
+   "antes": "O filme foi introduzido no Festival de Cannes de 1947.",
+   "depois": "O filme foi exibido no Festival de Cannes de 1947.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ziegfeld-follies",
+   "onde": "f/Fotografia",
+   "antes": "Ray June (uncredited)",
+   "depois": "Ray June (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "l/0",
+   "antes": "Ambos se mudaram para os Estados Unidos em 1940 para Hollywood e para a indústria cinematográfica americana.",
+   "depois": "Em 1940, os dois se mudaram para os Estados Unidos, para trabalhar na indústria cinematográfica de Hollywood.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "x/0/0",
+   "antes": "(Kellner Zoltán, em ordem de nome húngaro), de herança judaica, em Pusztatúrpásztó, Túrkeve, Hungria (então Áustria-Hungria), ele era o irmão do meio",
+   "depois": "Zoltán Kellner (Kellner Zoltán, na ordem húngara dos nomes) nasceu numa família judia em Pusztatúrpásztó, Túrkeve, Hungria (então Áustria-Hungria). Era o irmão do meio",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "x/0/0",
+   "antes": "ele (Zoltán) serviu no Exército húngaro",
+   "depois": "ele serviu no Exército húngaro",
+   "motivo": "tradução"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "x/1/0",
+   "antes": "Eles estavam juntos até sua morte. Eles tiveram dois filhos, David e Nicholas. A história colorida da família é o tema de um livro do sobrinho de Zoltan, Michael Korda, Charmed Lives.",
+   "depois": "Ficaram juntos até a morte dele e tiveram dois filhos, David e Nicholas. A movimentada história da família é o tema do livro *Charmed Lives*, de Michael Korda, sobrinho de Zoltan.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "x/1/1",
+   "antes": "A saúde precária, trazida anos antes de uma batalha contra a tuberculose, forçou a aposentadoria de Zoltan Korda em 1955.",
+   "depois": "A saúde frágil, consequência de uma tuberculose de anos antes, forçou Zoltan Korda a se aposentar em 1955.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "x/1/1",
+   "antes": "Ele foi enterrado no Cemitério Memorial Park de Hollywood.",
+   "depois": "Foi sepultado no cemitério Hollywood Memorial Park.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "zoltan-korda",
+   "onde": "f/Ocupação",
+   "antes": "Escritor, diretor de cinema, produtor",
+   "depois": "Roteirista, diretor de cinema, produtor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-rainha-da-selva-1943",
+   "onde": "l/0",
+   "antes": "em uma dupla feature com as mesmas três estrelas em Cobra Woman (1944) e novamente em 1953, sob o título de Mulher Selvagem Branca. Foi coreografado por Lester Horton.",
+   "depois": "em sessão dupla com *Cobra Woman* (1944), que tem as mesmas três estrelas, e novamente em 1953, com outro título. A coreografia foi de Lester Horton.",
+   "motivo": "título inventado; tradução literal"
+  },
+  {
+   "id": "a-rainha-da-selva-1943",
+   "onde": "x/0/0",
+   "antes": "A princesa Tahia é a governante da Ilha do Templo tropical. Sam Miller planeja se casar com ela e pegar as barras de ouro que revestem o piso submerso do templo da ilha (sobre o qual os habitantes inocentes permanecem alegremente despreocupados). O herói caçador de tubarões Kaloe ganha o dia e o coração de Tahia.",
+   "depois": "A princesa Tahia governa a ilha tropical do Templo. Sam Miller planeja se casar com ela e se apoderar das barras de ouro que revestem o piso submerso do templo da ilha, com as quais os ingênuos habitantes nem se importam. O herói, o caçador de tubarões Kaloe, acaba vencendo e conquista o coração de Tahia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-rainha-da-selva-1943",
+   "onde": "x/1/0",
+   "antes": "White Savage foi o título original do primeiro veículo estrelado por Maria Montez, ao sul do Taiti (1941). A Arabian Nights era tão popular que a Universal encomendou dois filmes de acompanhamento para estrelar Montez, Jon Hall e Sabu: White Savage e Cobra Woman.",
+   "depois": "*White Savage* foi o título original do primeiro filme estrelado por Maria Montez, *South of Tahiti* (1941). *Arabian Nights* fez tanto sucesso que a Universal encomendou mais dois filmes com Montez, Jon Hall e Sabu: *White Savage* e *Cobra Woman*.",
+   "motivo": "títulos traduzidos errado"
+  },
+  {
+   "id": "a-rainha-da-selva-1943",
+   "onde": "x/1/0",
+   "antes": "Os trajes de Montez em algumas cenas eram considerados muito escassos, exigindo que essas cenas fossem cortadas.",
+   "depois": "Os trajes de Montez em algumas cenas foram considerados reveladores demais, e essas cenas tiveram de ser cortadas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-rainha-da-selva-1943",
+   "onde": "x/2/0",
+   "antes": "Diabolique disse: \"Não tão bem conhecido como o clássico de acampamento de Montez Cobra Woman (1944) (para ser justo, todos os seus filmes americanos são clássicos de acampamento), White Savage é realmente um filme melhor",
+   "depois": "A revista Diabolique escreveu: \"Menos conhecido que *Cobra Woman* (1944), o clássico camp de Montez (para ser justo, todos os seus filmes americanos são clássicos camp), *White Savage* é na verdade um filme melhor",
+   "motivo": "camp ≠ acampamento"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "t",
+   "antes": "A Star Is Born",
+   "depois": "Nasce uma Estrela (1954)",
+   "motivo": "título brasileiro já usado no texto"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "l/0",
+   "antes": "Nasce Uma Estrela é um filme de 1954, dirigido",
+   "depois": "*Nasce uma Estrela* é um filme de 1954, dirigido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "l/1",
+   "antes": "produções oficiais de Nasce Uma Estrela,",
+   "depois": "produções oficiais de *Nasce uma Estrela*:",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "l/2",
+   "antes": "Garland não tinha feito um filme desde que ela tinha negociado a liberação de seu contrato MGM logo após as filmagens começaram em casamento real em 1950, e Star foi promovido fortemente como seu retorno.",
+   "depois": "Garland não fazia um filme desde 1950, quando negociou a rescisão de seu contrato com a MGM logo depois do início das filmagens de *Royal Wedding*, e o filme foi intensamente promovido como sua volta.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "l/2",
+   "antes": "O co-líder dela, Mason, também foi indicado ao Oscar de Melhor Ator. Isso marcou a primeira vez que um par de atores foi indicado para os mesmos papéis que um par anterior de atores (Gaynor e março na versão original de 1937) para seus mesmos filmes.",
+   "depois": "Seu par, Mason, também foi indicado ao Oscar de Melhor Ator. Foi a primeira vez que dois atores foram indicados pelos mesmos papéis que já tinham rendido indicações a um par anterior (Gaynor e March, na versão original de 1937).",
+   "motivo": "March ≠ março; sem sentido"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "l/3",
+   "antes": "Ele ficou em 43o lugar na lista 100 Anos... 100 Paixão do American Film Institute em 2002 e em 7o lugar na lista dos melhores musicais em 2006. A música \"The Man That Got Away\" ficou em 11o lugar na lista da AFI de 100 músicas de topo em filmes.",
+   "depois": "Ficou em 43º lugar na lista 100 Anos... 100 Paixões do American Film Institute (AFI), de 2002, e em 7º na lista dos melhores musicais, de 2006. A canção \"The Man That Got Away\" ficou em 11º lugar na lista da AFI das 100 maiores canções do cinema.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "f/Música",
+   "antes": "Score: Ray Heindorf Songs: Harold Arlen (music) Ira Gershwin (lyrics)",
+   "depois": "Trilha: Ray Heindorf; canções: Harold Arlen (música) e Ira Gershwin (letras)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "a-star-is-born-2",
+   "onde": "f/Duração",
+   "antes": "154 minutos (liberação geral)",
+   "depois": "154 minutos (lançamento comercial)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-woman-of-paris",
+   "onde": "l/0",
+   "antes": "É estrelado por Edna Purviance como o personagem-título,",
+   "depois": "É estrelado por Edna Purviance no papel-título,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-woman-of-paris",
+   "onde": "l/1",
+   "antes": "Uma Mulher de Paris foi a primeira tentativa dedicada de Chaplin de \"tema dramático direto\" e seu único filme mudo em que ele não aparece como ator principal; seu próximo filme foi a comédia altamente aclamada The Gold Rush (1925). Anos mais tarde, em 1952, ele fez Limelight, que tem sido descrito como \"drama de comédia\" e \"drama\".",
+   "depois": "*A Woman of Paris* foi a primeira incursão deliberada de Chaplin no \"drama sério\" e seu único filme mudo em que ele não aparece como ator principal; seu filme seguinte foi a aclamada comédia *Em Busca do Ouro* (*The Gold Rush*, 1925). Muitos anos depois, em 1952, ele fez *Luzes da Ribalta* (*Limelight*), descrito como \"comédia dramática\" e como \"drama\".",
+   "motivo": "título inventado; tradução"
+  },
+  {
+   "id": "a-woman-of-paris",
+   "onde": "x/0/0",
+   "antes": "planejam deixar sua pequena aldeia francesa para Paris, onde se casarão.",
+   "depois": "planejam trocar sua pequena aldeia francesa por Paris, onde vão se casar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "a-woman-of-paris",
+   "onde": "f/Música",
+   "antes": "Original score Louis F. Gottschalk Fritz Stahlberg 1976 cut Charlie Chaplin Eric James",
+   "depois": "Trilha original: Louis F. Gottschalk e Fritz Stahlberg; versão de 1976: Charlie Chaplin e Eric James",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "a-woman-of-paris",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "l/0",
+   "antes": "Ação no Atlântico Norte é um filme de guerra",
+   "depois": "*Action in the North Atlantic* é um filme de guerra",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "l/1",
+   "antes": "Ação no Atlântico Norte foi considerada como um meio de agitar o patriotismo e mobilizar a frente doméstica. O filme conta a história dos heróis desconhecidos",
+   "depois": "*Action in the North Atlantic* foi concebido como um meio de despertar o patriotismo e mobilizar a população civil. O filme conta a história dos heróis anônimos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "l/1",
+   "antes": "\"É bom ter uma foto que acenda a bandeira para a marinha mercante. Aqueles garotos estão passando por um inferno e água alta, como mostra \"Ação no Atlântico Norte\".",
+   "depois": "\"É bom ter um filme que levante a bandeira da marinha mercante. Aqueles rapazes estão comendo o pão que o diabo amassou, como mostra *Action in the North Atlantic*.\"",
+   "motivo": "tradução literal; aspas abertas"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "x/0/0",
+   "antes": "que é atropelado e afundado pelo U-boat",
+   "depois": "que é abalroado e afundado pelo U-boat",
+   "motivo": "tradução"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "x/0/0",
+   "antes": "Os sobreviventes são finalmente resgatados",
+   "depois": "Os sobreviventes são por fim resgatados",
+   "motivo": "tradução"
+  },
+  {
+   "id": "action-in-the-north-atlantic",
+   "onde": "f/Direção",
+   "antes": "Lloyd Bacon Byron Haskin (uncredited) Raoul Walsh (uncredited)",
+   "depois": "Lloyd Bacon, Byron Haskin (não creditado), Raoul Walsh (não creditado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/0",
+   "antes": "Abū Yūsuf Yaʻqūb ibn Is q aṣ-Ṣabbāḥ al-Kindī () foi um polímata árabe mesopotâmico que era ativo como filósofo",
+   "depois": "Abū Yūsuf Yaʻqūb ibn Isḥāq aṣ-Ṣabbāḥ al-Kindī (c. 801 – c. 873) foi um polímata árabe da Mesopotâmia que atuou como filósofo",
+   "motivo": "lixo; parênteses vazios"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/0",
+   "antes": "filósofos periateticos islâmicos",
+   "depois": "filósofos peripatéticos islâmicos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/1",
+   "antes": "teve um profundo efeito sobre ele, como ele sintetizou,",
+   "depois": "teve um profundo efeito sobre ele, pois ele sintetizou,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/1",
+   "antes": "Posteriormente, ele escreveu centenas de tratados originais sobre uma série de assuntos, desde metafísica, ética, lógica e psicologia, medicina, farmacologia, matemática, astronomia, astrologia e óptica, e mais longe para tópicos mais práticos como perfumes, espadas, jóias,",
+   "depois": "Mais tarde, escreveu centenas de tratados originais sobre assuntos que iam da metafísica, ética, lógica e psicologia à medicina, farmacologia, matemática, astronomia, astrologia e óptica, e ainda a temas mais práticos como perfumes, espadas, joias,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/2",
+   "antes": "desempenhou um papel importante na introdução de numerais hindu-árabe para o mundo islâmico, e seu desenvolvimento adicional em algarismos arábicos, juntamente com al-Khwarizmi, que eventualmente foram adotados pelo resto do mundo.",
+   "depois": "desempenhou, ao lado de al-Khwarizmi, um papel importante na introdução dos numerais indo-arábicos no mundo islâmico e em seu desenvolvimento como algarismos arábicos, que acabaram adotados pelo resto do mundo.",
+   "motivo": "falso cognato; sintaxe"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/2",
+   "antes": "deu origem ao nascimento da criptoanálise,",
+   "depois": "deu origem à criptoanálise,",
+   "motivo": "redundância"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "l/3",
+   "antes": "a compatibilidade entre filosofia e outros \"ortodoxos\". As ciências islâmicas, particularmente a teologia,",
+   "depois": "a compatibilidade entre a filosofia e as outras ciências islâmicas \"ortodoxas\", particularmente a teologia,",
+   "motivo": "frase partida"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, ele foi para completar seus estudos em Bagdá",
+   "depois": "Mais tarde, foi completar seus estudos em Bagdá",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/0/2",
+   "antes": "muitos foram perdidos até mesmo para estudiosos",
+   "depois": "muitas ficaram perdidas até mesmo para estudiosos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/0/2",
+   "antes": "como Al-Farabi e Avicena, que finalmente o ofuscou.",
+   "depois": "como Al-Farabi e Avicena, que acabaram por ofuscá-lo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/0/2",
+   "antes": "Sobre Filosofia Primeira, e cujo filho Ahmad foi tutorado por al-Kindi.",
+   "depois": "Sobre a Filosofia Primeira, e de cujo filho Ahmad foi preceptor.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/1/0",
+   "antes": "o bibliografista árabe",
+   "depois": "o bibliógrafo árabe",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/2/0",
+   "antes": "foi seus esforços para tornar o pensamento grego acessível e aceitável para um público muçulmano. Al-Kindi realizou esta missão da Casa da Sabedoria, em Bagdá.",
+   "depois": "foi seu esforço para tornar o pensamento grego acessível e aceitável para os leitores muçulmanos. Al-Kindi cumpriu essa missão a partir da Casa da Sabedoria, em Bagdá.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/2/0",
+   "antes": "se não tivesse sido para ele, o trabalho",
+   "depois": "não fosse por ele, o trabalho",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/2/1",
+   "antes": "a revelação era uma fonte superior de conhecimento para a razão,",
+   "depois": "a revelação era uma fonte de conhecimento superior à razão,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/2/1",
+   "antes": "e foi mesmo considerado desajeitado por pensadores posteriores",
+   "depois": "e chegou a ser considerada desajeitada por pensadores posteriores",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/2/1",
+   "antes": "ele incorporou com sucesso aristotélico e (especialmente) pensamento neo-platonista em um quadro filosófico islâmico.",
+   "depois": "ele incorporou com sucesso o pensamento aristotélico e (sobretudo) o neoplatônico a um quadro filosófico islâmico.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/3/0",
+   "antes": "Al-Kindi tomou sua visão do Sistema Solar de Ptolomeu,",
+   "depois": "Al-Kindi adotou a visão do Sistema Solar de Ptolomeu,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "x/3/0",
+   "antes": "a aparência e a maneira das pessoas",
+   "depois": "a aparência e os modos das pessoas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "f/Nascimento",
+   "antes": "c. 801 CE (c. 186 AH )",
+   "depois": "c. 801 (c. 186 da Hégira)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "f/Morte",
+   "antes": "c. 873 CE (c. 258 AH) (aged approximately 72)",
+   "depois": "c. 873 (c. 258 da Hégira), aos cerca de 72 anos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "al-kindi",
+   "onde": "f/Obras notáveis",
+   "antes": "Manuscrito sobre Decifrando Mensagens Criptográficas",
+   "depois": "Manuscrito sobre a Decifração de Mensagens Criptográficas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/0",
+   "antes": "que leva o nome da canção de 1911 Irving Berlin \"Alexander's Ragtime Band\" para contar a história de um garoto da sociedade que escandaliza sua família, perseguindo",
+   "depois": "que toma o nome da canção \"Alexander's Ragtime Band\", de Irving Berlin (1911), para contar a história de um rapaz da alta sociedade que escandaliza a família ao seguir",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/0",
+   "antes": "O filme geralmente traça a história",
+   "depois": "O filme traça, em linhas gerais, a história",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/0",
+   "antes": "usando música composta por Berlim. A história se estende por mais de duas décadas desde o lançamento de 1911 de sua canção de nome e amor até algum ponto no tempo após",
+   "depois": "com música composta por Berlin. A história se estende por mais de duas décadas, desde o lançamento, em 1911, da canção que dá nome ao filme até algum momento após",
+   "motivo": "Berlin ≠ Berlim; lixo"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/1",
+   "antes": "a turnê pela Europa pela Original Dixieland Jass Band,",
+   "depois": "a turnê europeia da Original Dixieland Jass Band,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/1",
+   "antes": "e a performance do Carnegie Hall de 1938 pela The Benny Goodman Orchestra.",
+   "depois": "e o concerto de 1938 da orquestra de Benny Goodman no Carnegie Hall.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/2",
+   "antes": "A história foi escrita pelo próprio Berlim,",
+   "depois": "A história foi escrita pelo próprio Berlin,",
+   "motivo": "Berlin ≠ Berlim"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/2",
+   "antes": "a maior parte da história de Berlim e escritores colaboradores tinha sido plagiada de um manuscrito de 1937 pela autora",
+   "depois": "a maior parte da história de Berlin e de seus coautores tinha sido plagiada de um manuscrito de 1937 da autora",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "l/3",
+   "antes": "A Ragtime Band de Alexander foi o filme de maior bilheteria da 20th Century Fox dos anos 1930 e foi indicado a seis Oscars, ganhando o prêmio de Melhor Música, Pontuação.",
+   "depois": "*Alexander's Ragtime Band* foi o filme de maior bilheteria da 20th Century Fox nos anos 1930 e foi indicado a seis Oscars, ganhando o de Melhor Trilha Sonora.",
+   "motivo": "título inventado; tradução literal"
+  },
+  {
+   "id": "alexander-s-ragtime-band",
+   "onde": "f/Produção",
+   "antes": "Harry Joe Brown (associate producer)",
+   "depois": "Harry Joe Brown (produtor associado)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "american-gothic",
+   "onde": "l/0",
+   "antes": "é uma pintura a óleo de 1930 em castor pelo artista regionalista americano Grant Wood, representando um fazendeiro do Meio-Oeste e sua filha em pé na frente de sua casa estilo gótico Carpenter.",
+   "depois": "é uma pintura a óleo de 1930 sobre painel de fibra de madeira (Beaverboard), do artista regionalista americano Grant Wood, que representa um fazendeiro do Meio-Oeste e sua filha em pé diante de sua casa em estilo neogótico de madeira (Carpenter Gothic).",
+   "motivo": "beaverboard ≠ castor"
+  },
+  {
+   "id": "american-gothic",
+   "onde": "l/2",
+   "antes": "Os números foram modelados como a irmã de Wood, Nan Wood Graham, e Byron McKeeby, dentista da família Wood. A mulher está vestida com um avental colonial, evocando a americana rural do século XX, enquanto o homem está adornado com macacões cobertos por um casaco de terno e carrega um forquilha. As plantas na varanda da casa são a língua da sogra e begônia de bife, que também aparecem no retrato de Wood de 1929 de sua mãe, Mulher com Plantas.",
+   "depois": "Os modelos das figuras foram a irmã de Wood, Nan Wood Graham, e Byron McKeeby, dentista da família. A mulher usa um avental de estampa colonial, que evoca a tradição rural americana, e o homem veste macacão sob um paletó e segura um forcado. As plantas na varanda são uma língua-de-sogra e uma begônia, que também aparecem no retrato que Wood fez da mãe em 1929, *Woman with Plants*.",
+   "motivo": "figures ≠ números; título inventado"
+  },
+  {
+   "id": "american-gothic",
+   "onde": "l/3",
+   "antes": "no Museu de l'Orangerie",
+   "depois": "no Musée de l'Orangerie",
+   "motivo": "tradução"
+  },
+  {
+   "id": "american-gothic",
+   "onde": "x/0/0",
+   "antes": "A compreensão da pintura na era da Depressão como retratando uma cena autenticamente americana levou à primeira paródia bem conhecida, uma foto de 1942 de Gordon Parks tirada em Washington, D.C. da charwoman Ella Watson.",
+   "depois": "Na época da Grande Depressão, a pintura passou a ser vista como retrato de uma cena autenticamente americana, o que levou à primeira paródia conhecida: uma foto de 1942 em que Gordon Parks retratou, em Washington, D.C., a faxineira Ella Watson.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "american-gothic",
+   "onde": "f/Tipo",
+   "antes": "Óleo sobre o castor",
+   "depois": "Óleo sobre painel de fibra de madeira (Beaverboard)",
+   "motivo": "beaverboard ≠ castor"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/0",
+   "antes": "forma e tamanho característicos que se encaixam firmemente (e, portanto, com segurança) uns contra os outros em armazéns e pacotes, amarrados juntamente com corda",
+   "depois": "forma e tamanho característicos, que permitem encaixar as peças firmemente (e, portanto, com segurança) umas nas outras em depósitos e cargas, amarradas com corda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/0",
+   "antes": "Navios de tamanho e forma semelhantes foram usados desde o período neolítico. Ampolas foram usadas",
+   "depois": "Recipientes de tamanho e forma semelhantes são usados desde o período neolítico. As ânforas foram usadas",
+   "motivo": "vessels ≠ navios; ampolas"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/3",
+   "antes": "que disponibiliza capacidades entre meia e duas toneladas e meia. Em contraste, a ânfora tem menos de meia tonelada, normalmente menos do que. Onde o pithos pode ter vários pequenos laços ou lugs para prender um chicote de cordas, a ânfora tem duas alças expansivas que se juntam ao ombro do corpo e um pescoço longo. Os pescoços de pithoi são largos para escavar ou para acesso a baldes. Os pescoços de ânforas são estreitos por derramar por uma pessoa segurando-o pelo fundo e uma alça. Muitas variantes existem. As alças podem não estar presentes. O tamanho pode exigir dois ou três manipuladores para levantar. Na maior parte, no entanto, uma ânfora era louça, ou sentava-se perto da mesa, era para ser vista, e era finamente decorada como tal por mestres pintores.",
+   "depois": "com capacidade entre meia e duas toneladas e meia. A ânfora, ao contrário, tem menos de meia tonelada. O pithos pode ter várias pequenas argolas ou orelhas para prender um amarrado de cordas; a ânfora tem duas alças amplas, que se unem ao ombro do vaso, e um gargalo longo. O gargalo do pithos é largo, para retirar o conteúdo com concha ou balde. O da ânfora é estreito, para que uma pessoa possa despejar o conteúdo segurando-a pela base e por uma alça. Há muitas variantes: as alças podem faltar, e o tamanho pode exigir duas ou três pessoas para erguê-la. Na maioria dos casos, porém, a ânfora era louça de mesa, ou ficava perto da mesa; era feita para ser vista e, por isso, era finamente decorada por mestres pintores.",
+   "motivo": "frase truncada; tradução literal"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/4",
+   "antes": "As rolhas feitas de materiais perecíveis, que raramente sobreviveram, ou de um vaso remodelado, foram usadas para selar o conteúdo. Dois tipos principais de ânforas existiam: a ânfora do pescoço, na qual o pescoço e o corpo se encontram em um ângulo agudo; e a ânfora de uma peça, na qual o pescoço e o corpo formam uma curva contínua para cima. As ânforas do pescoço eram comumente usadas no início da história da Grécia antiga, mas foram gradualmente substituídas pelo tipo de peça única de cerca do século VII aC.",
+   "depois": "Para vedar o conteúdo, usavam-se rolhas de materiais perecíveis, que raramente sobreviveram, ou feitas de um vaso remodelado. Havia dois tipos principais de ânfora: a ânfora de gargalo, em que o gargalo e o corpo se encontram num ângulo agudo, e a ânfora de peça única, em que gargalo e corpo formam uma curva contínua. As ânforas de gargalo eram comuns no início da história da Grécia antiga, mas foram aos poucos substituídas pelo tipo de peça única a partir de cerca do século 7 a.C.",
+   "motivo": "tradução; século"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/5",
+   "antes": "para permitir o armazenamento vertical, incorporando-se em solo macio, como areia. A base facilitou o transporte por navio, onde as ânforas estavam embrulhadas na vertical ou de lado em até cinco camadas escalonadas. Se eretos, as bases provavelmente foram mantidas por algum tipo de rack, e cordas passaram por suas alças para evitar a mudança ou a derrubada durante mares agitados. Heather e canas podem ser usadas como embalagens em torno dos vasos. Racks podem ser usados em cozinhas e lojas. A base também concentra depósitos de líquidos com partículas sólidas suspensas, como azeite e vinhos.",
+   "depois": "para permitir guardá-las em pé, fincadas em solo macio, como areia. A base facilitava o transporte por navio, onde as ânforas eram arrumadas em pé ou deitadas, em até cinco camadas escalonadas. Quando em pé, as bases provavelmente ficavam presas em algum tipo de suporte, e cordas passadas pelas alças impediam que se deslocassem ou tombassem com o mar agitado. Urze e caniços podem ter servido de acolchoamento em torno dos vasos. Suportes também podem ter sido usados em cozinhas e lojas. A base pontiaguda ainda ajuda a concentrar o depósito de líquidos com partículas sólidas em suspensão, como azeite e vinho.",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "amphora",
+   "onde": "l/6",
+   "antes": "Ampolas são de grande utilidade para os arqueólogos marítimos, pois muitas vezes indicam a idade de um naufrágio e a origem geográfica da carga. Eles são ocasionalmente tão bem preservados que o conteúdo original ainda está presente, fornecendo informações sobre alimentos e sistemas mercantis. Ampolas eram muito baratas e abundantes para retornar ao ponto de origem e, quando vazias, foram quebradas no seu destino. Em um local de ruptura em Roma, Testaccio, perto do Tibre, os fragmentos, mais tarde molhados com hidróxido de cálcio (calce viva), permaneceram para criar uma colina agora chamada Monte Testaccio, alta e com mais de 1 quilômetro de circunferência.",
+   "depois": "As ânforas são de grande utilidade para os arqueólogos marítimos, pois muitas vezes indicam a idade de um naufrágio e a origem geográfica da carga. Às vezes estão tão bem preservadas que o conteúdo original ainda está presente, o que dá informações sobre alimentos e sistemas de comércio. As ânforas eram baratas e abundantes demais para voltar ao ponto de origem e, quando vazias, eram quebradas no destino. Num local de descarte em Roma, em Testaccio, perto do Tibre, os cacos, mais tarde cobertos com hidróxido de cálcio (cal), acumularam-se até formar uma colina hoje chamada Monte Testaccio, com mais de 1 quilômetro de circunferência.",
+   "motivo": "ampolas; frase truncada"
+  },
+  {
+   "id": "amphora",
+   "onde": "f/Local",
+   "antes": "Circum-Mediterrâneo, Mar Negro,",
+   "depois": "Em torno do Mediterrâneo, mar Negro,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anaximander",
+   "onde": "l/0",
+   "antes": "Anaximandro (Anaximandros) foi um filósofo grego pré-socrático que viveu em Mileto, uma cidade de Ionia (na Turquia moderna). Ele pertencia à escola Milesiana e aprendeu os ensinamentos de seu mestre Thales. Ele sucedeu Thales e se tornou o segundo mestre daquela escola, onde contou Anaximenes e, sem dúvida, Pitágoras entre seus alunos.",
+   "depois": "Anaximandro (em grego, Anaximandros; c. 610 – c. 546 a.C.) foi um filósofo grego pré-socrático que viveu em Mileto, cidade da Jônia (na atual Turquia). Pertencia à escola de Mileto e aprendeu os ensinamentos de seu mestre Tales. Sucedeu a Tales e se tornou o segundo mestre daquela escola, onde teve entre seus alunos Anaxímenes e, possivelmente, Pitágoras.",
+   "motivo": "nomes portugueses; arguably"
+  },
+  {
+   "id": "anaximander",
+   "onde": "l/2",
+   "antes": "a filosofia de Anaximander incluía",
+   "depois": "a filosofia de Anaximandro incluía",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anaximander",
+   "onde": "l/2",
+   "antes": "Na física, sua postulação de que o infinito (ou apeiron) era a fonte de todas as coisas, levou",
+   "depois": "Na física, sua tese de que o infinito (ou ápeiron) era a fonte de todas as coisas levou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anaximander",
+   "onde": "l/2",
+   "antes": "introduzisse o gnomon na Grécia",
+   "depois": "introduzisse o gnômon na Grécia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anaximander",
+   "onde": "f/Nascimento",
+   "antes": "c. 610 BC",
+   "depois": "c. 610 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "anaximander",
+   "onde": "f/Morte",
+   "antes": "c. 546 BC (aged c. 64)",
+   "depois": "c. 546 a.C. (aos cerca de 64 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "anchors-aweigh",
+   "onde": "l/0",
+   "antes": "O elenco de apoio apresenta José Iturbi",
+   "depois": "O elenco de apoio inclui José Iturbi",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anchors-aweigh",
+   "onde": "l/1",
+   "antes": "A trama diz respeito a dois marinheiros em uma licença de quatro dias em Hollywood, que conhecem um jovem garoto e sua tia, uma aspirante a jovem cantora, e tentam ajudá-la a fazer uma audição com o famoso pianista e maestro Iturbi no Metro-Goldwyn-Mayer. Em uma sequência, Kelly dança com o animado Jerry Mouse de Tom e Jerry.",
+   "depois": "A trama acompanha dois marinheiros de licença por quatro dias em Hollywood, que conhecem um menino e sua tia, uma jovem aspirante a cantora, e tentam conseguir para ela um teste com o famoso pianista e maestro Iturbi na Metro-Goldwyn-Mayer. Numa sequência, Kelly dança com o camundongo Jerry, do desenho animado *Tom e Jerry*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anchors-aweigh",
+   "onde": "l/2",
+   "antes": "O filme foi indicado para cinco Oscars",
+   "depois": "O filme foi indicado a cinco Oscars",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anchors-aweigh",
+   "onde": "x/0/0",
+   "antes": "Foi a primeira de três fotos de amigos que uniram a dança arrogante Kelly com o tímido (contra o tipo), cantando Sinatra, seguido por Take Me Out to the Ball Game e On the Town, ambos em 1949. A produção tentou misturar alguns dos elementos da história mais bem sucedidos e peças de set de sucessos musicais anteriores da MGM, como Meet Me in St. Louis (1944).",
+   "depois": "Foi o primeiro de três filmes de dupla que reuniram Kelly, o dançarino fanfarrão, e Sinatra, o cantor tímido (papel contrário à sua imagem), seguido por *Take Me Out to the Ball Game* e *On the Town*, ambos de 1949. A produção procurou combinar alguns dos elementos de enredo e dos números de maior sucesso de musicais anteriores da MGM, como *Meet Me in St. Louis* (1944).",
+   "motivo": "sem sentido (buddy pictures ≠ fotos de amigos)"
+  },
+  {
+   "id": "anchors-aweigh",
+   "onde": "f/Estúdio",
+   "antes": "MGM Cartoons (animated sequences)",
+   "depois": "MGM Cartoons (sequências animadas)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "l/0",
+   "antes": "(Florença, 16 de julho de 1486 Florença, 29 de setembro de 1530) foi uma pintora italiana,",
+   "depois": "(Florença, 16 de julho de 1486 – Florença, antes de 29 de setembro de 1530) foi um pintor italiano,",
+   "motivo": "gênero trocado; datas grudadas"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "l/0",
+   "antes": "durante sua vida como um artista (\"sem erros\")",
+   "depois": "em vida como um artista \"sem erros\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "x/0/0",
+   "antes": "Desde que seu pai, Agnolo, era alfaiate, ele ficou conhecido como \"del Sarto\". (que significa \"filho do alfaiate\"). Desde 1677 alguns atribuíram o sobrenome Vannucchi com pouca documentação.",
+   "depois": "Como seu pai, Agnolo, era alfaiate, ele ficou conhecido como \"del Sarto\" (\"filho do alfaiate\"). Desde 1677, alguns lhe atribuem o sobrenome Vannucchi, com pouca documentação.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "x/0/1",
+   "antes": "De acordo com seu falecido biógrafo Vasari",
+   "depois": "De acordo com seu biógrafo Vasari",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "x/1/0",
+   "antes": "Isso levou a um convite de François I, em 1518, e ele viajou para Paris em junho daquele ano, junto com sua pupila Andrea Squarzzella,",
+   "depois": "Isso levou a um convite de Francisco I, em 1518, e ele viajou para Paris em junho daquele ano com seu aluno Andrea Squarzzella,",
+   "motivo": "nome português; gênero"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "f/Morte",
+   "antes": "before 29 de setembro de 1530",
+   "depois": "antes de 29 de setembro de 1530",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "andrea-del-sarto",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-mantegna",
+   "onde": "l/0",
+   "antes": "Andrea Mantegna (13 de setembro de 1506) foi uma pintora renascentista italiana, estudante de arqueologia romana, e genro de Jacopo Bellini.",
+   "depois": "Andrea Mantegna (c. 1431 – 13 de setembro de 1506) foi um pintor renascentista italiano, estudioso da arqueologia romana e genro de Jacopo Bellini.",
+   "motivo": "gênero trocado; data"
+  },
+  {
+   "id": "andrea-mantegna",
+   "onde": "l/1",
+   "antes": "Suas paisagens frágeis, metálicas e figuras um tanto pedregosas dão evidência de uma abordagem fundamentalmente escultural para a pintura. Ele também liderou um workshop que era o principal produtor de impressões digitais em Veneza antes de 1500.",
+   "depois": "Suas paisagens ásperas e metálicas e suas figuras um tanto pétreas revelam uma abordagem fundamentalmente escultórica da pintura. Ele também dirigiu uma oficina que foi a principal produtora de gravuras de Veneza antes de 1500.",
+   "motivo": "prints ≠ impressões digitais"
+  },
+  {
+   "id": "andrea-mantegna",
+   "onde": "x/0/0",
+   "antes": "parece ter tido um entusiasmo notável pela arte antiga, e uma faculdade para atuar.",
+   "depois": "parece ter tido um entusiasmo notável pela arte antiga e um talento para a encenação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-mantegna",
+   "onde": "x/0/0",
+   "antes": "Enquanto isso, ele continuou a trabalhar em comissão, para o qual seus alunos, não menos do que ele, contribuíram.",
+   "depois": "Enquanto isso, continuou a aceitar encomendas, para as quais seus alunos contribuíam tanto quanto ele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-mantegna",
+   "onde": "f/Local da morte",
+   "antes": "Mantua (agora Itália)",
+   "depois": "Mântua (atual Itália)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "angel-and-the-badman",
+   "onde": "l/0",
+   "antes": "que é amamentado de volta à saúde por uma jovem Quaker e sua família, cujo modo de vida influencia a ele e seus modos violentos.",
+   "depois": "que é tratado até se recuperar por uma jovem quacre e sua família, cujo modo de vida passa a influenciá-lo e a mudar seus hábitos violentos.",
+   "motivo": "nursed ≠ amamentado"
+  },
+  {
+   "id": "angel-and-the-badman",
+   "onde": "l/0",
+   "antes": "e o filme foi uma partida para o gênero quando foi lançado.",
+   "depois": "e o filme representou um desvio em relação ao gênero quando foi lançado.",
+   "motivo": "departure ≠ partida"
+  },
+  {
+   "id": "angie-dickinson",
+   "onde": "l/0",
+   "antes": "Angeline Dickinson (Brown, 30 de setembro de 1931)",
+   "depois": "Angeline Dickinson (nascida Angeline Brown em 30 de setembro de 1931)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "angie-dickinson",
+   "onde": "l/0",
+   "antes": "antes de ganhar seu papel inovador em Gun the Man Down (1956) com James Arness eo filme ocidental Rio Bravo (1959)",
+   "depois": "antes de ganhar destaque com *Gun the Man Down* (1956), ao lado de James Arness, e com o faroeste *Rio Bravo* (1959)",
+   "motivo": "western ≠ ocidental"
+  },
+  {
+   "id": "angie-dickinson",
+   "onde": "l/1",
+   "antes": "Ocean's 11 (1960), Rio Bravo (1960), The Sins",
+   "depois": "Ocean's 11 (1960), The Sins",
+   "motivo": "repetido e com data errada"
+  },
+  {
+   "id": "angie-dickinson",
+   "onde": "l/2",
+   "antes": "na série policial da NBC, pela qual ela recebeu o Globo de Ouro de Melhor Atriz - Série de Televisão Drama e três Primetime Emmy Award de Melhor Atriz Principal em uma Série de Drama indicações.",
+   "depois": "na série policial *Police Woman*, da NBC, pela qual recebeu o Globo de Ouro de Melhor Atriz em Série Dramática de Televisão e três indicações ao Emmy de Melhor Atriz em Série Dramática.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "angie-dickinson",
+   "onde": "l/3",
+   "antes": "Sua última apresentação até hoje foi no filme de Hallmark Channel, \"Mending Fences\" (2009).",
+   "depois": "Seu último trabalho até hoje foi o telefilme *Mending Fences* (2009), do canal Hallmark.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anna-lee",
+   "onde": "l/0",
+   "antes": "foi uma atriz inglesa e americana, rotulada pelos estúdios \"The British Bombshell\".",
+   "depois": "foi uma atriz anglo-americana, apelidada pelos estúdios de \"The British Bombshell\" (\"a bomba britânica\").",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anna-lee",
+   "onde": "x/0/0",
+   "antes": "filha de Bertram Thomas Winnifrith, diretor e reitor anglicano,",
+   "depois": "filha de Bertram Thomas Winnifrith, diretor de escola e pároco anglicano,",
+   "motivo": "rector ≠ reitor"
+  },
+  {
+   "id": "anna-lee",
+   "onde": "x/0/0",
+   "antes": "foi reitor de Mariansleigh. Durante a Primeira Guerra Mundial, ele providenciou refugiados belgas",
+   "depois": "foi pároco de Mariansleigh. Durante a Primeira Guerra Mundial, ele acolheu refugiados belgas",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "anna-lee",
+   "onde": "x/0/0",
+   "antes": "Ela era a afilhada de Sir Arthur Conan Doyle",
+   "depois": "Ela era afilhada de Sir Arthur Conan Doyle",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anna-lee",
+   "onde": "x/1/0",
+   "antes": "o piloto do avião em sua turnê USO durante",
+   "depois": "o piloto do avião em sua turnê pela USO durante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "l/0",
+   "antes": "O lançamento de Metro-Goldwyn-Mayer,",
+   "depois": "A produção da Metro-Goldwyn-Mayer,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "l/0",
+   "antes": "(Judy Garland foi despedida do papel principal depois de um mês de filmagens em que ela entrou em confronto com o diretor e repetidamente apareceu tarde ou não), o filme ganhou o Oscar de Melhor Marcação de um Filme Musical e recebeu três outras indicações. A estrela Betty Hutton foi reconhecida com uma indicação",
+   "depois": "(Judy Garland foi demitida do papel principal depois de um mês de filmagens em que entrou em atrito com o diretor e repetidamente chegou atrasada ou nem apareceu), o filme ganhou o Oscar de Melhor Trilha Sonora de Filme Musical e recebeu outras três indicações. A estrela, Betty Hutton, recebeu uma indicação",
+   "motivo": "frase truncada; tradução literal"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "x/0/0",
+   "antes": "Ao conhecer Frank, Annie é imediatamente atingida por ele. Wilson entra em uma competição de tiro contra Butler, que Annie facilmente ganha.",
+   "depois": "Ao conhecer Frank, Annie se apaixona imediatamente. Wilson inscreve Annie numa competição de tiro contra Butler, que ela vence com facilidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "x/1/h",
+   "antes": "Histórico de produção",
+   "depois": "Produção",
+   "motivo": "tradução"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "x/1/0",
+   "antes": "com US$ 600 mil a pagar a Irving Berlin e Dorothy e Herbert Fields pela trilha sonora e pelo livro, relativamente barato comparado ao orçamento de US$ 2,3 milhões para o desfile de Páscoa de Berlim.",
+   "depois": "dos quais US$ 600 mil iam para Irving Berlin e para Dorothy e Herbert Fields pelas canções e pelo libreto; era relativamente barato, comparado ao orçamento de US$ 2,3 milhões de *Easter Parade*, outro musical com canções de Berlin.",
+   "motivo": "Berlin ≠ Berlim; título"
+  },
+  {
+   "id": "annie-get-your-gun",
+   "onde": "f/Música",
+   "antes": "Songs: (lyrics and music by) Irving Berlin Music Direction: Adolph Deutsch Additional music: Roger Edens",
+   "depois": "Canções (letra e música): Irving Berlin; direção musical: Adolph Deutsch; música adicional: Roger Edens",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "annie-leibovitz",
+   "onde": "l/0",
+   "antes": "é uma fotógrafa de retratos americana mais conhecida por seus retratos, particularmente de celebridades, que muitas vezes apresentam assuntos em ambientes íntimos e poses.",
+   "depois": "é uma fotógrafa americana conhecida sobretudo por seus retratos, em especial de celebridades, que muitas vezes mostram os retratados em ambientes e poses íntimos.",
+   "motivo": "subjects ≠ assuntos"
+  },
+  {
+   "id": "annie-leibovitz",
+   "onde": "l/1",
+   "antes": "para recursos e histórias de capa",
+   "depois": "para reportagens e matérias de capa",
+   "motivo": "features ≠ recursos"
+  },
+  {
+   "id": "annie-leibovitz",
+   "onde": "x/0/0",
+   "antes": "A família se mudava com frequência com as tarefas do pai,",
+   "depois": "A família se mudava com frequência, conforme as transferências do pai,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "annie-leibovitz",
+   "onde": "x/0/0",
+   "antes": "nasceu do noivado de sua mãe com dança, música e pintura.",
+   "depois": "nasceu do envolvimento de sua mãe com a dança, a música e a pintura.",
+   "motivo": "engagement ≠ noivado"
+  },
+  {
+   "id": "annie-leibovitz",
+   "onde": "f/Ocupação",
+   "antes": "Fotógrafo, artista visual",
+   "depois": "Fotógrafa, artista visual",
+   "motivo": "gênero"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/0",
+   "antes": "A dinastia Antígono era uma casa real grega macedônia",
+   "depois": "A dinastia antigônida foi uma casa real grega macedônia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/0",
+   "antes": "durante as Guerras Diadochi. Ele tomou o título de basileu após a vitória de seu filho Demetrius Poliorcetes",
+   "depois": "durante as Guerras dos Diádocos. Ele assumiu o título de basileu após a vitória de seu filho Demétrio Poliorcetes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/0",
+   "antes": "Antígonoides governaram grande parte da Grécia Helênica de 294 até",
+   "depois": "Os antigônidas governaram grande parte da Grécia de 294 a.C. até",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/1",
+   "antes": "As guerras dos Diadochi testemunharam a queda da dinastia Argead",
+   "depois": "As Guerras dos Diádocos assistiram à queda da dinastia argéada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/1",
+   "antes": "Império Antígono.",
+   "depois": "Império Antigônida.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/2",
+   "antes": "Sob Filipe V, a Macedônia Antígona entrou",
+   "depois": "Sob Filipe V, a Macedônia antigônida entrou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "l/2",
+   "antes": "No segundo século a.C., o último rei antigonídeo, Perseu, tornou-se conhecido como o campeão da resistência grega contra Roma, embora o controle de Roma sobre a Grécia começou a se expandir constantemente,",
+   "depois": "No século 2 a.C., o último rei antigônida, Perseu, ficou conhecido como o campeão da resistência grega contra Roma, embora o controle romano sobre a Grécia não parasse de crescer,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antigonid-dynasty",
+   "onde": "f/Capital",
+   "antes": "Antigoneia (Syria) (Antigonus I) Demetrias, Thessaly (Demetrius I) Pella, Macedon (since Antigonus II)",
+   "depois": "Antigoneia, na Síria (Antígono I); Demétrias, na Tessália (Demétrio I); Pela, na Macedônia (a partir de Antígono II)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "l/0",
+   "antes": "e por seu mandato de dois anos como investigadora amadora inquisitiva Pam North na série de televisão e rádio Mr. e Sra. North.",
+   "depois": "e pelos dois anos em que interpretou a curiosa detetive amadora Pam North na série de televisão e rádio *Mr. and Mrs. North*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "x/0/0",
+   "antes": "professora de discurso e teatro",
+   "depois": "professora de oratória e teatro",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "x/1/0",
+   "antes": "e foi aconselhado a procurar",
+   "depois": "e foi aconselhada a procurar",
+   "motivo": "gênero"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "x/1/0",
+   "antes": "Britton e Czukor, que tinha 23 anos de idade, casaram-se",
+   "depois": "Britton e Czukor casaram-se",
+   "motivo": "dado sem sentido"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "x/1/0",
+   "antes": "Compartilhando o amor deles por antiguidades, eles abriram uma loja em um celeiro americano no enclave de antiga galeria de Woodbury, Connecticut.",
+   "depois": "Unidos pelo gosto por antiguidades, abriram uma loja num celeiro no reduto de antiquários de Woodbury, Connecticut.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-britton",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, Prefeito de Hollywood (1952)",
+   "depois": "Atriz, prefeita de Hollywood (1952)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "barbara-hale",
+   "onde": "l/0",
+   "antes": "na dramática série de televisão Perry Mason (1957-1966), ganhando um Emmy Award de 1959",
+   "depois": "na série dramática de televisão *Perry Mason* (1957-1966), papel que lhe deu o Emmy de 1959",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-hale",
+   "onde": "x/0/0",
+   "antes": "Ela tinha uma irmã, Juanita, para quem a filha mais nova de Hale foi nomeada.",
+   "depois": "Ela tinha uma irmã, Juanita, cujo nome Hale deu à filha mais nova.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-hale",
+   "onde": "x/0/0",
+   "antes": "Em 1940, Hale era membro da turma final de graduação da Rockford High School",
+   "depois": "Em 1940, Hale se formou na última turma da Rockford High School",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-hale",
+   "onde": "x/0/0",
+   "antes": "quando começou a modelar para pagar sua educação.",
+   "depois": "quando começou a trabalhar como modelo para pagar os estudos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "barbara-pepper",
+   "onde": "l/0",
+   "antes": "Barbara Pepper (Marion Pepper, 31 de maio de 1915 18 de julho de 1969)",
+   "depois": "Barbara Pepper (nascida Marion Pepper; 31 de maio de 1915 – 18 de julho de 1969)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "barbara-pepper",
+   "onde": "x/0/0",
+   "antes": "ela começou a vida no show business com Goldwyn Girls, uma empresa de ações musical, onde conheceu Lucille Ball, com quem ela permaneceria amiga, durante a produção de escândalos romanos de Eddie Cantor em 1933.",
+   "depois": "ela começou no show business como uma das Goldwyn Girls, grupo fixo de coristas de musicais; ali, durante a produção de *Roman Scandals* (1933), com Eddie Cantor, conheceu Lucille Ball, de quem continuaria amiga.",
+   "motivo": "stock company ≠ empresa de ações; título"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "william-garwood",
+  "wuthering-heights",
+  "ziegfeld-follies",
+  "zoltan-korda",
+  "a-rainha-da-selva-1943",
+  "a-star-is-born-2",
+  "a-woman-of-paris",
+  "action-in-the-north-atlantic",
+  "al-kindi",
+  "alexander-s-ragtime-band",
+  "american-gothic",
+  "amphora",
+  "anaximander",
+  "anchors-aweigh",
+  "andrea-del-sarto",
+  "andrea-mantegna",
+  "angel-and-the-badman",
+  "angie-dickinson",
+  "anna-lee",
+  "annie-get-your-gun",
+  "annie-leibovitz",
+  "antigonid-dynasty",
+  "barbara-britton",
+  "barbara-hale",
+  "barbara-pepper"
+ ]
+}

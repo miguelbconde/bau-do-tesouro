@@ -1,0 +1,992 @@
+{
+ "edicoes": [
+  {
+   "id": "robert-preston",
+   "onde": "l/0",
+   "antes": "e recebeu um Globo de Ouro de Melhor Ator - Filme Musical ou indicação à Comédia.",
+   "depois": "e foi indicado ao Globo de Ouro de Melhor Ator em Filme Musical ou Comédia.",
+   "motivo": "frase truncada/ indicação"
+  },
+  {
+   "id": "robert-preston",
+   "onde": "l/1",
+   "antes": "Preston fez sua estréia na Broadway em The Male Animal em 1952. Ele ganhou dois Tony Awards de Melhor Ator em Musical por The Music Man (1957) e eu faço! Eu quero! (1967) e foi indicado ao Tony por Mack e Mabel (1975). Ele co-estrelou ao lado de Steve McQueen no filme de Sam Peckinpah Junior Bonner (1972).",
+   "depois": "Preston estreou na Broadway em The Male Animal, em 1952. Ganhou dois Tony Awards de Melhor Ator em Musical, por The Music Man (1957) e I Do! I Do! (1967), e foi indicado ao Tony por Mack & Mabel (1975). Contracenou com Steve McQueen em Junior Bonner (1972), filme de Sam Peckinpah.",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "robert-preston",
+   "onde": "l/1",
+   "antes": "ganhando um prêmio da Sociedade Nacional de Críticos de Cinema de Melhor Ator Coadjuvante por sua vez no primeiro, enquanto lhe valeu indicações para o Globo de Ouro de Melhor Ator - Filme Musical ou Comédia e um Oscar de Melhor Ator Coadjuvante, bem como ganhar o Prêmio Nacional de Melhor Ator Coadjuvante, o último.",
+   "depois": "e ganhou pelo primeiro o prêmio de Melhor Ator Coadjuvante da Sociedade Nacional de Críticos de Cinema (EUA); o segundo lhe valeu indicações ao Globo de Ouro de Melhor Ator em Filme Musical ou Comédia e ao Oscar de Melhor Ator Coadjuvante, além do prêmio de Melhor Ator Coadjuvante do National Board of Review.",
+   "motivo": "frase sem sentido (conferido na base)"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/0",
+   "antes": "celebrado por sua presença magnética como líder durante a New Wave americana",
+   "depois": "celebrado por sua presença magnética como protagonista na época da Nova Hollywood",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/0",
+   "antes": "cinco Globo de Ouro",
+   "depois": "cinco Globos de Ouro",
+   "motivo": "plural"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/0",
+   "antes": "o Oscar em 2002, o Kennedy Center Honors em 2005, a Medalha Presidencial da Liberdade em 2016 e o Honorary César em 2019.",
+   "depois": "o Oscar honorário em 2002, o Kennedy Center Honors em 2005, a Medalha Presidencial da Liberdade em 2016 e o César honorário em 2019.",
+   "motivo": "Oscar honorário; inglês solto"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/1",
+   "antes": "Ele fez sua estréia na Broadway",
+   "depois": "Ele fez sua estreia na Broadway",
+   "motivo": "grafia"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/1",
+   "antes": "Redford alcançou o estrelato de Hollywood com Pé-de-Parque (1967), Butch Cassidy e o Garoto-de-Soldança (1969), Downhill Racer (1969), Jeremiah Johnson (1972), O Candidato (1972) e O Sting (1973), com o último ganhando uma indicação para o Oscar de Melhor Ator.",
+   "depois": "Redford chegou ao estrelato em Hollywood com Barefoot in the Park (1967), Butch Cassidy and the Sundance Kid (1969), Downhill Racer (1969), Jeremiah Johnson (1972), O Candidato (1972) e The Sting (1973); este último lhe valeu uma indicação ao Oscar de Melhor Ator.",
+   "motivo": "títulos traduzidos de forma absurda"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/2",
+   "antes": "O Caminho que Nós Fomos (1973)",
+   "depois": "The Way We Were (1973)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/2",
+   "antes": "O Natural (1984) e Fora da África (1985)",
+   "depois": "The Natural (1984) e Out of Africa (1985)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/2",
+   "antes": "Tudo Está Perdido (2013), Verdade (2015)",
+   "depois": "All Is Lost (2013), Truth (2015)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/2",
+   "antes": "Ele também interpretou Alexander Pierce nos filmes do MCU",
+   "depois": "Também interpretou Alexander Pierce nos filmes da Marvel",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/3",
+   "antes": "Seus créditos mais tarde como diretor incluem A Guerra do Campo de Feijão Milagro (1988), Um Rio Atravessou (1992), Quiz Show (1994), O Sussurrador de Cavalos (1998) e A Lenda de Bagger Vance (2000).",
+   "depois": "Mais tarde dirigiu The Milagro Beanfield War (1988), A River Runs Through It (1992), Quiz Show (1994), The Horse Whisperer (1998) e A Lenda de Bagger Vance (2000).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/3",
+   "antes": "Redford co-fundou",
+   "depois": "Redford cofundou",
+   "motivo": "grafia"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/1",
+   "antes": "Taylor nasceu em Lidcombe, um subúrbio de Sydney, de um pai que era um empreiteiro de construção de aço e artista comercial e uma mãe que era autora de crianças. Começou a fazer aulas de arte no ensino médio, e continuou na faculdade. Ele decidiu se tornar um ator depois de ver Laurence Olivier em uma turnê de Old Vic, com a produção de Richard III.",
+   "depois": "Taylor nasceu em Lidcombe, subúrbio de Sydney, filho de um empreiteiro de estruturas de aço que também era artista comercial e de uma escritora de livros infantis. Começou a ter aulas de arte no ensino médio e continuou os estudos de arte na faculdade. Decidiu ser ator depois de ver Laurence Olivier numa turnê da companhia Old Vic, na montagem de Ricardo III.",
+   "motivo": "redação; 'autora de crianças'"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/2",
+   "antes": "Seu primeiro papel no cinema foi em uma reencenação da viagem de Charles Sturt pelos rios Murrumbidgee e Murray, interpretando o forasteiro de Sturt, George Macleay.",
+   "depois": "Seu primeiro papel foi numa reconstituição da viagem de Charles Sturt pelos rios Murrumbidgee e Murray, como George Macleay, companheiro de viagem de Sturt.",
+   "motivo": "'forasteiro' (offsider = ajudante); contradição com estreia no cinema"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/2",
+   "antes": "Ele fez sua estréia no cinema no filme australiano Lee Robinson King of the Coral Sea (1954). Ele logo começou a atuar em filmes de televisão, retratando vários personagens diferentes na antologia dos anos 1950, Studio 57.",
+   "depois": "Estreou no cinema em King of the Coral Sea (1954), filme australiano de Lee Robinson. Pouco depois passou a atuar na televisão, em vários papéis na série de antologia Studio 57, dos anos 1950.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/3",
+   "antes": "Mais tarde, ele estrelou o filme da Disney Cem e Um Dálmatas (1961), expressando Pongo.",
+   "depois": "Mais tarde, deu voz a Pongo no desenho da Disney One Hundred and One Dalmatians (1961).",
+   "motivo": "'expressando'; título literal"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/3",
+   "antes": "No final dos anos 90, Taylor tinha se mudado para a semi-aposentadoria. Seu último papel no cinema foi em Inglórios Basterds (2009) de Quentin Tarantino, retratando Winston Churchill em uma participação especial.",
+   "depois": "No fim dos anos 1990, Taylor já estava semiaposentado. Seu último papel no cinema foi como Winston Churchill, numa participação especial em Inglourious Basterds (2009), de Quentin Tarantino.",
+   "motivo": "título meio traduzido; redação"
+  },
+  {
+   "id": "roman-festivals",
+   "onde": "l/0",
+   "antes": "Feriados estaduais foram celebrados pelo povo romano e receberam financiamento público. Jogos (ludi), como os Ludi Apolinários, não eram tecnicamente feriae, mas os dias em que foram celebrados eram dies festi, feriados no sentido moderno de dias de folga. Embora as ferias fossem pagas pelo Estado, as ludi eram frequentemente financiadas por indivíduos ricos.",
+   "depois": "Os feriados públicos eram celebrados pelo povo romano e financiados com dinheiro público. Os jogos (ludi), como os Ludi Apollinares, não eram tecnicamente feriae, mas os dias em que se realizavam eram dies festi, feriados no sentido moderno de dias de folga. Embora as feriae fossem pagas pelo Estado, os ludi eram muitas vezes financiados por particulares ricos.",
+   "motivo": "'estaduais'; redação"
+  },
+  {
+   "id": "roman-festivals",
+   "onde": "l/0",
+   "antes": "Este artigo trata apenas de feriados, incluindo ritos celebrados pelos sacerdotes do estado de Roma em templos, bem como celebrações por bairros, famílias e amigos realizadas simultaneamente em toda Roma.",
+   "depois": "Aqui se trata apenas das feriae, que incluíam ritos celebrados nos templos pelos sacerdotes do Estado romano e também celebrações de bairros, famílias e amigos realizadas ao mesmo tempo em toda Roma.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-festivals",
+   "onde": "l/1",
+   "antes": "As ferias publicas eram de três tipos: * As festas anuais que tinham uma data fixa ou estável no calendário. * As conceptivas eram festas anuais que eram móveis (como a Páscoa no calendário cristão ou o Dia de Ação de Graças na América do Norte); a data foi anunciada pelos magistrados ou sacerdotes que eram responsáveis por elas. * As imperativas eram festas realizadas \"sob demanda\" (do verbo impero, imperare, \"ordenar, comandar\") quando celebrações especiais ou expiações foram necessárias.",
+   "depois": "As feriae publicae eram de três tipos: as stativae, festas anuais com data fixa no calendário; as conceptivae, festas anuais móveis (como a Páscoa no calendário cristão ou o Dia de Ação de Graças na América do Norte), cuja data era anunciada pelos magistrados ou sacerdotes responsáveis por elas; e as imperativae, festas realizadas \"sob demanda\" (do verbo impero, imperare, \"ordenar, comandar\"), quando eram necessárias celebrações especiais ou expiações.",
+   "motivo": "lixo de lista (*), termo faltando"
+  },
+  {
+   "id": "roman-festivals",
+   "onde": "l/2",
+   "antes": "Uma das fontes mais importantes para as férias romanas é o Fasti de Ovídio",
+   "depois": "Uma das fontes mais importantes sobre os festivais romanos são os Fastos, de Ovídio",
+   "motivo": "'férias'; nome português da obra"
+  },
+  {
+   "id": "roman-governor",
+   "onde": "l/0",
+   "antes": "administrador-chefe da lei romana em uma ou mais das muitas províncias que constituem o Império Romano.",
+   "depois": "principal administrador da lei romana em uma ou mais das muitas províncias que constituíam o Império Romano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roman-governor",
+   "onde": "l/1",
+   "antes": "O termo genérico em língua jurídica romana era reitor provinciae, independentemente dos títulos específicos, que também reflete o status intrínseco e estratégico da província, e as diferenças correspondentes de autoridade.",
+   "depois": "O termo genérico na linguagem jurídica romana era rector provinciae, independentemente dos títulos específicos, que refletiam a condição e a importância estratégica de cada província e as correspondentes diferenças de autoridade.",
+   "motivo": "termo latino traduzido; redação"
+  },
+  {
+   "id": "roman-governor",
+   "onde": "l/2",
+   "antes": "Na época do início do Império, existiam dois tipos de províncias - senatorial e imperial - e vários tipos de governadores surgiriam. Apenas procônsules e procraetores caíram sob a classificação de promagistrado.",
+   "depois": "No início do Império, existiam dois tipos de províncias, as senatoriais e as imperiais, e surgiram vários tipos de governador. Apenas os procônsules e os propretores eram classificados como promagistrados.",
+   "motivo": "'procraetores'; redação"
+  },
+  {
+   "id": "roman-governor",
+   "onde": "x/0/0",
+   "antes": "os casos de morte eram normalmente julgados antes dele. Apelar para a decisão de um governador exigia viajar para Roma e apresentar o caso perante o pretor urbanus, ou mesmo o próprio imperador, um processo caro e, portanto, raro. Um apelo não teria sucesso de qualquer maneira, já que um governador não teria a chance de condenar alguém contrário aos desejos do Imperador.",
+   "depois": "os casos capitais eram normalmente julgados por ele. Recorrer da decisão de um governador exigia viajar a Roma e apresentar o caso ao praetor urbanus, ou mesmo ao próprio imperador, um processo caro e, por isso, raro. De todo modo, um recurso dificilmente teria êxito, pois nenhum governador se arriscaria a condenar alguém contra a vontade do imperador.",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "roman-governor",
+   "onde": "x/1/0",
+   "antes": "o conselho era encarregado de nomear governadores para as províncias de Roma. Isso foi feito nomeando promagos para servir, seja por sorteio aleatório ou por senatus consultum (conselho do Senado); no entanto, essas nomeações não eram formalmente vinculativas em uma base legal e poderiam ser anuladas pelas assembléias romanas.",
+   "depois": "o Senado era encarregado de nomear os governadores das províncias. Para isso, designava promagistrados, por sorteio ou por senatus consultum (decreto do Senado); essas nomeações, porém, não eram juridicamente obrigatórias e podiam ser anuladas pelas assembleias romanas.",
+   "motivo": "'promagos'; 'conselho'"
+  },
+  {
+   "id": "romanization-cultural",
+   "onde": "l/0",
+   "antes": "A romanização ou latinização (romanização ou latinização), nos significados históricos e culturais de ambos os termos, indicam diferentes processos",
+   "depois": "A romanização ou latinização, no sentido histórico e cultural dos dois termos, designa diferentes processos",
+   "motivo": "repetição"
+  },
+  {
+   "id": "romanization-cultural",
+   "onde": "x/0/0",
+   "antes": "os velhos caminhos permanecendo por mais tempo entre os camponeses em áreas rurais e rurais periféricas.",
+   "depois": "os antigos costumes persistindo por mais tempo entre os camponeses das áreas rurais e periféricas.",
+   "motivo": "tradução literal; repetição"
+  },
+  {
+   "id": "romanization-cultural",
+   "onde": "x/0/1",
+   "antes": "As transições operaram de forma diferente em diferentes províncias, como Blagg e Millett apontam que até mesmo uma província romana pode ser uma tela muito ampla para generalizar.",
+   "depois": "As transições ocorreram de forma diferente em cada província; como observam Blagg e Millett, até uma única província romana pode ser um território amplo demais para generalizações.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "l/0",
+   "antes": "que atuou principalmente em filmes ocidentais e televisão. Ele era mais conhecido como o personagem ocidental Soapy Jones. Ele também foi anunciado como Rosco Ates.",
+   "depois": "que atuou principalmente em faroestes e na televisão. Ficou mais conhecido como Soapy Jones, personagem de faroeste. Também foi creditado como Rosco Ates.",
+   "motivo": "falso cognato (western)"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "x/0/0",
+   "antes": "no noroeste de Hattiesburg",
+   "depois": "a noroeste de Hattiesburg",
+   "motivo": "preposição"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "x/0/0",
+   "antes": "Ates passou grande parte de sua infância aprendendo a lidar com um impedimento de fala, tendo sucesso quando tinha 18 anos.",
+   "depois": "Ates passou grande parte da infância tentando superar um problema de fala, o que conseguiu aos 18 anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "x/1/0",
+   "antes": "Ates serviu na Segunda Guerra Mundial, treinando o programa de esquadrões de caça da Força Aérea em Houston, em Ellington Field Texas.",
+   "depois": "Ates serviu na Segunda Guerra Mundial, no programa de treinamento de esquadrões de caça da Força Aérea em Ellington Field, Houston, Texas.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "x/3/0",
+   "antes": "Após o divórcio da ex-Clara Callahan, ele se casou",
+   "depois": "Após o divórcio de Clara Callahan, casou-se",
+   "motivo": "redação"
+  },
+  {
+   "id": "roscoe-ates",
+   "onde": "f/Ocupação",
+   "antes": "Ator, performer, comediante, vaudevillian, músico",
+   "depois": "Ator, comediante, artista de vaudeville, músico",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "x/0/0",
+   "antes": "como escritor de Mack Sennett",
+   "depois": "como roteirista de Mack Sennett",
+   "motivo": "writer = roteirista"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "x/0/0",
+   "antes": "No início dos anos 1920, ele havia se mudado para os filmes de A Sleep at the Switch (1923)",
+   "depois": "No início dos anos 1920, já tinha passado aos longas-metragens, entre eles Asleep at the Switch (1923)",
+   "motivo": "frase sem sentido; título (conferido na base)"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "x/0/1",
+   "antes": "Seguindo vários títulos, muitos agora perdidos, ele dirigiu The First Auto (1927), um olhar encantador sobre a introdução do primeiro automóvel a uma pequena cidade rural. Também uma vez que se acreditava perdido, a trilha sonora do filme é quase inteiramente não sincronizada, apresenta vários efeitos sonoros elaborados para o tempo.",
+   "depois": "Depois de vários títulos, muitos hoje perdidos, dirigiu The First Auto (1927), um retrato encantador da chegada do primeiro automóvel a uma pequena cidade do interior. O filme, que também já foi dado como perdido, tem trilha sonora quase toda sem sincronia com a imagem, mas com vários efeitos sonoros elaborados para a época.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "f/Ocupação",
+   "antes": "Cineastas",
+   "depois": "Cineasta",
+   "motivo": "número"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "f/Cônjuge",
+   "antes": "Olive Dale Winnie Lightner",
+   "depois": "Olive Dale, Winnie Lightner",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "rump-state",
+   "onde": "t",
+   "antes": "Estado de rump",
+   "depois": "Estado remanescente",
+   "motivo": "título meio em inglês"
+  },
+  {
+   "id": "rump-state",
+   "onde": "l/0",
+   "antes": "Um estado de apoplexia é o remanescente de um estado outrora muito maior que foi reduzido na sequência da anexação, ocupação, secessão, descolonização, um golpe de Estado bem sucedido, ou revolução em parte de seu antigo território. No último caso, um governo não consegue ir para o exílio porque controla partes de seus territórios remanescentes.",
+   "depois": "Um Estado remanescente é o que resta de um Estado antes muito maior, reduzido em consequência de anexação, ocupação, secessão, descolonização, golpe de Estado bem-sucedido ou revolução em parte de seu antigo território. Neste último caso, o governo não chega a ir para o exílio, porque ainda controla parte do território que lhe resta.",
+   "motivo": "'estado de apoplexia' (rump state)"
+  },
+  {
+   "id": "rump-state",
+   "onde": "l/1",
+   "antes": "Um estado de anca pode enfrentar uma maior probabilidade de conflito renovado com os estados formados a partir de seus antigos territórios, dependendo da maneira de sua redução.",
+   "depois": "Um Estado remanescente pode correr maior risco de novos conflitos com os Estados formados em seus antigos territórios, dependendo de como se deu sua redução.",
+   "motivo": "'estado de anca'"
+  },
+  {
+   "id": "rump-state",
+   "onde": "x/0/0",
+   "antes": "O termo estado de garupa remonta ao uso de \"rump\", que significa \"back-end\" ou \"quartos traseiros\" em meados do século XV. Ele então se tornou usado em termos políticos para descrever o Inglês \"Parlamento de Rump\" 1648-1653, que incluiu apenas os membros restantes após o \"Pride's Purge\". Neste caso, usando o nome de \"cauda\" ou o que resta.",
+   "depois": "A expressão inglesa rump state vem da palavra rump, que desde meados do século 15 significa \"traseiro\" ou \"quartos traseiros\". Depois passou a ser usada na política para designar o Parlamento Rump inglês (1648-1653), formado apenas pelos membros que restaram após o Expurgo de Pride. Nesse caso, a palavra tem o sentido de \"resto\", \"o que sobra\".",
+   "motivo": "'estado de garupa'; inglês solto"
+  },
+  {
+   "id": "rump-state",
+   "onde": "x/0/1",
+   "antes": "Agora, o termo estado de amputação é um termo de arte da ciência política que significa \"um estado ou país que é muito menor e menos poderoso do que costumava ser, após um período de guerra, mudança política\".",
+   "depois": "Hoje, Estado remanescente é um termo técnico da ciência política que significa \"um Estado ou país muito menor e menos poderoso do que já foi, após um período de guerra ou de mudança política\".",
+   "motivo": "'estado de amputação'; 'termo de arte'"
+  },
+  {
+   "id": "rump-state",
+   "onde": "x/1/0",
+   "antes": "Um estado de amálgama é o remanescente de um estado que antes era maior, controlando apenas uma parte de seu território anterior devido à revolução, secessão ou perdas da guerra. Não é um governo no exílio, que não controla nenhum de seus antigos territórios.",
+   "depois": "Um Estado remanescente é o que resta de um Estado antes maior, que passou a controlar apenas parte de seu antigo território por causa de revolução, secessão ou perdas na guerra. Difere de um governo no exílio, que não controla nenhum de seus antigos territórios.",
+   "motivo": "'estado de amálgama'"
+  },
+  {
+   "id": "sallust",
+   "onde": "t",
+   "antes": "Sallust",
+   "depois": "Salústio",
+   "motivo": "nome português usual"
+  },
+  {
+   "id": "sallust",
+   "onde": "l/0",
+   "antes": "Gaius Sallustius Crispus, geralmente anglicizado como Sallust (), era um historiador e político da República Romana de uma família plebeia. Provavelmente nascido em Amiternum, no país dos Sabinos, Sallust tornou-se um partidário de Júlio César (100 a 44 a.C.), por volta dos anos 50 a.C.. Ele é o mais antigo historiador romano conhecido em língua latina com obras sobreviventes em seu nome, das quais Conspiração de Catilina sobre a conspiração homônima, A Guerra Jugurtina sobre a guerra homônima, e as Histórias (das quais apenas fragmentos sobrevivem) permanecem existentes. Como escritor, Sallust foi influenciado principalmente pelas obras do historiador grego Tucídides, do século V a.C.. Durante sua carreira política, ele acumulou grande riqueza e ilícito de seu governo da África.",
+   "depois": "Caio Salústio Crispo (em latim, Gaius Sallustius Crispus), conhecido como Salústio, foi um historiador e político da República Romana, de família plebeia. Provavelmente nascido em Amiternum, na terra dos sabinos, Salústio tornou-se partidário de Júlio César (100 a 44 a.C.) por volta da década de 50 a.C. É o mais antigo historiador romano de língua latina de quem restaram obras: Conspiração de Catilina, sobre a conspiração de mesmo nome; A Guerra Jugurtina, sobre a guerra de mesmo nome; e as Histórias, das quais só restam fragmentos. Como escritor, Salústio foi influenciado sobretudo pela obra do historiador grego Tucídides, do século 5 a.C. Na carreira política, acumulou grande fortuna, de forma ilícita, quando governou a África.",
+   "motivo": "parênteses vazios; nome inglês; frase sem sentido"
+  },
+  {
+   "id": "sallust",
+   "onde": "x/0/0",
+   "antes": "Sallust provavelmente nasceu em Amiternum, na Itália Central, embora Eduard Schwartz tenha a visão de que o local de nascimento de Sallust era Roma. A data de nascimento dele é calculada a partir do relatório do Chronicon de Jerome. Mas Ronald Syme sugere que a data de Jerome deve ser ajustada por causa de sua negligência, e sugere 87 a.C. como uma data mais correta. No entanto, o nascimento de Sallust é amplamente datado em 86 a.C., e a Enciclopédia Kleine Pauly toma 1 de outubro de 86 a.C. como data de nascimento. Michael Grant oferece cautelosamente 80s aC.",
+   "depois": "Salústio provavelmente nasceu em Amiternum, na Itália central, embora Eduard Schwartz considere que nasceu em Roma. A data de seu nascimento é calculada com base na Crônica de São Jerônimo. Ronald Syme, porém, julga que a data de Jerônimo deve ser corrigida, por causa dos descuidos do autor, e propõe 87 a.C. como data mais correta. Ainda assim, o nascimento de Salústio costuma ser datado de 86 a.C., e a enciclopédia Kleine Pauly adota 1º de outubro de 86 a.C. Michael Grant, com cautela, propõe a década de 80 a.C.",
+   "motivo": "nome inglês; inglês solto ('80s aC')"
+  },
+  {
+   "id": "sallust",
+   "onde": "x/1/0",
+   "antes": "Depois de uma juventude mal gasta, Sallust entrou na vida pública como um \"novus homo\" servindo como tribuna militar nos anos 60 a.C.. Ele pode ter vencido a eleição como questor em 55 a.C.. No entanto, a evidência não está clara; alguns estudiosos sugerem que ele nunca ocupou o cargo.",
+   "depois": "Depois de uma juventude desregrada, Salústio entrou na vida pública como \"novus homo\" (homem novo, o primeiro da família a chegar aos cargos públicos), servindo como tribuno militar na década de 60 a.C. Talvez tenha sido eleito questor em 55 a.C., mas as provas não são claras, e alguns estudiosos acham que ele nunca ocupou o cargo.",
+   "motivo": "'tribuna'; nome inglês"
+  },
+  {
+   "id": "sallust",
+   "onde": "f/Nascimento",
+   "antes": "October 1, 86 BC",
+   "depois": "1º de outubro de 86 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sallust",
+   "onde": "f/Local de nascimento",
+   "antes": "Aiternum",
+   "depois": "Amiternum",
+   "motivo": "grafia (como no texto)"
+  },
+  {
+   "id": "sallust",
+   "onde": "f/Morte",
+   "antes": "May 13, c. 35 BC",
+   "depois": "13 de maio de 35 a.C. (data aproximada)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sallust",
+   "onde": "f/Ocupação",
+   "antes": "Político e soldado",
+   "depois": "Historiador, político e soldado",
+   "motivo": "ocupação principal faltando (dita no texto)"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "l/0",
+   "antes": "Dee começou sua carreira como modelo infantil, trabalhando primeiro em comerciais e depois filmando em sua adolescência. Mais conhecida por sua interpretação de ingénues, Dee ganhou um Globo de Ouro como uma das recém-chegadas mais promissoras do ano por sua atuação em Até que Sail (1957) de Robert Wise.",
+   "depois": "Dee começou a carreira como modelo infantil, primeiro em comerciais e, na adolescência, no cinema. Conhecida sobretudo por interpretar mocinhas ingênuas, ganhou um Globo de Ouro como uma das revelações mais promissoras do ano por sua atuação em Until They Sail (1957), de Robert Wise.",
+   "motivo": "título meio traduzido; redação"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "l/0",
+   "antes": "o que fez dela um nome familiar.",
+   "depois": "o que a tornou famosa em todo o país.",
+   "motivo": "tradução literal (household name)"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "l/1",
+   "antes": "a Universal Pictures desistiu do contrato.",
+   "depois": "a Universal Pictures rescindiu seu contrato.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "l/1",
+   "antes": "Mais tarde, Dee procurou ajuda para depressão, alcoolismo e enfrentou traumas de sua infância, incluindo abuso sexual por seu padrasto. Ela morreu em 2005 de complicações por doença renal.",
+   "depois": "Mais tarde, Dee buscou tratamento para depressão e alcoolismo e enfrentou traumas da infância, entre eles o abuso sexual cometido pelo padrasto. Morreu em 2005, de complicações de uma doença renal.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "f/Local da morte",
+   "antes": "Mil Oaks, Califórnia, EUA",
+   "depois": "Thousand Oaks, Califórnia, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "f/Conhecido por",
+   "antes": "Imitação da vida, até que eles saiam, Gidget, um lugar de verão, pegue-a, ela é minha, o debutante relutante, Tammy me diga a verdade, se um homem responder",
+   "depois": "Imitation of Life, Until They Sail, Gidget, A Summer Place, Take Her, She's Mine, The Reluctant Debutante, Tammy Tell Me True, If a Man Answers",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "l/0",
+   "antes": "Ele foi o último imperador da dinastia Severan",
+   "depois": "Foi o último imperador da dinastia dos Severos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "l/1",
+   "antes": "sucedendo seu primo morto, o Imperador Heliogábalo como seu herdeiro. Alexandre e Heliogábalo eram netos de Julia Maesa, a irmã da imperatriz Julia Domna, que tinha arranjado para a aclamação de Heliogábalo como imperador pela Terceira Legião Gálica. Heliogábalo foi assassinado junto com sua mãe Julia Soemias por seus próprios guardas, que, como sinal de desprezo, mandaram os dois corpos para o rio Tibre.",
+   "depois": "sucedendo, como herdeiro, seu primo assassinado, o imperador Heliogábalo. Alexandre e Heliogábalo eram netos de Júlia Mesa, irmã da imperatriz Júlia Domna; fora Júlia Mesa quem conseguira que a Terceira Legião Gálica aclamasse Heliogábalo imperador. Heliogábalo foi assassinado, junto com a mãe, Júlia Soêmia, por seus próprios guardas, que, em sinal de desprezo, jogaram os dois corpos no rio Tibre.",
+   "motivo": "redação; nomes em forma portuguesa; conferente: desfeita ambiguidade do 'que'"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "l/2",
+   "antes": "O reinado de 13 anos de Alexandre foi o mais longo de um único imperador desde que Antonino Pio e em paz se mostraram prósperos.",
+   "depois": "O reinado de 13 anos de Alexandre foi o mais longo de um imperador sozinho no trono desde Antonino Pio e, nos tempos de paz, foi próspero.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "l/2",
+   "antes": "Alexander conseguiu verificar a ameaça dos sassânidas, mas tentou trazer a paz, envolvendo-se em diplomacia e suborno quando fazia campanha contra tribos germânicas. Esta política alienou muitos no exército romano, levando a uma conspiração que resultou no assassinato de Alexander, junto com sua mãe Julia Avita Mamaea e seus conselheiros. Sendo sucedido por Maximino Trácio, a morte de Alexandre constituiu o evento da época da Crise do Terceiro Século, trazendo em sua esteira quase cinquenta anos de guerra civil, invasão estrangeira, e o colapso da economia monetária.",
+   "depois": "Alexandre conseguiu conter a ameaça sassânida, mas, nas campanhas contra as tribos germânicas, tentou obter a paz por meio da diplomacia e de subornos. Essa política descontentou muitos no exército romano e levou a uma conspiração que resultou no assassinato de Alexandre, junto com sua mãe, Júlia Mameia, e seus conselheiros. Sucedido por Maximino Trácio, sua morte marcou o início da Crise do Terceiro Século, que trouxe quase cinquenta anos de guerra civil, invasões estrangeiras e o colapso da economia monetária.",
+   "motivo": "falso cognato ('verificar'); frase sem sentido"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "l/3",
+   "antes": "Por causa de sua mãe, ele foi apelidado de Mamaeas (é). Ele também foi referenciado em fontes hebraicas",
+   "depois": "Por causa da mãe, recebeu o apelido de Mamaeas. Também aparece em fontes hebraicas",
+   "motivo": "lixo '(é)'"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "f/Nascimento",
+   "antes": "1 October 208",
+   "depois": "1º de outubro de 208",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "severus-alexander",
+   "onde": "f/Morte",
+   "antes": "March 235 (aged 26)",
+   "depois": "março de 235 (26 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "show-boat",
+   "onde": "l/1",
+   "antes": "A Universal Pictures filmou o \"Show Boat\" que foi lançado em 1929. Carl Laemmle, chefe da Universal, estava profundamente insatisfeito com o filme, e queria fazer uma versão totalmente sonora do musical. Originalmente, estava programado para 1934, mas planeja fazer esta versão com Russ Columbo, enquanto o jogador Gaylord Ravenal caiu quando Columbo foi morto naquele ano em um acidente de espingarda, e a produção do filme foi remarcada.",
+   "depois": "A Universal Pictures já havia feito uma versão de Show Boat, lançada em 1929. Carl Laemmle, chefe do estúdio, estava muito insatisfeito com aquele filme e queria fazer uma versão inteiramente sonora do musical. A nova versão estava prevista para 1934, com Russ Columbo no papel do jogador Gaylord Ravenal, mas os planos caíram por terra quando Columbo morreu naquele ano num acidente com arma de fogo, e a produção foi adiada.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "show-boat",
+   "onde": "l/2",
+   "antes": "Além das músicas retidas na produção, Kern e Hammerstein escreveram mais três músicas para o filme. Dois deles foram realizados em locais reservados para canções da produção teatral.",
+   "depois": "Além das canções mantidas da montagem teatral, Kern e Hammerstein escreveram três novas canções para o filme. Duas delas ocuparam o lugar de canções da montagem original.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "show-boat",
+   "onde": "f/Elenco",
+   "antes": "Irene Dunne Allan Jones Charles Winninger Paul Robeson Helen Morgan Helen Westley",
+   "depois": "Irene Dunne, Allan Jones, Charles Winninger, Paul Robeson, Helen Morgan, Helen Westley",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "show-boat",
+   "onde": "f/Música",
+   "antes": "Jerome Kern Robert Russell Bennett Victor Baravalle",
+   "depois": "Jerome Kern, Robert Russell Bennett, Victor Baravalle",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "l/0",
+   "antes": "Hieron II",
+   "depois": "Hierão II",
+   "motivo": "nome português"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "l/1",
+   "antes": "A extração foi pesada, provocando revoltas armadas conhecidas como Primeira e Segunda Guerras Serviles no segundo século aC. No primeiro século, o governador romano, Verres, foi acusado de corrupção por Cícero.",
+   "depois": "A exploração foi pesada e provocou revoltas armadas, conhecidas como Primeira e Segunda Guerras Servis, no século 2 a.C. No século 1 a.C., o governador romano Verres foi acusado de corrupção por Cícero.",
+   "motivo": "'extração'; 'aC'"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "l/2",
+   "antes": "Como resultado, raramente é mencionado em fontes literárias, mas arqueologia e epigrafia revelam várias cidades prósperas, como Lilybaeum e Panormus no oeste, e Syracuse e Catania no leste. Essas comunidades foram organizadas de forma semelhante a outras cidades do Império Romano e eram em grande parte auto-governadas. Grego e latim eram as principais línguas da ilha, mas Púnico, hebraico",
+   "depois": "Por isso, raramente é mencionada nas fontes literárias, mas a arqueologia e a epigrafia revelam várias cidades prósperas, como Lilibeu e Panormo (atual Palermo), a oeste, e Siracusa e Catânia, a leste. Essas comunidades eram organizadas como as outras cidades do Império Romano e tinham, em boa parte, governo próprio. Grego e latim eram as principais línguas da ilha, mas o púnico, o hebraico",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "l/3",
+   "antes": "para o qual permaneceria até o século IX.",
+   "depois": "sob cujo domínio permaneceria até o século 9.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "f/Capital",
+   "antes": "Syracusae",
+   "depois": "Siracusa (em latim, Syracusae)",
+   "motivo": "nome português"
+  },
+  {
+   "id": "sidney-olcott",
+   "onde": "l/0",
+   "antes": "foi um produtor de cinema canadense, diretor, ator e roteirista.",
+   "depois": "foi um produtor, diretor, ator e roteirista de cinema canadense.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "sidney-olcott",
+   "onde": "x/0/0",
+   "antes": "ele se tornou um dos primeiros grandes diretores do ramo do cinema. Com o desejo de ser ator, um jovem Sidney Olcott foi para Nova York, onde trabalhou no teatro até 1904, quando se apresentou como ator de cinema no Biograph Studios.",
+   "depois": "tornou-se um dos primeiros grandes diretores do cinema. Querendo ser ator, o jovem Sidney Olcott foi para Nova York, onde trabalhou no teatro até 1904, quando começou a atuar no cinema, nos estúdios Biograph.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "t",
+   "antes": "Guerra civil de Sulla",
+   "depois": "Guerra civil de Sula",
+   "motivo": "nome português usual"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "l/0",
+   "antes": "a facção Cinna-Marius (geralmente chamada de Marianos ou Cinnans após seus ex-líderes Caio Mário e Lúcio Cornélio Cinna), nos anos 83-82 a.C.. A guerra terminou com uma batalha decisiva fora de Roma.",
+   "depois": "a facção de Cina e Mário (geralmente chamados de marianos ou cinanos, por causa de seus antigos líderes, Caio Mário e Lúcio Cornélio Cina), entre 83 e 82 a.C. A guerra terminou com uma batalha decisiva às portas de Roma.",
+   "motivo": "inglês solto; nomes portugueses"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "x/0/0",
+   "antes": "Sula tinha conseguido o controle temporário de Roma e o exílio de Marius na África após sua primeira marcha em Roma, mas partiu logo depois para liderar a Primeira Guerra Mitridática. Esta partida permitiu que Gaius Marius e seu filho Gaius Marius, o Jovem, retornassem a Roma com um exército e, com Lucius Cornelius Cinna, lutassem contra o controle de Roma do apoiador de Sulla, Gnaeus Octavius, durante a ausência de Sulla. Com base nas ordens de Marius, alguns de seus soldados passaram por Roma matando os principais apoiadores de Sulla, incluindo Otávio.",
+   "depois": "Depois de sua primeira marcha sobre Roma, Sula havia obtido o controle temporário da cidade e forçado Mário ao exílio na África, mas partiu logo depois para comandar a Primeira Guerra Mitridática. Sua partida permitiu que Caio Mário e o filho, Caio Mário, o Jovem, voltassem a Roma com um exército e, com Lúcio Cornélio Cina, tomassem o controle da cidade de Cneu Otávio, partidário de Sula, durante a ausência deste. Por ordem de Mário, alguns de seus soldados percorreram Roma matando os principais partidários de Sula, entre eles Otávio.",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "x/1/0",
+   "antes": "Com Mitrídates derrotado por enquanto e Cinna morto como resultado de um motim em Ancona, Sulla estava determinado a recuperar o controle de Roma de seus inimigos.",
+   "depois": "Com Mitrídates derrotado, ao menos por algum tempo, e Cina morto num motim em Ancona, Sula estava decidido a retomar de seus inimigos o controle de Roma.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "x/2/0",
+   "antes": "Os novos cônsules para o ano 82 a.C. foram Gnaeus Papirius Carbo, para seu terceiro mandato, e Gaius Marius, o Jovem, que tinha apenas 26-28 anos na época.",
+   "depois": "Os novos cônsules para o ano de 82 a.C. foram Cneu Papírio Carbão, em seu terceiro mandato, e Caio Mário, o Jovem, que tinha então apenas 26 a 28 anos.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "sulla-s-civil-war",
+   "onde": "f/Data",
+   "antes": "83–82 BC Marian resistance, led by Sertorius, in Hispania not completely quelled until 72 BC",
+   "depois": "83–82 a.C. (a resistência mariana na Hispânia, liderada por Sertório, só foi totalmente sufocada em 72 a.C.)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "sydney-greenstreet",
+   "onde": "l/0",
+   "antes": "Enquanto ele não começou sua carreira em filmes até a idade de 61 anos, ele teve uma série de filmes significativos em uma carreira de Hollywood que durou até a década de 1940. Ele é mais lembrado pelos três filmes da Warner Bros. - The Maltese Falcon (1941, seu primeiro papel no cinema), Casablanca (1942) e Passagem para Marselha (1944) - com Humphrey Bogart (cinco filmes no total com Greenstreet) e Peter Lorre (nove filmes com Greenstreet, três dos quais também estavam com Bogart).",
+   "depois": "Embora só tenha começado a carreira no cinema aos 61 anos, fez vários filmes importantes numa carreira em Hollywood que se estendeu pela década de 1940. É mais lembrado por três filmes da Warner Bros. com Humphrey Bogart e Peter Lorre: The Maltese Falcon (1941, seu primeiro papel no cinema), Casablanca (1942) e Passagem para Marselha (1944). Ao todo, fez cinco filmes com Bogart e nove com Lorre, três deles também com Bogart.",
+   "motivo": "redação confusa"
+  },
+  {
+   "id": "sydney-greenstreet",
+   "onde": "l/0",
+   "antes": "Ele interpretou Nero Wolfe no rádio durante 1950 e 1951. Ele se tornou um cidadão americano em 1925.",
+   "depois": "Interpretou o detetive Nero Wolfe no rádio em 1950 e 1951. Naturalizou-se americano em 1925.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "l/0",
+   "antes": "The Big Trail é um filme épico americano de 1930 pré-Code Western filmado em locações em todo o oeste americano estrelado por John Wayne, de 23 anos, em seu primeiro papel principal e dirigido por Raoul Walsh. É o último filme completo a apresentar Tyrone Power Sr. antes de sua morte em 1931, bem como seu único papel de som.",
+   "depois": "The Big Trail é um faroeste épico americano de 1930, da época anterior ao Código Hays, filmado em locações por todo o Oeste americano, dirigido por Raoul Walsh e estrelado por John Wayne, então com 23 anos, em seu primeiro papel principal. É o último filme completo de Tyrone Power Sr., que morreu em 1931, e seu único papel no cinema falado.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "l/1",
+   "antes": "processo experimental de 70mm Grandeur wide-screen usado nas filmagens",
+   "depois": "processo experimental de tela larga Grandeur, de 70 mm, usado nas filmagens",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "x/0/0",
+   "antes": "A fama (a alegação não está confirmada) do roteiro inicial, então chamado de The Oregon Trail, foi oferecido pela primeira vez ao diretor John Ford, que então passou para seu amigo Raoul Walsh.",
+   "depois": "Conta-se (a informação não foi confirmada) que o roteiro inicial, então chamado The Oregon Trail, foi oferecido primeiro ao diretor John Ford, que o passou ao amigo Raoul Walsh.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "f/Roteiro",
+   "antes": "Jack Peabody Marie Boyle Florence Postal Fred Serser",
+   "depois": "Jack Peabody, Marie Boyle, Florence Postal, Fred Serser",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "f/Elenco",
+   "antes": "John Wayne Marguerite Churchill El Brendel Tully Marshall Tyrone Power David Rollins",
+   "depois": "John Wayne, Marguerite Churchill, El Brendel, Tully Marshall, Tyrone Power, David Rollins",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "f/Música",
+   "antes": "(all uncredited) R. H. Bassett Peter Brunelli Alfred Dalby Arthur Kay Jack Virgil",
+   "depois": "R. H. Bassett, Peter Brunelli, Alfred Dalby, Arthur Kay, Jack Virgil (todos sem crédito)",
+   "motivo": "inglês solto; vírgulas"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "f/Fotografia",
+   "antes": "Lucien Andriot Arthur Edeson",
+   "depois": "Lucien Andriot, Arthur Edeson",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-big-trail",
+   "onde": "f/Duração",
+   "antes": "122 min. 70mm versão 108 min. 35mm versão",
+   "depois": "122 min (versão em 70 mm); 108 min (versão em 35 mm)",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "l/0",
+   "antes": "O Gato e o Canário é um filme de terror de comédia mudo americano de 1927 dirigido por Paul Leni. Uma adaptação da peça de comédia negra de 1922 de John Willard, com o mesmo nome,",
+   "depois": "The Cat and the Canary é um filme mudo americano de terror e comédia de 1927, dirigido por Paul Leni. Adaptação da peça de humor negro homônima de John Willard, de 1922,",
+   "motivo": "título traduzido sem confirmação; redação"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "l/0",
+   "antes": "O enredo gira em torno da morte de Cyrus West, que é Annabelle, Charlie, e tio de Paul, e a leitura de sua vontade vinte anos depois. Annabelle é revelada como a herdeira,",
+   "depois": "O enredo gira em torno da morte de Cyrus West, tio de Annabelle, Charlie e Paul, e da leitura de seu testamento vinte anos depois. Annabelle é anunciada como herdeira,",
+   "motivo": "frase sem sentido; 'vontade' (will = testamento)"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "l/1",
+   "antes": "Seu estilo de direção fez O Gato e o Canário influentes no gênero de filmes \"casa escura\" populares dos anos 1930 até os anos 1950.",
+   "depois": "Seu estilo de direção tornou The Cat and the Canary uma influência no gênero dos filmes de \"casarão sinistro\" (old dark house), populares dos anos 1930 aos 1950.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "l/1",
+   "antes": "A peça foi filmada outras cinco vezes, principalmente em 1939, estrelando Bob Hope e Paulette Goddard.",
+   "depois": "A peça foi filmada outras cinco vezes, com destaque para a versão de 1939, estrelada por Bob Hope e Paulette Goddard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "f/Idioma",
+   "antes": "Intertítulos silenciosos / ingleses",
+   "depois": "Filme mudo, intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-death-kiss",
+   "onde": "l/0",
+   "antes": "estrelado por David Manners como escritor de estúdio, Adrienne Ames como atriz e Bela Lugosi como gerente de estúdio. O thriller apresenta três protagonistas do Drácula do ano anterior (Lugosi, Manners e Edward Van Sloan)",
+   "depois": "estrelado por David Manners como roteirista de estúdio, Adrienne Ames como atriz e Bela Lugosi como gerente de estúdio. O suspense reúne três atores de Drácula: Lugosi, Manners e Edward Van Sloan",
+   "motivo": "'do ano anterior' errado na base (Drácula é anterior); conferente tirou o ano para não acrescentar fato"
+  },
+  {
+   "id": "the-death-kiss",
+   "onde": "l/1",
+   "antes": "O filme foi produzido pela KBS Productions na Tiffany Pictures e lançado pela Sono Art-World Wide Pictures. Os principais dispositivos do filme foram reutilizados para o filme francês de 1946,",
+   "depois": "O filme foi produzido pela KBS Productions nos estúdios da Tiffany e lançado pela Sono Art-World Wide Pictures. Os principais recursos da trama foram reaproveitados no filme francês de 1946",
+   "motivo": "'dispositivos' (devices)"
+  },
+  {
+   "id": "the-death-kiss",
+   "onde": "x/0/0",
+   "antes": "o líder Myles Brent é realmente baleado e morto. O gerente da Tonart Studios, Joseph Steiner, está encarregado de lidar com a situação. O estúdio quer passar como um simples acidente, mas o roteirista Franklyn Drew escava uma bala de uma parede e diz ao detetive de homicídios tenente Sheehan que é um calibre 38, enquanto as armas usadas no filme são de 45.",
+   "depois": "o galã Myles Brent é baleado e morto de verdade. O gerente da Tonart Studios, Joseph Steiner, fica encarregado de cuidar do caso. O estúdio quer fazer a morte passar por simples acidente, mas o roteirista Franklyn Drew tira uma bala de uma parede e diz ao tenente Sheehan, detetive de homicídios, que ela é de calibre 38, enquanto as armas usadas no filme são de calibre 45.",
+   "motivo": "'o líder'; redação"
+  },
+  {
+   "id": "the-death-kiss",
+   "onde": "f/Elenco",
+   "antes": "David Manners Adrienne Ames Bela Lugosi John Wray Vince Barnett Edward Van Sloan",
+   "depois": "David Manners, Adrienne Ames, Bela Lugosi, John Wray, Vince Barnett, Edward Van Sloan",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "x/0/0",
+   "antes": "incluindo a imprensa e Romani.",
+   "depois": "incluindo a imprensa e os ciganos.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "x/0/0",
+   "antes": "faz uma peça na frente de uma platéia até que seja interrompida por Clopin",
+   "depois": "apresenta uma peça diante do público, até ser interrompido por Clopin",
+   "motivo": "redação; 'platéia'"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "x/0/0",
+   "antes": "é vista dançando na frente de uma platéia. Quasimodo, o corcunda surdo e campainha da Catedral de Notre Dame, é coroado o Rei dos Loucos até Frollo pegá-lo e levá-lo de volta para a igreja.",
+   "depois": "é vista dançando diante do público. Quasimodo, o corcunda surdo, sineiro da Catedral de Notre Dame, é coroado Rei dos Loucos, até que Frollo o apanha e o leva de volta para a igreja.",
+   "motivo": "'campainha' (bell-ringer = sineiro)"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "f/Roteiro",
+   "antes": "Sonya Levien Bruno Frank (adaptation)",
+   "depois": "Sonya Levien, Bruno Frank (adaptação)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "f/Elenco",
+   "antes": "Charles Laughton Cedric Hardwicke Thomas Mitchell Maureen O'Hara Edmond O'Brien Alan Marshal Walter Hampden",
+   "depois": "Charles Laughton, Cedric Hardwicke, Thomas Mitchell, Maureen O'Hara, Edmond O'Brien, Alan Marshal, Walter Hampden",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "f/Música",
+   "antes": "Alfred Newman (musical adaptation and original composition)",
+   "depois": "Alfred Newman (adaptação musical e composição original)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-hunchback-of-notre-dame-2-2",
+   "onde": "f/Fotografia",
+   "antes": "Joseph H. August A.S.C.",
+   "depois": "Joseph H. August",
+   "motivo": "sigla solta"
+  },
+  {
+   "id": "the-invisible-man",
+   "onde": "l/0",
+   "antes": "The Invisible Man é um filme de terror de ficção científica americano pré-Code de 1933 dirigido por James Whale baseado no romance de 1897 de H. G. Wells, O Homem Invisível, produzido pela Universal Pictures, e estrelado por Gloria Stuart, Claude Rains e William Harrigan. O filme envolve um estranho chamado Dr. Jack Griffin (Rains) que está coberto de curativos e tem os olhos obscurecidos por óculos escuros, o resultado de um experimento secreto que o torna invisível, se hospedando na aldeia de Iping. Nunca saindo de seus aposentos, o estranho exige que o pessoal o deixe completamente sozinho até que sua senhoria e os aldeões descubram que ele é invisível. Griffin vai para a casa de seu colega, Dr. Kemp (William Harrigan) e diz a ele de seus planos para criar um reino de terror. Sua noiva Flora Cranley (Gloria Stuart), filha de seu empregador Dr. Cranley (Henry Travers), logo descobre que a descoberta de Griffin o deixou louco, levando-o a provar sua superioridade sobre outras pessoas, fazendo brincadeiras inofensivas no início e, eventualmente, se voltando para o assassinato.",
+   "depois": "The Invisible Man é um filme americano de terror e ficção científica de 1933, da época anterior ao Código Hays, dirigido por James Whale, baseado no romance O Homem Invisível (1897), de H. G. Wells, produzido pela Universal Pictures e estrelado por Gloria Stuart, Claude Rains e William Harrigan. Na história, um forasteiro, o Dr. Jack Griffin (Rains), coberto de ataduras e com os olhos escondidos por óculos escuros, por causa de uma experiência secreta que o tornou invisível, hospeda-se na aldeia de Iping. Sem nunca sair do quarto, exige que os empregados o deixem completamente em paz, até que a dona da hospedaria e os aldeões descobrem que ele é invisível. Griffin vai à casa de seu colega, o Dr. Kemp (William Harrigan), e lhe conta seus planos de instaurar um reino de terror. Sua noiva, Flora Cranley (Gloria Stuart), filha de seu patrão, o Dr. Cranley (Henry Travers), logo percebe que a descoberta deixou Griffin louco, levando-o a querer provar sua superioridade sobre os outros, primeiro com brincadeiras inofensivas e, por fim, com assassinatos.",
+   "motivo": "redação truncada; 'eventualmente'; conferente: ambiguidade"
+  },
+  {
+   "id": "the-invisible-man",
+   "onde": "l/1",
+   "antes": "sugeriram que o romance de Wells faria um bom acompanhamento do filme de terror do estúdio Drácula. Universal optou por fazer Frankenstein em 1931. Isso levou a várias adaptações de roteiro sendo escritas e vários diretores em potencial, incluindo Florey, E. A. Dupont, Cyril Gardner, e os roteiristas John L. Balderston, Preston Sturges e Garrett Fort, todos assinando para desenvolver o projeto com a intenção de ser um filme para Boris Karloff. Seguindo o trabalho de Whale em The Old Dark House, estrelado por Karloff e The Kiss Before the Mirror, Whale assinou e seu colega de roteiro, R. C. Sherriff, desenvolveu um roteiro em Londres. A produção começou em junho de 1933 e terminou em agosto com dois meses de trabalho de efeitos especiais após o final das filmagens.",
+   "depois": "sugeriram que o romance de Wells daria uma boa continuação para Drácula, o filme de terror do estúdio. A Universal preferiu fazer Frankenstein em 1931. Seguiram-se várias versões do roteiro e vários possíveis diretores, entre eles Florey, E. A. Dupont e Cyril Gardner, além dos roteiristas John L. Balderston, Preston Sturges e Garrett Fort, todos contratados para desenvolver o projeto, pensado como um filme para Boris Karloff. Depois de dirigir The Old Dark House, com Karloff, e The Kiss Before the Mirror, Whale assumiu o filme, e seu colaborador R. C. Sherriff escreveu o roteiro em Londres. As filmagens começaram em junho de 1933 e terminaram em agosto, seguidas de dois meses de trabalho de efeitos especiais.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "the-invisible-man",
+   "onde": "l/2",
+   "antes": "No lançamento do filme em 1933, foi um grande sucesso financeiro para a Universal e recebeu fortes críticas de várias publicações comerciais, e também do The New York Times, que considerou um dos melhores filmes de 1933. O filme gerou várias sequências que eram relativamente não relacionadas ao filme original na década de 1940. O filme continuou a receber elogios sobre re-avaliações de críticos como",
+   "depois": "Lançado em 1933, o filme foi um grande sucesso de bilheteria para a Universal e recebeu ótimas críticas de várias publicações especializadas e também do The New York Times, que o considerou um dos melhores filmes do ano. Nos anos 1940, deu origem a várias continuações com pouca relação com o original. O filme continuou a ser elogiado em reavaliações de críticos como",
+   "motivo": "'fortes críticas' (strong reviews); redação"
+  },
+  {
+   "id": "the-invisible-man",
+   "onde": "l/2",
+   "antes": "Em 2008, o Homem Invisível foi selecionado",
+   "depois": "Em 2008, The Invisible Man foi selecionado",
+   "motivo": "título"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "l/1",
+   "antes": "fala de um grupo de cavaleiros britânicos e oficiais de alto escalão tentando desesperadamente defender sua fortaleza e sede em Bengala contra os nativos rebeldes durante os dias do Raj britânico. Cooper interpreta o tenente Alan McGregor, Franchot Tone, o tenente John Forsythe, Richard Cromwell, o tenente Donald Stone, Guy Standing, o coronel Tom Stone, e Douglass Dumbrille interpreta o líder rebelde Mohammed Khan, que fala a frase agora muitas vezes mal citada \"Temos maneiras de fazer os homens falarem.\"",
+   "depois": "fala de um grupo de cavalarianos e oficiais britânicos que tentam desesperadamente defender seu forte e quartel-general em Bengala contra nativos rebeldes, na época do domínio britânico na Índia. Cooper interpreta o tenente Alan McGregor; Franchot Tone, o tenente John Forsythe; Richard Cromwell, o tenente Donald Stone; Guy Standing, o coronel Tom Stone; e Douglass Dumbrille, o líder rebelde Mohammed Khan, que diz a frase, hoje muitas vezes citada de forma errada, \"Temos maneiras de fazer os homens falarem\".",
+   "motivo": "redação; pontuação"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "l/2",
+   "antes": "No entanto, a maioria das filmagens de localização se deteriorou devido às altas temperaturas, e o projeto foi adiado. Foi finalmente lançado nos EUA em 1935.",
+   "depois": "No entanto, a maior parte do material filmado em locação se estragou por causa das altas temperaturas, e o projeto foi adiado. O filme acabou lançado nos EUA em 1935.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "l/3",
+   "antes": "Ele se reuniu com críticas positivas e bons resultados de bilheteria, e foi indicado para sete Oscars, ganhando o Diretor Assistente, com outras indicações, incluindo Melhor Roteiro Adaptado e Melhor Filme. O filme arrecadou US$ 1,5 milhão em aluguel de teatros em todo o mundo.",
+   "depois": "Teve boas críticas e bom resultado de bilheteria e recebeu sete indicações ao Oscar, vencendo o de Melhor Assistente de Direção; entre as outras indicações estavam as de Melhor Roteiro Adaptado e Melhor Filme. O filme arrecadou US$ 1,5 milhão em aluguéis pagos pelos cinemas do mundo todo.",
+   "motivo": "'se reuniu com' (met with); 'teatros'"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "f/Roteiro",
+   "antes": "William Slavens McNutt Grover Jones Waldemar Young John L. Balderston Achmed Abdullah Laurence Stallings (offscreen credit)",
+   "depois": "William Slavens McNutt, Grover Jones, Waldemar Young, John L. Balderston, Achmed Abdullah, Laurence Stallings (sem crédito na tela)",
+   "motivo": "inglês solto; vírgulas"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "f/Elenco",
+   "antes": "Gary Cooper Franchot Tone Richard Cromwell Guy Standing",
+   "depois": "Gary Cooper, Franchot Tone, Richard Cromwell, Guy Standing",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-lives-of-a-bengal-lancer",
+   "onde": "f/Música",
+   "antes": "Herman Hand John Leipold Milan Roder Heinz Roemheld",
+   "depois": "Herman Hand, John Leipold, Milan Roder, Heinz Roemheld",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "l/0",
+   "antes": "O Mailman é um melodrama silencioso americano de 1923 dirigido por Emory Johnson. A FBO lançou o filme em dezembro de 1923. O elenco do filme \"All-Star\" incluiu Ralph Lewis, Johnnie Walker e Virginia True Boardman. Emilie Johnson, mãe de Johnson, escreveu a história e o roteiro.",
+   "depois": "The Mailman é um melodrama mudo americano de 1923, dirigido por Emory Johnson. A FBO lançou o filme em dezembro de 1923. O elenco, anunciado como \"só de estrelas\", incluía Ralph Lewis, Johnnie Walker e Virginia True Boardman. Emilie Johnson, mãe do diretor, escreveu a história e o roteiro.",
+   "motivo": "'silencioso' (silent = mudo); título"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "l/1",
+   "antes": "Depois, Johnnie é promovido a um oficial da nave do Serviço de Correio dos EUA. O transporte de embarcações registrou correio e outras cargas valiosas. Enquanto Johnnie está de plantão, ladrões roubam o barco e matam o supervisor. Através de uma série de eventos infelizes, eles acusam Johnnie de roubo e assassinato. Como não tem álibi, o tribunal o considera culpado de ambos os crimes. Quando o tribunal está prestes a passar uma sentença, o malfeitor confessa e salva Johnnie de seu encontro com o laço do carrasco.",
+   "depois": "Depois, Johnnie é promovido a oficial de um navio do Serviço de Correios. O navio transporta correspondência registrada e outras cargas valiosas. Enquanto Johnnie está de serviço, ladrões assaltam o navio e matam o supervisor. Por uma série de infelizes acontecimentos, Johnnie é acusado de roubo e assassinato. Sem álibi, é considerado culpado dos dois crimes. Quando o tribunal está prestes a dar a sentença, o verdadeiro culpado confessa e salva Johnnie da forca.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "x/0/0",
+   "antes": "A cena de abertura do filme começa com uma cerimônia.",
+   "depois": "O filme começa com uma cerimônia.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "x/0/0",
+   "antes": "Também é claro que eles ganharam o respeito",
+   "depois": "Fica claro também que os dois conquistaram o respeito",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "f/Direção",
+   "antes": "Emory Johnson Asst Dir John G. Blystone",
+   "depois": "Emory Johnson (assistente de direção: John G. Blystone)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "f/Duração",
+   "antes": "7 carretéis 7,160 pés",
+   "depois": "7 rolos (7.160 pés)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "f/Idioma",
+   "antes": "Filme em silêncio, intertítulos ingleses",
+   "depois": "Filme mudo, intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/3",
+   "antes": "Redford fez sua estréia na direção",
+   "depois": "Redford estreou na direção",
+   "motivo": "grafia"
+  },
+  {
+   "id": "robert-redford",
+   "onde": "l/2",
+   "antes": "este último servindo como seu papel final no cinema.",
+   "depois": "este último foi seu derradeiro papel no cinema.",
+   "motivo": "redação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "roscoe-ates",
+   "onde": "f/Cônjuge",
+   "problema": "ficha dá 'Beatrice Angelina Naranjo' e o texto (x/3/0) diz 'Beatrice Heisser'; conferir na base"
+  },
+  {
+   "id": "roy-del-ruth",
+   "onde": "f/Anos de atividade",
+   "problema": "'1929–1961' contradiz o texto (carreira desde 1915, último filme 1950s); conferir"
+  },
+  {
+   "id": "sicilia-roman-province",
+   "onde": "t",
+   "problema": "título 'Sicilia (província romana)' sem acento; forma portuguesa usual 'Sicília (província romana)'"
+  },
+  {
+   "id": "the-cat-and-the-canary",
+   "onde": "l/1",
+   "problema": "'um estilo pelo qual Leni era notável e reconhecido pelos críticos como único' — redação truncada/literal"
+  },
+  {
+   "id": "the-death-kiss",
+   "onde": "l/1",
+   "problema": "filme francês de 1946 citado com título em inglês entre aspas (\"That's Not the Way to Die\"); usar o título francês original ou cortar o título"
+  },
+  {
+   "id": "the-mailman",
+   "onde": "x/0/0",
+   "problema": "'criou seu filho para valorizar o trabalho duro e dedicação ao seu trabalho' — frase literal e repetitiva"
+  },
+  {
+   "id": "sandra-dee",
+   "onde": "l/1",
+   "problema": "'seu casamento altamente divulgado' — decalque do inglês (muito divulgado/badalado)"
+  },
+  {
+   "id": "rod-taylor",
+   "onde": "l/3",
+   "problema": "títulos The Time Machine, The Birds e Inglourious Basterds têm títulos brasileiros consagrados (A Máquina do Tempo, Os Pássaros, Bastardos Inglórios) a confirmar em fonte brasileira"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "robert-preston",
+  "robert-redford",
+  "rod-taylor",
+  "roman-festivals",
+  "roman-governor",
+  "romanization-cultural",
+  "roscoe-ates",
+  "roy-del-ruth",
+  "rump-state",
+  "sallust",
+  "sandra-dee",
+  "severus-alexander",
+  "show-boat",
+  "sicilia-roman-province",
+  "sidney-olcott",
+  "slim-whitaker",
+  "sulla-s-civil-war",
+  "sydney-greenstreet",
+  "the-big-trail",
+  "the-cat-and-the-canary",
+  "the-death-kiss",
+  "the-hunchback-of-notre-dame-2-2",
+  "the-invisible-man",
+  "the-lives-of-a-bengal-lancer",
+  "the-mailman"
+ ]
+}

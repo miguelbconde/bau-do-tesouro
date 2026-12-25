@@ -1,0 +1,970 @@
+{
+ "edicoes": [
+  {
+   "id": "key-largo",
+   "onde": "l/0",
+   "antes": "O filme foi adaptado por Richard Brooks e Huston da peça de mesmo nome de Maxwell Anderson em 1939.",
+   "depois": "O roteiro, de Richard Brooks e Huston, adapta a peça homônima de Maxwell Anderson, de 1939.",
+   "motivo": "redação"
+  },
+  {
+   "id": "key-largo",
+   "onde": "l/1",
+   "antes": "Key Largo foi o quarto e último par de atores Bogart e Bacall, depois de Ter e Não Ter (1944), O Grande Sono (1946) e Passagem Negra (1947). Claire Trevor ganhou o Oscar de Melhor Atriz Coadjuvante no 21o Oscar em 1948 por seu retrato da ex-cantora de boate alcoólica Gaye Dawn.",
+   "depois": "*Key Largo* foi o quarto e último filme da dupla Bogart e Bacall, depois de *Uma Aventura na Martinica* (1944), *À Beira do Abismo* (1946) e *Prisioneiro do Passado* (1947). Claire Trevor ganhou o Oscar de Melhor Atriz Coadjuvante, na 21ª cerimônia do prêmio, por sua interpretação de Gaye Dawn, ex-cantora de boate alcoólatra.",
+   "motivo": "tradução literal; títulos brasileiros (já usados em outros verbetes); '21o Oscar em 1948' (cerimônia foi em 1949)"
+  },
+  {
+   "id": "key-largo",
+   "onde": "x/0/0",
+   "antes": "um amigo que serviu sob ele e foi morto",
+   "depois": "um amigo que serviu sob seu comando e foi morto",
+   "motivo": "redação"
+  },
+  {
+   "id": "key-largo",
+   "onde": "x/0/0",
+   "antes": "Porque a temporada de férias de inverno terminou e um furacão está se aproximando, o hotel tem apenas seis convidados: Edward \"Toots\" Baixo, grosseiro Richard \"Curly\" Hoff, Ralph Feeney, o servo Angel Garcia, atraente, mas velho alcoólatra Gaye Dawn, e um sexto homem",
+   "depois": "Como a temporada de inverno terminou e um furacão se aproxima, o hotel tem apenas seis hóspedes: Edward \"Toots\" Bass, o grosseiro Richard \"Curly\" Hoff, Ralph Feeney, o criado Angel Garcia, Gaye Dawn, atraente mas envelhecida e alcoólatra, e um sexto homem",
+   "motivo": "sobrenome traduzido (Bass→Baixo); redação"
+  },
+  {
+   "id": "key-largo",
+   "onde": "x/0/0",
+   "antes": "Os visitantes dizem estar nas Florida Keys para pescar.",
+   "depois": "Os hóspedes dizem estar nas Florida Keys para pescar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "l/0",
+   "antes": "King of the Carnival é um filme da República de 1955 que contém imagens do seriado Daredevils of the Red Circle. É a 66a e última série produzida pela Republic e é frequentemente considerada uma das mais fracas do estúdio. O enredo diz respeito a agentes do Tesouro investigando uma operação de falsificação da Guerra Fria que se acredita estar ligada a um circo.",
+   "depois": "*King of the Carnival* é um seriado de cinema de 1955, da Republic Pictures, que reaproveita cenas do seriado *Daredevils of the Red Circle*. Foi o 66º e último seriado produzido pela Republic e costuma ser considerado um dos mais fracos do estúdio. A trama acompanha agentes do Tesouro que investigam uma quadrilha de falsificadores da época da Guerra Fria, supostamente ligada a um circo.",
+   "motivo": "'filme da República'; redação"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "x/0/0",
+   "antes": "estão investigando uma operação de falsificação global que se acredita estar ligada ao circo. O Acrobat Bert King concorda em ajudar seu velho amigo Art a procurar os falsificadores, e seu parceiro acrobático, June Edwards, o ajuda.",
+   "depois": "investigam uma quadrilha internacional de falsificadores que estaria ligada a um circo. O acrobata Bert King aceita ajudar o velho amigo Art a procurar os falsificadores, com o auxílio de sua parceira de número, June Edwards.",
+   "motivo": "inglês solto; gênero (June é mulher)"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "x/1/0",
+   "antes": "O Rei do Carnaval foi orçado em US$ 172.995, embora o custo negativo final tenha sido de US$ 177.050 (um gasto excessivo de US$ 4.055, ou 2,3%). Era a série mais barata da República de 1955.",
+   "depois": "*King of the Carnival* teve orçamento de US$ 172.995, mas o custo final do negativo chegou a US$ 177.050 (US$ 4.055, ou 2,3%, acima do previsto). Foi o seriado mais barato da Republic em 1955.",
+   "motivo": "título inventado; 'República'"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "x/1/1",
+   "antes": "Sob o título de trabalho Rei do Circo (número de produção 1800), a produção foi filmada entre 8 de março e 25 de março de 1955; seus 17 dias de produção marcaram o menor horário de todos os seriados da República.",
+   "depois": "Com o título provisório *King of the Circus* (produção nº 1800), foi filmado entre 8 e 25 de março de 1955; seus 17 dias de filmagem foram o cronograma mais curto de todos os seriados da Republic.",
+   "motivo": "'menor horário'; 'República'"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "tradução absurda de 'Release'"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "x/2/0",
+   "antes": "A data de lançamento oficial do Rei dos Carnavales foi 27 de junho de 1955, embora essa seja a data em que o sexto capítulo foi disponibilizado para trocas de filmes.",
+   "depois": "A data oficial de lançamento de *King of the Carnival* é 27 de junho de 1955, embora essa seja, na verdade, a data em que o sexto capítulo foi disponibilizado às distribuidoras.",
+   "motivo": "título deturpado; 'trocas de filmes'"
+  },
+  {
+   "id": "king-of-the-carnival",
+   "onde": "f/Elenco",
+   "antes": "Harry Lauter Fran Bennett Keith Richards Robert Shayne Gregory Gay Rick Vallin Robert Clarke",
+   "depois": "Harry Lauter, Fran Bennett, Keith Richards, Robert Shayne, Gregory Gay, Rick Vallin, Robert Clarke",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "lactantius",
+   "onde": "l/0",
+   "antes": "Lucius Caecilius Firmianus Lactantius foi um dos primeiros autores cristãos que se tornou conselheiro do imperador romano Constantino I, guiando sua política religiosa cristã em seus estágios iniciais de emergência, e um tutor de seu filho Crispus. Seu trabalho mais importante é o Institutiones Divinae (\"Os Institutos Divinos\"), um tratado apologético destinado a estabelecer a razoabilidade e a verdade do cristianismo para os críticos pagãos.",
+   "depois": "Lúcio Cecílio Firmiano Lactâncio foi um autor cristão dos primeiros séculos que se tornou conselheiro do imperador romano Constantino I, orientando sua política religiosa cristã nos primeiros passos, e preceptor de seu filho Crispo. Sua obra mais importante são as *Institutiones Divinae* (*Instituições Divinas*), tratado apologético destinado a demonstrar aos críticos pagãos a razoabilidade e a verdade do cristianismo.",
+   "motivo": "forma portuguesa dos nomes; redação"
+  },
+  {
+   "id": "lactantius",
+   "onde": "l/1",
+   "antes": "Ele é mais conhecido por seus trabalhos apologéticos, amplamente lidos durante o Renascimento por humanistas, que chamaram Lactantius de \"Cícero Cristão\". Também muitas vezes atribuído a Lactantius é o poema A Fênix, que é baseado no mito",
+   "depois": "É mais conhecido por suas obras apologéticas, muito lidas pelos humanistas do Renascimento, que o chamavam de \"Cícero cristão\". Também se atribui com frequência a Lactâncio o poema *A Fênix*, baseado no mito",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "lactantius",
+   "onde": "l/1",
+   "antes": "encontraram alguma evidência literária no texto para sugerir que o autor",
+   "depois": "encontraram no texto indícios literários de que o autor",
+   "motivo": "redação"
+  },
+  {
+   "id": "lactantius",
+   "onde": "x/0/0",
+   "antes": "Lactantius era de origem berbere, nascido em uma família que não se converteu ao cristianismo. Ele era um aluno de Arnóbio que ensinou em Sicca Veneria, uma importante cidade em Numídia (correspondente à cidade de El Kef, na Tunísia). Em sua infância, ele ensinou retórica em sua cidade natal, que pode ter sido Cirta em Numídia,",
+   "depois": "Lactâncio era de origem berbere e nasceu numa família pagã. Foi aluno de Arnóbio, que ensinava em Sicca Veneria, importante cidade da Numídia (atual El Kef, na Tunísia). Na juventude, ensinou retórica em sua cidade natal, que pode ter sido Cirta, na Numídia,",
+   "motivo": "forma portuguesa; 'infância' (early life)"
+  },
+  {
+   "id": "lactantius",
+   "onde": "f/Nascimento",
+   "antes": "c. 250 AD",
+   "depois": "c. 250 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lactantius",
+   "onde": "f/Morte",
+   "antes": "c. 325 AD (aged c. 75)",
+   "depois": "c. 325 d.C. (c. 75 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lactantius",
+   "onde": "f/Obras notáveis",
+   "antes": "Instituições Divinae",
+   "depois": "Instituições Divinas (Institutiones Divinae)",
+   "motivo": "título misturado"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "l/0",
+   "antes": "Ele foi altamente influenciado pelo construtivismo e um forte defensor da integração",
+   "depois": "Foi muito influenciado pelo construtivismo e defendeu com vigor a integração",
+   "motivo": "redação"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "l/0",
+   "antes": "o chamou de \"experimental implacável\"",
+   "depois": "chamou-o de \"experimentador incansável\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "l/1",
+   "antes": "Ele também trabalhou em colaboração com outros artistas, incluindo sua primeira esposa Lucia Moholy,",
+   "depois": "Também trabalhou em colaboração com outros artistas, como sua primeira esposa, Lucia Moholy,",
+   "motivo": "redação"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "l/1",
+   "antes": "Sua maior realização pode ser o Instituto de Design de Chicago, que sobrevive hoje como parte do Instituto de Tecnologia de Illinois, e a historiadora de arte Elizabeth Siegel chamou de \"sua obra de arte abrangente\". Ele também escreveu livros e artigos defendendo um tipo utópico de alto modernismo.",
+   "depois": "Sua maior realização talvez seja o Instituto de Design de Chicago, que hoje faz parte do Instituto de Tecnologia de Illinois e que a historiadora da arte Elizabeth Siegel chamou de \"sua obra de arte mais abrangente\". Também escreveu livros e artigos em defesa de uma espécie de alto modernismo utópico.",
+   "motivo": "frase sem sujeito; redação"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "x/0/0",
+   "antes": "Moholy-Nagy nasceu László Weisz em Bácsborsód (Hungria) de uma família judia.",
+   "depois": "Moholy-Nagy nasceu László Weisz, numa família judia, em Bácsborsód (Hungria).",
+   "motivo": "redação"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "x/0/0",
+   "antes": "László era o filho do meio de três filhos sobreviventes, mas a família foi logo abandonada pelo pai, Lipót Weisz.",
+   "depois": "László era o do meio entre três filhos sobreviventes; o pai, Lipót Weisz, logo abandonou a família.",
+   "motivo": "redação"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "x/1/h",
+   "antes": "Bauhaus years (1923-1928)",
+   "depois": "Anos na Bauhaus (1923-1928)",
+   "motivo": "título de seção em inglês"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "x/1/0",
+   "antes": "Ele assumiu o papel de Johannes Itten co-ensinar o curso de fundação Bauhaus com Josef Albers, e também substituiu Paul Klee como chefe da Oficina de Metal. Isso efetivamente marcou",
+   "depois": "Assumiu o lugar de Johannes Itten no curso básico da Bauhaus, que passou a dar junto com Josef Albers, e também substituiu Paul Klee como chefe da Oficina de Metal. Isso marcou, na prática,",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "f/Obras notáveis",
+   "antes": "Prop de luz para um estágio elétrico (1928-1930, também chamado modulador de espaço-luz postumamente)",
+   "depois": "Light Prop for an Electric Stage (1928-1930, chamado postumamente de Modulador de Luz-Espaço)",
+   "motivo": "tradução absurda de título"
+  },
+  {
+   "id": "laszlo-moholy-nagy",
+   "onde": "f/Conhecido por",
+   "antes": "filme",
+   "depois": "cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "laura-la-plante",
+   "onde": "l/0",
+   "antes": "(nascida Laura Laplante, 1 de novembro de 1904 14 de outubro de 1996) foi uma atriz de cinema americana, suas performances mais notáveis foram na era silenciosa.",
+   "depois": "(nascida Laura Laplante; 1º de novembro de 1904 – 14 de outubro de 1996) foi uma atriz de cinema americana cujos trabalhos mais marcantes foram na era do cinema mudo.",
+   "motivo": "datas grudadas; 'era silenciosa'"
+  },
+  {
+   "id": "laura-la-plante",
+   "onde": "x/0/0",
+   "antes": "O pai dela ensinou a dançar. Depois que seus pais se divorciaram, sua mãe levou Violet e sua irmã para morar em San Diego.",
+   "depois": "O pai era professor de dança. Depois que os pais se divorciaram, a mãe levou Laura e a irmã, Violet, para morar em San Diego.",
+   "motivo": "frase sem sentido; Violet é a irmã"
+  },
+  {
+   "id": "laura-la-plante",
+   "onde": "x/0/0",
+   "antes": "respondeu a um anúncio de jornal pedindo crianças para tirar fotos, e ela foi contratada.",
+   "depois": "respondeu a um anúncio de jornal que procurava crianças para o cinema e foi contratada.",
+   "motivo": "'pictures' = filmes"
+  },
+  {
+   "id": "laura-la-plante",
+   "onde": "x/0/0",
+   "antes": "La Plante se tornou um extra com a Christie Film Company na Gower Street.",
+   "depois": "La Plante passou a trabalhar como figurante na Christie Film Company, na Gower Street.",
+   "motivo": "gênero; 'extra'"
+  },
+  {
+   "id": "laura-la-plante",
+   "onde": "x/1/0",
+   "antes": "A morte dela foi por causa da doença de Alzheimer. La Plante foi cremada pelo Cemitério Memorial Valhalla Park em North Hollywood, Califórnia, e suas cinzas espalhadas no mar.",
+   "depois": "A causa da morte foi a doença de Alzheimer. La Plante foi cremada no Valhalla Memorial Park, em North Hollywood, Califórnia, e suas cinzas foram espalhadas no mar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lee-tracy",
+   "onde": "l/0",
+   "antes": "Ele é conhecido principalmente por suas representações entre o final dos anos 1920 e 1940 de repórteres de notícias, agentes de imprensa, advogados e vendedores. De 1949 a 1954, ele também foi destaque nas versões semanais de rádio e televisão da série Martin Kane: Private Eye, bem como estrelando como o colunista de jornal Lee Cochran no drama criminal britânico-americano de 1958-1959, New York Confidential. Em 1960, ele foi indicado ao Tony Award de Melhor Ator em uma peça por sua atuação na versão teatral original de The Best Man. Mais tarde, em 1964, ele foi indicado ao Oscar de Melhor Ator Coadjuvante e ao Globo de Ouro por seu papel coadjuvante na versão cinematográfica de O Melhor Homem.",
+   "depois": "É lembrado sobretudo pelos repórteres, assessores de imprensa, advogados e vendedores que interpretou entre o fim dos anos 1920 e os anos 1940. De 1949 a 1954, também participou das versões semanais de rádio e televisão da série *Martin Kane, Private Eye*, e em 1958-1959 estrelou, no papel do colunista Lee Cochran, a série policial anglo-americana *New York Confidential*. Em 1960, foi indicado ao Tony de Melhor Ator em Peça por sua atuação na montagem original de *The Best Man*. Em 1964, foi indicado ao Oscar de Melhor Ator Coadjuvante e ao Globo de Ouro por seu papel na versão da peça para o cinema.",
+   "motivo": "redação; título traduzido literalmente"
+  },
+  {
+   "id": "lee-tracy",
+   "onde": "f/Cônjuge",
+   "antes": "Helen Thomas Wyse (m.1938–1968; his death)",
+   "depois": "Helen Thomas Wyse (1938–1968, morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "leon-errol",
+   "onde": "l/0",
+   "antes": "03 de julho de 1881 - 12 de outubro de 1951) foi um comediante e ator australiano-americano nos Estados Unidos, popular na primeira metade do século XX por suas aparições em vaudeville, na Broadway, e em filmes.",
+   "depois": "3 de julho de 1881 – 12 de outubro de 1951) foi um comediante e ator australiano radicado nos Estados Unidos, popular na primeira metade do século 20 por suas aparições no vaudeville, na Broadway e no cinema.",
+   "motivo": "redação; século em algarismos"
+  },
+  {
+   "id": "leon-errol",
+   "onde": "x/0/0",
+   "antes": "Errol nasceu em Sydney de Joseph e Elizabeth Sims, e estudou medicina na Universidade de Sydney. Depois que ele escreveu material para, dirigiu e atuou na peça anual da universidade, seus interesses mudaram para entretenimento.",
+   "depois": "Errol nasceu em Sydney, filho de Joseph e Elizabeth Sims, e estudou medicina na Universidade de Sydney. Depois de escrever, dirigir e atuar no espetáculo anual da universidade, passou a se interessar pelo entretenimento.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "leon-errol",
+   "onde": "x/1/0",
+   "antes": "Errol casou com",
+   "depois": "Errol casou-se com",
+   "motivo": "redação"
+  },
+  {
+   "id": "love-affair",
+   "onde": "t",
+   "antes": "Love Affair",
+   "depois": "Duas Vidas",
+   "motivo": "título brasileiro (pt.wikipedia: bra Duas Vidas)"
+  },
+  {
+   "id": "love-affair",
+   "onde": "l/0",
+   "antes": "Love Affair é um filme de 1939, estrelado",
+   "depois": "*Duas Vidas* (*Love Affair*) é um filme de 1939, estrelado",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "love-affair",
+   "onde": "l/0",
+   "antes": "O filme segue um playboy francês e um ex-cantor de boate americano que se apaixonam a bordo de um transatlântico. Controverso no conceito, o roteiro oficial foi re-feito e reescrito para apaziguar a censura de Hollywood e contou com a contribuição do ator e improvisação, causando longos atrasos e extensões de orçamento.",
+   "depois": "O filme acompanha um playboy francês e uma ex-cantora de boate americana que se apaixonam a bordo de um transatlântico. Como a premissa era polêmica, o roteiro foi refeito e reescrito para agradar à censura de Hollywood e incorporou sugestões dos atores e improvisações, o que causou longos atrasos e estouros de orçamento.",
+   "motivo": "gênero trocado (personagem de Irene Dunne); redação"
+  },
+  {
+   "id": "love-affair",
+   "onde": "l/1",
+   "antes": "O filme se tornou um sucesso em 1939, mostrando a versatilidade de McCarey após uma longa carreira de filmes de comédia, e lançando a surpreendente equipe de Dunne e Boyer.",
+   "depois": "O filme foi um sucesso em 1939, mostrou a versatilidade de McCarey depois de uma longa carreira em comédias e consagrou a inesperada dupla Dunne e Boyer.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "love-affair",
+   "onde": "l/1",
+   "antes": "Sua popularidade foi mais tarde ofuscada pelo remake de 1957 de McCarey, An Affair to Remember, que gerou seus próprios remakes com Love Affair de 1994 e algumas adaptações indianas.",
+   "depois": "Sua popularidade foi depois ofuscada pela refilmagem que o próprio McCarey fez em 1957, *Tarde Demais para Esquecer*, que por sua vez ganhou novas versões, como *Love Affair* (1994), e algumas adaptações indianas.",
+   "motivo": "título brasileiro (já usado em outros verbetes); redação"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "l/0",
+   "antes": "Ele também era diretor de teatro e produtor teatral.",
+   "depois": "Também foi diretor e produtor de teatro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "x/0/0",
+   "antes": "Hare nasceu em County Tipperary, Irlanda.",
+   "depois": "Hare nasceu no condado de Tipperary, na Irlanda.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "x/1/0",
+   "antes": "Em 1908, ele fez sua estréia na Broadway na peça What Every Woman Knows, estrelando Maude Adams. Ao longo de sua carreira, ele ocasionalmente também fez o dobro do dever como diretor (a mãe de Peter [1918]) ou produtor (o que toda mulher sabe [1926 revival], Elmer Gantry [1928], etc.)",
+   "depois": "Em 1908, atuou na Broadway na peça *What Every Woman Knows*, estrelada por Maude Adams. Ao longo da carreira, às vezes acumulou também as funções de diretor (*Peter's Mother*, 1918) ou de produtor (a remontagem de *What Every Woman Knows*, em 1926, e *Elmer Gantry*, em 1928, entre outras).",
+   "motivo": "'fez o dobro do dever'; títulos traduzidos; 'estreia' em 1908 contradiz a carreira desde 1900"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "x/2/0",
+   "antes": "Hare era casada com",
+   "depois": "Hare era casado com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "lumsden-hare",
+   "onde": "f/Local de nascimento",
+   "antes": "County Tipperary, Irlanda",
+   "depois": "Condado de Tipperary, Irlanda",
+   "motivo": "inglês"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "t",
+   "antes": "Lust for Life",
+   "depois": "Sede de Viver",
+   "motivo": "título brasileiro (já usado nos verbetes Kirk Douglas, Anthony Quinn e Vincente Minnelli)"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "l/0",
+   "antes": "Lust for Life é um filme biográfico americano de 1956 sobre a vida do pintor holandês Vincent van Gogh, baseado no romance de 1934 do mesmo título de Irving Stone, que foi adaptado para a tela por Norman Corwin.",
+   "depois": "*Sede de Viver* (*Lust for Life*) é um filme biográfico americano de 1956 sobre a vida do pintor holandês Vincent van Gogh, baseado no romance homônimo de Irving Stone, de 1934, adaptado para o cinema por Norman Corwin.",
+   "motivo": "título brasileiro; redação"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "l/1",
+   "antes": "e o New York Film Critics Circle de Melhor Ator",
+   "depois": "e o prêmio de Melhor Ator do Círculo de Críticos de Cinema de Nova York",
+   "motivo": "redação"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "x/0/0",
+   "antes": "Vincent treinou para ser ministro, como seu pai, mas as autoridades da igreja o acham inadequado. Ele pede que lhes seja permitido alguma posição e o colocam em uma comunidade mineira muito pobre. Aqui ele fica profundamente absorvido na situação dos mineiros e começa a esboçar sua vida diária.",
+   "depois": "Vincent estudou para ser pastor, como o pai, mas as autoridades da igreja o consideram inadequado. Ele pede que lhe deem algum posto, e o mandam para uma comunidade de mineiros muito pobre. Ali, envolve-se profundamente com a situação dos mineiros e começa a desenhar o dia a dia deles.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "f/Elenco",
+   "antes": "Kirk Douglas Anthony Quinn James Donald",
+   "depois": "Kirk Douglas, Anthony Quinn, James Donald",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "lust-for-life",
+   "onde": "f/Fotografia",
+   "antes": "Russell Harlan F. A. Young",
+   "depois": "Russell Harlan, F. A. Young",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "lyceum-classical",
+   "onde": "l/0",
+   "antes": "O Liceu (/lá.keː.on/) era",
+   "depois": "O Liceu era",
+   "motivo": "resto de pronúncia"
+  },
+  {
+   "id": "lyceum-classical",
+   "onde": "l/1",
+   "antes": "Era mais conhecida pela escola peripatética de filosofia fundada por Aristóteles em 334 a.C.. Aristóteles fugiu de Atenas em 323 a.C., e a escola continuou a funcionar após sua vida sob uma série de líderes até que o general romano Sula destruiu-o durante seu ataque a Atenas em 86 a.C..",
+   "depois": "É mais conhecido pela escola peripatética de filosofia, fundada ali por Aristóteles em 334 a.C. Aristóteles fugiu de Atenas em 323 a.C., e a escola continuou a funcionar depois de sua morte, sob uma série de líderes, até que o general romano Sula a destruiu durante o ataque a Atenas, em 86 a.C.",
+   "motivo": "gênero; ponto duplo; redação"
+  },
+  {
+   "id": "lyceum-classical",
+   "onde": "x/0/0",
+   "antes": "Filósofos como Prodicus of Ceos, Protágoras e numerosos rapsodes tinham falado lá. Os filósofos mais famosos para ensinar lá eram Isocratas, Platão (da Academia), e o mais conhecido professor ateniense, Sócrates.",
+   "depois": "Pensadores como Pródico de Ceos e Protágoras, além de numerosos rapsodos, tinham falado ali. Entre os mais famosos a ensinar no local estavam Isócrates, Platão (da Academia) e o mais célebre mestre ateniense, Sócrates.",
+   "motivo": "inglês; forma portuguesa dos nomes"
+  },
+  {
+   "id": "lyceum-classical",
+   "onde": "x/0/0",
+   "antes": "reuniões da Assembléia Ateniense antes que o Pnyx se tornasse o local oficial de encontro no século V aC. Práticas de culto de vários grupos também foram realizadas no Liceu.",
+   "depois": "reuniões da Assembleia ateniense antes que a Pnyx se tornasse o local oficial das sessões, no século 5 a.C. Ali também se realizavam cultos de vários grupos.",
+   "motivo": "'aC'; século; grafia"
+  },
+  {
+   "id": "lyceum-classical",
+   "onde": "x/0/1",
+   "antes": "O Liceu foi nomeado pelo deus grego Apolo Liceu. Inicialmente um santuário feito para adorar Liceu, mais tarde se tornou uma área de exercício público, com um ginásio sendo construído mais tarde.",
+   "depois": "O Liceu tirou seu nome do deus grego Apolo Liceu. De início um santuário dedicado ao culto de Apolo Liceu, tornou-se depois uma área de exercícios públicos, onde mais tarde se construiu um ginásio.",
+   "motivo": "'nomeado pelo deus'"
+  },
+  {
+   "id": "madge-kennedy",
+   "onde": "l/0",
+   "antes": "cuja carreira começou como atriz de teatro em 1912",
+   "depois": "cuja carreira começou no teatro em 1912",
+   "motivo": "redação"
+  },
+  {
+   "id": "madge-kennedy",
+   "onde": "x/0/0",
+   "antes": "Depois que ela e sua família moravam na Califórnia, ela se mudou para Nova York com a mãe para pintar. Estudou dois anos na Liga de Estudantes de Arte, planejando ser ilustradora. Luis Mora viu seu trabalho artístico e recomendou que ela fosse a Siasconset (em Nantucket, Massachusetts) para um verão.",
+   "depois": "Depois de morar com a família na Califórnia, mudou-se com a mãe para Nova York para estudar pintura. Estudou dois anos na Art Students League, com a ideia de ser ilustradora. O pintor Luis Mora viu seus trabalhos e recomendou que ela passasse um verão em Siasconset (em Nantucket, Massachusetts).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "madge-kennedy",
+   "onde": "x/1/0",
+   "antes": "A colônia de Siasconset foi dividida entre atores e artistas, e pintores frequentemente faziam apresentações teatrais.",
+   "depois": "A colônia de Siasconset reunia atores e artistas plásticos, e os pintores muitas vezes participavam de apresentações teatrais.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/0",
+   "antes": "da Santíssima Virgem Maria de uma forma singular ou às vezes acompanhada pelo Menino Jesus. Essas imagens são ícones centrais para as igrejas católica e ortodoxa, e são encontradas dentro de várias igrejas evangélicas-luteranas também. A palavra é (arcaico). O tipo Madonna e Criança é muito prevalente na iconografia cristã, dividida em muitos subtipos tradicionais especialmente na iconografia ortodoxa oriental, muitas vezes conhecida após a localização de um ícone notável do tipo, como o Theotokos de Vladimir, Agiosoritissa, Blachernitissa, etc., ou descritivo da postura descrita, como em Hodegetria, Eleusa, etc.",
+   "depois": "da Santíssima Virgem Maria, sozinha ou às vezes acompanhada do Menino Jesus. Essas imagens são ícones centrais para as igrejas católica e ortodoxa e também aparecem em várias igrejas luteranas. A palavra vem do italiano antigo *ma donna*, \"minha senhora\". O tipo Virgem com o Menino é muito comum na iconografia cristã e se divide em muitos subtipos tradicionais, sobretudo na iconografia ortodoxa oriental, muitas vezes nomeados a partir do lugar de um ícone famoso do tipo, como a Virgem de Vladimir, a Agiosoritissa e a Blachernitissa, ou a partir da postura representada, como a Hodegetria e a Eleusa.",
+   "motivo": "frase vazia '(arcaico)'; 'Madonna e Criança'; redação"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/1",
+   "antes": "entra em uso Inglês no século XVII, principalmente em referência a obras do Renascimento italiano.",
+   "depois": "entrou em uso na língua inglesa no século 17, sobretudo em referência a obras do Renascimento italiano.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/1",
+   "antes": "\"Madonna\" pode ser usada geralmente de representações de Maria,",
+   "depois": "\"Madonna\" pode designar, de modo geral, representações de Maria,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/2",
+   "antes": "A clássica \"Madonna\" ou \"Theotokos\" se desenvolve a partir do século V, como devoção mariana aumentou a grande importância depois que o Conselho de Éfeso afirmou formalmente seu status como \"Mãe de Deus ou Theotokos (\"Deus-portador\") em 431. A iconografia Theotokos, como se desenvolveu no século VI a 8, ganhou grande importância no período medieval elevado (séculos XII a 14), tanto na Ortodoxia Oriental quanto nas esferas latinas.",
+   "depois": "A \"Madonna\" ou \"Theotokos\" clássica se desenvolve a partir do século 5, quando a devoção mariana ganhou grande importância depois que o Concílio de Éfeso, em 431, afirmou formalmente a condição de Maria como \"Mãe de Deus\" ou Theotokos (\"a que deu à luz Deus\"). A iconografia da Theotokos, tal como se desenvolveu entre os séculos 6 e 8, ganhou grande importância na plena Idade Média (séculos 12 a 14), tanto no mundo ortodoxo quanto no latino.",
+   "motivo": "'Conselho' (Concílio); frase truncada; séculos"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/3",
+   "antes": "registrada pela primeira vez no século VIII,",
+   "depois": "registrada pela primeira vez no século 8,",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "madonna-art",
+   "onde": "l/3",
+   "antes": "remonta a um retrato tirado da vida por Lucas, o Evangelista, com uma série de ícones (como a Panagia Portaitissa) reivindicando representar este ícone original ou ser uma cópia direta dele. Na tradição ocidental, as representações da Madonna foram muito diversificadas por mestres",
+   "depois": "remonta a um retrato de Maria feito ao vivo pelo evangelista Lucas, e uma série de ícones (como a Panagia Portaitissa) afirma ser esse ícone original ou uma cópia direta dele. Na tradição ocidental, as representações da Madonna ganharam grande variedade com mestres",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "maenad",
+   "onde": "t",
+   "antes": "Maenad",
+   "depois": "Mênades",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "maenad",
+   "onde": "l/0",
+   "antes": "Na mitologia grega, as méenas eram as seguidoras de Dionísio e os membros mais significativos de sua comitiva, o tiasus. Seu nome, que vem de \"a rave, para ser louco; para raiva, para ser irritado\"), literalmente se traduz como \"raving ears\". Maenads eram conhecidos como Bassarids, Bacchae, ou Baccantes na mitologia romana após a propensão do deus romano equivalente, Baco, para usar uma pele de bassaris ou raposa.",
+   "depois": "Na mitologia grega, as mênades eram as seguidoras de Dionísio e as figuras mais importantes de seu cortejo, o tíaso. O nome vem de um verbo grego que significa \"delirar, enlouquecer; enfurecer-se\" e quer dizer, literalmente, \"as que deliram\". Na mitologia romana, eram chamadas bassáridas ou bacantes, por causa do costume do deus romano equivalente, Baco, de usar uma pele de bassaris, isto é, de raposa.",
+   "motivo": "inglês solto; nome português; redação"
+  },
+  {
+   "id": "maenad",
+   "onde": "l/1",
+   "antes": "Muitas vezes, as maenads eram retratadas como inspiradas por Dionísio em um estado de frenesi extático através de uma combinação de dança e intoxicação. Durante esses ritos, as maenads se vestiam com peles de fawn e carregavam um tirso, uma longa vara envolta em folhas de hera ou videira e inclinada com um pinho. Eles teciam grinaldas de hera em volta de suas cabeças, e muitas vezes pegavam ou usavam cobras.",
+   "depois": "Muitas vezes, as mênades eram retratadas como levadas por Dionísio a um estado de frenesi extático, por meio da dança e da embriaguez. Nesses ritos, vestiam peles de corça e carregavam um tirso, longo bastão envolto em folhas de hera ou de videira e encimado por uma pinha. Teciam guirlandas de hera em volta da cabeça e muitas vezes manuseavam ou usavam serpentes.",
+   "motivo": "inglês solto ('fawn'); 'inclinada com um pinho'; gênero"
+  },
+  {
+   "id": "maenad",
+   "onde": "x/0/h",
+   "antes": "Maenads de acordo com os escritores",
+   "depois": "As mênades segundo os escritores",
+   "motivo": "inglês"
+  },
+  {
+   "id": "maenad",
+   "onde": "x/0/0",
+   "antes": "Essas mulheres foram mitologizadas como as \"mulheres loucas\" que eram enfermeiras de Dionísio em Nysa. Lycurgus perseguiu as enfermeiras do Dionísio frenético através das colinas sagradas de Nysa, e os instrumentos sagrados caíram no chão das mãos de todos, enquanto o assassino Lycurgus os abateu com sua cabra de boi. Eles foram para as montanhas à noite e praticaram ritos estranhos.",
+   "depois": "Na mitologia, essas \"mulheres loucas\" teriam sido as amas de Dionísio em Nisa. Licurgo perseguiu as amas do frenético Dionísio pelas colinas sagradas de Nisa, e os instrumentos sagrados caíram das mãos de todas, enquanto o assassino Licurgo as abatia com sua aguilhada de boi. Elas iam às montanhas à noite e praticavam ritos estranhos.",
+   "motivo": "'enfermeiras' (nurses = amas); 'cabra de boi' (ox-goad); nomes portugueses; gênero"
+  },
+  {
+   "id": "maenad",
+   "onde": "x/1/0",
+   "antes": "Maenads são encontrados em referências posteriores como sacerdotisas do culto dionisíaco. No terceiro século aC, quando a cidade de Magnésia queria estabelecer um culto maenádico em honra de Dionísio, o Oráculo Delphic ordenou-lhes: \"Vá para a planície sagrada de Tebas para buscar méenas da raça de Cadmean Ino. Eles trarão ritos maenádicos e nobres costumes e estabelecerão tropas de Baco em sua cidade.",
+   "depois": "Em referências posteriores, as mênades aparecem como sacerdotisas do culto dionisíaco. No século 3 a.C., quando a cidade de Magnésia quis estabelecer um culto das mênades em honra de Dionísio, o Oráculo de Delfos ordenou: \"Ide à planície sagrada de Tebas buscar mênades da raça de Ino, filha de Cadmo. Elas trarão ritos das mênades e nobres costumes e fundarão grupos de Baco em vossa cidade.\"",
+   "motivo": "inglês solto; aspas sem fechar; gênero"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "t",
+   "antes": "Magnus Maximus",
+   "depois": "Magno Máximo",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "l/0",
+   "antes": "Magnus Maximus (c.335 28 de agosto de 388)",
+   "depois": "Magno Máximo (c. 335 – 28 de agosto de 388)",
+   "motivo": "forma portuguesa; datas grudadas"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "l/1",
+   "antes": "Nascido na Gallaecia,",
+   "depois": "Nascido na Galécia,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "x/0/0",
+   "antes": "Maximus nasceu na Gallaecia, Hispânia, nas propriedades do conde Teodósio (o Velho) da dinastia Teodósio, a quem ele alegou estar relacionado. Na juventude, Maximus e Theodosius servimos juntos no exército de Teodósio, o Velho, na Britânia. Maximus se tornaria um general distinto nos anos seguintes, como ele ganharia o apoio de seus companheiros soldados e a admiração dos Romano-Britões que ele defendeu, o que levaria a sua eventual imortalização na lenda galesa nos séculos seguintes.",
+   "depois": "Máximo nasceu na Galécia, na Hispânia, nas propriedades do conde Teodósio (o Velho), da dinastia teodosiana, de quem dizia ser parente. Na juventude, Máximo e Teodósio serviram juntos no exército de Teodósio, o Velho, na Britânia. Nos anos seguintes, Máximo se tornaria um general destacado, conquistando o apoio dos companheiros de armas e a admiração dos romano-bretões que defendia, o que levaria, séculos depois, à sua imortalização na lenda galesa.",
+   "motivo": "'servimos'; nomes portugueses; redação"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "x/0/0",
+   "antes": "Atribuído à Grã-Bretanha em 380, ele derrotou uma incursão dos pictos e escoceses em 381.",
+   "depois": "Designado para a Britânia em 380, derrotou em 381 uma incursão de pictos e escotos.",
+   "motivo": "'escoceses' (Scoti = escotos)"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "f/Nascimento",
+   "antes": "c. 335 AD",
+   "depois": "c. 335 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "f/Local de nascimento",
+   "antes": "Gallaecia, Hispânia",
+   "depois": "Galécia, Hispânia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "f/Morte",
+   "antes": "28 August 388 AD",
+   "depois": "28 de agosto de 388 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "f/Local da morte",
+   "antes": "Aquileia, Venetia et Histria, Italia",
+   "depois": "Aquileia, Venécia e Ístria, Itália",
+   "motivo": "latim/inglês"
+  },
+  {
+   "id": "magnus-maximus",
+   "onde": "f/Cônjuge",
+   "antes": "Elen (traditional)",
+   "depois": "Elen (segundo a tradição)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "margia-dean",
+   "onde": "l/0",
+   "antes": "(Skliris, 7 de abril de 1922 23 de junho de 2023), conhecida pelo seu nome artístico Margia Dean (nome pronunciado como Mar-juh) foi uma rainha de beleza americana e atriz de teatro e tela de ascendência grega real, que teve uma carreira em filmes de Hollywood desde a década de 1940 até o início dos anos 1960, aparecendo em 30 papéis estrelados e 20 partes.",
+   "depois": "(nascida Skliris; 7 de abril de 1922 – 23 de junho de 2023), conhecida pelo nome artístico Margia Dean (pronuncia-se \"Márdja\"), foi uma rainha da beleza e atriz americana de teatro e cinema, de ascendência grega, que fez carreira em Hollywood dos anos 1940 ao início dos anos 1960, com 30 papéis de protagonista e 20 participações menores.",
+   "motivo": "datas grudadas; 'grega real' ambíguo; redação"
+  },
+  {
+   "id": "margia-dean",
+   "onde": "x/0/h",
+   "antes": "Teatro.",
+   "depois": "Teatro",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "margia-dean",
+   "onde": "x/0/0",
+   "antes": "Depois de sua modelagem, foi-lhe dito que se ela tivesse ficado em Nova York, ela teria sido na Broadway, mas como sua mãe estava trabalhando, voltou para San Francisco para terminar sua educação. Ela, no entanto, começou sua carreira no gênero teatro, trabalhando com o Geary e Curren Theatre e depois com o Biltmore Theatre em Los Angeles.",
+   "depois": "Depois da fase de modelo, disseram-lhe que, se tivesse ficado em Nova York, teria chegado à Broadway; mas, como a mãe trabalhava, voltou para San Francisco para terminar os estudos. Ainda assim, começou a carreira no teatro, trabalhando nos teatros Geary e Curran e depois no Biltmore Theatre, em Los Angeles.",
+   "motivo": "tradução literal; grafia (Curran Theatre)"
+  },
+  {
+   "id": "marie-prevost",
+   "onde": "l/1",
+   "antes": "que assinou contrato e fez dela uma de suas \"Beauties de banho\" no final dos anos 1910.",
+   "depois": "que a contratou e fez dela uma de suas \"Bathing Beauties\" (beldades de maiô) no fim dos anos 1910.",
+   "motivo": "inglês misturado"
+  },
+  {
+   "id": "marie-prevost",
+   "onde": "l/1",
+   "antes": "onde sua carreira floresceu como uma líder. Ela era uma favorita do diretor Ernst Lubitsch que a lançou em três de seus filmes de comédia:",
+   "depois": "onde sua carreira deslanchou como protagonista. Era uma das favoritas do diretor Ernst Lubitsch, que lhe deu papéis em três de suas comédias:",
+   "motivo": "'líder' (leading lady); 'lançou' (cast)"
+  },
+  {
+   "id": "marie-prevost",
+   "onde": "l/2",
+   "antes": "Depois de ser deixada pela Warner Bros no início de 1926, a carreira de Prevost começou a declinar e ela foi relegada para papéis secundários.",
+   "depois": "Depois de ser dispensada pela Warner Bros. no início de 1926, Prevost viu a carreira declinar e foi relegada a papéis secundários.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marie-prevost",
+   "onde": "l/2",
+   "antes": "Ela começou a abusar de álcool e compulsão alimentar, resultando em um ganho de peso que tornou difícil para ela garantir empregos de atuação. Em 1935, Prevost só conseguiu conseguir partes em filmes.",
+   "depois": "Passou a abusar do álcool e a ter episódios de compulsão alimentar, e o ganho de peso tornou difícil conseguir trabalho como atriz. Em 1935, Prevost só conseguia pequenos papéis em filmes.",
+   "motivo": "repetição; 'partes' (bit parts)"
+  },
+  {
+   "id": "marie-prevost",
+   "onde": "l/3",
+   "antes": "A propriedade de Prevost foi avaliada em US$ 300. Sua morte levou a comunidade de Hollywood a criar a Casa de Campo e Hospital de Cinema e Televisão.",
+   "depois": "Seus bens foram avaliados em US$ 300. Sua morte levou a comunidade de Hollywood a criar o Motion Picture & Television Country House and Hospital, casa de repouso e hospital para profissionais do cinema.",
+   "motivo": "nome de instituição traduzido literalmente"
+  },
+  {
+   "id": "marie-windsor",
+   "onde": "l/0",
+   "antes": "conhecida por seus personagens femininos fatais no filme clássico noir apresenta Force of Evil, The Narrow Margin e The Killing. A altura de Windsor (5'9\", 175 cm) criou problemas para ela em cenas com todos, menos os atores mais altos. Ela era a protagonista feminina em tantos filmes B que ela se tornou apelidada de \"Rainha\" do gênero.",
+   "depois": "conhecida por seus papéis de mulher fatal em filmes noir clássicos como *Force of Evil*, *The Narrow Margin* e *O Grande Golpe* (*The Killing*). A altura de Windsor (1,75 m) criava problemas nas cenas com quase todos os atores, exceto os mais altos. Foi protagonista feminina em tantos filmes B que ganhou o apelido de \"Rainha\" do gênero.",
+   "motivo": "frase sem sentido; unidades; título brasileiro (já usado em outros verbetes)"
+  },
+  {
+   "id": "marie-windsor",
+   "onde": "x/0/0",
+   "antes": "fazendo uma \"leitura musical\" como parte dos exercícios de graduação.",
+   "depois": "apresentando uma \"leitura musical\" na cerimônia de formatura.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marie-windsor",
+   "onde": "x/0/0",
+   "antes": "\"uma atleta talentosa... especialista como dançarina, nadadora, equilista, e joga golfe, tênis e esquis.\"",
+   "depois": "\"uma atleta talentosa... especialista em dança, natação e equitação, e joga golfe, tênis e esquia\".",
+   "motivo": "'equilista'; 'esquis'"
+  },
+  {
+   "id": "marie-windsor",
+   "onde": "f/Cônjuge",
+   "antes": "Ted Steele (1946; annulled) Jack Hupp (1954–2000, her death)",
+   "depois": "Ted Steele (1946; anulado), Jack Hupp (1954–2000, morte dela)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "marnie",
+   "onde": "t",
+   "antes": "Marnie",
+   "depois": "Marnie: Confissões de uma Ladra",
+   "motivo": "título brasileiro (pt.wikipedia: br Marnie: Confissões de uma Ladra)"
+  },
+  {
+   "id": "marnie",
+   "onde": "l/0",
+   "antes": "Marnie é um filme de suspense psicológico",
+   "depois": "*Marnie: Confissões de uma Ladra* (*Marnie*) é um filme de suspense psicológico",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "marnie",
+   "onde": "l/1",
+   "antes": "Foi a última vez que uma \"loira de Hitchcock\" teria um papel central em um de seus filmes.",
+   "depois": "Foi o último filme de Hitchcock com uma \"loira hitchcockiana\" em papel central.",
+   "motivo": "redação"
+  },
+  {
+   "id": "marnie",
+   "onde": "l/1",
+   "antes": "que foi demitido durante o próximo filme de Hitchcock, Torn Curtain (1966), quando Hitchcock e os executivos do estúdio Universal queriam uma trilha sonora influenciada pelo pop e jazz para o filme.",
+   "depois": "que foi demitido durante o filme seguinte de Hitchcock, *Torn Curtain* (1966), porque Hitchcock e os executivos da Universal queriam uma trilha sonora influenciada pelo pop e pelo jazz.",
+   "motivo": "'próximo' (next = seguinte); redação"
+  },
+  {
+   "id": "marnie",
+   "onde": "l/2",
+   "antes": "mas ao longo dos anos tem sido dada uma reavaliação positiva entre os críticos.",
+   "depois": "mas, com os anos, passou por uma reavaliação positiva da crítica.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "marnie",
+   "onde": "x/0/0",
+   "antes": "posando sob a identidade de Marion Holland, foge com quase US$ 10.000 que roubou da empresa segura de seu empregador, Sidney Strutt. Strutt é o chefe de uma empresa de consultoria fiscal, onde Marnie trabalhou depois de encantá-lo para contratá-la sem referências.",
+   "depois": "usando a identidade falsa de Marion Holland, foge com quase US$ 10 mil roubados do cofre da empresa de seu patrão, Sidney Strutt. Strutt dirige um escritório de consultoria fiscal, onde Marnie conseguiu emprego depois de seduzi-lo a contratá-la sem referências.",
+   "motivo": "'empresa segura' (company safe = cofre)"
+  },
+  {
+   "id": "marnie",
+   "onde": "x/0/0",
+   "antes": "ele aprende sobre o roubo e lembra Marnie de uma visita anterior.",
+   "depois": "fica sabendo do roubo e se lembra de Marnie, que vira numa visita anterior.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mary-brian",
+   "onde": "x/1/0",
+   "antes": "Depois de aparecer no concurso de beleza, ela foi dada uma audição pela Paramount Pictures e elenco pelo diretor Herbert Brenon como Wendy Darling em sua versão cinematográfica silenciosa de J.M. Barrie Peter Pan (1924). Lá, ela estrelou com Betty Bronson e Esther Ralston, e os três ficaram perto pelo resto de suas vidas.",
+   "depois": "Depois de participar de um concurso de beleza, fez um teste na Paramount Pictures e foi escolhida pelo diretor Herbert Brenon para o papel de Wendy Darling na versão muda de *Peter Pan* (1924), de J. M. Barrie. No filme, contracenou com Betty Bronson e Esther Ralston, e as três foram amigas próximas pelo resto da vida.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "mary-martin",
+   "onde": "l/0",
+   "antes": "Uma musa de Rodgers e Hammerstein, ela originou muitos papéis principais no palco ao longo de sua carreira, incluindo",
+   "depois": "Musa de Rodgers e Hammerstein, criou no palco muitos papéis principais ao longo da carreira, entre eles",
+   "motivo": "'originou'"
+  },
+  {
+   "id": "mary-martin",
+   "onde": "l/0",
+   "antes": "Ela foi nomeada honorária do Kennedy Center em 1989.",
+   "depois": "Em 1989, recebeu a homenagem do Kennedy Center (Kennedy Center Honors).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mary-martin",
+   "onde": "x/0/0",
+   "antes": "antes de ela sair para terminar a escola em Ward-Belmont,",
+   "depois": "antes de partir para terminar os estudos no colégio Ward-Belmont,",
+   "motivo": "redação"
+  },
+  {
+   "id": "mary-martin",
+   "onde": "x/0/0",
+   "antes": "Ela foi legalmente casada em 3 de novembro de 1930, na Grace Episcopal Church (Hopkinsville, Kentucky). 10 meses depois,",
+   "depois": "Os dois se casaram em 3 de novembro de 1930, na Grace Episcopal Church, em Hopkinsville, Kentucky. Dez meses depois,",
+   "motivo": "redação; número no início de frase"
+  },
+  {
+   "id": "mary-martin",
+   "onde": "x/0/0",
+   "antes": "Ela estava, no entanto, feliz em começar sua nova vida, mas logo aprendeu que esta vida, como diria mais tarde, não era nada além de \"role playing\".",
+   "depois": "Ainda assim, estava feliz por começar a nova vida, mas logo descobriu que ela, como diria mais tarde, não passava de um faz de conta (\"role playing\").",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "l/0",
+   "antes": "(nascido em 9 de fevereiro de 1945)",
+   "depois": "(nascida em 9 de fevereiro de 1945)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "l/0",
+   "antes": "Ela ganhou notoriedade por seu papel como Allison MacKenzie na novela de televisão Peyton Place e ganhou reconhecimento por seu subsequente casamento de curta duração com Frank Sinatra. Ela alcançou sua carreira inovadora e aclamação internacional como a personagem titular Rosemary no filme de terror psicológico de Roman Polanski, Rosemary's Baby (1968), recebendo indicações para um BAFTA Award e um Globo de Ouro de Melhor Atriz.",
+   "depois": "Ficou conhecida pelo papel de Allison MacKenzie na novela de televisão *Peyton Place* e ganhou ainda mais destaque com seu breve casamento com Frank Sinatra. A consagração internacional veio com o papel-título de Rosemary no filme de terror psicológico *O Bebê de Rosemary* (1968), de Roman Polanski, que lhe valeu indicações ao BAFTA e ao Globo de Ouro de Melhor Atriz.",
+   "motivo": "tradução literal ('carreira inovadora'); título brasileiro (já usado em outros verbetes)"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "l/1",
+   "antes": "Ela recebeu indicações ao Globo de Ouro por seus papéis na Broadway Danny Rose (1984), The Purple Rose of Cairo (1985) e Alice (1990). Ela também atuou em Hannah e suas irmãs (1986), Crimes e contravenções (1989), e Maridos e esposas (1992). Em 1992, Farrow acusou publicamente Allen de abusar sexualmente de sua filha adotiva, Dylan Farrow; Allen, que não foi acusado de um crime, negou a alegação.",
+   "depois": "Recebeu indicações ao Globo de Ouro por seus papéis em *Broadway Danny Rose* (1984), *A Rosa Púrpura do Cairo* (1985) e *Alice* (1990). Também atuou em *Hannah e Suas Irmãs* (1986), *Crimes e Pecados* (1989) e *Maridos e Esposas* (1992). Em 1992, Farrow acusou publicamente Allen de abusar sexualmente da filha adotiva dos dois, Dylan Farrow; Allen, que nunca foi formalmente acusado de crime, negou a acusação.",
+   "motivo": "'na Broadway Danny Rose'; títulos brasileiros (já usados em outros verbetes)"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "l/2",
+   "antes": "Ela também teve papéis de apoio em filmes",
+   "depois": "Também teve papéis coadjuvantes em filmes",
+   "motivo": "redação"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "l/2",
+   "antes": "No palco, ela voltou para a Broadway no Jen Silverman jogar The Roommate (2025) para o qual ela foi nomeada para o Tony Award de Melhor Atriz em uma peça.",
+   "depois": "No teatro, voltou à Broadway na peça *The Roommate* (2025), de Jen Silverman, pela qual foi indicada ao Tony de Melhor Atriz em Peça.",
+   "motivo": "'jogar' (play = peça)"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "x/0/0",
+   "antes": "a terceira filha e filha mais velha do diretor",
+   "depois": "a terceira dos filhos e a mais velha das filhas do diretor",
+   "motivo": "redação"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "x/0/0",
+   "antes": "Ela é uma das sete crianças, com os irmãos mais velhos Michael Damien, Patrick, o irmão mais novo John Charles, e as irmãs mais novas Prudence, Stephanie e Tisa.",
+   "depois": "É uma de sete irmãos: os mais velhos Michael Damien e Patrick, o mais novo John Charles e as irmãs mais novas Prudence, Stephanie e Tisa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "x/0/1",
+   "antes": "Farrow foi criado em Beverly Hills, Califórnia, em uma casa católica rigorosa. Ela era descrita pela família como uma criança excêntrica e imaginativa, e ocasionalmente fazia apresentações com \"punhais de brinquedo e sangue falso\" por passar em ônibus de celebridades. Aos dois anos, ela fez sua estréia no cinema em um pequeno documentário, Ocupações Incomuns: Filme Tot Holiday (1947).",
+   "depois": "Farrow foi criada em Beverly Hills, Califórnia, num lar católico rigoroso. A família a descrevia como uma criança excêntrica e imaginativa, que às vezes fazia encenações com \"punhais de brinquedo e sangue falso\" para os ônibus de turismo que passavam pelas casas dos famosos. Aos dois anos, estreou no cinema num curta documental, *Unusual Occupations: Film Tot Holiday* (1947).",
+   "motivo": "gênero; frase sem sentido; título traduzido literalmente"
+  },
+  {
+   "id": "mia-farrow",
+   "onde": "x/0/1",
+   "antes": "afetando 500 pessoas. Ela foi colocada em uma ala de isolamento por três semanas e depois disse que a experiência \"marcava o fim de sua infância\".",
+   "depois": "que atingiu 500 pessoas. Ficou três semanas numa enfermaria de isolamento e depois disse que a experiência \"marcou o fim de sua infância\".",
+   "motivo": "redação"
+  },
+  {
+   "id": "murders-in-the-rue-morgue",
+   "onde": "l/0",
+   "antes": "Assassinatos na Rua Morgue é um filme de terror americano de 1932 dirigido por Robert Florey, baseado no conto de Edgar Allan Poe de 1841, Os Assassinatos na Rua Morgue. O enredo é sobre o Doutor Mirakle (Bela Lugosi), um artista de carnaval e cientista que sequestra mulheres parisienses para misturar seu sangue com o de seu gorila, Erik. Como seus experimentos falham por causa da qualidade do sangue de suas vítimas, Mirakle se encontra com Camille L'Espanye (Sidney Fox), e a seq estrou e sua mãe (Betty Ross Clarke) foi assassinada, levando a suspeita a cair sobre o noivo de Camille, Pierre Dupin (Leon Waycoff), um estudante de medicina que já se interessou pelos assassinatos anteriores.",
+   "depois": "*Murders in the Rue Morgue* é um filme de terror americano de 1932 dirigido por Robert Florey, baseado no conto *Os Assassinatos na Rua Morgue* (1841), de Edgar Allan Poe. A trama acompanha o doutor Mirakle (Bela Lugosi), cientista e atração de parque de diversões, que sequestra mulheres parisienses para misturar o sangue delas com o de seu gorila, Erik. Como os experimentos fracassam por causa da qualidade do sangue das vítimas, Mirakle se aproxima de Camille L'Espanye (Sidney Fox); ela é sequestrada e a mãe (Betty Ross Clarke) é assassinada, e a suspeita recai sobre o noivo de Camille, Pierre Dupin (Leon Waycoff), estudante de medicina que já vinha se interessando pelos assassinatos anteriores.",
+   "motivo": "palavra partida ('seq estrou'); título literal apresentado como título; redação"
+  },
+  {
+   "id": "murders-in-the-rue-morgue",
+   "onde": "l/1",
+   "antes": "Florey sugeriu adaptar a história de Poe em março de 1930, mas ele só foi anexado depois de ser retirado Frankenstein (1931).",
+   "depois": "Florey sugeriu adaptar o conto de Poe em março de 1930, mas só foi designado para o projeto depois de ser afastado de *Frankenstein* (1931).",
+   "motivo": "frase truncada; 'anexado'"
+  },
+  {
+   "id": "murders-in-the-rue-morgue",
+   "onde": "l/1",
+   "antes": "Florey deixou o projeto mas voltou, discutindo com a Universal sobre elementos como o ajuste de período. Após a produção encerrada em 13 de novembro de 1931, foi trazido de volta à produção por cinco dias de refilmagens e reordenamento de cenas na edição final.",
+   "depois": "Florey deixou o projeto e depois voltou, discutindo com a Universal sobre questões como a ambientação de época. Encerradas as filmagens em 13 de novembro de 1931, o filme voltou à produção para cinco dias de refilmagens, e as cenas foram reordenadas na montagem final.",
+   "motivo": "'ajuste de período'; redação"
+  },
+  {
+   "id": "murders-in-the-rue-morgue",
+   "onde": "l/2",
+   "antes": "e seu amplo lançamento foi censurado em toda a América do Norte. Os autores de Universal Horrors descreveram as resenhas iniciais do filme como \"mais duras\", enquanto as resenhas posteriores de historiadores e revisores de vídeos caseiros eram mornas. O filme levou a outras histórias de Poe sendo adaptadas pela Universal Pictures; também foi o primeiro a ter Lugosi em um papel de cientista louco ou médico, papéis que ele iria reprisar mais tarde em sua carreira de O Gato Negro (1934) para Noiva do Monstro (1955).",
+   "depois": "e, no lançamento geral, sofreu cortes da censura em toda a América do Norte. Os autores do livro *Universal Horrors* descreveram as primeiras críticas como, em geral, duras, enquanto as avaliações posteriores de historiadores e críticos de vídeo doméstico foram mornas. O filme abriu caminho para outras adaptações de Poe pela Universal Pictures; também foi o primeiro a dar a Lugosi o papel de cientista louco ou médico, tipo que ele repetiria mais tarde na carreira, de *The Black Cat* (1934) a *Bride of the Monster* (1955).",
+   "motivo": "'mais duras'; títulos traduzidos literalmente; redação"
+  },
+  {
+   "id": "nancy-kelly",
+   "onde": "l/0",
+   "antes": "Uma atriz e modelo infantil, ela era um membro do elenco de repertório da CBS Radio The March of Time, e apareceu em vários filmes no final dos anos 1920. Ela se tornou uma das principais mulheres ao retornar à tela no final dos anos 1930, ainda na adolescência, e fez duas dúzias de filmes entre 1938 e 1946, incluindo retratando o interesse amoroso de Tyrone Power no clássico Jesse James (1939), que também contou com Henry Fonda, e jogando ao lado de Spencer Tracy em Stanley e Livingstone, mais tarde naquele mesmo ano. Depois de se voltar para o palco no final dos anos 1940, ela teve seu maior sucesso em um papel de personagem, a mãe perturbada em The Bad Seed, recebendo um Tony Award de Melhor Atriz em uma peça para a produção de 1955 e uma indicação ao Oscar de Melhor Atriz para a adaptação cinematográfica de 1956, seu último papel no cinema. Kelly trabalhou regularmente na televisão até 1963, depois assumiu o papel de Martha na produção original da Broadway de Who's Afraid of Virginia Woolf? por vários meses. Ela voltou para a televisão para um punhado de aparições em meados dos anos 1970.",
+   "depois": "Atriz e modelo na infância, fez parte do elenco fixo do programa *The March of Time*, da rádio CBS, e apareceu em vários filmes no fim dos anos 1920. Voltou às telas no fim dos anos 1930, ainda adolescente, como protagonista, e fez duas dúzias de filmes entre 1938 e 1946, entre eles o clássico *Jesse James* (1939), no papel do interesse amoroso de Tyrone Power, com Henry Fonda no elenco, e *Stanley and Livingstone*, no mesmo ano, ao lado de Spencer Tracy. Depois de se dedicar ao teatro no fim dos anos 1940, teve seu maior sucesso como atriz de composição, no papel da mãe atormentada de *The Bad Seed*, que lhe valeu o Tony de Melhor Atriz em Peça pela montagem de 1955 e uma indicação ao Oscar de Melhor Atriz pela versão de cinema de 1956, seu último filme. Kelly trabalhou regularmente na televisão até 1963 e depois assumiu, por vários meses, o papel de Martha na montagem original da Broadway de *Quem Tem Medo de Virginia Woolf?*. Voltou à televisão para algumas aparições em meados dos anos 1970.",
+   "motivo": "'jogando' (playing); 'principais mulheres' (leading lady); redação"
+  },
+  {
+   "id": "nancy-kelly",
+   "onde": "f/Obras notáveis",
+   "antes": "Jesse James, Uma Noite nos Trópicos, Mistério do Deserto de Tarzan, A Semente Ruim, Quem Tem Medo de Virginia Woolf?",
+   "depois": "Jesse James, One Night in the Tropics, Tarzan's Desert Mystery, The Bad Seed, Quem Tem Medo de Virginia Woolf?",
+   "motivo": "títulos traduzidos literalmente (sem título brasileiro confirmado)"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/0",
+   "antes": "ela tem consistentemente classificado entre as atrizes mais bem pagas do mundo desde o final dos anos 1990. Seus prêmios incluem um Oscar, um Ator, um Oscar da Academia Britânica, seis Globos de Ouro, dois Primetime Emmy Awards e uma Copa Volpi.",
+   "depois": "figura com regularidade entre as atrizes mais bem pagas do mundo desde o fim dos anos 1990. Entre seus prêmios estão um Oscar, um prêmio do Sindicato dos Atores (Actor Award), um BAFTA, seis Globos de Ouro, dois Emmys do horário nobre e uma Copa Volpi.",
+   "motivo": "'um Ator' (Actor Award); 'Oscar da Academia Britânica' (BAFTA)"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/1",
+   "antes": "Em 1989, seu avanço veio com papéis principais em Dead Calm e na minissérie Bangkok Hilton. Ela ganhou proeminência internacional com um papel de apoio em Dias de Trovão (1990), seguido por papéis principais em Longe e Longe (1992), Para Morrer (1995), Batman Forever (1995), Magia Prática (1998), e Olhos Bem Fechados (1999). Kidman ganhou indicações ao Oscar por suas performances em Moulin Rouge! (2001), Rabbit Hole (2010), Lion (2016), e Ser o Ricardos (2021).",
+   "depois": "Em 1989, ganhou projeção com papéis principais no filme *Dead Calm* e na minissérie *Bangkok Hilton*. A fama internacional veio com um papel coadjuvante em *Dias de Trovão* (1990), seguido de papéis principais em *Far and Away* (1992), *To Die For* (1995), *Batman Forever* (1995), *Practical Magic* (1998) e *De Olhos Bem Fechados* (1999). Kidman foi indicada ao Oscar por suas atuações em *Moulin Rouge!* (2001), *Rabbit Hole* (2010), *Lion* (2016) e *Being the Ricardos* (2021).",
+   "motivo": "títulos inventados ('Longe e Longe', 'Para Morrer', 'Magia Prática', 'Ser o Ricardos'); título brasileiro de Eyes Wide Shut (já usado em outro verbete)"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/1",
+   "antes": "Ela também estrelou em filmes aclamados como",
+   "depois": "Também estrelou filmes aclamados como",
+   "motivo": "redação"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/1",
+   "antes": "e Babygirl (2024), o último dos quais ganhou a Copa Volpi de Melhor Atriz.",
+   "depois": "e Babygirl (2024), pelo último dos quais ganhou a Copa Volpi de Melhor Atriz.",
+   "motivo": "o prêmio foi para ela, não para o filme"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/2",
+   "antes": "pela qual ela ganhou o Primetime Emmy Awards de Melhor Série Limitada e Melhor Atriz Principal em Série Limitada ou Filme.",
+   "depois": "que lhe valeu os Emmys de Melhor Série Limitada e de Melhor Atriz em Série Limitada ou Filme para TV.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/3",
+   "antes": "Kidman tem servido como embaixadora da boa vontade para a UNICEF desde 1994 e da ONU Mulheres desde 2006. Ela foi nomeada Companion da Ordem da Austrália em 2006.",
+   "depois": "Kidman é embaixadora da boa vontade do UNICEF desde 1994 e da ONU Mulheres desde 2006. Foi nomeada Companheira da Ordem da Austrália em 2006.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "l/3",
+   "antes": "uma das maiores atrizes do século XXI",
+   "depois": "uma das maiores atrizes do século 21",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "nicole-kidman",
+   "onde": "f/Altura",
+   "antes": "5'11\"",
+   "depois": "1,80 m",
+   "motivo": "unidade"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "key-largo",
+  "king-of-the-carnival",
+  "lactantius",
+  "laszlo-moholy-nagy",
+  "laura-la-plante",
+  "lee-tracy",
+  "leon-errol",
+  "love-affair",
+  "lumsden-hare",
+  "lust-for-life",
+  "lyceum-classical",
+  "madge-kennedy",
+  "madonna-art",
+  "maenad",
+  "magnus-maximus",
+  "margia-dean",
+  "marie-prevost",
+  "marie-windsor",
+  "marnie",
+  "mary-brian",
+  "mary-martin",
+  "mia-farrow",
+  "murders-in-the-rue-morgue",
+  "nancy-kelly",
+  "nicole-kidman"
+ ]
+}

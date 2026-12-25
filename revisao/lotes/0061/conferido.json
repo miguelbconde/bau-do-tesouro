@@ -1,0 +1,833 @@
+{
+ "edicoes": [
+  {
+   "id": "ian-keith",
+   "onde": "l/0",
+   "antes": "Ele era um ator veterano do palco, e apareceu em uma variedade de papéis de filmes coloridos durante a era silenciosa.",
+   "depois": "Veterano do teatro, fez papéis variados e pitorescos no cinema mudo.",
+   "motivo": "tradução literal (colorful, silent era)"
+  },
+  {
+   "id": "ian-keith",
+   "onde": "x/0/0",
+   "antes": "e tocou Hamlet em uma produção escolar",
+   "depois": "e interpretou Hamlet numa montagem da escola",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ian-keith",
+   "onde": "x/1/0",
+   "antes": "Keith foi casado quatro vezes: Blanche Yurka (1922 - 1926) Ethel Clayton (1928 - 1931) Fern Andra (m. em 1932 e novamente em 1934, quando a legalidade da primeira cerimônia foi questionada; divorciado; em 1938 Andra casou novamente) Hildegarde Pabst (1936 - 1960 [sua morte])",
+   "depois": "Keith foi casado quatro vezes: com Blanche Yurka (1922–1926), Ethel Clayton (1928–1931), Fern Andra (casaram-se em 1932 e de novo em 1934, quando a validade da primeira cerimônia foi questionada; depois se divorciaram) e Hildegarde Pabst (de 1936 até a morte dele, em 1960).",
+   "motivo": "lista despejada; trecho confuso sobre novo casamento de Andra cortado"
+  },
+  {
+   "id": "imitation-of-life",
+   "onde": "l/0",
+   "antes": "foi aumentado por oito escritores adicionais não creditados",
+   "depois": "recebeu contribuições de outros oito roteiristas não creditados",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "imitation-of-life",
+   "onde": "l/1",
+   "antes": "Em 2005, Imitation of Life foi selecionada para preservação no Registro Nacional de Cinema dos Estados Unidos sendo considerada",
+   "depois": "Em 2005, Imitação da Vida foi selecionado para preservação no Registro Nacional de Cinema dos Estados Unidos, por ser considerado",
+   "motivo": "concordância; título coerente com o 1º parágrafo"
+  },
+  {
+   "id": "imitation-of-life",
+   "onde": "l/1",
+   "antes": "Também foi nomeado pela Time em 2007 como um dos \"25 filmes mais importantes na corrida\". Foi indicado para Melhor Filme, Melhor Diretor Assistente e Melhor Gravação de Som no 7o Oscar.",
+   "depois": "Em 2007, a revista Time o incluiu entre os \"25 filmes mais importantes sobre a questão racial\". Foi indicado aos Oscars de Melhor Filme, Melhor Assistente de Direção e Melhor Som na 7.ª cerimônia do prêmio.",
+   "motivo": "'na corrida' = on race; '7o'"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "l/0",
+   "antes": "Irene Frances Rich (Luther, 13 de outubro de 1891 22 de abril de 1988) foi uma atriz americana que trabalhou em filmes mudos, talkies e rádio.",
+   "depois": "Irene Rich (nascida Irene Frances Luther; 13 de outubro de 1891 – 22 de abril de 1988) foi uma atriz americana que trabalhou no cinema mudo, no cinema falado e no rádio.",
+   "motivo": "nome de nascimento mal posto; datas grudadas; 'talkies'"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "x/0/0",
+   "antes": "depois que seus pais falaram sobre mandá-la para o internato. O casal teve um filho, Irene Frances Luther Deffenbaugh, que mais tarde adotou o sobrenome de seu padrasto e foi atriz",
+   "depois": "depois que os pais falaram em mandá-la para um internato. O casal teve uma filha, Irene Frances Luther Deffenbaugh, que mais tarde adotou o sobrenome do padrasto e foi atriz",
+   "motivo": "gênero (filha)"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "x/0/0",
+   "antes": "antes de se tornar uma notável escultora",
+   "depois": "antes de se tornar uma escultora de destaque",
+   "motivo": "fluência"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "x/1/0",
+   "antes": "e lidou com a transação de William Wrigley Jr. comprando a Ilha Catalina em 1919. Rich e Blankenhorn separaram-se pelo menos três vezes no verão e outono de 1931, pediram o divórcio em 30 de outubro de 1931, divorciaram-se em novembro.",
+   "depois": "e intermediou a compra da Ilha Catalina por William Wrigley Jr. em 1919. Rich e Blankenhorn se separaram pelo menos três vezes no verão e no outono de 1931, pediram o divórcio em 30 de outubro de 1931 e se divorciaram em novembro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "x/2/0",
+   "antes": "Rich foi casado quatro vezes",
+   "depois": "Rich foi casada quatro vezes",
+   "motivo": "gênero"
+  },
+  {
+   "id": "irene-rich",
+   "onde": "x/2/0",
+   "antes": "O casal comprou um rancho de abacate",
+   "depois": "O casal comprou uma fazenda de abacates",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "irving-pichel",
+   "onde": "l/0",
+   "antes": "que ganhou aclamação tanto como ator e diretor em sua carreira em Hollywood.",
+   "depois": "aclamado em Hollywood tanto como ator quanto como diretor.",
+   "motivo": "construção"
+  },
+  {
+   "id": "irving-pichel",
+   "onde": "x/0/0",
+   "antes": "Ele frequentou a escola central de Pittsburgh com George S. Kaufman.",
+   "depois": "Estudou na Central High School de Pittsburgh com George S. Kaufman.",
+   "motivo": "nome da escola"
+  },
+  {
+   "id": "irving-pichel",
+   "onde": "x/0/0",
+   "antes": "e foi imediatamente ao teatro. Ele teve um papel de janeiro a maio de 1915",
+   "depois": "e logo foi trabalhar no teatro. De janeiro a maio de 1915 teve um papel",
+   "motivo": "fluência"
+  },
+  {
+   "id": "isthmus-of-corinth",
+   "onde": "l/0",
+   "antes": "O istmo de Corinto (em grego: é é é) é a estreita ponte terrestre que liga a península do Peloponeso com o resto do continente da Grécia, perto da cidade de Corinto. O vasto istmo era conhecido no mundo antigo como o marco que separava o Peloponeso da Grécia continental. No primeiro século dC, o geógrafo Strabo notou uma estela no istmo de Corinto, que tinha duas inscrições. Um para o Oriente, ou seja, para Megara, lendo: \"Aqui não está Peloponeso, mas Ionia\" e o outro para o Ocidente, ou seja, para o Peloponeso: \"Aqui está Peloponeso, não Ionia\"; Plutarco atribuiu a ereção da estela ao herói ático Teseu, a caminho de Atenas.",
+   "depois": "O istmo de Corinto é a estreita faixa de terra que liga a península do Peloponeso ao resto da Grécia continental, perto da cidade de Corinto. No mundo antigo, o istmo era conhecido como o marco que separava o Peloponeso da Grécia continental. No século 1 d.C., o geógrafo Estrabão registrou no istmo uma estela com duas inscrições. Uma, voltada para leste, isto é, para Mégara, dizia: \"Aqui não é o Peloponeso, mas a Jônia\"; a outra, voltada para oeste, isto é, para o Peloponeso: \"Aqui é o Peloponeso, não a Jônia\". Plutarco atribuiu a construção da estela ao herói ateniense Teseu, a caminho de Atenas.",
+   "motivo": "lixo 'é é é'; nomes portugueses; tradução literal"
+  },
+  {
+   "id": "isthmus-of-corinth",
+   "onde": "l/1",
+   "antes": "Também uma ponte de emergência militar está localizada no extremo oeste do canal.",
+   "depois": "Há ainda uma ponte militar de emergência no extremo oeste do canal.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "isthmus-of-corinth",
+   "onde": "x/0/0",
+   "antes": "Perto do canal corre uma antiga pista de pedra, os Diolkos, uma vez usado para arrastar navios por terra. Há grandes preocupações sobre a preservação deste caminho.",
+   "depois": "Perto do canal passa o Diolkos, antiga pista de pedra usada outrora para arrastar navios por terra. Há grande preocupação com a preservação desse caminho.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "jack-oakie",
+   "onde": "x/0/0",
+   "antes": "Oakie trabalhou como corredor em Wall Street",
+   "depois": "Oakie trabalhou como mensageiro em Wall Street",
+   "motivo": "falso cognato (runner)"
+  },
+  {
+   "id": "jack-oakie",
+   "onde": "x/0/0",
+   "antes": "Enquanto em Nova York, ele também começou a aparecer no teatro amador como um mime e um comediante, finalmente fazendo sua estréia profissional na Broadway em 1923 como um coro menino em uma produção de Little Nellie Kelly por George M. Cohan.",
+   "depois": "Em Nova York, começou também a se apresentar no teatro amador como mímico e comediante, até estrear profissionalmente na Broadway em 1923, como corista numa montagem de Little Nellie Kelly, de George M. Cohan.",
+   "motivo": "tradução literal | conferente: 'chorus boy' = corista"
+  },
+  {
+   "id": "jack-oakie",
+   "onde": "x/1/0",
+   "antes": "Não sendo limitado por um contrato de estúdio de cinema, Oakie se ramificou em rádio e teve sua própria série de rádio de comédia musical da CBS",
+   "depois": "Sem estar preso a contrato com um estúdio de cinema, Oakie passou também ao rádio e teve seu próprio programa de comédia musical na CBS",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jack-oakie",
+   "onde": "x/2/0",
+   "antes": "quando Venita recebeu um decreto de divórcio. Eles se reconciliaram, mas finalmente se divorciaram em 1944.",
+   "depois": "quando Venita obteve o divórcio. Os dois se reconciliaram, mas acabaram se divorciando em 1944.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "james-whitmore",
+   "onde": "l/0",
+   "antes": "Ele foi indicado para dois Oscars, Melhor Ator Coadjuvante para Battleground (1949) e Melhor Ator para Give'em Hell, Harry! (1975).",
+   "depois": "Foi indicado a dois Oscars: o de Melhor Ator Coadjuvante, por Battleground (1949), e o de Melhor Ator, por Give 'em Hell, Harry! (1975).",
+   "motivo": "grafia do título; construção"
+  },
+  {
+   "id": "james-whitmore",
+   "onde": "x/0/0",
+   "antes": "um funcionário da comissão do parque.",
+   "depois": "funcionário de uma comissão de parques.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "james-whitmore",
+   "onde": "x/0/0",
+   "antes": "com uma bolsa de futebol. Ele estudou no Yale College, mas teve que parar de jogar futebol depois de ferir gravemente os joelhos.",
+   "depois": "com uma bolsa de atleta de futebol americano. Estudou no Yale College, mas teve de parar de jogar depois de ferir gravemente os joelhos.",
+   "motivo": "football = futebol americano"
+  },
+  {
+   "id": "james-whitmore",
+   "onde": "f/Cônjuge",
+   "antes": "Nancy Mygatt,, Audra Lindley",
+   "depois": "Nancy Mygatt, Audra Lindley",
+   "motivo": "vírgula dupla"
+  },
+  {
+   "id": "jane-darwell",
+   "onde": "l/0",
+   "antes": "15 de outubro de 1879 13 de agosto de 1967",
+   "depois": "15 de outubro de 1879 – 13 de agosto de 1967",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "jane-darwell",
+   "onde": "l/0",
+   "antes": "Darwell é talvez mais lembrado por seu retrato pungente da matriarca e líder da família Joad na adaptação cinematográfica de John Steinbeck, As Vinhas da Ira, pelo qual ela recebeu",
+   "depois": "Darwell é talvez mais lembrada por seu retrato comovente da matriarca e líder da família Joad na adaptação para o cinema de As Vinhas da Ira, de John Steinbeck, pelo qual recebeu",
+   "motivo": "gênero; construção"
+  },
+  {
+   "id": "jane-darwell",
+   "onde": "x/0/0",
+   "antes": "Nascido de William Robert Woodard, presidente da ferrovia Louisville Southern, e Ellen Booth Woodard em Palmyra, Missouri, Darwell originalmente pretendia se tornar um cavaleiro de circo, depois uma cantora de ópera. O pai dela, no entanto, se opôs a esses planos de carreira, então ela se comprometeu tornando-se atriz, mudando seu nome para Darwell para evitar manchar o nome da família.",
+   "depois": "Filha de William Robert Woodard, presidente da ferrovia Louisville Southern, e de Ellen Booth Woodard, Darwell nasceu em Palmyra, Missouri. Primeiro quis ser amazona de circo, depois cantora de ópera. O pai se opôs a esses planos, e ela chegou a um meio-termo: tornou-se atriz e adotou o nome Darwell para não manchar o nome da família.",
+   "motivo": "gênero; 'se comprometeu' (compromised)"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "l/0",
+   "antes": "Hans Peter Wilhelm Arp (Berlim, 16 de setembro de 1886 Paris, 7 de junho de 1966), mais conhecido como Jean Arp em inglês, foi um escultor, pintor e poeta franco-alemão. Ele era conhecido como Dadaista e artista abstrato.",
+   "depois": "Hans Peter Wilhelm Arp (Estrasburgo, 16 de setembro de 1886 – Basileia, 7 de junho de 1966), conhecido como Jean Arp, foi um escultor, pintor e poeta franco-alemão, um dos nomes do dadaísmo e da arte abstrata.",
+   "motivo": "locais errados (ficha e texto: Estrasburgo e Basileia); 'em inglês'"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/0/0",
+   "antes": "ARP nasceu",
+   "depois": "Arp nasceu",
+   "motivo": "caixa"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/0/0",
+   "antes": "em Estrasburgo durante o período, entre a Guerra Franco-Prussiana",
+   "depois": "em Estrasburgo no período entre a Guerra Franco-Prussiana",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/0/0",
+   "antes": "Quando eles voltaram para a França no final da Primeira Guerra Mundial",
+   "depois": "Quando a Alsácia voltou à França, no fim da Primeira Guerra Mundial",
+   "motivo": "sujeito errado"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/0/0",
+   "antes": "embora ele continuasse se referindo a si mesmo como \"Hans\" quando ele falava alemão.",
+   "depois": "embora continuasse a se chamar \"Hans\" quando falava alemão.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/1/0",
+   "antes": "é Dada é Em 1904,",
+   "depois": "Em 1904,",
+   "motivo": "lixo"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/1/0",
+   "antes": "onde frequentou a Academia Julian. Arp foi um membro fundador da primeira aliança de arte moderna na Suíça Moderne Bund em Lucerna em 1911, participando de suas exposições de 1911 a 1913.",
+   "depois": "onde frequentou a Académie Julian. Em 1911, Arp foi um dos fundadores da Moderne Bund, a primeira associação de arte moderna da Suíça, em Lucerna, e participou de suas exposições de 1911 a 1913.",
+   "motivo": "construção"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "x/2/0",
+   "antes": "Em 1931, ele rompeu com o movimento surrealista para fundar a Abstraction-Création, trabalhando com o grupo baseado em Paris Abstraction-Création e o periódico Transition.",
+   "depois": "Em 1931, rompeu com o movimento surrealista para fundar o grupo Abstraction-Création, sediado em Paris, e colaborou com a revista Transition.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "jean-arp",
+   "onde": "f/Cônjuge",
+   "antes": "Sophie Taeuber-Arp,, Marguerite Arp-Hagenbach",
+   "depois": "Sophie Taeuber-Arp, Marguerite Arp-Hagenbach",
+   "motivo": "vírgula dupla"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "l/0",
+   "antes": "Jean Negulesco (nascido Ioan Negulescu; - 18 de julho de 1993)",
+   "depois": "Jean Negulesco (nascido Ioan Negulescu; 1900 – 18 de julho de 1993)",
+   "motivo": "data faltando (ano conforme en e pt.wikipedia; o dia diverge entre as fontes)"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "l/0",
+   "antes": "Ele ganhou notoriedade por seus filmes noir e mais tarde fez filmes notáveis como",
+   "depois": "Ganhou fama com seus filmes noir e mais tarde fez filmes de destaque como",
+   "motivo": "fluência"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "l/1",
+   "antes": "Ele foi chamado de \"o primeiro mestre de CinemaScope\".",
+   "depois": "Foi chamado de \"o primeiro mestre do CinemaScope\".",
+   "motivo": "preposição"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "x/0/0",
+   "antes": "frequentou a Carol I High School. Quando ele tinha 15 anos, ele estava trabalhando em um hospital militar durante a Primeira Guerra Mundial. George Enescu, o compositor romeno, veio tocar violino para a guerra ferido; Negulesco desenhou um retrato dele, e Enesco comprou.",
+   "depois": "estudou no Liceu Carol I. Aos 15 anos, durante a Primeira Guerra Mundial, trabalhava num hospital militar. George Enescu, o compositor romeno, foi tocar violino para os feridos de guerra; Negulesco desenhou um retrato dele, e Enescu o comprou.",
+   "motivo": "tradução literal; grafia"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "x/1/0",
+   "antes": "Ele foi deixado por sua esposa de 47 anos, ex-modelo e atriz de cinema Dusty Anderson.",
+   "depois": "Deixou viúva a ex-modelo e atriz de cinema Dusty Anderson, com quem foi casado por 47 anos.",
+   "motivo": "sentido invertido (survived by)"
+  },
+  {
+   "id": "jean-negulesco",
+   "onde": "f/Morte",
+   "antes": "18 de julho de 1993 (aged 93)",
+   "depois": "18 de julho de 1993 (93 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "jeanne-crain",
+   "onde": "l/0",
+   "antes": "e The Joker Is Wild57.",
+   "depois": "e The Joker Is Wild (1957).",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "jeanne-crain",
+   "onde": "f/Conhecido por",
+   "antes": "Pinky No entanto, Darling State Fair deixá-la para o céu Margie uma carta para três esposas",
+   "depois": "Pinky, In the Meantime, Darling, State Fair, Leave Her to Heaven, Margie, A Letter to Three Wives",
+   "motivo": "títulos traduzidos literalmente e sem separação"
+  },
+  {
+   "id": "jim-backus",
+   "onde": "l/0",
+   "antes": "a voz do personagem de desenho míope Sr. Magoo, o rico Hubert Updike III na versão de rádio de The Alan Young Show, e o marido do personagem Joan Davis (um juiz da corte doméstica) na série I Married Joan. Ele também estrelou seu próprio show de uma temporada,",
+   "depois": "a voz do míope Mr. Magoo, personagem de desenho animado, o ricaço Hubert Updike III na versão de rádio de The Alan Young Show e o marido (um juiz de vara de família) da personagem de Joan Davis na série I Married Joan. Também estrelou seu próprio programa, que durou uma temporada,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jim-backus",
+   "onde": "l/1",
+   "antes": "Um ávido jogador de golfe, Backus fez o corte de 36 buracos no torneio Bing Crosby Pro-Am de 1964. Ele foi introduzido na Calçada da Fama de Hollywood em 1960.",
+   "depois": "Golfista entusiasmado, Backus passou do corte após 36 buracos no torneio Bing Crosby Pro-Am de 1964. Ganhou uma estrela na Calçada da Fama de Hollywood em 1960.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jim-backus",
+   "onde": "f/Conhecido por",
+   "antes": "Rebelde da Ilha de Gilligan sem causa Sr. Magoo",
+   "depois": "Gilligan's Island, Rebel Without a Cause, Mr. Magoo",
+   "motivo": "títulos embaralhados"
+  },
+  {
+   "id": "joan-leslie",
+   "onde": "l/0",
+   "antes": "foi uma atriz e vaudevilliana americana, que durante a Era de Ouro de Hollywood, apareceu",
+   "depois": "foi uma atriz e artista de vaudeville americana que, durante a Era de Ouro de Hollywood, apareceu",
+   "motivo": "anglicismo; vírgula"
+  },
+  {
+   "id": "joan-leslie",
+   "onde": "x/0/0",
+   "antes": "a criança mais nova de sua família. O pai dela era um funcionário do banco.",
+   "depois": "a caçula da família. O pai era bancário.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "joan-leslie",
+   "onde": "x/1/0",
+   "antes": "Ela recebeu um contrato de seis meses com o estúdio, ganhando US$ 200 por semana. Enquanto trabalhava no estúdio, ela frequentou a MGM's Little Red Schoolhouse",
+   "depois": "Ganhou um contrato de seis meses com o estúdio, a US$ 200 por semana. Enquanto trabalhava lá, frequentou a escolinha da MGM, a Little Red Schoolhouse,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "joan-leslie",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, vaudevillian",
+   "depois": "Atriz, artista de vaudeville",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "joan-leslie",
+   "onde": "f/Conhecido por",
+   "antes": "Alta Sierra, Sargento York, Yankee Doodle Dandy",
+   "depois": "High Sierra, Sergeant York, Yankee Doodle Dandy",
+   "motivo": "título traduzido literalmente; coerência com o texto"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "l/0",
+   "antes": "John Cromwell (nascido em 23 de dezembro de 1886 - 26 de setembro de 1979)",
+   "depois": "John Cromwell (23 de dezembro de 1886 – 26 de setembro de 1979)",
+   "motivo": "construção"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "l/0",
+   "antes": "Seus filmes se estenderam pelos primeiros dias do som para filmar noir no início dos anos 1950, quando sua carreira de diretor foi quase encerrada pela lista negra de Hollywood.",
+   "depois": "Seus filmes vão dos primeiros anos do cinema sonoro ao filme noir do início dos anos 1950, quando sua carreira de diretor quase foi encerrada pela lista negra de Hollywood.",
+   "motivo": "'para filmar noir' sem sentido"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "x/0/0",
+   "antes": "de uma família anglo-escocesa, executivos da indústria siderúrgica. Cromwell se formou no ensino médio privado na Academia Militar Howe em 1905, mas nunca estudou no ensino superior.",
+   "depois": "numa família de origem anglo-escocesa de executivos da siderurgia. Concluiu o ensino médio em 1905 na Howe Military Academy, escola particular, mas nunca fez curso superior.",
+   "motivo": "construção"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "x/1/0",
+   "antes": "Ao deixar a escola, Cromwell imediatamente começou sua carreira de palco em turnê com empresas de ações em Chicago, em seguida, fez o seu caminho para Nova York em seus 20 anos. Anunciado como Elwood Dager em sua juventude,",
+   "depois": "Ao deixar a escola, Cromwell começou logo a carreira no palco, em turnês com companhias de repertório em Chicago, e chegou a Nova York com vinte e poucos anos. Apresentado como Elwood Dager na juventude,",
+   "motivo": "tradução literal (stock companies)"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "f/Cônjuge",
+   "antes": "Alice Lindahl (m. 19??; died 1918) Marie Goff Kay Johnson Ruth Nelson",
+   "depois": "Alice Lindahl, Marie Goff, Kay Johnson, Ruth Nelson",
+   "motivo": "lixo e inglês"
+  },
+  {
+   "id": "john-derek",
+   "onde": "x/1/0",
+   "antes": "com pequenos papéis nas fotos de Selznick desde que você foi embora (1944) e eu estarei vendo você (1944).",
+   "depois": "com pequenos papéis nos filmes de Selznick Since You Went Away (1944) e I'll Be Seeing You (1944).",
+   "motivo": "títulos traduzidos literalmente ('fotos' = pictures)"
+  },
+  {
+   "id": "john-ireland",
+   "onde": "l/0",
+   "antes": "por seus papéis coadjuvantes em vários filmes ocidentais de alto perfil, incluindo My Darling Clementine (1946), Red River (1948), Vengeance Valley (1951) e Gunfight no OK Corral (1957).",
+   "depois": "por seus papéis coadjuvantes em vários faroestes de destaque, como My Darling Clementine (1946), Red River (1948), Vengeance Valley (1951) e Gunfight at the O.K. Corral (1957).",
+   "motivo": "'filmes ocidentais'; título misturado"
+  },
+  {
+   "id": "john-ireland",
+   "onde": "l/1",
+   "antes": "Outros papéis no cinema da Irlanda incluem A Walk in the Sun (1945), Joan Of Arc (1948), Spartacus (1960), 55 Days at Pequim (1963), A Queda do Império Romano (1964), Os Aventureiros (1970), e Adeus, Meu Adorável (1975). Ele também apareceu em muitas séries de televisão, nomeadamente The Cheaters (1960-1962). No final dos anos 1960 e 1970, ele trabalhou no cinema italiano, incluindo o Spaghetti Westerns Run, Man, Run (1968),",
+   "depois": "Entre seus outros papéis no cinema estão A Walk in the Sun (1945), Joan of Arc (1948), Spartacus (1960), 55 Days at Peking (1963), A Queda do Império Romano (1964), The Adventurers (1970) e Farewell, My Lovely (1975). Também apareceu em muitas séries de televisão, como The Cheaters (1960-1962). No fim dos anos 1960 e nos anos 1970, trabalhou no cinema italiano, em filmes como o western spaghetti Run, Man, Run (1968),",
+   "motivo": "'Irlanda' = sobrenome Ireland; títulos traduzidos literalmente"
+  },
+  {
+   "id": "john-ireland",
+   "onde": "l/2",
+   "antes": "Em 1960, a Irlanda foi presenteada com uma estrela",
+   "depois": "Em 1960, Ireland recebeu uma estrela",
+   "motivo": "sobrenome traduzido como país"
+  },
+  {
+   "id": "joseph-calleia",
+   "onde": "l/1",
+   "antes": "mas ele lutou contra o typecast e criou uma sucessão de personagens misteriosas e sombrias, com humor em filmes como",
+   "depois": "mas lutou para não ficar preso a um só tipo de papel e criou uma série de personagens misteriosos e sombrios, com toques de humor, em filmes como",
+   "motivo": "inglês solto; concordância"
+  },
+  {
+   "id": "joseph-calleia",
+   "onde": "l/1",
+   "antes": "Calleia liderou a organização de ajuda à guerra de Malta nos Estados Unidos, e fez uma turnê para a USO",
+   "depois": "Calleia dirigiu nos Estados Unidos a organização de ajuda de guerra a Malta e fez turnês com a USO",
+   "motivo": "tradução literal | conferente: 'com a USO' para concordar com o resto da frase ('e o Comitê...')"
+  },
+  {
+   "id": "joseph-calleia",
+   "onde": "l/1",
+   "antes": "e estrelou a estréia de 1948 em Londres da peça vencedora do prêmio Tony de Arthur Miller, All My Sons.",
+   "depois": "e estrelou a primeira montagem londrina, em 1948, de All My Sons, peça de Arthur Miller premiada com o Tony.",
+   "motivo": "construção"
+  },
+  {
+   "id": "joseph-calleia",
+   "onde": "f/Local de nascimento",
+   "antes": "Notábile, Colônia da Coroa de Malta",
+   "depois": "Mdina (Notabile), Colônia da Coroa de Malta",
+   "motivo": "grafia"
+  },
+  {
+   "id": "joseph-calleia",
+   "onde": "f/Cônjuge",
+   "antes": "Eleanor Vassallo (married 1929–1967)",
+   "depois": "Eleanor Vassallo (casados de 1929 a 1967)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "kenneth-harlan",
+   "onde": "l/0",
+   "antes": "interpretando principalmente pistas românticas ou papéis de aventureiros. Sua carreira se estendeu para a era do cinema de som, mas durante esse período ele raramente comandava papéis de protagonista, e se tornou principalmente um ator coadjuvante ou personagem.",
+   "depois": "sobretudo em papéis de galã romântico ou de aventureiro. Sua carreira se estendeu ao cinema sonoro, mas nessa fase ele raramente conseguia papéis de protagonista e passou a atuar principalmente como coadjuvante ou ator de caráter.",
+   "motivo": "'pistas' = leads"
+  },
+  {
+   "id": "kenneth-harlan",
+   "onde": "x/0/0",
+   "antes": "(irmão do ator, Otis Harlan)",
+   "depois": "(irmão do ator Otis Harlan)",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "kenneth-harlan",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "keye-luke",
+   "onde": "l/0",
+   "antes": "foi um ator e artista visual chinês. Ele foi o primeiro jogador de contrato chinês-americano assinado pela RKO,",
+   "depois": "foi um ator e artista plástico americano nascido na China. Foi o primeiro ator sino-americano contratado pela RKO,",
+   "motivo": "base: Chinese-born American; 'jogador de contrato'"
+  },
+  {
+   "id": "keye-luke",
+   "onde": "l/1",
+   "antes": "Luke retratou Lee Chan, o \"Filho Número Um\" nos filmes de Charlie Chan, o Kato original nos seriados de filmes de Green Hornet (1939-1941), a voz de Brak na série de televisão animada Space Ghost cartoons (1966-1967), o mentor de Kwai Chang Caine, Mestre Po na série de televisão Kung Fu (1972-1975), e Mr.",
+   "depois": "Luke interpretou Lee Chan, o \"Filho Número Um\", nos filmes de Charlie Chan; o Kato original nos seriados de cinema de Green Hornet (1939-1941); a voz de Brak na série animada Space Ghost (1966-1967); Mestre Po, mentor de Kwai Chang Caine, na série de televisão Kung Fu (1972-1975); e o sr. Wing em Gremlins (1984) e na continuação, Gremlins 2: The New Batch (1990).",
+   "motivo": "frase cortada completada pela base"
+  },
+  {
+   "id": "keye-luke",
+   "onde": "x/0/0",
+   "antes": "Luke casou com sua esposa Ethel Davis em 1942, que o predecessou em 1979. Eles tiveram um filho.",
+   "depois": "Luke casou-se com Ethel Davis em 1942; ela morreu antes dele, em 1979. Tiveram um filho.",
+   "motivo": "'predecessou' inexistente"
+  },
+  {
+   "id": "kings-row",
+   "onde": "l/1",
+   "antes": "e adaptado por Casey Robinson de um best-seller de 1940 de mesmo nome de Henry Bellamann.",
+   "depois": "e adaptado por Casey Robinson do romance homônimo de Henry Bellamann, best-seller de 1940.",
+   "motivo": "construção"
+  },
+  {
+   "id": "kings-row",
+   "onde": "l/1",
+   "antes": "O elenco de apoio apresenta Charles Coburn",
+   "depois": "No elenco de apoio estão Charles Coburn",
+   "motivo": "fluência"
+  },
+  {
+   "id": "kings-row",
+   "onde": "f/Produção",
+   "antes": "Hal B. Wallis (executive producer)",
+   "depois": "Hal B. Wallis (produtor executivo)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "kings-row",
+   "onde": "f/Elenco",
+   "antes": "Ann Sheridan Robert Cummings Ronald Reagan Betty Field Charles Coburn Claude Rains Judith Anderson Maria Ouspenskaya",
+   "depois": "Ann Sheridan, Robert Cummings, Ronald Reagan, Betty Field, Charles Coburn, Claude Rains, Judith Anderson, Maria Ouspenskaya",
+   "motivo": "separação"
+  },
+  {
+   "id": "kylix",
+   "onde": "l/0",
+   "antes": "um kylix (também escrito cylix,: kylikes) é o tipo mais comum de copo no período, geralmente associado ao consumo de vinho. O copo geralmente consiste em uma base arredondada e um caule fino sob uma bacia. A taça é acompanhada por duas alças em lados opostos.",
+   "depois": "o kylix (também grafado cylix; plural kylikes) é o tipo de taça mais comum da época, geralmente associado ao consumo de vinho. Em geral tem um pé arredondado e uma haste fina sob um bojo raso, e duas alças em lados opostos.",
+   "motivo": "lixo ',:'; tradução literal"
+  },
+  {
+   "id": "kylix",
+   "onde": "l/1",
+   "antes": "A bacia interna é frequentemente adornada no fundo para que, à medida que o líquido é consumido, uma imagem seja revelada; este adorno geralmente é em uma moldura circular e chamado de tondo. Há muitas variações dos kylikes, outras xícaras disponíveis na época incluem o skyphos, ou o kantharoi. Kylikes também eram exportações populares, sendo a importação de cerâmica mais comum da Ática encontrada em assentamentos etruscos.",
+   "depois": "O fundo interno costuma ser decorado, de modo que uma imagem vai aparecendo à medida que se bebe; essa decoração geralmente fica numa moldura circular chamada tondo. Há muitas variantes de kylix; outras taças da época eram o skyphos e o kantharos. Os kylikes também eram muito exportados: são a cerâmica ática importada mais comum encontrada em povoados etruscos.",
+   "motivo": "tradução literal; 'xícaras'"
+  },
+  {
+   "id": "kylix",
+   "onde": "x/0/0",
+   "antes": "A palavra grega kylix, que significa \"copo\", pode se referir tanto a um vaso de bebida quanto à forma de uma flor. É possivelmente relacionado com a palavra latina calix, também significa \"copo\", e pode ter sido originalmente emprestado de uma língua não-indo-europeia. Kylix parece na antiguidade se referir à forma característica ampla e curta do navio e pode ter se referido a muitos tipos de vasos de bebida.",
+   "depois": "A palavra grega kylix, que significa \"taça\", pode designar tanto um vaso de beber quanto a forma de uma flor. Talvez seja aparentada com a palavra latina calix, que também significa \"taça\", e pode ter vindo originalmente de uma língua não indo-europeia. Na Antiguidade, kylix parece ter designado a forma característica, larga e baixa, do vaso, e pode ter se aplicado a vários tipos de vasos de beber.",
+   "motivo": "'navio' (vessel = vaso); construção"
+  },
+  {
+   "id": "kylix",
+   "onde": "x/1/h",
+   "antes": "Propósito",
+   "depois": "Uso",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "kylix",
+   "onde": "x/1/0",
+   "antes": "Kylix são mais famosos por sua associação com simpósios e vinho, onde o conjunto de kylix poderia combinar com os kraters, que são os vasos de mistura para diluir o vinho.",
+   "depois": "Os kylikes são mais conhecidos por sua ligação com os simpósios (banquetes) e o vinho; os jogos de kylikes podiam combinar com as crateras, vasos em que se misturava água ao vinho.",
+   "motivo": "construção"
+  },
+  {
+   "id": "kylix",
+   "onde": "x/1/0",
+   "antes": "No entanto, as imagens no tondo continham",
+   "depois": "Já as imagens do tondo traziam",
+   "motivo": "fluência"
+  },
+  {
+   "id": "lady-for-a-day",
+   "onde": "l/0",
+   "antes": "é um filme de comédia dramática pré-Code de 1933",
+   "depois": "é um filme de 1933, uma comédia dramática anterior ao Código Hays,",
+   "motivo": "jargão 'pré-Code' | conferente: concordância com 'dirigido' que segue"
+  },
+  {
+   "id": "lady-for-a-day",
+   "onde": "l/0",
+   "antes": "Capra também dirigiu seu remake de 1961, Pocketful of Miracles.",
+   "depois": "Capra também dirigiu a refilmagem de 1961, Pocketful of Miracles.",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "lady-for-a-day",
+   "onde": "x/0/0",
+   "antes": "uma vendedora de frutas envelhecida e miserável em Nova York, cuja filha Louise foi criada em um convento espanhol desde que ela era uma criança.",
+   "depois": "uma velha vendedora de frutas, miserável, de Nova York, cuja filha Louise foi criada num convento espanhol desde pequena.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "lady-for-a-day",
+   "onde": "x/0/0",
+   "antes": "Annie descobre que sua charada corre o risco de ser descoberta quando descobre que Louise está navegando para Nova York com seu noivo Carlos e seu pai, o conde Romero.",
+   "depois": "A farsa de Annie corre o risco de ser descoberta quando ela fica sabendo que Louise vem de navio para Nova York com o noivo, Carlos, e o pai dele, o conde Romero.",
+   "motivo": "'charada'; repetição 'descobre'"
+  },
+  {
+   "id": "lady-for-a-day",
+   "onde": "f/Elenco",
+   "antes": "Warren William May Robson Guy Kibbee Glenda Farrell",
+   "depois": "Warren William, May Robson, Guy Kibbee, Glenda Farrell",
+   "motivo": "separação"
+  },
+  {
+   "id": "larry-parks",
+   "onde": "l/0",
+   "antes": "Sua carreira passou de papel de jogador e de apoio para o faturamento, antes que praticamente terminasse quando ele admitiu ter sido membro de uma célula do Partido Comunista, o que levou a sua lista negra por todos os estúdios de Hollywood.",
+   "depois": "Sua carreira passou de pequenos papéis e coadjuvantes a astro com nome em destaque no cartaz, até praticamente acabar quando ele admitiu ter pertencido a uma célula do Partido Comunista, o que o levou à lista negra de todos os estúdios de Hollywood.",
+   "motivo": "tradução literal (bit player, billing)"
+  },
+  {
+   "id": "larry-parks",
+   "onde": "x/0/0",
+   "antes": "Ele foi criado na religião do judaísmo de sua mãe.",
+   "depois": "Foi criado no judaísmo, religião da mãe.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "larry-parks",
+   "onde": "x/1/h",
+   "antes": "Jogador de apoio",
+   "depois": "Coadjuvante",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "l/0",
+   "antes": "e foi uma escritora de cenários.",
+   "depois": "e escreveu roteiros.",
+   "motivo": "tradução literal (scenario writer)"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/0/0",
+   "antes": "Nascido em Andrew Kenley Wilson e Constance (nascida Coolidge) em Pittsburgh, Pensilvânia, a família de Wilson se mudou para o Alabama quando ela ainda era muito jovem.",
+   "depois": "Filha de Andrew Kenley Wilson e Constance (nascida Coolidge), Wilson nasceu em Pittsburgh, Pensilvânia; a família se mudou para o Alabama quando ela ainda era muito pequena.",
+   "motivo": "frase sem sentido; gênero"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/0/0",
+   "antes": "e se tornou professora de escola para crianças pequenas, logo saindo para seguir uma carreira cinematográfica.",
+   "depois": "e tornou-se professora primária, mas logo deixou o magistério para seguir carreira no cinema.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/1/0",
+   "antes": "Ela já foi descrita como tendo uma imagem de tela do \"tipo de mulher, se casando suave\" na vida real, no entanto, ela nunca se casou.",
+   "depois": "Sua imagem nas telas já foi descrita como a do \"tipo de mulher meiga, de casar\"; na vida real, porém, ela nunca se casou.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/1/0",
+   "antes": "no set do drama de Cecil B. DeMille, Masculino e Feminino.",
+   "depois": "no set do drama Male and Female, de Cecil B. DeMille.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/1/0",
+   "antes": "Eles permaneceram amigos íntimos.",
+   "depois": "As duas continuaram amigas íntimas.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/2/0",
+   "antes": "no Hospital Riverside para Cuidados com Habilidades em Reno",
+   "depois": "no Riverside Hospital for Skilled Care, em Reno",
+   "motivo": "tradução literal de nome próprio"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "t",
+   "antes": "Lucas Cranach the Elder",
+   "depois": "Lucas Cranach, o Velho",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "l/0",
+   "antes": "Lucas Cranach, o Velho (é 16 de outubro de 1553) foi um pintor alemão do Renascimento e impressor em xilogravura e gravura. Ele foi pintor da corte para os eleitores da Saxônia durante a maior parte de sua carreira, e é conhecido por seus retratos, tanto de príncipes alemães e líderes da Reforma Protestante,",
+   "depois": "Lucas Cranach, o Velho (c. 1472 – 16 de outubro de 1553), foi um pintor e gravador alemão do Renascimento, autor de xilogravuras e gravuras em metal. Foi pintor da corte dos príncipes-eleitores da Saxônia durante a maior parte da carreira e é conhecido por seus retratos, tanto de príncipes alemães quanto de líderes da Reforma Protestante,",
+   "motivo": "lixo 'é'; data da ficha; construção"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "l/0",
+   "antes": "Ele continuou a pintar temas nus da mitologia e da religião ao longo de sua carreira.",
+   "depois": "Ao longo de toda a carreira, continuou a pintar nus de temas mitológicos e religiosos.",
+   "motivo": "construção"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "x/0/h",
+   "antes": "Vida precoce e pessoal.",
+   "depois": "Juventude e vida pessoal",
+   "motivo": "tradução literal; ponto no título"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "x/0/0",
+   "antes": "(seu sobrenome significa \"pintar\" e denotando sua profissão, não sua ascendência, segundo a maneira do tempo e da classe)",
+   "depois": "(o sobrenome significa \"pintor\" e indicava sua profissão, não sua ascendência, como era costume na época e naquela classe social)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "x/0/0",
+   "antes": "mas foi provavelmente com mestres locais da Alemanha do Sul, como com seu contemporâneo Matthias Grünewald,",
+   "depois": "mas provavelmente foi com mestres locais do sul da Alemanha, como ocorreu com seu contemporâneo Matthias Grünewald,",
+   "motivo": "construção"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "gerúndio errado"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "john-ireland",
+   "tipo": "duplicado",
+   "motivo": "mesma base que john-ireland-2 (John Ireland); manter só um"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "irving-pichel",
+   "onde": "x/1/0",
+   "problema": "nome do terceiro filho 'Pichel Wilson Pichel' parece truncado/errado; conferir na base"
+  },
+  {
+   "id": "ian-keith",
+   "onde": "x/2/0",
+   "problema": "'Hospital de Artes Médicas' é tradução literal de nome próprio (Medical Arts Hospital)"
+  },
+  {
+   "id": "lois-wilson",
+   "onde": "x/1/0",
+   "problema": "'até a parte certa aparecer' = 'até aparecer o papel certo' (part = papel)"
+  },
+  {
+   "id": "kylix",
+   "onde": "x/1/0",
+   "problema": "'Estes simpósios ... muitas vezes eram adornados com imagens de Dionísio': quem era adornado eram os vasos; reescrever"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "x/0/0",
+   "problema": "'Alta Franconia (agora Alemanha Central)' — grafia Francônia; conferir o parêntese na base"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "l/0",
+   "problema": "'onze retratos daquele reformador por ele sobreviveram' — construção ruim ('restam onze retratos de Lutero feitos por ele')"
+  },
+  {
+   "id": "lucas-cranach-the-elder",
+   "onde": "l/1",
+   "problema": "'bem sucedido' → 'bem-sucedido'"
+  },
+  {
+   "id": "jack-oakie",
+   "onde": "l/0",
+   "problema": "'estrelando principalmente em filmes, mas também trabalhando no palco' — construção decalcada do inglês"
+  },
+  {
+   "id": "irving-pichel",
+   "onde": "x/0/0",
+   "problema": "'na produção de Boston de Common Clay' — construção decalcada ('na montagem de Common Clay em Boston')"
+  },
+  {
+   "id": "john-cromwell",
+   "onde": "f/Cônjuge",
+   "problema": "edição removeu a informação 'morta em 1918' de Alice Lindahl; pode ser recolocada como '(morta em 1918)' se desejado"
+  }
+ ],
+ "lidos": [
+  "ian-keith",
+  "imitation-of-life",
+  "irene-rich",
+  "irving-pichel",
+  "isthmus-of-corinth",
+  "jack-oakie",
+  "james-whitmore",
+  "jane-darwell",
+  "jean-arp",
+  "jean-negulesco",
+  "jeanne-crain",
+  "jim-backus",
+  "joan-leslie",
+  "john-cromwell",
+  "john-derek",
+  "john-ireland",
+  "joseph-calleia",
+  "kenneth-harlan",
+  "keye-luke",
+  "kings-row",
+  "kylix",
+  "lady-for-a-day",
+  "larry-parks",
+  "lois-wilson",
+  "lucas-cranach-the-elder"
+ ]
+}
