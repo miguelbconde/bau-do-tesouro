@@ -9,7 +9,7 @@ for n in sys.argv[2:]:
     if os.path.exists(p): E+= [dict(e,lote=n) for e in json.load(open(p,encoding='utf-8')).get('edicoes',[])]
 by={}
 for e in E: by.setdefault(e['id'],[]).append(e)
-idx_p=os.path.join(site,'data','index.json'); I=json.load(open(idx_p,encoding='utf-8'))
+idx_p=os.path.join(site,'data','index.json'); I=json.load(open(idx_p,encoding='utf-8')); pos={x[0]:n for n,x in enumerate(I['e'])}
 ok=0;falhou=[];verb=0
 def get(ent,onde):
     a=onde.split('/')
@@ -25,6 +25,8 @@ for cp in sorted(glob.glob(os.path.join(site,'data','c','*.json'))):
         if i not in by: continue
         hit=False
         for e in by[i]:
+            if e['onde']=='t':
+                I['e'][pos[i]][1]=e['depois']; ok+=1; hit=True; continue
             try:
                 cont,k=get(D[i],e['onde']); cur=cont[k]
             except Exception: falhou.append((e['lote'],i,e['onde'],'onde inválido')); continue

@@ -24,6 +24,7 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80+ an
 {"edicoes": [{"id": "...", "onde": "l/0", "antes": "trecho exato", "depois": "trecho corrigido", "motivo": "curto"}],
  "propostas": [{"id": "...", "tipo": "assunto errado | desambiguação | tirar do ar | duplicado", "motivo": "..."}],
  "lidos": ["todos os ids lidos"]}
+- Título do verbete no app errado (tradução literal, nome em inglês quando há forma portuguesa usual, grafia antiga): use "onde": "t", "antes": título atual, "depois": título novo.
 - "onde" é a chave do trecho em entrada.json ("l/0", "x/2/1", "x/0/h", "f/Morte", "go/1/0").
 - "antes" tem de ser um pedaço EXATO do texto atual daquela chave (copie com cuidado), curto mas único. Para cortar, "depois": "". Para trocar o parágrafo inteiro, "antes" = parágrafo inteiro.
 - Agrupe correções vizinhas numa edição só.

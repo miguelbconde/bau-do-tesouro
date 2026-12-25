@@ -49,3 +49,12 @@ Dez verbetes em tradução automática da prioridade 1: neath-the-arizona-skies,
 1. Publicar o lote-piloto.
 2. Etapa 1 em lotes de 25: corrigir os erros listados, na ordem de prioridade.
 3. Etapa 2 (reescrita) e Etapa 3 (reconferir os reescritos sem pesquisa).
+
+## Revisão em massa (a partir de 25/12/2026, com o ok do Miguel para publicar cada lote conferido)
+
+Método: `revisao/INSTRUCOES-REVISAO.md`. Fila de 857 lotes de 25 em `revisao/lotes/` (prioridade 1 primeiro). Cada lote: redator → `edicoes.json`; conferente (outro agente) → `conferido.json`; publicação com `aplicar_lotes.py`. O que o conferente achou e o redator deixou passar fica em "faltou", para uma rodada de limpeza.
+
+| Data | Lotes publicados | Verbetes | Edições |
+|---|---|---|---|
+| 25/12 | piloto | 10 | — |
+| 25/12 | 0001–0004 | 100 | 1.806 |

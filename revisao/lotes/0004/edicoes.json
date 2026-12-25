@@ -1,0 +1,2528 @@
+{
+ "edicoes": [
+  {
+   "id": "state-religion",
+   "onde": "l/0",
+   "antes": "As religiões estatais estão sujeitas a tratamento vantajoso por estabelecimentos oficiais ou sancionados pelo governo, desde incentivar os cidadãos a reconhecê-los e praticá-los através do endosso do governo a ter gastos públicos na manutenção da propriedade religiosa e o clero ser irrestrito, mas o estado não precisa estar sob o controle legislativo do clero como seria em uma teocracia. Geralmente, essas religiões têm mais direitos e menos restrições no país do que outras religiões em um país.",
+   "depois": "As religiões oficiais recebem tratamento privilegiado do governo, que pode ir do simples incentivo para que os cidadãos as reconheçam e pratiquem até o uso livre de dinheiro público na manutenção dos templos e do clero; mas o Estado não precisa estar sob o controle do clero, como numa teocracia. Em geral, essas religiões têm mais direitos e menos restrições no país do que as demais.",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/1",
+   "antes": "chegando ao Antigo Oriente Próximo e pré-história. A relação entre culto religioso e Estado foi discutida pelo antigo erudito latino Marcus Terentius Varro, sob o termo de teologia civilis.",
+   "depois": "desde o Antigo Oriente Próximo e a pré-história. A relação entre culto religioso e Estado foi discutida pelo erudito romano Marco Terêncio Varrão, sob o nome de *theologia civilis*.",
+   "motivo": "redação; nome português de Varrão; termo latino; frase sem sentido cortada"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/1",
+   "antes": "No cristianismo, como o termo igreja é tipicamente aplicado a um local de culto para cristãos ou organizações incorporando tais, o termo igreja estatal é associado ao cristianismo como sancionado pelo governo, historicamente a igreja estatal do Império Romano nos últimos séculos da existência do Império, e às vezes é usado para denotar um ramo nacional moderno específico do cristianismo. Muito relacionados às igrejas estatais são ecclesiae, que são semelhantes, mas carregam uma conotação mais pequena.",
+   "depois": "No cristianismo, como a palavra igreja designa tanto o local de culto quanto a organização dos fiéis, a expressão igreja estatal se refere ao cristianismo sancionado pelo governo — historicamente, a igreja oficial do Império Romano nos últimos séculos de sua existência — e às vezes designa um ramo nacional moderno do cristianismo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/2",
+   "antes": "A Turquia, que também tem uma população de maioria muçulmana, tornou-se um país secular depois das Reformas de Atat rk, embora ao contrário da Revolução Russa do mesmo período, não resultou na adoção do ateísmo estatal.",
+   "depois": "A Turquia, que também tem população de maioria muçulmana, tornou-se um país laico depois das reformas de Atatürk, embora, ao contrário da Revolução Russa, da mesma época, isso não tenha levado à adoção do ateísmo de Estado.",
+   "motivo": "nome com letra perdida; redação"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/2",
+   "antes": "Governantes da Arábia Saudita usam o poder religioso, enquanto os presidentes seculares do Irã devem seguir",
+   "depois": "Os governantes da Arábia Saudita exercem o poder religioso, enquanto os presidentes leigos do Irã devem seguir",
+   "motivo": "redação"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/3",
+   "antes": "desde o alto como na Arábia Saudita e no Irã, a nenhum como na Groenlândia, Dinamarca, Inglaterra, Islândia e Grécia (na Europa, a religião do Estado pode ser chamada em inglês, a igreja estabelecida).",
+   "depois": "desde um grau alto, como na Arábia Saudita e no Irã, até nenhum, como na Groenlândia, na Dinamarca, na Inglaterra, na Islândia e na Grécia (na Europa, a religião do Estado pode ser chamada de \"igreja estabelecida\", em inglês *established church*).",
+   "motivo": "redação; inglês esquecido"
+  },
+  {
+   "id": "state-religion",
+   "onde": "x/0/0",
+   "antes": "a proibição de qualquer corpo religioso concorrente operar e perseguir os seguidores de outras seitas. Na Europa, a competição entre denominações católicas e protestantes para o patrocínio do Estado no século XVI evoluiu o princípio Cuius regio, eius religio (estados seguem a religião do governante) incorporada no texto do tratado que marcou a Paz de Augsburg em 1555.",
+   "depois": "até a proibição de qualquer outra organização religiosa e a perseguição aos seguidores de outras seitas. Na Europa, a disputa entre católicos e protestantes pelo patrocínio do Estado, no século 16, deu origem ao princípio *Cuius regio, eius religio* (cada Estado segue a religião de seu governante), incorporado ao tratado da Paz de Augsburgo, em 1555.",
+   "motivo": "redação; grafia de Augsburgo"
+  },
+  {
+   "id": "state-religion",
+   "onde": "x/0/0",
+   "antes": "A religião oficial da Inglaterra continuou a ser \"católico sem o Papa\" até depois de sua morte em 1547.",
+   "depois": "A religião oficial da Inglaterra continuou a ser um \"catolicismo sem o papa\" até depois da morte do rei, em 1547.",
+   "motivo": "redação"
+  },
+  {
+   "id": "state-religion",
+   "onde": "x/0/1",
+   "antes": "tal é o caso na Alsácia-Moselle na França sob sua lei local, seguindo o sistema legal de concordância francesa pré-1905 e padrões na Alemanha.",
+   "depois": "é o caso da Alsácia-Mosela, na França, por força de sua lei local, que segue o sistema de concordata francês anterior a 1905 e padrões da Alemanha.",
+   "motivo": "redação; nome português"
+  },
+  {
+   "id": "state-religion",
+   "onde": "x/2/0",
+   "antes": "O disestabelecimento é o processo de revogar o status de uma igreja como um órgão do Estado. Em um estado onde uma igreja estabelecida está em vigor, a oposição a tal movimento pode ser descrita como anti-dissistemarianism.",
+   "depois": "O desestabelecimento é o processo de revogar a condição de uma igreja como órgão do Estado. Num Estado que tem igreja estabelecida, a oposição a esse movimento pode ser chamada de antidesestabelecimentismo (em inglês, *antidisestablishmentarianism*).",
+   "motivo": "palavra deturpada"
+  },
+  {
+   "id": "state-religion",
+   "onde": "x/3/0",
+   "antes": "Budismoé Governos onde o budismo, seja uma forma específica dele, ou o budismo como um todo, foi estabelecido como uma religião oficial: * Butão: A Constituição do Butão define o budismo tibetano como a \"herança espiritual do Butão\". A Constituição é baseada na filosofia budista. Também determina que o Druk Gyalpo (Rei) nomeie o Je Khenpo e Dratshang Lhentshog (Comissão de Assuntos Monásticos). * Camboja: A Constituição declarou o Budismo Theravada como a religião oficial do país. A constituição dos estados do Sri Lanka sob o Capítulo II, Artigo 9,",
+   "depois": "Budismo. Países onde o budismo, numa forma específica ou como um todo, é religião oficial: no Butão, a Constituição define o budismo tibetano como a \"herança espiritual do Butão\", baseia-se na filosofia budista e determina que o Druk Gyalpo (o rei) nomeie o Je Khenpo e a Comissão de Assuntos Monásticos (Dratshang Lhentshog); no Camboja, a Constituição declara o budismo teravada religião oficial do país; no Sri Lanka, a Constituição diz, no Capítulo II, Artigo 9:",
+   "motivo": "lixo e lista despejada; redação"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/0",
+   "antes": "(Anatolian e Tocharian)",
+   "depois": "(anatólio e tocário)",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/1",
+   "antes": "Hoje, as línguas indo-europeias individuais com os falantes mais nativos são o espanhol, hindustani (Hindi e Urdu), inglês, português, bengali, punjabi, russo, marathi, alemão, francês e persa; muitos outros falados por grupos menores estão em perigo de extinção.",
+   "depois": "Hoje, as línguas indo-europeias com mais falantes nativos são o espanhol, o hindustâni (hindi e urdu), o inglês, o português, o bengali, o punjabi, o russo, o marati, o alemão, o francês e o persa; muitas outras, faladas por grupos menores, estão em perigo de extinção.",
+   "motivo": "redação"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/2",
+   "antes": "A localização geográfica onde foi falado, a pátria proto-indo-europeia, tem sido objeto de muitas hipóteses concorrentes; o consenso acadêmico apoia a hipótese Kurgan, que postula a pátria a ser a estepe Pontic-Cáspio no que é hoje a Ucrânia e o sul da Rússia, associado com a cultura Yamnaya e outras culturas arqueológicas relacionadas durante o 4o e início do 3o milênio aC.",
+   "depois": "O lugar onde era falada, a pátria proto-indo-europeia, tem sido objeto de muitas hipóteses concorrentes; o consenso acadêmico apoia a hipótese kurgan, que situa essa pátria na estepe pôntico-cáspia, no que é hoje a Ucrânia e o sul da Rússia, associada à cultura Yamnaya e a outras culturas arqueológicas aparentadas, durante o 4º milênio e o início do 3º milênio a.C.",
+   "motivo": "concordância; nome em inglês; datas"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/4",
+   "antes": "e as línguas anatólias de hitita e luwian. Os registros mais antigos são palavras e nomes hititas isolados, intercalados em textos que estão em outra língua acadiana não relacionada (uma língua semítica) encontrada em textos da colônia assíria de Kültepe, no leste da Anatólia, datando do século XX aC.",
+   "depois": "e das línguas anatólias hitita e luvita. Os registros mais antigos são palavras e nomes hititas isolados, intercalados em textos escritos em acadiano, uma língua semítica sem parentesco com elas, encontrados na colônia assíria de Kültepe, no leste da Anatólia, e datados do século 20 a.C.",
+   "motivo": "redação; nome em inglês"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/4",
+   "antes": "pois possui a segunda mais longa história registrada de qualquer família conhecida",
+   "depois": "pois tem a segunda história documentada mais longa entre todas as famílias conhecidas",
+   "motivo": "redação"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/h",
+   "antes": "História da ling ística indo-europeia",
+   "depois": "História da linguística indo-europeia",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/1",
+   "antes": "sarpaḥ/serpe 'serpent'",
+   "depois": "sarpaḥ/serpe 'serpente'",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/2",
+   "antes": "teorizou que elas eram derivadas de uma linguagem comum primitiva que ele chamou de cita.",
+   "depois": "teorizou que elas derivavam de uma língua primitiva comum, que ele chamou de cita.",
+   "motivo": "falso cognato (linguagem/língua)"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/3",
+   "antes": "iraniano (\"médico\"), finlandês, chinês, \"Hottentot\" (Khoekhoe), e outros, observando que línguas relacionadas (incluindo latim, grego, alemão e russo) devem ter se separado na antiguidade dos ancestrais comuns.",
+   "depois": "iraniano (\"medo\"), finlandês, chinês, \"hotentote\" (khoekhoe) e outras, observando que as línguas aparentadas (entre elas o latim, o grego, o alemão e o russo) devem ter se separado, na Antiguidade, de ancestrais comuns.",
+   "motivo": "tradução errada (Median = medo); redação"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/4",
+   "antes": "quando Sir William Jones primeiro ensinou sobre as semelhanças marcantes entre três das línguas mais antigas conhecidas em seu tempo: latim, grego e sânscrito, ao qual ele adicionou gothic, celta e persa, embora sua classificação continha algumas imprecisões e omissões. Em uma das citações mais famosas da linguística, Jones fez a seguinte declaração presciente em uma palestra para a Sociedade Asiática de Bengala em 1786, conjecturando a existência de uma língua ancestral anterior, que ele chamou de \"uma fonte comum\", mas não nomeou:",
+   "depois": "quando Sir William Jones falou pela primeira vez das semelhanças marcantes entre três das línguas mais antigas conhecidas em seu tempo — latim, grego e sânscrito —, às quais acrescentou o gótico, o celta e o persa, embora sua classificação tivesse algumas imprecisões e omissões. Numa palestra na Sociedade Asiática de Bengala, em 1786, que contém uma das passagens mais famosas da linguística, Jones conjecturou a existência de uma língua ancestral, que chamou de \"uma fonte comum\", mas não nomeou.",
+   "motivo": "redação; citação ausente (frase terminava em dois-pontos)"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/5",
+   "antes": "Este termo apareceu pela primeira vez em francês (indo-germânico) em 1810",
+   "depois": "Este termo apareceu pela primeira vez em francês (indo-germanique) em 1810",
+   "motivo": "termo francês"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/2/0",
+   "antes": "como Italo-Celtic, Graeco-Armenian, Graeco-Ariano e Balto-Slavo-Germânico.",
+   "depois": "como o ítalo-celta, o greco-armênio, o greco-ariano e o balto-eslavo-germânico.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "strabo",
+   "onde": "l/0",
+   "antes": "Strabo () foi um geógrafo grego que nasceu na Ásia Menor. Ele é mais conhecido por seu trabalho Geografa, que apresentou uma história descritiva de pessoas e lugares de diferentes regiões do mundo conhecidas durante sua vida. Além disso, Strabo é autor de obras históricas",
+   "depois": "Estrabão foi um geógrafo grego nascido na Ásia Menor. É mais conhecido por sua obra *Geografia*, que apresenta uma descrição dos povos e lugares das diferentes regiões do mundo conhecido em sua época. Estrabão também escreveu obras históricas",
+   "motivo": "parênteses vazios; nome português; título"
+  },
+  {
+   "id": "strabo",
+   "onde": "x/0/0",
+   "antes": "Strabo nasceu de uma família abastada de Amaseia, em Pontus, por volta de 64 a.C.. Sua família estava envolvida na política desde que pelo menos o reinado de Mitrídates V. Strabo era parente de Dorylaeus do lado da mãe. Vários outros membros da família, incluindo seu avô paterno, serviram Mitrídates VI durante as Guerras Mitrídatas.",
+   "depois": "Estrabão nasceu numa família abastada de Amaseia, no Ponto, por volta de 64 a.C. Sua família participava da política pelo menos desde o reinado de Mitrídates V. Pelo lado materno, Estrabão era parente de Dorylaeus. Vários outros membros da família, entre eles seu avô paterno, serviram a Mitrídates VI durante as Guerras Mitridáticas.",
+   "motivo": "nomes portugueses; redação"
+  },
+  {
+   "id": "strabo",
+   "onde": "x/1/0",
+   "antes": "Strabo é mais conhecido por seu trabalho Geography, que apresentou uma história descritiva de pessoas e lugares de diferentes regiões do mundo conhecidas durante sua vida.",
+   "depois": "A obra mais conhecida de Estrabão é a *Geografia*, uma descrição dos povos e lugares das diferentes regiões do mundo conhecido em sua época.",
+   "motivo": "nome português; título"
+  },
+  {
+   "id": "strabo",
+   "onde": "f/Nascimento",
+   "antes": "64 or 63 BC",
+   "depois": "64 ou 63 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "strabo",
+   "onde": "f/Morte",
+   "antes": "c. AD 24 (aged c. 87)",
+   "depois": "c. 24 d.C. (com cerca de 87 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "latin-script",
+   "onde": "l/1",
+   "antes": "(IPA), e as 26 letras mais difundidas são as letras contidas no alfabeto latino básico ISO, que são as mesmas letras que o alfabeto inglês.",
+   "depois": "(AFI), e as 26 letras mais difundidas são as do alfabeto latino básico da ISO, que são as mesmas do alfabeto inglês.",
+   "motivo": "sigla portuguesa"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/0/0",
+   "antes": "O script é chamado de script latino ou script romano, em referência à sua origem",
+   "depois": "Essa escrita é chamada de escrita latina ou romana, em referência à sua origem",
+   "motivo": "\"script\" (escrita) não traduzido"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/0/1",
+   "antes": "Os números 1, 2, 3... são números latinos/romanos para o sistema de numeração hindu-árabe, também conhecido como algarismos arábicos ocidentais.",
+   "depois": "Já os números 1, 2, 3... são a forma latina dos algarismos do sistema indo-arábico, também chamados de algarismos arábicos ocidentais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/1/0",
+   "antes": "W originou-se como um V (VV) duplo usado para representar o encontrado em inglês antigo já no século VII. Ele entrou em uso comum no final do século XI, substituindo a letra wynn é é, que tinha sido usado para o mesmo som. Nas línguas românicas, a forma minúscula de V era um u arredondado; a partir disso, derivava uma capital arredondada U para a vogal no século XVI, enquanto um novo minúsculo v pontiagudo era derivado de V para a consoante. No caso de I, uma forma de lavagem final, j, veio a ser usada para a consoante, com a forma não lavada restrita ao uso de vogais. Tais convenções foram erráticas por séculos.",
+   "depois": "O W surgiu como um V duplo (VV), usado para representar o som /w/ do inglês antigo já no século 7. Entrou em uso comum no final do século 11, substituindo a letra wynn, que era usada para o mesmo som. Nas línguas românicas, a forma minúscula do V era um u arredondado; dele derivou, no século 16, uma maiúscula arredondada, U, para a vogal, enquanto um novo v minúsculo, pontudo, derivado do V, passou a indicar a consoante. No caso do I, uma forma floreada final, j, passou a ser usada para a consoante, e a forma simples ficou restrita à vogal. Essas convenções foram irregulares durante séculos.",
+   "motivo": "lixo; tradução literal (swash = floreado)"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/1/1",
+   "antes": "A Organização Internacional de Normalização (ISO) encapsula o alfabeto latino em seu padrão (ISO/IEC 646). Para conseguir aceitação generalizada, esse encapsulamento foi baseado no uso popular. Como os Estados Unidos ocuparam uma posição proeminente em ambas as indústrias durante a década de 1960, o padrão foi baseado no já publicado American Standard Code for Information Interchange, mais conhecido como ASCII, que incluiu no personagem as letras 26 é 2 (parte superior e minúscula) do alfabeto inglês. Padrões posteriores emitidos pela ISO, por exemplo ISO/IEC 10646 (Unicode Latin), continuaram a definir as 26 é 2 letras",
+   "depois": "A Organização Internacional de Normalização (ISO) incorporou o alfabeto latino a uma norma (ISO/IEC 646). Para ter ampla aceitação, essa norma se baseou no uso corrente. Como os Estados Unidos ocupavam posição de destaque nas duas indústrias nos anos 1960, a norma tomou por base o já publicado American Standard Code for Information Interchange, mais conhecido como ASCII, que incluía em seu conjunto de caracteres as 26 × 2 letras (maiúsculas e minúsculas) do alfabeto inglês. Normas posteriores da ISO, como a ISO/IEC 10646 (Unicode), continuaram a definir as 26 × 2 letras",
+   "motivo": "lixo (\"26 é 2\"); tradução literal"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/2/h",
+   "antes": "Espalhar",
+   "depois": "Difusão",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/2/0",
+   "antes": "Alfabetos latinos são às vezes amplamente utilizados em áreas de cor cinza devido ao uso de segundas línguas não oficiais, como francês no Marrocos e inglês no Egito, e à transliteração latina do script oficial, como pinyin na China e romanização Hepburn no Japão. A metade oriental do Império, incluindo a Grécia, Türkiye, o Levante",
+   "depois": "Alfabetos latinos também são muito usados em outros países, por causa de segundas línguas não oficiais, como o francês no Marrocos e o inglês no Egito, e da transliteração da escrita oficial para o alfabeto latino, como o pinyin na China e a romanização Hepburn no Japão. Na Antiguidade, a metade oriental do Império Romano, incluindo a Grécia, a Anatólia, o Levante",
+   "motivo": "referência a mapa inexistente; contexto ausente"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/3/1",
+   "antes": "como as pessoas que as falavam adotaram o catolicismo romano.",
+   "depois": "à medida que os povos que as falavam adotaram o catolicismo romano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/3/1",
+   "antes": "A língua sérvia usa ambos os scripts, com o cirílico predominando na comunicação oficial e o latim em outros lugares",
+   "depois": "A língua sérvia usa os dois alfabetos: o cirílico predomina na comunicação oficial, e o latino nos demais usos",
+   "motivo": "\"script\" não traduzido"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/0",
+   "antes": "A maior parte do resto da Ásia usou uma variedade de scripts brâmanes ou o script chinês.",
+   "depois": "A maior parte do resto da Ásia usava diversas escritas brâmicas ou a escrita chinesa.",
+   "motivo": "\"script\" não traduzido"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/2",
+   "antes": "É usado para muitas línguas austronésicas, incluindo as línguas das Filipinas e as línguas malaias e indonésias,",
+   "depois": "É usado para muitas línguas austronésias, incluindo as línguas das Filipinas, o malaio e o indonésio,",
+   "motivo": "termos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/3",
+   "antes": "introduziram o alfabeto romano para a língua Konkani uma língua indo-ariana. O alfabeto latino substituiu os caracteres chineses na administração no século XIX pelo domínio francês.",
+   "depois": "introduziram o alfabeto latino para o concani, uma língua indo-ariana. No Vietnã, sob o domínio francês, o alfabeto latino substituiu os caracteres chineses na administração no século 19.",
+   "motivo": "redação; contexto"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/5/0",
+   "antes": "deixando cair o alfabeto cirílico romeno.",
+   "depois": "abandonando o alfabeto cirílico romeno.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/6/0",
+   "antes": "Em 1928, como parte das reformas de Mustafa Kemal Atat rk, a nova República de Türkiye adotou um alfabeto latino para a língua turca, substituindo um alfabeto árabe modificado. Na década de 1930, a maioria dos povos da antiga URSS adotou um script latino, o alfabeto turco unificado.",
+   "depois": "Em 1928, como parte das reformas de Mustafa Kemal Atatürk, a nova República da Turquia adotou um alfabeto latino para a língua turca, no lugar de um alfabeto árabe modificado. Na década de 1930, a maioria dos povos da URSS adotou um alfabeto latino, o Alfabeto Turco Unificado.",
+   "motivo": "letra perdida; nomes; redação"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/6/0",
+   "antes": "(por exemplo, os moldavos foram transferidos para o alfabeto latino, que é quase idêntico ao alfabeto romeno). Mas, na década de 1940, todos foram substituídos por cirílico. No entanto, alguns povos não foram afetados pela cirilização (latianos,",
+   "depois": "(os moldavos, por exemplo, passaram a um alfabeto latino quase idêntico ao romeno). Mas, na década de 1940, todos foram substituídos pelo cirílico. Alguns povos, porém, não foram afetados pela cirilização (letões,",
+   "motivo": "redação; gentílico"
+  },
+  {
+   "id": "latin-script",
+   "onde": "f/Tipo",
+   "antes": "Alphabet",
+   "depois": "Alfabeto",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "lingua-franca",
+   "onde": "l/1",
+   "antes": "Lingua francas se desenvolveram em todo o mundo",
+   "depois": "As línguas francas se desenvolveram em todo o mundo",
+   "motivo": "redação; inglês esquecido"
+  },
+  {
+   "id": "lingua-franca",
+   "onde": "l/1",
+   "antes": "O termo é tirado do Mediterranean medieval Lingua Franca, uma língua pidgin baseada em romance usada especialmente por comerciantes na Bacia do Mediterrâneo dos séculos XI ao 19.",
+   "depois": "O termo vem da Língua Franca mediterrânea medieval, um pidgin de base românica usado sobretudo por comerciantes na bacia do Mediterrâneo do século 11 ao 19.",
+   "motivo": "inglês esquecido; termo"
+  },
+  {
+   "id": "nero",
+   "onde": "l/0",
+   "antes": "(nascido Lúcio Domício Ahenobarbus, mais tarde Nero Cláudio César Druso Germânico; 15 de dezembro de 379 de junho de 68)",
+   "depois": "(nascido Lúcio Domício Enobarbo, mais tarde Nero Cláudio César Druso Germânico; 15 de dezembro de 37 – 9 de junho de 68)",
+   "motivo": "datas grudadas; nome português"
+  },
+  {
+   "id": "nero",
+   "onde": "l/0",
+   "antes": "dinastia Julio-Claudiana",
+   "depois": "dinastia júlio-claudiana",
+   "motivo": "grafia"
+  },
+  {
+   "id": "nero",
+   "onde": "l/1",
+   "antes": "filho de Gnaeus Domitius Ahenobarbus e Agrippina, a Jovem",
+   "depois": "filho de Cneu Domício Enobarbo e Agripina, a Jovem",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "nero",
+   "onde": "l/1",
+   "antes": "seu tutor Seneca, o Jovem, e seu prefeito pretoriano Sextus Afranius Burrus, mas procurou governar de forma independente e se livrar de influências restritivas. A luta de poder entre Nero e sua mãe atingiu seu clímax quando ele orquestrou seu assassinato. Fontes romanas também implicam Nero na morte de sua esposa Claudia Octavia - supostamente para que ele pudesse se casar com Poppaea Sabina - e seu meio-irmão Britannicus.",
+   "depois": "seu tutor Sêneca, o Jovem, e seu prefeito pretoriano Sexto Afrânio Burro, mas procurou governar de forma independente e se livrar dessas influências. A luta pelo poder entre Nero e sua mãe chegou ao clímax quando ele mandou matá-la. Fontes romanas também implicam Nero na morte de sua esposa, Cláudia Otávia — supostamente para que ele pudesse se casar com Popeia Sabina —, e na de seu meio-irmão, Britânico.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "nero",
+   "onde": "l/2",
+   "antes": "Ele fez aparições públicas como ator, poeta, músico e carruqueiro, que escandalizou seus contemporâneos aristocráticos como essas ocupações eram geralmente o domínio de escravos, artistas públicos e pessoas infames.",
+   "depois": "Apresentou-se em público como ator, poeta, músico e condutor de bigas, o que escandalizou seus contemporâneos aristocratas, pois essas ocupações eram em geral próprias de escravos, artistas de rua e pessoas infames.",
+   "motivo": "palavra inexistente; redação"
+  },
+  {
+   "id": "nero",
+   "onde": "l/2",
+   "antes": "e foram muito ressentido pela aristocracia romana.",
+   "depois": "e causaram muito ressentimento na aristocracia romana.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nero",
+   "onde": "l/3",
+   "antes": "O general romano Suetônio Paulino anulou uma grande revolta na Grã-Bretanha liderada pela rainha Boudica. O Reino Bósforo foi brevemente anexado ao império, e a Primeira Guerra Judaico-Romana começou. Quando o senador romano Vindex se rebelou, com o apoio do eventual imperador romano Galba,",
+   "depois": "O general romano Suetônio Paulino esmagou uma grande revolta na Bretanha liderada pela rainha Boudica. O Reino do Bósforo foi brevemente anexado ao império, e começou a Primeira Guerra Judaico-Romana. Quando o senador romano Víndex se rebelou, com o apoio do futuro imperador Galba,",
+   "motivo": "tradução errada (quelled = esmagou); falso cognato (eventual)"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/0",
+   "antes": "Nero nasceu Lúcio Domício Ahenobarbus em 15 de dezembro de 37 d.C. em Antium (atual Anzio), o único filho do político Gnaeus Domício Ahenobarbus e Agripina, a Jovem.",
+   "depois": "Nero nasceu Lúcio Domício Enobarbo em 15 de dezembro de 37 d.C., em Antium (atual Anzio), filho único do político Cneu Domício Enobarbo e de Agripina, a Jovem.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/0",
+   "antes": "única filha de Augusto, Julia).",
+   "depois": "única filha de Augusto, Júlia).",
+   "motivo": "nome português"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/1",
+   "antes": "era conhecido por ser \"irrescível e brutal\", e que ambos \"agradavam corridas de carros e performances teatrais em um grau não condizente com sua posição\".",
+   "depois": "era conhecido por ser \"irascível e brutal\", e que ambos \"apreciavam corridas de bigas e espetáculos teatrais num grau impróprio para sua posição\".",
+   "motivo": "palavra deturpada; tradução literal"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/2",
+   "antes": "a mãe de Nero, Agripina, foi envolvida em um plano inventado por Marcus Aemilius Lepidus e dirigido a Calígula. O imperador então exilou suas irmãs Agripina e Livilla para uma ilha remota no Mar Mediterrâneo. Domitius morreu por volta de 40 d.C., não antes de ganhar notoriedade por seu envolvimento em uma série de corrupção e escândalos políticos. Calígula tomou a herança paterna de Nero e mandou-o viver com sua tia paterna Domitia Lepida, a mãe da terceira esposa do imperador Cláudio, Messalina.",
+   "depois": "a mãe de Nero, Agripina, envolveu-se numa conspiração tramada por Marco Emílio Lépido contra Calígula. O imperador então exilou suas irmãs Agripina e Livila numa ilha remota do Mediterrâneo. Domício morreu por volta de 40 d.C., não sem antes ganhar má fama por seu envolvimento numa série de casos de corrupção e escândalos políticos. Calígula tomou a herança paterna de Nero e mandou-o viver com a tia paterna, Domícia Lépida, mãe de Messalina, a terceira esposa do imperador Cláudio.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/3",
+   "antes": "dando-lhe o novo nome de \"Nero Cláudio César Drusus Germanicus\". Cláudio tinha moedas de ouro emitidas para marcar a adoção. O professor de clássicos Josiah Osgood escreveu que \"as moedas, através de sua distribuição e imagens, mostraram que um novo líder estava em construção\". No entanto, David Shotter observou que, apesar dos eventos em Roma, o meio-irmão de Nero, Britannicus,",
+   "depois": "dando-lhe o novo nome de \"Nero Cláudio César Druso Germânico\". Cláudio mandou cunhar moedas de ouro para marcar a adoção. O professor de estudos clássicos Josiah Osgood escreveu que \"as moedas, por sua distribuição e suas imagens, mostravam que um novo líder estava sendo preparado\". No entanto, David Shotter observou que, apesar dos acontecimentos em Roma, o meio-irmão de Nero, Britânico,",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "nero",
+   "onde": "x/0/4",
+   "antes": "Nero entrou formalmente na vida pública como um adulto em 51 d.C., enquanto 13 anos de idade. Quando ele fez 16 anos, Nero casou com a filha de Cláudio (sua meia-irmã), Claudia Octavia. Entre os anos 51 e 53, ele fez vários discursos em nome de várias comunidades, incluindo os Ilians; os Apameans (solicitando uma suspensão de impostos de cinco anos após um terremoto); e a colônia do norte de Bolonha, depois que seu assentamento sofreu um incêndio devastador.",
+   "depois": "Nero entrou formalmente na vida pública como adulto em 51 d.C., aos 13 anos. Aos 16, casou-se com a filha de Cláudio (sua irmã por adoção), Cláudia Otávia. Entre os anos 51 e 53, fez vários discursos em nome de diversas comunidades, entre elas os habitantes de Ílion; os de Apameia (pedindo a suspensão de impostos por cinco anos depois de um terremoto); e a colônia de Bolonha, no norte, depois que a cidade sofreu um incêndio devastador.",
+   "motivo": "redação; gentílicos"
+  },
+  {
+   "id": "nero",
+   "onde": "x/1/h",
+   "antes": "Reinar (54-68 d.C.)",
+   "depois": "Reinado (54–68 d.C.)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nero",
+   "onde": "x/1/0",
+   "antes": "Acharam os projetos de construção de Nero excessivamente extravagantes e afirmam que seu custo",
+   "depois": "Esses autores consideraram as obras de Nero extravagantes demais e afirmam que seu custo",
+   "motivo": "redação"
+  },
+  {
+   "id": "nero",
+   "onde": "x/1/0",
+   "antes": "Historiadores modernos notam que o período estava cheio de deflação",
+   "depois": "Historiadores modernos observam que o período foi marcado pela deflação",
+   "motivo": "redação"
+  },
+  {
+   "id": "nero",
+   "onde": "x/2/h",
+   "antes": "Primeiro reinado.",
+   "depois": "Início do reinado",
+   "motivo": "título sem sentido"
+  },
+  {
+   "id": "nero",
+   "onde": "x/2/0",
+   "antes": "\"ele prometeu seguir o modelo augusta em seu principado, acabar com todos os julgamentos secretos intra cubículo, ter feito com a corrupção de favoritos e libertos da corte, e acima de tudo respeitar os privilégios do Senado e senadores individuais.\"",
+   "depois": "\"ele prometeu seguir o modelo de Augusto em seu principado, acabar com todos os julgamentos secretos *intra cubiculum*, pôr fim à corrupção dos favoritos e libertos da corte e, acima de tudo, respeitar os privilégios do Senado e de cada senador.\"",
+   "motivo": "redação; latim"
+  },
+  {
+   "id": "nero",
+   "onde": "x/3/0",
+   "antes": "Fora de Roma, Nero tinha várias vilas ou palácios construídos, cujas ruínas ainda podem ser vistas hoje. Estes incluíam a Villa de Nero em Antium, seu local de nascimento, onde ele arrasou a vila no local para reconstruí-la em uma escala mais maciça e imperial e incluindo um teatro. Em Subiaco, Lácio, perto de Roma, ele tinha 3 lagos artificiais construídos, com cachoeiras, pontes e passarelas para a luxuosa vila. Ele ficou na Villa de Nero em Olympia, na Grécia,",
+   "depois": "Fora de Roma, Nero mandou construir várias vilas e palácios, cujas ruínas ainda podem ser vistas hoje. Entre eles estava a Vila de Nero em Antium, sua cidade natal, onde ele mandou demolir a vila existente para reconstruí-la em escala maior e imperial, com um teatro. Em Subiaco, no Lácio, perto de Roma, mandou fazer três lagos artificiais, com cachoeiras, pontes e passarelas, para uma luxuosa vila. Hospedou-se na Vila de Nero em Olímpia, na Grécia,",
+   "motivo": "redação"
+  },
+  {
+   "id": "nero",
+   "onde": "f/Nascimento",
+   "antes": "15 December AD 37",
+   "depois": "15 de dezembro de 37 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "nero",
+   "onde": "f/Morte",
+   "antes": "9 June AD 68 (aged 30)",
+   "depois": "9 de junho de 68 d.C. (aos 30 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "nero",
+   "onde": "f/Local da morte",
+   "antes": "fora de Roma, Itália",
+   "depois": "arredores de Roma, Itália",
+   "motivo": "redação"
+  },
+  {
+   "id": "fox-film",
+   "onde": "l/0",
+   "antes": "foi formada em 1915 pelo pioneiro do teatro \"chain\" William Fox.",
+   "depois": "foi formada em 1915 por William Fox, pioneiro das redes de salas de cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fox-film",
+   "onde": "l/2",
+   "antes": "Após o acidente de Wall Street em 1929, William Fox perdeu o controle da empresa em 1930, durante uma aquisição hostil. Sob o novo presidente Sidney R. Kent, os novos proprietários fundiram a empresa com a Twentieth Century Pictures para formar a Twentieth Century-Fox Film Corporation, mais tarde 20th Century Studios em 1935.",
+   "depois": "Depois da quebra da Bolsa de Nova York, em 1929, William Fox perdeu o controle da empresa em 1930, numa aquisição hostil. Sob o novo presidente, Sidney R. Kent, os novos donos fundiram a empresa com a Twentieth Century Pictures em 1935, formando a Twentieth Century-Fox Film Corporation (hoje 20th Century Studios).",
+   "motivo": "tradução literal (crash = quebra da Bolsa); redação"
+  },
+  {
+   "id": "fox-film",
+   "onde": "f/Fundação",
+   "antes": "in Fort Lee, New Jersey, U.S.",
+   "depois": "1915, em Fort Lee, Nova Jersey, EUA",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "fox-film",
+   "onde": "f/Setor",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/0",
+   "antes": "Cobriu uma área de. Arqueologicamente",
+   "depois": "Arqueologicamente",
+   "motivo": "frase cortada (número perdido)"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/1",
+   "antes": "bandos de guerra liderados pelos gáulos Brennos saquearam Roma, tornando-se a única vez que Roma foi conquistada por um inimigo estrangeiro em 800 anos. No entanto, Gallia Cisalpina foi conquistada pelos romanos em 204 a.C. e Gallia Narbonensis em 123 a.C.. Gália foi invadida depois de 120 a.C. pelos Cimbri e os Teutons, que por sua vez foram derrotados pelos romanos por 103 a.C..",
+   "depois": "bandos guerreiros liderados pelo gaulês Breno saquearam Roma — a única vez, em 800 anos, que Roma foi tomada por um inimigo estrangeiro. A Gália Cisalpina foi conquistada pelos romanos em 204 a.C., e a Gália Narbonense em 123 a.C. A Gália foi invadida depois de 120 a.C. pelos cimbros e teutões, que por sua vez foram derrotados pelos romanos até 103 a.C.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/1",
+   "antes": "Gallia Celtica, Gallia Belgica e Gallia Aquitania.",
+   "depois": "Gália Céltica, Gália Bélgica e Gália Aquitânia.",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/2",
+   "antes": "Enquanto os gauleses se deslocavam de uma cultura celta durante a Antiguidade Tardia, tornando-se uma cultura galo-romana, Gallia permaneceu o nome convencional do território durante o início da Idade Média, até que adquiriu uma nova identidade como o Reino Capeciano da França no período medieval. Gallia continua a ser um nome da França em grego moderno (é) e latim moderno",
+   "depois": "Embora a Gália tenha deixado a cultura celta durante a Antiguidade Tardia e se tornado galo-romana, Gallia continuou a ser o nome usual do território no início da Idade Média, até que ele ganhou nova identidade como o Reino Capetíngio da França, no período medieval. Gallia continua a ser um nome da França em grego moderno (Γαλλία) e em latim moderno",
+   "motivo": "redação; nome; lixo"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/2",
+   "antes": "O Arcebispo Católico de Lyon ainda detém o título de \"Primado dos Gauleses\" hoje.",
+   "depois": "O arcebispo católico de Lyon ainda hoje tem o título de \"Primaz das Gálias\".",
+   "motivo": "caixa"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "o alfabeto euclidiano de base jônica, com 24 letras, ordenadas de alfa a ômega, tornou-se padrão em todo o mundo de língua grega e é a versão que ainda é usada para a escrita grega hoje.",
+   "depois": "o alfabeto de base jônica dito \"euclidiano\", com 24 letras, de alfa a ômega, tornou-se padrão em todo o mundo de língua grega, e é essa a versão usada ainda hoje para escrever o grego.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/1",
+   "antes": "As formas maiúsculas e minúsculas das 24 letras são:,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+   "depois": "As formas maiúsculas e minúsculas das 24 letras são: Α α, Β β, Γ γ, Δ δ, Ε ε, Ζ ζ, Η η, Θ θ, Ι ι, Κ κ, Λ λ, Μ μ, Ν ν, Ξ ξ, Ο ο, Π π, Ρ ρ, Σ σ/ς, Τ τ, Υ υ, Φ φ, Χ χ, Ψ ψ, Ω ω.",
+   "motivo": "letras perdidas (só vírgulas)"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/2",
+   "antes": "O alfabeto grego é o ancestral de vários scripts, como o latino, gótico, copta e cirílico.",
+   "depois": "O alfabeto grego é o ancestral de vários outros, como o latino, o gótico, o copta e o cirílico.",
+   "motivo": "\"scripts\" não traduzido"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/2",
+   "antes": "o grego moderno mantendo apenas o sotaque de estresse (aguda) e a diaerese.",
+   "depois": "o grego moderno mantendo apenas o acento tônico (agudo) e o trema.",
+   "motivo": "tradução literal (stress accent = acento tônico)"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/h",
+   "antes": "Cartas",
+   "depois": "Letras",
+   "motivo": "falso cognato (letters = letras)"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/0",
+   "antes": "é Valores sonoros é Em grego antigo e moderno, as letras",
+   "depois": "Em grego antigo e moderno, as letras",
+   "motivo": "lixo; termo"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/0",
+   "antes": "que afetaram a linguagem em seus estágios pós-clássicos.",
+   "depois": "que afetaram a língua em suas fases pós-clássicas.",
+   "motivo": "falso cognato (language = língua)"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/1",
+   "antes": "Semelhante a ay como em sobreposição em inglês, mas sem pronunciar y.",
+   "depois": "",
+   "motivo": "resto de tabela, sem sentido"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/2",
+   "antes": "Antes, q como em francês qui é como em francês tôt r como em espanhol caro",
+   "depois": "",
+   "motivo": "resto de tabela, sem sentido"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/3",
+   "antes": "As correspondências são as seguintes:",
+   "depois": "",
+   "motivo": "remete a tabela ausente"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/4",
+   "antes": "Como consequência, as ortografias das palavras em grego moderno geralmente não são previsíveis apenas da pronúncia, enquanto o mapeamento inverso, da ortografia à pronúncia, geralmente é regular e previsível.",
+   "depois": "Por isso, a grafia das palavras em grego moderno em geral não pode ser deduzida só da pronúncia, enquanto o caminho inverso, da grafia à pronúncia, costuma ser regular e previsível.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/5",
+   "antes": "As seguintes vogais e dígrafos estão envolvidos nas fusões:",
+   "depois": "",
+   "motivo": "remete a lista ausente"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/0/6",
+   "antes": "Os falantes modernos do grego normalmente usam o mesmo símbolo moderno - mapeamentos sonoros na leitura do grego de todos os estágios históricos.",
+   "depois": "Os falantes modernos do grego costumam usar as correspondências modernas entre letras e sons ao ler textos gregos de todas as épocas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/1/h",
+   "antes": "Digrafos e combinações de letras",
+   "depois": "Dígrafos e combinações de letras",
+   "motivo": "acento"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/1/0",
+   "antes": "Várias combinações de letras têm valores sonoros convencionais especiais diferentes daqueles de seus componentes individuais. Entre eles estão várias letras vogais que anteriormente representavam os difthongs, mas agora são monophtongizadas. Além dos quatro mencionados acima (é, é, é, pronunciado e é, pronunciado), há também é, é e é, pronunciado. Os antigos díftongs gregos é, é e é são pronunciados, e em grego moderno. Em alguns ambientes, eles são dublados e... As combinações de consoantes gregas modernas é e é representam e (ou e); é representam e é representa. Além disso, tanto no grego antigo quanto no grego moderno, a letra é, antes de outra consoante velar, significa o nasal velar; assim é e é são pronunciados como ng em inglês como na palavra dedo (não como na palavra coisa). Em analogia com é e é, é também é usado para se posicionar antes das vogais, e, e antes e. Há também as combinações é e é.",
+   "depois": "Várias combinações de letras têm valores sonoros convencionais próprios, diferentes dos de seus componentes. Entre elas estão vários pares de vogais que antes representavam ditongos e hoje se pronunciam como uma só vogal. Além disso, tanto no grego antigo quanto no moderno, a letra gama (γ), antes de outra consoante velar, representa um som nasal, como o ng do inglês.",
+   "motivo": "letras gregas perdidas; trecho cortado"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/2/0",
+   "antes": "Na ortografia politônica tradicionalmente usada para o grego antigo e katharevousa, a vogal estressada de cada palavra carrega uma das três marcas de sotaque: ou o sotaque agudo (é), o sotaque grave (é), ou o sotaque circunflexo (é ou é). Esses sinais foram originalmente projetados para marcar diferentes formas do sotaque fonológico do grego antigo. Quando seu uso se tornou convencional e obrigatório na escrita grega, no final da antiguidade, o sotaque do tom estava evoluindo para um único sotaque de estresse, e assim os três signos não corresponderam a uma distinção fonológica na fala real desde então. Além das marcas de sotaque, cada vogal inicial deve carregar uma das duas chamadas \"marcas de respiração\": a respiração áspera (é), marcando um som no início de uma palavra, ou a respiração suave (é), marcando sua ausência. A letra rho (é), embora não seja uma vogal, também carrega respiração áspera em uma posição inicial de palavra. Se um rho foi geminado em uma palavra, o primeiro sempre teve a respiração suave e o segundo a respiração áspera (é) levando à transliteração.",
+   "depois": "Na ortografia politônica, usada tradicionalmente para o grego antigo e para a katharevousa, a vogal tônica de cada palavra leva uma de três marcas de acento: o acento agudo (ά), o grave (ὰ) ou o circunflexo (ᾶ). Esses sinais foram criados para marcar diferentes formas do acento musical do grego antigo. Quando seu uso se tornou convencional e obrigatório, no fim da Antiguidade, o acento musical já se transformava num único acento tônico, e desde então os três sinais não correspondem a nenhuma diferença real na fala. Além dos acentos, toda vogal inicial deve levar um de dois sinais chamados \"espíritos\": o espírito áspero (ἁ), que marca um som de h no início da palavra, ou o espírito brando (ἀ), que marca sua ausência. A letra rô (ρ), embora não seja vogal, também leva espírito áspero no início de palavra. Quando o rô era dobrado dentro de uma palavra, o primeiro levava espírito brando e o segundo, espírito áspero (ῤῥ), daí a transliteração rrh.",
+   "motivo": "letras gregas perdidas; tradução literal (sotaque, estresse, respiração)"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/2/1",
+   "antes": "As vogais é, é, é carregam um diacrítico adicional em certas palavras, o chamado subscript iota, que tem a forma de um pequeno traço vertical ou uma miniatura é abaixo da letra. Este iota representa o antigo desvio do que eram originalmente diftongs longos, é, é, é (ou seja,), que se tornou monotongizado durante a antiguidade. Outro diacrítico usado em grego é a diaerese (é), indicando um hiato.",
+   "depois": "As vogais α, η e ω levam, em certas palavras, um sinal adicional, o chamado iota subscrito, que tem a forma de um pequeno traço vertical ou de um ι em miniatura sob a letra (ᾳ, ῃ, ῳ). Esse iota representa o segundo elemento do que eram originalmente ditongos longos, que se reduziram a uma só vogal durante a Antiguidade. Outro sinal usado em grego é o trema (ϊ), que indica um hiato.",
+   "motivo": "letras gregas perdidas; redação"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/3/0",
+   "antes": "Há muitos métodos diferentes de traduzir textos gregos ou nomes gregos no alfabeto latino. A forma em que os nomes gregos clássicos são convencionalmente traduzidos em inglês remonta ao modo como os empréstimos gregos foram incorporados ao latim na antiguidade. Neste sistema, é é substituído por c, os diftongs é e é são renderizados como ae e oe (ou é,é); e é e é são simplificados para i e u. Marcas de respiração suaves são geralmente ignoradas e marcas de respiração ásperas são geralmente renderizadas como a letra h. Na transliteração acadêmica moderna do grego antigo, é geralmente será traduzido como k, e as combinações de vogais é, é, é, é como ai, oi, ei, ou. As letras é e é são geralmente traduzidas como th e ph; é como ch ou kh; e word-inicial é como rh.",
+   "depois": "Há muitos métodos para transcrever textos ou nomes gregos no alfabeto latino. A forma como os nomes gregos clássicos são tradicionalmente grafados em inglês remonta ao modo como as palavras gregas foram incorporadas ao latim na Antiguidade. Nesse sistema, κ é substituído por c, os ditongos αι e οι são grafados ae e oe (ou æ, œ), e ει e ου são simplificados para i e u. O espírito brando costuma ser ignorado, e o áspero geralmente é grafado com a letra h. Na transliteração acadêmica moderna do grego antigo, κ costuma ser grafado k, e as combinações de vogais αι, οι, ει, ου, como ai, oi, ei, ou. As letras θ e φ costumam ser grafadas th e ph; χ, ch ou kh; e ρ no início de palavra, rh.",
+   "motivo": "letras gregas perdidas; tradução literal"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "um roteiro chamado Linear B foi usado",
+   "depois": "uma escrita chamada linear B foi usada",
+   "motivo": "redação; datas"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "Inscrição escrita no alfabeto grego começa a emergir a partir do século VIII aC em diante.",
+   "depois": "Inscrições no alfabeto grego começam a surgir a partir do século 8 a.C.",
+   "motivo": "redação; datas"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "como as do vaso Dipylon, a xícara de Nestor e a xícara de Acesander, datam de c. 740-30 a.C..",
+   "depois": "como as do vaso do Dípilon, da taça de Nestor e da taça de Acesandro, datam de c. 740–730 a.C.",
+   "motivo": "redação; data abreviada"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "f/Tipo",
+   "antes": "Alphabet",
+   "depois": "Alfabeto",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/0",
+   "antes": "A palavra etimologia é derivada da palavra grega antiga, ela mesma, de, significando, e o sufixo, denotando.",
+   "depois": "A palavra etimologia vem do grego antigo ἐτυμολογία (etumología), formada por ἔτυμον (étumon), \"sentido verdadeiro\", e pelo sufixo -λογία (-logía), \"estudo\".",
+   "motivo": "palavras gregas perdidas; frase sem sentido"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/1",
+   "antes": "O etimo é o predicado (ou seja, caule ou raiz) do qual deriva uma palavra ou morfema posterior. Por exemplo, a palavra latina candidus, que significa, é o etimo do inglês candid. Relacionamentos são menos transparentes. Nomes de lugares ingleses como Winchester, Gloucester, Tadcaster compartilham diferentes formas de um sufixo que se originou como o castrum latino.",
+   "depois": "O étimo é a forma anterior (isto é, o tema ou a raiz) de que deriva uma palavra ou morfema posterior. Por exemplo, o latim candidus, que significa \"branco\", é o étimo do inglês candid (e do português cândido). Muitas vezes, porém, as relações são menos evidentes. Nomes de lugares ingleses como Winchester, Gloucester e Tadcaster têm formas diferentes de um sufixo que se originou do latim castrum.",
+   "motivo": "tradução errada (predecessor); significado perdido; redação"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/2",
+   "antes": "Por exemplo, o calor do inglês moderno é o reflexo do antigo inglês hǣtu. Raramente, esta palavra é usada ao contrário, e o reflexo é na verdade a palavra raiz, em vez da palavra descendente. No entanto, esse uso geralmente é preenchido pelo termo etymon. Um reflexo será descrito às vezes simplesmente como um descendente, derivado ou derivado de um etimo",
+   "depois": "Por exemplo, o inglês moderno heat (\"calor\") é o reflexo do inglês antigo hǣtu. Raramente, o termo é usado ao contrário, e o reflexo passa a ser a palavra de origem, e não a descendente; esse papel, porém, costuma caber ao termo étimo. Às vezes, um reflexo é descrito simplesmente como descendente ou derivado de um étimo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/3",
+   "antes": "em uma linguagem comum. Doublets ou gêmeos etimológicos ou gêmeos (ou possivelmente trigêmeos, e assim por diante) são especificamente cognatos dentro da mesma língua.",
+   "depois": "numa língua comum. As dubletes, ou pares etimológicos (às vezes trios, e assim por diante), são cognatos dentro de uma mesma língua.",
+   "motivo": "redação; termos"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/4",
+   "antes": "(nenhuma barreira de linguagem é cruzada). Semelhante à distinção entre etimônio e raiz,",
+   "depois": "(sem passar de uma língua a outra). Assim como se distingue étimo de raiz,",
+   "motivo": "redação"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/0/5",
+   "antes": "Por exemplo: infeliz, feliz e infeliz são todos derivados da palavra raiz feliz. Os termos raiz e derivada são usados na análise da derivação morfológica dentro de uma linguagem em estudos que não estão preocupados com a linguística histórica e que não cruzam a barreira da linguagem.",
+   "depois": "Por exemplo, infeliz, felizmente e infelizmente derivam todos da raiz feliz. Os termos raiz e derivado são usados na análise da derivação morfológica dentro de uma língua, em estudos que não tratam da linguística histórica nem comparam línguas diferentes.",
+   "motivo": "exemplo sem sentido (palavras repetidas); falso cognato"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/1/0",
+   "antes": "algumas das quais são: * Pesquisa filológica. Mudanças na forma",
+   "depois": "entre eles a pesquisa filológica: mudanças na forma",
+   "motivo": "lista despejada; falso cognato"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/1/0",
+   "antes": "Por uma comparação sistemática de línguas relacionadas, os etimólogos podem muitas vezes ser capazes de detectar quais palavras derivam de sua linguagem ancestral comum e que foram posteriormente emprestadas de outra língua. Etimologistas devem frequentemente",
+   "depois": "Outro método é a comparação sistemática de línguas aparentadas, com a qual os etimólogos muitas vezes conseguem detectar quais palavras vêm da língua ancestral comum e quais foram tomadas de empréstimo a outra língua mais tarde. Os etimólogos muitas vezes precisam",
+   "motivo": "redação"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/2/0",
+   "antes": "a mudança de linguagem, empréstimos",
+   "depois": "a evolução da própria língua, os empréstimos",
+   "motivo": "redação"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/2/1",
+   "antes": "Devido à mudança de som, não é óbvio que a palavra inglesa está relacionada com a palavra sentar (a primeira é originalmente uma formação causal da última). É ainda menos óbvio que a bênção está relacionada ao sangue (o primeiro era originalmente um termo derivado que significa \"marcar com sangue\").",
+   "depois": "Por causa da mudança de som, não é óbvio que a palavra inglesa set (\"pôr\") se relaciona com sit (\"sentar\"); a primeira era originalmente uma formação causativa da segunda. É ainda menos óbvio que bless (\"abençoar\") se relaciona com blood (\"sangue\"); a primeira era originalmente um derivado que significava \"marcar com sangue\".",
+   "motivo": "palavras inglesas perdidas"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/2/2",
+   "antes": "através da prática de contar a recitação de orações usando pequenos objetos amarrados juntos (contas). Um tipo de mudança semântica envolve a diadidialização da metáfora. Assim, a palavra \"trauma\", cujos antecessores aparentemente referenciavam um \"buraco aberto\" no corpo, passou por algum estágio metafórico",
+   "depois": "pelo costume de contar as orações recitadas com pequenos objetos enfiados num fio (as contas). Um tipo de mudança semântica é a metáfora que se torna corriqueira. Assim, a palavra \"trauma\", cujos antecessores aparentemente se referiam a um \"buraco aberto\" no corpo, passou por uma fase metafórica",
+   "motivo": "palavra inexistente; redação"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/3/0",
+   "antes": "o poeta grego Pindar (nascido em 522 a.C.)",
+   "depois": "o poeta grego Píndaro (nascido em 522 a.C.)",
+   "motivo": "nomes; título; frase sem sentido"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/3/0",
+   "antes": "Isidoro da Etimologia de Sevilha era um traçado enciclopédico de \"primeiras coisas\" que permaneceu acriticamente em uso na Europa até o século XVI. Etymologicum Genuinum é uma enciclopédia gramatical editada em Constantinopla durante o século IX, uma das várias obras bizantinas semelhantes. A Lenda Dourada do século XIII, escrita por Jacobus de Voragine,",
+   "depois": "As *Etimologias* de Isidoro de Sevilha eram um inventário enciclopédico das \"primeiras coisas\" que continuou em uso na Europa, sem espírito crítico, até o século 16. O *Etymologicum Genuinum* é uma enciclopédia gramatical organizada em Constantinopla no século 9, uma entre várias obras bizantinas semelhantes. A *Legenda Áurea*, do século 13, escrita por Jacobus de Voragine,",
+   "motivo": "frase sem sentido; títulos"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/1",
+   "antes": "Um artista versátil, ele se tornou um ator de personagens célebres mais tarde em sua carreira.",
+   "depois": "Artista versátil, tornou-se mais tarde um célebre ator de composição.",
+   "motivo": "redação; títulos no original"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/1",
+   "antes": "em National Velvet e The Human Comedy, disse que Rooney",
+   "depois": "em *National Velvet* e *The Human Comedy*, disse que Rooney",
+   "motivo": "títulos no original; redação"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/1",
+   "antes": "Ele ganhou um Globo de Ouro em 1982 e um Emmy Award no mesmo ano para o papel-título em um filme de televisão Bill e foi premiado com o Oscar Honorário em 1982.",
+   "depois": "Ganhou um Globo de Ouro em 1982 e, no mesmo ano, um Emmy pelo papel-título do telefilme *Bill*; também em 1982, recebeu o Oscar honorário.",
+   "motivo": "redação; título"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/2",
+   "antes": "e ganhou seu primeiro reconhecimento aos 17 anos como Whitey Marsh em Boys Town. Na 12a edição do Oscar,",
+   "depois": "e ganhou seu primeiro reconhecimento aos 17 anos, como Whitey Marsh em *Boys Town*. Na 12ª cerimônia do Oscar,",
+   "motivo": "títulos no original; redação"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/2",
+   "antes": "do musical da Broadway Babes in Arms; ele foi premiado com um Oscar especial de Juventude em 1939. Rooney recebeu sua segunda indicação ao Oscar na mesma categoria por seu papel como Homer Macauley em A Comédia Humana.",
+   "depois": "do musical da Broadway *Babes in Arms*; já havia recebido um Oscar especial juvenil em 1939. Rooney teve sua segunda indicação ao Oscar na mesma categoria pelo papel de Homer Macauley em *The Human Comedy*.",
+   "motivo": "títulos no original; redação"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/3",
+   "antes": "Elaborado para o exército durante a Segunda Guerra Mundial, Rooney serviu quase dois anos, entretendo mais de dois milhões de soldados no palco e no rádio. Ele foi premiado com uma Estrela de Bronze por atuar em zonas de combate. Voltando em 1945, ele era velho demais para papéis juvenis, mas muito curto para a maioria dos papéis adultos, e não conseguiu ganhar tantos papéis principais. No entanto, numerosos de baixo orçamento, mas criticamente bem recebidos, fotos até meados dos anos 1950 tinham Rooney desempenhando papéis dramáticos no que mais tarde foram considerados filmes noir. A carreira de Rooney foi renovada com performances de apoio bem recebidas em filmes como The Bold and the Brave (1956), Requiem for a Heavyweight (1962), It's a Mad, Mad, Mad World (1963), Pete's Dragon (1977) e The Black Stallion (1979). Rooney recebeu indicações ao Oscar de Melhor Ator Coadjuvante em 1957 por O Audaz e o Valente, e 1980 por O Garoto Negro. No início dos anos 80, ele voltou para a Broadway em Sugar Babies, um papel que lhe rendeu indicações para Tony Award e Drama Desk Award de Melhor Ator em um papel de liderança em um musical.",
+   "depois": "Convocado pelo exército durante a Segunda Guerra Mundial, Rooney serviu quase dois anos, divertindo mais de dois milhões de soldados no palco e no rádio, e recebeu a Estrela de Bronze por se apresentar em zonas de combate. Ao voltar, em 1945, estava velho demais para papéis juvenis e era baixo demais para a maioria dos papéis adultos, e não conseguiu tantos papéis principais. Ainda assim, até meados dos anos 1950, vários filmes de baixo orçamento, mas bem recebidos pela crítica, deram a Rooney papéis dramáticos principais, em obras mais tarde consideradas filmes noir. Sua carreira ganhou novo fôlego com papéis coadjuvantes elogiados em filmes como *The Bold and the Brave* (1956), *Requiem for a Heavyweight* (1962), *It's a Mad, Mad, Mad, Mad World* (1963), *Pete's Dragon* (1977) e *The Black Stallion* (1979). Rooney foi indicado ao Oscar de melhor ator coadjuvante em 1957, por *The Bold and the Brave*, e em 1980, por *The Black Stallion*. No início dos anos 1980, voltou à Broadway em *Sugar Babies*, papel que lhe rendeu indicações ao prêmio Tony e ao Drama Desk de melhor ator em musical.",
+   "motivo": "tradução literal (drafted, too short, pictures); títulos"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "f/Ocupação",
+   "antes": "vaudevillian",
+   "depois": "artista de vaudeville",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "f/Obras notáveis",
+   "antes": "Lista completa",
+   "depois": "",
+   "motivo": "resto sem conteúdo"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "f/Altura",
+   "antes": "5 ft 3 in",
+   "depois": "1,60 m",
+   "motivo": "unidade inglesa"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/0",
+   "antes": "\"O Papa do Pop Cinema\", \"Rei dos Filmes Beatnik\", \"O Poderoso Chefão Espiritual da Nova Hollywood\", e \"O Rei do Culto\", ele era conhecido como um pioneiro no mundo do cinema independente.",
+   "depois": "\"O Papa do Cinema Pop\", \"O Rei dos Filmes Beatnik\", \"O Padrinho Espiritual da Nova Hollywood\" e \"O Rei do Cult\", foi um pioneiro do cinema independente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/1",
+   "antes": "Muitos dos mais de 500 filmes dirigidos ou produzidos por Corman foram filmes de baixo orçamento que mais tarde atraíram seguidores de culto, como A Bucket of Blood (1959), A Pequena Loja de Horrores (1960), O Intruso (1962), X: O Homem com os Olhos de Raios X (1963), e os filmes de contracultura Os Anjos Selvagens (1966) e A Viagem (1967). House of Usher (1960) tornou-se o primeiro de oito filmes dirigidos por Corman que foram adaptados dos contos de Edgar Allan Poe, e que coletivamente vieram a ser conhecidos como o \"Poe Cycle\".",
+   "depois": "Muitos dos mais de 500 filmes dirigidos ou produzidos por Corman foram produções de baixo orçamento que mais tarde se tornaram cult, como *A Bucket of Blood* (1959), *A Pequena Loja dos Horrores* (1960), *The Intruder* (1962), *O Homem dos Olhos de Raio-X* (1963) e os filmes de contracultura *The Wild Angels* (1966) e *The Trip* (1967). *O Solar Maldito* (*House of Usher*, 1960) foi o primeiro de oito filmes dirigidos por Corman a partir de contos de Edgar Allan Poe, que ficaram conhecidos em conjunto como o \"Ciclo Poe\".",
+   "motivo": "títulos sem confirmação brasileira voltam ao original; redação"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/2",
+   "antes": "Em 2009, ele foi premiado com um Oscar \"por sua rica engendração de filmes e cineastas\".",
+   "depois": "Em 2009, recebeu um Oscar honorário \"por ter gerado, com generosidade, tantos filmes e cineastas\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/3",
+   "antes": "Corman também era famoso por lidar com a distribuição americana de muitos filmes de diretores estrangeiros notáveis",
+   "depois": "Corman também ficou conhecido por cuidar da distribuição nos Estados Unidos de muitos filmes de grandes diretores estrangeiros",
+   "motivo": "redação"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/3",
+   "antes": "Ele foi mentor e deu início a muitos jovens diretores de cinema, como",
+   "depois": "Foi mentor de muitos jovens diretores e lhes deu a primeira oportunidade, como",
+   "motivo": "redação"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/4",
+   "antes": "incluindo The Godfather Part II (1974), The Silence of the Lambs (1991), Philadelphia (1993), Apollo 13 (1995) e The Manchurian Candidate (2004). Um documentário sobre a vida e carreira de Corman intitulado Corman's World: Explorações de um Rebelde de Hollywood, dirigido por Alex Stapleton, estreou em Sundance e também exibido em Cannes em 2011; os direitos de TV do filme foram captados pela A&E IndieFilms.",
+   "depois": "como *O Poderoso Chefão: Parte II* (1974), *O Silêncio dos Inocentes* (1991), *Filadélfia* (1993), *Apollo 13* (1995) e *The Manchurian Candidate* (2004). Um documentário sobre sua vida e carreira, *Corman's World: Exploits of a Hollywood Rebel*, dirigido por Alex Stapleton, estreou no Festival de Sundance e foi exibido também em Cannes, em 2011; os direitos para a televisão foram comprados pela A&E IndieFilms.",
+   "motivo": "títulos; redação"
+  },
+  {
+   "id": "wallace-beery",
+   "onde": "l/1",
+   "antes": "Beery é mais conhecido por sua interpretação de Bill em Min e Bill (1930) ao lado de Marie Dressler, como Diretora Geral Preysing em Grand Hotel (1932), como o pirata Long John Silver em Treasure Island (1934), como Pancho Villa em Viva Villa! (1934) e seu papel principal em The Champ (1931). Beery ganhou o Oscar de Melhor Ator por The Champ.",
+   "depois": "Beery é mais conhecido por seus papéis de Bill em *Min and Bill* (1930), ao lado de Marie Dressler; do diretor-geral Preysing em *Grand Hotel* (1932); do pirata Long John Silver em *Treasure Island* (1934); de Pancho Villa em *Viva Villa!* (1934); e pelo papel principal em *The Champ* (1931), que lhe deu o Oscar de melhor ator.",
+   "motivo": "títulos; gênero trocado (Diretora Geral)"
+  },
+  {
+   "id": "wallace-beery",
+   "onde": "l/2",
+   "antes": "receberia US$ 1 a mais do que qualquer outro jogador contratado no estúdio.",
+   "depois": "receberia 1 dólar a mais do que qualquer outro ator contratado do estúdio.",
+   "motivo": "falso cognato (player = ator); redação"
+  },
+  {
+   "id": "wallace-beery",
+   "onde": "l/2",
+   "antes": "Beery foi postumamente introduzido na Calçada da Fama de Hollywood em 1960.",
+   "depois": "Beery ganhou postumamente uma estrela na Calçada da Fama de Hollywood, em 1960.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "wallace-beery",
+   "onde": "l/3",
+   "antes": "Sua personagem de filme frequente nos últimos anos foi a do canalha grosseiro e barulhento com o coração de ouro.",
+   "depois": "Nos últimos anos, seu personagem mais frequente foi o do sujeito grosseiro e barulhento, mas de bom coração.",
+   "motivo": "redação"
+  },
+  {
+   "id": "wallace-beery",
+   "onde": "l/4",
+   "antes": "Muitos dos colegas de trabalho de Beery na indústria cinematográfica descreveram Beery como sendo antagônico e perenemente despreparado para cenas.",
+   "depois": "Muitos colegas de trabalho o descreveram como hostil e sempre despreparado para as cenas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-corinth",
+   "onde": "l/0",
+   "antes": "Corinto () era uma cidade-estado",
+   "depois": "Corinto era uma cidade-estado",
+   "motivo": "parênteses vazios; distância perdida; redação"
+  },
+  {
+   "id": "ancient-corinth",
+   "onde": "l/0",
+   "antes": "A cidade moderna de Corinto está localizada aproximadamente a nordeste das ruínas antigas. Desde 1896, investigações arqueológicas sistemáticas das escavações de Corinto pela Escola Americana de Estudos Clássicos em Atenas revelaram grandes partes da cidade antiga,",
+   "depois": "A cidade moderna de Corinto fica a nordeste das ruínas antigas. Desde 1896, as escavações sistemáticas da Escola Americana de Estudos Clássicos em Atenas revelaram grandes partes da cidade antiga,",
+   "motivo": "distância perdida; redação"
+  },
+  {
+   "id": "ancient-corinth",
+   "onde": "l/1",
+   "antes": "o segundo livro de Pausanias' Description of Greece é dedicado a Corinto.",
+   "depois": "o segundo livro da *Descrição da Grécia*, de Pausânias, é dedicado a Corinto.",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "ancient-corinth",
+   "onde": "l/2",
+   "antes": "com uma população de 90.000 em 400 a.C..",
+   "depois": "com 90.000 habitantes em 400 a.C.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-corinth",
+   "onde": "f/Capital",
+   "antes": "Corinth",
+   "depois": "Corinto",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "vitagraph-studios",
+   "onde": "l/0",
+   "antes": "Foi comprado pela Warner Bros. Pictures em 1925.",
+   "depois": "Foi comprada pela Warner Bros. Pictures em 1925.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "vitagraph-studios",
+   "onde": "x/0/0",
+   "antes": "Maurice Costello (o primeiro dos ídolos matinéus), Harry T. Morey, Jean (o Cão do Vitagraph e a primeira estrela animal da Era Silenciosa)",
+   "depois": "Maurice Costello (o primeiro dos galãs de matinê), Harry T. Morey, Jean (o \"cão da Vitagraph\", primeira estrela animal do cinema mudo)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vitagraph-studios",
+   "onde": "f/Setor",
+   "antes": "Exposição, distribuição e produção de filmes",
+   "depois": "Exibição, distribuição e produção de filmes",
+   "motivo": "falso cognato (exhibition = exibição)"
+  },
+  {
+   "id": "deity",
+   "onde": "l/0",
+   "antes": "Uma divindade é \"um espírito ou ser acreditado para ter criado, ou para controlar alguma parte do universo ou vida, para o qual tal divindade é muitas vezes adorado\".",
+   "depois": "Uma divindade é \"um espírito ou ser que se acredita ter criado ou controlar alguma parte do universo ou da vida, e que por isso muitas vezes é adorado\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "deity",
+   "onde": "l/0",
+   "antes": "além das preocupações fundamentadas da vida comum\". Os falantes de inglês chamam uma divindade masculina de deus, e uma divindade feminina de deusa.",
+   "depois": "além das preocupações terrenas da vida comum\". Em inglês, como em português, a divindade masculina é chamada de deus (god), e a feminina, de deusa (goddess).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "deity",
+   "onde": "l/2",
+   "antes": "onipotente, onipresente, onisciente, onibenefívolo e eterno",
+   "depois": "onipotente, onipresente, onisciente, onibenevolente e eterno",
+   "motivo": "palavra inexistente"
+  },
+  {
+   "id": "deity",
+   "onde": "l/2",
+   "antes": "identificam com precisão Deus com o próprio Ser como uma base metafísica para atributos super-humanos.",
+   "depois": "identificam Deus com o próprio Ser, como base metafísica dos atributos sobre-humanos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "deity",
+   "onde": "l/3",
+   "antes": "personificaram fenômenos naturais, como causas ou efeitos deliberados. Algumas divindades Avestan e Védicas eram vistas como conceitos éticos.",
+   "depois": "personificaram fenômenos naturais, ora como causas deliberadas, ora como efeitos. Algumas divindades avésticas e védicas eram vistas como conceitos éticos.",
+   "motivo": "redação; gentílico"
+  },
+  {
+   "id": "deity",
+   "onde": "x/0/0",
+   "antes": "A palavra deidade em inglês deriva do francês antigo deité, o deitatem latino (deitas nominativo) ou \"natureza divina\", cunhado por Agostinho de Hipona de deus (\"deus\"). Deus é relacionado através de uma origem proto-indo-europeia comum (PIE) a deiwos. Esta raiz produz a antiga palavra indiana Deva",
+   "depois": "A palavra inglesa deity (\"deidade\") deriva do francês antigo deité, do latim deitatem (nominativo deitas), \"natureza divina\", termo cunhado por Agostinho de Hipona a partir de deus (\"deus\"). O latim deus está ligado, por uma origem comum no proto-indo-europeu, a *deiwos*. Essa raiz produziu a palavra do indiano antigo deva",
+   "motivo": "tradução literal; ordem latina"
+  },
+  {
+   "id": "deity",
+   "onde": "x/0/0",
+   "antes": "(Old Latin deivos)",
+   "depois": "(latim arcaico deivos)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "deity",
+   "onde": "x/0/1",
+   "antes": "O termo intimamente ligado \"deus\" refere-se a \"ser supremo, divindade\", de acordo com Douglas Harper, e é derivado de guthan proto-germânico, de Pie ghut-, que significa \"aquilo que é invocado\". Guth em irlandês significa \"voz\". O termo ghut- é também a fonte do antigo zovo eslavo da Igreja (\"chamar\"), huta sânscrito- (\"invocado\", um epíteto de Indra),",
+   "depois": "A palavra inglesa god, de sentido próximo, significa \"ser supremo, divindade\", segundo Douglas Harper, e deriva do protogermânico *guthan*, do indo-europeu *ghut-*, \"aquilo que é invocado\". Guth, em irlandês, significa \"voz\". A raiz *ghut-* é também a fonte do eslavo eclesiástico antigo zovo (\"chamar\") e do sânscrito huta- (\"invocado\", epíteto de Indra),",
+   "motivo": "inglês \"god\" traduzido como \"deus\"; sigla deturpada"
+  },
+  {
+   "id": "deity",
+   "onde": "x/0/2",
+   "antes": "Uma etimologia alternativa para o termo \"deus\" vem do Gaut Proto-germânico, que o traça para a raiz de TORTA ghu-to- (\"derramado\"), derivada da raiz gheu- (\"despejar, derramar uma libação\"). O termo gheu- também é a fonte do grego khein \"para derramar\". Originalmente, a palavra \"deus\" e seus outros cognatos germânicos eram substantivos neutros, mas mudaram para ser geralmente masculino após a cristianização, na qual o deus é tipicamente visto como masculino.",
+   "depois": "Uma etimologia alternativa para a palavra inglesa god vem do protogermânico *Gaut*, que a liga à raiz indo-europeia *ghu-to-* (\"derramado\"), derivada da raiz *gheu-* (\"despejar, derramar uma libação\"). A raiz *gheu-* é também a fonte do grego khein, \"derramar\". Originalmente, god e seus cognatos germânicos eram substantivos neutros, mas em geral passaram ao masculino depois da cristianização, em que Deus é tipicamente visto como masculino.",
+   "motivo": "sigla traduzida como \"TORTA\"; inglês \"god\""
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/0",
+   "antes": "tem uma gama desconcertante de significados e significados.",
+   "depois": "tem uma gama desconcertante de sentidos.",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/1",
+   "antes": "afirmando assim que o deva e o princípio supremo eterno (Brahman) é parte de cada criatura viva, que esta alma é espiritual e divina, e que realizar o autoconhecimento é conhecer o supremo.",
+   "depois": "afirmando assim que o deva e o princípio supremo eterno (Brahman) fazem parte de cada criatura viva, que essa alma é espiritual e divina, e que alcançar o autoconhecimento é conhecer o supremo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/1",
+   "antes": "Uma divindade é tipicamente conceituada como um conceito sobrenatural ou divino,",
+   "depois": "Uma divindade é tipicamente concebida como algo sobrenatural ou divino,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/2",
+   "antes": "que são geralmente reunidos em um panteão de deuses e deusas, com rituais que acompanham.",
+   "depois": "geralmente reunidas num panteão de deuses e deusas, com seus rituais.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/3",
+   "antes": "Uma divindade monoteísta é geralmente descrita como onipotente, onipresente, onisciente, onibenefívola e eterna. No entanto, nem todas as divindades foram consideradas desta forma e uma entidade não precisa ser onipotente, onipresente, onisciente, onibenefívola ou eterna",
+   "depois": "Uma divindade monoteísta é geralmente descrita como onipotente, onipresente, onisciente, onibenevolente e eterna. No entanto, nem todas as divindades foram vistas dessa forma, e uma entidade não precisa ser onipotente, onipresente, onisciente, onibenevolente ou eterna",
+   "motivo": "palavra inexistente; concordância"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/3",
+   "antes": "pode ser validamente adorado. Henoteísmo, aceita",
+   "depois": "pode ser legitimamente adorada. O henoteísmo aceita",
+   "motivo": "concordância"
+  },
+  {
+   "id": "deity",
+   "onde": "x/2/h",
+   "antes": "Pré-histórico",
+   "depois": "Pré-história",
+   "motivo": "título"
+  },
+  {
+   "id": "deity",
+   "onde": "x/2/0",
+   "antes": "Estudiosos inferir a provável existência de divindades no período pré-histórico de inscrições e artes pré-históricas, como desenhos de cavernas, mas não está claro o que estes esboços e pinturas são e por que eles foram feitos.",
+   "depois": "Os estudiosos deduzem a provável existência de divindades na pré-história a partir de inscrições e da arte pré-histórica, como as pinturas em cavernas, mas não está claro o que esses esboços e pinturas representam nem por que foram feitos.",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "deity",
+   "onde": "x/2/0",
+   "antes": "Astarte, Cybele e Afrodite",
+   "depois": "Astarte, Cibele e Afrodite",
+   "motivo": "nome português; concordância"
+  },
+  {
+   "id": "deity",
+   "onde": "x/2/0",
+   "antes": "como representações de qualquer tipo de divindades, muito menos deusas.",
+   "depois": "como representação de qualquer divindade, muito menos de uma deusa.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/0",
+   "antes": "Representa a primeira civilização grega avançada e distintamente na Grécia continental com seus estados palacianos, organização urbana, obras de arte e sistema de escrita.",
+   "depois": "Representa a primeira civilização avançada e propriamente grega da Grécia continental, com seus Estados palacianos, organização urbana, obras de arte e sistema de escrita.",
+   "motivo": "redação; nomes em forma portuguesa"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/0",
+   "antes": "incluíam Pylos, Tiryns e Midea no Peloponeso, Orchomenos, Tebas e Atenas na Grécia Central, e Iolcos na Tessália. Os assentamentos micênicos também apareceram em Epirus,",
+   "depois": "incluíam Pilos, Tirinto e Midea, no Peloponeso; Orcômeno, Tebas e Atenas, na Grécia Central; e Iolco, na Tessália. Assentamentos micênicos também surgiram no Épiro,",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/1",
+   "antes": "essencial para a economia micênico. Seu roteiro silábico, Linear B,",
+   "depois": "essencial para a economia micênica. Sua escrita silábica, o linear B,",
+   "motivo": "concordância; \"roteiro\" (script = escrita)"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/1",
+   "antes": "Na cabeça desta sociedade estava o rei, conhecido como um wanax.",
+   "depois": "No topo dessa sociedade estava o rei, chamado *wanax*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/2",
+   "antes": "a ser seguida pela Idade das Trevas Grega, um período de transição sem registro que levou à Grécia arcaica, onde mudanças significativas ocorreram de formas centralizadas em palácios para formas descentralizadas de organização socioeconômica (incluindo o uso extensivo de ferro). Várias teorias foram propostas para o fim desta civilização, entre elas a invasão Dorian",
+   "depois": "e foi seguida pela Idade das Trevas grega, um período de transição sem registros escritos que levou à Grécia arcaica, quando a organização socioeconômica passou de formas centradas nos palácios a formas descentralizadas (incluindo o uso extensivo do ferro). Várias teorias foram propostas para o fim dessa civilização, entre elas a invasão dórica",
+   "motivo": "redação; gentílico"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/2",
+   "antes": "incluindo o Ciclo Épico de Tróia.",
+   "depois": "incluindo o ciclo épico de Troia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/0/0",
+   "antes": "O período do início do heládico (EH) (c. 3200-2000 a.C.) foi um período de prosperidade com o uso de metais e um crescimento na tecnologia, economia e organização social. O período do Médio Heládico (MH) (c. 2000-700/1675 a.C.) enfrentou um ritmo mais lento de desenvolvimento, bem como a evolução de habitações do tipo megaron e enterros de túmulos de cist. A fase final do período heládico médio, conhecido como Helladic III Médio (c. 1750-1675 a.C.), sobrepõe-se aproximadamente com o início do período heládico tardio (c. 1700/1675-1050 a.C.),",
+   "depois": "o Heládico Antigo (c. 3200–2000 a.C.) foi um período de prosperidade, com o uso de metais e progressos na tecnologia, na economia e na organização social; o Heládico Médio (c. 2000–1700/1675 a.C.) teve um ritmo mais lento de desenvolvimento e viu a evolução das habitações do tipo mégaron e dos sepultamentos em cistas. A fase final do Heládico Médio, chamada Heládico Médio III (c. 1750–1675 a.C.), coincide aproximadamente com o início do Heládico Recente (c. 1700/1675–1050 a.C.),",
+   "motivo": "data errada (700 por 1700); termos"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/0/1",
+   "antes": "O período final heládico é dividido em LHI e LHII, ambos coincidem com a fase intermediária da Grécia micênica (c. 1700/1675-1420 a.C.), e LHIII (c. 1420-1050 a.C.), o período de expansão e declínio da civilização micênica. O período de transição da Idade do Bronze para a Idade do Ferro na Grécia é conhecido como Sub-micênica (c. 1050-1000 a.C.).",
+   "depois": "O Heládico Recente divide-se em HR I e HR II, que coincidem com a fase intermediária da Grécia micênica (c. 1700/1675–1420 a.C.), e HR III (c. 1420–1050 a.C.), período de expansão e declínio da civilização micênica. A transição da Idade do Bronze para a Idade do Ferro na Grécia é chamada de período submicênico (c. 1050–1000 a.C.).",
+   "motivo": "termos"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/0/2",
+   "antes": "considera o início da ocupação micênico no Peloponeso no Médio Heládico III (c. 1750-1675 a.C.), e divide todo o tempo micênico em três períodos culturais: Micênicos precoces (c. 1750-1700 a.C.), Idade do Bronze palaciano (c. 1400-1600 a.C.), e Idade do Bronze Pós-palacial (c. 1200-1050 a.C.).",
+   "depois": "situa o início da ocupação micênica do Peloponeso no Heládico Médio III (c. 1750–1675 a.C.) e divide toda a época micênica em três períodos culturais: Micênico Inicial (c. 1750–1400 a.C.), Idade do Bronze Palacial (c. 1400–1200 a.C.) e Idade do Bronze Pós-Palacial (c. 1200–1050 a.C.).",
+   "motivo": "datas erradas (conferidas na base); concordância"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/0",
+   "antes": "A decifração do script linear B micênico, um sistema de escrita adaptado para o uso da língua grega (indo-europeia) do final da Idade do Bronze, demonstrou a continuidade do discurso grego do segundo milênio aC até o oitavo século aC, quando um novo alfabeto derivado de fenício surgiu.",
+   "depois": "A decifração da escrita linear B micênica, um sistema adaptado para a língua grega (indo-europeia) do final da Idade do Bronze, demonstrou a continuidade da língua grega desde o 2º milênio a.C. até o século 8 a.C., quando surgiu um novo alfabeto, derivado do fenício.",
+   "motivo": "\"script/roteiro\" (escrita); redação; datas"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/0",
+   "antes": "Finalmente, o roteiro registra o advento",
+   "depois": "Por fim, essa escrita registra o advento",
+   "motivo": "\"roteiro\" (escrita); concordância"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/0",
+   "antes": "Grécia Micênico foram usados por Homero",
+   "depois": "Grécia micênica foram usados por Homero",
+   "motivo": "concordância"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/1",
+   "antes": "Homer usou os etnônimos Achaeans, Danaans e Argives para se referir aos sitiantes, e esses nomes parecem ter passado desde o momento em que estavam em uso até o momento em que Homer os aplicou como termos coletivos em sua Ilíada. Há uma referência isolada a a-ka-wi-ja-de nos registros lineares B em Knossos, Creta datada de 1400 a.C., que presumivelmente se refere a um estado micênico (acaeano)",
+   "depois": "Homero usou os etnônimos aqueus, dânaos e argivos para se referir aos sitiantes, e esses nomes parecem ter sobrevivido desde a época em que estavam em uso até o momento em que Homero os aplicou como termos coletivos na Ilíada. Há uma referência isolada a a-ka-wi-ja-de nos registros em linear B de Cnossos, em Creta, datados de 1400 a.C., que presumivelmente se refere a um Estado micênico (aqueu)",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/2",
+   "antes": "durante o reinado do faraó Tutmoses III (r. 1479-1425 a.C.). Esta terra é geograficamente definida em uma inscrição do reinado de Amenhotep III (r. c. 1390-1352 a.C.), onde um número de cidades de Danaya são mencionadas, que cobrem a maior parte do sul da Grécia continental. Entre eles, cidades como Micenas, Nauplion e Tebas foram identificadas com certeza. Danaya foi equiparado ao etnônimo Danaoi (é),",
+   "depois": "durante o reinado do faraó Tutmés III (r. 1479–1425 a.C.). Essa terra é definida geograficamente numa inscrição do reinado de Amenófis III (r. c. 1390–1352 a.C.), que menciona várias cidades de Danaya, cobrindo a maior parte do sul da Grécia continental. Entre elas, cidades como Micenas, Náuplia e Tebas foram identificadas com segurança. Danaya foi equiparada ao etnônimo Danaoi (Δαναοί),",
+   "motivo": "nomes em forma portuguesa; letras gregas perdidas"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/3",
+   "antes": "contatos micênicas-anatólicos durante este período, concluem que o termo Ahhiyawa deve ter sido usado em referência ao mundo micênica (terra dos aqueus), ou pelo menos a uma parte dele. Este termo também pode ter conotações mais amplas em alguns textos, possivelmente referindo-se a todas as regiões colonizadas por micênicas ou regiões sob controle político micênica direto. Outro etnônimo semelhante, Ekwesh, no século XII a.C., inscrições egípcias tem sido comumente identificado com os Ahhiyawans. Estes Ekwesh foram mencionados como um grupo de pessoas do mar.",
+   "depois": "contatos micênico-anatólios nesse período concluem que o termo Ahhiyawa deve ter sido usado em referência ao mundo micênico (a terra dos aqueus), ou pelo menos a uma parte dele. Em alguns textos, o termo também pode ter sentido mais amplo, talvez abrangendo todas as regiões colonizadas pelos micênicos ou sob seu controle político direto. Outro etnônimo semelhante, Ekwesh, que aparece em inscrições egípcias do século 12 a.C., tem sido comumente identificado com o povo de Ahhiyawa. Esses Ekwesh foram mencionados como um dos Povos do Mar.",
+   "motivo": "concordância; frase truncada"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/2/0",
+   "antes": "é Período micênica precoce e era do túmulo do eixo (c. 1750400 a.C.)é",
+   "depois": "O primeiro período é o micênico inicial, época dos túmulos de poço (c. 1750–1400 a.C.).",
+   "motivo": "lixo; data grudada; título solto transformado em frase"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/3/h",
+   "antes": "Era Koine ou Idade do Bronze Palacial (c. 1400-200 a.C.)",
+   "depois": "Era Koiné ou Idade do Bronze Palacial (c. 1400–1200 a.C.)",
+   "motivo": "data errada (conferida na base)"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/3/0",
+   "antes": "os micênicas começaram a espalhar sua influência por todo o Egeu e a Anatólia Ocidental. Por volta de 1450 a.C., o palácio de Knossos era governado por uma elite micênica que formou uma cultura micênica-minoica híbrida. Micênicos também colonizaram várias outras ilhas do mar Egeu, chegando até Rhodes. Os micênicas tornaram-se o poder dominante da região, marcando o início da era micênica \"Koine\" (de é, comum),",
+   "depois": "os micênicos começaram a espalhar sua influência por todo o Egeu e pela Anatólia Ocidental. Por volta de 1450 a.C., o palácio de Cnossos era governado por uma elite micênica, que formou uma cultura híbrida micênico-minoica. Os micênicos também colonizaram várias outras ilhas do mar Egeu, chegando até Rodes. Tornaram-se o poder dominante da região, o que marca o início da era micênica \"Koiné\" (do grego κοινή, \"comum\"),",
+   "motivo": "concordância; nomes; letra grega perdida"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "l/1",
+   "antes": "Hermes, e Hestia ou Dionísio",
+   "depois": "Hermes e Héstia ou Dionísio",
+   "motivo": "nome português"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "l/2",
+   "antes": "até Magna Grécia",
+   "depois": "até a Magna Grécia",
+   "motivo": "regência"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/0/0",
+   "antes": "\"Não houve centralização de autoridade sobre as práticas e crenças religiosas gregas; a mudança foi regulada apenas no nível cívico. Assim, o fenômeno que estamos estudando não é de fato uma \"religião\" organizada. Em vez disso, poderíamos pensar nas crenças e práticas dos gregos em relação aos deuses como um grupo de \"dialetos religiosos\" intimamente relacionados que se assemelhavam muito mais do que os dos não-gregos.",
+   "depois": "Como observa Barbette Stanley Spaeth, não havia autoridade central sobre as práticas e crenças religiosas gregas; as mudanças eram reguladas apenas no nível de cada cidade. Assim, não se tratava de fato de uma \"religião\" organizada: as crenças e práticas dos gregos em relação aos deuses podem ser vistas como um conjunto de \"dialetos religiosos\" muito próximos, que se pareciam entre si muito mais do que com os dos não gregos.",
+   "motivo": "citação de fonte protegida, sem fecho e em primeira pessoa; parafraseada"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/0",
+   "antes": "Poseidon governou o mar e terremotos, Hades projetou seu notável poder através dos reinos da morte e do Submundo, e Helios controlou o sol. Outras divindades governavam conceitos abstratos; por exemplo, o amor controlado por Afrodite.",
+   "depois": "Poseidon governava o mar e os terremotos, Hades exercia seu poder sobre os domínios da morte e o mundo subterrâneo, e Hélio controlava o sol. Outras divindades governavam conceitos abstratos; por exemplo, o amor, governado por Afrodite.",
+   "motivo": "tradução literal; tempos verbais"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/1",
+   "antes": "Eles tinham que obedecer ao destino, conhecido pela mitologia grega como os Moirai, que sobrepujavam qualquer um de seus poderes ou vontades divinas.",
+   "depois": "Tinham de obedecer ao destino, representado na mitologia grega pelas Moiras, que se sobrepunha a qualquer poder ou vontade divina.",
+   "motivo": "nome português; redação"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/2",
+   "antes": "apoiam os gregos (veja Theomachy).",
+   "depois": "apoiam os gregos.",
+   "motivo": "remissão inútil"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/3",
+   "antes": "Poseidon estava associado com Aetiopia e Tróia",
+   "depois": "Poseidon estava associado à Etiópia e a Troia",
+   "motivo": "nome português"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/4",
+   "antes": "os próprios gregos estavam bem cientes de que a Artemis adorava em Esparta, a caçadora virgem, era uma divindade muito diferente da Artemis que era uma deusa da fertilidade muito maturada em Éfeso.",
+   "depois": "os próprios gregos sabiam bem que a Ártemis adorada em Esparta, a caçadora virgem, era uma divindade muito diferente da Ártemis de Éfeso, deusa da fertilidade.",
+   "motivo": "frase sem sentido (\"muito maturada\"); nome português"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/2/0",
+   "antes": "Foi governado por Hades, um irmão de Zeus, e era conhecido como Hades. Tártaro era um lugar de tormento para os condenados, e Elísio um lugar de prazeres para os virtuosos. No início da religião micênico todos os mortos foram para Hades, mas o surgimento de cultos misteriosos na era arcaica levou ao desenvolvimento de lugares como Tártaro e Elísios.",
+   "depois": "Era governado por Hades, irmão de Zeus, e também se chamava Hades. O Tártaro era um lugar de tormento para os condenados, e o Elísio, um lugar de prazeres para os virtuosos. Na antiga religião micênica, todos os mortos iam para o Hades, mas o surgimento dos cultos de mistérios na era arcaica levou à concepção de lugares como o Tártaro e o Elísio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/2/1",
+   "antes": "Alcmene, Anfíaraus, Ganímedes, Ino, Meliceres, Menelau, Peleus,",
+   "depois": "Alcmena, Anfiarau, Ganimedes, Ino, Melicertes, Menelau, Peleu",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/2/2",
+   "antes": "Epicuro ensinou que a alma era simplesmente átomos que foram dissolvidos na morte, então deixou de existir ao morrer.",
+   "depois": "Epicuro ensinou que a alma era feita apenas de átomos que se dispersavam na morte, e que, portanto, ela deixava de existir quando a pessoa morria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/3/0",
+   "antes": "como Heracles e seus doze trabalhos, Odisseu e sua viagem para casa, Jason e a busca",
+   "depois": "como Héracles e seus doze trabalhos, Odisseu e sua viagem de volta para casa, Jasão e a busca",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/3/1",
+   "antes": "Muitas espécies existiam na mitologia grega. Os principais entre estes eram os deuses e os humanos, embora os Titãs (que antecederam os deuses olímpicos) também aparecessem frequentemente nos mitos gregos. Espécies menores incluíam os centauros meio-homem-meio-cavalo, as ninfas baseadas na natureza (as ninfas das árvores eram dryads, as ninfas do mar eram Nereids) e os sátiros meio-homem e meio-cabra. Algumas criaturas na mitologia grega eram monstruosas, como o gigante Cyclops, a besta-mar, Scylla, o redemoinho Charybdis, Gorgons, e o meio-homem, meio-touro Minotauro.",
+   "depois": "A mitologia grega tinha muitas espécies de seres. As principais eram os deuses e os humanos, embora os Titãs (que antecederam os deuses olímpicos) também aparecessem com frequência nos mitos. Entre as espécies menores estavam os centauros, metade homem e metade cavalo; as ninfas, ligadas à natureza (as das árvores eram as dríades; as do mar, as nereidas); e os sátiros, metade homem e metade bode. Algumas criaturas eram monstruosas, como os gigantescos Ciclopes, o monstro marinho Cila, o redemoinho Caríbdis, as Górgonas e o Minotauro, metade homem e metade touro.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/4/0",
+   "antes": "Um dos conceitos morais mais importantes para os gregos era a aversão à arrogância. Hubris constituiu muitas coisas, desde estupro até profanação de um cadáver, e foi um crime em Atenas. Embora o orgulho e a vaidade não fossem considerados pecados, os gregos enfatizavam a moderação. O orgulho só se tornou arrogância quando foi a extremos, como qualquer outro vício. O mesmo se pensava em comer e beber. Qualquer coisa feita em excesso não foi considerada adequada. Os gregos antigos colocavam, por exemplo, importância no atletismo e intelecto igualmente. Na verdade, muitas das competições deles incluíam ambas. O orgulho não era mau até que se tornou tudo-consumidor ou prejudicial para os outros.",
+   "depois": "Um dos conceitos morais mais importantes para os gregos era o horror à *hybris* (desmedida, arrogância). A *hybris* abrangia muitos atos, do estupro à profanação de um cadáver, e era crime em Atenas. Embora o orgulho e a vaidade não fossem considerados pecados, os gregos valorizavam a moderação. O orgulho só se tornava *hybris* quando levado ao extremo, como qualquer outro vício. O mesmo valia para comer e beber: nada feito em excesso era considerado adequado. Os gregos antigos davam, por exemplo, igual importância ao atletismo e ao intelecto; muitas de suas competições incluíam os dois. O orgulho não era um mal, a menos que se tornasse desmedido ou prejudicasse os outros.",
+   "motivo": "termo grego; redação"
+  },
+  {
+   "id": "athena",
+   "onde": "l/0",
+   "antes": "Atena ou Atena, muitas vezes dado o epíteto Pallas, é uma deusa grega antiga associada com sabedoria, guerra e artesanato que mais tarde foi sincretizado com a deusa romana Minerva e Etrusco Menrva.",
+   "depois": "Atena, muitas vezes chamada pelo epíteto Palas, é uma deusa grega antiga associada à sabedoria, à guerra e ao artesanato, que mais tarde foi identificada com a deusa romana Minerva e com a etrusca Menrva.",
+   "motivo": "nome repetido; concordância"
+  },
+  {
+   "id": "athena",
+   "onde": "l/0",
+   "antes": "e o gorgoneio.",
+   "depois": "e o gorgoneion.",
+   "motivo": "termo"
+  },
+  {
+   "id": "athena",
+   "onde": "l/1",
+   "antes": "De sua origem como deusa do palácio Egeu, Atena",
+   "depois": "Desde sua origem como deusa palaciana do Egeu, Atena",
+   "motivo": "redação; gênero; nomes"
+  },
+  {
+   "id": "athena",
+   "onde": "l/1",
+   "antes": "Como patrono do artesanato e da tecelagem, Athena era conhecida como Ergane, e ela foi creditada com outras invenções, como o arado e a carruagem. Ela também era uma deusa guerreira, e acreditava-se que levaria soldados para a batalha como Athena Promachos. Seu principal festival em Atenas foi o Panathenaia, que foi comemorado durante o mês de Hekatombaion no meio do verão",
+   "depois": "Como padroeira do artesanato e da tecelagem, Atena era chamada de Ergane, e atribuíam-lhe outras invenções, como o arado e o carro. Era também uma deusa guerreira, que, segundo se acreditava, conduzia os soldados à batalha como Atena Prómacos. Sua principal festa em Atenas eram as Panateneias, celebradas no mês de Hecatombeão, em pleno verão,",
+   "motivo": "gênero trocado; nomes em forma portuguesa"
+  },
+  {
+   "id": "athena",
+   "onde": "l/1",
+   "antes": "e foi o festival mais importante no calendário ateniense.",
+   "depois": "e que eram a festa mais importante do calendário ateniense.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "athena",
+   "onde": "l/2",
+   "antes": "Athena venceu Poseidon em uma competição sobre o patrocínio da cidade, criando a primeira oliveira. Ela era conhecida por uma variedade de epítetos em diferentes cidades, como Athena Parthenos \"Athena a Virgem\". Em um mito arcaico do ático, Hefesto tentou e não conseguiu estuprá-la, resultando em Gaia dando à luz Erichthonius,",
+   "depois": "Atena venceu Poseidon numa disputa pelo patronato da cidade, criando a primeira oliveira. Ela tinha vários epítetos em diferentes cidades, como Atena Pártenos, \"Atena, a Virgem\". Num mito arcaico da Ática, Hefesto tentou violentá-la, sem conseguir, e disso resultou que Gaia deu à luz Erictônio,",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "athena",
+   "onde": "l/2",
+   "antes": "Gigantomaquise, onde ela matou Encélado. Ela era a deusa patrona do esforço heróico; acreditava-se que ela tinha ajudado os heróis Perseus, Heracles, Bellerophon e Jason.",
+   "depois": "Gigantomaquia, onde matou Encélado. Era a deusa protetora das façanhas heroicas; acreditava-se que tinha ajudado os heróis Perseu, Héracles, Belerofonte e Jasão.",
+   "motivo": "palavra deturpada; nomes em forma portuguesa"
+  },
+  {
+   "id": "athena",
+   "onde": "l/3",
+   "antes": "Artistas ocidentais e alegóricos têm usado Atena",
+   "depois": "Artistas e alegoristas ocidentais têm usado Atena",
+   "motivo": "redação"
+  },
+  {
+   "id": "athena",
+   "onde": "x/0/0",
+   "antes": "Athena está associada à cidade de Atenas. O nome da cidade em grego antigo é é (Athȇnai),",
+   "depois": "Atena está associada à cidade de Atenas. O nome da cidade em grego antigo é Ἀθῆναι (Athênai),",
+   "motivo": "letras gregas perdidas; nome"
+  },
+  {
+   "id": "athena",
+   "onde": "x/0/0",
+   "antes": "(ou Tebas, em inglês, onde o 's' é a formação plural). O nome Athenai é provavelmente de origem pré-grega porque contém o presumivelmente morfema pré-grego.",
+   "depois": "(em inglês, Thebes, em que o s marca o plural). O nome Athenai é provavelmente de origem pré-grega, porque contém o morfema -ān-, presumivelmente pré-grego.",
+   "motivo": "redação; morfema perdido"
+  },
+  {
+   "id": "athena",
+   "onde": "x/0/1",
+   "antes": "Em seu diálogo Cratylus, o antigo filósofo grego Platão (428-347 a.C.) dá algumas etimologias bastante imaginativas do nome de Atena, com base nas teorias dos antigos atenienses e suas especulações etimológicas:",
+   "depois": "Em seu diálogo *Crátilo*, o filósofo grego Platão (428–347 a.C.) dá algumas etimologias bastante imaginativas para o nome de Atena, com base nas teorias e especulações dos antigos atenienses.",
+   "motivo": "título; frase terminava em dois-pontos (trecho ausente)"
+  },
+  {
+   "id": "athena",
+   "onde": "x/0/2",
+   "antes": "Assim, Platão acreditava que o nome de Atena era derivado do grego é, Atheonóa - que os gregos posteriores racionalizaram a partir da mente da divindade (é, theós) (é, noũs). O orador do século II Aelius Aristides tentou derivar símbolos naturais das raízes etimológicas dos nomes de Atena para ser éter, ar, terra e lua.",
+   "depois": "Platão acreditava que o nome de Atena vinha do grego Ἀθεονόα (Atheonóa), que gregos posteriores explicaram como \"a mente (νοῦς, noûs) da divindade (θεός, theós)\". O orador Élio Aristides, do século 2, tentou extrair das raízes do nome de Atena símbolos naturais: o éter, o ar, a terra e a lua.",
+   "motivo": "letras gregas perdidas; nome português"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/0",
+   "antes": "Atena era originalmente a deusa do Egeu do palácio, que presidiu o artesanato doméstico e protegeu o rei. Uma única inscrição grega micênico a-ta-na po-ti-ni-ja aparece em Knossos nas tabuletas lineares B do final da era Minoan II \"Sala das tabuletas de Carruagem\"; estes compreendem o arquivo Linear B mais antigo em qualquer lugar.",
+   "depois": "Atena era originalmente a deusa palaciana do Egeu, que presidia o artesanato doméstico e protegia o rei. A inscrição micênica a-ta-na po-ti-ni-ja aparece uma única vez em Cnossos, nas tabuletas em linear B da \"Sala das Tabuletas dos Carros\", do Minoico Recente II; elas formam o arquivo em linear B mais antigo que se conhece.",
+   "motivo": "tradução literal (tablets = comprimidos); nomes; erro de nome (Best = Melhor)"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/0",
+   "antes": "Uma série de sinais a-ta-no-dju-wa-ja aparece no corpus ainda não decifrado de comprimidos Lineares A, escritos na língua Minoica não classificada. Isso poderia estar ligado com as expressões lineares B Mycenaean a-ta-na po-ti-ni-ja",
+   "depois": "Uma sequência de sinais, a-ta-no-dju-wa-ja, aparece no corpus ainda não decifrado das tabuletas em linear A, escritas na língua minoica, ainda não classificada. Isso poderia estar ligado às expressões micênicas em linear B a-ta-na po-ti-ni-ja",
+   "motivo": "tradução literal (comprimidos); redação"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/0",
+   "antes": "resultando em uma tradução \"Athena de Zeus\" ou \"Atena divina\". Da mesma forma, na mitologia grega e na tradição épica, Atena figura como uma filha de Zeus (é é; cfr. Dyeus).",
+   "depois": "o que resultaria numa tradução \"Atena de Zeus\" ou \"Atena divina\". Do mesmo modo, na mitologia grega e na tradição épica, Atena figura como filha de Zeus (cf. Dyeus).",
+   "motivo": "nome; lixo"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/0",
+   "antes": "Melhor traduz o a-ta-nū-tī inicial,",
+   "depois": "Best traduz o a-ta-nū-tī inicial,",
+   "motivo": "nome traduzido (Jan Best)"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/1",
+   "antes": "coberta por um enorme escudo figura oito; isso pode representar a deusa guerreira com seu paládio, ou seu paládio em uma representação anicônica. Na \"Procession Fresco\" em Knossos, que foi reconstruída pelos micênicas,",
+   "depois": "coberta por um enorme escudo em forma de oito; isso pode representar a deusa guerreira com seu paládio, ou o próprio paládio, numa representação sem figura. No \"Afresco da Procissão\", em Cnossos, reconstruído pelos micênicos,",
+   "motivo": "redação; título em inglês; concordância"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/2",
+   "antes": "Nilsson e outros afirmam que, nos primeiros tempos, Athena era uma coruja ou uma deusa das aves em geral. No terceiro livro da Odisseia, ela assume a forma de uma águia-mar. Os defensores dessa visão argumentam que ela deixou cair a máscara profilática antes de perder as asas. \"Athena, quando ela aparecer na arte,\" Jane Ellen Harrison observa, \"...que ela perdeu completamente a forma animal, reduziu as formas que ela usava de cobra e pássaro a atributos, mas ocasionalmente em pinturas em vasos de figuras negras ela ainda aparece com asas.\"",
+   "depois": "Nilsson e outros afirmam que, nos primeiros tempos, Atena era uma coruja ou uma deusa das aves em geral. No terceiro livro da Odisseia, ela assume a forma de uma águia-marinha. Os defensores dessa visão argumentam que ela abandonou a máscara protetora antes de perder as asas. Jane Ellen Harrison observa que Atena, quando aparece na arte, já perdeu completamente a forma animal e reduziu a atributos as formas de serpente e de pássaro que tinha, mas às vezes, em vasos de figuras negras, ainda aparece com asas.",
+   "motivo": "redação; citação truncada"
+  },
+  {
+   "id": "athena",
+   "onde": "x/3/h",
+   "antes": "Pallas Athena",
+   "depois": "Palas Atena",
+   "motivo": "nome português"
+  },
+  {
+   "id": "athena",
+   "onde": "x/3/0",
+   "antes": "O epíteto de Athena Pallas - seu mais famoso - é derivado de é, que significa \"brandir [como uma arma]\", ou, mais provavelmente, de é e palavras relacionadas, que significa \"jovem, jovem\". Sobre este tema, Walter Burkert diz \"ela é a Pallas de Atenas, Pallas Athenaie, assim como Hera de Argos está aqui Argeie\". Nos últimos tempos, depois que o significado original do nome foi esquecido, os gregos inventaram mitos para explicar suas origens, como os relatados pelo filósofo epicurista Philodemus e pela Bibliotheca de Pseudo-Apollodorus,",
+   "depois": "Palas, o mais famoso epíteto de Atena, deriva de πάλλω, \"brandir [uma arma]\", ou, mais provavelmente, de παλλακίς e palavras relacionadas, que significam \"jovem, moça\". Sobre isso, Walter Burkert diz: \"ela é a Palas de Atenas, Pallas Athenaie, assim como a Hera de Argos é Here Argeie\". Em épocas posteriores, quando o sentido original do nome já tinha sido esquecido, os gregos inventaram mitos para explicar sua origem, como os relatados pelo filósofo epicurista Filodemo e pela *Biblioteca* do Pseudo-Apolodoro,",
+   "motivo": "letras gregas perdidas; nomes; palavra repetida"
+  },
+  {
+   "id": "livy",
+   "onde": "l/0",
+   "antes": "conhecido em inglês como Lívio, foi um historiador romano. Ele escreveu uma história monumental de Roma e do povo romano, intitulado, cobrindo o período desde as primeiras lendas de Roma antes da fundação tradicional em 753 a.C. através do reinado de Augusto na própria vida de Lívio. Ele estava em boas relações com membros da dinastia Julio-Claudiana e era amigo de Augusto. Lívio encorajou o jovem sobrinho de Augusto, o futuro imperador Cláudio, a escrever a história.",
+   "depois": "conhecido em inglês como Livy, foi um historiador romano. Escreveu uma história monumental de Roma e do povo romano, intitulada *Ab urbe condita* (\"Desde a fundação da cidade\"), que cobre o período que vai das primeiras lendas de Roma, anteriores à fundação tradicional da cidade, em 753 a.C., até o reinado de Augusto, em vida do próprio Lívio. Mantinha boas relações com membros da dinastia júlio-claudiana e era amigo de Augusto. Lívio incentivou o jovem sobrinho-neto de Augusto, o futuro imperador Cláudio, a dedicar-se a escrever história.",
+   "motivo": "nome inglês; título perdido; redação"
+  },
+  {
+   "id": "livy",
+   "onde": "x/0/0",
+   "antes": "provavelmente em 59 a.C.. Na época de seu nascimento, sua cidade natal, Patavium, era a segunda mais rica da península italiana, e a maior da província de Cisalpine Gália (norte da Itália). A Gália Cisalpina foi fundida na Itália durante sua vida",
+   "depois": "provavelmente em 59 a.C. Na época de seu nascimento, Patavium era a segunda cidade mais rica da península Itálica e a maior da província da Gália Cisalpina (norte da Itália). A Gália Cisalpina foi incorporada à Itália durante sua vida",
+   "motivo": "ordem; tradução literal"
+  },
+  {
+   "id": "livy",
+   "onde": "f/Nascimento",
+   "antes": "59 BC",
+   "depois": "59 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "livy",
+   "onde": "f/Morte",
+   "antes": "AD 17 (aged 74–75)",
+   "depois": "17 d.C. (aos 74 ou 75 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "livy",
+   "onde": "f/Anos de atividade",
+   "antes": "Golden Age of Latin",
+   "depois": "Idade de Ouro da literatura latina",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "no décimo ano do cerco de uma década de Tróia;",
+   "depois": "no décimo e último ano do cerco de Troia;",
+   "motivo": "redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/1",
+   "antes": "Em meados do século XIX, tanto a guerra quanto a cidade eram amplamente vistas como não históricas. Em 1868, o arqueólogo alemão Heinrich Schliemann conheceu Frank Calvert, que convenceu Schliemann de que Troy estava no que é hoje Hisarlık na Turquia moderna.",
+   "depois": "Em meados do século 19, tanto a guerra quanto a cidade eram vistas pela maioria como lendárias. Em 1868, o arqueólogo alemão Heinrich Schliemann conheceu Frank Calvert, que o convenceu de que Troia ficava no lugar hoje chamado Hisarlık, na Turquia.",
+   "motivo": "nome; falso sentido"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/2",
+   "antes": "geralmente datam do século XII aC ou do século XI aC, muitas vezes preferindo as datas dadas por Eratóstenes, 1194-1184 a.C., que correspondem aproximadamente à evidência arqueológica de uma queima catastrófica de Tróia VII, e o colapso da Idade do Bronze.",
+   "depois": "geralmente o situam no século 12 ou no século 11 a.C., muitas vezes preferindo as datas dadas por Eratóstenes, 1194–1184 a.C., que correspondem aproximadamente aos indícios arqueológicos de um incêndio catastrófico de Troia VII e ao colapso da Idade do Bronze.",
+   "motivo": "redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/0",
+   "antes": "causada por Eris. Eris, a deusa da discórdia, não foi convidada para o casamento de Peleus e Thetis, e assim chegou e, apesar disso, jogou uma maçã dourada inscrita \"para os mais belos\". Cada uma das deusas afirmou ser a \"mais bela\" e a legítima dona da maçã. Eles submeteram o julgamento a um pastor que encontraram cuidando de seu rebanho. Cada uma das deusas prometeu ao jovem uma bênção em troca de seu favor: poder, sabedoria ou amor. A juventude - na verdade Paris, um príncipe troiano que havia sido criado no campo - escolheu o amor, e concedeu a maçã a Afrodite. Seu julgamento lhe valeu a ira de Hera e Atena, mas deu-lhe a bênção de Afrodite que fez Helen, a Rainha de Esparta, e a mais bela de todas as mulheres, se apaixonar por ele. Quando Helen deixou sua família para estar com Paris, seu ex-marido Menelau, o rei espartano,",
+   "depois": "causada por Éris. Éris, a deusa da discórdia, não foi convidada para o casamento de Peleu e Tétis, mas apareceu assim mesmo e lançou uma maçã de ouro com a inscrição \"para a mais bela\". Cada uma das deusas afirmou ser a \"mais bela\" e a legítima dona da maçã. Elas submeteram a decisão a um pastor que encontraram cuidando de seu rebanho. Cada deusa prometeu ao jovem uma recompensa em troca de seu voto: poder, sabedoria ou amor. O jovem — na verdade Paris, um príncipe troiano que tinha sido criado no campo — escolheu o amor e deu a maçã a Afrodite. Sua escolha lhe valeu a ira de Hera e Atena, mas também o favor de Afrodite, que fez Helena, rainha de Esparta e a mais bela de todas as mulheres, apaixonar-se por ele. Quando Helena deixou a família para ficar com Paris, seu marido, Menelau, o rei espartano,",
+   "motivo": "nomes em forma portuguesa; concordância; redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/1",
+   "antes": "Após a morte de muitos heróis, incluindo os Aqueus Aquiles e Ajax, e os Troianos Hector e Paris, a cidade caiu no ardil do Cavalo de Tróia.",
+   "depois": "Depois da morte de muitos heróis, entre eles os aqueus Aquiles e Ájax e os troianos Heitor e Paris, a cidade caiu graças ao ardil do Cavalo de Troia.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/1",
+   "antes": "Poucos dos aqueus retornaram em segurança para suas casas e muitas colônias fundadas em praias distantes. Os romanos mais tarde traçaram sua origem para Eneias, filho de Afrodite e um dos troianos, que foi dito ter levado os troianos sobreviventes para a Itália.",
+   "depois": "Poucos aqueus voltaram sãos e salvos para casa, e muitos fundaram colônias em praias distantes. Mais tarde, os romanos atribuíram sua origem a Eneias, filho de Afrodite e um dos troianos, que, segundo a lenda, levou os troianos sobreviventes para a Itália.",
+   "motivo": "frase sem verbo; redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/2",
+   "antes": "no resumo de Proclus,",
+   "depois": "no resumo de Proclo,",
+   "motivo": "nome português"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/1/0",
+   "antes": "e tinha muitos assuntos dos quais muitas crianças nasceram. Como Zeus acreditava que havia muitas pessoas povoando a Terra, ele imaginou Momus ou Themis, que usaria a Guerra de Tróia como um meio de despovoar a Terra, especialmente seus descendentes semideuses.",
+   "depois": "e teve muitos casos amorosos, dos quais nasceram muitos filhos. Como Zeus achava que havia gente demais na Terra, concebeu com Momo, ou com Têmis, o plano de usar a Guerra de Troia como meio de despovoar a Terra, sobretudo de seus descendentes semideuses.",
+   "motivo": "falso cognato (affairs = casos amorosos); frase sem sentido"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/2/0",
+   "antes": "Zeus veio aprender com Temis ou Prometeu, depois que Hércules o libertou do Cáucaso, que, como seu pai Cronus, ele seria derrubado por um de seus filhos. Outra profecia afirmava que um filho da ninfa-do-mar Thetis, com quem Zeus se apaixonou depois de olhar para ela nos oceanos ao largo da costa grega, se tornaria maior do que seu pai. Por uma ou ambas estas razões, seja por ordem de Zeus ou porque ela queria agradar Hera, que a havia criado, Tetis foi prometida a um rei humano idoso, Peleu, filho de Aeacus.",
+   "depois": "Zeus soube por Têmis, ou por Prometeu depois que Héracles o libertou no Cáucaso, que, como seu pai, Cronos, seria derrubado por um de seus filhos. Outra profecia dizia que um filho da ninfa marinha Tétis, por quem Zeus se apaixonara ao vê-la no mar perto da costa grega, seria maior que o pai. Por uma dessas razões ou pelas duas, fosse por ordem de Zeus, fosse porque ela quisesse agradar a Hera, que a criara, Tétis foi prometida a um rei mortal idoso, Peleu, filho de Éaco.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/3/h",
+   "antes": "Elopement de Paris e Helen",
+   "depois": "A fuga de Paris e Helena",
+   "motivo": "inglês no título"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/3/0",
+   "antes": "A mulher mais bonita do mundo era Helen, enteada de Tyndareus, Rei de Esparta. Sua mãe era Leda, que tinha sido estuprada ou seduzida por Zeus na forma de um cisne. As contas diferem sobre qual dos quatro filhos de Leda, dois pares de gêmeos, foram criados por Zeus e que por Tyndareus. No entanto, Helen é sempre creditada como filha de Zeus, embora alguns relatos digam que ele a gerou com Nemesis, que a entregou a Tyndareus e Leda. Helen tinha muitos pretendentes,",
+   "depois": "A mulher mais bonita do mundo era Helena, enteada de Tíndaro, rei de Esparta. Sua mãe era Leda, que tinha sido violentada ou seduzida por Zeus na forma de um cisne. Os relatos divergem sobre quais dos quatro filhos de Leda, dois pares de gêmeos, eram de Zeus e quais de Tíndaro. Helena, porém, é sempre dada como filha de Zeus, embora alguns relatos digam que ele a gerou com Nêmesis, que a entregou a Tíndaro e Leda. Helena tinha muitos pretendentes,",
+   "motivo": "nomes em forma portuguesa; tradução literal (accounts = relatos)"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/3/1",
+   "antes": "Em troca do apoio de Tyndareus ao seu próprio terno em relação a Penelope, ele sugeriu que Tyndareus exige que todos os pretendentes de Helen prometam que defenderiam o casamento de Helen, independentemente de quem ele escolheu. Os pretendentes juraram o juramento necessário sobre os pedaços cortados de um cavalo, embora não sem uma certa quantidade de resmungos.",
+   "depois": "Em troca do apoio de Tíndaro a seu próprio pedido de casamento a Penélope, sugeriu que Tíndaro exigisse de todos os pretendentes de Helena a promessa de defender o casamento dela, fosse quem fosse o escolhido. Os pretendentes fizeram o juramento sobre os pedaços de um cavalo esquartejado, não sem alguma reclamação.",
+   "motivo": "tradução literal (suit = pedido de casamento); nomes"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/4/0",
+   "antes": "Menelau e seu aliado, Ulisses, viajaram para Tróia, onde sem sucesso procuraram recuperar Helen por meios diplomáticos.",
+   "depois": "Menelau e seu aliado, Odisseu, viajaram para Troia, onde tentaram, sem sucesso, recuperar Helena por meios diplomáticos.",
+   "motivo": "nome uniforme (Odisseu); nome português"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/5/0",
+   "antes": "Desde o casamento de Menelau, Odisseu casou com Penélope e teve um filho, Telêmaco. Para evitar a guerra, ele fingiu loucura e semeou seus campos com sal. Palamedes o enganou colocando Telêmaco, depois um bebê, na frente do caminho do arado. Odisseu se afastou,",
+   "depois": "Depois do casamento de Menelau, Odisseu casou-se com Penélope e teve um filho, Telêmaco. Para fugir da guerra, fingiu-se de louco e semeou sal em seus campos. Palamedes o desmascarou pondo Telêmaco, então um bebê, diante do arado. Odisseu desviou o arado,",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/0",
+   "antes": "de quem se chama.",
+   "depois": "de quem vem seu nome.",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/1",
+   "antes": "Ele recebeu várias instituições acadêmicas importantes,",
+   "depois": "A cidade abrigou várias instituições acadêmicas importantes,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/2",
+   "antes": "como os Aghlabids, Tahirids, Samanids, Saffarids e Tulunids.",
+   "depois": "como os aglábidas, os taíridas, os samânidas, os safáridas e os tulúnidas.",
+   "motivo": "nomes de dinastias"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/3",
+   "antes": "com poder político e militar real descansando nas mãos dos Buyids iranianos",
+   "depois": "com o poder político e militar real nas mãos dos buídas iranianos",
+   "motivo": "tradução literal; nome"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/3",
+   "antes": "foi formalmente reintegrado em 1261",
+   "depois": "foi formalmente restabelecido em 1261",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/0",
+   "antes": "Essa relação familiar com Maomé os fez apelar para aqueles que estavam descontentes com o governo dos califas omíadas (661-1750), que não descendiam da mesma família.",
+   "depois": "Esse parentesco com Maomé atraiu os descontentes com o governo dos califas omíadas (661–750), que não descendiam da mesma família.",
+   "motivo": "data errada (1750 por 750); redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/1",
+   "antes": "transferido formalmente o Imamate para",
+   "depois": "transferido formalmente o imamato para",
+   "motivo": "termo; tempo verbal"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/1",
+   "antes": "depois de terem alcançado o poder e precisaram ampliar",
+   "depois": "depois de chegarem ao poder, quando precisavam ampliar",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/3",
+   "antes": "Apesar de estar na fronteira do mundo islâmico, ele englobava uma população",
+   "depois": "Embora ficasse na fronteira do mundo islâmico, abrigava uma população",
+   "motivo": "redação; tradução literal (aggrieved = descontentes)"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/3",
+   "antes": "os colonos aflitos de Merv",
+   "depois": "os colonos descontentes de Merv",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/4",
+   "antes": "Apoio aos abássidas espalhados por Khurasan durante os anos 740.",
+   "depois": "O apoio aos abássidas espalhou-se pelo Khurasan nos anos 740.",
+   "motivo": "frase sem verbo; redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/4",
+   "antes": "Ibrahim al-Imam (quarta descendente de Abbas)",
+   "depois": "Ibrahim al-Imam (descendente de Abbas na quarta geração)",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/0/5",
+   "antes": "(15 Ramadan 129 AH)",
+   "depois": "(15 do Ramadã do ano 129 da Hégira)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/1/0",
+   "antes": "O reinado de Al-Saffah foi gasto consolidando o domínio abássida",
+   "depois": "O reinado de al-Saffah foi dedicado a consolidar o domínio abássida",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/1/0",
+   "antes": "(o comandante na batalha no Grande Zab)",
+   "depois": "(comandante na batalha do Grande Zab)",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "x/2/0",
+   "antes": "na última metade do século VIII (750-800) sob vários califas competentes e seus vizires para inaugurar as mudanças administrativas necessárias para manter a ordem dos desafios políticos criados pela natureza distante do império, e a comunicação limitada em todo ele. Foi também durante este período inicial da dinastia, em particular durante o governo de al-Mansur, Harun al-Rashid e al-Ma'mun, que sua reputação e poder foram criados.",
+   "depois": "na segunda metade do século 8 (750–800), sob vários califas competentes e seus vizires, para fazer as mudanças administrativas necessárias à manutenção da ordem diante dos desafios políticos criados pelas grandes distâncias do império e pela comunicação limitada dentro dele. Foi também nesse período inicial da dinastia, em particular nos governos de al-Mansur, Harun al-Rashid e al-Ma'mun, que se formaram sua reputação e seu poder.",
+   "motivo": "redação"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "f/Capital",
+   "antes": "Baghdad",
+   "depois": "Bagdá",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/0",
+   "antes": "Na bolsa de estudos moderna, eles normalmente incluem",
+   "depois": "Nos estudos modernos, o termo costuma incluir",
+   "motivo": "tradução literal (scholarship = estudos)"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/0",
+   "antes": "Outros falantes germânicos, como os Bastarnae e os Godos, viviam mais a leste no que é hoje a Moldávia e a Ucrânia. O termo Germani é geralmente usado apenas para se referir a povos históricos do 1o ao 4o séculos dC.",
+   "depois": "Outros povos de língua germânica, como os bastarnas e os godos, viviam mais a leste, no que é hoje a Moldávia e a Ucrânia. O termo Germani costuma ser usado apenas para povos históricos dos séculos 1 a 4 d.C.",
+   "motivo": "nome; séculos"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/1",
+   "antes": "Alguns estudiosos chamam o termo de abandono total como uma construção moderna, já que agrupar \"povos germânicos\" implica uma identidade de grupo comum para a qual há pouca evidência.",
+   "depois": "Alguns estudiosos defendem o abandono total do termo, por considerá-lo uma construção moderna, já que agrupar \"povos germânicos\" implica uma identidade comum para a qual há poucas provas.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/1",
+   "antes": "Essa cultura existia na mesma época em que a Primeira Mudança Consonante Germânica é teorizada para ter ocorrido, levando a línguas germânicas reconhecíveis.",
+   "depois": "Essa cultura existia na época em que, segundo as teorias, teria ocorrido a primeira mutação consonantal germânica, que deu origem a línguas germânicas reconhecíveis.",
+   "motivo": "redação"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/2",
+   "antes": "mas se retiraram após sua derrota chocante na Batalha da Floresta de Teutoburg em 9 d.C..",
+   "depois": "mas se retiraram depois da derrota desastrosa na Batalha da Floresta de Teutoburgo, em 9 d.C.",
+   "motivo": "nomes em forma portuguesa; redação"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/2",
+   "antes": "contra os germânicos Marcomanni e Quadi com seus aliados, que era conhecido como as Guerras Marcomanicas.",
+   "depois": "contra os marcomanos e quados germânicos e seus aliados, conhecido como Guerras Marcomânicas.",
+   "motivo": "nomes em forma portuguesa; falso cognato (eventualmente)"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/2",
+   "antes": "entraram no Império Romano e, eventualmente, estabeleceram seus próprios \"reinos bárbaros\" dentro do território do próprio Império Romano Ocidental. Com o tempo, os Franks se tornaram os mais poderosos deles, conquistando muitos dos outros. Eventualmente, o rei franco Carlos Magno reivindicou o título de Imperador do Sacro Império Romano para si mesmo em 800.",
+   "depois": "entraram no Império Romano e acabaram estabelecendo seus próprios \"reinos bárbaros\" no território do Império Romano do Ocidente. Com o tempo, os francos se tornaram os mais poderosos deles e conquistaram muitos dos outros. Por fim, o rei franco Carlos Magno reivindicou para si, em 800, o título de imperador.",
+   "motivo": "falso cognato (eventualmente); nome"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/3",
+   "antes": "Denotado pelo termo paganismo germânico, eles variavam por todo o território ocupado por povos de língua germânica.",
+   "depois": "Essas práticas, chamadas de paganismo germânico, variavam por todo o território ocupado por povos de língua germânica.",
+   "motivo": "redação; \"roteiro\" (script = escrita)"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/3",
+   "antes": "Os povos germânicos compartilhavam um roteiro nativo - conhecido como runas - por volta do primeiro século ou antes,",
+   "depois": "Os povos germânicos tinham, por volta do século 1 ou antes, uma escrita própria, as runas,",
+   "motivo": "\"roteiro\" (script = escrita)"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/4",
+   "antes": "uma lei dominada pelos conceitos de rivalidade e compensação de sangue.",
+   "depois": "uma lei dominada pelos conceitos de vingança entre famílias e de compensação pelo sangue derramado.",
+   "motivo": "tradução literal (feud = vingança)"
+  },
+  {
+   "id": "polis",
+   "onde": "l/0",
+   "antes": "Principalmente na Grécia e Ásia Menor, as poleis culturais gregas foram fundadas nas regiões do Mediterrâneo e do Mar Negro.",
+   "depois": "Embora ficassem em sua maioria na Grécia e na Ásia Menor, foram fundadas *poleis* de cultura grega em todo o Mediterrâneo e na região do Mar Negro.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "polis",
+   "onde": "l/1",
+   "antes": "A palavra grega moderna é (póli), \"cidade\", está localizada dentro de um (chóra), \"país\", que é um é (patrída) ou \"terra natal\" para seus cidadãos.",
+   "depois": "Em grego moderno, a πόλη (póli), \"cidade\", fica dentro de uma χώρα (chóra), \"país\", que é a πατρίδα (patrída), a \"terra natal\" de seus cidadãos.",
+   "motivo": "letras gregas perdidas; concordância"
+  },
+  {
+   "id": "polis",
+   "onde": "l/1",
+   "antes": "Poleis tinha suas próprias constituições e exigia",
+   "depois": "As poleis tinham suas próprias constituições e exigiam",
+   "motivo": "concordância"
+  },
+  {
+   "id": "polis",
+   "onde": "l/2",
+   "antes": "Particularmente durante o período arcaico, Poleis enviou colonos",
+   "depois": "Sobretudo no período arcaico, as poleis enviaram colonos",
+   "motivo": "concordância"
+  },
+  {
+   "id": "polis",
+   "onde": "l/3",
+   "antes": "como os Sicels em Siracusa.",
+   "depois": "como os sículos em Siracusa.",
+   "motivo": "gentílico português"
+  },
+  {
+   "id": "polis",
+   "onde": "x/0/0",
+   "antes": "A palavra grega moderna é (polē) é um descendente direto da palavra antiga, e significa aproximadamente \"cidade\" ou uma área urbana. No entanto, o termo grego antigo que para uma área urbana era asty (é), em vez de polis.",
+   "depois": "A palavra grega moderna πόλη (póli) descende diretamente da antiga e significa aproximadamente \"cidade\" ou área urbana. No entanto, o termo do grego antigo para área urbana era asty (ἄστυ), e não polis.",
+   "motivo": "letras gregas perdidas; redação"
+  },
+  {
+   "id": "polis",
+   "onde": "f/População",
+   "antes": "7.500.000+",
+   "depois": "",
+   "motivo": "ficha sem sentido (polis não é um país)"
+  },
+  {
+   "id": "polis",
+   "onde": "f/Tipo",
+   "antes": "Microestado constitucional",
+   "depois": "",
+   "motivo": "ficha sem sentido (polis não é um país)"
+  },
+  {
+   "id": "relief",
+   "onde": "l/0",
+   "antes": "O termo alívio vem do verbo latino, para aumentar. Criar uma escultura em relevo (também conhecida como escultura em relevo) é dar a impressão de que o material esculpido foi levantado acima do plano de fundo. Quando um relevo é esculpido em uma superfície plana de madeira (produzindo uma escultura em relevo) ou pedra, o campo é realmente abaixado, deixando as áreas não esculpidas parecendo mais altas. A abordagem requer arrepios do fundo, o que pode ser demorado. Por outro lado, um alívio poupa a formação da parte traseira de um sujeito, e é menos frágil e mais seguro fixado do que uma escultura na rodada, especialmente um de uma figura de pé onde os tornozelos são um ponto fraco potencial, particularmente em pedra. Em outros materiais, como metal, argila, estuque de gesso, cerâmica ou papel machê, a forma pode ser simplesmente adicionada ou levantada do fundo. Reliefs de bronze monumentais são feitos por fundição.",
+   "depois": "O termo relevo vem do verbo latino relevare, \"levantar\". Criar uma escultura em relevo é dar a impressão de que o material esculpido foi erguido acima do fundo. Quando um relevo é esculpido numa superfície plana de madeira ou de pedra, na verdade é o fundo que se rebaixa, e as áreas não desbastadas parecem mais altas. Esse método exige desbastar o fundo, o que pode ser demorado. Em compensação, o relevo dispensa a modelagem da parte de trás da figura e é menos frágil e mais bem fixado do que uma escultura de vulto redondo, sobretudo a de uma figura em pé, cujos tornozelos são um ponto fraco, principalmente na pedra. Em outros materiais, como metal, argila, estuque, cerâmica ou papel machê, a forma pode simplesmente ser acrescentada ao fundo ou erguida a partir dele. Os relevos monumentais de bronze são feitos por fundição.",
+   "motivo": "falso sentido (alívio por relevo); termo latino; tradução literal"
+  },
+  {
+   "id": "relief",
+   "onde": "l/1",
+   "antes": "Existem diferentes graus de alívio, dependendo do grau de projeção da forma esculpida do campo, para o qual os termos italiano e francês ainda são usados às vezes em inglês. A gama completa inclui alto relevo (italiano, francês), onde mais de 50% da profundidade é mostrada e pode haver áreas desbastadas, meio relevo (italiano), baixo relevo (italiano, francês:), e raso-relevo (italiano), onde o avião é apenas muito ligeiramente menor do que os elementos esculpidos. Há também um alívio afundado, que foi principalmente restrito ao Antigo Egito (veja abaixo). No entanto, a distinção entre alto alívio e baixo alívio é a mais clara e mais importante, e estes dois são geralmente os únicos termos usados para discutir a maioria dos trabalhos.",
+   "depois": "Há diferentes graus de relevo, conforme o quanto a forma esculpida se projeta do fundo. A gama completa inclui o alto-relevo (em italiano, alto-rilievo; em francês, haut-relief), em que aparece mais de 50% da profundidade e pode haver partes vazadas; o meio-relevo (mezzo-rilievo); o baixo-relevo (basso-rilievo; em francês, bas-relief); e o relevo raso (rilievo schiacciato), em que o plano fica só um pouco abaixo dos elementos esculpidos. Há também o relevo rebaixado, usado sobretudo no Antigo Egito. A distinção entre alto-relevo e baixo-relevo, porém, é a mais clara e importante, e esses dois costumam ser os únicos termos usados para a maioria das obras.",
+   "motivo": "termos perdidos; falso sentido (alívio)"
+  },
+  {
+   "id": "relief",
+   "onde": "l/2",
+   "antes": "A definição destes termos é um tanto variável, e muitos trabalhos combinam áreas em mais de uma delas, raramente deslizando entre elas em uma única figura; consequentemente, alguns escritores preferem evitar todas as distinções. O oposto da escultura de relevo é o contra-relevo, ou, onde a forma é cortada no campo ou fundo, em vez de se levantar dele; isso é muito raro em escultura monumental. Hifens podem ou não ser usados em todos esses termos, embora raramente sejam vistos em \"relief desleixado\" e são comuns em \"\" e \"contra-relevo\". Obras na técnica são descritas como \"em relevo\", e, especialmente na escultura monumental, o trabalho em si é \"um alívio\".",
+   "depois": "A definição desses termos é um tanto variável, e muitas obras combinam áreas de mais de um grau, embora raramente passem de um a outro numa mesma figura; por isso, alguns autores preferem evitar essas distinções. O oposto do relevo é o contrarrelevo, ou entalhe, em que a forma é escavada no fundo em vez de se erguer dele; isso é muito raro na escultura monumental. As obras feitas com essa técnica são descritas como \"em relevo\", e, sobretudo na escultura monumental, a obra em si é chamada de \"um relevo\".",
+   "motivo": "frase sobre hifens do inglês cortada; falso sentido (alívio)"
+  },
+  {
+   "id": "relief",
+   "onde": "l/3",
+   "antes": "Alívios são comuns em todo o mundo nas paredes dos edifícios e uma variedade de configurações menores, e uma sequência de vários painéis ou seções de alívio pode representar uma narrativa estendida. O alívio é mais adequado para descrever assuntos complicados com muitas figuras e poses muito ativas, como batalhas, do que \"escultura na rodada\". A maioria dos relevos arquitetônicos antigos foram originalmente pintados, o que ajudou a definir formas em baixo relevo. O assunto dos relevos é para referência conveniente assumido neste artigo para ser geralmente figuras, mas escultura em relevo muitas vezes retrata padrões geométricos decorativos ou folhagem, como nos arabescos da arte islâmica, e pode ser de qualquer assunto.",
+   "depois": "Os relevos são comuns em todo o mundo nas paredes dos edifícios e em vários suportes menores, e uma sequência de painéis ou seções em relevo pode representar uma longa narrativa. O relevo é mais adequado do que a escultura de vulto redondo para representar temas complicados, com muitas figuras e poses muito movimentadas, como batalhas. A maioria dos relevos arquitetônicos antigos era originalmente pintada, o que ajudava a definir as formas em baixo-relevo. Os relevos costumam representar figuras, mas também retratam muitas vezes padrões geométricos decorativos ou folhagens, como nos arabescos da arte islâmica, e podem ter qualquer tema.",
+   "motivo": "falso sentido (alívio); tradução literal"
+  },
+  {
+   "id": "relief",
+   "onde": "l/4",
+   "antes": "(se dentro de cavernas, sejam naturais ou feitas pelo homem, eles são mais propensos a serem chamados de \"cortados com rocha\"). Este tipo é encontrado em muitas culturas, em particular as do Antigo Oriente Próximo e países budistas. Uma estela é uma pedra de pé, muitas delas carregam relevos.",
+   "depois": "(quando ficam dentro de cavernas, naturais ou artificiais, costumam ser chamados de \"escavados na rocha\"). Esse tipo é encontrado em muitas culturas, em particular as do Antigo Oriente Próximo e dos países budistas. Uma estela é uma pedra erguida, e muitas delas trazem relevos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/1",
+   "antes": "séculos XII ou XIII aC.",
+   "depois": "séculos 12 ou 13 a.C.",
+   "motivo": "séculos; abreviatura"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/0",
+   "antes": "na inscrição Knossos é incerta.",
+   "depois": "na inscrição de Cnossos é incerta.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/1",
+   "antes": "em uma forma que combina excelência em alguns ou todos os aspectos, lutando com fraqueza e perguntas em outros aspectos, heroicos em perspectivas e ações, mas amarrados com emoções e desejos.",
+   "depois": "numa forma que combina excelência em alguns aspectos ou em todos, fraqueza e dúvidas em outros, heroísmo no modo de ver e de agir, mas presa a emoções e desejos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "athena",
+   "onde": "x/2/0",
+   "antes": "De maneira semelhante ao seu patrocínio de várias atividades e cidades gregas, Atena foi considerada uma \"protetora de heróis\" e uma \"patrona de arte\" e várias tradições locais relacionadas às artes e artesanato.",
+   "depois": "Assim como era padroeira de várias atividades e cidades gregas, Atena era considerada \"protetora dos heróis\" e \"padroeira das artes\", e de várias tradições locais ligadas às artes e ao artesanato.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/0",
+   "antes": "Esta cultura material foi encontrada em toda a Gália e no extremo leste como o sul da Polônia, Eslováquia e Hungria.",
+   "depois": "Essa cultura material foi encontrada em toda a Gália e, a leste, até o sul da Polônia, a Eslováquia e a Hungria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lingua-franca",
+   "onde": "l/0",
+   "antes": "é uma linguagem sistematicamente usada",
+   "depois": "é uma língua sistematicamente usada",
+   "motivo": "falso cognato (language = língua)"
+  },
+  {
+   "id": "etymology",
+   "onde": "l/1",
+   "antes": "Ao analisar linguagens relacionadas com uma técnica conhecida como método comparativo, os linguistas podem fazer inferências sobre sua linguagem materna compartilhada e seu vocabulário.",
+   "depois": "Ao analisar línguas aparentadas com a técnica chamada método comparativo, os linguistas podem fazer inferências sobre a língua-mãe comum e seu vocabulário.",
+   "motivo": "falso cognato (language = língua)"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/0",
+   "antes": "pelo contato com a ilha minoica Creta e outras culturas",
+   "depois": "pelo contato com a Creta minoica e outras culturas",
+   "motivo": "redação"
+  },
+  {
+   "id": "roger-corman",
+   "onde": "l/2",
+   "antes": "Ele foi o co-fundador da New World Pictures,",
+   "depois": "Foi cofundador da New World Pictures,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "state-religion",
+   "onde": "l/1",
+   "antes": "d.C..",
+   "depois": "d.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "l/4",
+   "antes": "século XIX",
+   "depois": "século 19",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/0",
+   "antes": "século XVI",
+   "depois": "século 16",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "indo-european-languages",
+   "onde": "x/0/0",
+   "antes": "século XX",
+   "depois": "século 20",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/1/0",
+   "antes": "século XVII",
+   "depois": "século 17",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/1/0",
+   "antes": "século XIX",
+   "depois": "século 19",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/h",
+   "antes": "século XVI",
+   "depois": "século 16",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/1",
+   "antes": "européia",
+   "depois": "europeia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/3",
+   "antes": "séculos XVI",
+   "depois": "séculos 16",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/4/3",
+   "antes": "séculos 16 e XVII",
+   "depois": "séculos 16 e 17",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/5/h",
+   "antes": "século XIX",
+   "depois": "século 19",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/5/0",
+   "antes": "século XIX",
+   "depois": "século 19",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "latin-script",
+   "onde": "x/6/h",
+   "antes": "século XX",
+   "depois": "século 20",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/0",
+   "antes": "séculos V",
+   "depois": "séculos 5",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "gaul",
+   "onde": "l/1",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "século IX",
+   "depois": "século 9",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "século VIII",
+   "depois": "século 8",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "século IV",
+   "depois": "século 4",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "8 aC",
+   "depois": "8 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "4 aC",
+   "depois": "4 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/2",
+   "antes": "século IX",
+   "depois": "século 9",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/2",
+   "antes": "século V",
+   "depois": "século 5",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "l/2",
+   "antes": "5 aC",
+   "depois": "5 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "séculos XVI",
+   "depois": "séculos 16",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "século XIII",
+   "depois": "século 13",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "século IX",
+   "depois": "século 9",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "século VIII",
+   "depois": "século 8",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "3 aC",
+   "depois": "3 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "8 aC",
+   "depois": "8 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "greek-alphabet",
+   "onde": "x/4/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "etymology",
+   "onde": "l/0",
+   "antes": "século XXI",
+   "depois": "século 21",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "etymology",
+   "onde": "x/3/0",
+   "antes": "século XVIII",
+   "depois": "século 18",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "mickey-rooney",
+   "onde": "l/2",
+   "antes": "estréia",
+   "depois": "estreia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/1",
+   "antes": "idéia",
+   "depois": "ideia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "deity",
+   "onde": "x/1/1",
+   "antes": "idéia",
+   "depois": "ideia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "l/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/0",
+   "antes": "século VIII",
+   "depois": "século 8",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/1/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "mycenaean-greece",
+   "onde": "x/3/0",
+   "antes": "século XV",
+   "depois": "século 15",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/1",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/1/2",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "ancient-greek-religion",
+   "onde": "x/2/1",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "athena",
+   "onde": "l/2",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "athena",
+   "onde": "x/1/1",
+   "antes": "século XX",
+   "depois": "século 20",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "século XIII",
+   "depois": "século 13",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "século XII",
+   "depois": "século 12",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "2 aC",
+   "depois": "2 a.C.",
+   "motivo": "abreviatura a.C."
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/0",
+   "antes": "Odisséia",
+   "depois": "Odisseia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/1",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/1",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/2",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "l/2",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/0",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/1",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/2",
+   "antes": "Tróia",
+   "depois": "Troia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "trojan-war",
+   "onde": "x/0/2",
+   "antes": "Odisséia",
+   "depois": "Odisseia",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/2",
+   "antes": "século IX",
+   "depois": "século 9",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "abbasid-caliphate",
+   "onde": "l/3",
+   "antes": "século X",
+   "depois": "século 10",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/1",
+   "antes": "séculos VI",
+   "depois": "séculos 6",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/1",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/1",
+   "antes": "a.C..",
+   "depois": "a.C.",
+   "motivo": "ponto duplicado"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/2",
+   "antes": "século I",
+   "depois": "século 1",
+   "motivo": "séculos em algarismos arábicos"
+  },
+  {
+   "id": "germanic-peoples",
+   "onde": "l/4",
+   "antes": "assembléia",
+   "depois": "assembleia",
+   "motivo": "grafia atual"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "vitagraph-studios",
+   "tipo": "duplicado",
+   "motivo": "Mesma base (Vitagraph Studios) que o verbete 'vitagraph'; manter um só. Texto deste foi corrigido mesmo assim."
+  },
+  {
+   "id": "latin-script",
+   "tipo": "título",
+   "motivo": "Título 'Roteiro latino' é tradução errada de 'Latin script'; sugerir 'Alfabeto latino' (o campo título não pode ser editado por este formato)."
+  },
+  {
+   "id": "relief",
+   "tipo": "título",
+   "motivo": "Título 'Alívio' é tradução errada de 'Relief'; sugerir 'Relevo'."
+  },
+  {
+   "id": "athena",
+   "tipo": "título",
+   "motivo": "Título em inglês 'Athena'; forma portuguesa 'Atena'."
+  },
+  {
+   "id": "livy",
+   "tipo": "título",
+   "motivo": "Título em inglês 'Livy'; forma portuguesa 'Tito Lívio'."
+  },
+  {
+   "id": "trojan-war",
+   "tipo": "título",
+   "motivo": "Grafia atual 'Guerra de Troia' (sem acento)."
+  },
+  {
+   "id": "germanic-peoples",
+   "tipo": "título",
+   "motivo": "Caixa: 'Povos germânicos'."
+  },
+  {
+   "id": "ancient-greek-religion",
+   "tipo": "título",
+   "motivo": "'Antiga religião grega' soa traduzido; sugerir 'Religião da Grécia Antiga'."
+  },
+  {
+   "id": "ancient-corinth",
+   "tipo": "título",
+   "motivo": "'Antiga Corinto' soa traduzido; sugerir 'Corinto Antiga'."
+  }
+ ],
+ "lidos": [
+  "state-religion",
+  "indo-european-languages",
+  "strabo",
+  "latin-script",
+  "lingua-franca",
+  "nero",
+  "fox-film",
+  "gaul",
+  "greek-alphabet",
+  "etymology",
+  "mickey-rooney",
+  "roger-corman",
+  "wallace-beery",
+  "ancient-corinth",
+  "vitagraph-studios",
+  "deity",
+  "mycenaean-greece",
+  "ancient-greek-religion",
+  "athena",
+  "livy",
+  "trojan-war",
+  "abbasid-caliphate",
+  "germanic-peoples",
+  "polis",
+  "relief"
+ ]
+}
