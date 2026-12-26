@@ -13,6 +13,7 @@ O Sabichão é uma enciclopédia em português do Brasil para leitores de 80+ an
 - Frases que dizem uma coisa absurda (um prato "é um tipo de pelúcia"): descubra o que a base diz e corrija.
 
 ## Limite de consultas
+Se existir a pasta revisao/lotes/NNNN/base/, cada <id>.txt nela é o texto da Wikipédia em inglês do verbete: use-o como base, sem gastar WebFetch.
 A cota de leituras da web (WebFetch) é dividida entre dezenas de agentes e acaba rápido. Use no máximo 4 leituras por lote, só para frases realmente incompreensíveis ou fatos que precise mudar. Se a cota acabar ou a Wikipédia estiver bloqueada: corrija a tradução pelo próprio contexto quando o sentido for claro; não corte fato que o texto já diz com clareza; corte só o que não tem sentido nem conserto; não mude nenhum fato. Nesse caso, ponha "sem_base": true no JSON de saída.
 
 ## Regras de fidelidade

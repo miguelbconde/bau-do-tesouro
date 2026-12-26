@@ -67,3 +67,15 @@ Lotes redigidos sem acesso ao original em inglês (cota de consultas esgotada), 
 | 25/12 | 0053–0068 | 398 | 2.326 |
 | 25/12 | 0069–0084 | 400 | 2.383 |
 | 25/12 | 0085–0100 | 400 | 2.389 |
+
+## Rodada diária (ritmo moderado, escolhido pelo Miguel em 26/12/2026)
+
+Uma rodada por dia, cerca de 400 verbetes (16 lotes), disparada pela rotina "Sabichão – rodada diária da revisão". Depois de cada rodada, parar até o dia seguinte.
+
+Como fazer a rodada, numa sessão nova:
+1. Clonar o repositório em /home/user/bau-do-tesouro (branch main) e a branch oficina em /home/user/oficina (git worktree). Copiar varredura/load.py para /home/user/load.py e varredura/publicar.sh para /home/user/publicar.sh.
+2. Ver o andamento: os lotes ficam em revisao/lotes/NNNN/. Lote com edicoes.json e sem conferido.json espera conferência; lote sem edicoes.json ainda não foi redigido. Lotes publicados aparecem na tabela acima.
+3. Primeiro conferir os lotes que já têm edicoes.json (em 26/12: 0101–0116). Depois redigir e conferir os seguintes, até somar 16 lotes publicados na rodada.
+4. Cada redator é um agente que segue revisao/PROMPT-REDATOR.md; cada conferente é OUTRO agente, que segue revisao/PROMPT-CONFERENTE.md (com NNNN = número do lote). Até 32 agentes ao mesmo tempo.
+5. Publicar os lotes conferidos com `/home/user/publicar.sh NNNN NNNN ...`: o script aplica, faz commit e push na main e na oficina e acrescenta a linha na tabela.
+6. A Wikipédia em inglês recusava consultas por excesso de pedidos (26/12). Se voltar, varredura/prefetch.py baixa as bases para revisao/lotes/NNNN/base/.
