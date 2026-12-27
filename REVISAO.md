@@ -79,3 +79,4 @@ Como fazer a rodada, numa sessão nova:
 4. Cada redator é um agente que segue revisao/PROMPT-REDATOR.md; cada conferente é OUTRO agente, que segue revisao/PROMPT-CONFERENTE.md (com NNNN = número do lote). Até 32 agentes ao mesmo tempo.
 5. Publicar os lotes conferidos com `/home/user/publicar.sh NNNN NNNN ...`: o script aplica, faz commit e push na main e na oficina e acrescenta a linha na tabela.
 6. A Wikipédia em inglês recusava consultas por excesso de pedidos (26/12). Se voltar, varredura/prefetch.py baixa as bases para revisao/lotes/NNNN/base/.
+| 27/12 | 0101–0116 | 396 | 2.325 |
