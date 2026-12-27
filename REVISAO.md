@@ -75,7 +75,7 @@ Uma rodada por dia, cerca de 400 verbetes (16 lotes), disparada pela rotina "Sab
 Como fazer a rodada, numa sessão nova:
 1. Clonar o repositório em /home/user/bau-do-tesouro (branch main) e a branch oficina em /home/user/oficina (git worktree). Copiar varredura/load.py para /home/user/load.py e varredura/publicar.sh para /home/user/publicar.sh.
 2. Ver o andamento: os lotes ficam em revisao/lotes/NNNN/. Lote com edicoes.json e sem conferido.json espera conferência; lote sem edicoes.json ainda não foi redigido. Lotes publicados aparecem na tabela acima.
-3. Primeiro conferir os lotes que já têm edicoes.json (em 26/12: 0101–0116). Depois redigir e conferir os seguintes, até somar 16 lotes publicados na rodada.
+3. Primeiro conferir os lotes que já têm edicoes.json (0101–0116 conferidos e publicados em 27/12; a próxima rodada começa redigindo 0117–0132). Depois redigir e conferir os seguintes, até somar 16 lotes publicados na rodada.
 4. Cada redator é um agente que segue revisao/PROMPT-REDATOR.md; cada conferente é OUTRO agente, que segue revisao/PROMPT-CONFERENTE.md (com NNNN = número do lote). Até 32 agentes ao mesmo tempo.
 5. Publicar os lotes conferidos com `/home/user/publicar.sh NNNN NNNN ...`: o script aplica, faz commit e push na main e na oficina e acrescenta a linha na tabela.
 6. A Wikipédia em inglês recusava consultas por excesso de pedidos (26/12). Se voltar, varredura/prefetch.py baixa as bases para revisao/lotes/NNNN/base/.
