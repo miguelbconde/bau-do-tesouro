@@ -1,0 +1,961 @@
+{
+ "edicoes": [
+  {
+   "id": "victor-moore",
+   "onde": "l/0",
+   "antes": "O público de hoje o conhece como a estrela de um filme com tema de Natal que se tornou perene: Aconteceu na 5a Avenida (1947). Moore interpreta um vagabundo que ocupa a mansão de um milionário, sem o conhecimento do milionário, enquanto o dono está de férias.",
+   "depois": "O público de hoje o conhece como o astro de um filme de Natal que se tornou um clássico: Aconteceu na 5ª Avenida (1947). Moore interpreta um vagabundo que ocupa a mansão de um milionário sem que ele saiba, enquanto o dono está de férias.",
+   "motivo": "tradução literal; redundância"
+  },
+  {
+   "id": "victor-moore",
+   "onde": "x/0/0",
+   "antes": "primeiro com a atriz Emma Littlefield de 23 de junho de 1903, até sua morte em 23 de junho de 1934,",
+   "depois": "primeiro com a atriz Emma Littlefield, de 23 de junho de 1903 até a morte dela, em 23 de junho de 1934,",
+   "motivo": "redação"
+  },
+  {
+   "id": "victor-moore",
+   "onde": "x/0/0",
+   "antes": "até a morte de Moore 20 anos depois.",
+   "depois": "até a morte de Moore, 20 anos depois.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "victor-moore",
+   "onde": "x/0/1",
+   "antes": "Ele teve três filhos com sua primeira esposa: um filho adotivo Victor Jr., Ora Victora e Robert Emmett.",
+   "depois": "Ele teve três filhos com a primeira esposa: Victor Jr., adotivo, Ora Victora e Robert Emmett.",
+   "motivo": "redação"
+  },
+  {
+   "id": "victor-moore",
+   "onde": "x/0/2",
+   "antes": "muitos notáveis do showbusiness",
+   "depois": "muitas celebridades do show business",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "victor-moore",
+   "onde": "x/0/3",
+   "antes": "durante a campanha presidencial de 1944.",
+   "depois": "na eleição presidencial de 1944.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "victor-schertzinger",
+   "onde": "l/0",
+   "antes": "(co-diretor, 1930)",
+   "depois": "(codiretor, 1930)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "victor-schertzinger",
+   "onde": "l/0",
+   "antes": "os dois primeiros filmes \"Road\" Road to Singapore (1940)",
+   "depois": "os dois primeiros filmes da série \"Road\", Road to Singapore (1940)",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "victor-schertzinger",
+   "onde": "x/0/0",
+   "antes": "filho de pais musicais da Pensilvânia, descendentes de holandeses,",
+   "depois": "filho de pais com pendor musical, da comunidade de origem alemã conhecida como \"Pennsylvania Dutch\",",
+   "motivo": "Pennsylvania Dutch não são holandeses; base; conferente: \"musical parents\" = de pendor musical"
+  },
+  {
+   "id": "victor-schertzinger",
+   "onde": "f/Ocupação",
+   "antes": "Violinista, maestro, compositor, compositor, diretor de cinema",
+   "depois": "Violinista, maestro, compositor, autor de canções, diretor de cinema",
+   "motivo": "palavra repetida (songwriter)"
+  },
+  {
+   "id": "victor-sen-yung",
+   "onde": "l/0",
+   "antes": "Sen Yew Cheung;; 18 de outubro de 1915 - )",
+   "depois": "Sen Yew Cheung; 18 de outubro de 1915 – c. 31 de outubro de 1980)",
+   "motivo": "data de morte ausente (ficha)"
+  },
+  {
+   "id": "victor-sen-yung",
+   "onde": "l/0",
+   "antes": "na série ocidental Bonanza",
+   "depois": "na série de faroeste Bonanza",
+   "motivo": "tradução literal (western)"
+  },
+  {
+   "id": "victor-sen-yung",
+   "onde": "x/0/0",
+   "antes": "nasceu em São Francisco, Califórnia, de Gum Yung Sen e sua primeira esposa,",
+   "depois": "nasceu em São Francisco, Califórnia, filho de Gum Yung Sen e da primeira esposa dele,",
+   "motivo": "redação"
+  },
+  {
+   "id": "victor-sen-yung",
+   "onde": "x/0/0",
+   "antes": "mais uma vez formando uma casa com seus dois filhos.",
+   "depois": "e voltou a formar um lar com os dois filhos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "t",
+   "antes": "Cultura Villanovan",
+   "depois": "Cultura de Villanova",
+   "motivo": "forma portuguesa usual; conferente: pt.wikipedia usa \"Cultura de Villanova\""
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "l/0",
+   "antes": "A cultura Villanovan (700 a.C.), considerada como a primeira fase da civilização etrusca, foi a primeira cultura da Idade do Ferro da Itália. Seguiu diretamente a cultura protovilanova da Idade do Bronze que se ramificava da cultura urnfield da Europa Central. O nome deriva da localidade de Villanova, uma fração do município de Castenaso,",
+   "depois": "A cultura de Villanova (c. 900–700 a.C.), considerada a fase mais antiga da civilização etrusca, foi a primeira cultura da Idade do Ferro na Itália. Sucedeu diretamente a cultura protovilanoviana, da Idade do Bronze, que derivava da cultura dos campos de urnas da Europa Central. O nome vem da localidade de Villanova, uma frazione do município de Castenaso,",
+   "motivo": "data truncada (base); tradução; conferente: c. 900–700 a.C. confirmado em en.wikipedia e it.wikipedia (X–VIII sec. a.C.)"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "l/0",
+   "antes": "dos quais havia 179 cremações e 14 inumações.",
+   "depois": "dos quais 179 de cremação e 14 de inumação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "l/1",
+   "antes": "Os Villanovans introduziram a ferrovia na península italiana. Eles praticavam cremação e enterraram as cinzas",
+   "depois": "Os vilanovianos introduziram a metalurgia do ferro na península Itálica. Praticavam a cremação e enterravam as cinzas",
+   "motivo": "absurdo: ironworking ≠ ferrovia (base)"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "l/1",
+   "antes": "As características funerárias relacionam a cultura Villanovan à cultura Central Europeia de Urnfield (750 a.C.) e à cultura Hallstatt, que a sucedeu. Em suas fases iniciais, não é possível distingui-los um do outro.",
+   "depois": "As características funerárias aproximam a cultura de Villanova da cultura dos campos de urnas da Europa Central (c. 1300–750 a.C.) e da cultura de Hallstatt, que a sucedeu. Em suas fases iniciais, não é possível distinguir uma da outra.",
+   "motivo": "tradução; data truncada (base); conferente: c. 1300–750 a.C. confirmado em en.wikipedia e pt.wikipedia"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "x/0/0",
+   "antes": "A cultura Villanovan leva o nome",
+   "depois": "A cultura de Villanova leva o nome",
+   "motivo": "nome"
+  },
+  {
+   "id": "villanovan-culture",
+   "onde": "x/0/0",
+   "antes": "179 continham restos cremados e 14 enterros de indivíduos não cremados.",
+   "depois": "179 continham restos cremados e 14, corpos sepultados sem cremação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema mudo americana, aparecendo em filmes dramáticos e, mais tarde, em westerns de som.",
+   "depois": "foi uma atriz americana do cinema mudo, que atuou em dramas e, mais tarde, em faroestes sonoros.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/0/0",
+   "antes": "nasceu em Brooklyn,",
+   "depois": "nasceu no Brooklyn,",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/0/0",
+   "antes": "Ela frequentou a Escola de Meninas de Wadleigh.",
+   "depois": "Ela estudou na escola feminina Wadleigh.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/0/1",
+   "antes": "do concurso \"Família e Fortuna\" da revista Motion Picture Classic, que ela havia entrado como Virginia Brown,",
+   "depois": "do concurso \"Fame and Fortune\" (Fama e Fortuna) da revista Motion Picture Classic, no qual se inscrevera como Virginia Brown,",
+   "motivo": "erro de tradução (Fame)"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/0/1",
+   "antes": "Um Sonho de Mulheres Justas (1920)",
+   "depois": "A Dream of Fair Women (1920)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/1/0",
+   "antes": "Faire casou com o ator",
+   "depois": "Faire casou-se com o ator",
+   "motivo": "regência"
+  },
+  {
+   "id": "virginia-christine",
+   "onde": "l/0",
+   "antes": "foi uma atriz de teatro, rádio, cinema, televisão e voz americana. Embora Christine tenha tido uma longa carreira como atriz de personagens no cinema e na televisão, ela pode ser mais lembrada como \"Sra. Olson\". (ou a \"Mulher Café Folgers\") em uma série",
+   "depois": "foi uma atriz americana de teatro, rádio, cinema e televisão, e também dubladora. Embora Christine tenha tido uma longa carreira como atriz coadjuvante no cinema e na televisão, talvez seja mais lembrada como a \"Sra. Olson\" (ou \"a mulher do Café Folgers\") de uma série",
+   "motivo": "tradução literal; pontuação"
+  },
+  {
+   "id": "virginia-pearson",
+   "onde": "x/0/0",
+   "antes": "filho de Joseph F. Pearson",
+   "depois": "filha de Joseph F. Pearson",
+   "motivo": "gênero"
+  },
+  {
+   "id": "virginia-pearson",
+   "onde": "x/1/0",
+   "antes": "quase um mês depois de Sheldon Lewis. Ela tinha 72 anos. Os funerais foram realizados na Pierce Brothers Hollywood Chapel. Ela foi enterrada em um túmulo sem identificação no Cemitério do Parque Memorial Valhalla.",
+   "depois": "quase um mês depois da morte do marido, Sheldon Lewis. Ela tinha 72 anos. O funeral foi realizado na Pierce Brothers Hollywood Chapel. Foi enterrada em um túmulo sem identificação no Valhalla Memorial Park Cemetery.",
+   "motivo": "frase incompleta; tradução de nome"
+  },
+  {
+   "id": "volterra",
+   "onde": "l/0",
+   "antes": "(em latim: Volterrae) é uma cidade murada no topo da montanha na região da Toscana, na Itália. Sua história data de antes do século VIII aC e tem estruturas substanciais",
+   "depois": "(em latim: Volaterrae) é uma cidade murada no alto de um morro, na região da Toscana, na Itália. Sua história começa antes do século VIII a.C., e ela conserva construções importantes",
+   "motivo": "grafia latina (como no texto abaixo); a.C.; tradução"
+  },
+  {
+   "id": "volterra",
+   "onde": "x/0/0",
+   "antes": "desde pelo menos o final do século VIII aC.",
+   "depois": "desde pelo menos o final do século VIII a.C.",
+   "motivo": "a.C."
+  },
+  {
+   "id": "volterra",
+   "onde": "x/0/1",
+   "antes": "da cultura proto-vilanovana.",
+   "depois": "da cultura protovilanoviana.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "volterra",
+   "onde": "x/1/0",
+   "antes": "Os principais eventos que ocorrem durante o ano em Volterra são: Volterra gusto",
+   "depois": "Entre os principais eventos do ano em Volterra está o Volterra Gusto.",
+   "motivo": "lista truncada"
+  },
+  {
+   "id": "volterra",
+   "onde": "x/3/h",
+   "antes": "Governo municipal.",
+   "depois": "Governo municipal",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "volterra",
+   "onde": "x/3/0",
+   "antes": "são eleitos diretamente juntos por cidadãos residentes,",
+   "depois": "são eleitos juntos, diretamente, pelos cidadãos residentes,",
+   "motivo": "redação"
+  },
+  {
+   "id": "volterra",
+   "onde": "x/3/0",
+   "antes": "chamados avaliadores. Os escritórios da comuna estão alojados em um prédio geralmente chamado de município ou palazzo comunale.",
+   "depois": "chamados assessori. Os órgãos da comuna funcionam num prédio geralmente chamado municipio ou palazzo comunale.",
+   "motivo": "falso cognato (assessori); termo italiano"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "l/0",
+   "antes": "como um duplo filme com The Undead.",
+   "depois": "em sessão dupla com The Undead.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "l/1",
+   "antes": "Foi refeito por Larry Buchanan em 1966 em um filme feito para a televisão chamado Curse of the Swamp Creature.",
+   "depois": "Em 1966, Larry Buchanan fez uma nova versão para a televisão, Curse of the Swamp Creature.",
+   "motivo": "redação"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "x/0/0",
+   "antes": "descobre ouro no ídolo adorado por uma tribo de vodu da selva em Bantalaya, uma colônia da selva de propriedade francesa. Harry recruta um par de caçadores de tesouros dos Estados Unidos, sendo um deles a bela mas implacável Marilyn Blanchard.",
+   "depois": "descobre ouro no ídolo venerado por uma tribo vodu da selva de Bantalaya, uma colônia francesa. Harry recruta uma dupla de caçadores de tesouros americanos, um deles a bela e implacável Marilyn Blanchard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "x/0/0",
+   "antes": "Eles enganam o inocente Ted Bronson (Mike Connors) para agir como um guia da selva e levá-los para a tribo que possui o ídolo.",
+   "depois": "Os dois enganam o ingênuo Ted Bronson (Mike Connors) para que sirva de guia na selva e os leve até a tribo que guarda o ídolo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "x/1/0",
+   "antes": "\"mais de uma ganância e melodrama de vingança do que qualquer outra coisa\"",
+   "depois": "\"mais um melodrama de ganância e vingança do que qualquer outra coisa\"",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "f/Produção",
+   "antes": "Alex Gordon Samuel Z. Arkoff James H. Nicholson",
+   "depois": "Alex Gordon, Samuel Z. Arkoff, James H. Nicholson",
+   "motivo": "separação de nomes"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "f/Elenco",
+   "antes": "Marla English Tom Conway Mike Connors Paul Blaisdell (as Monster)",
+   "depois": "Marla English, Tom Conway, Mike Connors, Paul Blaisdell (como o monstro)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "voyage-to-the-bottom-of-the-sea",
+   "onde": "l/0",
+   "antes": "O enredo do filme foi escrito por Irwin Allen e Charles Bennett. A canção de abertura do título foi cantada por Avalon.",
+   "depois": "O roteiro foi escrito por Irwin Allen e Charles Bennett. A canção-título da abertura foi cantada por Avalon.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "voyage-to-the-bottom-of-the-sea",
+   "onde": "x/0/0",
+   "antes": "Seaview é projetado pelo cientista Almirante Harriman Nelson (USN-Ret). O Capitão Lee Crane é o comandante do Seaview. A missão inclui ficar fora do contato por rádio por 96 horas enquanto sob a calota de gelo do Ártico. O gelo polar começa a rachar e derreter, com pedaços do tamanho de pedras afundando no oceano ao redor do submarino submerso.",
+   "depois": "O Seaview foi projetado pelo cientista Harriman Nelson, almirante da reserva da Marinha dos EUA. O capitão Lee Crane é o comandante do submarino. A missão inclui ficar 96 horas sem contato por rádio sob a calota de gelo do Ártico. O gelo polar começa a rachar e derreter, e blocos do tamanho de rochedos afundam no mar em volta do submarino.",
+   "motivo": "sigla em inglês; redação"
+  },
+  {
+   "id": "voyage-to-the-bottom-of-the-sea",
+   "onde": "x/0/0",
+   "antes": "Seaview recebe uma mensagem de rádio do Inspetor Bergan, do Departamento de Exploração Marinha. Enquanto perfurava o cinturão de radiação de Van Allen, uma chuva de meteoros o incendiou, resultando em um aumento na temperatura global.",
+   "depois": "o Seaview recebe uma mensagem de rádio do inspetor Bergan, do Departamento de Exploração Marinha: uma chuva de meteoros perfurou o cinturão de radiação de Van Allen e o incendiou, elevando a temperatura do planeta.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "voyage-to-the-bottom-of-the-sea",
+   "onde": "f/Música",
+   "antes": "Paul Sawtell and Bert Shefter",
+   "depois": "Paul Sawtell e Bert Shefter",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "voyage-to-the-bottom-of-the-sea",
+   "onde": "f/Elenco",
+   "antes": "Walter Pidgeon Joan Fontaine Barbara Eden Peter Lorre Robert Sterling Michael Ansara Frankie Avalon",
+   "depois": "Walter Pidgeon, Joan Fontaine, Barbara Eden, Peter Lorre, Robert Sterling, Michael Ansara, Frankie Avalon",
+   "motivo": "separação de nomes"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "l/0",
+   "antes": "A história segue um trem de carroça pioneiro mórmon através do deserto traiçoeiro para o rio San Juan, em Utah. O filme inspirou a série de televisão americana Wagon Train (1957-1965), que estrelou Bond até sua morte em 1960.",
+   "depois": "A história acompanha uma caravana de carroças de pioneiros mórmons pelo deserto traiçoeiro até o rio San Juan, em Utah. O filme inspirou a série de televisão americana Wagon Train (1957-1965), estrelada por Bond até a morte dele, em 1960.",
+   "motivo": "tradução literal (wagon train)"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "l/0",
+   "antes": "\"Junto com O Fugitivo e O Sol Brilhante, Mestre de Vagão chegou mais perto de ser o que eu queria alcançar.\" Enquanto a resposta crítica e do público a Wagon Master foi morna em sua liberação, ao longo dos anos, numerosos críticos passaram a vê-lo como uma das obras-primas da Ford.",
+   "depois": "\"Junto com The Fugitive e The Sun Shines Bright, Wagon Master foi o que chegou mais perto do que eu queria fazer.\" Embora a crítica e o público tenham recebido Wagon Master sem entusiasmo no lançamento, com os anos muitos críticos passaram a vê-lo como uma das obras-primas de Ford.",
+   "motivo": "títulos traduzidos literalmente; \"da Ford\"; conferente: \"lukewarm\" = morna, não fria"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "x/0/0",
+   "antes": "A gangue Clegg faz um assalto descarado a uma loja, que se torna assassina antes que possam escapar. Já queria, a banda de Motley é liderada pelo patriarca Shiloh, que intimida seus quatro filhos adultos selvagens e sobrinho.",
+   "depois": "A gangue dos Clegg faz um assalto ousado a uma loja, que termina em morte antes que consigam fugir. O bando heterogêneo, já procurado pela lei, é liderado pelo patriarca Shiloh, que intimida os quatro filhos adultos, selvagens, e um sobrinho.",
+   "motivo": "frase sem sentido (already wanted, motley band)"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "f/Produção",
+   "antes": "John Ford Merian C. Cooper",
+   "depois": "John Ford, Merian C. Cooper",
+   "motivo": "separação de nomes"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "f/Fotografia",
+   "antes": "Bert Glennon (director of photography)",
+   "depois": "Bert Glennon",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "f/Idioma",
+   "antes": "Inglês Navajo Espanhol",
+   "depois": "Inglês, navajo, espanhol",
+   "motivo": "separação"
+  },
+  {
+   "id": "wallace-grissell",
+   "onde": "l/0",
+   "antes": "foi um diretor e editor britânico.",
+   "depois": "foi um diretor de cinema e montador britânico.",
+   "motivo": "falso cognato (editor)"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/0",
+   "antes": "foi um ator americano da era silenciosa e do início da era do som.",
+   "depois": "foi um ator americano do cinema mudo e do início do cinema sonoro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/1",
+   "antes": "Como alguns jovens atores cuja falta de experiência lhes deu menos oportunidades no palco, o Miller de 19 anos entrou na indústria cinematográfica pioneira e se juntou",
+   "depois": "Como outros jovens atores que, por falta de experiência, tinham poucas oportunidades no palco, Miller, aos 19 anos, entrou na nascente indústria do cinema e se juntou",
+   "motivo": "redação"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/2",
+   "antes": "Miller se estabeleceu como um ator de caráter expressivo, com um quadro muscular e características de rock, e recebeu papéis de estrela, co-estrela ou destaque em filmes de ação. Ele trabalhou com muitas atrizes líderes da tela silenciosa,",
+   "depois": "Miller se firmou como ator expressivo, de físico musculoso e traços fortes, e recebeu papéis de protagonista, coprotagonista ou destaque em filmes de ação. Trabalhou com muitas das principais atrizes do cinema mudo,",
+   "motivo": "tradução literal (frame, rugged features)"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/2",
+   "antes": "ele era um líder popular em séries, muitas vezes oposto a Allene Ray",
+   "depois": "ele era um galã popular dos seriados, muitas vezes ao lado de Allene Ray",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/2",
+   "antes": "A parceria Miller-Ray chegou a um fim repentino em 1929, quando a nova tecnologia de falante revelou que a voz alta e berrante de Ray não se encaixava na personalidade de sua tela aventureira. Miller, cuja voz falante amadureceu em um barítono saudável, fez a transição de imagens silenciosas para sonoras com sucesso. Ele estava igualmente à vontade jogando heróis e vilões. Miller foi especialmente valioso para produtores de baixo orçamento como John Freuler, Aubrey Kennedy e Nat Levine, que poderiam confiar na presença e eficiência do palco de Miller com diálogo para manter suas produções dentro do cronograma.",
+   "depois": "A parceria Miller-Ray terminou de repente em 1929, quando o cinema falado revelou que a voz aguda e estridente de Ray não combinava com sua imagem aventureira na tela. Miller, cuja voz tinha se tornado a de um barítono firme, passou com sucesso do cinema mudo ao falado. Estava igualmente à vontade interpretando heróis e vilões. Foi especialmente valioso para produtores de baixo orçamento como John Freuler, Aubrey Kennedy e Nat Levine, que podiam contar com sua presença em cena e sua eficiência nos diálogos para manter as produções dentro do cronograma.",
+   "motivo": "tradução literal; falso cognato (playing)"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/3",
+   "antes": "o lançou em dois curtas-metragens, que Bennet produziu e dirigiu para a liberação de RKO.",
+   "depois": "o escalou para dois curtas-metragens, que Bennet produziu e dirigiu para lançamento pela RKO.",
+   "motivo": "tradução literal (cast, release)"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/4",
+   "antes": "tornou-se um elemento da Universal Pictures, aparecendo em oito séries e inúmeras características. Sua aparência mais proeminente da era do som foi uma das últimas. Em 1938, no seriado Weiss Bros. The Secret of Treasure Island, lançado pela Columbia Pictures, Miller foi um substituto de última hora para Bela Lugosi. Miller, como o mestre de uma ilha, estava determinado a localizar um tesouro pirata há muito perdido. O ator fez uma performance de bravura no capítulo final, onde ele realmente encontra o tesouro, mas mergulha na mania quando não pode escapar.",
+   "depois": "tornou-se presença constante na Universal Pictures, aparecendo em oito seriados e inúmeros longas-metragens. Seu papel de maior destaque no cinema sonoro foi um dos últimos. Em 1938, no seriado The Secret of Treasure Island, dos irmãos Weiss, lançado pela Columbia Pictures, Miller substituiu Bela Lugosi de última hora. Como o senhor de uma ilha, seu personagem está determinado a encontrar um tesouro pirata perdido havia muito tempo. O ator fez uma atuação brilhante no capítulo final, em que o personagem enfim encontra o tesouro, mas enlouquece ao ver que não pode escapar.",
+   "motivo": "tradução literal (features, appearance, staple)"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/5",
+   "antes": "Miller continuou trabalhando em filmes e séries até 1940, quando sofreu um ataque cardíaco fatal durante as filmagens da Serenata Gaucho Oeste de Gene Autry.",
+   "depois": "Miller continuou trabalhando em filmes e seriados até 1940, quando sofreu um ataque cardíaco fatal durante as filmagens do faroeste Gaucho Serenade, de Gene Autry.",
+   "motivo": "título truncado/traduzido"
+  },
+  {
+   "id": "walter-miller",
+   "onde": "l/5",
+   "antes": "no Cemitério Calvário em Evanston",
+   "depois": "no Cemitério Calvary, em Evanston",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "l/0",
+   "antes": "Guerra da Besta Colossal (também conhecido como Vingança do Homem Colossal e A Besta Colossal) é um filme",
+   "depois": "War of the Colossal Beast é um filme",
+   "motivo": "título traduzido literalmente; títulos alternativos sem confirmação"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "l/0",
+   "antes": "É a sequência de O Incrível Colossal (1957) de Gordon e foi distribuído nos cinemas em 30 de junho de 1958 pela American International Pictures como a metade inferior de um duplo filme com Attack of the Puppet People (1958). (O historiador Bill Warren lista a data de lançamento do recurso duplo como 7 de agosto de 1958.)",
+   "depois": "É a continuação de The Amazing Colossal Man (1957), do mesmo Gordon, e chegou aos cinemas em 30 de junho de 1958, distribuído pela American International Pictures como segundo filme de uma sessão dupla com Attack of the Puppet People (1958). (O historiador Bill Warren dá 7 de agosto de 1958 como data de lançamento da sessão dupla.)",
+   "motivo": "título truncado; tradução literal"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "l/1",
+   "antes": "O enredo do filme começa onde O Incrível Colossal Homem parou, embora não tenha sido comercializado como uma sequência e apresenta um elenco diferente. O final da cena da morte foi filmado em cores.",
+   "depois": "O enredo começa onde The Amazing Colossal Man parou, embora o filme não tenha sido vendido como continuação e tenha outro elenco. A cena final, da morte, foi filmada em cores.",
+   "motivo": "título; redação"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "x/0/0",
+   "antes": "\"... um navio de baixo orçamento com Bert Gordon no comando, então os efeitos especiais são sem surpresa média;",
+   "depois": "\"... um barco de baixo orçamento com Bert Gordon no comando, então os efeitos especiais são, sem surpresa, medianos;",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "x/1/h",
+   "antes": "Teatro de Ciência Misteriosa 3000",
+   "depois": "Mystery Science Theater 3000",
+   "motivo": "nome de programa traduzido"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "x/1/0",
+   "antes": "War of the Colossal Beast foi destaque na 3a temporada, episódio 19 do Mystery Science Theater 3000.",
+   "depois": "War of the Colossal Beast foi exibido no episódio 19 da 3ª temporada do Mystery Science Theater 3000.",
+   "motivo": "redação"
+  },
+  {
+   "id": "war-of-the-colossal-beast",
+   "onde": "f/Elenco",
+   "antes": "Sally Fraser Roger Pace Dean Parkin",
+   "depois": "Sally Fraser, Roger Pace, Dean Parkin",
+   "motivo": "separação de nomes"
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "t",
+   "antes": "Comprimido de cera",
+   "depois": "Tábua de cera",
+   "motivo": "tradução absurda (tablet ≠ comprimido)"
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "l/0",
+   "antes": "Um comprimido de cera é um comprimido feito de madeira e coberto com uma camada de cera, muitas vezes ligada vagamente a um comprimido de cobertura, como um díptico de \"dupla folhas\". Foi usado como uma superfície de escrita reutilizável e portátil na antiguidade e durante toda a Idade Média. As cartas de Cícero fazem referência ao uso de ceras, e alguns exemplos de comprimidos de cera foram preservados em depósitos de água no forte romano em Vindolanda, na Muralha de Adriano. Os livros medievais de cera estão em exposição em vários museus europeus.",
+   "depois": "Uma tábua de cera é uma tábua de madeira coberta com uma camada de cera, muitas vezes presa frouxamente a uma tábua de cobertura, formando um díptico (de \"duas folhas\"). Foi usada como superfície de escrita reutilizável e portátil na Antiguidade e durante toda a Idade Média. As cartas de Cícero mencionam o uso de tábuas de cera, e alguns exemplares se preservaram em depósitos encharcados no forte romano de Vindolanda, na Muralha de Adriano. Livros medievais de tábuas de cera estão expostos em vários museus europeus.",
+   "motivo": "tradução absurda (comprimido)"
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "l/1",
+   "antes": "Escrever na superfície de cera foi realizado com um instrumento pontiagudo, uma caneta. Um implemento espátula-like de gumes retos (muitas vezes colocado na extremidade oposta da ponta da caneta) seria usado como um borracha. A expressão moderna de \"uma ardósia limpa\" equivale à expressão latina \"tabula rasa\".",
+   "depois": "Escrevia-se na cera com um instrumento pontiagudo, o estilete. Um instrumento em forma de espátula, de borda reta (muitas vezes na extremidade oposta à ponta do estilete), servia de borracha. A expressão inglesa moderna \"a clean slate\" (\"uma lousa limpa\") equivale à expressão latina \"tabula rasa\".",
+   "motivo": "inglês misturado; tradução literal (stylus)"
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "l/2",
+   "antes": "Os comprimidos de cera foram usados para uma variedade de propósitos, desde tirar notas de estudantes ou secretários até gravar contas de negócios. Formas antigas de taquigrafia também foram usadas.",
+   "depois": "As tábuas de cera tinham vários usos, desde anotações de estudantes ou secretários até o registro de contas comerciais. Nelas também se usavam formas antigas de taquigrafia.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "x/0/0",
+   "antes": "O mais antigo exemplar sobrevivente de uma tabuleta de escrita de madeira de caixa com uma dobradiça de marfim estava entre os achados recuperados do naufrágio Uluburun do século XIV aC perto de Kaş na Turquia moderna em 1986. Isso confirmou que a referência a escrever tablets em Homero estava longe de ser anacrônica.",
+   "depois": "O mais antigo exemplar conhecido de tábua de escrita, de madeira de buxo com dobradiça de marfim, estava entre os achados recuperados em 1986 do naufrágio de Uluburun, do século XIV a.C., perto de Kaş, na atual Turquia. Isso confirmou que a menção a tábuas de escrita em Homero estava longe de ser anacrônica.",
+   "motivo": "tradução literal (boxwood, tablets); a.C."
+  },
+  {
+   "id": "wax-tablet",
+   "onde": "x/0/0",
+   "antes": "que se acredita pertencer a um credor de dinheiro do século II dC.",
+   "depois": "que se acredita ter pertencido a um prestamista do século II d.C.",
+   "motivo": "redação; d.C.; conferente: moneylender, sem sentido pejorativo"
+  },
+  {
+   "id": "wee-willie-winkie",
+   "onde": "l/0",
+   "antes": "uma história de 1888 de Rudyard Kipling que diz respeito à presença britânica",
+   "depois": "um conto de 1888 de Rudyard Kipling sobre a presença britânica",
+   "motivo": "redação"
+  },
+  {
+   "id": "wee-willie-winkie",
+   "onde": "l/0",
+   "antes": "É digno de nota por não ter nenhuma música elaborada ou rotinas de dança, que se tornaram grampos nos filmes de Temple para a 20th Century-Fox.",
+   "depois": "Destaca-se por não ter números elaborados de canto e dança, que haviam se tornado marca registrada dos filmes de Temple na 20th Century-Fox.",
+   "motivo": "tradução absurda (staples = grampos); conferente: redação"
+  },
+  {
+   "id": "wee-willie-winkie",
+   "onde": "l/1",
+   "antes": "Na 10a edição do Oscar,",
+   "depois": "Na 10ª cerimônia do Oscar,",
+   "motivo": "redação"
+  },
+  {
+   "id": "wee-willie-winkie",
+   "onde": "f/Produção",
+   "antes": "Darryl F. Zanuck Gene Markey (associate)",
+   "depois": "Darryl F. Zanuck, Gene Markey (associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "wee-willie-winkie",
+   "onde": "f/Elenco",
+   "antes": "Shirley Temple Victor McLaglen C. Aubrey Smith June Lang Michael Whalen Cesar Romero",
+   "depois": "Shirley Temple, Victor McLaglen, C. Aubrey Smith, June Lang, Michael Whalen, Cesar Romero",
+   "motivo": "separação de nomes"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "l/0",
+   "antes": "Weldon Heyburn Franks (nascido Weldon Heyburn Franks;",
+   "depois": "Weldon Heyburn (nascido Weldon Heyburn Franks;",
+   "motivo": "repetição"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/1/0",
+   "antes": "Heyburn era o \"homem líder em uma empresa de ações Lansing, Mich.\" Seus créditos na Broadway incluem O Homem Mistério (1927), Troyka (1930), Bons Homens e Verdadeiro (1935), e Eu Quero um Policial (1936).",
+   "depois": "Heyburn era o \"galã de uma companhia de repertório de Lansing, Michigan\". Na Broadway, atuou em The Mystery Man (1927), Troyka (1930), Good Men and True (1935) e I Want a Policeman (1936).",
+   "motivo": "tradução literal (stock company); títulos traduzidos literalmente"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/2/0",
+   "antes": "no Corpo de Sinal do Exército dos EUA.",
+   "depois": "no Signal Corps (corpo de comunicações) do Exército dos EUA.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/0",
+   "antes": "Heyburn casou com a atriz",
+   "depois": "Heyburn casou-se com a atriz",
+   "motivo": "regência"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/1",
+   "antes": "Heyburn casou com a estrela norueguesa",
+   "depois": "Heyburn casou-se com a estrela norueguesa",
+   "motivo": "regência"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/1",
+   "antes": "ele como um jogador sem contas. Em 19 de outubro de 1935, Nissen foi ao tribunal para anular o casamento, \"acusar o casamento deles... era ilegal e violava os requisitos legais de testemunha e residência.\"",
+   "depois": "ele como um jogador imprestável. Em 19 de outubro de 1935, Nissen foi à justiça para anular o casamento, alegando que \"o casamento deles... era ilegal e violava os requisitos legais de testemunhas e de residência\".",
+   "motivo": "tradução sem sentido; conferente: \"no-account\" = imprestável, não pobre"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/2",
+   "antes": "Heyburn casou com Jane Eichelberger",
+   "depois": "Heyburn casou-se com Jane Eichelberger",
+   "motivo": "regência"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/2",
+   "antes": "Ele se divorciou quando se alistou no Exército",
+   "depois": "Os dois se divorciaram quando ele se alistou no Exército",
+   "motivo": "redação"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/3/3",
+   "antes": "Ele também teve relações com a atriz Grace Brinkley e a estreante Dorothy McCallam.",
+   "depois": "Ele também teve relacionamentos com a atriz Grace Brinkley e com a debutante Dorothy McCallam.",
+   "motivo": "falso sentido (debutante)"
+  },
+  {
+   "id": "weldon-heyburn",
+   "onde": "x/4/0",
+   "antes": "Um problema com bebida efetivamente terminou sua carreira em meados dos anos 40 e sua saúde rapidamente diminuiu. Ele entrou no Hospital de Administração de Veteranos em Los Angeles sofrendo de câncer de boca, adrenal e renal direito e morreu lá de pneumonia.",
+   "depois": "O alcoolismo praticamente encerrou sua carreira em meados dos anos 1940, e sua saúde declinou rapidamente. Ele foi internado no hospital da Administração de Veteranos em Los Angeles com câncer na boca, nas suprarrenais e no rim direito, e morreu lá de pneumonia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "l/0",
+   "antes": "Devido à excentricidade de seus filmes, estilos visuais e narrativos distintos, e uso frequente de elencos, os críticos descreveram Anderson como um autor.",
+   "depois": "Devido à excentricidade de seus filmes, a seus estilos visuais e narrativos inconfundíveis e ao uso frequente de grandes elencos, os críticos descrevem Anderson como um cineasta autoral.",
+   "motivo": "frase cortada (ensemble casts); auteur"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "l/1",
+   "antes": "The Life Aquatic com Steve Zissou (2004)",
+   "depois": "The Life Aquatic with Steve Zissou (2004)",
+   "motivo": "título misturado"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "l/1",
+   "antes": "pelo qual ele recebeu uma indicação de Melhor Filme de Animação, e depois Moonrise Kingdom (2012), ganhando sua segunda indicação Melhor Roteiro Original.",
+   "depois": "pelo qual recebeu uma indicação ao Oscar de Melhor Filme de Animação, e depois Moonrise Kingdom (2012), que lhe deu a segunda indicação ao Oscar de Melhor Roteiro Original.",
+   "motivo": "redação"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "l/2",
+   "antes": "e também sua terceira indicação ao Melhor Roteiro Original,",
+   "depois": "e também a terceira ao de Melhor Roteiro Original,",
+   "motivo": "redação"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "l/2",
+   "antes": "Isle of Dogs (2018), ganhando o Urso de Prata de Melhor Diretor e outra indicação de Melhor Filme de Animação, seguido por O Despacho Francês (2021), Asteroid City (2023) e O Esquema Fenício (2025). Anderson ganhou o Oscar de Melhor Curta-Metragem de Ação ao Vivo por A Maravilhosa História de Henry Sugar (2023). Rushmore e o Grande Hotel Budapeste foram introduzidos no Registro Nacional de Cinema.",
+   "depois": "Isle of Dogs (2018), que lhe deu o Urso de Prata de Melhor Diretor e outra indicação ao Oscar de Melhor Filme de Animação, seguido por The French Dispatch (2021), Asteroid City (2023) e The Phoenician Scheme (2025). Anderson ganhou o Oscar de Melhor Curta-Metragem em Live Action por The Wonderful Story of Henry Sugar (2023). Rushmore e The Grand Budapest Hotel foram incluídos no National Film Registry dos Estados Unidos.",
+   "motivo": "títulos traduzidos literalmente; termos"
+  },
+  {
+   "id": "wes-anderson",
+   "onde": "f/Obras notáveis",
+   "antes": "Lista completa",
+   "depois": "The Royal Tenenbaums, Fantastic Mr. Fox, Moonrise Kingdom, The Grand Budapest Hotel",
+   "motivo": "resto de link"
+  },
+  {
+   "id": "whip-wilson",
+   "onde": "l/0",
+   "antes": "foi um ator americano de cinema de cowboys",
+   "depois": "foi um ator americano de filmes de faroeste",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "whip-wilson",
+   "onde": "l/1",
+   "antes": "Aparentemente, isso foi o suficiente para transformá-lo em uma estrela de cowboy. Por causa da fama gerada por Lash LaRue, que usou um chicote em seus filmes, Monogram decidiu",
+   "depois": "Aparentemente, isso bastou para transformá-lo em astro de faroeste. Por causa da fama de Lash LaRue, que usava um chicote em seus filmes, a Monogram decidiu",
+   "motivo": "redação"
+  },
+  {
+   "id": "whip-wilson",
+   "onde": "f/Local de nascimento",
+   "antes": "Cidade de granito, Illinois, EUA",
+   "depois": "Granite City, Illinois, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "whip-wilson",
+   "onde": "f/Cônjuge",
+   "antes": "Monica H. Heberlie Meyers (m. 1938–1964) (his death)",
+   "depois": "Monica H. Heberlie Meyers (casados de 1938 até a morte dele, em 1964)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "l/0",
+   "antes": "White Christmas é um filme de 1954 de comédia romântica musical de Natal americano dirigido",
+   "depois": "White Christmas é um filme americano de 1954, uma comédia romântica musical de Natal, dirigido",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "l/0",
+   "antes": "apresentada por Crosby no filme Holiday Inn de 1942.",
+   "depois": "lançada por Crosby no filme Holiday Inn (1942).",
+   "motivo": "redação"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "l/1",
+   "antes": "o primeiro a ser lançado na VistaVision, um processo de tela larga desenvolvido pela Paramount que implicava o uso do dobro da área de superfície do filme padrão de 35mm; este negativo de grande área também foi usado para produzir impressões de 35mm de tamanho padrão de granulação mais fina.",
+   "depois": "o primeiro a ser lançado em VistaVision, um processo de tela larga desenvolvido pela Paramount que usava o dobro da área do filme padrão de 35 mm; esse negativo de grande área também servia para produzir cópias de 35 mm de tamanho padrão com grão mais fino.",
+   "motivo": "tradução literal (prints)"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "l/2",
+   "antes": "O Natal Branco foi selecionado para preservação na classe do Registro Nacional de Cinema de 2025 pela Biblioteca do Congresso dos Estados Unidos por ser",
+   "depois": "White Christmas foi selecionado em 2025 pela Biblioteca do Congresso dos Estados Unidos para preservação no National Film Registry, por ser",
+   "motivo": "título traduzido; tradução literal"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "x/0/0",
+   "antes": "entretêm a 151a Divisão com um show de soldados na véspera de Natal. O major-general Thomas F. Waverly, que foi transferido, dá uma despedida emocional.",
+   "depois": "entretêm a 151ª Divisão com um espetáculo para a tropa na véspera de Natal. O major-general Thomas F. Waverly, que foi transferido, faz uma despedida emocionada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "white-christmas",
+   "onde": "x/0/0",
+   "antes": "Phil sugere que ele e Bob formam um duplo ato;",
+   "depois": "Phil sugere que ele e Bob formem uma dupla artística;",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "white-zombie",
+   "onde": "l/0",
+   "antes": "baseado em A Ilha Mágica, um livro de viagens de não-ficção de William Seabrook,",
+   "depois": "baseado em The Magic Island, livro de viagem (não ficção) de William Seabrook,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "white-zombie",
+   "onde": "l/1",
+   "antes": "Grandes porções de White Zombie foram filmadas no lote da Universal Studios, pegando emprestado muitos adereços e cenários de outros filmes de terror da época. O filme estreou em Nova York para recepção negativa, com críticos criticando a história implausível do filme e atuação fraca. Enquanto o filme teve um lucro financeiro substancial como um recurso independente, ele se mostrou menos popular do que outros filmes de terror da época.",
+   "depois": "Boa parte de White Zombie foi filmada nos estúdios da Universal, com muitos adereços e cenários emprestados de outros filmes de terror da época. O filme estreou em Nova York com recepção negativa: os críticos condenaram a história implausível e as atuações fracas. Embora tenha dado lucro considerável como produção independente, mostrou-se menos popular do que outros filmes de terror da época.",
+   "motivo": "tradução literal (lot, feature)"
+  },
+  {
+   "id": "white-zombie",
+   "onde": "l/2",
+   "antes": "uma sequência solta, Revolta dos Zumbis, aberta em 1936. Desenvolvendo um culto seguindo ao longo das décadas, a recepção moderna de White Zombie tem sido mais positiva; com elogios à atmosfera do filme e comparações com os filmes de terror dos anos 1940 de Val Lewton.",
+   "depois": "uma continuação livre, Revolt of the Zombies, estreou em 1936. O filme ganhou um público cult ao longo das décadas, e a recepção moderna tem sido mais positiva, com elogios à atmosfera e comparações com os filmes de terror de Val Lewton dos anos 1940.",
+   "motivo": "frase sem sentido (cult following); título"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "l/0",
+   "antes": "Ele também era um dramaturgo notável antes de se mudar para o cinema. Uma vez que ele foi estabelecido no cinema, ele se especializou em adaptar peças da Broadway em filmes mudos.",
+   "depois": "Antes de ir para o cinema, foi um dramaturgo de destaque. Já estabelecido no cinema, especializou-se em adaptar peças da Broadway para filmes mudos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "x/0/0",
+   "antes": "Matilda Beatrice Samuel, que também era roteirista e roteirista.",
+   "depois": "Matilda Beatrice Samuel, que também era escritora.",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "x/1/0",
+   "antes": "Um dos escritores da Srta. Lulu Bett foi Clara Beranger,",
+   "depois": "Uma das roteiristas de Miss Lulu Bett foi Clara Beranger,",
+   "motivo": "título traduzido; gênero"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "x/1/1",
+   "antes": "uma autora de Nova York estabelecida da Escócia, que também escreveu comédias sofisticadas de Hollywood.",
+   "depois": "uma escritora nascida na Escócia e radicada em Nova York, que também escreveu comédias sofisticadas para Hollywood.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "x/1/2",
+   "antes": "no livro de memórias Minha Mãe Secreta, Lorna Moon que William C. deMille era seu pai e roteirista Moon sua mãe biológica.",
+   "depois": "no livro de memórias My Secret Mother, Lorna Moon, que William C. deMille era seu pai, e a roteirista Moon, sua mãe biológica.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "william-c-demille",
+   "onde": "x/1/4",
+   "antes": "ele co-organizou o 1o Oscar em 1929, e ele só sediou o 2o Oscar no ano seguinte. Ele serviu como presidente da Academia brevemente. DeMille ajudou a fundar a USC Film School em 1929, e depois que sua carreira teatral na Costa Leste não conseguiu reviver no início dos anos 1930, ele foi ativo na faculdade lá até sua morte.",
+   "depois": "foi coapresentador da 1ª cerimônia do Oscar, em 1929, e apresentou sozinho a 2ª, no ano seguinte. Foi presidente da Academia por pouco tempo. DeMille ajudou a fundar a escola de cinema da USC em 1929 e, depois de não conseguir retomar a carreira teatral na Costa Leste no início dos anos 1930, foi professor lá até morrer.",
+   "motivo": "tradução literal (hosted, faculty)"
+  },
+  {
+   "id": "william-lundigan",
+   "onde": "l/0",
+   "antes": "Eu escalaria a montanha mais alta (1951)",
+   "depois": "I'd Climb the Highest Mountain (1951)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "william-lundigan",
+   "onde": "x/0/0",
+   "antes": "Crescendo em Syracuse,",
+   "depois": "Criado em Syracuse,",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-lundigan",
+   "onde": "x/0/0",
+   "antes": "Ficando fascinado pelo rádio, ele estava interpretando papéis infantis no rádio e produzindo peças de rádio aos 16 anos.",
+   "depois": "Fascinado pelo rádio, aos 16 anos ele já fazia papéis infantis e produzia radioteatro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "william-lundigan",
+   "onde": "x/1/0",
+   "antes": "Ele estava no carro blindado (1937) chamado \"Larry Parker\". Então seu nome foi mudado para \"William Lundigan\" para West Bound Limited (1937).",
+   "depois": "Ele atuou em Armored Car (1937) com o nome de \"Larry Parker\". Depois, seu nome foi mudado para \"William Lundigan\" em West Bound Limited (1937).",
+   "motivo": "título traduzido; frase sem sentido"
+  },
+  {
+   "id": "william-prince",
+   "onde": "l/0",
+   "antes": "bem como interpretar vilões em filmes como The Gauntlet, The Cat from Outer Space e Espontânea Combustão.",
+   "depois": "além de interpretar vilões em filmes como The Gauntlet, The Cat from Outer Space e Spontaneous Combustion.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "william-prince",
+   "onde": "x/1/0",
+   "antes": "No início da carreira de Prince, ele complementou sua renda limitada de atuar em produções de verão na Pensilvânia fotografando crianças profissionalmente. Fora de temporada do estoque de verão, ele era um locutor na rádio WQXR em Nova York.",
+   "depois": "No início da carreira, Prince complementava a pequena renda que tirava atuando em temporadas teatrais de verão na Pensilvânia com trabalho de fotógrafo profissional de crianças. Fora da temporada de verão, era locutor da rádio WQXR, em Nova York.",
+   "motivo": "tradução literal (summer stock)"
+  },
+  {
+   "id": "william-prince",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "victor-moore",
+   "onde": "l/0",
+   "problema": "\"ator americano de teatro e tela\": tela = cinema"
+  },
+  {
+   "id": "victor-schertzinger",
+   "onde": "x/1/h",
+   "problema": "\"Morte e Legado\": maiúscula indevida (Morte e legado)"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "f/Cônjuge",
+   "problema": "ficha traz \"Jack Doherty\", o texto \"Jack Dougherty\"; conferir grafia"
+  },
+  {
+   "id": "virginia-brown-faire",
+   "onde": "x/1/1",
+   "problema": "\"permaneceram casados até sua morte\": ambíguo (morte de quem)"
+  },
+  {
+   "id": "voodoo-woman",
+   "onde": "x/1/0",
+   "problema": "\"pouco credível\" (forma lusitana) → \"pouco crível\"; \"Gerard\" aparece sem apresentação"
+  },
+  {
+   "id": "wallace-fox",
+   "onde": "f/Anos de atividade",
+   "problema": "ficha diz 1913-1922, mas o texto diz que dirigiu filmes entre 1927 e 1953; conferir na base"
+  },
+  {
+   "id": "wallace-grissell",
+   "onde": "f/Anos de atividade",
+   "problema": "ficha diz 1944-1966, mas ele morreu em 1954; ficha sem data de morte"
+  },
+  {
+   "id": "william-prince",
+   "onde": "x/1/1",
+   "problema": "\"Teatro Barter\": nome próprio é Barter Theatre"
+  },
+  {
+   "id": "wagon-master",
+   "onde": "l/0",
+   "problema": "títulos brasileiros (Caravana de Bravos etc.) podem ser confirmados; por ora ficam no original"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "william-c-demille",
+   "tipo": "duplicado",
+   "motivo": "mesma base que william-c-de-mille (William C. deMille); decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "victor-moore",
+  "victor-schertzinger",
+  "victor-sen-yung",
+  "villanovan-culture",
+  "virginia-brown-faire",
+  "virginia-christine",
+  "virginia-pearson",
+  "volterra",
+  "voodoo-woman",
+  "voyage-to-the-bottom-of-the-sea",
+  "wagon-master",
+  "wallace-fox",
+  "wallace-grissell",
+  "walter-miller",
+  "war-of-the-colossal-beast",
+  "wax-tablet",
+  "wee-willie-winkie",
+  "weldon-heyburn",
+  "wes-anderson",
+  "whip-wilson",
+  "white-christmas",
+  "white-zombie",
+  "william-c-demille",
+  "william-lundigan",
+  "william-prince"
+ ]
+}

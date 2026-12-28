@@ -1,0 +1,1146 @@
+{
+ "edicoes": [
+  {
+   "id": "etruscan-cities",
+   "onde": "l/0",
+   "antes": "Eles floresceram em grande parte",
+   "depois": "Elas floresceram em grande parte",
+   "motivo": "concordância"
+  },
+  {
+   "id": "etruscan-cities",
+   "onde": "l/0",
+   "antes": "Eles foram finalmente assimilados primeiro por itálicos e gregos antigos no sul, depois por celtas no norte e finalmente na própria Etrúria pela crescente República Romana.",
+   "depois": "Por fim, foram assimiladas primeiro por itálicos e gregos antigos no sul, depois por celtas no norte e, na própria Etrúria, pela crescente República Romana.",
+   "motivo": "concordância e redação"
+  },
+  {
+   "id": "etruscan-cities",
+   "onde": "l/1",
+   "antes": "Outros, geralmente de origem itálica, foram colonizados pelos etruscos, que por sua vez etruscalizavam seu nome (por volta de 9 a.C.).",
+   "depois": "Outras, geralmente de origem itálica, foram colonizadas pelos etruscos, que por sua vez deram forma etrusca a seus nomes.",
+   "motivo": "concordância; data '9 a.C.' implausível e sem fonte na base, cortada (ajustado pelo conferente)"
+  },
+  {
+   "id": "etruscan-cities",
+   "onde": "l/2",
+   "antes": "(Veii, Volsinii, Caere, Vulci, Tarquinia, Populonia) variam entre 25.000 e 40.000 cada no século VI aC.",
+   "depois": "(Veios, Volsínios, Cere, Vulci, Tarquínia, Populônia) variam entre 25.000 e 40.000 habitantes cada no século 6 a.C.",
+   "motivo": "nomes em português, século, a.C."
+  },
+  {
+   "id": "etruscan-cities",
+   "onde": "x/0/0",
+   "antes": "De várias ligas etrusca, a Dodecápolis (grego para \"doze cidades\") da civilização etrusca é lendária entre os autores romanos, particularmente Lívio. No entanto, o dodecapolis não tinha lista fixa e se uma cidade foi removida, foi imediatamente substituído por outra. Quando a dodecápolis tinha surgido à luz da história, as cidades etruscas ao norte tinham sido assimiladas",
+   "depois": "Entre as várias ligas etruscas, a Dodecápole (do grego \"doze cidades\") da civilização etrusca é lendária entre os autores romanos, particularmente Lívio. No entanto, a Dodecápole não tinha lista fixa: se uma cidade era removida, era imediatamente substituída por outra. Quando a Dodecápole surgiu à luz da história, as cidades etruscas do norte já tinham sido assimiladas",
+   "motivo": "redação, concordância"
+  },
+  {
+   "id": "eugene-o-brien",
+   "onde": "l/0",
+   "antes": "foi um ator de cinema mudo e ator de teatro americano.",
+   "depois": "foi um ator americano de cinema mudo e de teatro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "eugene-o-brien",
+   "onde": "x/1/0",
+   "antes": "em 1620 Vine Street",
+   "depois": "no número 1620 da Vine Street",
+   "motivo": "redação"
+  },
+  {
+   "id": "eugene-o-brien",
+   "onde": "f/Ocupação",
+   "antes": "Palco, ator de cinema",
+   "depois": "Ator de teatro e de cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "father-of-the-bride",
+   "onde": "l/0",
+   "antes": "Father of the Bride é um filme",
+   "depois": "*Father of the Bride* é um filme",
+   "motivo": "título no original"
+  },
+  {
+   "id": "father-of-the-bride",
+   "onde": "l/0",
+   "antes": "Pai da Noiva foi indicado ao Oscar de Melhor Filme; Melhor Roteiro; e Melhor Ator (por Tracy).",
+   "depois": "O filme foi indicado ao Oscar de Melhor Filme, Melhor Roteiro e Melhor Ator (Spencer Tracy).",
+   "motivo": "título não confirmado; pontuação (ajustado pelo conferente)"
+  },
+  {
+   "id": "father-of-the-bride",
+   "onde": "x/0/0",
+   "antes": "No rescaldo do casamento de sua filha Kay, Stanley T. Banks, um advogado de meia-idade bem sucedido, lembra o dia três meses antes, quando soube do noivado dela com Buckley. O anúncio casual de Kay na mesa de jantar da confortável casa suburbana da família que ela está apaixonada por ele e aceitou sua proposta faz Stanley se sentir desconfortável, mas ele logo reconhece que sua filha cresceu e o casamento é inevitável.",
+   "depois": "Depois do casamento da filha, Kay, Stanley T. Banks, um advogado de meia-idade bem-sucedido, relembra o dia, três meses antes, em que soube do noivado dela com Buckley. Quando Kay anuncia casualmente, à mesa de jantar da confortável casa da família no subúrbio, que está apaixonada por Buckley e aceitou o pedido de casamento, Stanley fica incomodado, mas logo reconhece que a filha cresceu e que o casamento é inevitável.",
+   "motivo": "tradução literal confusa"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/0",
+   "antes": "foi uma atriz e entrevistadora de cinema e televisão americana que ganhou fama",
+   "depois": "foi uma atriz e entrevistadora americana de cinema e televisão que ganhou fama",
+   "motivo": "ordem"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/1",
+   "antes": "aparecendo em um cinema na Califórnia.",
+   "depois": "atuando em companhias de teatro de repertório na Califórnia.",
+   "motivo": "stock theater (base)"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/1",
+   "antes": "Ela estrelou em vários filmes noir, incluindo Lady Gangster (1942) e Howard Hawks 's guerra filme da Força Aérea (1943). Em 1944, ela interpretou um de seus papéis mais memoráveis como a ex-amante de Zachary Scott em A Máscara de Dimitrios.",
+   "depois": "Ela atuou em vários filmes noir, entre eles *Lady Gangster* (1942), e no filme de guerra *Air Force* (1943), de Howard Hawks. Em 1944, teve um de seus papéis mais memoráveis, o da ex-amante de Zachary Scott em *The Mask of Dimitrios*.",
+   "motivo": "lixo de tradução; títulos no original"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/2",
+   "antes": "o Faye Emerson Show, uma série de talk show tarde da noite. Suas aparições prolíficas em muitos talk shows e jogos",
+   "depois": "*The Faye Emerson Show*, um programa de entrevistas de fim de noite. Suas inúmeras aparições em programas de entrevistas e de jogos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/2",
+   "antes": "se aposentou formalmente do show business em 1963 e se aposentou na Europa.",
+   "depois": "deixou formalmente o show business em 1963 e foi morar na Europa.",
+   "motivo": "repetição/sentido"
+  },
+  {
+   "id": "faye-emerson",
+   "onde": "l/2",
+   "antes": "A estrela dela está localizada no 6529 Hollywood Blvd.",
+   "depois": "Sua estrela fica no número 6529 do Hollywood Boulevard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/0",
+   "antes": "foi travada entre espartanos como os líderes da Liga do Peloponeso e outros aliados de Esparta, mais notavelmente Tebas, e a Liga Delian liderada por atenienses com o apoio de Argos. Esta guerra consistia",
+   "depois": "foi travada entre Esparta, líder da Liga do Peloponeso, e outros aliados de Esparta, sobretudo Tebas, de um lado, e a Liga de Delos, liderada por Atenas com o apoio de Argos, de outro. Esta guerra consistiu",
+   "motivo": "tradução; Liga de Delos"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/0",
+   "antes": "a inveja e preocupação sentidas por Esparta no crescimento do Império Ateniense.",
+   "depois": "a inveja e a preocupação de Esparta diante do crescimento do Império Ateniense.",
+   "motivo": "redação"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/1",
+   "antes": "com a Batalha de Oenoe, onde as forças espartanas foram derrotadas pelos da aliança ateniense-argênico. No início, os atenienses tiveram o melhor da luta, ganhando os combates navais usando sua frota superior. Eles também tiveram o melhor dos combates em terra, até 457 a.C.",
+   "depois": "com a Batalha de Énoe, em que as forças espartanas foram derrotadas pelas da aliança entre Atenas e Argos. No início, os atenienses levaram vantagem, vencendo os combates navais graças à sua frota superior. Também levaram vantagem nos combates em terra até 457 a.C.",
+   "motivo": "tradução literal; nome em português"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/1",
+   "antes": "Batalha de Oenophyta",
+   "depois": "Batalha de Enófita",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/2",
+   "antes": "fazendo de Aegina um membro da Liga Deliana",
+   "depois": "fazendo de Egina um membro da Liga de Delos",
+   "motivo": "nomes"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/2",
+   "antes": "o que os levou a entrar em uma trégua de cinco anos com Esparta. No entanto, a guerra se alastrou novamente em 448 a.C. com o início da Segunda Guerra Sagrada. Em 446 a.C., Beócia se revoltou e derrotou os atenienses em Coronea e recuperou a sua independência.",
+   "depois": "o que os levou a firmar uma trégua de cinco anos com Esparta. No entanto, a guerra recomeçou em 448 a.C., com o início da Segunda Guerra Sagrada. Em 446 a.C., a Beócia se revoltou, derrotou os atenienses em Coroneia e recuperou sua independência.",
+   "motivo": "redação; Coroneia"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/3",
+   "antes": "Aegina tornou-se um membro pagador de tributos, mas autônomo da Liga Delian.",
+   "depois": "Egina tornou-se membro autônomo, mas pagador de tributos, da Liga de Delos.",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "l/3",
+   "antes": "Terminou com uma vitória espartana conclusiva, onde, em 404 a.C., Atenas foi ocupada por Esparta.",
+   "depois": "Esta terminou com uma vitória decisiva de Esparta: em 404 a.C., Atenas foi ocupada pelos espartanos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "first-peloponnesian-war",
+   "onde": "f/Data",
+   "antes": "460–445 BC",
+   "depois": "460–445 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "florence-rice",
+   "onde": "x/0/0",
+   "antes": "a única filha da escritora esportiva Grantland Rice",
+   "depois": "a única filha do cronista esportivo Grantland Rice",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "florence-rice",
+   "onde": "x/1/0",
+   "antes": "eventualmente, fez o seu caminho para Hollywood,",
+   "depois": "acabou indo para Hollywood,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "florence-rice",
+   "onde": "x/2/0",
+   "antes": "Casou-se com a corretora Sydney A. Smith",
+   "depois": "Casou-se com o corretor da bolsa Sydney A. Smith",
+   "motivo": "gênero"
+  },
+  {
+   "id": "florence-rice",
+   "onde": "x/3/0",
+   "antes": "Ela foi deixada pelo marido.",
+   "depois": "Deixou viúvo o marido.",
+   "motivo": "sentido invertido (survived by) (ajustado pelo conferente)"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "l/1",
+   "antes": "cineasta Rei Vidor",
+   "depois": "cineasta King Vidor",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/0/0",
+   "antes": "filho de John e Ida Cobb",
+   "depois": "filha de John e Ida Cobb",
+   "motivo": "gênero"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/0/0",
+   "antes": "um homem imobiliário",
+   "depois": "um corretor de imóveis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/1/0",
+   "antes": "diretor de cinema Rei Vidor",
+   "depois": "diretor de cinema King Vidor",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/1/0",
+   "antes": "\"Ave a Mulher\"",
+   "depois": "*Hail the Woman*",
+   "motivo": "título no original"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/2/0",
+   "antes": "Florence e o Rei Vidor",
+   "depois": "Florence e King Vidor",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "florence-vidor",
+   "onde": "x/2/1",
+   "antes": "Eles tiveram dois filhos juntos e Heifetz também adotou Suzanne antes de se divorciar em 1945.",
+   "depois": "Tiveram dois filhos, e Heifetz também adotou Suzanne; o casal se divorciou em 1945.",
+   "motivo": "redação"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/0",
+   "antes": "Fortuna, às vezes anglicizada como Fortuna, é a deusa",
+   "depois": "Fortuna é a deusa",
+   "motivo": "repetição sem sentido"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/0",
+   "antes": "Ela veio para representar a caprichosa vida, e era uma deusa do destino.",
+   "depois": "Passou a representar os caprichos da vida e era também uma deusa do destino.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/0",
+   "antes": "O equivalente grego dela é Tyche.",
+   "depois": "Sua equivalente grega é Tique.",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/1",
+   "antes": "(leme do navio), uma bola ou roda da fortuna (mencionada pela primeira vez por Cícero) e um chifre de abundância. Ela poderia ser representada como velada e cega, como nas representações modernas de Lady Justice, exceto que Fortuna não tem equilíbrio.",
+   "depois": "(leme de navio), uma bola ou roda da fortuna (mencionada pela primeira vez por Cícero) e uma cornucópia. Podia ser representada velada e cega, como nas representações modernas da Justiça, exceto que Fortuna não traz balança.",
+   "motivo": "tradução (balance = balança)"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/1",
+   "antes": "como Atrox Fortuna (\"Cruel Fortune\"), ela teria reivindicado a vida dos netos dos príncipes Augusto, Gaius e Lucius, futuros herdeiros do Império.",
+   "depois": "como Atrox Fortuna (\"Fortuna cruel\"), ela teria ceifado a vida dos netos de Augusto, os príncipes Caio e Lúcio, futuros herdeiros do Império.",
+   "motivo": "inglês; sentido"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/2",
+   "antes": "graças ao falecido autor de antiguidades Boécio,",
+   "depois": "graças a Boécio, autor da Antiguidade tardia,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/2",
+   "antes": "La (dea) fortuna é cieca",
+   "depois": "La (dea) fortuna è cieca",
+   "motivo": "italiano"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/2",
+   "antes": "(Latim Fortuna caeca est)",
+   "depois": "(em latim, Fortuna caeca est)",
+   "motivo": "redação"
+  },
+  {
+   "id": "fortuna",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês"
+  },
+  {
+   "id": "fourteen-hours",
+   "onde": "l/0",
+   "antes": "Quatorze Horas é um drama americano de 1951 dirigido por Henry Hathaway que conta a história de um policial de Nova York tentando impedir um homem desanimado de saltar para a morte do 15o andar de um hotel.",
+   "depois": "*Fourteen Hours* é um drama americano de 1951 dirigido por Henry Hathaway que conta a história de um policial de Nova York que tenta impedir um homem desesperado de saltar para a morte do 15º andar de um hotel.",
+   "motivo": "título não confirmado; ordinal"
+  },
+  {
+   "id": "fourteen-hours",
+   "onde": "x/0/0",
+   "antes": "do quarto no 15o andar. O policial",
+   "depois": "do quarto no 15º andar. O policial",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "fourteen-hours",
+   "onde": "x/0/0",
+   "antes": "O chefe oficial de Dunnigan o demite com desprezo. O homem na borda se recusa a falar com psiquiatras, ele quer Dunnigan, que é convocado da rua. Um psiquiatra aconselha Dunnigan a se relacionar com o homem em uma base humana.",
+   "depois": "O superior de Dunnigan o manda embora com desprezo. O homem no parapeito se recusa a falar com psiquiatras; quer Dunnigan, que é chamado de volta da rua. Um psiquiatra aconselha Dunnigan a tratar o homem de modo simplesmente humano.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fourteen-hours",
+   "onde": "x/0/0",
+   "antes": "Os taxistas apostam quando Cosick vai pular, um jovem casal se encontra e uma mulher que está procurando o divórcio muda de ideia.",
+   "depois": "Taxistas apostam sobre a hora em que Cosick, o homem do parapeito, vai pular, um jovem casal se conhece e uma mulher prestes a se divorciar muda de ideia.",
+   "motivo": "redação; nome não apresentado"
+  },
+  {
+   "id": "fourteen-hours",
+   "onde": "f/Elenco",
+   "antes": "Paul Douglas Richard Basehart Barbara Bel Geddes Debra Paget Agnes Moorehead Robert Keith",
+   "depois": "Paul Douglas, Richard Basehart, Barbara Bel Geddes, Debra Paget, Agnes Moorehead, Robert Keith",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/0",
+   "antes": "O fazendeiro ganhou maior notoriedade postumamente por ter tido um colapso nervoso e ter passado por um compromisso involuntário de cinco anos em uma instituição mental estatal. Ela teria sofrido condições abusivas, que continuam",
+   "depois": "Farmer ganhou maior notoriedade postumamente por ter tido um colapso nervoso e passado cinco anos internada à força numa instituição psiquiátrica estadual. Ela teria sido submetida a maus-tratos, que continuam",
+   "motivo": "nome traduzido; commitment = internação"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/1",
+   "antes": "Um nativo de Seattle, Washington, Farmer",
+   "depois": "Natural de Seattle, Washington, Farmer",
+   "motivo": "tradução"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/1",
+   "antes": "ela começou a se apresentar em uma sala de cinema antes de assinar um contrato de cinema com a Paramount Pictures em seu 22o aniversário em setembro de 1935. Ela estreou nos filmes B Too Many Parents e Border Flight, antes de co-liderar com Bing Crosby no musical Rhythm on the Range (ambos 1936). Infeliz com as oportunidades que o estúdio lhe deu, Farmer voltou ao cinema em 1937 antes de ser escalado para a produção da Broadway de \"Golden Boy\" de Clifford Odets.",
+   "depois": "ela começou a atuar em teatro de repertório antes de assinar um contrato com a Paramount Pictures no dia em que completou 22 anos, em setembro de 1935. Estreou nos filmes B *Too Many Parents* e *Border Flight*, antes de protagonizar com Bing Crosby o musical *Rhythm on the Range* (todos de 1936). Infeliz com as oportunidades que o estúdio lhe dava, Farmer voltou ao teatro de repertório em 1937, antes de ser escalada para a montagem da Broadway de *Golden Boy*, de Clifford Odets.",
+   "motivo": "stock theater; gênero; títulos"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/1",
+   "antes": "fez com que ela abandonasse uma adaptação posterior do palco de Ernest Hemingway.",
+   "depois": "a levou a abandonar uma montagem teatral posterior baseada em Ernest Hemingway.",
+   "motivo": "redação (ajustado pelo conferente)"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/2",
+   "antes": "na comédia World Premiere e no filme Entre os Vivos (ambos em 1941)",
+   "depois": "na comédia *World Premiere* e no filme *Among the Living* (ambos de 1941)",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/2",
+   "antes": "após várias prisões e cometimentos em instituições psiquiátricas, Farmer foi diagnosticada com esquizofrenia paranóica. A pedido da família, particularmente da mãe, ela estava comprometida com uma instituição",
+   "depois": "após várias prisões e internações em instituições psiquiátricas, Farmer foi diagnosticada com esquizofrenia paranoide. A pedido da família, particularmente da mãe, ela foi internada numa instituição",
+   "motivo": "commitment = internação"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/2",
+   "antes": "Farmer tentou um retorno de carreira, aparecendo principalmente como apresentadora de televisão em Indianápolis em sua própria série, Frances Farmer Presents. Seu último papel no cinema foi no drama de 1958 The Party Crashers. Ela passou a maior parte dos anos 1960 ocasionalmente se apresentando",
+   "depois": "Farmer tentou retomar a carreira, sobretudo como apresentadora de televisão em Indianápolis, com sua própria série, *Frances Farmer Presents*. Seu último papel no cinema foi no drama de 1958 *The Party Crashers*. Ela passou a maior parte dos anos 1960 atuando ocasionalmente",
+   "motivo": "redação"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/2",
+   "antes": "em 1o de agosto de 1970",
+   "depois": "em 1º de agosto de 1970",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/3",
+   "antes": "Haverá realmente uma manhã? (1972) foi uma autobiografia parcialmente escrita por um amigo. Nele, ela alegou ter sido submetida a um abuso físico consistente e angustiante. Posteriormente, o jornalista William Arnold investigou as alegações do livro para seu próprio romance, Shadowland (1978), no qual a autora elaborou uma história maior por trás de seu compromisso e alegados maus-tratos. Esses livros ofereciam visões drasticamente diferentes de Farmer, e elementos de cada um seriam disputados,",
+   "depois": "*Will There Really Be a Morning?* (1972), uma autobiografia escrita em parte por um amigo, na qual ela afirmou ter sido submetida a maus-tratos físicos constantes e terríveis; e *Shadowland* (1978), livro em que o jornalista William Arnold, depois de investigar as alegações da autobiografia, elaborou uma história maior por trás de sua internação e dos supostos maus-tratos. Esses livros ofereciam visões drasticamente diferentes de Farmer, e elementos de ambos seriam contestados,",
+   "motivo": "título não confirmado; 'compromisso'; autor masculino"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/3",
+   "antes": "que é celebrado como um mártir psiquiátrico e rebelde feminista desafiador.",
+   "depois": "que é celebrada como mártir da psiquiatria e rebelde feminista.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "f/Local da morte",
+   "antes": "Indianapolis, Indiana",
+   "depois": "Indianápolis, Indiana",
+   "motivo": "grafia"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/0",
+   "antes": "seus súditos incluíam",
+   "depois": "seus temas incluíam",
+   "motivo": "falso cognato (subjects)"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/1",
+   "antes": "Ele disse que viu imagens \"em série\", e seu trabalho, que números na região de 590 pinturas existentes, juntamente com muitos outros que ele destruiu, tipicamente focada em um único assunto por períodos sustentados, muitas vezes em formatos trípticos ou dípticos. Sua produção pode ser amplamente descrita como sequências ou variações de motivos únicos; incluindo os anos 1930, biomorfos e Fúrias influenciados por Picasso, os anos 1940, cabeças masculinas isoladas em quartos ou estruturas geométricas, os anos 1950 \"papas gritando\", os animais de meados a final dos anos 1950 e figuras solitárias, as crucificações do início dos anos 1960, os retratos de amigos de meados a final dos anos 1960, os auto-retratos técnicos dos anos 1980.",
+   "depois": "Ele dizia ver imagens \"em série\", e sua obra, que soma cerca de 590 pinturas existentes, além de muitas outras que ele destruiu, costumava se concentrar num único tema por longos períodos, muitas vezes em trípticos ou dípticos. Sua produção pode ser descrita, de modo geral, como sequências ou variações de motivos únicos: os biomorfos e as Fúrias dos anos 1930, influenciados por Picasso; as cabeças masculinas isoladas em quartos ou estruturas geométricas dos anos 1940; os \"papas gritando\" dos anos 1950; os animais e figuras solitárias de meados ao final dos anos 1950; as crucificações do início dos anos 1960; os retratos de amigos de meados ao final dos anos 1960; os autorretratos; e as obras de feitio mais técnico dos anos 1980.",
+   "motivo": "frase truncada e sem sentido (conferido na base)"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/2",
+   "antes": "tendo se desviado no final dos anos 1920 e início dos anos 1930 como decorador de interiores, bon vivant e jogador.",
+   "depois": "depois de levar uma vida errante, no final dos anos 1920 e início dos anos 1930, como decorador de interiores, boêmio e jogador.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/2",
+   "antes": "Seu avanço veio com o tríptico de 1944 Três Estudos para Figuras na Base de uma Crucificação,",
+   "depois": "Sua consagração veio com o tríptico de 1944 *Três Estudos para Figuras na Base de uma Crucificação*,",
+   "motivo": "redação"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/2",
+   "antes": "seja como painéis de díptico ou tríptico. Após o suicídio de seu amante George Dyer em 1971 (memorado em seus Trípticos Negros, e uma série de retratos póstumos), sua arte tornou-se mais sombria, voltada para dentro e preocupada com a passagem do tempo e da morte. O clímax de seu período posterior é marcado pelas obras-primas Study for Self-Portrait (1982) e Study for a Self-Portrait-Triptych, 1985-86.",
+   "depois": "em dípticos ou trípticos. Após o suicídio de seu amante George Dyer em 1971 (lembrado em seus Trípticos Negros e numa série de retratos póstumos), sua arte tornou-se mais sombria, introspectiva e preocupada com a passagem do tempo e com a morte. O auge de seu período final é marcado pelas obras-primas *Study for Self-Portrait* (1982) e *Study for a Self-Portrait—Triptych, 1985–86*.",
+   "motivo": "redação; 'memorado'"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/3",
+   "antes": "Um bon vivant, ele passou sua meia idade",
+   "depois": "Boêmio, ele passou a meia-idade",
+   "motivo": "redação"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/3",
+   "antes": "(embora eles tenham caído em meados da década de 1970, por razões que nunca explicaram)",
+   "depois": "(embora os dois tenham rompido em meados da década de 1970, por razões que nunca explicaram)",
+   "motivo": "tradução literal (fell out)"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/3",
+   "antes": "e enquanto ainda socialmente ativo e sua paixão por jogos de azar e bebida continuou, ele se estabeleceu em uma relação platônica e um tanto paternal com seu eventual herdeiro, John Edwards.",
+   "depois": "e, embora continuasse socialmente ativo e mantivesse a paixão pelo jogo e pela bebida, estabeleceu uma relação platônica e um tanto paternal com John Edwards, que viria a ser seu herdeiro.",
+   "motivo": "falso cognato 'eventual'; redação"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/3",
+   "antes": "anteriormente assumidas destruídas",
+   "depois": "que se supunham destruídas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "f/Local da morte",
+   "antes": "Madrid, Espanha",
+   "depois": "Madri, Espanha",
+   "motivo": "grafia"
+  },
+  {
+   "id": "francis-lederer",
+   "onde": "l/0",
+   "antes": "nascido no Império Austro-Húngaro com sua carreira em primeiro lugar na Europa, depois nos Estados Unidos.",
+   "depois": "nascido no Império Austro-Húngaro, que fez carreira primeiro na Europa e depois nos Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "francis-lederer",
+   "onde": "x/0/0",
+   "antes": "Após o serviço no Exército Imperial Austríaco-Húngaro na Primeira Guerra Mundial, ele fez sua estréia no palco como aprendiz no Novo Teatro Alemão, um walk-on na peça Coração Ardente. Ele visitou a Morávia e a Europa Central, fazendo um nome para si mesmo como um ídolo matinê nos teatros da Tchecoslováquia, Hungria, Áustria e Alemanha. Entre suas performances, havia uma mudança como Romeu na encenação de Max Reinhardt de Romeu e Julieta.",
+   "depois": "Depois de servir no Exército Imperial Austro-Húngaro na Primeira Guerra Mundial, estreou nos palcos como aprendiz no Novo Teatro Alemão, numa pequena ponta na peça Coração Ardente. Excursionou pela Morávia e pela Europa Central e fez nome como galã de matinês nos teatros da Tchecoslováquia, Hungria, Áustria e Alemanha. Entre suas atuações esteve o papel de Romeu na montagem de Max Reinhardt de *Romeu e Julieta*.",
+   "motivo": "inglês esquecido; tradução literal"
+  },
+  {
+   "id": "francis-lederer",
+   "onde": "x/1/0",
+   "antes": "(que incluiu West Hills, como definido em 1987). Ele era ativo em assuntos cívicos locais e Los Angeles, filantropia e política.",
+   "depois": "(que incluía a atual West Hills, delimitada em 1987). Participava ativamente de assuntos cívicos locais e de Los Angeles, da filantropia e da política.",
+   "motivo": "redação"
+  },
+  {
+   "id": "francis-lederer",
+   "onde": "x/1/0",
+   "antes": "Washington, DC Em 2000",
+   "depois": "Washington, D.C. Em 2000",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "francis-lederer",
+   "onde": "f/Cônjuge",
+   "antes": "Ada Nejedlá (m. 19??; div. 1928)",
+   "depois": "Ada Nejedlá (div. 1928)",
+   "motivo": "lixo '19??'"
+  },
+  {
+   "id": "frank-keenan",
+   "onde": "l/0",
+   "antes": "foi um ator e diretor de cinema e diretor de cinema e gerente americano durante a era do cinema mudo. Ele foi um dos primeiros atores a estrelar Hollywood, e ele continuou a trabalhar em filmes por vários anos.",
+   "depois": "foi um ator americano de teatro e de cinema, além de diretor e empresário teatral, na era do cinema mudo. Foi um dos primeiros atores a se tornar astro em Hollywood e continuou a trabalhar em filmes por vários anos.",
+   "motivo": "repetição; redação (ajustado pelo conferente)"
+  },
+  {
+   "id": "frank-keenan",
+   "onde": "x/1/0",
+   "antes": "que muitas vezes agia com ele",
+   "depois": "que muitas vezes atuava com ele",
+   "motivo": "tradução (acted)"
+  },
+  {
+   "id": "frank-keenan",
+   "onde": "f/Ocupação",
+   "antes": "Ator, diretor, gerente",
+   "depois": "Ator, diretor, empresário teatral",
+   "motivo": "tradução"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "l/0",
+   "antes": "foi um pintor e impressor alemão",
+   "depois": "foi um pintor e gravador alemão",
+   "motivo": "tradução (printmaker)"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "l/0",
+   "antes": "um jornal cujo nome mais tarde se tornou sinônimo do círculo de artistas que colaboram nele.",
+   "depois": "uma publicação cujo nome mais tarde se tornou sinônimo do círculo de artistas que colaboravam nela.",
+   "motivo": "tradução; tempo verbal"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "l/1",
+   "antes": "Seus trabalhos maduros são principalmente animais, e são conhecidos por cores brilhantes.",
+   "depois": "Suas obras da maturidade retratam sobretudo animais e são conhecidas pelas cores vivas.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "l/2",
+   "antes": "os nazistas o nomearam um artista degenerado",
+   "depois": "os nazistas o classificaram como artista degenerado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "l/2",
+   "antes": "Suas principais pinturas atraíram grandes somas, com um recorde de 42654.500 libras para Die Füchse (The Foxes) em 2022.",
+   "depois": "Suas principais pinturas alcançaram grandes somas, com o recorde de 42.654.500 libras pago por *Die Füchse* (As Raposas) em 2022.",
+   "motivo": "número mal formatado; inglês"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "x/0/0",
+   "antes": "um especialista bizantino, para Salónica",
+   "depois": "especialista em Bizâncio, para Salônica",
+   "motivo": "tradução; grafia"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "x/0/0",
+   "antes": "Marc pintou Nude com Gato e Cavalos de Grazing,",
+   "depois": "Marc pintou *Nude with Cat* e *Grazing Horses*,",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "franz-marc",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "l/1",
+   "antes": "veterano diretor de série Spencer Gordon Bennet",
+   "depois": "veterano diretor de seriados Spencer Gordon Bennet",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "l/1",
+   "antes": "quando Bennet deixou o estúdio para a unidade de Sam Katzman",
+   "depois": "quando Bennet trocou o estúdio pela unidade de Sam Katzman",
+   "motivo": "redação"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "l/1",
+   "antes": "o diretor principal da Republica (agora anunciado como Fred C. Brannon) e continuou a dirigir seriados e filmes ocidentais",
+   "depois": "o diretor principal da Republic (agora creditado como Fred C. Brannon) e continuou a dirigir seriados e westerns",
+   "motivo": "nome do estúdio; westerns"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "l/1",
+   "antes": "(então anunciado como Fred Brannon)",
+   "depois": "(então creditado como Fred Brannon)",
+   "motivo": "tradução (billed)"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "x/0/0",
+   "antes": "seu 52o aniversário",
+   "depois": "seu 52º aniversário",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "fred-c-brannon",
+   "onde": "f/Anos de atividade",
+   "antes": "1945 - 1953",
+   "depois": "1945–1953",
+   "motivo": "formato"
+  },
+  {
+   "id": "fun-and-fancy-free",
+   "onde": "l/0",
+   "antes": "Fun and Fancy Free, anteriormente conhecido como Fun & Fancy Free,",
+   "depois": "*Fun and Fancy Free*, anteriormente conhecido como *Fun & Fancy Free*,",
+   "motivo": "título no original"
+  },
+  {
+   "id": "fun-and-fancy-free",
+   "onde": "l/0",
+   "antes": "e Mickey e o Beanstalk, narrado por Edgar Bergen e baseado no conto de fadas \"Jack and the Beanstalk\". Embora o filme seja principalmente animado, ele também usa segmentos de live-action estrelados por Bergen para se juntar às suas duas histórias.",
+   "depois": "e *Mickey and the Beanstalk*, narrado por Edgar Bergen e baseado no conto de fadas \"João e o Pé de Feijão\". Embora o filme seja principalmente animado, também usa trechos com atores, estrelados por Bergen, para ligar as duas histórias.",
+   "motivo": "título meio traduzido; redação"
+  },
+  {
+   "id": "fun-and-fancy-free",
+   "onde": "x/0/0",
+   "antes": "Jiminy Cricket aparece dentro de uma casa grande, explorando e cantando \"I'm a Happy-Go-Lucky Fellow\" até que ele se depara com uma boneca, um ursinho de pelúcia e um reprodutor. Entre os discos, ele encontra um intitulado Bongo, uma história de romance musical narrada por Dinah Shore. Embora ele não conheça o narrador, ele ainda decide tocá-lo.",
+   "depois": "O Grilo Falante aparece dentro de uma casa grande, explorando e cantando \"I'm a Happy-Go-Lucky Fellow\", até que encontra uma boneca, um ursinho de pelúcia e uma vitrola. Entre os discos, encontra um intitulado Bongo, uma história musical romântica narrada por Dinah Shore. Embora não conheça a narradora, decide tocá-lo.",
+   "motivo": "nome brasileiro do personagem; record player; gênero"
+  },
+  {
+   "id": "fun-and-fancy-free",
+   "onde": "x/1/h",
+   "antes": "Bongo.",
+   "depois": "Bongo",
+   "motivo": "ponto"
+  },
+  {
+   "id": "fun-and-fancy-free",
+   "onde": "x/1/0",
+   "antes": "ele age em seus instintos e escapa para a natureza.",
+   "depois": "segue seus instintos e foge para a natureza.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "t",
+   "antes": "Gaius Maecenas",
+   "depois": "Caio Mecenas",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "l/0",
+   "antes": "Caio Cilínio Maecenas",
+   "depois": "Caio Cílnio Mecenas",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "l/0",
+   "antes": "poetas agostinianos, incluindo tanto Horace quanto Virgil.",
+   "depois": "poetas augustanos, incluindo Horácio e Virgílio.",
+   "motivo": "nomes em português; augustanos"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "l/1",
+   "antes": "Durante o reinado de Augusto, Maecenas serviu como ministro da quase-cultura do imperador romano, mas apesar de sua riqueza e poder, ele escolheu não entrar no Senado, permanecendo de posição equestre.",
+   "depois": "Durante o reinado de Augusto, Mecenas atuou como uma espécie de ministro da cultura do imperador, mas, apesar de sua riqueza e poder, preferiu não entrar no Senado, permanecendo na ordem equestre.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "x/0/0",
+   "antes": "Expressões em Propertius parecem implicar que Maecenas tinha tomado parte nas campanhas de Mutina, Philippi e Perugia. Ele se orgulhava de sua antiga linhagem etrusca, e alegou descendência da casa principesco dos Cilnii, que excitava o ciúme de seus habitantes por sua riqueza e influência preponderantes em Arrécio no século IV aC. Horace faz referência a isso em seu discurso a Maecenas na abertura de seus primeiros livros de Odes com a expressão \"atavis edite regnibus\" (descendente de reis).",
+   "depois": "Expressões de Propércio parecem indicar que Mecenas tomou parte nas campanhas de Mutina, Filipos e Perúsia. Ele se orgulhava de sua antiga linhagem etrusca e dizia descender da casa principesca dos Cílnios, cuja riqueza e influência preponderantes em Arrécio despertaram a inveja dos habitantes da cidade no século 4 a.C. Horácio faz referência a isso ao se dirigir a Mecenas na abertura do primeiro livro das Odes, com a expressão \"atavis edite regibus\" (descendente de reis).",
+   "motivo": "nomes; concordância; latim"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "x/0/0",
+   "antes": "ou que Maecenas fosse de fato um cognome.",
+   "depois": "ou que Mecenas fosse, na verdade, um cognome.",
+   "motivo": "nome"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "x/1/0",
+   "antes": "Ele gostava do crédito de compartilhar em grande parte no estabelecimento da nova ordem de coisas, de reconciliar partidos, e de levar o novo império com segurança através de muitos perigos. é sua influência, especialmente, foram atribuídas",
+   "depois": "Atribuía-se a ele o mérito de ter participado em grande parte do estabelecimento da nova ordem, de ter reconciliado facções e de ter conduzido o novo império em segurança através de muitos perigos. À sua influência, especialmente, foram atribuídas",
+   "motivo": "tradução literal; 'é' por 'À'"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "f/Nascimento",
+   "antes": "13 April 68 BC",
+   "depois": "13 de abril de 68 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "f/Morte",
+   "antes": "8 BC (age 59-60)",
+   "depois": "8 a.C. (59 ou 60 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "f/Anos de atividade",
+   "antes": "40–8 BC",
+   "depois": "40–8 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gaius-maecenas",
+   "onde": "f/Conhecido por",
+   "antes": "Jardins de Maecenas",
+   "depois": "Jardins de Mecenas",
+   "motivo": "nome"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/0",
+   "antes": "(nascido em 21 de janeiro de 1956) é um ator americano. Ela é a vencedora de vários prêmios,",
+   "depois": "(nascida em 21 de janeiro de 1956) é uma atriz americana. Recebeu vários prêmios,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/1",
+   "antes": "e estrelou o horror de ficção científica The Fly (1986)",
+   "depois": "e estrelou o filme de terror e ficção científica *The Fly* (1986)",
+   "motivo": "redação"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/1",
+   "antes": "Ela se estabeleceu como uma das principais mulheres com o filme de estrada",
+   "depois": "Firmou-se como protagonista com o filme de estrada",
+   "motivo": "tradução literal (leading lady)"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/1",
+   "antes": "na falha de bilheteria Cutthroat Island (1995)",
+   "depois": "no fracasso de bilheteria *Cutthroat Island* (1995)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/2",
+   "antes": "Acidentes Acontecem (2009)",
+   "depois": "*Accidents Happen* (2009)",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/2",
+   "antes": "Em 2026, ela estrelou a série de ficção científica Netflix The Boroughs.",
+   "depois": "Em 2026, estrelou a série de ficção científica *The Boroughs*, da Netflix.",
+   "motivo": "redação"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/3",
+   "antes": "e o executivo produziu o documentário This Changes Everything em 2018.",
+   "depois": "e foi produtora executiva do documentário *This Changes Everything*, de 2018.",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "f/Ocupação",
+   "antes": "Ator",
+   "depois": "Atriz",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "x/0/0",
+   "antes": "Ele frequentou a Escola Infantil Profissional enquanto aparecia em produções como Rip Van Winkle e Sra. Wiggs do Remendo do Repolho.",
+   "depois": "Ele frequentou a Professional Children's School enquanto atuava em produções como *Rip Van Winkle* e *Mrs. Wiggs of the Cabbage Patch*.",
+   "motivo": "nome próprio e título traduzidos literalmente"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "x/0/0",
+   "antes": "em The Cradle Snatchers, que durou dois anos.",
+   "depois": "em *The Cradle Snatchers*, que ficou dois anos em cartaz.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "x/1/0",
+   "antes": "por ser franco contra o sistema de estúdio,",
+   "depois": "por criticar abertamente o sistema de estúdios,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "x/1/0",
+   "antes": "embora admitisse que era principalmente para a despeito dos estúdios.",
+   "depois": "embora admitisse que o fazia sobretudo para afrontar os estúdios.",
+   "motivo": "frase quebrada"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "f/Ocupação",
+   "antes": "compositor, compositor, diretor",
+   "depois": "compositor, diretor",
+   "motivo": "repetição"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "l/0",
+   "antes": "grande desenho ou motivo - geralmente mais longo do que - produzido no solo",
+   "depois": "grande desenho ou motivo produzido no solo",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "l/0",
+   "antes": "para criar um solo de cores ou texturas diferentes",
+   "depois": "para expor um solo de cor ou textura diferente",
+   "motivo": "sentido"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "l/1",
+   "antes": "Geoglifos são geralmente um tipo de arte terrestre, e às vezes arte rupestre.",
+   "depois": "Os geoglifos costumam ser considerados um tipo de land art (arte da terra) e, às vezes, de arte rupestre.",
+   "motivo": "tradução (land art)"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "x/0/h",
+   "antes": "Ancião",
+   "depois": "Antigos",
+   "motivo": "tradução (Ancient)"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "x/0/1",
+   "antes": "levando a reivindicações sobre civilizações pré-colombianas. Ondemar Dias é acreditado com a primeira descoberta dos geoglifos em 1977 e Alceu Ranzi com a promoção de sua descoberta depois de voar sobre o Acre.",
+   "depois": "o que levou a hipóteses sobre civilizações pré-colombianas. A primeira descoberta dos geoglifos, em 1977, é atribuída a Ondemar Dias, e sua divulgação a Alceu Ranzi, depois de sobrevoar o Acre.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "x/0/2",
+   "antes": "partes do Grande Deserto da Bacia no sudoeste",
+   "depois": "partes do deserto da Grande Bacia, no sudoeste",
+   "motivo": "nome geográfico"
+  },
+  {
+   "id": "geoglyph",
+   "onde": "x/0/2",
+   "antes": "Figuras de montanha, labirintos de grama e os labirintos ladeados de pedra da Escandinávia, Islândia, Lappland",
+   "depois": "Figuras de colina, labirintos de relva e os labirintos de pedra da Escandinávia, Islândia, Lapônia",
+   "motivo": "tradução; grafia"
+  },
+  {
+   "id": "geographica",
+   "onde": "l/0",
+   "antes": "A Geográfica (Ge graphiká; ou, \"Os 17 Livros de Strabo sobre Tópicos Geográficos\") ou Geografia, é uma enciclopédia de conhecimento geográfico, composta por 17 livros, escritos em grego no final do primeiro século aC, ou início do primeiro século dC,",
+   "depois": "A *Geographica* (em grego, Geōgraphiká; ou \"Os 17 Livros de Estrabão sobre Tópicos Geográficos\"), ou *Geografia*, é uma enciclopédia de conhecimento geográfico em 17 livros, escrita em grego no final do século 1 a.C. ou no início do século 1 d.C.,",
+   "motivo": "grafia; nome; século"
+  },
+  {
+   "id": "geographica",
+   "onde": "l/0",
+   "antes": "Há um palimpsesto fragmentário que data do século V. Os primeiros manuscritos dos livros 1-9 datam do século X, com um manuscrito do século XIII contendo todo o texto.",
+   "depois": "Há um palimpsesto fragmentário do século 5. Os manuscritos mais antigos dos livros 1 a 9 datam do século 10, e um manuscrito do século 13 contém o texto inteiro.",
+   "motivo": "séculos; redação"
+  },
+  {
+   "id": "geographica",
+   "onde": "x/0/h",
+   "antes": "Título do trabalho",
+   "depois": "Título da obra",
+   "motivo": "tradução"
+  },
+  {
+   "id": "geographica",
+   "onde": "x/0/0",
+   "antes": "Strabo refere-se à sua geografia dentro dele por vários nomes: * geōgraphia, \"descrição da terra\" * chōrographia, \"descrição da terra\" * peri Ágēsis, \"um contorno\" * periodos gēs, \"circuito da terra\" * periodeia tēs chōrās, \"circuito da terra\" Disse: \"É o mar",
+   "depois": "Estrabão se refere à sua obra, no próprio texto, por vários nomes: geōgraphia, \"descrição da Terra\"; chōrographia, \"descrição de região\"; periēgēsis, \"um contorno\"; periodos gēs, \"circuito da Terra\"; e periodeia tēs chōrās, \"circuito da região\". Ele diz: \"É o mar",
+   "motivo": "lista despejada; grafia; nome"
+  },
+  {
+   "id": "geographica",
+   "onde": "x/0/0",
+   "antes": "também istmo, penínsulas",
+   "depois": "também istmos, penínsulas",
+   "motivo": "plural"
+  },
+  {
+   "id": "geographica",
+   "onde": "x/0/0",
+   "antes": "nosso mapa geográfico (chorographikos pinax) está preenchido.",
+   "depois": "nosso mapa geográfico (chorographikos pinax) está preenchido.\"",
+   "motivo": "aspas não fechadas"
+  },
+  {
+   "id": "geographica",
+   "onde": "x/1/0",
+   "antes": "A data de Geografía é um grande tema, talvez porque Strabo trabalhou nele junto com sua História para a maior parte de sua vida adulta. Ele viajou extensivamente, sem dúvida, recolhendo notas, e fez visitas prolongadas a Roma e Alexandria.",
+   "depois": "A datação da *Geografia* é uma questão ampla, talvez porque Estrabão tenha trabalhado nela, junto com sua *História*, durante a maior parte da vida adulta. Ele viajou muito, sem dúvida tomando notas, e fez longas estadas em Roma e Alexandria.",
+   "motivo": "grafia; concordância; nome"
+  },
+  {
+   "id": "george-archainbaud",
+   "onde": "x/0/0",
+   "antes": "trabalhou no palco como ator e gerente.",
+   "depois": "trabalhou no teatro como ator e administrador.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-archainbaud",
+   "onde": "x/0/0",
+   "antes": "na WorlFilm Company",
+   "depois": "na World Film Company",
+   "motivo": "grafia"
+  },
+  {
+   "id": "george-archainbaud",
+   "onde": "x/0/0",
+   "antes": "Em 1917, ele fez sua própria estréia na direção com, As Man Made Her. Durante as três décadas seguintes, dirigiu mais de cem filmes. Depois do início dos anos 50, ele se mudou para a televisão.",
+   "depois": "Em 1917, estreou na direção com *As Man Made Her*. Nas três décadas seguintes, dirigiu mais de cem filmes. A partir do início dos anos 1950, passou a trabalhar na televisão.",
+   "motivo": "pontuação; redação"
+  },
+  {
+   "id": "george-marshall",
+   "onde": "l/1",
+   "antes": "e Como o Ocidente foi Vencido (1962) sendo as maiores exceções.",
+   "depois": "e *How the West Was Won* (1962) como as maiores exceções.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "george-marshall",
+   "onde": "l/1",
+   "antes": "\"um dos velhos maestros de Hollywood",
+   "depois": "\"um dos velhos mestres de Hollywood",
+   "motivo": "tradução"
+  },
+  {
+   "id": "george-marshall",
+   "onde": "l/2",
+   "antes": "ele estabeleceu uma reputação de comédia, dirigindo Laurel e Hardy em três filmes clássicos, e também trabalhando em uma variedade de comédias para a Fox, embora muitos de seus filmes na Fox foram destruídos em um incêndio em 1937. Mais tarde em sua carreira, ele foi particularmente procurado por comédias.",
+   "depois": "ele firmou reputação como diretor de comédias, dirigindo O Gordo e o Magro em três filmes clássicos e trabalhando em várias comédias para a Fox, embora muitos de seus filmes da Fox tenham sido destruídos num incêndio em 1937. Mais tarde, foi especialmente requisitado para comédias.",
+   "motivo": "nome brasileiro da dupla; redação"
+  },
+  {
+   "id": "george-montgomery",
+   "onde": "l/0",
+   "antes": "mais conhecido por seu trabalho em filmes ocidentais e televisão.",
+   "depois": "mais conhecido por seu trabalho em westerns no cinema e na televisão.",
+   "motivo": "tradução (westerns)"
+  },
+  {
+   "id": "george-montgomery",
+   "onde": "l/0",
+   "antes": "Ele estava noivo de Hedy Lamarr em 1941, e casou com Dinah Shore em 1943.",
+   "depois": "Foi noivo de Hedy Lamarr em 1941 e casou-se com Dinah Shore em 1943.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-montgomery",
+   "onde": "x/0/0",
+   "antes": "onde aprendeu a andar de cavalos e trabalhar gado como parte da vida diária.",
+   "depois": "onde aprendeu, no dia a dia, a montar e a lidar com o gado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "george-montgomery",
+   "onde": "x/1/h",
+   "antes": "Fotos da República",
+   "depois": "Republic Pictures",
+   "motivo": "nome do estúdio traduzido"
+  },
+  {
+   "id": "george-montgomery",
+   "onde": "x/1/0",
+   "antes": "um trabalho de dublê e uma pequena atuação aos 18 anos em um filme de 1935, Gene Autry, The Singing Vagabond.",
+   "depois": "trabalho como dublê e um pequeno papel, aos 18 anos, num filme de Gene Autry de 1935, *The Singing Vagabond*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "georgia-hale",
+   "onde": "l/2",
+   "antes": "é um dos poucos relatos que fornece informações",
+   "depois": "é um dos poucos relatos que fornecem informações",
+   "motivo": "concordância"
+  },
+  {
+   "id": "georgia-hale",
+   "onde": "x/0/0",
+   "antes": "seu primeiro noivado teatral",
+   "depois": "seu primeiro trabalho no teatro",
+   "motivo": "falso cognato (engagement)"
+  },
+  {
+   "id": "georgia-hale",
+   "onde": "x/0/0",
+   "antes": "Hale se apaixonou pela personagem do ator Charlie Chaplin na adolescência.",
+   "depois": "Na adolescência, Hale se encantou com o personagem do ator Charlie Chaplin nas telas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "georgia-hale",
+   "onde": "f/Nascimento",
+   "antes": "28 de julho de 1900",
+   "depois": "25 de junho de 1900",
+   "motivo": "data divergente do texto; base (lead e corpo) dá 25 de junho (conferente: base en traz 25/6 no lead e no corpo, citando biógrafo; ficha en diz 28/7; mantido 25/6 por coerência com o lead; segunda fonte independente não obtida)"
+  },
+  {
+   "id": "georgia-hale",
+   "onde": "f/Local de nascimento",
+   "antes": "São José, Missouri",
+   "depois": "St. Joseph, Missouri",
+   "motivo": "nome de cidade traduzido"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "faye-emerson",
+   "onde": "l/1",
+   "problema": "'Nascida em Louisiana' → 'na Louisiana'"
+  },
+  {
+   "id": "francis-bacon-2",
+   "onde": "l/1",
+   "problema": "na lista de fases, 'os autorretratos' ficou sem a década (a base indica anos 1970); conferir"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/3",
+   "problema": "'dois livros de alto perfil' (tradução literal: de grande repercussão)"
+  },
+  {
+   "id": "frances-farmer",
+   "onde": "l/1",
+   "problema": "'Ela seguiu isso com duas produções da Broadway' (tradução literal)"
+  },
+  {
+   "id": "etruscan-cities",
+   "onde": "l/1",
+   "problema": "'Os nomes etruscos das grandes cidades cujos nomes...' repetição"
+  },
+  {
+   "id": "gene-raymond",
+   "onde": "x/0/0",
+   "problema": "'estréia' (grafia antiga: estreia)"
+  },
+  {
+   "id": "geena-davis",
+   "onde": "l/1",
+   "problema": "'estréia' (grafia antiga: estreia)"
+  },
+  {
+   "id": "fortuna",
+   "onde": "l/2",
+   "problema": "'A representação vendada dela' e 'como representado na máxima' (redação literal)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "etruscan-cities",
+  "eugene-o-brien",
+  "father-of-the-bride",
+  "faye-emerson",
+  "first-peloponnesian-war",
+  "florence-rice",
+  "florence-vidor",
+  "fortuna",
+  "fourteen-hours",
+  "frances-farmer",
+  "francis-bacon-2",
+  "francis-lederer",
+  "frank-keenan",
+  "franz-marc",
+  "fred-c-brannon",
+  "fun-and-fancy-free",
+  "gaius-maecenas",
+  "geena-davis",
+  "gene-raymond",
+  "geoglyph",
+  "geographica",
+  "george-archainbaud",
+  "george-marshall",
+  "george-montgomery",
+  "georgia-hale"
+ ]
+}

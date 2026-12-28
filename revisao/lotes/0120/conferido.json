@@ -1,0 +1,974 @@
+{
+ "edicoes": [
+  {
+   "id": "helen-vinson",
+   "onde": "x/0/0",
+   "antes": "filha do homem do petróleo Edward Rulfs. Ela desenvolveu uma paixão por cavalos durante sua juventude. Ela estudou",
+   "depois": "filha do empresário do petróleo Edward Rulfs. Na juventude, desenvolveu paixão por cavalos. Estudou",
+   "motivo": "tradução literal; repetição"
+  },
+  {
+   "id": "helen-vinson",
+   "onde": "x/1/1",
+   "antes": "um \"rico New York socialite\"",
+   "depois": "um rico socialite de Nova York",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "helen-vinson",
+   "onde": "x/1/2",
+   "antes": "Longe da produção cinematográfica e após sua aposentadoria, Vinson fez viagens frequentes a Nova York para ver shows da Broadway, visitou amigos em seu estado natal, no Texas, e gostou do Mardi Gras em Nova Orleans. Ela amava cavalos e tinha uma montaria particular chamada Arrabella.",
+   "depois": "Longe das filmagens e depois de se aposentar, Vinson viajava com frequência a Nova York para ver espetáculos da Broadway, visitava amigos no Texas, seu estado natal, e aproveitava o Carnaval (Mardi Gras) de Nova Orleans. Amava cavalos e tinha uma montaria chamada Arrabella.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helen-westley",
+   "onde": "x/1/0",
+   "antes": "As primeiras atividades de Westley na carreira incluíam atuar em um teatro de ações e em vaudeville nos Estados Unidos. Sua estréia no palco em Nova York veio em 13 de setembro de 1897, quando ela interpretou Angelina McKeagey em O Capitão dos Nonesuch.",
+   "depois": "No início da carreira, Westley atuou em companhias teatrais de repertório e em vaudeville nos Estados Unidos. Sua estreia nos palcos de Nova York foi em 13 de setembro de 1897, quando interpretou Angelina McKeagey em *The Captain of the Nonesuch*.",
+   "motivo": "\"stock theater\" mal traduzido; título inventado"
+  },
+  {
+   "id": "helen-westley",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "helen-westley",
+   "onde": "x/2/1",
+   "antes": "em 1942, e posteriormente viveu com Ethel na casa de sua filha em Middlebush, Nova Jersey, até a morte de Westley de uma doença não revelada",
+   "depois": "em 1942 e foi morar com a filha, Ethel, em Middlebush, Nova Jersey, onde morreu de uma doença não revelada",
+   "motivo": "redundância"
+  },
+  {
+   "id": "helen-westley",
+   "onde": "f/Conhecido por",
+   "antes": "Show Boat, Anne de Green Gables, Roberta, Green Grow the Lilacs, Rebecca de Sunnybrook Farm, Liliom, A morte toma um feriado",
+   "depois": "Show Boat, Anne of Green Gables, Roberta, Green Grow the Lilacs, Rebecca of Sunnybrook Farm, Liliom, Death Takes a Holiday",
+   "motivo": "títulos traduzidos ao pé da letra; volta ao original"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "l/0",
+   "antes": "(Hélén; -330)",
+   "depois": "(c. 246/248 - 330)",
+   "motivo": "lixo; datas da ficha"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "l/0",
+   "antes": "Ela nasceu nas classes mais baixas tradicionalmente na cidade de Drepanon, Bitínia, na Ásia Menor, que foi renomeada Helenópolis.",
+   "depois": "Nasceu nas camadas mais pobres da sociedade, segundo a tradição na cidade de Drepano, na Bitínia (Ásia Menor), depois rebatizada de Helenópolis.",
+   "motivo": "frase truncada; conferente: forma usual Drepano"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "l/1",
+   "antes": "ela fez uma viagem religiosa pela Síria Palestina e Jerusalém",
+   "depois": "fez uma peregrinação pela Síria Palestina e por Jerusalém",
+   "motivo": "redação"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "l/1",
+   "antes": "A Igreja Ortodoxa Oriental, a Igreja Católica, as Igrejas Ortodoxas Orientais, a Comunhão Anglicana, e a Igreja Luterana",
+   "depois": "A Igreja Ortodoxa, a Igreja Católica, as Igrejas Ortodoxas Orientais, a Comunhão Anglicana e a Igreja Luterana",
+   "motivo": "Eastern Orthodox = Igreja Ortodoxa; vírgula"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "x/0/0",
+   "antes": "poderia tê-la encontrado enquanto estacionado na Ásia Menor",
+   "depois": "poderia tê-la conhecido quando estava aquartelado na Ásia Menor",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "x/0/0",
+   "antes": "um dos protetores de Aureliano, o que poderia indicar a presença do imperador na região de Bitínia logo após 270 d.C.. A natureza",
+   "depois": "um dos guarda-costas (protectores) de Aureliano, o que poderia indicar a presença do imperador na Bitínia logo depois de 270 d.C. A natureza",
+   "motivo": "termo; ponto duplo"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "x/0/0",
+   "antes": "As fontes são equivocadas sobre o ponto, às vezes chamando Helena Constâncio de \"esposa\", e às vezes, seguindo a propaganda desdenhosa do rival de Constantino, Maxêncio, chamando-a de \"concubina\". Jerome, talvez confuso com a terminologia vaga de suas próprias fontes, consegue fazer as duas coisas.",
+   "depois": "As fontes são ambíguas nesse ponto: às vezes chamam Helena de \"esposa\" de Constâncio e às vezes, seguindo a propaganda depreciativa de Maxêncio, rival de Constantino, de \"concubina\". Jerônimo, talvez confuso com a terminologia vaga de suas próprias fontes, chega a usar os dois termos.",
+   "motivo": "falso cognato (equivocal); nome"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "f/Nascimento",
+   "antes": "c. AD 246–248",
+   "depois": "c. 246–248 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "f/Morte",
+   "antes": "AD 330 (aged 82–84)",
+   "depois": "330 d.C. (entre 82 e 84 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "f/Local da morte",
+   "antes": "Roma, Toscana e Úmbria",
+   "depois": "Roma",
+   "motivo": "lixo (nome de província colado)"
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "f/Cônjuge",
+   "antes": "Constantius Chlorus",
+   "depois": "Constâncio Cloro",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana em filmes de som mudos e antigos.",
+   "depois": "foi uma atriz americana do cinema mudo e dos primeiros filmes sonoros.",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "x/0/0",
+   "antes": "A mãe dela era uma cantora que se apresentava no palco e o pai dela era um homem de negócios.",
+   "depois": "A mãe era cantora de palco, e o pai, homem de negócios.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "x/1/0",
+   "antes": "uma pequena aldeia no condado de Oneida, Nova York. Seu bisavô construiu uma fábrica de algodão em Sauquoit Creek e foi um dos principais fabricantes de têxteis no Vale do Mohawk. A família dela veio da Inglaterra, em Oldham, Condado de Lancashire. Ela frequentou a escola em uma escola de um quarto, fornecida pelo bisavô para os trabalhadores da fábrica.",
+   "depois": "um pequeno vilarejo no condado de Oneida, Nova York. O bisavô construiu uma fábrica de algodão às margens do Sauquoit Creek e foi um dos principais fabricantes de tecidos do Vale do Mohawk. A família viera de Oldham, no condado de Lancashire, na Inglaterra. Ela estudou numa escola de uma só sala, mantida pelo bisavô para os operários da fábrica.",
+   "motivo": "redação; repetição"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "x/1/1",
+   "antes": "Se separaram depois que ele voltou de servir na Primeira Guerra Mundial, e ele percebeu que ela se importava com outra pessoa. Eles acabaram se divorciando. Em janeiro de 1919, Chadwick ficou noivo de William A. Wellman, um piloto americano do Lafayette Flying Corps. Ele tinha acabado de voltar da França e foi citado por bravura por sua bravura na Primeira Guerra Mundial.",
+   "depois": "Separaram-se depois que ele voltou da Primeira Guerra Mundial e percebeu que ela gostava de outra pessoa. Acabaram se divorciando. Em janeiro de 1919, Chadwick ficou noiva de William A. Wellman, piloto americano do Lafayette Flying Corps. Ele acabara de voltar da França e recebera citação por bravura na Primeira Guerra Mundial.",
+   "motivo": "gênero; repetição"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "x/1/1",
+   "antes": "Wellman foi contratado para desempenhar um papel de destaque em um próximo filme com Douglas Fairbanks Sr. O casal se casou em 2 de julho de 1921, se separou em julho de 1923, e se divorciaram em setembro de 1923.",
+   "depois": "Wellman fora contratado para um papel de destaque num filme com Douglas Fairbanks Sr. Os dois se casaram em 2 de julho de 1921, separaram-se em julho de 1923 e divorciaram-se em setembro de 1923.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "f/Local de nascimento",
+   "antes": "Chadwicks, Nova York, NY, EUA",
+   "depois": "Chadwicks, Nova York, EUA",
+   "motivo": "repetição"
+  },
+  {
+   "id": "helene-chadwick",
+   "onde": "f/Cônjuge",
+   "antes": "Louis Fontaine (1915-?, divorced) William A. Wellman (2 de julho de 1921–5 de setembro de 1923)",
+   "depois": "Louis Fontaine (1915–?, divorciados), William A. Wellman (2 de julho de 1921–5 de setembro de 1923)",
+   "motivo": "inglês; vírgula"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "l/0",
+   "antes": "mais notavelmente da era do silêncio.",
+   "depois": "sobretudo do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/0/0",
+   "antes": "Nascido em Nova York, Costello era a filha mais nova do ator de cinema Maurice Costello e sua esposa Mae Costello (née Altschuk). Ela tinha uma irmã mais velha Dolores, que",
+   "depois": "Nascida em Nova York, Costello era a filha mais nova do ator de cinema Maurice Costello e de sua mulher, Mae Costello (nascida Altschuk). Tinha uma irmã mais velha, Dolores, que",
+   "motivo": "gênero; francês solto"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/0/0",
+   "antes": "e ganhou um relatado $ 3.000 por semana.",
+   "depois": "e chegou a ganhar, segundo relatos, 3.000 dólares por semana.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/1/0",
+   "antes": "Costello foi casado quatro vezes, cada casamento terminando em divórcio. Seu primeiro casamento foi com o jogador de futebol John W. Regan",
+   "depois": "Costello foi casada quatro vezes, e todos os casamentos terminaram em divórcio. O primeiro foi com o jogador de futebol americano John W. Regan",
+   "motivo": "gênero; football americano"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/1/0",
+   "antes": "O casamento deles foi considerado inválido",
+   "depois": "O casamento foi declarado nulo",
+   "motivo": "redação"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/2/0",
+   "antes": "Costello foi internado no Hospital Estadual de Patton",
+   "depois": "Costello foi internada no Hospital Estadual Patton",
+   "motivo": "gênero"
+  },
+  {
+   "id": "helene-costello",
+   "onde": "x/2/0",
+   "antes": "Ela morreu lá dois dias depois de pneumonia. A irmã dela, Dolores Costello Barrymore, estava com ela quando morreu. O funeral dela foi em 30 de janeiro, após o qual ela foi enterrada em um túmulo não marcado",
+   "depois": "Morreu ali, de pneumonia, dois dias depois. A irmã, Dolores Costello Barrymore, estava com ela. O funeral foi em 30 de janeiro, e ela foi enterrada num túmulo sem identificação",
+   "motivo": "ambiguidade; redação"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/0",
+   "antes": "tendo dirigido The Wages of Fear (1953) e Les Diaboliques (1955), que são criticamente reconhecidos como um dos maiores filmes da década de 1950. Dirigiu também documentários, incluindo O Mistério de Picasso (1956)",
+   "depois": "tendo dirigido *Le Salaire de la peur* (1953) e *Les Diaboliques* (1955), que a crítica considera entre os maiores filmes da década de 1950. Dirigiu também documentários, entre eles *Le Mystère Picasso* (1956)",
+   "motivo": "títulos em inglês/traduzidos ao pé da letra; concordância"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/1",
+   "antes": "Clouzot era um dos primeiros fãs do cinema e, desejando uma carreira como escritor, mudou-se para Paris.",
+   "depois": "Fã de cinema desde cedo, Clouzot queria ser escritor e mudou-se para Paris.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/1",
+   "antes": "devido à sua amizade com os produtores judeus",
+   "depois": "por causa de sua amizade com produtores judeus",
+   "motivo": "redação"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/1",
+   "antes": "Seu segundo filme Le Corbeau gerou controvérsia sobre seu olhar severo na França provincial, e ele foi demitido da Continental antes de seu lançamento. Como resultado de sua associação com a Continental, ele foi impedido pelo governo francês de filmar até 1947.",
+   "depois": "Seu segundo filme, *Le Corbeau*, causou polêmica pelo retrato duro da vida no interior da França, e ele foi demitido da Continental antes da estreia. Por causa de sua ligação com a Continental, o governo francês o proibiu de filmar até 1947.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/2",
+   "antes": "Após o lançamento de seu filme de comédia Miquette, Clouzot casou-se",
+   "depois": "Depois da comédia *Miquette*, Clouzot casou-se",
+   "motivo": "redação"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/2",
+   "antes": "No início e meados dos anos 50, Clouzot recebeu elogios de críticos e audiências internacionais para Os Salários do Medo e Les Diaboliques; ambos os filmes serviriam como material de origem para remakes décadas depois.",
+   "depois": "No início e em meados dos anos 1950, Clouzot foi aclamado pela crítica e pelo público internacional por *Le Salaire de la peur* e *Les Diaboliques*; os dois filmes ganhariam novas versões décadas depois.",
+   "motivo": "falso cognato (audiência); título inventado"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "l/2",
+   "antes": "e a carreira de Clouzot sofreu devido à depressão, doença e novas visões críticas de filmes da New Wave francesa.",
+   "depois": "e a carreira de Clouzot sofreu com a depressão, a doença e as novas ideias críticas trazidas pela Nouvelle Vague francesa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "henri-georges-clouzot",
+   "onde": "f/Ocupação",
+   "antes": "Diretor, roteirista, produtor de filmes",
+   "depois": "Diretor, roteirista, produtor de cinema",
+   "motivo": "redação"
+  },
+  {
+   "id": "henrietta-crosman",
+   "onde": "x/0/0",
+   "antes": "poucos meses após o início da guerra civil. Seu pai era George Crosman Jr., sua mãe era Mary B. Wick, sobrinha do compositor Stephen Foster. E seu avô era um general da União da Guerra Civil, George H. Crosman.",
+   "depois": "poucos meses após o início da Guerra Civil Americana. Seu pai era George Crosman Jr.; sua mãe, Mary B. Wick, sobrinha do compositor Stephen Foster; e seu avô, George H. Crosman, foi general da União na Guerra Civil.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henrietta-crosman",
+   "onde": "x/0/1",
+   "antes": "Crosman nasceu no ano em que a Guerra Civil começou e se mudou de posto em posto com o pai do exército, e assim foi educada em muitos lugares.",
+   "depois": "Como o pai era militar, Crosman mudava-se com ele de posto em posto, e por isso estudou em muitos lugares.",
+   "motivo": "tradução sem sentido; repetição"
+  },
+  {
+   "id": "henrietta-crosman",
+   "onde": "f/Local de nascimento",
+   "antes": "Wheeling, Virgínia (agora Virgínia Ocidental), Estados Confederados",
+   "depois": "Wheeling, Virgínia (hoje Virgínia Ocidental)",
+   "motivo": "Wheeling não estava nos Estados Confederados; corte"
+  },
+  {
+   "id": "henrietta-crosman",
+   "onde": "f/Anos de atividade",
+   "antes": "1883–1940s",
+   "depois": "1883–década de 1940",
+   "motivo": "inglês"
+  },
+  {
+   "id": "henrietta-crosman",
+   "onde": "f/Cônjuge",
+   "antes": "J. Sedley Browne Maurice S. Campbell",
+   "depois": "J. Sedley Browne, Maurice S. Campbell",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "henry-armetta",
+   "onde": "x/0/0",
+   "antes": "Aos 14 anos, ele se alojou em um barco para a América. As autoridades de imigração estavam preparadas para mandá-lo de volta, mas ele encontrou uma família italiana para atuar como seu patrocinador. Ele se estabeleceu em Nova York, onde entregava mantimentos, vendia sanduíches e pizzas e realizava outras tarefas domésticas para sobreviver. Ele acabou trabalhando como um legista em um clube bem conhecido onde ele foi amigo do ator / produtor Raymond Hitchcock. Hitchcock conseguiu um papel de coro em sua peça A Yankee Consul.",
+   "depois": "Aos 14 anos, embarcou clandestinamente num navio para os Estados Unidos. As autoridades de imigração estavam dispostas a mandá-lo de volta, mas ele conseguiu que uma família italiana se responsabilizasse por ele. Estabeleceu-se em Nova York, onde entregava mantimentos, vendia sanduíches e pizzas e fazia outros bicos para sobreviver. Por fim, foi trabalhar como passador de calças num clube conhecido, onde ficou amigo do ator e produtor Raymond Hitchcock. Hitchcock conseguiu para ele um papel no coro de sua peça *A Yankee Consul*.",
+   "motivo": "\"stowed away\", \"pants presser\" (não legista), \"odd jobs\"; conforme base"
+  },
+  {
+   "id": "henry-armetta",
+   "onde": "f/Anos de atividade",
+   "antes": "1915–1945; his death",
+   "depois": "1915–1945",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "henry-armetta",
+   "onde": "f/Cônjuge",
+   "antes": "Iole Armetta (1920–1945) (his death) (3 children)",
+   "depois": "Iole Armetta (1920–1945, até a morte dele; 3 filhos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "henry-lehrman",
+   "onde": "l/0",
+   "antes": "o primeiro filme de Charlie Chaplin, Fazendo uma Vida.",
+   "depois": "o primeiro filme de Charlie Chaplin, *Making a Living*.",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "henry-lehrman",
+   "onde": "l/1",
+   "antes": "Ele era o noivo da atriz Virginia Rappe, por cuja morte Roscoe \"Fatty\" Arbuckle (a quem Lehrman dirigiu em cerca de uma dúzia de filmes no início dos anos 1920), em uma série altamente divulgada de julgamentos, foi acusado, e mais tarde absolvido, de homicídio culposo.",
+   "depois": "Era noivo da atriz Virginia Rappe, por cuja morte Roscoe \"Fatty\" Arbuckle (a quem Lehrman dirigira em cerca de uma dúzia de filmes no início dos anos 1920) foi acusado de homicídio culposo e depois absolvido, numa série de julgamentos de grande repercussão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-stephenson",
+   "onde": "l/0",
+   "antes": "Ele geralmente retratava cavalheiros amigáveis e sábios em muitos filmes dos anos 1930 e 1940.",
+   "depois": "Em muitos filmes dos anos 1930 e 1940, costumava interpretar cavalheiros afáveis e sensatos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "henry-stephenson",
+   "onde": "x/0/0",
+   "antes": "fez sua estréia na Broadway em 1901, interpretando o mensageiro em Uma Mensagem de Marte estrelado por Charles Hawtrey.",
+   "depois": "estreou na Broadway em 1901, como o mensageiro de *A Message from Mars*, peça estrelada por Charles Hawtrey.",
+   "motivo": "título inventado; ortografia"
+  },
+  {
+   "id": "henry-stephenson",
+   "onde": "x/1/0",
+   "antes": "O casamento foi dissolvido mais tarde. Mais tarde, casou-se com a atriz Ann Shoemaker, que teve uma filha, Anne Hall, a letrista de música, por um casamento anterior.",
+   "depois": "O casamento foi dissolvido mais tarde. Depois, casou-se com a atriz Ann Shoemaker, que tinha de um casamento anterior uma filha, a letrista Anne Hall.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "l/0",
+   "antes": "de provável \"extração Ática ou Jônica\"",
+   "depois": "de provável ascendência ática ou jônica",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "l/0",
+   "antes": "ele tinha sido criado com Alexander e compartilhou todos os seus segredos.\" Essa relação durou toda a vida, e foi comparada, tanto por outros quanto por eles mesmos, com a de Aquiles e Patroclus.",
+   "depois": "fora criado com Alexandre e partilhava todos os seus segredos\". Essa relação durou a vida inteira e foi comparada, por outros e por eles mesmos, à de Aquiles e Pátroclo.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "l/1",
+   "antes": "Um membro do guarda-costas pessoal de Alexandre, o Grande, ele passou a comandar a cavalaria Companion e foi encarregado de muitas outras tarefas durante a campanha de dez anos de Alexander na Ásia, incluindo missões diplomáticas, a ponte de grandes rios, cercos e a fundação de novos assentamentos. Além de ser um soldado, engenheiro e diplomata, ele se correspondia com os filósofos Aristóteles e Xenocrates e apoiava ativamente Alexander em suas tentativas de integrar os gregos e persas. Alexander formalmente fez dele seu segundo no comando quando ele o nomeou Chiliarca do império. Alexander também o fez parte da família real quando o deu como sua noiva Drypetis, irmã de sua própria segunda esposa Stateira, ambas filhas de Dario III da Pérsia.",
+   "depois": "Membro da guarda pessoal de Alexandre, o Grande, passou a comandar a cavalaria dos Companheiros e recebeu muitas outras tarefas durante os dez anos de campanha de Alexandre na Ásia, como missões diplomáticas, a construção de pontes sobre grandes rios, cercos e a fundação de novos povoados. Além de soldado, engenheiro e diplomata, correspondia-se com os filósofos Aristóteles e Xenócrates e apoiava ativamente as tentativas de Alexandre de integrar gregos e persas. Alexandre fez dele formalmente seu segundo no comando ao nomeá-lo quiliarca do império. Também o integrou à família real ao lhe dar como noiva Dripétis, irmã de sua própria segunda esposa, Estatira; ambas eram filhas de Dario III da Pérsia.",
+   "motivo": "nomes em inglês; tradução literal"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "l/2",
+   "antes": "Alexander ficou sobrecarregado de tristeza. Ele pediu ao oráculo em Siwa para conceder status divino a Heféstion e assim Heféstion foi homenageado como um Herói Divino. Heféstion foi cremado e suas cinzas levadas para Babilônia. Na época de sua própria morte, apenas oito meses depois, Alexander ainda",
+   "depois": "Alexandre ficou arrasado. Pediu ao oráculo de Siuá que concedesse status divino a Heféstion, que passou a ser honrado como herói divino. Heféstion foi cremado, e suas cinzas foram levadas para a Babilônia. Quando o próprio Alexandre morreu, apenas oito meses depois, ainda",
+   "motivo": "nomes em inglês; redação"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "f/Nascimento",
+   "antes": "c. 356 BC",
+   "depois": "c. 356 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "f/Local de nascimento",
+   "antes": "Pella, Macedônia",
+   "depois": "Pela, Macedônia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "f/Morte",
+   "antes": "Autumn 324 BC (aged c. 32)",
+   "depois": "Outono de 324 a.C. (c. 32 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hephaestion",
+   "onde": "f/Cônjuge",
+   "antes": "Drypetis (princess of the Achaemenid dynasty in Persia)",
+   "depois": "Dripétis (princesa da dinastia aquemênida da Pérsia)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "herbert-mundin",
+   "onde": "l/0",
+   "antes": "Ele era frequentemente tipificado em filmes de Hollywood dos anos 1930 como As Aventuras de Robin Hood como um excêntrico atrevido mais velho, um tipo ajudado por seus traços mansos e disposição alegre.",
+   "depois": "Em filmes de Hollywood dos anos 1930, como As Aventuras de Robin Hood, costumava ser escalado como um excêntrico atrevido, já maduro, tipo favorecido por suas feições mansas e seu jeito alegre.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "herbert-mundin",
+   "onde": "x/0/0",
+   "antes": "Seu pai era um missionário doméstico metodista nômade e primitivo. Sua família mudou-se dentro de um curto período de tempo de seu nascimento para St Albans em Hertfordshire (os dados do censo de 1901 revelam que a família vivia em St Helens Villa, Paxton Road, St Albans; seus pais William e Jane aparentemente nomeando sua casa após a cidade onde eles se conheceram e onde Herbert nasceu).",
+   "depois": "Seu pai era missionário itinerante da Igreja Metodista Primitiva. Pouco depois do nascimento de Herbert, a família mudou-se para St Albans, em Hertfordshire (segundo o censo de 1901, morava em St Helens Villa, Paxton Road, St Albans; os pais, William e Jane, aparentemente deram à casa o nome da cidade onde se conheceram e onde Herbert nasceu).",
+   "motivo": "\"Primitive Methodist\" mal traduzido; redação"
+  },
+  {
+   "id": "herbert-mundin",
+   "onde": "f/Cônjuge",
+   "antes": "Hilda Frances Hoyes (1921–?) Kathleen Ann Reed (1925–1934)",
+   "depois": "Hilda Frances Hoyes (1921–?), Kathleen Ann Reed (1925–1934)",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "high-society",
+   "onde": "l/1",
+   "antes": "O roteiro da High Society foi escrito por John Patrick e envolve um músico de jazz popular de sucesso (Crosby) tentando recuperar os afetos de sua ex-esposa (Kelly), que está se preparando para se casar com outro homem.",
+   "depois": "O roteiro de High Society, de John Patrick, mostra um músico de jazz popular e bem-sucedido (Crosby) que tenta reconquistar a ex-mulher (Kelly), prestes a se casar com outro homem.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "high-society",
+   "onde": "l/1",
+   "antes": "com uma contribuição musical de Louis Armstrong",
+   "depois": "com participação musical de Louis Armstrong",
+   "motivo": "redação"
+  },
+  {
+   "id": "high-society",
+   "onde": "l/2",
+   "antes": "Em 2025, a High Society foi selecionada para preservação no National Film Registry pela Biblioteca do Congresso como \"cultural, histórica ou esteticamente significativa\".",
+   "depois": "Em 2025, High Society foi selecionado pela Biblioteca do Congresso para preservação no National Film Registry, por ser \"cultural, histórica ou esteticamente significativo\".",
+   "motivo": "concordância"
+  },
+  {
+   "id": "high-society",
+   "onde": "x/0/0",
+   "antes": "As cenas de localização foram filmadas em torno de Clarendon Court em Newport, Rhode Island, que era então de propriedade de Mae Cadwell Hayward, e mais tarde comprada em 1970 por Claus von Bülow.",
+   "depois": "As cenas externas foram filmadas em Clarendon Court e arredores, em Newport, Rhode Island, mansão que então pertencia a Mae Cadwell Hayward e foi comprada em 1970 por Claus von Bülow.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hot-rod-girl",
+   "onde": "l/0",
+   "antes": "Hot Rod Girl é um filme de ação independente, preto e branco, de 1956, dirigido por Leslie H. Martinson e lançado pela American International Pictures como um duplo filme com Girls in Prison. A Garota Rod Quente é estrelada por Lori Nelson, Chuck Connors e John Smith. O filme centra-se nos esforços para manter adolescentes de corrida perigosa nas ruas da cidade e levá-los para a segurança de uma drag strip especializada, e as consequências quando um recém-chegado agressivo à cidade os leva para corridas de rua novamente.",
+   "depois": "Hot Rod Girl é um filme de ação independente americano de 1956, em preto e branco, dirigido por Leslie H. Martinson e lançado pela American International Pictures em sessão dupla com Girls in Prison. É estrelado por Lori Nelson, Chuck Connors e John Smith. O filme trata dos esforços para tirar das ruas da cidade os adolescentes que fazem rachas perigosos e levá-los para a segurança de uma pista de arrancada, e das consequências quando um recém-chegado agressivo os leva de volta aos rachas de rua.",
+   "motivo": "título traduzido ao pé da letra; frase sem sentido"
+  },
+  {
+   "id": "hot-rod-girl",
+   "onde": "x/0/0",
+   "antes": "Após uma discussão no hangout dos adolescentes, um restaurante dirigido por Yo-Yo (Fred Essler), Bronc desafia Flat Top (Frank Gorshin) a uma corrida de galinhas, na qual eles vão acelerar seus carros um contra o outro até que um perde a coragem, desvia e se torna o \"frango\". Embora ele esteja claramente assustado, um Flat Top irritado concorda. Durante a corrida, Flat Top gira no último segundo. Bronc está mais convencido do que nunca depois de vencer, mas Flat Top percebeu que a corrida de galinhas é insanamente perigosa e diz a sua namorada Judy (Carolyn Kearney) que ele era estúpido e promete permanecer \"covarde\" pelo resto de sua vida.",
+   "depois": "Depois de uma discussão no ponto de encontro dos adolescentes, uma lanchonete de Yo-Yo (Fred Essler), Bronc desafia Flat Top (Frank Gorshin) para o \"jogo da galinha\": os dois aceleram os carros um contra o outro até que um perca a coragem, desvie e vire o \"galinha\". Embora visivelmente assustado, Flat Top, irritado, aceita. Na disputa, desvia no último segundo. Bronc fica mais arrogante do que nunca depois de vencer, mas Flat Top percebe que o jogo é perigosíssimo, diz à namorada, Judy (Carolyn Kearney), que foi estúpido e promete continuar \"galinha\" pelo resto da vida.",
+   "motivo": "\"chicken race\" mal traduzido; redação"
+  },
+  {
+   "id": "hot-rod-girl",
+   "onde": "f/Elenco",
+   "antes": "Lori Nelson Chuck Connors John Smith",
+   "depois": "Lori Nelson, Chuck Connors, John Smith",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "house-on-haunted-hill",
+   "onde": "l/0",
+   "antes": "convidou cinco pessoas para a casa para uma festa de \"casa assombrada\". Quem ficar em casa por uma noite ganhará US$ 10.000. é medida que a noite avança",
+   "depois": "convida cinco pessoas para uma festa de \"casa assombrada\" na mansão. Quem passar a noite inteira na casa ganhará 10.000 dólares. À medida que a noite avança",
+   "motivo": "lixo (\"é medida\"); redação"
+  },
+  {
+   "id": "house-on-haunted-hill",
+   "onde": "l/1",
+   "antes": "Em fevereiro de 1959, ele tocou em uma conta dupla com The Cosmic Man (1959). Este filme é famoso por empregar um dos truques promocionais de Castle, \"Emergo\", um esqueleto que foi sobrevoado pela platéia durante exibições para assustar os clientes.",
+   "depois": "Em fevereiro de 1959, foi exibido em sessão dupla com The Cosmic Man (1959). O filme é famoso por um dos truques promocionais de Castle, o \"Emergo\": um esqueleto que passava voando sobre a plateia durante as sessões para assustar os espectadores.",
+   "motivo": "tradução literal (\"double bill\")"
+  },
+  {
+   "id": "house-on-haunted-hill",
+   "onde": "l/2",
+   "antes": "o filme desenvolveu um culto e foi refeito em 1999.",
+   "depois": "o filme tornou-se cult e ganhou uma refilmagem em 1999.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "howard-bretherton",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e editor americano.",
+   "depois": "foi um diretor de cinema e montador americano.",
+   "motivo": "editor de filmes = montador"
+  },
+  {
+   "id": "howard-bretherton",
+   "onde": "x/0/0",
+   "antes": "Ele começou sua carreira como propman e depois se tornou editor de filmes no início dos anos 1920 para a MGM.",
+   "depois": "Começou a carreira como contrarregra e, no início dos anos 1920, tornou-se montador de filmes da MGM.",
+   "motivo": "inglês solto; termo"
+  },
+  {
+   "id": "howard-bretherton",
+   "onde": "x/0/0",
+   "antes": "Das cerca de 100 fotos que ele dirigiu, a maioria delas eram westerns e filmes de ação/aventura.",
+   "depois": "Dos cerca de 100 filmes que dirigiu, a maioria era de westerns e de filmes de ação e aventura.",
+   "motivo": "pictures = filmes"
+  },
+  {
+   "id": "howard-bretherton",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, editor",
+   "depois": "Diretor de cinema, montador",
+   "motivo": "termo"
+  },
+  {
+   "id": "hugh-beaumont",
+   "onde": "l/0",
+   "antes": "e como detetive particular Michael Shayne",
+   "depois": "e como o detetive particular Michael Shayne",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugh-beaumont",
+   "onde": "x/0/0",
+   "antes": "um vendedor de viagens cuja profissão mantinha a família em movimento. Depois de se formar na Baylor School em Chattanooga, Tennessee, na classe de 1930, ele frequentou a Universidade de Chattanooga, onde jogou futebol. Mais tarde, estudou na Universidade do Sul da Califórnia e se formou com mestrado em teologia em 1946.",
+   "depois": "um caixeiro-viajante cuja profissão obrigava a família a se mudar com frequência. Depois de se formar na Baylor School, em Chattanooga, Tennessee, na turma de 1930, frequentou a Universidade de Chattanooga, onde jogou futebol americano. Mais tarde, estudou na Universidade do Sul da Califórnia, onde obteve o mestrado em teologia em 1946.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-beaumont",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "hugh-beaumont",
+   "onde": "x/1/0",
+   "antes": "Beaumont casou com a atriz Kathryn Adams (nascida Hohn) na Igreja Congregacional de Hollywood. Eles tiveram filhos Hunter e Mark, e a filha Kristy.",
+   "depois": "Beaumont casou-se com a atriz Kathryn Adams (nascida Hohn) na Igreja Congregacional de Hollywood. Tiveram os filhos Hunter e Mark e a filha Kristy.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ian-hunter",
+   "onde": "x/0/0",
+   "antes": "Hunter nasceu e foi criado por pais ingleses na área de Kenilworth, na Cidade do Cabo, África do Sul (então governada como Cape Colony). A família dele mudou-se para Londres quando era adolescente.",
+   "depois": "Filho de pais ingleses, Hunter nasceu e foi criado no bairro de Kenilworth, na Cidade do Cabo, África do Sul (então Colônia do Cabo). A família mudou-se para Londres quando ele era adolescente.",
+   "motivo": "inglês solto; ambiguidade"
+  },
+  {
+   "id": "ian-hunter",
+   "onde": "x/1/0",
+   "antes": "Hunter casou com Catharine \"Casha\" Pringle em 1917.",
+   "depois": "Hunter casou-se com Catharine \"Casha\" Pringle em 1917.",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-the-good-old-summertime",
+   "onde": "l/0",
+   "antes": "No Bom e Velho Verão é um filme de comédia romântica musical americano de 1949 dirigido por Robert Z. Leonard. É estrelado por Judy Garland, Van Johnson, S. Z. Sakall, Spring Byington, Clinton Sundberg e Buster Keaton em seu primeiro papel no cinema desde 1933.",
+   "depois": "In the Good Old Summertime é um filme de comédia romântica musical americano de 1949 dirigido por Robert Z. Leonard. É estrelado por Judy Garland, Van Johnson, S. Z. Sakall, Spring Byington, Clinton Sundberg e Buster Keaton, em seu primeiro papel de destaque na MGM desde 1933.",
+   "motivo": "título traduzido ao pé da letra; base: primeiro papel de destaque na MGM desde 1933"
+  },
+  {
+   "id": "in-the-good-old-summertime",
+   "onde": "l/1",
+   "antes": "No bom e velho verão, o local foi mudado de Budapeste dos anos 1930 para Chicago da virada do século, mas o enredo continua o mesmo.",
+   "depois": "Em In the Good Old Summertime, a ação passa da Budapeste dos anos 1930 para a Chicago da virada do século, mas o enredo continua o mesmo.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "in-the-good-old-summertime",
+   "onde": "f/Direção",
+   "antes": "Buster Keaton (uncredited)",
+   "depois": "Buster Keaton (não creditado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "in-the-good-old-summertime",
+   "onde": "f/Roteiro",
+   "antes": "Buster Keaton (uncredited)",
+   "depois": "Buster Keaton (não creditado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "in-the-heat-of-the-night",
+   "onde": "l/0",
+   "antes": "um detetive da polícia negra da Filadélfia, que se envolve em uma investigação de assassinato em uma pequena cidade no Mississippi. O filme foi adaptado por Stirling Silliphant do romance de John Ball de 1965 com o mesmo nome.",
+   "depois": "um detetive negro da polícia da Filadélfia que se vê envolvido na investigação de um assassinato numa pequena cidade do Mississippi. O roteiro, de Stirling Silliphant, adapta o romance homônimo de John Ball, de 1965.",
+   "motivo": "tradução ambígua (\"polícia negra\")"
+  },
+  {
+   "id": "in-the-heat-of-the-night",
+   "onde": "l/1",
+   "antes": "Na 40a edição do Oscar",
+   "depois": "Na 40ª cerimônia do Oscar",
+   "motivo": "grafia"
+  },
+  {
+   "id": "in-the-heat-of-the-night",
+   "onde": "l/1",
+   "antes": "O sucesso do filme gerou duas sequências de filmes com Poitier",
+   "depois": "O sucesso do filme gerou duas continuações com Poitier",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-the-heat-of-the-night",
+   "onde": "l/2",
+   "antes": "No calor da noite é amplamente considerado um dos filmes americanos mais importantes da década de 1960. A citação \"Eles me chamam de Senhor Tibbs!\" foi listada como número 16 nos 100 Anos do American Film Institute... 100 Cotações de Filmes, uma lista de citações de filmes. O filme também aparece em 100 Anos da AFI... 100 Filmes, uma lista dos 100 maiores filmes do cinema americano.",
+   "depois": "In the Heat of the Night é amplamente considerado um dos filmes americanos mais importantes da década de 1960. A frase \"Eles me chamam de Senhor Tibbs!\" ficou em 16º lugar na lista AFI's 100 Years...100 Movie Quotes, do American Film Institute, que reúne as frases mais marcantes do cinema. O filme também aparece na lista AFI's 100 Years...100 Movies, dos 100 maiores filmes do cinema americano.",
+   "motivo": "título inconsistente; \"quotes\" = citações/frases"
+  },
+  {
+   "id": "in-the-heat-of-the-night",
+   "onde": "f/Fotografia",
+   "antes": "Haskell Wexler, A.S.C.",
+   "depois": "Haskell Wexler",
+   "motivo": "sigla solta"
+  },
+  {
+   "id": "ina-claire",
+   "onde": "l/0",
+   "antes": "15 de outubro de 1893, 21 de fevereiro de 1985)",
+   "depois": "15 de outubro de 1893 - 21 de fevereiro de 1985)",
+   "motivo": "pontuação das datas"
+  },
+  {
+   "id": "ina-claire",
+   "onde": "x/0/0",
+   "antes": "Após a morte de seu pai, Claire começou a fazer imitações de companheiros de pensão na pensão onde ela e sua mãe, Cora, e seu irmão, Allen, moravam.",
+   "depois": "Depois da morte do pai, Claire começou a imitar os outros hóspedes da pensão onde morava com a mãe, Cora, e o irmão, Allen.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ina-claire",
+   "onde": "x/0/0",
+   "antes": "Em 1906, ela fez uma recitação como o grande final de um programa apresentado pelos alunos da Srta. Cora B. Shreve em Washington, D.C.",
+   "depois": "Em 1906, fez uma declamação como número de encerramento de uma apresentação dos alunos da Srta. Cora B. Shreve, em Washington, D.C.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ina-claire",
+   "onde": "x/1/0",
+   "antes": "Claire fez sua estréia no palco profissional em outubro de 1907 em Elmira, Nova York. Ela interpretou Florie em uma produção de The Fatal Flower - o início de um contrato de dois anos.",
+   "depois": "Claire estreou profissionalmente nos palcos em outubro de 1907, em Elmira, Nova York, como Florie numa montagem de *The Fatal Flower*, no início de um contrato de dois anos.",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "ina-claire",
+   "onde": "x/2/0",
+   "antes": "Ela foi uma indutora no American Theater Hall of Fame",
+   "depois": "Ela foi incluída no American Theater Hall of Fame",
+   "motivo": "\"inductee\" mal traduzido"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "l/0",
+   "antes": "(atual Punjab e Sindh), superando as fronteiras anteriores estabelecidas pela conquista persa dos Achaemenid.",
+   "depois": "(atuais Punjab e Sind), indo além das fronteiras alcançadas antes pela conquista persa aquemênida.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "l/1",
+   "antes": "Após a anexação de Gandara (um ex-satrapião persa), Alexandre e suas tropas avançaram para Punjab, onde recebeu a submissão do rei Omphis da cidade de Taxila, e confrontou Porus, outro rei regional. Em 326 a.C., Alexandre derrotou os Pauravas sob Porus na Batalha dos Hydaspes, embora o noivado foi possivelmente a batalha mais cara dos macedônios.",
+   "depois": "Depois de anexar Gandhara (antiga satrapia persa), Alexandre avançou com suas tropas para o Punjab, onde recebeu a submissão de Ômfis, rei de Taxila, e enfrentou Poro, outro rei da região. Em 326 a.C., derrotou os pauravas, comandados por Poro, na Batalha do Hidaspes, embora esse combate tenha sido possivelmente o mais custoso para os macedônios.",
+   "motivo": "\"engagement\" virou noivado; nomes em inglês"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "l/2",
+   "antes": "A marcha de Alexander para o leste estava levando seu exército a um confronto com o Império Nanda, baseado em Magadha.",
+   "depois": "A marcha de Alexandre para o leste levava seu exército a um confronto com o Império Nanda, sediado em Magadha.",
+   "motivo": "nome em inglês"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "l/2",
+   "antes": "as tropas de Alexandre - cada vez mais exausta, com saudades de casa e ansiosa pelas perspectivas de ter que enfrentar ainda mais grandes exércitos indianos em toda a planície indo-gangética - mutinados no rio Hyphasis, recusando-se a avançar seu impulso para o leste. Depois de uma reunião com seu general do exército, Coeno, durante a qual ele foi informado dos lamentos de seus soldados, Alexander cedeu sob a convicção de que era melhor voltar. Ele posteriormente se virou para o sul, avançando através do sul de Punjab, bem como Sindh, onde conquistou mais tribos ao longo das áreas mais baixas do rio Indo, antes de finalmente virar para o oeste para chegar à Macedônia, cruzando o perigoso deserto gedrosiano.",
+   "depois": "as tropas de Alexandre — cada vez mais exaustas, com saudades de casa e apreensivas diante da perspectiva de enfrentar exércitos indianos ainda maiores por toda a planície indo-gangética — amotinaram-se junto ao rio Hífase, recusando-se a continuar avançando para o leste. Depois de uma reunião com seu general Ceno, que lhe relatou as queixas dos soldados, Alexandre cedeu, convencido de que era melhor voltar. Seguiu então para o sul, atravessando o sul do Punjab e o Sind, onde conquistou mais tribos ao longo do curso inferior do rio Indo, antes de finalmente virar para o oeste rumo à Macedônia, cruzando o perigoso deserto da Gedrósia.",
+   "motivo": "concordância; inglês solto; tradução literal"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "f/Local",
+   "antes": "Subcontinente indiano do noroeste",
+   "depois": "Noroeste do subcontinente indiano",
+   "motivo": "ordem"
+  },
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "f/Data",
+   "antes": "327–325 BC; ago",
+   "depois": "327–325 a.C.",
+   "motivo": "inglês; lixo"
+  },
+  {
+   "id": "indo-european-migrations",
+   "onde": "l/0",
+   "antes": "Não são desenhados armênios, expandindo-se da cultura Catacumba para o sul do Cáucaso.",
+   "depois": "",
+   "motivo": "legenda de mapa solta, sem sentido"
+  },
+  {
+   "id": "indo-european-migrations",
+   "onde": "l/1",
+   "antes": "em uma grande área da Eurásia, abrangendo desde o subcontinente indiano e planalto iraniano até a Europa Atlântica.",
+   "depois": "numa grande área da Eurásia, que vai do subcontinente indiano e do planalto iraniano até a Europa atlântica.",
+   "motivo": "redação"
+  },
+  {
+   "id": "indo-european-migrations",
+   "onde": "l/2",
+   "antes": "são pré-históricos (falta de provas documentais), uma síntese de linguística, arqueologia, antropologia e genética estabeleceu a existência de proto-indo-europeus e a disseminação de seus dialetos filhas através de migrações",
+   "depois": "são pré-históricos (não deixaram registros escritos), uma síntese de linguística, arqueologia, antropologia e genética estabeleceu a existência dos proto-indo-europeus e a disseminação de seus dialetos derivados por meio de migrações",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "indo-european-migrations",
+   "onde": "l/2",
+   "antes": "Linguística comparativa descreve as semelhanças entre várias línguas governadas por leis de mudança sistemática, que permitem a reconstrução da fala ancestral (ver estudos indo-europeus). Arqueologia traça a propagação",
+   "depois": "A linguística comparativa descreve as semelhanças entre várias línguas, regidas por leis de mudança sistemática, que permitem reconstruir a língua ancestral. A arqueologia acompanha a propagação",
+   "motivo": "redação; remissão solta"
+  },
+  {
+   "id": "indo-european-migrations",
+   "onde": "l/3",
+   "antes": "De acordo com a hipótese de Kurgan amplamente difundida, ou a hipótese de Estepe renovada, a mais antiga migração indo-europeia se separou da mais antiga comunidade de fala proto-indo-europeia (PIE arcaica) que habitava a bacia do Volga, e produziu as línguas da Anatólia (Hittita e Luwian). O segundo ramo mais antigo, Tocharian, foi falado na Bacia de Tarim (agora China ocidental), depois de se separar do início do PIE falado na estepe do leste do Pontic. A cultura tardia da PIE, dentro do horizonte de Yamnaya na estepe Pontic-Caspian por volta de 3000 a.C., então se ramificava para produzir a maior parte das línguas indo-europeias através de migrações para o oeste e sudeste.",
+   "depois": "De acordo com a amplamente aceita hipótese dos kurgans, ou hipótese das estepes renovada, a migração indo-europeia mais antiga separou-se da comunidade de fala proto-indo-europeia mais antiga (PIE arcaico), que habitava a bacia do Volga, e deu origem às línguas anatólias (hitita e luvita). O segundo ramo mais antigo, o tocário, foi falado na Bacia do Tarim (hoje oeste da China), depois de se separar do PIE inicial, falado na estepe pôntica oriental. O PIE tardio, no horizonte de Yamnaya da estepe pôntico-cáspia, por volta de 3000 a.C., ramificou-se então, dando origem à maior parte das línguas indo-europeias por meio de migrações para o oeste e o sudeste.",
+   "motivo": "nomes em inglês; tradução literal"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "t",
+   "antes": "Pintura de lavagem de tinta",
+   "depois": "Pintura a nanquim",
+   "motivo": "título traduzido ao pé da letra (ink wash)"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/0",
+   "antes": "Pintura de tinta é um tipo de pintura de pincel de tinta chinesa que usa lavagens de tinta preta, como a usada na caligrafia do leste asiático, em diferentes concentrações. Surgiu durante a dinastia Tang da China (618-907), e derrubou técnicas mais realistas. É tipicamente monocromático, usando apenas tons de preto, com grande ênfase na pincelada virtuosa e transmitindo o \"espírito\" ou \"essência\" percebido de um sujeito sobre imitação direta. Pintura de tinta floresceu a partir da dinastia Song na China (960-279), bem como no Japão depois que foi introduzido por monges budistas Zen no século XIV.",
+   "depois": "A pintura a nanquim é um tipo de pintura chinesa a pincel que usa aguadas de tinta preta, como a da caligrafia do leste asiático, em diferentes concentrações. Surgiu durante a dinastia Tang (618-907) e suplantou técnicas anteriores, mais realistas. É tipicamente monocromática, usando apenas tons de preto, com grande ênfase na pincelada virtuosa e na transmissão do \"espírito\" ou da \"essência\" do tema, mais do que em sua imitação direta. Floresceu na China a partir da dinastia Song (960-1279) e também no Japão, onde foi introduzida por monges zen-budistas no século 14.",
+   "motivo": "tradução literal (\"wash\"); data truncada (1279); século"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/0",
+   "antes": "em três períodos: tempos de representação, tempos de expressão e arte oriental histórica. Os estudiosos chineses têm suas próprias visões que podem ser diferentes; eles acreditam que as pinturas contemporâneas de lavagem de tinta chinesa são a continuação pluralista de múltiplas tradições históricas.",
+   "depois": "em três períodos: a época da representação, a época da expressão e a arte oriental histórica. Os estudiosos chineses têm visões próprias, que podem divergir; para eles, a pintura chinesa contemporânea a nanquim é a continuação pluralista de múltiplas tradições históricas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/1",
+   "antes": "Na China, no Japão e, em menor grau, na Coréia, a pintura a tinta formou uma tradição estilística distinta com um conjunto diferente de artistas trabalhando nela do que aqueles em outros tipos de pintura.",
+   "depois": "Na China, no Japão e, em menor grau, na Coreia, a pintura a nanquim formou uma tradição estilística distinta, praticada por artistas diferentes dos que se dedicavam a outros tipos de pintura.",
+   "motivo": "tradução literal; ortografia"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/1",
+   "antes": "Muitas vezes, era produzido pela classe acadêmica-oficial ou literata, idealmente ilustrando sua própria poesia e produzindo as pinturas como presentes para amigos ou patronos, em vez de pintar para pagamento. Na prática, um pintor talentoso muitas vezes tinha uma vantagem em subir a escada burocrática. Na Coréia, os pintores eram menos segregados, e mais dispostos a pintar em duas técnicas, como misturar áreas de cor com tinta monocromática, por exemplo, pintando os rostos das figuras.",
+   "depois": "Muitas vezes era praticada pela classe dos letrados-funcionários, que idealmente ilustravam a própria poesia e faziam as pinturas como presentes para amigos ou patronos, e não para vender. Na prática, um pintor talentoso costumava levar vantagem na carreira burocrática. Na Coreia, os pintores eram menos especializados e mais dispostos a combinar as duas técnicas, misturando áreas de cor e tinta monocromática, por exemplo nos rostos das figuras.",
+   "motivo": "tradução literal; ortografia"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/2",
+   "antes": "O rolo suspenso vertical era o formato clássico; o formato longo horizontal do rolo de mãos tendiam a ser associado à pintura colorida profissional, mas também era usado para pintura literata. Em ambos os formatos, as pinturas eram geralmente mantidas enroladas e trazidas para o dono admirar, muitas vezes com um pequeno grupo de amigos. Colecionadores chineses gostavam de estampar pinturas com seus selos e geralmente em bloco de tinta vermelho; às vezes eles adicionavam poemas ou notas de apreciação. Algumas pinturas antigas e famosas ficaram muito desfiguradas por isso; o Imperador Qianlong era um ofensor particular.",
+   "depois": "O rolo vertical, para pendurar, era o formato clássico; o longo rolo horizontal, para ser desenrolado nas mãos, tendia a ser associado à pintura colorida profissional, mas também era usado pelos pintores letrados. Nos dois formatos, as pinturas ficavam geralmente enroladas e eram trazidas para o dono admirar, muitas vezes com um pequeno grupo de amigos. Os colecionadores chineses gostavam de carimbar as pinturas com seus selos, geralmente em tinta vermelha; às vezes acrescentavam poemas ou notas de apreciação. Algumas pinturas antigas e famosas ficaram muito desfiguradas por isso; o imperador Qianlong era um dos que mais o faziam.",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "ink-wash-painting",
+   "onde": "l/3",
+   "antes": "as cenas retratadas são tipicamente adaptações imaginárias ou muito soltas de visões reais. O estilo das paisagens de montanha é de longe o mais comum, muitas vezes evocando áreas específicas tradicionalmente famosas por sua beleza, das quais o artista pode ter sido muito distante.",
+   "depois": "as cenas retratadas são tipicamente imaginárias ou adaptações muito livres de paisagens reais. As paisagens de montanha são de longe as mais comuns e muitas vezes evocam lugares tradicionalmente famosos por sua beleza, dos quais o artista talvez estivesse muito longe.",
+   "motivo": "redação"
+  },
+  {
+   "id": "invasion",
+   "onde": "l/0",
+   "antes": "na qual uma política envia combatentes, geralmente em grande número, para entrar com força no território de outra política, com ambos",
+   "depois": "na qual uma entidade política envia combatentes, geralmente em grande número, para entrar à força no território de outra, com ambos",
+   "motivo": "polity ≠ política"
+  },
+  {
+   "id": "invasion",
+   "onde": "l/0",
+   "antes": "ocupar militarmente parte ou todo o território da política invadida. Hoje, se uma política conduz uma invasão sem ter sido atacada por seu oponente de antemão, é amplamente considerada como um crime internacional e condenada como um ato de agressão.",
+   "depois": "ocupar militarmente parte ou todo o território do Estado invadido. Hoje, se um Estado conduz uma invasão sem ter sido atacado antes pelo oponente, isso é amplamente considerado crime internacional e condenado como ato de agressão.",
+   "motivo": "polity ≠ política"
+  },
+  {
+   "id": "invasion",
+   "onde": "l/1",
+   "antes": "libertação do povo do governo invadido",
+   "depois": "libertação de um povo do governo do Estado invadido",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "invasion",
+   "onde": "l/1",
+   "antes": "forçar a divisão de uma política, derrubar ou alterar o governo estabelecido de uma política ou obter concessões do referido governo, ou intervir para apoiar um beligerante na guerra civil de uma política.",
+   "depois": "forçar a divisão de um Estado, derrubar ou alterar seu governo estabelecido ou obter concessões desse governo, ou intervir para apoiar um dos lados na guerra civil de um país.",
+   "motivo": "polity ≠ política"
+  },
+  {
+   "id": "invasion",
+   "onde": "l/2",
+   "antes": "elas geralmente são estratégicas no planejamento e execução.",
+   "depois": "elas costumam ser estratégicas no planejamento e na execução.",
+   "motivo": "redação"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/0/0",
+   "antes": "a única maneira de um militar garantir reforços adequados",
+   "depois": "a única maneira de uma força militar garantir reforços adequados",
+   "motivo": "sentido"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/0",
+   "antes": "usadas para mantê-los longe de fuga ou reabastecimento. Durante a Operação Fome,",
+   "depois": "usadas para impedi-los de fugir ou de se reabastecer. Durante a Operação Starvation (Fome),",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/2",
+   "antes": "O uso de campanhas aéreas de precisão e mecanização em larga escala tornaram mais leves, mais defesas móveis desejáveis para planejadores militares.",
+   "depois": "O uso de campanhas aéreas de precisão e a mecanização em larga escala tornaram defesas mais leves e móveis mais desejáveis para os planejadores militares.",
+   "motivo": "frase embaralhada"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/2",
+   "antes": "usam grandes centros populacionais, como cidades ou cidades como pontos defensivos.",
+   "depois": "usam como pontos defensivos os grandes centros populacionais, como as cidades.",
+   "motivo": "repetição (\"cities or towns\"); conferente: evita \"como... como\""
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/2",
+   "antes": "Um exemplo proeminente do uso de cidades como fortificações pode ser visto nas arquibancadas do Exército iraquiano na invasão do Iraque em 2003 em Bagdá, Tikrit e Basra no grande combate na Guerra do Iraque.",
+   "depois": "Um exemplo destacado do uso de cidades como fortificações foi a resistência do Exército iraquiano em Bagdá, Tikrit e Basra durante os grandes combates da invasão do Iraque em 2003, na Guerra do Iraque.",
+   "motivo": "\"stands\" virou arquibancadas"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/3",
+   "antes": "um sistema de defesa de mísseis nacionais",
+   "depois": "um sistema nacional de defesa antimísseis",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/4",
+   "antes": "a capacidade de sustentar e servir essa força de defesa.",
+   "depois": "a capacidade de manter e abastecer essa força de defesa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/5",
+   "antes": "dificultando o fornecimento",
+   "depois": "dificultando o abastecimento",
+   "motivo": "termo"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/5",
+   "antes": "permitindo que um movimento de pinça os corte de reforços.",
+   "depois": "permitindo que um movimento de pinça a isole dos reforços.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/3/0",
+   "antes": "esmagadoras posições defensivas e estruturas. Embora essa tática muitas vezes resulte em uma vitória rápida, os movimentos das tropas são relativamente lentos e sujeitos a interrupção por terreno e tempo.",
+   "depois": "sobrepujando posições e estruturas defensivas. Embora essa tática muitas vezes resulte em vitória rápida, os movimentos das tropas são relativamente lentos e sujeitos a interrupção pelo terreno e pelo clima.",
+   "motivo": "tradução literal"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "indian-campaign-of-alexander-the-great",
+   "onde": "l/0",
+   "problema": "ponto duplo em \"325 a.C..\""
+  },
+  {
+   "id": "helena-mother-of-constantine-i",
+   "onde": "f/Local de nascimento",
+   "problema": "\"Drepanon\" em forma inglesa; usar Drepano, como no texto"
+  },
+  {
+   "id": "invasion",
+   "onde": "x/1/0",
+   "problema": "\"Danewerk\": forma usual Danevirke"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "helen-vinson",
+  "helen-westley",
+  "helena-mother-of-constantine-i",
+  "helene-chadwick",
+  "helene-costello",
+  "henri-georges-clouzot",
+  "henrietta-crosman",
+  "henry-armetta",
+  "henry-lehrman",
+  "henry-stephenson",
+  "hephaestion",
+  "herbert-mundin",
+  "high-society",
+  "hot-rod-girl",
+  "house-on-haunted-hill",
+  "howard-bretherton",
+  "hugh-beaumont",
+  "ian-hunter",
+  "in-the-good-old-summertime",
+  "in-the-heat-of-the-night",
+  "ina-claire",
+  "indian-campaign-of-alexander-the-great",
+  "indo-european-migrations",
+  "ink-wash-painting",
+  "invasion"
+ ]
+}

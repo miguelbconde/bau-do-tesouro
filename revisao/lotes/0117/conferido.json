@@ -1,0 +1,1260 @@
+{
+ "edicoes": [
+  {
+   "id": "diglossia",
+   "onde": "l/0",
+   "antes": "diglossia é onde dois dialetos ou línguas são usados (em compartimentalização bastante rigorosa) por uma única comunidade de idiomas",
+   "depois": "diglossia é a situação em que dois dialetos ou línguas são usados (com uma separação de funções bastante rigorosa) por uma única comunidade linguística",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diglossia",
+   "onde": "l/0",
+   "antes": "um segundo lecto altamente codificado (marcado como \"H\" ou \"alto\") é usado em certas situações, como literatura, educação formal ou outras configurações específicas",
+   "depois": "uma segunda variedade, altamente codificada (marcada como \"H\" ou \"alta\"), é usada em certas situações, como na literatura, na educação formal ou em outros contextos específicos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diglossia",
+   "onde": "l/0",
+   "antes": "o termo dígrafo é usado",
+   "depois": "usa-se o termo digrafia",
+   "motivo": "termo errado (digraphia)"
+  },
+  {
+   "id": "diglossia",
+   "onde": "l/1",
+   "antes": "Por exemplo, o norte da Índia e Paquistão, onde",
+   "depois": "São exemplos o norte da Índia e o Paquistão, onde",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "diglossia",
+   "onde": "l/1",
+   "antes": "e a China, onde o chinês padrão (H) é usado como o padrão oficial, padrão literário e variedades locais (H) Outros exemplos",
+   "depois": "e a China, onde o chinês padrão (H) é o padrão oficial e literário e as variedades locais do chinês (L) são usadas na comunicação cotidiana. Outros exemplos",
+   "motivo": "frase truncada; conforme a base"
+  },
+  {
+   "id": "diglossia",
+   "onde": "l/1",
+   "antes": "e literário (H) versus galês falado (L).",
+   "depois": "e o galês literário (H) versus o galês falado (L).",
+   "motivo": "palavra faltando"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/0/0",
+   "antes": "A palavra grega é, de é- e é, significava bilinguismo; foi dado o seu significado especializado \"duas formas da mesma língua\" por Emmanuel Rhoides no prólogo de sua Parerga em 1885.",
+   "depois": "A palavra grega que deu origem ao termo significava bilinguismo; recebeu o significado especializado de \"duas formas da mesma língua\" de Emmanuel Rhoides, no prólogo de sua obra Parerga, em 1885.",
+   "motivo": "lixo de caracteres gregos"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/0/0",
+   "antes": "linguista grego e democratista Ioannis Psycharis",
+   "depois": "linguista grego Ioannis Psycharis, defensor do grego demótico",
+   "motivo": "demoticist (conferente: tirada vírgula final que duplicava a do texto)"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/0/1",
+   "antes": "Sua conceituação de diglossia descreve uma sociedade com mais de uma língua predominante ou a alta variedade, que pertence à linguagem usada na literatura, jornais e outras instituições sociais.",
+   "depois": "Seu conceito de diglossia descreve uma sociedade com mais de uma língua predominante, ou com uma variedade alta, que é a usada na literatura, nos jornais e em outras instituições sociais.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/0/1",
+   "antes": "O termo é particularmente adotado entre sociolinguistas e uma série dessas propostas diferentes interpretações ou variedades do conceito.",
+   "depois": "O termo foi adotado sobretudo pelos sociolinguistas, e vários deles propuseram interpretações ou variantes diferentes do conceito.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/0",
+   "antes": "Em seu artigo de 1959, Charles A. Ferguson define diglossia como:",
+   "depois": "",
+   "motivo": "citação cortada"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/1",
+   "antes": "Aqui, diglossia é visto como uma espécie de bilinguismo em uma sociedade em que uma das línguas tem alto prestígio (daí em diante referido como \"H\"), e outra das línguas tem baixo prestígio (\"L\").",
+   "depois": "Em seu artigo de 1959, Charles A. Ferguson vê a diglossia como uma espécie de bilinguismo em uma sociedade em que uma das línguas tem alto prestígio (daqui em diante chamada \"H\") e a outra tem baixo prestígio (\"L\").",
+   "motivo": "concordância; absorve trecho cortado"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/2",
+   "antes": "\"muitas vezes, árabes educados vão manter que nunca usam L em tudo, apesar do fato de que a observação direta mostra que eles usam constantemente em conversa comum\"",
+   "depois": "\"muitas vezes, árabes instruídos afirmam que nunca usam L, apesar de a observação direta mostrar que o usam constantemente na conversa comum\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/3",
+   "antes": "a língua alsácia (Elsässisch) serve como (L)",
+   "depois": "o alsaciano (Elsässisch) serve como (L)",
+   "motivo": "nome da língua"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/4",
+   "antes": "com escoceses como (L) e escoceses como (H)",
+   "depois": "com o scots como (L) e o inglês escocês como (H)",
+   "motivo": "conforme a base"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/5",
+   "antes": "falantes de duas ou mais línguas ou (L) dialetos se comunicam",
+   "depois": "falantes de duas ou mais línguas ou dialetos (L) se comunicam",
+   "motivo": "ordem"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/6",
+   "antes": "durante o Reino Médio (2000-650 a.C.). Por volta de 1350 a.C., no Novo Reino (1550-1050 a.C.)",
+   "depois": "durante o Império Médio. Por volta de 1350 a.C., no Império Novo (1550-1050 a.C.)",
+   "motivo": "nome usual; data errada (650) retirada"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/6",
+   "antes": "Estas duas formas posteriores serviram como (L) línguas",
+   "depois": "Essas duas formas posteriores serviram como línguas (L)",
+   "motivo": "ordem"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/6",
+   "antes": "até o século IV dC",
+   "depois": "até o século 4 d.C.",
+   "motivo": "grafia de século"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/8",
+   "antes": "Alguns dialetos alemães suíços têm três fonemas, e, no espaço fonético onde o alemão padrão tem apenas dois fonemas, (Berlin 'Berlin', Bären 'ursos') e (Beren 'berries'). O crioulo jamaicano tem menos fonemas vocálicos do que o inglês padrão, mas tem palatal e fonemas adicionais.",
+   "depois": "Alguns dialetos do alemão suíço têm três fonemas vocálicos no espaço fonético em que o alemão padrão tem apenas dois. O crioulo jamaicano tem menos fonemas vocálicos do que o inglês padrão, mas tem fonemas palatais adicionais.",
+   "motivo": "símbolos fonéticos perdidos; conforme a base"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/2/1",
+   "antes": "Os homens de Makkan adotam variantes linguísticas mais formais em suas mensagens do WhatsApp do que suas contrapartes femininas, que tendem a usar variantes linguísticas mais informais \"prestigiadas localmente\".",
+   "depois": "Em Meca, os homens adotam variantes linguísticas mais formais em suas mensagens de WhatsApp do que as mulheres, que tendem a usar variantes mais informais, de \"prestígio local\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/2/2",
+   "antes": "Entre os oradores de Garifuna (Karif)",
+   "depois": "Entre os falantes de garífuna (karif)",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/2/3",
+   "antes": "nos séculos XIX e 20",
+   "depois": "nos séculos 19 e 20",
+   "motivo": "grafia de século"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/3/0",
+   "antes": "mais de 30 variedades de árabe são atribuídos códigos pela ISO, que surgem da influência de outras línguas. O árabe coloquial é usado em conversas diárias, enquanto o MSA é usado em configurações formais, como por escrito e mídia.",
+   "depois": "mais de 30 variedades do árabe têm códigos atribuídos pela ISO; elas surgem da influência de outras línguas. O árabe coloquial é usado nas conversas diárias, enquanto o MSA é usado em contextos formais, como a escrita e a mídia.",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "dorothy-dalton",
+   "onde": "l/0",
+   "antes": "personalidade de palco que trabalhou seu caminho de uma empresa de ações para uma carreira cinematográfica. A partir de 1910, Dalton era um jogador em empresas de ações em Chicago;",
+   "depois": "atriz de teatro que passou das companhias teatrais de repertório para o cinema. A partir de 1910, Dalton atuou em companhias de repertório em Chicago;",
+   "motivo": "stock company = companhia de repertório"
+  },
+  {
+   "id": "dorothy-dalton",
+   "onde": "x/0/0",
+   "antes": "fez sua estreia no cinema em 1914 em Pierre of the Plains, co-estrelado por Edgar Selwyn, seguido pelo papel principal em Across the Pacific naquele mesmo ano. Em 1915, ela apareceu com William S. Hart em O Discípulo. Esta produção veio antes de ela deixar a Triangle Film Corporation e foi contratada pela Thomas Harper Ince Studios. Enquanto Ince queria colocá-la em papéis maduros, ela preferia jogar ingênuas.",
+   "depois": "fez sua estreia no cinema em 1914 em *Pierre of the Plains*, ao lado de Edgar Selwyn, e no mesmo ano teve o papel principal em *Across the Pacific*. Em 1915, atuou com William S. Hart em *The Disciple*. Esse filme veio antes de ela deixar a Triangle Film Corporation e ser contratada pelos estúdios de Thomas Harper Ince. Embora Ince quisesse dar-lhe papéis maduros, ela preferia interpretar mocinhas ingênuas.",
+   "motivo": "título traduzido literalmente; falsos sentidos"
+  },
+  {
+   "id": "dorothy-dalton",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "dorothy-dalton",
+   "onde": "x/1/0",
+   "antes": "Dalton foi casado pela primeira vez com o ator Lew Cody (ator principal na versão da Broadway de Pierre of the Plains) em 1913, divorciando-o e depois se casando novamente em 1914 e se divorciando novamente.",
+   "depois": "Dalton casou-se pela primeira vez com o ator Lew Cody (ator principal da versão da Broadway de *Pierre of the Plains*) em 1913; divorciou-se dele, voltou a casar-se com ele em 1914 e divorciou-se novamente.",
+   "motivo": "gênero; frase confusa"
+  },
+  {
+   "id": "dorothy-dalton",
+   "onde": "f/Cônjuge",
+   "antes": "Lew Cody, 1914, Arthur Hammerstein",
+   "depois": "Lew Cody, Arthur Hammerstein",
+   "motivo": "ano solto na lista"
+  },
+  {
+   "id": "dr-goldfoot-and-the-bikini-machine",
+   "onde": "l/0",
+   "antes": "Dr. Goldfoot and the Bikini Machine é um filme",
+   "depois": "*Dr. Goldfoot and the Bikini Machine* é um filme",
+   "motivo": "título original marcado"
+  },
+  {
+   "id": "dr-goldfoot-and-the-bikini-machine",
+   "onde": "l/0",
+   "antes": "o filme é uma paródia da tendência de espionagem popular (o título é uma paródia de dois filmes de James Bond: o filme de 1962 Dr. No e o hit de 1964 Goldfinger), feito usando atores da festa de praia da AIP e filmes de Edgar Allan Poe. O filme foi reintitulado Dr. G. e a Máquina Bikini na Inglaterra devido a uma ação judicial ameaçada de Eon, detentor dos direitos da série James Bond.",
+   "depois": "o filme é uma paródia da moda dos filmes de espionagem, então popular (o título parodia dois filmes de James Bond: *Dr. No*, de 1962, e o sucesso de 1964 *Goldfinger*), e foi feito com atores dos filmes de praia e das adaptações de Edgar Allan Poe da AIP. Na Inglaterra, o filme recebeu o título *Dr. G. and the Bikini Machine* por causa de uma ameaça de processo da Eon, detentora dos direitos da série James Bond.",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "dr-goldfoot-and-the-bikini-machine",
+   "onde": "l/1",
+   "antes": "Hickman chamou de \"tentativa da AIP de combinar horror, biquíni e agentes secretos e aproveitar a popularidade das fotos de James Bond\".",
+   "depois": "Hickman chamou o filme de \"tentativa da AIP de combinar horror, biquínis e agentes secretos e aproveitar a popularidade dos filmes de James Bond\".",
+   "motivo": "pictures = filmes"
+  },
+  {
+   "id": "dr-goldfoot-and-the-bikini-machine",
+   "onde": "l/2",
+   "antes": "O filme alcançou um certo status de culto para o aparecimento da lenda do terror Price e dos ex-alunos da festa de praia da AIP, suas piadas e sexualidade exagerada, a sequência de título de argila projetada por Art Clokey, e uma canção-título interpretada pelos Supremos. Seu sucesso levou a uma sequência, produzida em 1966, intitulada Dr. Goldfoot e as Bombas de Garota.",
+   "depois": "O filme alcançou certo status de culto pela presença do astro do terror Price e de veteranos dos filmes de praia da AIP, por suas piadas e sua sexualidade exagerada, pela abertura animada em massinha criada por Art Clokey e pela canção-tema interpretada pelas Supremes. Seu sucesso levou a uma continuação, produzida em 1966, intitulada *Dr. Goldfoot and the Girl Bombs*.",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "l/0",
+   "antes": "Dr. Jekyll e Sr. Hyde é um filme de terror americano de 1941",
+   "depois": "*Dr. Jekyll and Mr. Hyde* é um filme de terror americano de 1941",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "l/0",
+   "antes": "a novela gótica de 1886, Strange Case of Dr. Jekyll e Mr. Hyde, escrita",
+   "depois": "a novela gótica de 1886 *Strange Case of Dr. Jekyll and Mr. Hyde*, escrita",
+   "motivo": "título misturado"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "l/1",
+   "antes": "Lançado em agosto de 1941, Dr. Jekyll e Sr. Hyde foram um sucesso comercial, e foram nomeados para três Oscars.",
+   "depois": "Lançado em agosto de 1941, o filme foi um sucesso comercial e recebeu três indicações ao Oscar.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "x/0/0",
+   "antes": "Em 1887, Londres, o Dr. Henry Jekyll realiza experimentos",
+   "depois": "Em Londres, em 1887, o Dr. Henry Jekyll faz experimentos",
+   "motivo": "ordem"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "x/0/0",
+   "antes": "Jekyll está apaixonada por Beatrix Emery",
+   "depois": "Jekyll está apaixonado por Beatrix Emery",
+   "motivo": "gênero"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde",
+   "onde": "x/0/0",
+   "antes": "Incapaz de experimentar os outros, Jekyll desenvolve um soro, toma-o, e é transformado em mentalidade e semblante em um alter ego. Jekyll toma um antídoto para reverter os efeitos do soro, mas não antes de alucinar uma voz que diz: \"Sr. Hyde\".",
+   "depois": "Sem poder fazer experiências com outras pessoas, Jekyll desenvolve um soro, toma-o e transforma-se, na mente e na aparência, em um alter ego. Ele toma um antídoto para reverter os efeitos do soro, mas antes ouve, numa alucinação, uma voz que diz: \"Sr. Hyde\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "l/0",
+   "antes": "Dr. Jekyll e Sr. Hyde é um filme de terror mudo americano de 1920 produzido por Famous PlayersLasky",
+   "depois": "*Dr. Jekyll and Mr. Hyde* é um filme de terror mudo americano de 1920 produzido pela Famous Players-Lasky",
+   "motivo": "título meio traduzido; nome grudado"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "l/0",
+   "antes": "a novela de 1886 Strange Case of Dr. Jekyll e Mr. Hyde de Robert Louis Stevenson",
+   "depois": "a novela de 1886 *Strange Case of Dr. Jekyll and Mr. Hyde*, de Robert Louis Stevenson",
+   "motivo": "título misturado"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "l/0",
+   "antes": "Situado no final da Londres vitoriana,",
+   "depois": "Ambientado na Londres do final da era vitoriana,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "x/0/0",
+   "antes": "geralmente deram notas altas ao Dr. Jekyll e ao Sr. Hyde e, não surpreendentemente, focados principalmente em John Barrymore.",
+   "depois": "geralmente deram notas altas a *Dr. Jekyll and Mr. Hyde* e, como era de esperar, concentraram-se principalmente em John Barrymore.",
+   "motivo": "título tomado por personagens; concordância"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "f/Produção",
+   "antes": "Adolph Zukor Jesse L. Lasky",
+   "depois": "Adolph Zukor, Jesse L. Lasky",
+   "motivo": "vírgula faltando"
+  },
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "onde": "f/Elenco",
+   "antes": "John Barrymore Martha Mansfield Charles W. Lane Nita Naldi",
+   "depois": "John Barrymore, Martha Mansfield, Charles W. Lane, Nita Naldi",
+   "motivo": "vírgulas faltando"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "l/0",
+   "antes": "Eagle Squadron é um filme",
+   "depois": "*Eagle Squadron* é um filme",
+   "motivo": "título original marcado"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "l/0",
+   "antes": "antes dos Estados Unidos entrarem na Segunda Guerra Mundial, para voar para a Força Aérea Real nos esquadrões de águias reais.",
+   "depois": "antes de os Estados Unidos entrarem na Segunda Guerra Mundial, para voar pela Real Força Aérea (RAF) nos chamados Eagle Squadrons (Esquadrões Águia).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/0/0",
+   "antes": "Enquanto a guerra irrompe na Europa, jovens americanos",
+   "depois": "Quando a guerra irrompe na Europa, os jovens americanos",
+   "motivo": "fluência"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/0/0",
+   "antes": "(Barreira de Edgar)",
+   "depois": "(Edgar Barrier)",
+   "motivo": "nome de ator traduzido"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/0/0",
+   "antes": "Atribuídos ao Esquadrão Eagle",
+   "depois": "Designados para o Eagle Squadron",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/0/0",
+   "antes": "fazem amizade com o Líder do Esquadrão Paddy Carson (John Loder), e as mulheres folhetos Anne Partridge",
+   "depois": "fazem amizade com o líder de esquadrão Paddy Carson (John Loder) e com as aviadoras Anne Partridge",
+   "motivo": "flyers = aviadoras"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/1/0",
+   "antes": "com cooperação com o Ministério da Informação britânico",
+   "depois": "com a cooperação do Ministério da Informação britânico",
+   "motivo": "regência"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "f/Elenco",
+   "antes": "Robert Stack Diana Barrymore John Loder Nigel Bruce",
+   "depois": "Robert Stack, Diana Barrymore, John Loder, Nigel Bruce",
+   "motivo": "vírgulas faltando"
+  },
+  {
+   "id": "earth-vs-the-spider",
+   "onde": "l/0",
+   "antes": "Terra vs. a Aranha (também conhecido como The Spider)",
+   "depois": "*Earth vs. the Spider* (também conhecido como *The Spider*)",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "earth-vs-the-spider",
+   "onde": "l/1",
+   "antes": "Earth vs. the Spider foi lançado em Los Angeles em 31 de outubro de 1958, pela American International Pictures e jogado como um duplo recurso em diferentes mercados de cinema com ou The Brain Eaters, The Screaming Skull ou Terror from the Year 5000. Walter Keller e Bill Calvert eram designers de sets, Albert Glasser fazia a música,",
+   "depois": "O filme foi lançado em Los Angeles em 31 de outubro de 1958 pela American International Pictures e exibido em sessões duplas, conforme o mercado, com *The Brain Eaters*, *The Screaming Skull* ou *Terror from the Year 5000*. Walter Keller e Bill Calvert foram os cenógrafos, Albert Glasser compôs a música,",
+   "motivo": "double feature = sessão dupla; tradução literal"
+  },
+  {
+   "id": "earth-vs-the-spider",
+   "onde": "x/0/0",
+   "antes": "O título original do filme era Earth vs. the Spider, mas quando The Fly (também lançado em 1958) se tornou um sucesso de bilheteria, o título foi encurtado para apenas The Spider em todo o material publicitário. O título original da tela, no entanto, nunca foi alterado, então o filme é frequentemente referido pelo título Terra vs. a Aranha.",
+   "depois": "O título original do filme era *Earth vs. the Spider*, mas, quando *The Fly* (também lançado em 1958) se tornou um sucesso de bilheteria, o título foi encurtado para apenas *The Spider* em todo o material publicitário. O título que aparece na tela, no entanto, nunca foi alterado, e por isso o filme é muitas vezes chamado de *Earth vs. the Spider*.",
+   "motivo": "título inventado; fluência"
+  },
+  {
+   "id": "earth-vs-the-spider",
+   "onde": "f/Elenco",
+   "antes": "Ed Kemmer June Kenney Eugene Persson",
+   "depois": "Ed Kemmer, June Kenney, Eugene Persson",
+   "motivo": "vírgulas faltando"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/0",
+   "antes": "(nascido Edgar Dean Glosup; -)",
+   "depois": "(nascido Edgar Dean Glosup; 9 de julho de 1907 – 4 de março de 1999)",
+   "motivo": "datas faltando (da ficha)"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/0",
+   "antes": "que considerou Dean",
+   "depois": "que consideravam Dean",
+   "motivo": "concordância"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/1",
+   "antes": "No ano que a Republic Pictures, produtora de filmes de ação e faroeste de baixo orçamento, o contratou para interpretar papéis incidentais.",
+   "depois": "Naquele mesmo ano, a Republic Pictures, produtora de filmes de ação e faroeste de baixo orçamento, o contratou para pequenos papéis.",
+   "motivo": "frase sem verbo principal"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/1",
+   "antes": "deram-lhe números especiais",
+   "depois": "deram-lhe números musicais especiais",
+   "motivo": "clareza"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/2",
+   "antes": "a ser lançada pela RPC. Estes seriam os primeiros westerns de orçamento a serem filmados em Cinecolor incomum.",
+   "depois": "a ser lançada pela PRC. Estes seriam os primeiros westerns de baixo orçamento filmados no processo Cinecolor, então incomum.",
+   "motivo": "sigla invertida; frase confusa"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/2",
+   "antes": "entre os donos de teatro. Os três primeiros veículos estrelados por Dean apresentavam Lash LaRue, que logo se formou em sua própria série.",
+   "depois": "entre os donos de cinema. Os três primeiros filmes estrelados por Dean tinham Lash LaRue, que logo ganhou sua própria série.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/3",
+   "antes": "o estúdio da RPC foi absorvido pela Eagle-Lion Films, que continuou a usar a marca da RPC",
+   "depois": "o estúdio da PRC foi absorvido pela Eagle-Lion Films, que continuou a usar a marca PRC",
+   "motivo": "sigla invertida"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/3",
+   "antes": "O garoto Tioga usou tantas imagens antigas e fora de contexto de Eddie Dean que o roteiro explicou como sendo irmão gêmeo de Dean! Apesar das economias, Eddie Dean permaneceu uma personalidade ocidental popular,",
+   "depois": "*The Tioga Kid* usou tantas imagens antigas e fora de contexto de Eddie Dean que o roteiro precisou explicá-las com um irmão gêmeo de Dean! Apesar das economias, Eddie Dean continuou a ser um astro de faroeste popular,",
+   "motivo": "título traduzido; western = faroeste"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/3",
+   "antes": "A série chegou a sua conclusão com The Tioga Kid (1948)",
+   "depois": "A série terminou com *The Tioga Kid* (1948)",
+   "motivo": "fluência"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/4",
+   "antes": "estes eram incomuns em que eles foram transmitidos ao vivo, e quaisquer erros foram cometidos. O produtor Ron Ormond deu a Dean um número especial em Vaudeville, revista Varieties on Parade, em 1951, mas nenhum trabalho foi feito.",
+   "depois": "os episódios eram incomuns por serem transmitidos ao vivo, com eventuais erros e tudo. O produtor Ron Ormond deu a Dean um número especial na revista de vaudeville *Varieties on Parade*, em 1951, mas isso não lhe trouxe novos trabalhos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/5",
+   "antes": "Como muitos cowboys cantando não mais trabalhando em fotos, Eddie Dean se tornou um artista de gravação. Ele marcou três hits nas paradas dos EUA. \"Um tem meu nome (O Outro tem meu coração)\" atingiu o número 11 em 1948 e \"Eu Sonhei com um Céu de Colina-Billy\" atingiu o número 10 em 1955. Dean co-escreveu as duas músicas. Dean gravou novamente com a música \"Way Out Yonder\" em 1955.",
+   "depois": "Como muitos caubóis cantores que já não trabalhavam no cinema, Eddie Dean passou a se dedicar aos discos. Emplacou três sucessos nas paradas dos EUA. \"One Has My Name (The Other Has My Heart)\" chegou ao 11º lugar em 1948 e \"I Dreamed of a Hill-Billy Heaven\" chegou ao 10º lugar em 1955. Dean foi coautor das duas músicas. Ele voltou às paradas com \"Way Out Yonder\" em 1955.",
+   "motivo": "títulos de canções inventados; tradução literal"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "f/Cônjuge",
+   "antes": "Lorene Donnelly \"Dearest\" Dean (1911–2002, married 1930–1999, his death)",
+   "depois": "Lorene Donnelly \"Dearest\" Dean (1911–2002; casados de 1930 até a morte dele, em 1999)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "edward-ludwig",
+   "onde": "x/0/0",
+   "antes": "Edward Ludwig nasceu Isidor Litwack na Ucrânia",
+   "depois": "Edward Ludwig nasceu com o nome de Isidor Litwack na Ucrânia",
+   "motivo": "fluência"
+  },
+  {
+   "id": "edward-ludwig",
+   "onde": "x/0/0",
+   "antes": "tornou-se um cidadão naturalizado 23 de dezembro de 1932",
+   "depois": "naturalizou-se cidadão americano em 23 de dezembro de 1932",
+   "motivo": "preposição faltando"
+  },
+  {
+   "id": "edward-ludwig",
+   "onde": "f/Local de nascimento",
+   "antes": "Balta, governadoria de Podolia, Império Russo",
+   "depois": "Balta, Governadoria da Podólia, Império Russo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "edward-sedgwick",
+   "onde": "x/0/0",
+   "antes": "o jovem Edward Sedgwick se juntou à família de show business no que era então a Sedgwick Comedy Company, um ato vaudeville, fazendo uma \"especialidade de canto\". Ele interpretou papéis de criança e fez vaudeville até os sete anos, quando recebeu sua primeira parte de comédia, a de um imigrante irlandês, em uma comédia escrita por seu pai chamada Just Over.",
+   "depois": "o jovem Edward Sedgwick juntou-se à família artista, na trupe de vaudeville então chamada Sedgwick Comedy Company, com um número especial de canto. Fez papéis infantis e vaudeville até os sete anos, quando recebeu seu primeiro papel cômico, o de um imigrante irlandês, numa comédia escrita pelo pai, *Just Over*.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edward-sedgwick",
+   "onde": "f/Conhecido por",
+   "antes": "Perseguindo a Lua, A Fronteira Flamejante, Broadway ou Busto, Montando no Ar, Eu amo Lucy",
+   "depois": "Chasing the Moon, The Flaming Frontier, Broadway or Bust, Riding on Air, I Love Lucy",
+   "motivo": "títulos inventados (\"Broadway ou Busto\")"
+  },
+  {
+   "id": "edward-sloman",
+   "onde": "l/0",
+   "antes": "e estrelou mais de 30 filmes como ator entre 1913 e 1938",
+   "depois": "e atuou em mais de 30 filmes entre 1913 e 1938",
+   "motivo": "fluência"
+  },
+  {
+   "id": "edward-sloman",
+   "onde": "x/0/0",
+   "antes": "Depois de dirigir mais de 100 filmes e estrelar mais de 30,",
+   "depois": "Depois de dirigir mais de 100 filmes e atuar em mais de 30,",
+   "motivo": "fluência"
+  },
+  {
+   "id": "edward-sloman",
+   "onde": "x/0/1",
+   "antes": "Infelizmente, a maioria das obras de Sloman foram perdidas. No entanto, seu 1927 Universal silencioso Alias o Diácono estrelado por Jean Hersholt é realizada pela Biblioteca do Congresso.",
+   "depois": "Infelizmente, a maior parte da obra de Sloman se perdeu. Mas seu filme mudo *Alias the Deacon* (1927), da Universal, estrelado por Jean Hersholt, é preservado pela Biblioteca do Congresso.",
+   "motivo": "frase sem sentido; título inventado"
+  },
+  {
+   "id": "edward-sloman",
+   "onde": "f/Ocupação",
+   "antes": "Ator, apresentador, diretor de cinema, roteirista",
+   "depois": "Ator, radialista, diretor de cinema, roteirista",
+   "motivo": "broadcaster"
+  },
+  {
+   "id": "edwin-l-marin",
+   "onde": "x/0/0",
+   "antes": "invadiu a indústria como diretor assistente",
+   "depois": "entrou na indústria como assistente de direção",
+   "motivo": "broke into = entrou"
+  },
+  {
+   "id": "edwin-l-marin",
+   "onde": "x/1/0",
+   "antes": "Ele foi socorrido por sua esposa e filhos, seu pai, dois irmãos e duas irmãs.",
+   "depois": "Deixou a esposa e os filhos, o pai, dois irmãos e duas irmãs.",
+   "motivo": "survived by"
+  },
+  {
+   "id": "edwin-l-marin",
+   "onde": "f/Local de nascimento",
+   "antes": "Cidade de Jersey, Nova Jersey, EUA",
+   "depois": "Jersey City, Nova Jersey, EUA",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/0",
+   "antes": "(nascido Lazar Markovich Lissitzky;;;; - 30 de dezembro de 1941)",
+   "depois": "(nascido Lazar Markovich Lissitzky; 23 de novembro de 1890 – 30 de dezembro de 1941)",
+   "motivo": "lixo; data da ficha"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/0",
+   "antes": "designer, impressor, fotógrafo",
+   "depois": "designer, gravador, fotógrafo",
+   "motivo": "printmaker"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/0",
+   "antes": "projetando inúmeras exibições e obras de propaganda",
+   "depois": "projetando inúmeras exposições e obras de propaganda",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/1",
+   "antes": "Ao longo dos anos, ele ensinou em uma variedade de posições, escolas e mídia artística, espalhando e trocando ideias. Ele levou essa ética com ele quando trabalhou com Malevich na direção do grupo de arte suprematista UNOVIS, quando desenvolveu uma série de variantes de sua própria, Proun,",
+   "depois": "Ao longo dos anos, lecionou em diversos cargos e escolas e em vários meios artísticos, difundindo e trocando ideias. Levou essa ética consigo quando trabalhou com Malevich na direção do grupo de arte suprematista UNOVIS, quando desenvolveu sua própria variante suprematista, a série Proun,",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/1",
+   "antes": "Isso continuou até seu leito de morte, onde em 1941 produziu um de seus últimos trabalhos - um cartaz de propaganda soviética reunindo o povo para construir mais tanques",
+   "depois": "Isso continuou até o leito de morte: em 1941, produziu um de seus últimos trabalhos, um cartaz de propaganda soviética que conclamava o povo a construir mais tanques",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/0",
+   "antes": "mas voltou para a Rússia como rabino de sua esposa aconselhou contra a emigração.",
+   "depois": "mas voltou para a Rússia porque o rabino de sua esposa desaconselhou a emigração.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/1",
+   "antes": "frequentou a City School 1",
+   "depois": "frequentou a Escola Municipal nº 1",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/1",
+   "antes": "também eram alunos da Pen",
+   "depois": "também foram alunos de Pen",
+   "motivo": "Pen é pessoa"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/1",
+   "antes": "\"até os quinze anos, comecei a ganhar a vida ensinando e desenhando\"",
+   "depois": "\"a partir dos quinze anos, comecei a ganhar a vida ensinando e desenhando\"",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/2",
+   "antes": "enquanto estudava Lissitzky, \"ganhou dinheiro extra",
+   "depois": "enquanto estudava, Lissitzky \"ganhava dinheiro extra",
+   "motivo": "vírgula deslocada"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/2",
+   "antes": "e visitou locais históricos judaicos locais em férias, como a Sinagoga medieval de Worms, da qual ele fez desenhos do interior e decorações.",
+   "depois": "e, nas férias, visitou locais históricos judaicos da região, como a sinagoga medieval de Worms, de cujo interior e decoração fez desenhos.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/3",
+   "antes": "Ele se formou cum laude da Politécnica",
+   "depois": "Ele se formou cum laude na Politécnica",
+   "motivo": "regência"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/0",
+   "antes": "burguesia judaica primitiva",
+   "depois": "incipiente burguesia judaica",
+   "motivo": "early = incipiente"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/0",
+   "antes": "Sociedade para o Iluminismo dos Judeus no Império Russo",
+   "depois": "Sociedade para a Difusão do Iluminismo entre os Judeus do Império Russo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/0",
+   "antes": "perto do Palácio de assentamento",
+   "depois": "perto da Zona de Assentamento",
+   "motivo": "Pale of Settlement"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/1",
+   "antes": "Enquanto em Darmstadt, Lissitzky viajou para Worms para estudar sua sinagoga medieval, quando ele voltou para a Rússia, ele se envolveu",
+   "depois": "Quando estava em Darmstadt, Lissitzky viajou a Worms para estudar sua sinagoga medieval; ao voltar para a Rússia, envolveu-se",
+   "motivo": "frase emendada"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/1",
+   "antes": "os judeus adquiriram os direitos como qualquer outro povo",
+   "depois": "os judeus adquiriram os mesmos direitos que qualquer outro povo",
+   "motivo": "sentido"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/1/1",
+   "antes": "\"uma arte e cultura com tudo incluído na Rússia\"",
+   "depois": "\"uma arte e uma cultura que abrangessem tudo, na Rússia\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/2/0",
+   "antes": "Ryback empreendeu uma expedição",
+   "depois": "Ryback empreenderam uma expedição",
+   "motivo": "concordância"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/2/0",
+   "antes": "Eles percorreram várias cidades e cidades da região de Dnieper bielorrussa e Lituânia,",
+   "depois": "Eles percorreram várias cidades e vilarejos da região bielorrussa do Dniepre e da Lituânia,",
+   "motivo": "repetição; ordem"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/2/0",
+   "antes": "escreveu um artigo para o jornal judeu Rimon-Milgroim",
+   "depois": "escreveu um artigo para a revista judaica Rimon-Milgroim",
+   "motivo": "journal = revista"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/2/0",
+   "antes": "\" basílicas romanas",
+   "depois": "\"basílicas romanas",
+   "motivo": "espaço"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/3/0",
+   "antes": "O livro foi impresso em 110 cópias. Lissitzky explicou no colofão que ele \"pretendeu acoplar o estilo",
+   "depois": "O livro foi impresso em 110 exemplares. Lissitzky explicou no colofão que \"procurou combinar o estilo",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/3/0",
+   "antes": "(O Menino Mischievous)",
+   "depois": "(O menino travesso)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/4/0",
+   "antes": "do líder Yevsektsiya Samuil Agurskii",
+   "depois": "do líder da Yevsektsiya Samuil Agurskii",
+   "motivo": "preposição"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/4/0",
+   "antes": "Forgács escreveu que, o segundo decreto emitido em junho designou todas as organizações judaicas como \"inimigos da revolução\", depois que todas as sinagogas, organizações culturais sionistas e judaicas foram fechadas, enquanto o uso",
+   "depois": "Segundo Forgács, um segundo decreto, emitido em junho, declarou todas as organizações judaicas \"inimigas da revolução\"; em seguida, todas as sinagogas e organizações culturais sionistas e judaicas foram fechadas, e o uso",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/4/0",
+   "antes": "arte abstracta",
+   "depois": "arte abstrata",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "elaine-hammerstein",
+   "onde": "x/0/0",
+   "antes": "Ela era de ascendência alemã-judaica no lado patrilinear.",
+   "depois": "Tinha ascendência judaico-alemã por parte de pai.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elaine-hammerstein",
+   "onde": "x/1/0",
+   "antes": "Hammerstein casou com James Walter Kays",
+   "depois": "Hammerstein casou-se com James Walter Kays",
+   "motivo": "regência"
+  },
+  {
+   "id": "elaine-hammerstein",
+   "onde": "x/1/1",
+   "antes": "Sua última aparição no filme é no drama Ladies of Leisure (1926) da Columbia Pictures.",
+   "depois": "Sua última aparição no cinema foi no drama *Ladies of Leisure* (1926), da Columbia Pictures.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elaine-hammerstein",
+   "onde": "x/2/0",
+   "antes": "estavam viajando em alta velocidade até uma estrada curvada quando atingiram um carro que se aproximava. Os seis ocupantes do veículo mexicano sobreviveram com ferimentos leves, mas Hammerstein e seus companheiros ficaram presos quando seu carro deslizou do aterro e caiu na colina. Hammerstein, Kays e seus três passageiros - residentes em Los Angeles Jane Shafer Richards, Gladys Goldie Hall e Richard Garvey Jr. - foram todos mortos.",
+   "depois": "trafegavam em alta velocidade por uma estrada sinuosa quando bateram num carro que vinha em sentido contrário. Os seis ocupantes do veículo mexicano sobreviveram com ferimentos leves, mas Hammerstein e seus companheiros ficaram presos no carro, que saiu do aterro e despencou encosta abaixo. Hammerstein, Kays e os três passageiros, moradores de Los Angeles (Jane Shafer Richards, Gladys Goldie Hall e Richard Garvey Jr.), morreram todos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eleanor-powell",
+   "onde": "l/0",
+   "antes": "estrelas da dança de Metro-Goldwyn-Mayer",
+   "depois": "estrelas da dança da Metro-Goldwyn-Mayer",
+   "motivo": "preposição"
+  },
+  {
+   "id": "eleanor-powell",
+   "onde": "l/0",
+   "antes": "incluindo Born to Dance (1936), Broadway Melody de 1938 (1937), Rosalie (1937) e Broadway Melody de 1940 (1940). Ela se aposentou de filmes em meados dos anos 40, mas ressurgiu para a cena de dança ocasional em filmes como \"Milhares de Cheer\". Na década de 1950, ela organizou um programa de TV infantil cristão e, eventualmente, encabeçou um ato de boate de sucesso em Las Vegas.",
+   "depois": "incluindo *Born to Dance* (1936), *Broadway Melody of 1938* (1937), *Rosalie* (1937) e *Broadway Melody of 1940* (1940). Ela deixou o cinema em meados dos anos 40, mas voltou para uma ou outra cena de dança em filmes como *Thousands Cheer*. Na década de 1950, apresentou um programa cristão de TV para crianças e, por fim, estrelou um número de sucesso numa boate de Las Vegas.",
+   "motivo": "títulos misturados/inventados; eventualmente"
+  },
+  {
+   "id": "elliott-dexter",
+   "onde": "x/0/0",
+   "antes": "mas o sindicato foi breve",
+   "depois": "mas a união foi breve",
+   "motivo": "union = união"
+  },
+  {
+   "id": "elliott-dexter",
+   "onde": "f/Local de nascimento",
+   "antes": "Galveston, 5o Distrito Militar, EUA",
+   "depois": "Galveston, Texas, EUA",
+   "motivo": "ficha confusa"
+  },
+  {
+   "id": "emile-chautard",
+   "onde": "t",
+   "antes": "Emile Chautard",
+   "depois": "Émile Chautard",
+   "motivo": "acento do nome"
+  },
+  {
+   "id": "emile-chautard",
+   "onde": "l/0",
+   "antes": "mais ativo na era do silêncio",
+   "depois": "mais ativo na era do cinema mudo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emile-chautard",
+   "onde": "x/0/0",
+   "antes": "e subindo para o chefe de produção cinematográfica no estúdio de Éclair Films em Paris em 1913",
+   "depois": "e chegando a chefe de produção cinematográfica do estúdio da Éclair Films, em Paris, em 1913",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emile-chautard",
+   "onde": "x/0/0",
+   "antes": "navegando no S/S Rochambeau",
+   "depois": "a bordo do navio Rochambeau",
+   "motivo": "fluência"
+  },
+  {
+   "id": "emma-dunn",
+   "onde": "x/0/0",
+   "antes": "Emma Dunn apareceu no palco em sua adolescência, graduando-se no palco de Londres por vários anos e mais tarde tornou-se uma atriz da Broadway notável.",
+   "depois": "Emma Dunn subiu ao palco na adolescência, passou depois aos palcos de Londres, onde atuou por vários anos, e mais tarde se tornou uma atriz notável da Broadway.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emma-dunn",
+   "onde": "x/0/0",
+   "antes": "Os Warrens da Virgínia (1907), O Caminho Mais Fácil (1909) e A Dama do Governador (1912). Em O Caminho Mais Fácil, Dunn retratou Annie, que era negra, de cara negra.",
+   "depois": "*The Warrens of Virginia* (1907), *The Easiest Way* (1909) e *The Governor's Lady* (1912). Em *The Easiest Way*, Dunn interpretou Annie, uma personagem negra, com o rosto pintado de preto (blackface).",
+   "motivo": "títulos inventados; frase sem sentido"
+  },
+  {
+   "id": "emma-dunn",
+   "onde": "x/1/0",
+   "antes": "embora às vezes ela deu seu ano de nascimento como 1883",
+   "depois": "embora às vezes desse 1883 como seu ano de nascimento",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "emma-dunn",
+   "onde": "x/1/1",
+   "antes": "Dunn casou com Harry Beresford",
+   "depois": "Dunn casou-se com Harry Beresford",
+   "motivo": "regência"
+  },
+  {
+   "id": "emma-dunn",
+   "onde": "x/1/1",
+   "antes": "Ela foi dada a custódia exclusiva de sua filha, Dorothy.",
+   "depois": "Ela obteve a guarda exclusiva da filha, Dorothy.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ennius",
+   "onde": "t",
+   "antes": "Ennius",
+   "depois": "Ênio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "ennius",
+   "onde": "l/0",
+   "antes": "Quintus Ennius foi um escritor",
+   "depois": "Quinto Ênio foi um escritor",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "ennius",
+   "onde": "l/0",
+   "antes": "uma cidade fundada pelos messapianos, e podia falar grego, bem como latim e oscano (sua língua nativa)",
+   "depois": "cidade fundada pelos messápios, e falava grego, além de latim e osco (sua língua nativa)",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "ennius",
+   "onde": "x/0/0",
+   "antes": "Muito pouco se sabe sobre a vida de Ennius. Seus contemporâneos mal o mencionavam e muito do que está relacionado a ele poderia ter sido bordado a partir de referências a si mesmo em seus escritos agora fragmentados.",
+   "depois": "Muito pouco se sabe sobre a vida de Ênio. Seus contemporâneos mal o mencionavam, e muito do que se conta sobre ele pode ter sido inventado a partir de referências a si mesmo em seus escritos, hoje fragmentados.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ennius",
+   "onde": "x/0/0",
+   "antes": "sugerem que Ennius abriu seu épico com uma lembrança de um sonho em que o antigo escritor épico Homero informou que seu espírito havia renascedo em Ennius. É verdade que a doutrina da transmigração de almas floresceu nas áreas da Itália colonizadas pelos gregos, mas a declaração não poderia ter sido mais do que um florescimento literário. Ennius parece ter sido dado a fazer grandes alegações, como no relatório de Maurus Servius Honoratus que ele alegou descender de Messapus,",
+   "depois": "sugerem que Ênio abriu seu poema épico com a lembrança de um sonho em que o antigo poeta épico Homero lhe dizia que seu espírito havia renascido em Ênio. É verdade que a doutrina da transmigração das almas floresceu nas áreas da Itália colonizadas pelos gregos, mas a afirmação pode não ter passado de um floreio literário. Ênio parece ter sido dado a grandes pretensões, como no relato de Mauro Sérvio Honorato de que ele afirmava descender de Messapo,",
+   "motivo": "tradução literal; nomes portugueses"
+  },
+  {
+   "id": "ennius",
+   "onde": "x/0/0",
+   "antes": "certamente estava na área colonizada pelos messapianos. E isso, ele costumava dizer, de acordo com Aulus Gellius, tinha dotado-o com uma herança linguística e cultural tripla, fantasticamente descrito como \"três corações... Grego, Oscan e Latim\".",
+   "depois": "certamente ficava na área colonizada pelos messápios. E isso, segundo Aulo Gélio, lhe dera, como ele costumava dizer, uma herança linguística e cultural tripla, descrita de modo fantasioso como \"três corações... grego, osco e latim\".",
+   "motivo": "tradução literal; nomes portugueses"
+  },
+  {
+   "id": "ennius",
+   "onde": "f/Nascimento",
+   "antes": "c. 239 BC",
+   "depois": "c. 239 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "ennius",
+   "onde": "f/Morte",
+   "antes": "c. 169 BC",
+   "depois": "c. 169 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "epic-cycle",
+   "onde": "l/0",
+   "antes": "compostos em hexâmetro dactilo e relacionados à história da Guerra de Tróia, incluindo a Cypria, o Aethiopis, a chamada Pequena Ilíada, a Iliuperse, o Nostoi e a Telegonia.",
+   "depois": "compostos em hexâmetro datílico e relacionados à história da Guerra de Troia, entre eles os Cantos Cíprios, a Etiópida, a chamada Pequena Ilíada, a Iliupérsis, os Nostoi e a Telegonia.",
+   "motivo": "grafia; nomes portugueses"
+  },
+  {
+   "id": "epic-cycle",
+   "onde": "l/0",
+   "antes": "a Ilíada e a Odisséia, entre os poemas",
+   "depois": "a Ilíada e a Odisseia, entre os poemas",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "epic-cycle",
+   "onde": "l/1",
+   "antes": "Ao contrário da Ilíada e da Odisséia,",
+   "depois": "Ao contrário da Ilíada e da Odisseia,",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "epic-cycle",
+   "onde": "l/2",
+   "antes": "que foi baseada em parte em cultos de heróis localizados. O material tradicional do qual os épicos literários foram desenhados combina a cultura micênico da Idade do Bronze",
+   "depois": "baseada em parte em cultos locais de heróis. O material tradicional do qual os épicos literários foram extraídos combina a cultura micênica da Idade do Bronze",
+   "motivo": "tradução literal; concordância"
+  },
+  {
+   "id": "epic-cycle",
+   "onde": "l/4",
+   "antes": "como descrito pelo erudito e clérigo do século IX, Photius, no códice 239 de sua Bibliotheca, também incluiu a Titanomaquia (século VIII aC) e o Ciclo Tebano (entre 750 e 500 a.C.), que por sua vez compreendia a Édipodea, a Tebaida, a Epigoni e a Alcmeônis; no entanto, é certo que nenhum dos épicos cíclicos cíclicos sobreviveu a esse dia. Os estudiosos modernos normalmente não incluem o Ciclo Tebânico",
+   "depois": "como descrito pelo erudito e clérigo do século 9 Fócio, no códice 239 de sua Bibliotheca, incluía também a Titanomaquia (século 8 a.C.) e o Ciclo Tebano (entre 750 e 500 a.C.), que por sua vez compreendia a Edipodia, a Tebaida, os Epígonos e a Alcmeônida; no entanto, é certo que nenhum dos épicos cíclicos sobreviveu até hoje. Os estudiosos modernos normalmente não incluem o Ciclo Tebano",
+   "motivo": "repetição; séculos; nomes portugueses"
+  },
+  {
+   "id": "epidaurus",
+   "onde": "l/0",
+   "antes": "na Península Argolida no Golfo Sarônico",
+   "depois": "na península da Argólida, no golfo Sarônico",
+   "motivo": "grafia"
+  },
+  {
+   "id": "epidaurus",
+   "onde": "l/0",
+   "antes": "Desde 2010 pertencem ao novo município de Epidaurus, parte da unidade regional de Argolis. A cadeira do município é a cidade de Lygourio.",
+   "depois": "Desde 2010 pertencem ao novo município de Epidauro, parte da unidade regional da Argólida. A sede do município é a cidade de Lygourio.",
+   "motivo": "nomes portugueses; seat = sede"
+  },
+  {
+   "id": "epidaurus",
+   "onde": "x/0/0",
+   "antes": "Foi nomeado após o herói Epidauros, filho de Apolo. De acordo com Strabo, a cidade foi originalmente nomeada é (Epíkaros) sob os Cários, (Aristóteles alegou que Caria, como um império naval, ocupou Epidauros e Hermione) antes de tomar o nome é (Epítaros) quando a cidade foi tomada pelos Jônicos e finalmente se tornou é (Epídauros) depois que os Dorianos conquistaram a cidade. Compare os elementos individuais é (epí, \"sobre\"), é (Karía, \"Carian\"), é (taûros, \"bull\") e é (D rieús \"Dorian\")/é (Dōrieús, \"Dorians\").",
+   "depois": "Recebeu o nome do herói Epidauro, filho de Apolo. Segundo Estrabão, a cidade se chamava originalmente Epíkaros, sob os cários (Aristóteles afirmava que a Cária, como império naval, ocupou Epidauro e Hermíone), antes de adotar o nome Epítaros, quando foi tomada pelos jônios, e por fim Epídauros, depois que os dórios a conquistaram. Compare os elementos epí (\"sobre\"), Karía (\"Cária\"), taûros (\"touro\") e Dōrieús (\"dórios\").",
+   "motivo": "lixo de caracteres gregos; inglês solto"
+  },
+  {
+   "id": "epidaurus",
+   "onde": "x/1/0",
+   "antes": "Epidauro era independente de Argos e não incluído em Argolis até a época dos romanos. Com seu território de apoio, formou o pequeno território chamado Epidauria. Era conhecido por ser fundado ou nomeado pelo herói Epidauro, e ser o berço do filho de Apolo, Asclépio, o curador.",
+   "depois": "Epidauro era independente de Argos e não fez parte da Argólida até a época dos romanos. Com o território ao seu redor, formava a pequena região chamada Epidáuria. Dizia-se que fora fundada ou nomeada pelo herói Epidauro e que era o berço de Asclépio, o curador, filho de Apolo.",
+   "motivo": "tradução literal; concordância"
+  },
+  {
+   "id": "epsilon",
+   "onde": "t",
+   "antes": "Epsilon",
+   "depois": "Épsilon",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "epsilon",
+   "onde": "l/0",
+   "antes": "Epsilon (é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é, é,, é,,,, foneticamente,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, No sistema de numerais gregos também tem o valor cinco. Foi derivado da letra fenícia He (é). Cartas que surgiram da epsilon incluem o latim E, é e é, e cirílico é, é, é, é e é. O nome da carta era originalmente, mas mais tarde foi alterado para \"simples e\" na Idade Média para distinguir a letra do dígrafo, um ex-diftongo que veio a ser pronunciado, e porque o dígrafo se tornou inadequado devido à sua própria mudança para. No grego moderno, seu nome se fundiu.",
+   "depois": "Épsilon é a quinta letra do alfabeto grego e corresponde, foneticamente, a uma vogal média anterior não arredondada. No sistema de numerais gregos, também tem o valor cinco. Derivou da letra fenícia He. Entre as letras que surgiram do épsilon estão o E latino e várias letras cirílicas. O nome da letra era originalmente \"ei\", mas na Idade Média foi mudado para \"e psilon\" (\"e simples\"), para distinguir a letra do dígrafo \"ai\".",
+   "motivo": "parágrafo era lixo (é, é, ,,,); refeito conforme a base"
+  },
+  {
+   "id": "epsilon",
+   "onde": "l/1",
+   "antes": "A forma maiúscula de epsilon é idêntica ao latim, mas tem seu próprio ponto de código no Unicode: A versão minúscula tem duas variantes tipográficas, ambas herdadas da caligrafia grega medieval. Um, o mais comum na tipografia moderna e herdado da minúscula medieval, parece um número invertido \"3\" e é codificado. O outro, também conhecido como lunate ou uncial epsilon e herdado de escritos anteriores unciais, parece um semicírculo atravessado por uma barra horizontal: está codificado. Enquanto na tipografia normal estas são apenas variantes de fonte alternativas, eles podem ter significados diferentes como símbolos matemáticos: sistemas de computador, portanto, oferecem codificações distintas para eles. Em TeX, epsilon denota a forma luna, enquanto varepsilon denota o número de epsilon. Unicode versões 2.0.0 e em diante usar como letra epsilon grego minúscula, mas na versão 1.0.0, foi usado. O épsilon lunado ou uncial forneceu inspiração para o sinal do euro.",
+   "depois": "A forma maiúscula do épsilon (Ε) é idêntica ao E latino, mas tem seu próprio código no Unicode. A versão minúscula tem duas variantes tipográficas, ambas herdadas da caligrafia grega medieval. Uma (ε), a mais comum na tipografia moderna e herdada da minúscula medieval, parece um \"3\" invertido. A outra (ϵ), também conhecida como épsilon lunado ou uncial e herdada de escritas unciais anteriores, parece um semicírculo atravessado por uma barra horizontal. Na tipografia comum, são apenas variantes de fonte, mas podem ter significados diferentes como símbolos matemáticos; por isso, os sistemas de computador oferecem codificações distintas para elas. No TeX, epsilon indica a forma lunada, enquanto varepsilon indica a forma em \"3\" invertido. O épsilon lunado ou uncial inspirou o símbolo do euro.",
+   "motivo": "símbolos perdidos; frases cortadas; conforme a base"
+  },
+  {
+   "id": "epsilon",
+   "onde": "l/2",
+   "antes": "Há também um \"Epsilon latino\", ou \"Open E\", que se parece com o epsilon minúsculo grego. Ele é codificado em Unicode como e e é usado como um símbolo fonético IPA. Este épsilon em maiúsculas em latim, não deve ser confundido com o grego maiúsculo (sigma).",
+   "depois": "Há também um \"épsilon latino\", ou \"E aberto\", que se parece com o épsilon minúsculo grego. Está codificado no Unicode e é usado como símbolo fonético do Alfabeto Fonético Internacional. O épsilon latino maiúsculo não deve ser confundido com o sigma maiúsculo grego (Σ).",
+   "motivo": "símbolos perdidos; fluência"
+  },
+  {
+   "id": "epsilon",
+   "onde": "l/3",
+   "antes": "O épsilon lunado, não deve ser confundido com o símbolo de associação. O símbolo, usado pela primeira vez na teoria e lógica dos conjuntos por Giuseppe Peano e agora usado em matemática em geral para a associação dos conjuntos (\"pertence a\"), evoluiu da letra epsilon, uma vez que o símbolo foi originalmente usado como uma abreviação para a palavra latina. Além disso, matemáticos costumam ler o símbolo como \"elemento de\", como em \"1 é um elemento dos números naturais\", por exemplo. Em 1960, ele próprio foi usado para a adesão, enquanto sua negação \"não pertence\" (agora) foi denotado por (epislon prime). Só gradualmente um símbolo totalmente separado e estilizado tomou o lugar de epsilon neste papel.",
+   "depois": "O épsilon lunado (ϵ) não deve ser confundido com o símbolo de pertinência (∈). Esse símbolo, usado pela primeira vez na teoria dos conjuntos e na lógica por Giuseppe Peano e hoje usado em toda a matemática para indicar que um elemento pertence a um conjunto (\"pertence a\"), evoluiu da letra épsilon, já que era originalmente uma abreviação da palavra latina est (\"é\"). Os matemáticos costumam ler o símbolo como \"elemento de\", como em \"1 é um elemento dos números naturais\". Ainda em 1960, o próprio ε era usado para indicar pertinência, enquanto sua negação, \"não pertence\" (hoje ∉), era indicada por ε′ (épsilon linha). Só aos poucos um símbolo totalmente separado e estilizado tomou o lugar do épsilon nesse papel.",
+   "motivo": "símbolos e palavra latina perdidos; conforme a base"
+  },
+  {
+   "id": "epsilon",
+   "onde": "l/4",
+   "antes": "Em um contexto relacionado, Peano também introduziu o uso de um epsilon para trás, para a frase \"tal que\", embora a abreviatura s.t. seja ocasionalmente usada em vez de cardeais informais.",
+   "depois": "Em um contexto relacionado, Peano também introduziu o uso de um épsilon invertido (϶) para a expressão \"tal que\", embora a abreviatura s.t. (do inglês such that) às vezes seja usada em seu lugar em textos informais.",
+   "motivo": "\"cardeais informais\" sem sentido; conforme a base"
+  },
+  {
+   "id": "estelita-rodriguez",
+   "onde": "l/0",
+   "antes": "bem como seu papel em Howard Hawks 'Rio Bravo.",
+   "depois": "bem como por seu papel em *Rio Bravo*, de Howard Hawks.",
+   "motivo": "genitivo inglês"
+  },
+  {
+   "id": "estelita-rodriguez",
+   "onde": "l/0",
+   "antes": "citou sua idade como 19 anos como certificada perante um juiz superior",
+   "depois": "dava sua idade como 19 anos, conforme declarado perante um juiz do tribunal superior",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "estelita-rodriguez",
+   "onde": "x/0/h",
+   "antes": "História conjugal.",
+   "depois": "Casamentos",
+   "motivo": "ponto no título; fluência"
+  },
+  {
+   "id": "estelita-rodriguez",
+   "onde": "f/Cônjuge",
+   "antes": "Chu-Chu Martinez (m. 1945; div. 1947)",
+   "depois": "Chu-Chu Martinez (1945–1947)",
+   "motivo": "abreviações em inglês"
+  },
+  {
+   "id": "estelle-taylor",
+   "onde": "l/1",
+   "antes": "Após sua estréia no palco em 1919, Taylor começou a aparecer em pequenos papéis em filmes do Mundo e Vitagraph. Ela alcançou seu primeiro sucesso com \"While New York Sleeps\" (1920)",
+   "depois": "Após sua estreia no palco em 1919, Taylor começou a aparecer em pequenos papéis em filmes da World e da Vitagraph. Alcançou seu primeiro sucesso com *While New York Sleeps* (1920)",
+   "motivo": "nome de estúdio traduzido; grafia"
+  },
+  {
+   "id": "estelle-taylor",
+   "onde": "l/1",
+   "antes": "Maria, Rainha dos Escoceses em Dorothy Vernon de Haddon Hall (1924), e Lucrezia Borgia em Don Juan (1926).",
+   "depois": "Maria Stuart, rainha da Escócia, em *Dorothy Vernon of Haddon Hall* (1924), e Lucrécia Bórgia em *Don Juan* (1926).",
+   "motivo": "nomes portugueses; título misturado"
+  },
+  {
+   "id": "estelle-taylor",
+   "onde": "l/2",
+   "antes": "ela se aposentou do cinema atuando em 1932",
+   "depois": "ela deixou de atuar no cinema em 1932",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "estelle-taylor",
+   "onde": "l/2",
+   "antes": "na categoria de filmes",
+   "depois": "na categoria cinema",
+   "motivo": "fluência"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/0",
+   "antes": "entre os séculos X e 1 a.C.. Por volta de 750 a.C., foi fortemente influenciado pela arte grega",
+   "depois": "entre os séculos 10 e 1 a.C. A partir de cerca de 750 a.C., foi fortemente influenciada pela arte grega",
+   "motivo": "século; pontuação; concordância"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/0",
+   "antes": "Particularmente forte nessa tradição eram esculturas figurativas",
+   "depois": "Eram particularmente fortes nessa tradição as esculturas figurativas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/0",
+   "antes": "Jóias e pedras preciosas gravadas de alta qualidade foram produzidas.",
+   "depois": "Também foram produzidas joias e pedras preciosas gravadas de alta qualidade.",
+   "motivo": "grafia atual"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/1",
+   "antes": "Escultura de bronze fundido etrusca era conhecida e amplamente exportada",
+   "depois": "A escultura etrusca em bronze fundido era famosa e amplamente exportada",
+   "motivo": "fluência"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/2",
+   "antes": "A grande maioria das sobrevivências veio de túmulos, que eram tipicamente cheios de sarcófagos e bens graves,",
+   "depois": "A grande maioria das peças que sobreviveram vem de túmulos, que costumavam ser cheios de sarcófagos e objetos funerários,",
+   "motivo": "grave goods = objetos funerários"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/2",
+   "antes": "Túmulos produziram todas as pinturas de parede a fresco",
+   "depois": "Os túmulos forneceram todas as pinturas murais a fresco",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/3",
+   "antes": "Bucchero wares de preto foram os primeiros e nativos estilos de cerâmica etrusca fina.",
+   "depois": "A cerâmica preta bucchero foi o primeiro estilo nativo de cerâmica fina etrusca.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/3",
+   "antes": "antífixos de terracota coloridos",
+   "depois": "antefixas de terracota coloridas",
+   "motivo": "termo técnico"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "dr-jekyll-and-mr-hyde-2",
+   "tipo": "duplicado",
+   "motivo": "Não é duplicado: filmes diferentes (1920 e 1941, este em dr-jekyll-and-mr-hyde) com o mesmo título no app; sugiro distinguir os títulos pelo ano."
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "diglossia",
+   "onde": "l/0",
+   "problema": "concordância: 'uma segunda variedade ... é usada ..., mas não usado normalmente' (usada)"
+  },
+  {
+   "id": "diglossia",
+   "onde": "x/1/7",
+   "problema": "tradução literal: 'quase completamente não atestado no texto', 'a gama de registros ... a partir do qual'"
+  },
+  {
+   "id": "eagle-squadron",
+   "onde": "x/1/0",
+   "problema": "'Esquadrão Eagle' destoa de 'Eagle Squadron' usado no resto do verbete"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/3",
+   "problema": "'Eu cobri mais de 1.200 quilômetros' (percorri); 'desta exposição' sem referente (trata-se do Departamento Egípcio do Museu Pushkin)"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "l/1",
+   "problema": "tradução literal: 'trouxe inovação significativa e mudança para tipografia'"
+  },
+  {
+   "id": "el-lissitzky",
+   "onde": "x/0/0",
+   "problema": "'agente de viagens bem educado' (culto/instruído)"
+  },
+  {
+   "id": "elaine-hammerstein",
+   "onde": "x/0/0",
+   "problema": "'produtor de ópera Arthur Hammerstein' — conferir na base; em dorothy-dalton ele é produtor teatral"
+  },
+  {
+   "id": "eleanor-powell",
+   "onde": "l/0",
+   "problema": "'veículos musicais de cinema' (vehicles = filmes feitos para ela)"
+  },
+  {
+   "id": "elliott-dexter",
+   "onde": "l/0",
+   "problema": "'não se mudou para filmes até os 45 anos' (só passou ao cinema aos 45); 'Vaudeville' com maiúscula"
+  },
+  {
+   "id": "estelle-taylor",
+   "onde": "l/2",
+   "problema": "'filmes de som' (cinema falado); 'bem sucedida' (bem-sucedida)"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/1",
+   "problema": "'apesar dos etruscos controlarem' (apesar de os); 'Em contraste com terracota e bronze' sem artigo"
+  },
+  {
+   "id": "etruscan-art",
+   "onde": "l/2",
+   "problema": "frase ambígua: 'vem de túmulos, que costumavam ser cheios de sarcófagos e objetos funerários, e fragmentos de terracota' (os fragmentos são outra fonte de peças)"
+  },
+  {
+   "id": "ennius",
+   "onde": "l/0",
+   "problema": "'perto do moderno Lecce' (da moderna Lecce)"
+  },
+  {
+   "id": "eddie-dean",
+   "onde": "l/2",
+   "problema": "'bem sucedida' (bem-sucedida); títulos Harmony Trail e White Stallion sem asteriscos (l/2, l/3)"
+  }
+ ],
+ "lidos": [
+  "diglossia",
+  "dorothy-dalton",
+  "dr-goldfoot-and-the-bikini-machine",
+  "dr-jekyll-and-mr-hyde",
+  "dr-jekyll-and-mr-hyde-2",
+  "eagle-squadron",
+  "earth-vs-the-spider",
+  "eddie-dean",
+  "edward-ludwig",
+  "edward-sedgwick",
+  "edward-sloman",
+  "edwin-l-marin",
+  "el-lissitzky",
+  "elaine-hammerstein",
+  "eleanor-powell",
+  "elliott-dexter",
+  "emile-chautard",
+  "emma-dunn",
+  "ennius",
+  "epic-cycle",
+  "epidaurus",
+  "epsilon",
+  "estelita-rodriguez",
+  "estelle-taylor",
+  "etruscan-art"
+ ],
+ "sem_base": true
+}
