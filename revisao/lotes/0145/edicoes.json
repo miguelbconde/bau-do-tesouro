@@ -1,0 +1,858 @@
+{
+ "edicoes": [
+  {
+   "id": "monsieur-verdoux",
+   "onde": "l/0",
+   "antes": "é um filme de comédia negra americano de 1947 dirigido e estrelado por Charlie Chaplin, que interpreta um assassino de esposas bigamista inspirado",
+   "depois": "é um filme americano de comédia de humor negro de 1947, dirigido e estrelado por Charlie Chaplin, que interpreta um bígamo que mata as esposas, inspirado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "monsieur-verdoux",
+   "onde": "l/1",
+   "antes": "O filme diz respeito a um ex-contador de banco que se casa e assassina mulheres ricas para sustentar sua esposa e filho. Foi controverso após a sua libertação por seu tom sombrio e crítica da guerra e do capitalismo, e foi, consequentemente, um fracasso crítico e de bilheteria. Porque o filme foi lançado na mesma época em que Chaplin enfrentava acusações de ser comunista, foi boicotado por vários grupos cívicos e prejudicou a carreira de Chaplin.",
+   "depois": "O filme conta a história de um ex-caixa de banco que se casa com mulheres ricas e as assassina para sustentar a esposa e o filho. Foi polêmico quando lançado, pelo tom sombrio e pela crítica à guerra e ao capitalismo, e, em consequência, fracassou na crítica e na bilheteria. Como foi lançado na época em que Chaplin era acusado de ser comunista, o filme foi boicotado por vários grupos cívicos, o que prejudicou a carreira de Chaplin.",
+   "motivo": "tradução literal (libertação = lançamento)"
+  },
+  {
+   "id": "monsieur-verdoux",
+   "onde": "x/0/0",
+   "antes": "Henri Verdoux era caixa de banco por 30 anos antes de ser demitido. Para sustentar sua esposa e seu filho, ele começa a se casar e assassinar viúvas ricas.",
+   "depois": "Henri Verdoux foi caixa de banco por 30 anos até ser demitido. Para sustentar a esposa e o filho, ele passa a se casar com viúvas ricas e assassiná-las.",
+   "motivo": "redação"
+  },
+  {
+   "id": "monsieur-verdoux",
+   "onde": "f/Fotografia",
+   "antes": "Roland Totheroh Curt Courant (uncredited)",
+   "depois": "Roland Totheroh, Curt Courant (sem crédito)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "monte-hale",
+   "onde": "l/0",
+   "antes": "foi um astro de cinema americano e músico de country.",
+   "depois": "foi um astro de cinema e músico country americano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "monte-hale",
+   "onde": "x/0/0",
+   "antes": "Ele foi deixado por sua esposa de 31 anos, Joanne. Ele foi enterrado",
+   "depois": "Deixou a esposa, Joanne, com quem foi casado por 31 anos. Foi sepultado",
+   "motivo": "tradução literal (survived by)"
+  },
+  {
+   "id": "moonrise",
+   "onde": "l/0",
+   "antes": "O enredo diz respeito ao filho de um homem que foi enforcado por assassinato, levando ao seu próprio bullying por outros e julgamentos subsequentes quando ele comete um crime em autodefesa.",
+   "depois": "O enredo acompanha o filho de um homem enforcado por assassinato, que por isso é perseguido pelos outros e passa por novas provações quando ele próprio comete um crime em legítima defesa.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "moonrise",
+   "onde": "x/0/0",
+   "antes": "Danny o mata em autodefesa. Danny não sabe que perdeu a faca de bolso na luta. Danny então dança com Gilly Johnson, que estava para ser noiva de Jerry. Enquanto dirigia Gilly e dois de seus amigos, Danny luta com sua culpa, e dirige imprudentemente na chuva, caindo.",
+   "depois": "Danny o mata em legítima defesa. Danny não sabe que perdeu o canivete na luta. Depois, ele dança com Gilly Johnson, que estava prestes a ficar noiva de Jerry. Ao levar Gilly e dois amigos de carro, Danny, atormentado pela culpa, dirige de forma imprudente na chuva e sofre um acidente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "moonrise",
+   "onde": "x/1/h",
+   "antes": "Home media",
+   "depois": "Lançamento em vídeo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "moonrise",
+   "onde": "f/Elenco",
+   "antes": "Dane Clark Gail Russell Ethel Barrymore",
+   "depois": "Dane Clark, Gail Russell, Ethel Barrymore",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "moonrise",
+   "onde": "f/Estúdio",
+   "antes": "Marshall Grant Chas. K. Feldman Group Productions",
+   "depois": "Marshall Grant, Chas. K. Feldman Group Productions",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "mount-parnassus",
+   "onde": "t",
+   "antes": "Monte Parnassus",
+   "depois": "Monte Parnaso",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "mount-parnassus",
+   "onde": "l/0",
+   "antes": "O Monte Parnassus é uma cordilheira na Grécia Central que é, e historicamente tem sido, especialmente cultural e religiosamente valiosa para a nação grega e as primeiras cidades-estado gregas. É um destino importante em nível nacional e internacional para o turismo atlético e cultural. A montanha também é o local de sítios históricos, arqueológicos e culturais, como o Oráculo de Delfos, situado nas encostas sul da montanha, em um vale de fenda ao norte do Golfo de Corinto.",
+   "depois": "O Monte Parnaso é uma cordilheira da Grécia Central de grande valor cultural e religioso, hoje e ao longo da história, para a nação grega e para as antigas cidades-estado gregas. É um destino importante, nacional e internacional, de turismo esportivo e cultural. Na montanha ficam também sítios históricos, arqueológicos e culturais, como o Oráculo de Delfos, situado nas encostas sul, num vale de rifte ao norte do Golfo de Corinto.",
+   "motivo": "redação, forma portuguesa"
+  },
+  {
+   "id": "mount-parnassus",
+   "onde": "l/1",
+   "antes": "Parnassus tem uma abundância de trilhas para caminhadas nas três estações quentes. No inverno, toda a área está aberta para esquiar, especialmente dos resorts de Arachova. Sua neve derretendo fornece uma fonte de água municipal para as comunidades vizinhas. A montanha é composta de calcário, mas também contém minério de alumínio bauxita, que é extraído e processado.",
+   "depois": "O Parnaso tem muitas trilhas para caminhadas nas três estações mais quentes. No inverno, toda a área fica aberta para o esqui, sobretudo a partir das estações de Arachova. O degelo da neve abastece de água as comunidades vizinhas. A montanha é de calcário, mas também contém bauxita, minério de alumínio, que é extraída e processada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "mount-parnassus",
+   "onde": "l/2",
+   "antes": "A montanha é mencionada na literatura grega antiga, e muitas de suas comunidades antigas são citadas na Ilíada de Homero. Era o lar dos estados dóricos na região de Focis, povoada por falantes de Phokian, um dialeto dórico do grego antigo. A montanha era considerada profundamente sagrada na religião grega antiga, especificamente para Dionísio e os mistérios dionisíacos, para Apolo e as ninfas corícias, e também era o lar das musas, bem como o local do \"navel (omphalos) do mundo\" em Delfos.",
+   "depois": "A montanha é mencionada na literatura grega antiga, e muitas de suas comunidades antigas são citadas na Ilíada de Homero. Abrigava estados dórios na região da Fócida, cujos habitantes falavam o fócio, um dialeto dórico do grego antigo. A montanha era considerada profundamente sagrada na religião grega antiga, especialmente para Dionísio e os mistérios dionisíacos, para Apolo e as ninfas corícias; era também a morada das musas, e em Delfos ficava o \"umbigo (ônfalo) do mundo\".",
+   "motivo": "inglês solto, formas portuguesas"
+  },
+  {
+   "id": "move-over-darling",
+   "onde": "l/1",
+   "antes": "O filme é um remake do filme de comédia de 1940, My Favorite Wife, estrelado por Irene Dunne, Cary Grant e Gail Patrick. Entre esses filmes, uma versão inacabada, intitulada Something's Got to Give, começou a ser filmada em 1962, dirigida por George Cukor e estrelada por Marilyn Monroe, Dean Martin e Cyd Charisse.",
+   "depois": "O filme é uma refilmagem da comédia de 1940 *My Favorite Wife*, estrelada por Irene Dunne, Cary Grant e Gail Patrick. Entre os dois filmes, uma versão que ficou inacabada, *Something's Got to Give*, começou a ser rodada em 1962, dirigida por George Cukor e estrelada por Marilyn Monroe, Dean Martin e Cyd Charisse.",
+   "motivo": "redação"
+  },
+  {
+   "id": "move-over-darling",
+   "onde": "l/2",
+   "antes": "foi escolhido como o 1964 Real Filme Performance, e teve sua estréia",
+   "depois": "foi escolhido para a Royal Film Performance de 1964 e teve sua estreia",
+   "motivo": "tradução literal (Royal)"
+  },
+  {
+   "id": "move-over-darling",
+   "onde": "l/3",
+   "antes": "No 21o Globo de Ouro, Day foi indicado para Melhor Atriz em Filme - Musical ou Comédia, mas perdeu para Shirley MacLaine em Irma la Douce.",
+   "depois": "Na 21ª edição do Globo de Ouro, Day foi indicada a Melhor Atriz em Filme – Musical ou Comédia, mas perdeu para Shirley MacLaine, por Irma la Douce.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "l/0",
+   "antes": "Minha prima Rachel é um filme americano",
+   "depois": "*My Cousin Rachel* é um filme americano",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "x/0/0",
+   "antes": "Quando o tempo ameaça a saúde de Ambrose",
+   "depois": "Quando o clima ameaça a saúde de Ambrose",
+   "motivo": "tradução (weather)"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "x/0/0",
+   "antes": "reclamando do tratamento de Rachel, bem como de seus médicos. O Sr. Kendall acredita que Ambrose é de mente insana e pode ter herdado o tumor cerebral do pai morto.",
+   "depois": "queixando-se do tratamento que recebe de Rachel e de seus médicos. O Sr. Kendall acredita que Ambrose perdeu o juízo e pode ter herdado o tumor cerebral do falecido pai.",
+   "motivo": "redação"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "x/0/0",
+   "antes": "e que Ambrose deixou a propriedade da Cornualha para Philip em seu aniversário de 25 anos.",
+   "depois": "e que Ambrose deixou para Philip a propriedade da Cornualha, que ele receberá ao completar 25 anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "x/0/0",
+   "antes": "Philip suspeita de Rachel por assassinato e jura vingança.",
+   "depois": "Philip suspeita que Rachel tenha cometido o assassinato e jura vingança.",
+   "motivo": "redação"
+  },
+  {
+   "id": "my-cousin-rachel",
+   "onde": "f/Elenco",
+   "antes": "Richard Burton Olivia de Havilland Audrey Dalton",
+   "depois": "Richard Burton, Olivia de Havilland, Audrey Dalton",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "l/0",
+   "antes": "O misterioso Doutor Satan (também conhecido como o Robô do Doutor Satan) é um filme americano de 1940 dirigido por William Witney e John English. Produzido pela Republic Pictures, as estrelas em série Edward Ciannelli, Robert Wilcox, William Newell, C. Montague Shaw, Ella Neal e Dorothy Herbert. O título da série é derivado do de seu vilão principal.",
+   "depois": "*Mysterious Doctor Satan* (também conhecido como *Doctor Satan's Robot*) é um seriado de cinema americano de 1940 dirigido por William Witney e John English. Produzido pela Republic Pictures, tem no elenco Edward Ciannelli, Robert Wilcox, William Newell, C. Montague Shaw, Ella Neal e Dorothy Herbert. O título vem do nome do vilão principal.",
+   "motivo": "título traduzido literalmente, frase sem sentido"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "l/1",
+   "antes": "O principal oponente do Doutor Satanás é o homem misterioso mascarado, \"O Copperhead\", cuja identidade secreta é Bob Wayne, um homem em busca de justiça e vingança contra Satanás pela morte de seu governador guardião Bronson. O serial mostra o conflito entre os dois enquanto Bob Wayne persegue o Doutor Satanás, enquanto este último completa seus planos de dominação mundial.",
+   "depois": "O principal adversário do Doutor Satan é o misterioso mascarado \"Copperhead\", cuja identidade secreta é Bob Wayne, um homem em busca de justiça e de vingança contra Satan pela morte de seu tutor, o governador Bronson. O seriado mostra o conflito entre os dois: Bob Wayne persegue o Doutor Satan, enquanto este tenta concluir seus planos de dominação mundial.",
+   "motivo": "tradução (guardian = tutor), nome uniforme"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "l/2",
+   "antes": "Henry Brandon foi originalmente destinado a fazer o papel do Doutor Satanás enquanto usava um traje de demônio normal, completo com chifres. No final da década de 1930, no entanto, isso teria esticado a credulidade muito longe, mesmo para um seriado, então um vilão mais realista foi escrito na forma de um cientista louco elegante e estilo gângster interpretado por Ciannelli.",
+   "depois": "Originalmente, Henry Brandon faria o papel do Doutor Satan usando uma fantasia tradicional de demônio, com chifres. No fim da década de 1930, porém, isso pareceria inverossímil demais, mesmo para um seriado; por isso, criou-se um vilão mais realista: um cientista louco elegante, ao estilo dos gângsteres, interpretado por Ciannelli.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "l/3",
+   "antes": "A série começou como um roteiro para o seriado nunca produzido da República, que foi cancelado depois que vários problemas surgiram com a garantia dos direitos do famoso e popular personagem de quadrinhos.",
+   "depois": "O seriado nasceu como roteiro de um seriado do Super-Homem que a Republic nunca chegou a produzir, cancelado depois de surgirem vários problemas para garantir os direitos do famoso e popular personagem de quadrinhos.",
+   "motivo": "faltava o personagem (base: Superman); República = Republic"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "l/4",
+   "antes": "O misterioso Doutor Satanás foi mais tarde refeito em turco como o Diabo Sem Morte.",
+   "depois": "*Mysterious Doctor Satan* ganhou mais tarde uma refilmagem turca, conhecida em inglês como *The Deathless Devil*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "mysterious-doctor-satan",
+   "onde": "f/Duração",
+   "antes": "15 capítulos (267 minutos (serial) 7 episódios de 2612 minutos (TV) 100 minutos (filme de TV)",
+   "depois": "15 capítulos (267 minutos); na TV, 7 episódios de 26 minutos e meio; filme de TV de 100 minutos",
+   "motivo": "lixo (2612 = 26½)"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "l/0",
+   "antes": "(nascido Eschol",
+   "depois": "(nascida Eschol",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "x/1/0",
+   "antes": "Grey interpretou Kathy Marshall na telenovela da NBC, These We Love 1938-1945. Grey tocou no The Lux Radio Theatre, no episódio de 8 de novembro de 1937, \"She Loves Me Not\" com Bing Crosby, Joan Blondell e Sterling Holloway.",
+   "depois": "Grey interpretou Kathy Marshall na radionovela da NBC *These We Love*, de 1938 a 1945. Grey atuou no Lux Radio Theatre, no episódio de 8 de novembro de 1937, \"She Loves Me Not\", com Bing Crosby, Joan Blondell e Sterling Holloway.",
+   "motivo": "rádio, não TV; tocou = atuou"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "x/3/1",
+   "antes": "com a cantora Frankie Laine",
+   "depois": "com o cantor Frankie Laine",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "x/4/0",
+   "antes": "O sindicato de 43 anos dos Laines durou até sua morte por insuficiência cardíaca em 25 de julho de 1993, seu 72o aniversário.",
+   "depois": "O casamento dos Laine, de 43 anos, durou até a morte dela, por insuficiência cardíaca, em 25 de julho de 1993, dia em que completava 72 anos.",
+   "motivo": "tradução literal (union = casamento)"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "f/Conhecido por",
+   "antes": "Três meninas inteligentes, três meninas inteligentes crescem",
+   "depois": "*Three Smart Girls*, *Three Smart Girls Grow Up*",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "nancy-carroll",
+   "onde": "l/0",
+   "antes": "e depois se tornou atriz em filmes de som e esteve em muitos filmes de 1927 a 1938. A única indicação ao Oscar foi recebida por sua atuação no filme The Devil's Holiday, de 1930.",
+   "depois": "e depois se tornou atriz do cinema falado, atuando em muitos filmes de 1927 a 1938. Sua única indicação ao Oscar foi pela atuação no filme The Devil's Holiday, de 1930.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nancy-carroll",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "nancy-carroll",
+   "onde": "x/0/0",
+   "antes": "Eles se casaram há sete anos e se divorciaram em 1931.",
+   "depois": "Ficaram casados por sete anos e se divorciaram em 1931.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nancy-carroll",
+   "onde": "x/0/0",
+   "antes": "uma fabricante de fibra de vidro",
+   "depois": "um fabricante de fibra de vidro",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nancy-carroll",
+   "onde": "x/0/0",
+   "antes": "A causa da morte dela foi um aneurisma.",
+   "depois": "A causa da morte foi um aneurisma.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "l/0",
+   "antes": "Foto promocional para o filme de 1934, The Defense Rests",
+   "depois": "",
+   "motivo": "legenda de foto solta"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "l/1",
+   "antes": "foi um lutador olímpico americano, ator de cinema e performer de palco. Seu irmão mais novo, Edmund J. Pendleton (1899-1987), era um compositor de música bem conhecido e mestre de coro e organista da Igreja Americana em Paris.",
+   "depois": "foi um lutador olímpico, ator de cinema e de teatro americano. Seu irmão mais novo, Edmund J. Pendleton (1899-1987), foi um compositor conhecido, regente de coro e organista da Igreja Americana em Paris.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/0/0",
+   "antes": "um advogado, que era descendente do general revolucionário americano Nathanael Greene. Em março de 1899, os Pendletons se mudaram",
+   "depois": "advogado descendente de Nathanael Greene, general da Guerra de Independência americana. Em março de 1899, os Pendleton se mudaram",
+   "motivo": "redação"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/0/0",
+   "antes": "Nat foi para a Escola Politécnica do Brooklyn.",
+   "depois": "Nat estudou na Escola Politécnica do Brooklyn.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/0/0",
+   "antes": "e foi introduzido no Columbia Wrestling Hall of Fame em 2006.",
+   "depois": "e foi incluído no Hall da Fama da luta olímpica da Universidade Columbia em 2006.",
+   "motivo": "falso cognato (introduzido)"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/1/0",
+   "antes": "Pendleton era sobrinho do ator pioneiro e diretor da era do cinema mudo americano, Arthur V. Johnson. Seus irmãos incluem: Steve (1908-1984), um ator de cinema e televisão americano, e Edmund (1899-1987), um compositor de música bem conhecido e mestre de coro e organista da Igreja Americana em Paris.",
+   "depois": "Pendleton era sobrinho de Arthur V. Johnson, ator e diretor pioneiro do cinema mudo americano. Entre seus irmãos estavam Steve (1908-1984), ator de cinema e televisão, e Edmund (1899-1987), compositor conhecido, regente de coro e organista da Igreja Americana em Paris.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/1/1",
+   "antes": "com sua esposa porto-riquenha de 22 anos, Juanita (Alfonzo), e seu irmão de 13 anos, Ramon.",
+   "depois": "com a esposa porto-riquenha, Juanita (Alfonzo), de 22 anos, e o irmão dela, Ramon, de 13.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "x/2/0",
+   "antes": "Ele foi socorrido por sua segunda esposa,",
+   "depois": "Deixou a segunda esposa,",
+   "motivo": "tradução literal (survived by)"
+  },
+  {
+   "id": "nat-pendleton",
+   "onde": "f/Cônjuge",
+   "antes": " (m. 19??)",
+   "depois": "",
+   "motivo": "lixo"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "l/0",
+   "antes": "Natalia Sergeevna Goncharova (Nova York, 3 de julho de 1881 Nova York, 17 de outubro de 1962) foi uma artista, pintora, figurinista, escritora, ilustradora e cenógrafo russa. O parceiro de Goncharova foi o colega russo Mikhail Larionov. Ela foi membro fundadora do Jack of Diamonds (1909-1911), o primeiro grupo de exibição independente radical de Moscou, o mais radical Donkey's Tail (1912-1913), e com Larionov inventou o Rayonismo (1912-1914). Ela também era membro do movimento de arte Der Blaue Reiter. Nascida na Rússia, ela se mudou para Paris em 1921 e viveu lá até sua morte.",
+   "depois": "Natalia Sergeevna Goncharova (3 de julho de 1881 – 17 de outubro de 1962) foi uma artista, pintora, figurinista, escritora, ilustradora e cenógrafa russa. Seu companheiro foi o também artista russo Mikhail Larionov. Foi membro fundadora do Valete de Ouros (1909-1911), o primeiro grupo radical independente de exposições de Moscou, e do ainda mais radical Rabo de Burro (1912-1913), e com Larionov inventou o raionismo (1912-1914). Também fez parte do movimento artístico Der Blaue Reiter. Nascida na Rússia, mudou-se para Paris em 1921 e lá viveu até a morte.",
+   "motivo": "locais errados (Nova York), gênero, redação"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "l/1",
+   "antes": "Sua pintura influenciou muito a vanguarda na Rússia. Suas exposições em Moscou e São Petersburgo (1913 e 1914) foram as primeiras promovendo um \"novo\" artista por uma galeria independente. Quando se tratava do período pré-revolucionário na Rússia, onde pintura decorativa e ícones eram uma profissão segura, sua abordagem moderna de renderização de ícones era transgressiva e problemática. Ela foi uma das principais figuras da vanguarda na Rússia e levou essa influência com ela para Paris.",
+   "depois": "Sua pintura influenciou muito a vanguarda na Rússia. Suas exposições em Moscou e São Petersburgo (1913 e 1914) foram as primeiras em que uma galeria independente promoveu uma artista \"nova\". No período pré-revolucionário na Rússia, quando a pintura decorativa e a de ícones eram profissões seguras, sua maneira moderna de pintar ícones foi vista como transgressora e problemática. Ela foi uma das principais figuras da vanguarda russa e levou essa influência consigo para Paris.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "x/0/0",
+   "antes": "em Nagaevo (agora no distrito de Chernsky, em Tula Oblast). Seu pai, Sergey Mikhaylovich Goncharov, foi arquiteto e graduado do prestigioso",
+   "depois": "em Nagaevo (hoje no distrito de Chernsky, na província de Tula). Seu pai, Sergey Mikhaylovich Goncharov, era arquiteto, formado pelo prestigioso",
+   "motivo": "redação"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "x/0/0",
+   "antes": "ela se formou no 4o Ginásio Feminino em 1898. Goncharova foi uma grande neta para Natalia Pushkina (née Goncharova).",
+   "depois": "formou-se no 4º Ginásio Feminino em 1898. Goncharova era sobrinha-bisneta de Natalia Pushkina (nascida Goncharova).",
+   "motivo": "tradução literal (base: great grandniece)"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "x/1/0",
+   "antes": "Os estudantes rejeitados das aulas de Korovin, e outros, logo formaram o primeiro grupo de exibição independente radical de Moscou, o Jack of Diamonds, que foi nomeado por Larionov. Este é um nome bastante provocativo, pois faz alusão à literatura e aos uniformes prisionais.",
+   "depois": "Os alunos expulsos das aulas de Korovin, e outros, logo formaram o primeiro grupo radical independente de exposições de Moscou, o Valete de Ouros, nome dado por Larionov. É um nome bastante provocativo, pois alude tanto à literatura de folhetim quanto aos uniformes de presidiários.",
+   "motivo": "tradução literal (base: boulevard literature)"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "f/Local de nascimento",
+   "antes": "Nagaevo, Tula Governorate, Império Russo",
+   "depois": "Nagaevo, província de Tula, Império Russo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "f/Movimento",
+   "antes": "Futurismo russo, Rayonismo, Primitivismo",
+   "depois": "Futurismo russo, Raionismo, Primitivismo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "natalia-goncharova",
+   "onde": "f/Área",
+   "antes": "Pintura, figurino, escritor, ilustrador, designer de cenários",
+   "depois": "Pintura, figurino, literatura, ilustração, cenografia",
+   "motivo": "concordância"
+  },
+  {
+   "id": "national-velvet",
+   "onde": "l/0",
+   "antes": "e uma adolescente Elizabeth Taylor.",
+   "depois": "e a então adolescente Elizabeth Taylor.",
+   "motivo": "redação"
+  },
+  {
+   "id": "national-velvet",
+   "onde": "l/1",
+   "antes": "ficou em 24o lugar",
+   "depois": "ficou em 24º lugar",
+   "motivo": "grafia"
+  },
+  {
+   "id": "national-velvet",
+   "onde": "x/0/0",
+   "antes": "Um jovem de 18 anos, Gene Tierney, que estava aparecendo na Broadway, foi oferecido o papel de Velvet Brown em 1939. A produção foi atrasada, então Tierney voltou para a Broadway. Grande parte do filme foi filmado em Pebble Beach, Califórnia, com as vistas mais cênicas sobre os Links de Golfe de Pebble Beach (com buracos de golfe visíveis no fundo). Elizabeth Taylor recebeu \"The Pie\" como presente de aniversário depois das filmagens.",
+   "depois": "Em 1939, o papel de Velvet Brown foi oferecido a Gene Tierney, então com 18 anos, que atuava na Broadway. A produção atrasou, e Tierney voltou para a Broadway. Grande parte do filme foi rodada em Pebble Beach, Califórnia; as paisagens mais bonitas são as do campo de golfe Pebble Beach Golf Links (com buracos de golfe visíveis ao fundo). Depois das filmagens, Elizabeth Taylor ganhou de presente de aniversário o cavalo \"The Pie\".",
+   "motivo": "gênero trocado, tradução literal"
+  },
+  {
+   "id": "ned-sparks",
+   "onde": "l/0",
+   "antes": "Ele era conhecido por sua expressão deadpan, freq entemente personagens sarcásticos e uma entrega comicamente nasal, monótono.",
+   "depois": "Era conhecido pela expressão impassível, pelos personagens muitas vezes sarcásticos e pela fala monótona e comicamente anasalada.",
+   "motivo": "inglês solto, palavra cortada"
+  },
+  {
+   "id": "ned-sparks",
+   "onde": "x/0/0",
+   "antes": "devido aos efeitos de um bloqueio intestinal.",
+   "depois": "em consequência de uma obstrução intestinal.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "nicias",
+   "onde": "t",
+   "antes": "Nicias",
+   "depois": "Nícias",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "nicias",
+   "onde": "l/0",
+   "antes": "Nicias (470-413 a.C.) foi um político e general ateniense, que foi proeminente durante a Guerra do Peloponeso. Um membro da aristocracia ateniense, ele herdou uma grande fortuna de seu pai, e teve investimentos nas minas de prata em torno de Laurion, no sudeste da Ática.",
+   "depois": "Nícias (470-413 a.C.) foi um político e general ateniense que se destacou durante a Guerra do Peloponeso. Membro da aristocracia ateniense, herdou do pai uma grande fortuna e tinha investimentos nas minas de prata em torno de Láurio, no sudeste da Ática.",
+   "motivo": "forma portuguesa, redação"
+  },
+  {
+   "id": "nicias",
+   "onde": "l/1",
+   "antes": "Após a morte de Péricles em 429 a.C., Nicias tornou-se o principal rival de Cleon e os democratas na luta pela liderança política do estado ateniense. Politicamente um conservador moderado, ele se opôs ao imperialismo agressivo de Cleon e Alcibíades. Apesar de suas visões políticas, Nicias serviu como estratego (general) durante a Guerra do Peloponeso, e liderou uma série de expedições que foram mais bem sucedidas, embora ele tivesse uma reputação de ser excessivamente cauteloso. O objetivo de Nicias era concluir uma paz com Esparta em termos favoráveis a Atenas, e ele foi o grande responsável por negociar a breve Paz de Nicias em 421.",
+   "depois": "Após a morte de Péricles, em 429 a.C., Nícias tornou-se o principal rival de Cléon e dos democratas na luta pela liderança política de Atenas. Conservador moderado, opôs-se ao imperialismo agressivo de Cléon e Alcibíades. Apesar de suas posições políticas, Nícias serviu como estratego (general) durante a Guerra do Peloponeso e comandou várias expedições, em sua maioria bem-sucedidas, embora tivesse fama de excessivamente cauteloso. Seu objetivo era firmar a paz com Esparta em termos favoráveis a Atenas, e ele foi o principal negociador da breve Paz de Nícias, em 421 a.C.",
+   "motivo": "forma portuguesa, redação"
+  },
+  {
+   "id": "nicias",
+   "onde": "l/2",
+   "antes": "Em 415 a.C., Nicias foi nomeado comandante da malfadada Expedição Siciliana de Atenas. Uma série de desastres levou à destruição das forças atenienses, e Nicias foi executada pelos siracusanos em 413.",
+   "depois": "Em 415 a.C., Nícias foi nomeado comandante da malfadada Expedição Siciliana de Atenas. Uma série de desastres levou à destruição das forças atenienses, e Nícias foi executado pelos siracusanos em 413 a.C.",
+   "motivo": "gênero, forma portuguesa"
+  },
+  {
+   "id": "nicias",
+   "onde": "x/0/0",
+   "antes": "Nicias nasceu em 470 a.C. em Atenas. Sua família rica e escravagista era aristocrática, e aderiu politicamente a princípios conservadores. Ele herdou uma fortuna de seu pai, Nicérato, e tinha interesses consideráveis nas minas de prata de Laurion. Xenofonte escreveu que Nicias possuía mil homens nas minas de prata, a quem emprestou a Sosias, um trácio, para um retorno de um obolo por cabeça diariamente. O historiador Nicholas Hammond comentou que outros escravos teriam trabalhado no serviço doméstico, agricultura, artesanato qualificado, ou como trabalhadores não qualificados.",
+   "depois": "Nícias nasceu em 470 a.C., em Atenas. Sua família, rica e dona de escravos, era aristocrática e politicamente conservadora. Ele herdou uma fortuna do pai, Nicérato, e tinha interesses consideráveis nas minas de prata de Láurio. Xenofonte escreveu que Nícias possuía mil homens nas minas de prata, que alugava a Sósias, um trácio, por um óbolo por cabeça ao dia. O historiador Nicholas Hammond comentou que outros escravos teriam trabalhado no serviço doméstico, na agricultura, no artesanato qualificado ou como trabalhadores não qualificados.",
+   "motivo": "forma portuguesa, redação"
+  },
+  {
+   "id": "nicias",
+   "onde": "f/Nascimento",
+   "antes": "c. 470 BC",
+   "depois": "c. 470 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nicias",
+   "onde": "f/Morte",
+   "antes": "413 BC (aged 56/57)",
+   "depois": "413 a.C. (56 ou 57 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nicias",
+   "onde": "f/Conhecido por",
+   "antes": "Paz de Nicias",
+   "depois": "Paz de Nícias",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "night-must-fall",
+   "onde": "l/1",
+   "antes": "Ela ganhou uma indicação ao Oscar de Melhor Atriz Coadjuvante. Robert Montgomery também recebeu uma indicação ao Oscar de Melhor Ator em um papel principal.",
+   "depois": "Recebeu uma indicação ao Oscar de Melhor Atriz Coadjuvante. Robert Montgomery também foi indicado ao Oscar de Melhor Ator.",
+   "motivo": "redação"
+  },
+  {
+   "id": "night-must-fall",
+   "onde": "l/2",
+   "antes": "Um sucesso crítico, Night Must Fall foi nomeado o melhor filme do ano pelo Conselho Nacional de Revisão. Um remake de 1964 estrelado por Albert Finney não conseguiu atingir o nível de sucesso do filme original.",
+   "depois": "Sucesso de crítica, Night Must Fall foi eleito o melhor filme do ano pelo National Board of Review. Uma refilmagem de 1964, estrelada por Albert Finney, não alcançou o mesmo sucesso do original.",
+   "motivo": "nome traduzido literalmente"
+  },
+  {
+   "id": "night-must-fall",
+   "onde": "x/0/0",
+   "antes": "A polícia arrasta o rio e procura o campo circundante em uma pequena aldeia inglesa pelo corpo da Sra. Shellbrook, uma hóspede do hotel que está desaparecida há dias. As autoridades questionam os moradores da cidade, incluindo aqueles que vivem na casa da idosa Sra. Bramson que finge precisar de uma cadeira de rodas e ameaça demitir sua empregada Dora",
+   "depois": "Numa pequena aldeia inglesa, a polícia vasculha o rio e os campos em volta em busca do corpo da Sra. Shellbrook, hóspede do hotel desaparecida há dias. As autoridades interrogam os moradores, entre eles os que vivem na casa da idosa Sra. Bramson, que finge precisar de cadeira de rodas e ameaça demitir a empregada, Dora,",
+   "motivo": "tradução literal (drag the river)"
+  },
+  {
+   "id": "night-must-fall",
+   "onde": "x/0/0",
+   "antes": "Danny visita Dora, que pede à Sra. Bramson para falar com ele.",
+   "depois": "Danny vai ver Dora, que pede à Sra. Bramson que fale com ele.",
+   "motivo": "redação"
+  },
+  {
+   "id": "niles-welch",
+   "onde": "l/0",
+   "antes": "foi um artista americano na Broadway, e um homem de liderança em uma série de filmes mudos e falantes do início",
+   "depois": "foi um ator americano da Broadway e galã de vários filmes mudos e falados, do início",
+   "motivo": "tradução literal (leading man)"
+  },
+  {
+   "id": "niles-welch",
+   "onde": "x/0/0",
+   "antes": "Nascido em Hartford, Connecticut, depois de se formar na St. Paul's School, Welch estudou na Universidade de Yale e Columbia. Mais tarde, ele se juntou a uma empresa de ações, e de lá visitou os EUA em vaudeville. O primeiro filme em que ele trabalhou foi O Estranho em Cinza com o Eastern Vitagraph Studios.",
+   "depois": "Nascido em Hartford, Connecticut, Welch formou-se na St. Paul's School e depois estudou nas universidades Yale e Columbia. Mais tarde, entrou para uma companhia teatral de repertório e, depois, excursionou pelos Estados Unidos no vaudeville. Seu primeiro filme foi feito nos estúdios da Eastern Vitagraph.",
+   "motivo": "tradução literal (stock company); título traduzido literalmente cortado"
+  },
+  {
+   "id": "niles-welch",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "t",
+   "antes": "Octavia, a Jovem",
+   "depois": "Otávia, a Jovem",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "l/0",
+   "antes": "Octavia, a Jovem (é 11 a.C.) era a irmã mais velha do primeiro imperador romano (Augusto, também conhecido como Otaviano), a meia-irmã de Otavia, o Velho, e a quarta esposa de Marco Antônio. Ela também era a bisavó do Imperador Calígula e da Imperatriz Agripina, a Jovem (que foi imperatriz durante o reinado de Cláudio), avó materna de Cláudio e seu irmão Germanicus, e avó paterna e bisavó materna do Imperador Nero.",
+   "depois": "Otávia, a Jovem (c. 69 – 11 a.C.) era a irmã mais velha do primeiro imperador romano, Augusto (também conhecido como Otaviano), meia-irmã de Otávia, a Velha, e quarta esposa de Marco Antônio. Era também bisavó do imperador Calígula e da imperatriz Agripina, a Jovem (que foi imperatriz durante o reinado de Cláudio), avó materna de Cláudio e de seu irmão Germânico, e avó paterna e bisavó materna do imperador Nero.",
+   "motivo": "lixo (é 11 a.C.), formas portuguesas"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "x/0/0",
+   "antes": "Octavia nasceu por volta de 69 a.C. Irmã de Augusto, Otávia era a única filha nascida do segundo casamento de Caio Otávio com Átia, sobrinha de Júlio César. Octavia nasceu em Nola, atual Itália; seu pai, um governador romano e senador, morreu em 59 a.C. por causas naturais. Sua mãe mais tarde se casou novamente, com o cônsul Lúcio Marcius Philippus. Octavia passou a maior parte de sua infância viajando com seus pais. Marcius era responsável por educar Octavia e seu irmão Otaviano, mais tarde conhecido como Augusto.",
+   "depois": "Otávia nasceu por volta de 69 a.C. Irmã de Augusto, era a única filha do segundo casamento de Caio Otávio com Átia, sobrinha de Júlio César. Nasceu em Nola, na atual Itália; seu pai, governador romano e senador, morreu de causas naturais em 59 a.C. Mais tarde, sua mãe casou-se novamente, com o cônsul Lúcio Márcio Filipo. Otávia passou a maior parte da infância viajando com os pais. Márcio ficou responsável pela educação de Otávia e do irmão, Otaviano, mais tarde conhecido como Augusto.",
+   "motivo": "formas portuguesas, redação"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "f/Nascimento",
+   "antes": "c. 69 BC",
+   "depois": "c. 69 a.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "f/Morte",
+   "antes": "11 BC (aged c. 58)",
+   "depois": "11 a.C. (c. 58 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "octavia-the-younger",
+   "onde": "f/Cônjuge",
+   "antes": "Gaius Claudius Marcellus, Mark Antony",
+   "depois": "Caio Cláudio Marcelo, Marco Antônio",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "octo-mundi-miracula",
+   "onde": "l/0",
+   "antes": "publicadas em 1572 pela gravadora flamenga Philips Galle, baseadas em um conjunto de oito desenhos do pintor holandês Maarten van Heemskerck, com versos em dísticos elegiacs acompanhados escritos por Hadrianus Junius. A fonte primária de Heemskerck foi a Silva de varia lección de Pedro Mexía, de 1540, que observou como as fontes clássicas para as Sete Maravilhas do Mundo Antigo não concordam em uma lista consistente.",
+   "depois": "publicadas em 1572 pelo gravador flamengo Philips Galle, baseadas em um conjunto de oito desenhos do pintor holandês Maarten van Heemskerck e acompanhadas de versos em dísticos elegíacos escritos por Hadrianus Junius. A principal fonte de Heemskerck foi a *Silva de varia lección*, de Pedro Mexía, de 1540, que observava que as fontes clássicas sobre as Sete Maravilhas do Mundo Antigo não chegavam a uma lista única.",
+   "motivo": "gênero, inglês solto"
+  },
+  {
+   "id": "octo-mundi-miracula",
+   "onde": "l/1",
+   "antes": "A série é considerada a primeira representação visual completa conhecida das Sete Maravilhas do Mundo Antigo, e criou a moderna lista canônica de sete maravilhas - a lista específica não existia nas várias fontes clássicas. Apesar de criarem os modernos sete canônicos, as gravuras incluíam um oitavo monumento - o Coliseu - seguindo o auto-retrato de Van Heemskerck com o Coliseu em 1533.",
+   "depois": "A série é considerada a primeira representação visual completa conhecida das Sete Maravilhas do Mundo Antigo e fixou a lista canônica moderna das sete maravilhas, que não existia nessa forma nas várias fontes clássicas. Embora tenham estabelecido as sete maravilhas canônicas modernas, as gravuras incluíam um oitavo monumento, o Coliseu, na linha do autorretrato de Van Heemskerck com o Coliseu, de 1533.",
+   "motivo": "redação"
+  },
+  {
+   "id": "octo-mundi-miracula",
+   "onde": "l/2",
+   "antes": "O historiador de arquitetura Professor Andrew Hopkins da Universidade de L'Aquila escreveu que o Octo Mundi Miraculas \"imagens desses monumentos eram tão visualmente convincentes que se tornaram a lista, semelhante à ordem padronizante das ordens alcançadas por Sebastiano Serlio em 1537, com seu tratado Regole generali di architetura\".",
+   "depois": "O historiador da arquitetura Andrew Hopkins, professor da Universidade de L'Aquila, escreveu que as imagens desses monumentos na *Octo Mundi Miracula* \"eram tão convincentes visualmente que se tornaram a lista, de modo semelhante à padronização das ordens arquitetônicas alcançada por Sebastiano Serlio em 1537, com seu tratado *Regole generali di architetura*\".",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "octo-mundi-miracula",
+   "onde": "x/0/0",
+   "antes": "A série foi publicada durante o Renascimento do Norte, nos Países Baixos Habsburgos, durante os primeiros estados da Revolta Holandesa. Heemskerck tinha sido influenciado por suas viagens a Roma (1532-1536/37), onde estudou ruínas e monumentos da antiguidade clássica. Philips Galle era um gravador e editor, enquanto Adriano Junius era um poeta humanista.",
+   "depois": "A série foi publicada durante o Renascimento nórdico, nos Países Baixos dos Habsburgos, nos primeiros estágios da Revolta Holandesa. Heemskerck tinha sido influenciado por suas viagens a Roma (1532-1536/37), onde estudou ruínas e monumentos da Antiguidade clássica. Philips Galle era gravador e editor, e Hadrianus Junius, poeta humanista.",
+   "motivo": "tradução literal (stages), nome uniforme"
+  },
+  {
+   "id": "of-human-bondage-2",
+   "onde": "l/0",
+   "antes": "e considerado pelos críticos como o filme que fez Bette Davis uma estrela. O roteiro de Lester Cohen é baseado no romance de 1915, \"A escravidão humana\", de W. Somerset Maugham.",
+   "depois": "e considerado pelos críticos o filme que fez de Bette Davis uma estrela. O roteiro de Lester Cohen é baseado no romance *Of Human Bondage* (1915), de W. Somerset Maugham.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "of-human-bondage-2",
+   "onde": "x/0/0",
+   "antes": "O artista Philip Carey é um britânico que estuda pintura em Paris há quatro anos. O professor de arte diz que seu trabalho não tem talento, então ele retorna a Londres para se tornar um médico, mas seu mau humor e dúvida crônica dificultam o acompanhamento de seus trabalhos escolares.",
+   "depois": "Philip Carey, um artista britânico, estuda pintura em Paris há quatro anos. Quando o professor diz que falta talento a seu trabalho, ele volta a Londres para estudar medicina, mas o mau humor e a insegurança crônica atrapalham seus estudos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "of-human-bondage-2",
+   "onde": "x/1/0",
+   "antes": "Em 1932, o diretor Michael Curtiz mostrou a Cromwell uma cópia de seu filme recém-concluído A Cabine no Algodão porque Cromwell estava interessado em lançar seu principal homem, Richard Barthelmess, em um projeto que ele estava preparando. Em vez de Barthelmess, a atenção de Cromwell foi atraída por Bette Davis, cujo retrato de uma mulher fatal trouxe à mente a garçonete Mildred no romance de 1915 de W. Somerset Maugham, de A Bondagem Humana. Cromwell sabia que o produtor Pandro S. Berman tinha comprado os direitos da história de Maugham para Leslie Howard e quando ele sugeriu Davis seria o co-estrela perfeito, Berman concordou. Maugham também apoiou seu papel.",
+   "depois": "Em 1932, o diretor Michael Curtiz mostrou a Cromwell uma cópia de seu filme recém-concluído, *The Cabin in the Cotton*, porque Cromwell pensava em escalar o protagonista, Richard Barthelmess, para um projeto que estava preparando. Em vez de Barthelmess, quem chamou a atenção de Cromwell foi Bette Davis, cuja interpretação de uma sedutora lhe lembrou a garçonete Mildred do romance *Of Human Bondage* (1915), de W. Somerset Maugham. Cromwell sabia que o produtor Pandro S. Berman tinha comprado os direitos da obra de Maugham para Leslie Howard; quando sugeriu que Davis seria a parceira ideal, Berman concordou. Maugham também apoiou a escolha dela.",
+   "motivo": "títulos traduzidos literalmente, frase truncada"
+  },
+  {
+   "id": "of-human-bondage-2",
+   "onde": "f/Elenco",
+   "antes": "Leslie Howard Bette Davis Frances Dee",
+   "depois": "Leslie Howard, Bette Davis, Frances Dee",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ogata-kenzan",
+   "onde": "l/0",
+   "antes": "Originalmente, era um oleiro japonês do período Edo, pintor e calígrafo. Ele também era conhecido pelos pseudônimos Shisui, Shokosai, Shuseido, Tōin e Shinshō. Ele está associado com Kyō ware e Kiyomizu ware.",
+   "depois": "Ogata Kenzan foi um ceramista, pintor e calígrafo japonês do período Edo. Também era conhecido pelos pseudônimos Shisui, Shokosai, Shuseido, Tōin e Shinshō. Está associado à cerâmica de Kyoto (Kyō-yaki) e à de Kiyomizu (Kiyomizu-yaki).",
+   "motivo": "frase sem sujeito, inglês solto"
+  },
+  {
+   "id": "ogata-kenzan",
+   "onde": "x/0/0",
+   "antes": "Ogata Kenzan era o terceiro filho nascido em uma rica família de comerciantes de quimono em Kyoto. A loja da família, a Kariganeya, foi patrocinada por Oeyo, a esposa de Tokugawa Hidetada, e Tokugawa Masako. Seu pai era Ogata Sōken (1621-1687), calígrafo e patrono de Noh. Seu irmão mais velho era o pintor Ogata Kōrin (1658-1716). Após a morte de seu pai, o mais velho dos irmãos Ogata assumiu o Kariganeya, permitindo que Kenzan e Kōrin desfrutassem de sua herança e buscassem cerâmica e pintura. Desde tenra idade, Ogata recebeu lições de cerâmica de Koho e Rakuichi, netos de Hon'ami Kōetsu.",
+   "depois": "Ogata Kenzan era o terceiro filho de uma rica família de comerciantes de quimonos de Kyoto. A loja da família, a Kariganeya, tinha entre suas clientes Oeyo, esposa de Tokugawa Hidetada, e Tokugawa Masako. Seu pai era Ogata Sōken (1621-1687), calígrafo e mecenas do teatro nô. Seu irmão mais velho era o pintor Ogata Kōrin (1658-1716). Com a morte do pai, o mais velho dos irmãos Ogata assumiu a Kariganeya, o que permitiu a Kenzan e Kōrin viver da herança e se dedicar à cerâmica e à pintura. Desde cedo, Ogata teve aulas de cerâmica com Koho e Rakuichi, netos de Hon'ami Kōetsu.",
+   "motivo": "tradução literal (patronized = clientela)"
+  },
+  {
+   "id": "ogata-kenzan",
+   "onde": "x/0/1",
+   "antes": "Em 1689, Ogata estabeleceu o salão Shuseidō ao sul de Ninna-ji. Ogata estudou com o oleiro Nonomura Ninsei, cujo forno Omuru estava localizado no portão da frente de Ninna-ji. Em 1699, Kugyō Nijō Tsunahira forneceu a Ogata uma vila de montanha em Ukyō-ku, Kyoto, onde Kenzan estabeleceu seu próprio forno. Em 1731, Kenzan foi convidado pelo Príncipe Imperial Claustro Rinnojinomiya Kinkan para se mudar para Edo, onde passou o resto de sua vida. Ele morreu aos 81 anos.",
+   "depois": "Em 1689, Ogata fundou o ateliê Shuseidō ao sul do templo Ninna-ji. Estudou com o ceramista Nonomura Ninsei, cujo forno, o Omuro, ficava diante do portão principal do Ninna-ji. Em 1699, o nobre da corte (kugyō) Nijō Tsunahira cedeu a Ogata uma casa nas montanhas em Ukyō-ku, Kyoto, onde Kenzan instalou seu próprio forno. Em 1731, Kenzan foi convidado pelo príncipe imperial e monge Rinnojinomiya Kinkan a se mudar para Edo, onde passou o resto da vida. Morreu aos 81 anos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ogata-kenzan",
+   "onde": "f/Local da morte",
+   "antes": "Edo (agora Tóquio), Japão",
+   "depois": "Edo (atual Tóquio), Japão",
+   "motivo": "redação"
+  },
+  {
+   "id": "ogata-kenzan",
+   "onde": "f/Obras notáveis",
+   "antes": "Outono Ivy, neve cheia de Pine Boughs",
+   "depois": "Hera de outono; Ramos de pinheiro cobertos de neve",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "on-the-beach",
+   "onde": "l/0",
+   "antes": "que retrata o rescaldo de uma guerra nuclear. Ao contrário do romance, ninguém é atribuído a culpa por começar a guerra, que atribui a aniquilação global ao medo, agravada por acidente ou julgamento errado. O filme recebeu críticas mistas dos críticos.",
+   "depois": "que retrata as consequências de uma guerra nuclear. Ao contrário do romance, o filme não culpa ninguém por começar a guerra e atribui a aniquilação global ao medo, agravado por acidentes ou erros de julgamento. O filme recebeu críticas mistas.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "on-the-beach",
+   "onde": "l/1",
+   "antes": "O filme foi indicado para vários prêmios, inclusive no Oscar por edição e pontuação de filmes. Foi premiado com um Prêmio Blue Ribbon japonês e um \"Prêmio das Nações Unidas\" no British Academy Film Awards. A pontuação de Ernest Gold ganhou o Globo de Ouro de 1960.",
+   "depois": "O filme recebeu várias indicações a prêmios, entre elas ao Oscar de montagem e de trilha sonora. Ganhou o prêmio japonês Blue Ribbon e o Prêmio das Nações Unidas do BAFTA. A trilha sonora de Ernest Gold ganhou o Globo de Ouro de 1960.",
+   "motivo": "tradução literal (score = trilha sonora)"
+  },
+  {
+   "id": "on-the-beach",
+   "onde": "x/0/0",
+   "antes": "No ano futuro de 1964, a Terceira Guerra Mundial devastou o Hemisfério Norte, matando todos os humanos lá. A precipitação da bomba de cobalto é elevada comparada à das bombas atômicas e bombas de hidrogênio. As correntes de ar estão lentamente carregando as consequências para o Hemisfério Sul, onde Melbourne, Austrália, será a última grande cidade da Terra a perecer.",
+   "depois": "Em 1964, então um ano futuro, a Terceira Guerra Mundial devastou o Hemisfério Norte, matando todos os seus habitantes. A precipitação radioativa das bombas de cobalto é muito maior que a das bombas atômicas e de hidrogênio. As correntes de ar levam lentamente a precipitação radioativa para o Hemisfério Sul, onde Melbourne, na Austrália, será a última grande cidade da Terra a perecer.",
+   "motivo": "tradução literal (fallout)"
+  },
+  {
+   "id": "on-the-beach",
+   "onde": "f/Elenco",
+   "antes": "Gregory Peck Ava Gardner Fred Astaire Anthony Perkins Donna Anderson",
+   "depois": "Gregory Peck, Ava Gardner, Fred Astaire, Anthony Perkins, Donna Anderson",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "on-the-beach",
+   "onde": "f/Estúdio",
+   "antes": "Lomitas Productions Inc. Spinel Entertainment",
+   "depois": "Lomitas Productions Inc., Spinel Entertainment",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "one-eyed-jacks",
+   "onde": "l/0",
+   "antes": "Jacks de Olho Único é um filme americano de 1961 dirigido por Marlon Brando em seu único crédito de direção, e estrelado por Brando, Karl Malden, Katy Jurado, Ben Johnson e Pina Pellicer. Brando retrata um bandido buscando vingança contra seu ex-mentor que o traiu.",
+   "depois": "*One-Eyed Jacks* é um filme americano de 1961, o único dirigido por Marlon Brando, estrelado por Brando, Karl Malden, Katy Jurado, Ben Johnson e Pina Pellicer. Brando interpreta um bandido que busca vingança contra o ex-mentor que o traiu.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "one-eyed-jacks",
+   "onde": "l/1",
+   "antes": "Baseado no romance de 1956 The Authentic Death of Hendry Jones, Jacks de Olho Único teve uma produção difícil marcada por confrontos entre Brando e vários roteiristas e diretores (incluindo Stanley Kubrick), eventualmente assumindo como diretor. A fotografia principal durou o dobro dos três meses planejados, e passou por cima do orçamento. Este foi o último filme filmado no formato VistaVision até O Brutalista em 2024 e o último filme projetado no formato até Uma Batalha Depois da Outra em 2025.",
+   "depois": "Baseado no romance de 1956 *The Authentic Death of Hendry Jones*, *One-Eyed Jacks* teve uma produção difícil, marcada por confrontos entre Brando e vários roteiristas e diretores (entre eles Stanley Kubrick); Brando acabou assumindo a direção. As filmagens duraram o dobro dos três meses previstos e estouraram o orçamento. Foi o último filme rodado em VistaVision até *O Brutalista*, de 2024, e o último exibido nesse formato até *One Battle After Another*, de 2025.",
+   "motivo": "título traduzido literalmente, eventualmente"
+  },
+  {
+   "id": "one-eyed-jacks",
+   "onde": "l/2",
+   "antes": "Jacks de Olho Único foi lançado pela Paramount Pictures em 30 de março de 1961. Recebeu críticas mistas e foi uma decepção comercial, embora sua reputação tenha crescido ao longo das décadas seguintes. Foi indicado ao Oscar de Melhor Fotografia, Color, e Brando foi indicado ao prêmio Directors Guild of America. Também ganhou a Golden Shell no Festival Internacional de Cinema de San Sebastián de 1961, com Pina Pellicer ganhando como Melhor Atriz.",
+   "depois": "*One-Eyed Jacks* foi lançado pela Paramount Pictures em 30 de março de 1961. Recebeu críticas mistas e foi uma decepção comercial, embora sua reputação tenha crescido nas décadas seguintes. Foi indicado ao Oscar de Melhor Fotografia em Cores, e Brando foi indicado ao prêmio do Directors Guild of America. Também ganhou a Concha de Ouro no Festival Internacional de Cinema de San Sebastián de 1961, onde Pina Pellicer recebeu o prêmio de Melhor Atriz.",
+   "motivo": "título traduzido literalmente, inglês solto"
+  },
+  {
+   "id": "one-eyed-jacks",
+   "onde": "f/Idioma",
+   "antes": "Inglês Espanhol",
+   "depois": "Inglês, espanhol",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "onslow-stevens",
+   "onde": "x/0/0",
+   "antes": "Stevens nasceu em Onslow Ford Stevenson, em Los Angeles, Califórnia, filho do ator britânico Houseley Stevenson.",
+   "depois": "Nascido Onslow Ford Stevenson em Los Angeles, Califórnia, Stevens era filho do ator britânico Houseley Stevenson.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "onslow-stevens",
+   "onde": "x/1/0",
+   "antes": "Stevens se envolveu em uma apresentação em 1926 na Pasadena Community Playhouse, onde toda a sua família trabalhava como artistas,",
+   "depois": "Stevens participou de uma montagem em 1926 na Pasadena Community Playhouse, onde toda a sua família trabalhava como atores,",
+   "motivo": "redação"
+  },
+  {
+   "id": "onslow-stevens",
+   "onde": "x/1/1",
+   "antes": "Sua estréia na Broadway veio em Stage Door (1936). Ele se apresentou em mais de 80 filmes, inicialmente como ator principal, mas principalmente em papéis de personagens mais tarde em sua carreira.",
+   "depois": "Sua estreia na Broadway foi em Stage Door (1936). Atuou em mais de 80 filmes, primeiro como protagonista e, mais adiante na carreira, sobretudo em papéis secundários.",
+   "motivo": "grafia, tradução literal (character roles)"
+  },
+  {
+   "id": "onslow-stevens",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "onslow-stevens",
+   "onde": "x/2/1",
+   "antes": "Ele passou os últimos anos de sua vida em um asilo em Van Nuys, Los Angeles, Califórnia, onde, de acordo com sua esposa, ele foi abusado por seus colegas residentes e que sua morte não foi nem por causas naturais nem por acidente. Ele morreu de pneumonia depois de sofrer um quadril quebrado em 1977, aos 74 anos. Seu enterro estava em uma sepultura não marcada localizada no Cemitério do Parque Memorial Valhalla, em North Hollywood, Califórnia.",
+   "depois": "Ele passou os últimos anos de vida em uma casa de repouso em Van Nuys, Los Angeles, Califórnia, onde, segundo sua esposa, sofreu maus-tratos de outros internos; ela afirmou que a morte dele não se deveu a causas naturais nem a acidente. Morreu de pneumonia depois de fraturar o quadril, em 1977, aos 74 anos. Foi sepultado em uma cova sem identificação no Valhalla Memorial Park Cemetery, em North Hollywood, Califórnia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "oscar-apfel",
+   "onde": "l/0",
+   "antes": "Ele apareceu em mais de 160 filmes",
+   "depois": "Atuou em mais de 160 filmes",
+   "motivo": "redação"
+  },
+  {
+   "id": "oscar-apfel",
+   "onde": "x/0/0",
+   "antes": "Depois de vários anos no comércio, ele decidiu adotar o palco como profissão. Ele garantiu seu primeiro compromisso profissional em 1900, em sua cidade natal. Ele subiu rapidamente e logo ocupou um cargo como diretor e produtor, e foi na época notado como sendo o diretor de palco mais jovem da América. Ele passou 11 anos no palco na Broadway, e depois se juntou à Edison Manufacturing Company.",
+   "depois": "Depois de vários anos no comércio, decidiu fazer do teatro sua profissão. Conseguiu seu primeiro contrato profissional em 1900, em sua cidade natal. Subiu rapidamente, logo passou a trabalhar como diretor e produtor e, na época, foi apontado como o diretor de teatro mais jovem dos Estados Unidos. Passou 11 anos nos palcos da Broadway e depois entrou para a Edison Manufacturing Company.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "oscar-apfel",
+   "onde": "x/0/0",
+   "antes": "Ele também fez um trabalho experimental no laboratório de Edison em Orange, nos dispositivos da Edison Talking Pictures.",
+   "depois": "Também fez trabalhos experimentais com os aparelhos de cinema falado de Edison (Edison Talking Pictures), no laboratório de Edison em Orange.",
+   "motivo": "redação"
+  },
+  {
+   "id": "otis-harlan",
+   "onde": "l/0",
+   "antes": "Ele expressou Happy, um dos Sete Anões no filme de animação da Disney Branca de Neve e os Sete Anões. Isso fez dele o ator mais antigo a aparecer em um filme da Disney e um dos mais antigos atores de voz americanos conhecidos.",
+   "depois": "Deu voz a Feliz, um dos Sete Anões do filme de animação da Disney Branca de Neve e os Sete Anões. Isso faz dele o ator nascido há mais tempo a participar de um filme da Disney e um dos dubladores americanos mais antigos de que se tem notícia.",
+   "motivo": "tradução literal (voiced)"
+  },
+  {
+   "id": "otis-harlan",
+   "onde": "x/0/0",
+   "antes": "Harlan era o tio do líder da era do cinema mudo, Kenneth Harlan.",
+   "depois": "Harlan era tio de Kenneth Harlan, galã da era do cinema mudo.",
+   "motivo": "tradução literal (leading man)"
+  },
+  {
+   "id": "otis-harlan",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "otis-harlan",
+   "onde": "x/1/0",
+   "antes": "Harlan casou com Nellie Harvey em Camden, Nova Jersey e teve uma filha chamada Marion.",
+   "depois": "Harlan casou-se com Nellie Harvey em Camden, Nova Jersey, e teve uma filha, Marion.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nan-grey",
+   "onde": "x/3/0",
+   "antes": "Grey casou com Jack Westrope, jóquei do U.S. Racing Hall of Fame,",
+   "depois": "Grey casou-se com Jack Westrope, jóquei que está no Hall da Fama das corridas de cavalos dos Estados Unidos,",
+   "motivo": "inglês solto"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "monsieur-verdoux",
+  "monte-hale",
+  "moonrise",
+  "mount-parnassus",
+  "move-over-darling",
+  "my-cousin-rachel",
+  "mysterious-doctor-satan",
+  "nan-grey",
+  "nancy-carroll",
+  "nat-pendleton",
+  "natalia-goncharova",
+  "national-velvet",
+  "ned-sparks",
+  "nicias",
+  "night-must-fall",
+  "niles-welch",
+  "octavia-the-younger",
+  "octo-mundi-miracula",
+  "of-human-bondage-2",
+  "ogata-kenzan",
+  "on-the-beach",
+  "one-eyed-jacks",
+  "onslow-stevens",
+  "oscar-apfel",
+  "otis-harlan"
+ ]
+}

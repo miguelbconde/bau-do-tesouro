@@ -1,0 +1,928 @@
+{
+ "edicoes": [
+  {
+   "id": "edna-purviance",
+   "onde": "l/0",
+   "antes": "Ela foi a principal dama em muitos dos primeiros filmes de Charlie Chaplin e em oito anos, ela apareceu",
+   "depois": "Foi a protagonista feminina de muitos dos primeiros filmes de Charlie Chaplin; em oito anos, apareceu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edna-purviance",
+   "onde": "x/0/0",
+   "antes": "para a imigrante inglesa Louisa Wright Davey e vintner americana para os campos de mineração ocidentais Madison (Matt) Gates Purviance.",
+   "depois": "filha da imigrante inglesa Louisa Wright Davey e de Madison (Matt) Gates Purviance, americano que vendia vinho nos campos de mineração do Oeste.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "edna-purviance",
+   "onde": "x/0/0",
+   "antes": "Crescendo, Purviance era um pianista talentoso.",
+   "depois": "Na juventude, Purviance era uma pianista talentosa.",
+   "motivo": "gênero e tradução"
+  },
+  {
+   "id": "edna-purviance",
+   "onde": "x/1/h",
+   "antes": "1927-1958: aposentadoria e anos mais tarde",
+   "depois": "1927–1958: aposentadoria e últimos anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edna-purviance",
+   "onde": "x/1/0",
+   "antes": "Por mais de 30 anos depois, Edna Purviance viveu tranquilamente fora de Hollywood. Purviance casou com John Squire, um piloto da Pan-American Airlines, em 1938. Eles permaneceram casados até sua morte em 1945.",
+   "depois": "Nos mais de 30 anos seguintes, Edna Purviance viveu tranquilamente, longe de Hollywood. Em 1938, casou-se com John Squire, piloto da Pan-American Airlines. Ficaram casados até a morte dele, em 1945.",
+   "motivo": "redação e ambiguidade"
+  },
+  {
+   "id": "edward-dillon",
+   "onde": "l/0",
+   "antes": "(ou 1879 ou 1882 - 11 de julho de 1933) foi um ator, diretor e roteirista americano da era silenciosa.",
+   "depois": "(1879 ou 1882 – 11 de julho de 1933) foi um ator, diretor e roteirista americano da era do cinema mudo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "edward-dillon",
+   "onde": "x/0/h",
+   "antes": "Vida precoce e pessoal.",
+   "depois": "Primeiros anos e vida pessoal",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edward-dillon",
+   "onde": "x/0/0",
+   "antes": "e depois se listou como viúva em vez de divorciada.",
+   "depois": "e depois passou a se declarar viúva, e não divorciada.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-dillon",
+   "onde": "x/1/0",
+   "antes": "O Edwin/Dillon Show (15 de janeiro de 1928 - 13 de julho de 1928) (Distribuído por KSTP St. Paul e The Film Booking Offices of America)",
+   "depois": "*The Edwin/Dillon Show* (15 de janeiro a 13 de julho de 1928), distribuído pela KSTP, de St. Paul, e pela Film Booking Offices of America.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-f-cline",
+   "onde": "x/0/0",
+   "antes": "Embora ele tenha trabalhado principalmente em comédia, Cline dirigiu alguns melodramas e o musical Leathernecking (1930), estreia",
+   "depois": "Embora tenha trabalhado principalmente com comédia, Cline dirigiu alguns melodramas e o musical *Leathernecking* (1930), filme de estreia",
+   "motivo": "redação"
+  },
+  {
+   "id": "elinor-fair",
+   "onde": "x/0/0",
+   "antes": "filho de Harry Joseph Crowe",
+   "depois": "filha de Harry Joseph Crowe",
+   "motivo": "gênero"
+  },
+  {
+   "id": "elinor-fair",
+   "onde": "x/0/0",
+   "antes": "Seu irmão mais velho Donald morreu em 1904, apenas quatro meses antes de seu terceiro aniversário.",
+   "depois": "Seu irmão mais velho, Donald, morreu em 1904, apenas quatro meses antes de completar três anos.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "elinor-fair",
+   "onde": "x/1/0",
+   "antes": "Fair fugiu e casou com o ator William Boyd em Santa Ana",
+   "depois": "Fair fugiu para se casar com o ator William Boyd em Santa Ana",
+   "motivo": "redação"
+  },
+  {
+   "id": "elinor-fair",
+   "onde": "x/1/0",
+   "antes": "A proposta de Boyd era única - enquanto filmava uma cena para o filme de DeMille The Volga Boatman (1926), o personagem de Boyd professa seu amor pelo personagem de Fair. No entanto, o que o público não sabia (devido ao Volga Boatman ser um filme mudo) era que Boyd estava realmente propondo real, e que Fair aceitava no caráter e na vida real.",
+   "depois": "O pedido de casamento de Boyd foi singular: durante a filmagem de uma cena de *The Volga Boatman* (1926), de DeMille, o personagem de Boyd declara seu amor à personagem de Fair. O que o público não sabia (por ser um filme mudo) era que Boyd fazia ali um pedido de casamento de verdade, e que Fair aceitou, na cena e na vida real.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "elinor-fair",
+   "onde": "f/Cônjuge",
+   "antes": "? Martin",
+   "depois": "Martin (prenome desconhecido)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "l/0",
+   "antes": "16 de abril de 1755 Paris",
+   "depois": "16 de abril de 1755 – Paris",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "l/1",
+   "antes": "Seu estilo artístico é geralmente considerado parte do rescaldo de Rococó com elementos de um estilo neoclássico adotado. Seu assunto e paleta de cores podem ser classificados como Rococó",
+   "depois": "Seu estilo é geralmente considerado parte da fase final do Rococó, com elementos do estilo neoclássico. Seus temas e sua paleta de cores podem ser classificados como rococós",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "l/1",
+   "antes": "Vigée Le Brun criou um nome para si mesma na sociedade Ancien Régime, servindo como pintora de retratos para Marie Antoinette. Ela gostava do patrocínio",
+   "depois": "Vigée Le Brun fez nome na sociedade do Antigo Regime como retratista de Maria Antonieta. Gozou do patrocínio",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "l/1",
+   "antes": "comparando-a com flamengo (nomeadamente Rubens) e os velhos mestres holandeses.",
+   "depois": "comparando-a aos velhos mestres flamengos (sobretudo Rubens) e holandeses.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "l/2",
+   "antes": "Seu habitus pessoal era caracterizado por uma alta sensibilidade ao som, visão e cheiro. Entre 1835 e 1837, quando Vigée Le Brun tinha 80 anos, com a ajuda de suas sobrinhas Caroline Rivière e, publicou suas memórias em três volumes (Souvenirs), alguns dos quais estão em formato epistolar. Eles também contêm muitos retratos de caneta, bem como conselhos para jovens retratistas.",
+   "depois": "Era muito sensível a sons, imagens e cheiros. Entre 1835 e 1837, já com 80 anos, Vigée Le Brun publicou, com a ajuda das sobrinhas (uma delas, Caroline Rivière), suas memórias em três volumes (*Souvenirs*), em parte escritas em forma de cartas. Elas trazem também muitos retratos em palavras de pessoas que conheceu, além de conselhos para jovens retratistas.",
+   "motivo": "nome faltando e tradução literal"
+  },
+  {
+   "id": "elisabeth-vigee-le-brun",
+   "onde": "f/Movimento",
+   "antes": "Alto Rococó Neoclassicismo",
+   "depois": "Alto Rococó, Neoclassicismo",
+   "motivo": "separação"
+  },
+  {
+   "id": "elissa-landi",
+   "onde": "l/0",
+   "antes": "6 de dezembro de 1904 21 de outubro de 1948) foi uma atriz austríaca-americana",
+   "depois": "6 de dezembro de 1904 – 21 de outubro de 1948) foi uma atriz austro-americana",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "elissa-landi",
+   "onde": "l/0",
+   "antes": "Ela \"reivindica a descendência da imperatriz Isabel da Áustria-Hungria\", e foi conhecida por sua suposta influência aristocrática.",
+   "depois": "Dizia descender da imperatriz Isabel da Áustria-Hungria e ficou conhecida por sua suposta origem aristocrática.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elissa-landi",
+   "onde": "x/0/0",
+   "antes": "filho de Richard Kühnelt",
+   "depois": "filha de Richard Kühnelt",
+   "motivo": "gênero"
+  },
+  {
+   "id": "elke-sommer",
+   "onde": "l/0",
+   "antes": "Agatha Christie's And Then There Were None (1974), e a série britânica Carry On em Carry On Behind (1975).",
+   "depois": "*And Then There Were None* (1974), adaptação de Agatha Christie, e *Carry On Behind* (1975), da série britânica *Carry On*.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "elke-sommer",
+   "onde": "x/0/0",
+   "antes": "é Descoberta é Sommer foi visto pelo diretor Vittorio De Sica durante as férias na Itália.",
+   "depois": "Sommer foi descoberta pelo diretor Vittorio De Sica durante férias na Itália.",
+   "motivo": "lixo e gênero"
+  },
+  {
+   "id": "elke-sommer",
+   "onde": "x/0/0",
+   "antes": "Sommer tornou-se uma das garotas mais populares da época, posando para pictóricas em setembro de 1964 e dezembro de 1967, edições da revista Playboy.",
+   "depois": "Sommer tornou-se uma das pin-ups mais populares da época e posou para ensaios fotográficos nas edições de setembro de 1964 e dezembro de 1967 da revista Playboy.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "elke-sommer",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ella-raines",
+   "onde": "l/0",
+   "antes": "Descrito como \"sultário\" e \"misterioso\", a estrela de olhos verdes aparecia frequentemente em filmes de crime e filmes noir",
+   "depois": "Descrita como \"sensual\" e \"misteriosa\", a estrela de olhos verdes aparecia frequentemente em filmes policiais e filmes noir",
+   "motivo": "gênero e termo inexistente"
+  },
+  {
+   "id": "ella-raines",
+   "onde": "l/1",
+   "antes": "Entre os principais homens com quem ela estrelou estavam",
+   "depois": "Entre os galãs com quem contracenou estavam",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ella-raines",
+   "onde": "l/1",
+   "antes": "ela se virou para a televisão. Seu segundo casamento foi com Robin Olds, um piloto de caça tripla-ace da Força Aérea dos EUA",
+   "depois": "ela se voltou para a televisão. Seu segundo casamento foi com Robin Olds, piloto de caça da Força Aérea dos EUA três vezes ás (triple ace)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ella-raines",
+   "onde": "l/2",
+   "antes": "Raines apareceu como uma garota de pin-up nos dias 2 e 16 de junho de 1944, edições da revista GI Yank, e na capa da revista Life duas vezes, em 1944 por seu trabalho em Phantom Lady, e em 1947 pela Brute Force.",
+   "depois": "Raines foi pin-up nas edições de 2 e 16 de junho de 1944 da revista militar *Yank* e saiu duas vezes na capa da revista Life: em 1944, por seu trabalho em *Phantom Lady*, e em 1947, por *Brute Force*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/0",
+   "antes": "Gilloooly",
+   "depois": "Gillooly",
+   "motivo": "erro de digitação"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/0",
+   "antes": "ela é a beneficiária de inúmeros prêmios, incluindo um Oscar, um Tony Award e dois Primetime Emmy Awards. Burstyn é um dos poucos artistas a alcançar a \"Triple Crown of Acting\".",
+   "depois": "recebeu inúmeros prêmios, entre eles um Oscar, um Tony e dois Emmys do Primetime. Burstyn é uma das poucas artistas a conquistar a chamada \"Tríplice Coroa da Atuação\".",
+   "motivo": "tradução e gênero"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/1",
+   "antes": "Burstyn fez sua estréia na Broadway em Fair Game em 1957, antes de ganhar o Tony Award de Melhor Atriz em uma peça para o mesmo tempo, no próximo ano (1975). Ela ganhou o Oscar de Melhor Atriz por seu papel como a viúva Alice Hyatt no drama romântico de Martin Scorsese Alice não vive mais aqui (1974).",
+   "depois": "Burstyn estreou na Broadway em *Fair Game*, em 1957, e depois ganhou o Tony de Melhor Atriz em Peça por *Same Time, Next Year* (1975). Ganhou o Oscar de Melhor Atriz pelo papel da viúva Alice Hyatt no drama romântico de Martin Scorsese *Alice Doesn't Live Here Anymore* (1974).",
+   "motivo": "frase sem sentido; título traduzido ao pé da letra"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/1",
+   "antes": "Harry e Tonto (1974), Como Fazer um Quilt Americano (1995), Segredos Divinos da Irmandade Ya-Ya (2002), W. (2008), Interstellar (2014), A Era de Adaline (2015), e Peças de uma Mulher (2020).",
+   "depois": "*Harry and Tonto* (1974), *How to Make an American Quilt* (1995), *Divine Secrets of the Ya-Ya Sisterhood* (2002), *W.* (2008), *Interstellar* (2014), *The Age of Adaline* (2015) e *Pieces of a Woman* (2020).",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/2",
+   "antes": "Ela ganhou o Primetime Emmy Awards por seu papel como convidada no drama policial da NBC Law & Order: Special Victims Unit (2009), e por seu papel de apoio na minissérie política da USA Network Political Animals (2013).",
+   "depois": "Ganhou os dois Emmys por sua participação especial no drama policial da NBC *Law & Order: Special Victims Unit* (2009) e por seu papel coadjuvante na minissérie política *Political Animals*, da USA Network (2013).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/2",
+   "antes": "Sra. Harris (2005)",
+   "depois": "*Mrs. Harris* (2005)",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "ellen-burstyn",
+   "onde": "l/2",
+   "antes": "Desde 2000, ela é co-presidente do Actors Studio, uma escola de teatro em Nova York. Em 2013, ela foi introduzida no",
+   "depois": "Desde 2000, é copresidente do Actors Studio, escola de teatro de Nova York. Em 2013, foi incluída no",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "elliott-nugent",
+   "onde": "l/0",
+   "antes": "J. C. Nugent era o pai dele.",
+   "depois": "Era filho de J. C. Nugent.",
+   "motivo": "redação"
+  },
+  {
+   "id": "elliott-nugent",
+   "onde": "x/0/0",
+   "antes": "Ele fez a transição de filme mudo para filme sonoro. Dirigiu O Gato e a Canária (1939), estrelado por Bob Hope e Paulette Goddard. Ele também dirigiu os filmes de Hope Never Say Die (1939) e My Favorite Brunette (1947).",
+   "depois": "Fez a transição do cinema mudo para o sonoro. Dirigiu *The Cat and the Canary* (1939), estrelado por Bob Hope e Paulette Goddard, e também os filmes de Hope *Never Say Die* (1939) e *My Favorite Brunette* (1947).",
+   "motivo": "redação; título traduzido"
+  },
+  {
+   "id": "elliott-nugent",
+   "onde": "f/Morte",
+   "antes": "(aged 83)",
+   "depois": "(83 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "elliott-nugent",
+   "onde": "f/Cônjuge",
+   "antes": "(1921–1980; his death)",
+   "depois": "(1921–1980, morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "empedocles",
+   "onde": "l/0",
+   "antes": "Empédocles (444-443 a.C.) foi um filósofo grego pré-socrático e um cidadão nativo de Akragas",
+   "depois": "Empédocles (c. 494 – c. 434 a.C.; em atividade por volta de 444–443 a.C.) foi um filósofo grego pré-socrático, natural de Akragas",
+   "motivo": "datas enganosas"
+  },
+  {
+   "id": "empedocles",
+   "onde": "l/0",
+   "antes": "forças que ele chamou de Amor e Luta",
+   "depois": "forças que chamou de Amor e Discórdia",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "empedocles",
+   "onde": "l/1",
+   "antes": "Empédocles desafiou a prática de sacrifício de animais e matar animais para comida.",
+   "depois": "Empédocles condenou o sacrifício de animais e a matança de animais para alimentação.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "empedocles",
+   "onde": "l/1",
+   "antes": "idéias em verso. Alguns de seus trabalhos sobrevivem, mais do que qualquer outro filósofo pré-socrático. A morte de Empédocles foi mitologizada por escritores antigos, e tem sido objeto de uma série de tratamentos literários.",
+   "depois": "ideias em verso. Restou mais de sua obra do que da de qualquer outro filósofo pré-socrático. A morte de Empédocles foi envolta em lendas por escritores antigos e já foi tema de várias obras literárias.",
+   "motivo": "redação"
+  },
+  {
+   "id": "empedocles",
+   "onde": "l/2",
+   "antes": "Galen o considerava",
+   "depois": "Galeno o considerava",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "empedocles",
+   "onde": "x/0/0",
+   "antes": "relatos antigos de sua vida conflitam com os detalhes exatos. No entanto, eles concordam que ele nasceu no início do século V aC na cidade grega de Akragas na Magna Grécia, atual Sicília. Estudiosos modernos acreditam que a precisão dos relatos de que ele veio de uma família rica e nobre e que seu avô, também chamado Empédocles, tinha ganhado uma vitória na corrida de cavalos em Olímpia na 71a Olimpíada (496-495 a.C.).",
+   "depois": "os relatos antigos sobre sua vida divergem nos detalhes. Todos concordam, porém, que ele nasceu no início do século 5 a.C. na cidade grega de Akragas, na Magna Grécia, na atual Sicília. Estudiosos modernos consideram exatos os relatos de que ele vinha de uma família rica e nobre e de que seu avô, também chamado Empédocles, venceu a corrida de cavalos em Olímpia na 71ª Olimpíada (496–495 a.C.).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "empedocles",
+   "onde": "f/Nascimento",
+   "antes": "c. 494 BC",
+   "depois": "c. 494 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "empedocles",
+   "onde": "f/Morte",
+   "antes": "c. 434 BC",
+   "depois": "c. 434 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "eta",
+   "onde": "l/0",
+   "antes": "Eta (parte superior, minúscula; Êta ou ita) é a sétima letra do alfabeto grego, representando a vogal fechada, não arredondada. Originalmente denotando a fricativa glotal sem voz, na maioria dos dialetos do grego antigo, seu valor sonoro no dialeto clássico do ático era uma vogal longa e aberta, que mais tarde foi elevada ao grego helenístico, um processo",
+   "depois": "Eta (maiúscula Η, minúscula η; êta ou ita) é a sétima letra do alfabeto grego e representa a vogal anterior fechada não arredondada (/i/). Originalmente indicava a fricativa glotal surda (/h/) na maioria dos dialetos do grego antigo; no dialeto ático clássico, seu valor era uma vogal anterior longa e semiaberta, que mais tarde, no grego helenístico, se fechou em /i/, processo",
+   "motivo": "símbolos perdidos e tradução literal"
+  },
+  {
+   "id": "eta",
+   "onde": "l/1",
+   "antes": "No antigo sistema de números ático (números herodianos ou acrofônicos), o número 100 era representado por \"\", porque era a inicial da antiga ortografia de \"cem\".",
+   "depois": "No antigo sistema numérico ático (numerais herodianos ou acrofônicos), o número 100 era representado por \"Η\", por ser a inicial da antiga grafia da palavra \"cem\".",
+   "motivo": "símbolo perdido"
+  },
+  {
+   "id": "eta",
+   "onde": "l/2",
+   "antes": "Cartas que surgiram de eta incluem o latim H e as letras cirílicos é e é.",
+   "depois": "Entre as letras derivadas do eta estão o H latino e as letras cirílicas И e Й.",
+   "motivo": "falso cognato e símbolos perdidos"
+  },
+  {
+   "id": "eta",
+   "onde": "x/0/0",
+   "antes": "A forma de letra 'H' foi originalmente usada na maioria dos dialetos gregos para representar a fricativa glotal sem voz. Nesta função, foi emprestado no século VIII aC pelo etrusco",
+   "depois": "A forma de letra \"H\" foi usada originalmente na maioria dos dialetos gregos para representar a fricativa glotal surda (/h/). Com essa função, foi adotada no século 8 a.C. pelo etrusco",
+   "motivo": "tradução e século"
+  },
+  {
+   "id": "eta",
+   "onde": "x/1/h",
+   "antes": "Longo e",
+   "depois": "E longo",
+   "motivo": "ordem invertida"
+  },
+  {
+   "id": "eta",
+   "onde": "x/1/0",
+   "antes": "No dialeto oriental jônico, no entanto, o som desapareceu no século VI aC, e a carta foi reutilizada inicialmente para representar um desenvolvimento de uma vogal longa aberta, que mais tarde se fundiu em East Ionic com a vogal longa aberta, em vez disso. Em 403 a.C., Atenas assumiu o sistema de ortografia jônica e com ele o uso vocal de H (mesmo que ele ainda tivesse o som em si naquele momento).",
+   "depois": "No dialeto jônico oriental, porém, o som /h/ desapareceu por volta do século 6 a.C., e a letra passou a representar uma vogal anterior longa e aberta, que mais tarde se fundiu, no jônico oriental, com a vogal anterior longa semiaberta. Em 403 a.C., Atenas adotou a ortografia jônica e, com ela, o uso de H como vogal (embora o ático ainda tivesse o som /h/ naquela época).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "eta",
+   "onde": "x/2/0",
+   "antes": "Esses personagens são usados apenas como símbolos matemáticos.",
+   "depois": "Esses caracteres são usados apenas como símbolos matemáticos.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "etruscan-architecture",
+   "onde": "l/0",
+   "antes": "Os etruscos eram construtores consideráveis em pedra, madeira e outros materiais de templos, casas, túmulos e muralhas da cidade, bem como pontes e estradas. As únicas estruturas que restam em quantidade em qualquer coisa como sua condição original são túmulos e paredes",
+   "depois": "Os etruscos construíram muito, em pedra, madeira e outros materiais: templos, casas, túmulos e muralhas, além de pontes e estradas. As únicas estruturas que restam em quantidade, em condição próxima da original, são túmulos e muralhas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "etruscan-architecture",
+   "onde": "l/1",
+   "antes": "enquanto às vezes mantendo formas",
+   "depois": "embora às vezes mantivessem formas",
+   "motivo": "gramática"
+  },
+  {
+   "id": "etruscan-architecture",
+   "onde": "l/2",
+   "antes": "listadas em ordem decrescente dos restos mortais sobreviventes",
+   "depois": "listadas em ordem decrescente de vestígios sobreviventes",
+   "motivo": "termo absurdo"
+  },
+  {
+   "id": "etruscan-architecture",
+   "onde": "l/2",
+   "antes": "Além dos podías dos templos e algumas fundações de casas, apenas as paredes e túmulos de pedra foram principalmente em pedra, e, portanto, muitas vezes sobreviveram.",
+   "depois": "Além dos pódios dos templos e de algumas fundações de casas, apenas as muralhas e os túmulos eram feitos principalmente de pedra e, por isso, muitas vezes sobreviveram.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/0",
+   "antes": "Seus elogios incluem um Globo de Ouro e um Emmy Primetime. Em 2013, foi nomeado Oficial da Ordem do Império Britânico (OBE) por seu serviço ao drama e à caridade.",
+   "depois": "Entre seus prêmios estão um Globo de Ouro e um Emmy do Primetime. Em 2013, foi nomeado Oficial da Ordem do Império Britânico (OBE) por serviços prestados às artes dramáticas e à caridade.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/1",
+   "antes": "com um papel de liderança na série",
+   "depois": "com um papel principal na série",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/1",
+   "antes": "(2001) pelo qual foi indicado para o Prêmio AACTA de Melhor Ator em um Papel Principal, filme de ação Black Hawk Down (2001), filme de fantasia Big Fish (2003), e o thriller Angels and Demons (2009).",
+   "depois": "(2001), pelo qual foi indicado ao Prêmio AACTA de Melhor Ator em Papel Principal, no filme de ação *Black Hawk Down* (2001), no filme de fantasia *Big Fish* (2003) e no thriller *Angels & Demons* (2009).",
+   "motivo": "gramática"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/2",
+   "antes": "Por seu papel duplo como irmãos Ray e Emmit Stussy",
+   "depois": "Pelo papel duplo dos irmãos Ray e Emmit Stussy",
+   "motivo": "gramática"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/2",
+   "antes": "Melhor Ator - Minissérie ou Filme de Televisão. Ele interpretou e dublou Lumière",
+   "depois": "Melhor Ator em Minissérie ou Filme para TV. Deu corpo e voz a Lumière",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ewan-mcgregor",
+   "onde": "l/3",
+   "antes": "Ele estrelou em produções teatrais de Guys and Dolls (2005-2007) e Othello (2007-2008). McGregor está envolvido em trabalhos de caridade e tem servido como embaixadora da UNICEF UK desde 2004.",
+   "depois": "Atuou em montagens teatrais de *Guys and Dolls* (2005–2007) e *Otelo* (2007–2008). McGregor se dedica a trabalhos de caridade e é embaixador do UNICEF no Reino Unido desde 2004.",
+   "motivo": "gênero e redação"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "l/0",
+   "antes": "o filme foi filmado em vários locais da Califórnia",
+   "depois": "o filme foi rodado em várias locações na Califórnia",
+   "motivo": "redação"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "l/1",
+   "antes": "Andrews foi pressionado apesar das objeções iniciais ao roteiro.",
+   "depois": "Andrews foi pressionado a aceitar o papel, apesar de suas objeções iniciais ao roteiro.",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "l/1",
+   "antes": "até a State Fair (1962)",
+   "depois": "até *State Fair* (1962)",
+   "motivo": "título"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "l/1",
+   "antes": "Fallen Angel foi liberado para críticas positivas dos críticos.",
+   "depois": "*Fallen Angel* foi lançado e recebeu críticas positivas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "x/0/0",
+   "antes": "é retirado de um ônibus na aldeia de Walton porque não tem a tarifa para continuar para São Francisco. Ele encontra um restaurante de baixo orçamento chamado \"Comes do Pop\"",
+   "depois": "é retirado de um ônibus no vilarejo de Walton porque não tem dinheiro para seguir viagem até São Francisco. Ele encontra um restaurante barato chamado \"Pop's Eats\"",
+   "motivo": "tradução literal de nome"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "x/0/0",
+   "antes": "O ex-policial de Nova York Mark Judd disse para não se preocupar",
+   "depois": "O ex-policial nova-iorquino Mark Judd lhe diz para não se preocupar",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "fallen-angel-2",
+   "onde": "x/0/0",
+   "antes": "sua conversa suave",
+   "depois": "sua lábia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "l/0",
+   "antes": "(é 175/176 d.C.)",
+   "depois": "(c. 130 – 175/176 d.C.)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "l/0",
+   "antes": "imperatriz Faustina, a Anciã. Ela era muito estimada pelos soldados e seu marido como Augusta e Mater Castrorum e recebeu honras divinas após sua morte.",
+   "depois": "da imperatriz Faustina, a Velha. Foi muito estimada pelos soldados e pelo marido, recebeu os títulos de Augusta e Mater Castrorum (\"Mãe do Acampamento\") e, após a morte, honras divinas.",
+   "motivo": "nome usual e redação"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "x/0/0",
+   "antes": "era a quarta e mais nova filha de seus pais e a segunda filha, e também era a única filha que sobreviveu até a idade adulta.",
+   "depois": "era a quarta e última filha de seus pais, a segunda menina, e a única dos filhos a chegar à idade adulta.",
+   "motivo": "redação confusa"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "x/0/1",
+   "antes": "Seu primo de segundo grau, três vezes removido, Adriano, tinha arranjado com seu pai para Faustina se casar com Lucius Verus. Em 25 de fevereiro de 1338, ela e Verus foram noivos. O pai de Verus, Lucius Aelius Caesar, era o filho adotivo de Adriano e seu herdeiro pretendido, mas morreu prematuramente. Em vez disso, Adriano adotou o pai de Faustina, Antonino, que acabou por sucedê-lo como imperador. Antonius terminou o noivado entre sua filha e Verus, em vez de desposar Faustina para seu primo materno biológico Marcus Aurelius, a quem ele também adotou.",
+   "depois": "Adriano, parente distante dela (primo em segundo grau, com três gerações de diferença), combinara com o pai de Faustina que ela se casaria com Lúcio Vero. Em 25 de fevereiro de 138, ela e Vero ficaram noivos. O pai de Vero, Lúcio Élio César, era filho adotivo de Adriano e seu herdeiro escolhido, mas morreu prematuramente. Adriano adotou então o pai de Faustina, Antonino, que acabou por sucedê-lo como imperador. Antonino desfez o noivado da filha com Vero e a prometeu a Marco Aurélio, primo materno dela, a quem também adotara.",
+   "motivo": "ano errado, nomes e tradução literal"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "x/1/0",
+   "antes": "Quando Antonino morreu em 7 de março de 161, Marcus e Lucius Verus ascenderam ao trono e se tornaram co-governantes. Faustina então se tornou imperatriz. Após o nascimento de seu primeiro filho em 147, Faustina obteve o título de Augusta concedido a ela pelo Senado, antes de seu marido Marcus Aurelius se tornar o próprio Augustus em 161.",
+   "depois": "Quando Antonino morreu, em 7 de março de 161, Marco Aurélio e Lúcio Vero subiram ao trono como coimperadores, e Faustina tornou-se imperatriz. Ela já recebera do Senado o título de Augusta após o nascimento de seu primeiro filho, em 147, antes de o marido se tornar Augusto, em 161.",
+   "motivo": "nomes e redação"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "f/Morte",
+   "antes": "175/76 (aged c. 45)",
+   "depois": "175/176 (c. 45 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "faustina-the-younger",
+   "onde": "f/Cônjuge",
+   "antes": "Marcus Aurelius",
+   "depois": "Marco Aurélio",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "fay-spain",
+   "onde": "x/0/0",
+   "antes": "Quando ela tinha 17 anos, a Espanha trabalhava como revendedora em um cassino em Reno, Nevada. Anos depois, ela disse: \"Eu menti sobre a minha idade e consegui um emprego como revendedora - e ganhei muito mais dinheiro, muito mais do que meu marido, que era um xelim.\"",
+   "depois": "Aos 17 anos, Spain trabalhava como crupiê em um cassino em Reno, Nevada. Anos depois, ela disse: \"Menti a idade e consegui emprego de crupiê, e ganhava muito mais dinheiro, muito mais do que meu marido, que era chamariz do cassino.\"",
+   "motivo": "sobrenome traduzido; termos absurdos"
+  },
+  {
+   "id": "fay-spain",
+   "onde": "x/1/h",
+   "antes": "Aprendiz de teatro.",
+   "depois": "Aprendizado no teatro",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "fay-spain",
+   "onde": "x/1/0",
+   "antes": "Em dois meses, ela encontrou trabalho com uma empresa de ações nas Montanhas Catskill. Ela obteve um cartão Equity, que lhe permitiu continuar trabalhando como atriz. Espanha não conseguiu uma bolsa de estudos depois de estudar no ensino médio em White Salmon, Washington. Ela escolheu seguir um aprendizado de empresa.",
+   "depois": "Em dois meses, encontrou trabalho numa companhia teatral de repertório nas Montanhas Catskill. Obteve a carteira do sindicato dos atores (Actors' Equity), que lhe permitiu continuar trabalhando como atriz. Spain não conseguiu bolsa de estudos depois de cursar o ensino médio em White Salmon, Washington, e escolheu fazer um aprendizado numa companhia teatral.",
+   "motivo": "tradução literal; sobrenome traduzido"
+  },
+  {
+   "id": "fay-spain",
+   "onde": "x/2/0",
+   "antes": "Quando ela tinha 16 anos, a Espanha casou-se com John Falvo",
+   "depois": "Aos 16 anos, Spain casou-se com John Falvo",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "fay-spain",
+   "onde": "x/3/0",
+   "antes": "Espanha morreu de câncer linfático",
+   "depois": "Spain morreu de câncer linfático",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "female-on-the-beach",
+   "onde": "l/0",
+   "antes": "é um filme americano de 1955, noir, dirigido por Joseph Pevney, estrelado por Joan Crawford e Jeff Chandler, em uma história sobre uma viúva e seu amante de vagabundos na praia.",
+   "depois": "é um filme noir policial americano de 1955, dirigido por Joseph Pevney e estrelado por Joan Crawford e Jeff Chandler, sobre uma viúva e seu amante, um boa-vida que vive na praia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "female-on-the-beach",
+   "onde": "x/0/0",
+   "antes": "Uma mulher mais velha, Queenie, se preocupa com o marido, Osbert Sorenson, sobre chamar a polícia. O marido desliga o telefone tocando, e uma mulher pode ser ouvida soluçando e gritando do outro quarto. O casal entra para encontrar a Drummy e discute se deve ou não chamar a polícia. A chuvisca tira uma bebida e as tempestades das portas duplas do pátio. O casal corre para outro quarto quando a mulher perturbada, Eloise Crandall, emerge do quarto.",
+   "depois": "Uma mulher mais velha, Queenie, aflita, fala ao marido, Osbert Sorenson, em chamar a polícia. O marido desliga o telefone, que está tocando, e ouve-se uma mulher soluçando e gritando no outro cômodo. O casal entra, encontra Drummy e discute se deve ou não chamar a polícia. Drummy vira uma dose de bebida e sai furioso pelas portas duplas do pátio. O casal corre para outro cômodo quando a mulher transtornada, Eloise Crandall, sai do quarto.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "female-on-the-beach",
+   "onde": "x/1/0",
+   "antes": "O roteiro foi baseado em uma peça não produzida por Bob Hill",
+   "depois": "O roteiro foi baseado numa peça nunca encenada de Bob Hill",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "female-on-the-beach",
+   "onde": "x/1/0",
+   "antes": "que estava procurando um veículo para Joan Crawford",
+   "depois": "que procurava um filme para Joan Crawford estrelar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "female-on-the-beach",
+   "onde": "f/Música",
+   "antes": "(both not credited)",
+   "depois": "(ambos sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "fernando-lamas",
+   "onde": "x/1/0",
+   "antes": "passou a desempenhar papéis principalmente \"amante latino\" e ocasionalmente cantar em musicais. Em 1951, Lamas estrelou como Paul Sarnac no musical, Rich, Young and Pretty com Jane Powell. Ele apoiou Greer Garson e Michael Wilding em A Lei e a Senhora (1952), que foi um fracasso.",
+   "depois": "passou a fazer principalmente papéis de \"amante latino\" e, ocasionalmente, a cantar em musicais. Em 1951, Lamas viveu Paul Sarnac no musical *Rich, Young and Pretty*, com Jane Powell. Foi coadjuvante de Greer Garson e Michael Wilding em *The Law and the Lady* (1952), que foi um fracasso.",
+   "motivo": "redação; título traduzido"
+  },
+  {
+   "id": "fifi-d-orsay",
+   "onde": "x/0/0",
+   "antes": "de um pai que era um funcionário dos correios. Os Lussiers eram uma família grande, com Fifi tendo 11 irmãos.",
+   "depois": "filha de um funcionário dos correios. Os Lussier eram uma família grande: Fifi tinha 11 irmãos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "fifi-d-orsay",
+   "onde": "x/1/0",
+   "antes": "cantou \"Sim! Não temos bananas em francês.",
+   "depois": "cantou \"Yes! We Have No Bananas\" em francês.",
+   "motivo": "título traduzido e aspas"
+  },
+  {
+   "id": "fifi-d-orsay",
+   "onde": "x/2/0",
+   "antes": "e se casou com Peter LaRicos em 1947, um restaurador e agente.",
+   "depois": "e em 1947 casou-se com Peter LaRicos, dono de restaurante e agente.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "fifi-d-orsay",
+   "onde": "x/2/1",
+   "antes": "Sobreviventes incluíam uma irmã, a Sra. Alice Angloo",
+   "depois": "Deixou, entre outros parentes, uma irmã, Alice Angloo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "l/0",
+   "antes": "contemporâneamente com a Segunda Guerra Púnica (218-201 a.C.) contra Cartago. Não houve compromissos decisivos",
+   "depois": "ao mesmo tempo que a Segunda Guerra Púnica (218-201 a.C.) contra Cartago. Não houve combates decisivos",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "l/1",
+   "antes": "Durante a guerra, Macedon tentou",
+   "depois": "Durante a guerra, a Macedônia tentou",
+   "motivo": "inglês"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "l/1",
+   "antes": "general cartaginês Hannibal",
+   "depois": "general cartaginês Aníbal",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "l/1",
+   "antes": "A Paz de Phoenice (205 a.C.) terminou formalmente a guerra.",
+   "depois": "A Paz de Fenice (205 a.C.) pôs fim formal à guerra.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "x/0/h",
+   "antes": "Demétrio pede guerra contra Roma",
+   "depois": "Demétrio incita a guerra contra Roma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "x/0/0",
+   "antes": "De acordo com o historiador grego Polybius, um fator importante na decisão de Philip de aproveitar esta oportunidade foi a influência de Demétrio de Pharos.",
+   "depois": "Segundo o historiador grego Políbio, um fator importante na decisão de Filipe de aproveitar essa oportunidade foi a influência de Demétrio de Faros.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "x/0/1",
+   "antes": "invadindo seus navios comerciais",
+   "depois": "atacando seus navios mercantes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "x/1/h",
+   "antes": "Philip faz as pazes com Aetolia",
+   "depois": "Filipe faz as pazes com a Etólia",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "x/1/0",
+   "antes": "Philip imediatamente começou as negociações com os Etólios. Em uma conferência na costa perto de Naupactus, Philip conheceu",
+   "depois": "Filipe iniciou imediatamente negociações com os etólios. Numa conferência no litoral, perto de Naupacto, Filipe se reuniu com",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "first-macedonian-war",
+   "onde": "f/Data",
+   "antes": "214–205 BC",
+   "depois": "214–205 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "flamen",
+   "onde": "t",
+   "antes": "Flamen",
+   "depois": "Flâmine",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "flamen",
+   "onde": "l/0",
+   "antes": "Um flameno (plural, flamines) era um tipo específico de padre (sacerdotes) na antiga religião romana",
+   "depois": "Um flâmine (em latim flamen, plural flamines) era um tipo específico de sacerdote na antiga religião romana",
+   "motivo": "forma portuguesa e lixo"
+  },
+  {
+   "id": "flamen",
+   "onde": "l/0",
+   "antes": "Estas flamines, dos quais havia quinze, eram membros de alto escalão do Colégio de Pontífices que administravam",
+   "depois": "Os flâmines, que eram quinze, eram membros de alto escalão do Colégio dos Pontífices, que administrava",
+   "motivo": "concordância"
+  },
+  {
+   "id": "flamen",
+   "onde": "l/0",
+   "antes": "O mais importante deles eram os três (\"sacerdotes principais\"), que cada um serviu um dos deuses",
+   "depois": "Os mais importantes eram os três flâmines maiores (\"sacerdotes principais\"), cada um a serviço de um dos deuses",
+   "motivo": "termo faltando"
+  },
+  {
+   "id": "flamen",
+   "onde": "l/0",
+   "antes": "Os doze sacerdotes restantes serviram a várias divindades menores, das quais pouco se sabe definitivamente, com duas de suas identidades sendo esquecidas. Enquanto essas flamines originais perderam a maior parte de seu significado cultural e religioso no alvorecer do Império, o termo flamen passou a ser usado em referência aos sacerdotes dos cultos dos imperadores deificados.",
+   "depois": "Os doze restantes serviam a divindades menores, das quais pouco se sabe com certeza; de duas delas, nem a identidade se conhece. Embora os flâmines originais tenham perdido a maior parte de sua importância cultural e religiosa no início do Império, o termo flamen passou a designar os sacerdotes do culto dos imperadores divinizados.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "flamen",
+   "onde": "x/0/0",
+   "antes": "A etimologia de Flamen permanece obscura, e talvez indecidível. O termo é tradicionalmente ligado ao verbo protogermânico blōtaną (\"sacrifício\"; cf. Blotân gótico), postulando um tronco",
+   "depois": "A etimologia de flamen continua obscura, talvez impossível de determinar. O termo é tradicionalmente ligado ao verbo protogermânico blōtaną (\"sacrificar\"; cf. o gótico blotan), o que supõe um radical",
+   "motivo": "tradução"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "l/0",
+   "antes": "é um filme americano de 1956",
+   "depois": "é um faroeste americano de 1956",
+   "motivo": "gênero omitido"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "l/0",
+   "antes": "(falecido aqui como Touch Connors)",
+   "depois": "(creditado aqui como Touch Connors)",
+   "motivo": "termo absurdo"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "l/0",
+   "antes": "como um filme duplo com Naked Paradise",
+   "depois": "em sessão dupla com *Naked Paradise*",
+   "motivo": "tradução"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "x/0/0",
+   "antes": "Roubando o cavalo e a arma do Random, o fora-da-lei escapa prontamente. Encontrar seu irmão gêmeo assassinado, Lucius Random",
+   "depois": "Levando o cavalo e a arma de Random, o fora da lei foge. Ao encontrar o irmão gêmeo assassinado, Lucius Random",
+   "motivo": "gramática"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "x/0/1",
+   "antes": "Random sabe que ele é parte da nefasta \"Random de Verificadores\" e pode ser identificado pela arma que roubou de Matthew, que é um de um conjunto único de dois que os irmãos Matthew e Lucius possuíam entre eles.",
+   "depois": "Random sabe que ele pode ser identificado pela arma que roubou de Matthew, uma das duas de um par exclusivo que pertencia aos irmãos.",
+   "motivo": "lixo sem conserto cortado"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "x/1/0",
+   "antes": "O filme foi originalmente intitulado \"A Arma do Homem Morto\".",
+   "depois": "Durante a produção, o filme teve outro título, que em inglês significava \"a arma do homem morto\".",
+   "motivo": "título traduzido apresentado como título"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "x/2/0",
+   "antes": "O filme foi lançado em uma conta dupla com o Paraíso Nu. Embora popular, foi o último ocidental feito pela AIP",
+   "depois": "O filme foi lançado em sessão dupla com *Naked Paradise*. Embora popular, foi o último faroeste feito pela AIP",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "flesh-and-the-spur",
+   "onde": "f/Produção",
+   "antes": "Alex Gordon executive Touch Connors Charles John Lyons, Jr.",
+   "depois": "Alex Gordon; produção executiva: Touch Connors, Charles John Lyons Jr.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "follow-the-fleet",
+   "onde": "l/0",
+   "antes": "é um filme de 1936, com um tema náutico estrelado por",
+   "depois": "é um filme de 1936 com tema naval, estrelado por",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "follow-the-fleet",
+   "onde": "l/1",
+   "antes": "Siga a Frota foi extremamente bem sucedido nas bilheterias, e durante 1936, as versões gravadas de Astaire de \"Let Yourself Go\", \"I'm Puting all My Eggs in One Basket\", e \"Let's Face the Music and Dance\" atingiram suas posições mais altas de 3o, 2o, 3o, respectivamente, no Parada de Hit dos EUA.",
+   "depois": "*Follow the Fleet* foi um enorme sucesso de bilheteria, e em 1936 as gravações de Astaire de \"Let Yourself Go\", \"I'm Putting All My Eggs in One Basket\" e \"Let's Face the Music and Dance\" chegaram, respectivamente, ao 3º, 2º e 3º lugares nas paradas de sucesso dos EUA.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "follow-the-fleet",
+   "onde": "l/1",
+   "antes": "foi baseado no romance Shore Leave.",
+   "depois": "foi baseado na peça Shore Leave.",
+   "motivo": "contradição com o parágrafo anterior"
+  },
+  {
+   "id": "follow-the-fleet",
+   "onde": "l/2",
+   "antes": "RKO pegou Randolph Scott emprestado da Paramount e Astrid Allwyn da Fox para a produção.",
+   "depois": "A RKO pegou emprestados Randolph Scott, da Paramount, e Astrid Allwyn, da Fox, para a produção.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "follow-the-leader",
+   "onde": "x/0/0",
+   "antes": "Enquanto ele e Glimipy Freedhoff antecipam ansiosamente sua casa, Muggs McGinnis é convocado para o escritório do coronel e informado que ele deve ser dispensado honrosamente por causa da visão ruim. Em casa, no Bowery, Muggs está chorando dizendo a sua mãe orgulhosa sobre sua descarga quando Glimimpy explode no apartamento",
+   "depois": "Enquanto ele e Glimpy Freedhoff aguardam ansiosos a volta para casa, Muggs McGinnis é chamado ao gabinete do coronel e informado de que será dispensado com honra por causa de problemas de visão. Em casa, no Bowery, Muggs conta chorando à mãe orgulhosa sobre sua dispensa quando Glimpy irrompe no apartamento",
+   "motivo": "tradução absurda e nome"
+  },
+  {
+   "id": "follow-the-leader",
+   "onde": "f/Elenco",
+   "antes": "See below",
+   "depois": "East Side Kids",
+   "motivo": "inglês sem lista"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "edna-purviance",
+  "edward-dillon",
+  "edward-f-cline",
+  "elinor-fair",
+  "elisabeth-vigee-le-brun",
+  "elissa-landi",
+  "elke-sommer",
+  "ella-raines",
+  "ellen-burstyn",
+  "elliott-nugent",
+  "empedocles",
+  "eta",
+  "etruscan-architecture",
+  "ewan-mcgregor",
+  "fallen-angel-2",
+  "faustina-the-younger",
+  "fay-spain",
+  "female-on-the-beach",
+  "fernando-lamas",
+  "fifi-d-orsay",
+  "first-macedonian-war",
+  "flamen",
+  "flesh-and-the-spur",
+  "follow-the-fleet",
+  "follow-the-leader"
+ ]
+}
