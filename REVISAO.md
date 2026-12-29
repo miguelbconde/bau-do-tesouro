@@ -81,3 +81,4 @@ Como fazer a rodada, numa sessão nova:
 6. A Wikipédia em inglês recusava consultas por excesso de pedidos (26/12). Se voltar, varredura/prefetch.py baixa as bases para revisao/lotes/NNNN/base/.
 | 27/12 | 0101–0116 | 396 | 2.325 |
 | 28/12 | 0117–0132 | 399 | 2.326 |
+| 29/12 | 0133–0148 | 399 | 2.422 |

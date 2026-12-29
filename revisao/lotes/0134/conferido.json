@@ -1,0 +1,1121 @@
+{
+ "edicoes": [
+  {
+   "id": "bell-book-and-candle",
+   "onde": "l/0",
+   "antes": "Novak retrata uma bruxa",
+   "depois": "Novak interpreta uma bruxa",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "l/0",
+   "antes": "O filme é considerado o papel final de Stewart como uma pista romântica.",
+   "depois": "O filme é considerado o último papel de Stewart como galã romântico.",
+   "motivo": "tradução literal (romantic lead)"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "l/1",
+   "antes": "série de televisão Bewitched.",
+   "depois": "série de televisão A Feiticeira (Bewitched).",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "x/0/0",
+   "antes": "é o dono de uma loja de arte em Greenwich Village que lida com raras máscaras etnológicas (mágicas) e uma bruxa secreta. Entediada com sua rotina, ela se interessa pela nova vizinha, a editora Shep Henderson.",
+   "depois": "é dona de uma loja de arte em Greenwich Village especializada em raras máscaras etnológicas (mágicas), e também uma bruxa secreta. Entediada com sua rotina, ela se interessa pelo novo vizinho, o editor Shep Henderson.",
+   "motivo": "gênero trocado, frase confusa"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "x/0/0",
+   "antes": "com uma propensão para andar descalço",
+   "depois": "com tendência a andar descalça",
+   "motivo": "gênero"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "x/1/0",
+   "antes": "no papel de Gil. A pedido de Daniel Taradash e Julian Blaustein, Columbia comprou a propriedade de Selznick em 1956.",
+   "depois": "no papel de Gillian. A pedido de Daniel Taradash e Julian Blaustein, a Columbia comprou os direitos de Selznick em 1956.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benjamin-h-kline",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema e diretor de cinema americano.",
+   "depois": "foi um diretor de fotografia e diretor de cinema americano.",
+   "motivo": "repetição; cinematographer"
+  },
+  {
+   "id": "benjamin-h-kline",
+   "onde": "x/0/0",
+   "antes": "em 1920 com a Red Lane da Universal Pictures.",
+   "depois": "em 1920, com o filme Red Lane, da Universal Pictures.",
+   "motivo": "tradução; ajuste do conferente"
+  },
+  {
+   "id": "benjamin-h-kline",
+   "onde": "x/0/0",
+   "antes": "curtas de Três Patetas",
+   "depois": "curtas dos Três Patetas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benjamin-h-kline",
+   "onde": "x/0/0",
+   "antes": "durante o período de 1931-1945.",
+   "depois": "entre 1931 e 1945.",
+   "motivo": "redação"
+  },
+  {
+   "id": "benjamin-h-kline",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema",
+   "depois": "Diretor de fotografia, diretor de cinema",
+   "motivo": "ficha incompleta conforme o texto"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "l/0",
+   "antes": "(Londres, 3 de novembro de 1500 Roma, 13 de fevereiro de 1571)",
+   "depois": "(Florença, 3 de novembro de 1500 – Florença, 13 de fevereiro de 1571)",
+   "motivo": "locais errados; ficha e texto dizem Florença"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "l/0",
+   "antes": "incluem a Cellar Cellar Cellini, a escultura de Perseus com o Chefe da Medusa,",
+   "depois": "incluem o saleiro de Cellini (Saliera), a escultura Perseu com a cabeça de Medusa,",
+   "motivo": "absurdo de tradução (salt cellar, head)"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "Eles se casaram 18 anos antes do nascimento de seu primeiro filho.",
+   "depois": "Estavam casados havia 18 anos quando nasceu o primeiro filho.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "foi empurrado para a música, mas quando ele tinha quinze anos, seu pai relutantemente concordou em aprendê-lo a um ourives,",
+   "depois": "foi encaminhado para a música, mas, quando ele tinha quinze anos, o pai concordou, a contragosto, em colocá-lo como aprendiz de um ourives,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "já havia atraído a atenção em Florença, participando de uma afronta com companheiros jovens.",
+   "depois": "já havia chamado a atenção em Florença por participar de uma briga com outros jovens.",
+   "motivo": "tradução (affray)"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "(não relacionado ao polímata veronese)",
+   "depois": "(sem parentesco com o polímata de Verona)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "onde se tornou um cornett e flauta mais talentoso",
+   "depois": "onde se tornou um tocador de corneto e flauta mais talentoso",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/0/0",
+   "antes": "com a idade de dezenove anos.",
+   "depois": "aos dezenove anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/1/h",
+   "antes": "Trabalhe em Roma.",
+   "depois": "Trabalho em Roma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/1/0",
+   "antes": "foram um caixão de prata,",
+   "depois": "foram um cofre de prata,",
+   "motivo": "tradução (casket)"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/1/0",
+   "antes": "Gonfaleoniere",
+   "depois": "gonfaloneiro",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "x/1/0",
+   "antes": "Ele também pegou o Cornett novamente, e foi nomeado",
+   "depois": "Voltou também a tocar corneto e foi nomeado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benvenuto-cellini",
+   "onde": "f/Área",
+   "antes": "Goldsmith, escultor, autor",
+   "depois": "Ourives, escultor, autor",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "x/0/0",
+   "antes": "Ela tinha dezesseis anos quando por curiosidade ela aconteceu no Essanay Studios. Ela foi informada que tinha uma cara de câmera.",
+   "depois": "Ela tinha dezesseis anos quando, por curiosidade, foi parar no Essanay Studios. Disseram-lhe que tinha um rosto fotogênico.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "x/0/0",
+   "antes": " (US$ hoje)",
+   "depois": "",
+   "motivo": "lixo"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "x/1/h",
+   "antes": "Anos mais tarde.",
+   "depois": "Últimos anos",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "x/1/0",
+   "antes": "Ela se aposentou de se apresentar completamente em 1950",
+   "depois": "Ela deixou de vez a atuação em 1950",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "f/Ocupação",
+   "antes": "Palco, atriz de cinema",
+   "depois": "Atriz de teatro e cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beverly-garland",
+   "onde": "l/0",
+   "antes": "consistia principalmente de pequenas partes em algumas produções importantes ou leva em filmes de ação",
+   "depois": "consistia principalmente em pequenos papéis em algumas produções importantes ou em papéis principais em filmes de ação",
+   "motivo": "tradução (leads)"
+  },
+  {
+   "id": "beverly-garland",
+   "onde": "l/1",
+   "antes": "Em 1957-1958, ela estrelou",
+   "depois": "Em 1957–1958, ela estrelou",
+   "motivo": "redação"
+  },
+  {
+   "id": "beverly-garland",
+   "onde": "l/1",
+   "antes": "na série de televisão da CBS Scarecrow e Sra. King. Ela teve um papel recorrente como Ginger Jackson no 7o Céu.",
+   "depois": "na série de televisão da CBS Scarecrow and Mrs. King. Ela teve um papel recorrente como Ginger Jackson em 7th Heaven.",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "beverly-garland",
+   "onde": "f/Cônjuge",
+   "antes": "Bob Campbell (m. 1945; divorced) Richard Garland, Filmore Crank",
+   "depois": "Bob Campbell (1945; divorciados), Richard Garland, Filmore Crank",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bird-s-eye-view",
+   "onde": "t",
+   "antes": "Visão de olho de pássaro",
+   "depois": "Vista de pássaro",
+   "motivo": "título literal"
+  },
+  {
+   "id": "bird-s-eye-view",
+   "onde": "l/0",
+   "antes": "Uma visão de olho de pássaro é uma visão elevada de um objeto ou local de um ângulo de visão muito íngreme, criando uma perspectiva como se o observador fosse um pássaro em vôo olhando para baixo. Vistas de olhos de pássaro podem ser uma fotografia aérea, mas também um desenho, e são frequentemente usadas na elaboração de plantas, plantas e mapas.",
+   "depois": "Uma vista de pássaro é uma vista elevada de um objeto ou local, tomada de um ângulo muito inclinado, que cria uma perspectiva como se o observador fosse um pássaro em voo olhando para baixo. As vistas de pássaro podem ser fotografias aéreas, mas também desenhos, e são muito usadas na elaboração de projetos, plantas baixas e mapas.",
+   "motivo": "tradução literal; palavra repetida"
+  },
+  {
+   "id": "bird-s-eye-view",
+   "onde": "l/1",
+   "antes": "Antes do voo tripulado ser comum, o termo olho de pássaro era usado para distinguir pontos de vista extraídos da observação direta em locais de alta vantagem (por exemplo, uma montanha ou torre), daqueles construídos a partir da perspectiva de um pássaro imaginado. As visões de Bird como gênero existem desde os tempos clássicos. Eles eram significativamente populares em meados do século XIX nos Estados Unidos e na Europa como impressões fotográficas.",
+   "depois": "Antes que o voo tripulado se tornasse comum, o termo vista de pássaro servia para distinguir as vistas desenhadas a partir da observação direta em pontos elevados (por exemplo, uma montanha ou uma torre) das construídas a partir da perspectiva de um pássaro imaginário. As vistas de pássaro existem como gênero desde a Antiguidade clássica. Foram especialmente populares em meados do século 19, nos Estados Unidos e na Europa, como impressões fotográficas.",
+   "motivo": "tradução literal; \"Bird\" como nome"
+  },
+  {
+   "id": "bird-s-eye-view",
+   "onde": "x/0/0",
+   "antes": "Os termos vista aérea e mirante aéreo também são usados às vezes como sinônimo de visão de pássaro. O termo vista aérea pode se referir a qualquer vista de uma grande altura, mesmo em um ângulo amplo, como por exemplo, quando se olha de lado de uma janela de avião ou de um topo de montanha. Vista aérea é bastante sinônimo de visão de olho de pássaro, mas tende a implicar um ponto de vista de uma altura menor do que o último termo. Por exemplo, em jogos de computador e vídeo, uma \"visão de cima\" de um personagem ou situação muitas vezes coloca o ponto de vista apenas alguns pés (um metro ou dois) acima da altura humana. Veja a perspectiva de cima para baixo.",
+   "depois": "Os termos vista aérea e ponto de vista aéreo também são usados às vezes como sinônimos de vista de pássaro. O termo vista aérea pode se referir a qualquer vista tomada de grande altura, mesmo em ângulo aberto, como quando se olha de lado pela janela de um avião ou do alto de uma montanha. Vista de cima é quase sinônimo de vista de pássaro, mas tende a sugerir um ponto de observação menos elevado. Por exemplo, nos jogos de computador e videogames, uma \"vista de cima\" de um personagem ou situação muitas vezes põe o ponto de vista apenas um ou dois metros acima da altura humana.",
+   "motivo": "overhead view confundido com vista aérea; remissão solta"
+  },
+  {
+   "id": "blonde-ice",
+   "onde": "l/0",
+   "antes": "Blonde Ice é um filme de 1948 estrelado por Leslie Brooks, Robert Paige e Michael Whalen. Baseado no romance de 1938 Once Too Frewly de Elwyn Whitman Chambers, o filme B foi dirigido",
+   "depois": "Blonde Ice é um filme noir policial americano de 1948 estrelado por Leslie Brooks, Robert Paige e Michael Whalen. Baseado no romance de 1938 Once Too Often, de Elwyn Whitman Chambers, o filme B foi dirigido",
+   "motivo": "título do romance corrompido (base: Once Too Often)"
+  },
+  {
+   "id": "blonde-ice",
+   "onde": "x/0/0",
+   "antes": "está prestes a se casar com o rico Carl Henneman em sua opulenta mansão. Logo após a cerimônia, Claire vê seu ex-amante Les Burns e diz que ela vai continuar a vê-lo, apesar de ela agora estar casada.",
+   "depois": "está prestes a se casar com o rico Carl Henneman na opulenta mansão dele. Logo após a cerimônia, Claire encontra o ex-amante Les Burns e lhe diz que continuará a vê-lo, apesar do casamento.",
+   "motivo": "tradução; ajuste do conferente"
+  },
+  {
+   "id": "blonde-ice",
+   "onde": "x/0/1",
+   "antes": "Enquanto em lua de mel em Los Angeles, Claire escreve uma carta de amor para Les e esconde, mas Carl descobre e diz que ele vai se divorciar dela. Ela mal reage no início, dizendo ao Carl que tem direito a metade da propriedade da comunidade, mas Carl diz que a carta é prova de adultério para que ela não receba nenhuma compensação. Carl sai para iniciar o processo de divórcio.",
+   "depois": "Durante a lua de mel em Los Angeles, Claire escreve uma carta de amor para Les e a esconde, mas Carl a descobre e diz que vai se divorciar dela. De início ela mal reage e diz a Carl que tem direito a metade dos bens do casal, mas Carl responde que a carta é prova suficiente para que ela não receba nada. Carl parte para iniciar o processo de divórcio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "blonde-ice",
+   "onde": "f/Elenco",
+   "antes": "Leslie Brooks Robert Paige Michael Whalen",
+   "depois": "Leslie Brooks, Robert Paige, Michael Whalen",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/0",
+   "antes": "o filme é sobre uma dançarina que ama uma garota de coro, que por sua vez ama uma casa noturna compulsiva que não pode ficar comprometida com nada na vida por muito tempo.",
+   "depois": "o filme é sobre um dançarino apaixonado por uma corista, que por sua vez ama um homem que vive abrindo casas noturnas e não consegue se comprometer com nada na vida por muito tempo.",
+   "motivo": "frase absurda; gênero"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/0",
+   "antes": "foram escritas por Berlim,",
+   "depois": "foram escritas por Berlin,",
+   "motivo": "nome confundido com cidade"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/1",
+   "antes": "mostrar as músicas de Berlim.",
+   "depois": "mostrar as músicas de Berlin.",
+   "motivo": "nome confundido com cidade"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/1",
+   "antes": "segue uma fórmula semelhante de Crosby batendo Astaire pelas afeições de uma senhora de destaque. Comédia é principalmente fornecida por Billy De Wolfe, e vários números musicais são realizados por Olga San Juan.",
+   "depois": "segue uma fórmula semelhante: Crosby vence Astaire na disputa pelo afeto da mocinha. A comédia fica principalmente a cargo de Billy De Wolfe, e vários números musicais são interpretados por Olga San Juan.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/2",
+   "antes": "Caulfield era o protegido de Mark Sandrich",
+   "depois": "Caulfield era a protegida de Mark Sandrich",
+   "motivo": "gênero"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/3",
+   "antes": "O dançarino de tapinhas Paul Draper",
+   "depois": "O sapateador Paul Draper",
+   "motivo": "tradução literal (tap dancer)"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/3",
+   "antes": "que, então, 47, decidiu",
+   "depois": "que, então com 47 anos, decidiu",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/3",
+   "antes": "sua performance muito forte nas bilheterias o agradou muito, já que ele queria muito sair em alta.",
+   "depois": "seu ótimo desempenho nas bilheterias o deixou muito satisfeito, pois ele queria sair por cima.",
+   "motivo": "redação"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/4",
+   "antes": "que deixou muitos de seus colegas no jazz alto e seco,",
+   "depois": "que deixou muitos de seus colegas do jazz desamparados,",
+   "motivo": "expressão literal"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/4",
+   "antes": "onde ele foi relegado a tocar segundo violino para a liderança.",
+   "depois": "em que ficava em segundo plano em relação ao protagonista.",
+   "motivo": "expressão literal"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/4",
+   "antes": "que contou com Astaire liderando uma linha de dança inteira de Astaires.",
+   "depois": "em que Astaire dança à frente de uma fileira inteira de Astaires.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "l/0",
+   "antes": "é o 20o filme da série.",
+   "depois": "é o 20º filme da série.",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/0/0",
+   "antes": "Sach desenvolve uma habilidade estranha de cantar depois de ter suas amígdalas removidas, e Slip tenta contratá-lo em uma boate vizinha, o Rio Cabana. Repelido, mas sem medo, Slip convence Louie a converter sua doce loja em uma boate,",
+   "depois": "Sach desenvolve uma estranha capacidade de cantar depois de operar as amígdalas, e Slip tenta empregá-lo numa boate vizinha, o Rio Cabana. Rejeitado, mas sem desanimar, Slip convence Louie a transformar sua loja de doces numa boate,",
+   "motivo": "tradução literal (sweet shop)"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/0/1",
+   "antes": "os negócios estão crescendo. Rick Martin, dono do clube rival, envia a amiga Lola para garantir a assinatura de Sach em um contrato, usando a pretensão de que ela está pedindo seu autógrafo. Rick então persegue a outra estrela",
+   "depois": "os negócios prosperam. Rick Martin, dono do clube rival, manda a namorada Lola obter a assinatura de Sach num contrato, com o pretexto de que ela está pedindo um autógrafo. Rick então tenta atrair a outra estrela",
+   "motivo": "tradução; falso cognato"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/0/1",
+   "antes": "Seu médico de família removeu o \"toque na garganta\".",
+   "depois": "O médico da família lhe removeu o \"nó na garganta\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/1/h",
+   "antes": "Home media",
+   "depois": "Vídeo doméstico",
+   "motivo": "inglês em título de seção"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/1/0",
+   "antes": "O filme foi lançado duas vezes na mídia doméstica, primeiro em VHS",
+   "depois": "O filme foi lançado duas vezes em vídeo doméstico: primeiro em VHS",
+   "motivo": "redação"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/1/0",
+   "antes": "The Bowery Boys, Volume Um em 23",
+   "depois": "The Bowery Boys, Volume One, em 23",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "f/Elenco",
+   "antes": "Leo Gorcey Huntz Hall Gabriel Dell David Gorcey William Benedict",
+   "depois": "Leo Gorcey, Huntz Hall, Gabriel Dell, David Gorcey, William Benedict",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/0",
+   "antes": "os programas de televisão Time for Beany and Beany e Cecil.",
+   "depois": "os programas de televisão Time for Beany e Beany and Cecil.",
+   "motivo": "títulos misturados"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/1",
+   "antes": "Depois de deixar o ensino médio em 1931, ele se juntou",
+   "depois": "Depois de deixar a escola secundária, em 1931, ele se juntou",
+   "motivo": "redação"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/1",
+   "antes": "incluindo Porky Pig, Daffy Duck e Tweety.",
+   "depois": "incluindo Gaguinho (Porky Pig), Patolino (Daffy Duck) e Piu-Piu (Tweety).",
+   "motivo": "nomes brasileiros"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/1",
+   "antes": "foi inicialmente transmitida pela ABC em 1962 e reprise até 1967. É considerada a primeira série de televisão totalmente criativa e carregava",
+   "depois": "estreou na ABC em 1962 e foi reprisada até 1967. É considerada a primeira série de televisão inteiramente comandada por seu criador e trazia",
+   "motivo": "tradução sem sentido (creator-driven)"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/2",
+   "antes": "têm recebido elogios renovados em décadas desde então",
+   "depois": "voltaram a ser muito elogiados nas décadas seguintes",
+   "motivo": "redação"
+  },
+  {
+   "id": "bob-clampett",
+   "onde": "l/2",
+   "antes": "e humor irreverente e carregado de palavras.",
+   "depois": "e humor irreverente.",
+   "motivo": "trecho sem sentido"
+  },
+  {
+   "id": "born-yesterday",
+   "onde": "l/0",
+   "antes": "acreditando que faltava muito do valor da peça, então ele se aproximou de Kanin sobre a adaptação de um roteiro de sua própria peça. Por causa de envolvimentos legais,",
+   "depois": "achando que perdia muito do que a peça tinha de bom, e por isso pediu ao próprio Kanin que adaptasse a peça para o cinema. Por questões legais,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "born-yesterday",
+   "onde": "l/1",
+   "antes": "e eventualmente se apaixona por Paul.",
+   "depois": "e acaba se apaixonando por Paul.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "born-yesterday",
+   "onde": "l/2",
+   "antes": "Kanin frequentemente afirmava que Harry Brock era modelado pelo chefe de produção da Columbia, Harry Cohn, com quem Kanin tinha uma relação longa e testável. De acordo com o biógrafo Bob Thomas, Cohn sabia da atribuição de Kanin, mas não se importava com isso.",
+   "depois": "Kanin afirmava com frequência que Harry Brock fora inspirado no chefe de produção da Columbia, Harry Cohn, com quem Kanin tinha uma relação longa e tensa. De acordo com o biógrafo Bob Thomas, Cohn sabia da comparação feita por Kanin, mas não se importava com isso.",
+   "motivo": "tradução (testy)"
+  },
+  {
+   "id": "born-yesterday",
+   "onde": "f/Roteiro",
+   "antes": "Albert Mannheimer, Garson Kanin (uncredited)",
+   "depois": "Albert Mannheimer, Garson Kanin (não creditado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "brigadoon",
+   "onde": "x/0/0",
+   "antes": "se perdem nas florestas. Eles acontecem em Brigadoon, uma aldeia milagrosamente abençoada que aparece fora das névoas a cada cem anos por apenas um dia.",
+   "depois": "se perdem na mata. Eles chegam por acaso a Brigadoon, uma aldeia milagrosamente abençoada que surge das brumas uma vez a cada cem anos, por apenas um dia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "brigadoon",
+   "onde": "x/1/0",
+   "antes": "O produtor J. Arthur Rank adquiriu os direitos da peça oficial em fevereiro de 1951. De acordo com a imprensa, Metro-Goldwyn-Mayer pagou",
+   "depois": "O produtor J. Arthur Rank adquiriu os direitos da peça em fevereiro de 1951. De acordo com a imprensa, a Metro-Goldwyn-Mayer pagou",
+   "motivo": "redação"
+  },
+  {
+   "id": "brigadoon",
+   "onde": "x/1/0",
+   "antes": "Na época de seu elenco, um roteiro ainda não havia sido escrito,",
+   "depois": "Quando eles foram escalados, o roteiro ainda não havia sido escrito,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "brigadoon",
+   "onde": "x/1/0",
+   "antes": "Judy Garland foi anexada ao filme em um ponto durante a produção.",
+   "depois": "Em certo momento da produção, Judy Garland também esteve ligada ao filme.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bull-leaping",
+   "onde": "t",
+   "antes": "Bull-leaping",
+   "depois": "Salto sobre touros",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "bull-leaping",
+   "onde": "l/0",
+   "antes": "Bull-leaping é um termo para vários tipos de luta de touros não-violentos. Alguns são baseados em um ritual antigo da civilização minoica envolvendo um acrobata pulando sobre a parte de trás de um touro (ou vaca). Como esporte, sobrevive na Espanha, com touros, como; na França moderna, geralmente com vacas em vez de touros, como; e em Tamil Nadu, na Índia, com touros como Jallikattu.",
+   "depois": "Salto sobre touros é um nome para vários tipos de tourada não violenta. Alguns se baseiam num antigo ritual da civilização minoica em que um acrobata salta sobre o dorso de um touro (ou vaca). Como esporte, sobrevive na Espanha, com touros; na França atual, em geral com vacas em vez de touros; e em Tamil Nadu, na Índia, com touros, no jallikattu.",
+   "motivo": "inglês; frases cortadas (\"como;\")"
+  },
+  {
+   "id": "bull-leaping",
+   "onde": "l/1",
+   "antes": "Ritual saltando sobre touros é um motivo na arte figurativa da Idade do Bronze, especialmente na arte minoica, e o que são provavelmente objetos minoicos encontrados na Grécia micênica, mas também é encontrado às vezes na Anatólia hitita, no Levante, na Bactria e no Vale do Indo. É muitas vezes interpretado como uma representação de um rito realizado em conexão com a adoração de touros.",
+   "depois": "O salto ritual sobre touros é um motivo da arte figurativa da Idade do Bronze, sobretudo da arte minoica e de objetos provavelmente minoicos encontrados na Grécia micênica, mas aparece também, às vezes, na Anatólia hitita, no Levante, na Báctria e no vale do Indo. Costuma ser interpretado como a representação de um rito ligado ao culto do touro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bull-leaping",
+   "onde": "x/1/0",
+   "antes": "Acredita-se que a inclinação para o touro tenha sido um ritual chave na cultura de elite e talvez na religião minóica da civilização minóica na Idade do Bronze em Creta.",
+   "depois": "Acredita-se que o salto sobre touros tenha sido um ritual central na cultura da elite e talvez na religião da civilização minoica, na Idade do Bronze, em Creta.",
+   "motivo": "absurdo (\"inclinação para o touro\"); repetição"
+  },
+  {
+   "id": "bull-leaping",
+   "onde": "x/1/0",
+   "antes": "Representação da Bula no palácio de Knossos é um símbolo generalizado na arte e decoração deste sítio arqueológico.",
+   "depois": "A representação do touro é um símbolo muito presente na arte e na decoração do palácio de Cnossos.",
+   "motivo": "absurdo (\"Bula\"); forma portuguesa"
+  },
+  {
+   "id": "burt-kennedy",
+   "onde": "l/0",
+   "antes": "foi um roteirista e diretor americano conhecido principalmente por dirigir Westerns. Budd Boetticher o chamou de \"o melhor escritor ocidental de todos os tempos\".",
+   "depois": "foi um roteirista e diretor americano conhecido principalmente por dirigir faroestes. Budd Boetticher o chamou de \"o melhor roteirista de faroestes de todos os tempos\".",
+   "motivo": "tradução literal (western)"
+  },
+  {
+   "id": "burt-kennedy",
+   "onde": "x/0/0",
+   "antes": "Kennedy foi contratado e viu o serviço da Segunda Guerra Mundial na 1a Divisão de Cavalaria durante a Libertação das Filipinas como primeiro tenente. Ele recebeu a Estrela de Prata, Estrela de Bronze e Coração Púrpura com aglomerado de folhas de carvalho.",
+   "depois": "Kennedy tornou-se oficial e serviu na Segunda Guerra Mundial na 1ª Divisão de Cavalaria, durante a libertação das Filipinas, como primeiro-tenente. Recebeu a Estrela de Prata, a Estrela de Bronze e o Coração Púrpura com folha de carvalho (segunda condecoração).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "burt-kennedy",
+   "onde": "x/1/h",
+   "antes": "Batjac.",
+   "depois": "Batjac",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "burt-kennedy",
+   "onde": "x/1/0",
+   "antes": "Kennedy escreveu 13 episódios para uma série de TV sobre um mexicano, que John Wayne leu e tentou ser financiado como veículo para Pedro Gonzalez através da produção de Wayne.",
+   "depois": "Kennedy escreveu 13 episódios de uma série de TV sobre um mexicano; John Wayne os leu e tentou obter financiamento para a série, como veículo para Pedro Gonzalez, por meio de sua produtora.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/0",
+   "antes": "que atualmente serve como o 9o ministro-chefe de Tamil Nadu desde 10 de maio de 2026.",
+   "depois": "que é o 9º ministro-chefe de Tamil Nadu desde 10 de maio de 2026.",
+   "motivo": "ordinal; redação"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/1",
+   "antes": "Vijay fez sua estréia como um homem líder em",
+   "depois": "Vijay estreou como protagonista em",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/1",
+   "antes": "antes de fazer a transição para uma estrela de ação com",
+   "depois": "antes de se tornar astro de filmes de ação com",
+   "motivo": "tradução"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/1",
+   "antes": "Leo (2023) e O Maior de Todos os Tempos (2024), que estão entre os filmes Tamil de maior bilheteria.",
+   "depois": "Leo (2023) e The Greatest of All Time (2024), que estão entre os filmes tâmeis de maior bilheteria.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/2",
+   "antes": "Vijay cultivou seguidores, que ele consolidou na organização",
+   "depois": "Vijay formou uma grande base de fãs, que ele reuniu na organização",
+   "motivo": "tradução"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/2",
+   "antes": "como Kathi e Sarkar, ele cultivou a imagem de um protagonista irritado",
+   "depois": "como Kaththi e Sarkar, ele cultivou a imagem de um protagonista indignado",
+   "motivo": "grafia; tradução"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/3",
+   "antes": "um partido secular e igualitário, mas uma alternativa aos partidos Dravidianos estabelecidos.",
+   "depois": "um partido secular e igualitário, apresentado como alternativa aos partidos dravidianos estabelecidos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/3",
+   "antes": "eleição da Assembleia Legislativa Tamil Nadu de 2026",
+   "depois": "eleição de 2026 para a Assembleia Legislativa de Tamil Nadu",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "l/0",
+   "antes": "O filme é paralelo à história real",
+   "depois": "O filme acompanha a história real",
+   "motivo": "tradução"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "x/0/0",
+   "antes": "é assassinado dentro de um barbecue.",
+   "depois": "é assassinado dentro de um bar clandestino.",
+   "motivo": "tradução errada (base: speakeasy)"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "x/0/0",
+   "antes": "são condenados e sentenciados a 99 anos de prisão",
+   "depois": "são condenados, cada um, a 99 anos de prisão",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "x/1/0",
+   "antes": "20th Century-Fox informou em 24 de janeiro de 1947, que",
+   "depois": "A 20th Century-Fox informou, em 24 de janeiro de 1947, que",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "x/1/0",
+   "antes": "Fox tinha obtido as autorizações legais necessárias das pessoas envolvidas na história e tinha enviado o produtor Otto Lang e escritor",
+   "depois": "A Fox tinha obtido as autorizações legais necessárias das pessoas envolvidas na história e enviado o produtor Otto Lang e o roteirista",
+   "motivo": "redação"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "x/1/0",
+   "antes": "Eventualmente Quentin Reynolds",
+   "depois": "Mais tarde, Quentin Reynolds",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "f/Roteiro",
+   "antes": "Jerome Cady Jay Dratler Leonard Hoffman (adaptation) Quentin Reynolds (adaptation)",
+   "depois": "Jerome Cady, Jay Dratler, Leonard Hoffman (adaptação), Quentin Reynolds (adaptação)",
+   "motivo": "inglês e vírgulas na ficha"
+  },
+  {
+   "id": "call-northside-777",
+   "onde": "f/Elenco",
+   "antes": "James Stewart Richard Conte Lee J. Cobb Helen Walker Betty Garde Kasia Orzazewski Joanne De Bergh Howard Smith Moroni Olsen John McIntire Paul Harvey",
+   "depois": "James Stewart, Richard Conte, Lee J. Cobb, Helen Walker, Betty Garde, Kasia Orzazewski, Joanne De Bergh, Howard Smith, Moroni Olsen, John McIntire, Paul Harvey",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "cameron-mitchell",
+   "onde": "l/0",
+   "antes": "(nascida Mitzell;",
+   "depois": "(nascido Mitzell;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "cameron-mitchell",
+   "onde": "l/1",
+   "antes": "na produção da Broadway de Morte de um vendedor (1949)",
+   "depois": "na produção da Broadway de A Morte do Caixeiro-Viajante (1949)",
+   "motivo": "título brasileiro da peça; ajuste do conferente"
+  },
+  {
+   "id": "cameron-mitchell",
+   "onde": "l/2",
+   "antes": "Ao longo dos anos 1960, ele apareceu em filmes ocidentais e italianos, incluindo várias colaborações com o diretor Mario Bava, então na televisão dos EUA. Uma vez que ele fez a transição, ele estava estrelando como tio Buck Cannon na série ocidental The High Chaparral (1967-1971).",
+   "depois": "Nos anos 1960, apareceu em faroestes e em filmes italianos, incluindo várias colaborações com o diretor Mario Bava, e depois na televisão americana, onde estrelou, como o tio Buck Cannon, a série de faroeste The High Chaparral (1967–1971).",
+   "motivo": "tradução literal (Westerns); ajuste do conferente"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "l/0",
+   "antes": "Capitães das Nuvens (Shadows of Their Wings) é um filme de guerra americano de 1942 em Technicolor,",
+   "depois": "Captains of the Clouds é um filme de guerra americano de 1942, em Technicolor,",
+   "motivo": "título traduzido sem confirmação; trecho solto"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "l/0",
+   "antes": "e foi notável por ter sido a primeira longa-metragem de Hollywood filmada inteiramente no Canadá.",
+   "depois": "e o filme se destacou por ser o primeiro longa-metragem de Hollywood rodado inteiramente no Canadá.",
+   "motivo": "redação"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "l/1",
+   "antes": "Billy Bishop, o ás lutador da Primeira Guerra Mundial, que se interpretou no filme. As mesmas palavras também ecoam na narração do documentário O Leão Tem Asas (1939).",
+   "depois": "Billy Bishop, o ás da aviação de caça da Primeira Guerra Mundial, que interpretou a si mesmo no filme. As mesmas palavras também ecoam na narração do documentário The Lion Has Wings (1939).",
+   "motivo": "tradução; título traduzido sem confirmação"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "l/2",
+   "antes": "Um filme sobre o envolvimento canadense em curso fez sentido para o esforço de guerra americano.",
+   "depois": "Um filme sobre a participação do Canadá, já em curso, na guerra fazia sentido para o esforço de guerra americano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "f/Produção",
+   "antes": "Hal B. Wallis (executive producer) William Cagney (associate producer)",
+   "depois": "Hal B. Wallis (produtor executivo), William Cagney (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "f/Elenco",
+   "antes": "James Cagney Dennis Morgan Brenda Marshall Alan Hale George Tobias Reginald Gardiner Reginald Denny",
+   "depois": "James Cagney, Dennis Morgan, Brenda Marshall, Alan Hale, George Tobias, Reginald Gardiner, Reginald Denny",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "f/Música",
+   "antes": "Max Steiner (score) Harold Arlen Johnny Mercer (title song)",
+   "depois": "Max Steiner (trilha), Harold Arlen, Johnny Mercer (canção-título)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "captains-of-the-clouds",
+   "onde": "f/Fotografia",
+   "antes": "Sol Polito Wilfrid M. Cline",
+   "depois": "Sol Polito, Wilfrid M. Cline",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "l/0",
+   "antes": "Suas esculturas de arte mínimas variam de grandes obras públicas",
+   "depois": "Suas esculturas minimalistas vão de grandes obras públicas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "l/0",
+   "antes": "a grandes obras de interiores exibidas no chão (como, 1969), a pequenas obras íntimas (como, 1989 e, 2011).",
+   "depois": "a grandes obras de interior dispostas no chão e a pequenas obras intimistas.",
+   "motivo": "parênteses com títulos perdidos"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "x/0/0",
+   "antes": "de George (um mestre designer de encanamento de água doce para navios)",
+   "depois": "de George (projetista-chefe de sistemas de água doce para navios)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "x/0/1",
+   "antes": "Enquanto em Nova York, Frampton apresentou Andre ao trabalho de Constantin Brâncu Ói, e Andre se tornou re-acompanhado com um ex-colega de classe da Phillips Academy, Frank Stella, em 1958.",
+   "depois": "Em Nova York, Frampton apresentou Andre à obra de Constantin Brâncuși, e em 1958 Andre reencontrou um ex-colega da Phillips Academy, Frank Stella.",
+   "motivo": "nome corrompido; tradução"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "x/1/0",
+   "antes": "Andre citou Constantin Brâncu Ói como",
+   "depois": "Andre citou Constantin Brâncuși como",
+   "motivo": "nome corrompido"
+  },
+  {
+   "id": "carl-andre",
+   "onde": "x/1/0",
+   "antes": "(como Escultura Radial de Braço de Serra, 1959 e Exercício de Maple Spindle, 1959). Stella é notado como tendo dito a Andre (em relação a pedaços de madeira removida da escultura de Andre), \"Carl, isso é escultura, também.\"",
+   "depois": "(como Radial Arm Saw Sculpture, 1959, e Maple Spindle Exercise, 1959). Stella teria dito a Andre, a respeito dos pedaços de madeira retirados de uma de suas esculturas: \"Carl, isso também é escultura.\"",
+   "motivo": "títulos traduzidos literalmente; tradução"
+  },
+  {
+   "id": "carmelita-geraghty",
+   "onde": "l/0",
+   "antes": "Carmelita Geraghy (21 de março de 1901 - 7 de julho de 1966) foi uma atriz e pintora de cinema mudo americana.",
+   "depois": "Carmelita Geraghty (21 de março de 1901 - 7 de julho de 1966) foi uma atriz de cinema mudo e pintora americana.",
+   "motivo": "grafia do nome; ordem"
+  },
+  {
+   "id": "carmelita-geraghty",
+   "onde": "x/0/1",
+   "antes": "Geraghy nasceu em",
+   "depois": "Geraghty nasceu em",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "carmelita-geraghty",
+   "onde": "x/0/1",
+   "antes": "Geraghy alcançou um certo sucesso como jogador principal de Mack Sennett.",
+   "depois": "Geraghty alcançou certo sucesso como atriz principal nos filmes de Mack Sennett.",
+   "motivo": "gênero; tradução (leading lady)"
+  },
+  {
+   "id": "carmelita-geraghty",
+   "onde": "x/1/0",
+   "antes": "Ela se casou com a escritora e produtora Carey Wilson em 6 de maio de 1934, em Beverly Hills, e eles permaneceram casados até sua morte em 1962.",
+   "depois": "Ela se casou com o roteirista e produtor Carey Wilson em 6 de maio de 1934, em Beverly Hills, e eles permaneceram casados até a morte dele, em 1962.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "carmelita-geraghty",
+   "onde": "x/2/0",
+   "antes": "Geraghy morreu de um ataque cardíaco",
+   "depois": "Geraghty morreu de um ataque cardíaco",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "carousel",
+   "onde": "x/0/0",
+   "antes": "Billy Bigelow pergunta sobre voltar à Terra",
+   "depois": "Billy Bigelow pede para voltar à Terra",
+   "motivo": "tradução"
+  },
+  {
+   "id": "carousel",
+   "onde": "x/0/1",
+   "antes": "Billy, um ladrador de carrossel falando mal, e Julie Jordan, uma jovem e inocente trabalhadora de moinhos,",
+   "depois": "Billy, um rude pregoeiro de carrossel, e Julie Jordan, uma jovem e inocente operária de uma fiação,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carousel",
+   "onde": "x/0/1",
+   "antes": "incorre na ira da dona de carrossel ciumenta Sra. Mullin,",
+   "depois": "desperta a ira da ciumenta dona do carrossel, a Sra. Mullin,",
+   "motivo": "redação"
+  },
+  {
+   "id": "carousel",
+   "onde": "f/Roteiro",
+   "antes": "Phoebe Ephron Henry Ephron",
+   "depois": "Phoebe Ephron, Henry Ephron",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "l/0",
+   "antes": "com Nat King Cole (em sua aparição no filme final) e Stubby Kaye, que juntos executam a música-tema do filme, além de aparecer ao longo do filme na forma de menestréis ou trovadores viajantes como uma espécie de coro musical grego e dispositivo de enquadramento.",
+   "depois": "com Nat King Cole (em sua última aparição no cinema) e Stubby Kaye, que juntos cantam a música-tema e aparecem ao longo do filme como menestréis ou trovadores andarilhos, numa espécie de coro grego musical que emoldura a narrativa.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "l/1",
+   "antes": "The Ballad of Cat Ballou por Roy Chanslor",
+   "depois": "The Ballad of Cat Ballou, de Roy Chanslor",
+   "motivo": "redação"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "l/1",
+   "antes": "O romance de Chanslor era um ocidental sério,",
+   "depois": "O romance de Chanslor era um faroeste sério,",
+   "motivo": "tradução literal (western)"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "l/1",
+   "antes": "O filme faz referência a muitos filmes clássicos ocidentais, notadamente Shane. O filme foi selecionado pelo American Film Institute como o 10o maior ocidental de todos os tempos na lista dos 10 melhores filmes da AFI em 2008.",
+   "depois": "O filme faz referência a muitos faroestes clássicos, notadamente Shane. Em 2008, o American Film Institute o escolheu como o 10º maior faroeste de todos os tempos, na lista AFI's 10 Top 10.",
+   "motivo": "tradução literal (western)"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "f/Elenco",
+   "antes": "Jane Fonda Lee Marvin Michael Callan Dwayne Hickman Nat King Cole Stubby Kaye",
+   "depois": "Jane Fonda, Lee Marvin, Michael Callan, Dwayne Hickman, Nat King Cole, Stubby Kaye",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "cat-ballou",
+   "onde": "f/Música",
+   "antes": "Frank De Vol (score) Mack David (songs) Jerry Livingston (songs)",
+   "depois": "Frank De Vol (trilha), Mack David (canções), Jerry Livingston (canções)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "cathy-o-donnell",
+   "onde": "x/0/0",
+   "antes": "Ela fez sua estréia no cinema como um extra não creditado em Homem-Maravilha (1945).",
+   "depois": "Ela estreou no cinema como figurante não creditada em Wonder Man (1945).",
+   "motivo": "gênero; título traduzido sem confirmação"
+  },
+  {
+   "id": "cathy-o-donnell",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "cathy-o-donnell",
+   "onde": "x/1/0",
+   "antes": "alegando que Robert era \"extrema crueldade\".",
+   "depois": "alegando \"extrema crueldade\" da parte de Robert.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "cathy-o-donnell",
+   "onde": "x/1/1",
+   "antes": "seu 22o aniversário de casamento,",
+   "depois": "seu 22º aniversário de casamento,",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "cathy-o-donnell",
+   "onde": "f/Ocupação",
+   "antes": "atriz",
+   "depois": "Atriz",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/0",
+   "antes": "A conspiração catilinariana, às vezes chamada de segunda conspiração catilinariana, foi uma tentativa de golpe de Estado por Lúcio Sérgio Catilina (Catilina) para derrubar os cônsules romanos de 63 a.C. - Marco Tullius Cícero e Caio Antônio Híbrida -",
+   "depois": "A conspiração catilinária, às vezes chamada de segunda conspiração catilinária, foi uma tentativa de golpe de Estado de Lúcio Sérgio Catilina para derrubar os cônsules romanos de 63 a.C. — Marco Túlio Cícero e Caio Antônio Híbrida —",
+   "motivo": "formas portuguesas; repetição"
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/1",
+   "antes": "após a derrota de Catiline nas eleições consulares de 62, realizadas no início do outono 63. Ele reuniu uma coalizão de descontentes - aristocratas que tinham sido negados avanço político pelos eleitores, agricultores desapossados, e veteranos endividados de Sulla - e planejava tomar o consulado de Cícero e Antonius pela força.",
+   "depois": "após a derrota de Catilina nas eleições consulares para 62 a.C., realizadas no início do outono de 63. Ele reuniu uma coalizão de descontentes — aristocratas a quem os eleitores haviam negado ascensão política, agricultores despossuídos e veteranos de Sula endividados — e planejava tomar à força o consulado de Cícero e Antônio.",
+   "motivo": "formas portuguesas; tradução"
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/1",
+   "antes": "fazendo com que Catilina fugisse de Roma e, eventualmente, para seu exército na Etrúria.",
+   "depois": "fazendo Catilina fugir de Roma e, por fim, juntar-se ao seu exército na Etrúria.",
+   "motivo": "falso cognato; frase truncada"
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/1",
+   "antes": "a conselho do Senado, ele os executou sem julgamento. No início de janeiro de 62 a.C., Antonius derrotou Catiline na batalha,",
+   "depois": "por recomendação do Senado, mandou executá-los sem julgamento. No início de janeiro de 62 a.C., Antônio derrotou Catilina em batalha,",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/2",
+   "antes": "para o benefício de Cícero e para aumentar as narrativas dramáticas posteriores.",
+   "depois": "em benefício de Cícero e para dar mais dramaticidade às narrativas posteriores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caught-cheating",
+   "onde": "x/0/0",
+   "antes": "a rastreia até uma casa na estrada, com a intenção de matar seu amante. Ela escapa no carro, mas quando ele se avaria, ela vai para a estrada, onde é pega pelo inconsciente Sam Harris.",
+   "depois": "segue a pista dela até uma estalagem de beira de estrada, com a intenção de matar o amante. Ela foge de carro, mas, quando o carro quebra, segue a pé pela estrada, onde recebe carona do desavisado Sam Harris.",
+   "motivo": "tradução literal (roadhouse, unsuspecting)"
+  },
+  {
+   "id": "caught-cheating",
+   "onde": "x/0/0",
+   "antes": "Ele está prestes a se mudar para matá-lo, quando Sam é parado por excesso de velocidade. Quando Madelynne conta a história, ela é impressa nos jornais, e Sam se torna um herói para salvá-la.",
+   "depois": "Ele está prestes a matá-lo quando Sam é parado pela polícia por excesso de velocidade. Quando Madelynne conta a história, ela sai nos jornais, e Sam vira herói por tê-la salvado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "caught-cheating",
+   "onde": "f/Roteiro",
+   "antes": "W. Scott Darling Frances Hyland",
+   "depois": "W. Scott Darling, Frances Hyland",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "caught-cheating",
+   "onde": "f/Elenco",
+   "antes": "Charles Murray George Sidney Nita Martan",
+   "depois": "Charles Murray, George Sidney, Nita Martan",
+   "motivo": "vírgulas"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "benvenuto-cellini",
+   "onde": "l/0",
+   "problema": "\"século XVI\" em algarismos romanos; padrão é \"século 16\""
+  },
+  {
+   "id": "blonde-ice",
+   "onde": "x/0/0",
+   "problema": "\"A colunista da sociedade\" (society columnist) deveria ser \"A colunista social\""
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/3",
+   "problema": "\"o impedimento de fala de Draper\" soa literal (speech impediment = dificuldade de fala/gagueira)"
+  },
+  {
+   "id": "blue-skies",
+   "onde": "l/4",
+   "problema": "\"cansado e sem gasolina\" é literal (running out of gas = sem fôlego/sem energia)"
+  },
+  {
+   "id": "blues-busters",
+   "onde": "x/0/1",
+   "problema": "\"Palácio Bowery\" contradiz \"Palácio do Louie\" de x/0/0; \"a Lola irritada\" pede redação (\"Lola, irritada,\")"
+  },
+  {
+   "id": "brigadoon",
+   "onde": "x/1/0",
+   "problema": "\"O produtor J. Arthur Rank adquiriu os direitos\": a ficha dá Arthur Freed como produtor; conferir o nome na base. \"foram nomeados como protagonistas\" = anunciados"
+  },
+  {
+   "id": "cameron-mitchell",
+   "onde": "l/0",
+   "problema": "\"antes de entrar em filmes\" (estrear no cinema)"
+  },
+  {
+   "id": "cameron-mitchell",
+   "onde": "l/1",
+   "problema": "\"Cass Timberlane (1945)\": conferir o ano na base (o filme parece ser de 1947)"
+  },
+  {
+   "id": "c-joseph-vijay",
+   "onde": "l/1",
+   "problema": "grafia \"Thirupaaachi\" suspeita (Thiruppaachi?); falta \"e\" antes de \"Friends (2001)\""
+  },
+  {
+   "id": "catilinarian-conspiracy",
+   "onde": "l/1",
+   "problema": "\"mais nove conspiradores se organizando para Catilina\" (agindo em favor de Catilina)"
+  },
+  {
+   "id": "burt-kennedy",
+   "onde": "x/0/0",
+   "problema": "\"Eles se mudaram para Michigan\" quando ele já nascera em Michigan; conferir na base (voltaram?)"
+  },
+  {
+   "id": "beverly-bayne",
+   "onde": "x/0/0",
+   "problema": "\"se mudou para Chicago ... antes de se estabelecer em Chicago\" repetitivo/confuso; conferir na base"
+  },
+  {
+   "id": "bell-book-and-candle",
+   "onde": "l/0",
+   "problema": "\"O elenco de apoio apresenta\" (conta com); idem em cat-ballou l/0"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "bob-clampett",
+   "tipo": "duplicado",
+   "motivo": "mesma base que robert-clampett (Bob Clampett); decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "bell-book-and-candle",
+  "benjamin-h-kline",
+  "benvenuto-cellini",
+  "beverly-bayne",
+  "beverly-garland",
+  "bird-s-eye-view",
+  "blonde-ice",
+  "blue-skies",
+  "blues-busters",
+  "bob-clampett",
+  "born-yesterday",
+  "brigadoon",
+  "bull-leaping",
+  "burt-kennedy",
+  "c-joseph-vijay",
+  "call-northside-777",
+  "cameron-mitchell",
+  "captains-of-the-clouds",
+  "carl-andre",
+  "carmelita-geraghty",
+  "carousel",
+  "cat-ballou",
+  "cathy-o-donnell",
+  "catilinarian-conspiracy",
+  "caught-cheating"
+ ]
+}

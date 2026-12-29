@@ -1,0 +1,878 @@
+{
+ "edicoes": [
+  {
+   "id": "isamu-noguchi",
+   "onde": "l/0",
+   "antes": "foi um artista americano, designer de móveis",
+   "depois": "Isamu Noguchi foi um artista americano, designer de móveis",
+   "motivo": "sujeito ausente"
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "l/0",
+   "antes": "esculturas de luz Akari e peças de móveis",
+   "depois": "as luminárias Akari e peças de mobiliário",
+   "motivo": "tradução"
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "l/0",
+   "antes": "Seu trabalho é exibido na Fundação Isamu Noguchi e no Museu do Jardim em Nova York, bem como em muitos outros museus.",
+   "depois": "Seu trabalho está exposto no Museu-Jardim da Fundação Isamu Noguchi, em Nova York, e em muitos outros museus.",
+   "motivo": "nome da instituição truncado"
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "x/0/0",
+   "antes": "Léonie Gilmour, um escritor americano que editou grande parte do trabalho de Noguchi.",
+   "depois": "Léonie Gilmour, uma escritora americana que editou grande parte da obra do poeta.",
+   "motivo": "gênero; ambiguidade"
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "x/0/1",
+   "antes": "planejava se casar com o repórter do Washington Post, Ethel Armes. Depois de propor a Armes, Yone partiu para o Japão no final de agosto, estabelecendo-se em Tóquio e esperando sua chegada; seu noivado caiu meses depois, quando Armes soube de Léonie e seu filho recém-nascido.",
+   "depois": "planejava se casar com a repórter do Washington Post Ethel Armes. Depois de pedi-la em casamento, Yone partiu para o Japão no fim de agosto e se estabeleceu em Tóquio, à espera dela; o noivado foi desfeito meses depois, quando Armes soube da existência de Léonie e do filho recém-nascido.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "x/0/2",
+   "antes": "chegando em Yokohama para conhecer Yone. Ao chegar, seu filho finalmente recebeu o nome de Isamu (é, \"coragem\"). No entanto, Yone se casou com uma japonesa quando chegaram, e estava ausente da infância de seu filho.",
+   "depois": "chegando a Yokohama, onde Yone os esperava. Na chegada, o menino finalmente recebeu o nome de Isamu (\"coragem\"). Yone, porém, já tinha se casado com uma japonesa, e esteve ausente da infância do filho.",
+   "motivo": "lixo; tempo verbal; ajuste: vírgula antes de \"e\""
+  },
+  {
+   "id": "isamu-noguchi",
+   "onde": "f/Área",
+   "antes": "Escultura paisagem arquitetura mobiliário design",
+   "depois": "Escultura, paisagismo, arquitetura, mobiliário, design",
+   "motivo": "lista sem vírgulas"
+  },
+  {
+   "id": "it-started-with-eve",
+   "onde": "l/0",
+   "antes": "Começou com Eve é um filme",
+   "depois": "*It Started with Eve* é um filme",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "it-started-with-eve",
+   "onde": "l/0",
+   "antes": "e o último em que ela trabalhou com o produtor (Joe Pasternak) e diretor (Henry Koster) que a preparou para o estrelato. Começou com Eve, foi refeito em 1964, como eu preferiria ser rico.",
+   "depois": "e o último que ela fez com o produtor Joe Pasternak e o diretor Henry Koster, que a haviam levado ao estrelato. Ganhou uma refilmagem em 1964, *I'd Rather Be Rich*.",
+   "motivo": "título traduzido literalmente; sintaxe"
+  },
+  {
+   "id": "it-started-with-eve",
+   "onde": "x/0/0",
+   "antes": "seu filho Johnny retorna da Cidade do México para seu leito de morte. O médico assistente, Dr. Harvey, informa Johnny",
+   "depois": "seu filho Johnny volta da Cidade do México para junto dele. O médico que o atende, Dr. Harvey, informa a Johnny",
+   "motivo": "tradução"
+  },
+  {
+   "id": "it-started-with-eve",
+   "onde": "x/0/0",
+   "antes": "Johnny dirige rápido para o hotel para encontrar sua noiva, Gloria Pennington, mas ela está com a mãe. Desesperado, ele pergunta a primeira mulher plausível que ele vê, a garota de chapéu Anne Terry, se ela pode interpretar Gloria para uma breve introdução ao seu pai fracassado. Ela concorda. Ela é gentil com o homem sitiado, e ele está satisfeito com a maneira dela.",
+   "depois": "Johnny corre de carro para o hotel para buscar a noiva, Gloria Pennington, mas ela saiu com a mãe. Desesperado, ele pede à primeira mulher plausível que vê, Anne Terry, moça da chapelaria, que se passe por Gloria num breve encontro com o pai enfermo. Ela concorda. É gentil com o velho, que fica encantado com o jeito dela.",
+   "motivo": "tradução literal; conferido na base"
+  },
+  {
+   "id": "j-walter-ruben",
+   "onde": "l/0",
+   "antes": "Ele está enterrado no Cemitério Glendale's Forest Lawn Memorial Park.",
+   "depois": "Está sepultado no cemitério Forest Lawn Memorial Park, em Glendale.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "j-walter-ruben",
+   "onde": "f/Ocupação",
+   "antes": "Escritor, diretor",
+   "depois": "Roteirista, diretor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jack-perrin",
+   "onde": "x/0/0",
+   "antes": "logo após o início do século XX.",
+   "depois": "logo após o início do século 20.",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "jack-perrin",
+   "onde": "x/1/0",
+   "antes": "Luke's Lost Liberty ao lado",
+   "depois": "*Luke's Lost Liberty*, ao lado",
+   "motivo": "título"
+  },
+  {
+   "id": "jack-perrin",
+   "onde": "x/1/0",
+   "antes": "Perrin fez um nome para si mesmo, estrelando em uma série de suspense, melodrama e filmes em série.",
+   "depois": "Perrin ganhou fama estrelando filmes de suspense, melodramas e seriados.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jack-perrin",
+   "onde": "x/1/0",
+   "antes": "Ele geralmente tocava como Jack Perrin",
+   "depois": "Ele geralmente atuava com o nome de Jack Perrin",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "jack-perrin",
+   "onde": "f/Local de nascimento",
+   "antes": "Três Rios, Michigan",
+   "depois": "Three Rivers, Michigan",
+   "motivo": "topônimo traduzido"
+  },
+  {
+   "id": "james-algar",
+   "onde": "x/0/h",
+   "antes": "Polêmica.",
+   "depois": "Polêmica",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "james-algar",
+   "onde": "x/0/0",
+   "antes": "Algar dirigiu um documentário vencedor do Oscar White Wilderness, que contém uma cena que supostamente retrata uma migração em massa, e termina com os lemingues pulando para o Oceano Ártico. Em 1982, o programa da revista CBC Television The Fifth Estate transmitiu um documentário sobre crueldade animal em Hollywood chamado Cruel Camera, com foco em White Wilderness, bem como o programa de televisão Wild Kingdom.",
+   "depois": "Algar dirigiu *White Wilderness*, documentário vencedor do Oscar que contém uma cena que supostamente retrata uma migração em massa de lemingues e termina com os animais saltando no oceano Ártico. Em 1982, o programa jornalístico *The Fifth Estate*, da CBC Television, transmitiu um documentário sobre crueldade com animais em Hollywood, *Cruel Camera*, centrado em *White Wilderness* e no programa de televisão *Wild Kingdom*.",
+   "motivo": "sintaxe; tradução"
+  },
+  {
+   "id": "james-algar",
+   "onde": "x/0/0",
+   "antes": "descobriu que a cena de leme foi filmada no rio Bow perto de Canmore, Alberta, e que o mesmo pequeno grupo de lemes foi transportado para o local, atropelou toca-discos, e repetidamente empurrou um penhasco para implicar suicídio em massa.",
+   "depois": "descobriu que a cena dos lemingues foi filmada no rio Bow, perto de Canmore, em Alberta, e que o mesmo pequeno grupo de lemingues foi levado ao local, posto para correr sobre plataformas giratórias e empurrado repetidas vezes de um penhasco, para sugerir um suicídio em massa.",
+   "motivo": "absurdos de tradução (leme, toca-discos)"
+  },
+  {
+   "id": "james-algar",
+   "onde": "x/0/1",
+   "antes": "especialista em leme, que alegou que a espécie particular de leme",
+   "depois": "especialista em lemingues, que afirmou que a espécie de lemingue",
+   "motivo": "leme = lemingue"
+  },
+  {
+   "id": "james-w-horne",
+   "onde": "l/0",
+   "antes": "(14 de dezembro de 1881 29 de junho de 1942)",
+   "depois": "(14 de dezembro de 1881 - 29 de junho de 1942)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "james-w-horne",
+   "onde": "l/1",
+   "antes": "durante anos abrangendo a Primeira Guerra Mundial, um período em que essas \"jogações de capítulo\" cinematográficas eram tanto aclamadas pela crítica quanto lucrativas.",
+   "depois": "nos anos em torno da Primeira Guerra Mundial, período em que esses filmes em capítulos eram tanto aclamados pela crítica quanto lucrativos.",
+   "motivo": "tradução literal (chapter plays)"
+  },
+  {
+   "id": "james-w-horne",
+   "onde": "x/0/h",
+   "antes": "Era silenciosa.",
+   "depois": "Cinema mudo",
+   "motivo": "tradução literal (silent era)"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "t",
+   "antes": "Jan Brueghel the Elder",
+   "depois": "Jan Brueghel, o Velho",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/0",
+   "antes": "Um amigo íntimo e colaborador frequente de Peter Paul Rubens, os dois artistas foram os principais pintores flamengos na pintura barroca flamenga das primeiras três décadas do século XVII.",
+   "depois": "Amigo íntimo e colaborador frequente de Peter Paul Rubens, foi, ao lado dele, um dos principais pintores do barroco flamengo nas três primeiras décadas do século 17.",
+   "motivo": "sintaxe; século"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/1",
+   "antes": "peças de caça, cenas de aldeias, cenas de batalha e cenas de fogo do inferno e do submundo.",
+   "depois": "cenas de caça, cenas de aldeia, cenas de batalha e cenas infernais e do mundo subterrâneo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/1",
+   "antes": "no primeiro quarto do século XVII. No entanto, ele geralmente evitava pintar figuras grandes, como em retratos, embora muitas vezes colaborasse com outros pintores que faziam isso, enquanto fazia os cenários da paisagem, e às vezes as roupas.",
+   "depois": "no primeiro quarto do século 17. No entanto, geralmente evitava pintar figuras grandes, como as de retratos, embora colaborasse muitas vezes com pintores que as faziam, encarregando-se das paisagens de fundo e, às vezes, das roupas.",
+   "motivo": "século; sintaxe"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/2",
+   "antes": "Brueghel representava o tipo de pictor doctus, o pintor erudito cujas obras são informadas pelos motivos religiosos e aspirações da Contra-Reforma Católica, bem como a revolução científica",
+   "depois": "Brueghel representava o tipo do *pictor doctus*, o pintor erudito cujas obras se nutrem dos motivos religiosos e das aspirações da Contrarreforma católica, bem como da revolução científica",
+   "motivo": "sintaxe; ortografia"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/2",
+   "antes": "Ele foi pintor da corte do arquiduque e duquesa Albert VII e Isabella, soberanos",
+   "depois": "Foi pintor da corte dos arquiduques Alberto e Isabel, soberanos",
+   "motivo": "nomes em forma portuguesa"
+  },
+  {
+   "id": "jan-brueghel-the-elder",
+   "onde": "l/3",
+   "antes": "O artista foi apelidado de \"Velvet\" Brueghel, \"Flor\" Brueghel, e \"Paraíso\" Brueghel. Acredita-se que o primeiro lhe foi dado por causa de seu domínio na renderização de tecidos. O segundo apelido é uma referência à sua fama como pintor de (embora não seja especialista em) peças de flores e o último a sua invenção do gênero da paisagem paradisíaca. Seu irmão Pieter Brueghel, o Jovem, era tradicionalmente apelidado porque acreditava-se que ele era o criador",
+   "depois": "O artista recebeu os apelidos de Brueghel \"de Veludo\", Brueghel \"das Flores\" e Brueghel \"do Paraíso\". Acredita-se que o primeiro se deva a seu domínio na representação de tecidos. O segundo refere-se à sua fama como pintor de quadros de flores (embora não fosse especializado neles), e o último, à sua invenção do gênero da paisagem paradisíaca. Seu irmão Pieter Brueghel, o Jovem, era tradicionalmente apelidado de Brueghel \"do Inferno\", porque se acreditava que ele fosse o criador",
+   "motivo": "inglês solto; apelido omitido (conferido na base)"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "l/0",
+   "antes": "(nascida Roemer, 30 de outubro de 1914 4 de maio de 2009)",
+   "depois": "(nascida Roemer; 30 de outubro de 1914 - 4 de maio de 2009)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "l/0",
+   "antes": "por seus retratos de Alice Moore no filme de terror Cat People de 1942, e sua sequência, A Maldição do Gato.",
+   "depois": "por interpretar Alice Moore no filme de terror *Cat People* (1942) e em sua continuação, *The Curse of the Cat People*.",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "x/0/0",
+   "antes": "jogar golfe e voar aviões",
+   "depois": "jogar golfe e pilotar aviões",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "x/0/1",
+   "antes": "Randolph é o primo de primeira classe que removeu do escritor John McPhee.",
+   "depois": "Randolph era prima do escritor John McPhee, em primeiro grau e com uma geração de diferença.",
+   "motivo": "absurdo de tradução (first cousin once removed)"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "x/1/0",
+   "antes": "Ela foi finalmente escolhida pela Warner Bros. e apareceu em papéis de filmes em 1941. Sua estreia na tela veio em Manpower em 1941.",
+   "depois": "Acabou contratada pela Warner Bros. e passou a aparecer em filmes em 1941. Sua estreia na tela foi em *Manpower* (1941).",
+   "motivo": "tradução; repetição"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "x/2/0",
+   "antes": "Randolph era casado com",
+   "depois": "Randolph foi casada com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jane-randolph",
+   "onde": "x/3/0",
+   "antes": "por complicações de um quadril quebrado",
+   "depois": "por complicações de uma fratura no quadril",
+   "motivo": "tradução"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "t",
+   "antes": "Cerâmica japonesa e porcelana",
+   "depois": "Cerâmica e porcelana japonesas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/0",
+   "antes": "é um dos mais antigos artesanatos japoneses e formas de arte, que remonta ao período neolítico. Tipos incluem louça, cerâmica, louça, porcelana e louça azul e branca.",
+   "depois": "A cerâmica e a porcelana japonesas estão entre as mais antigas formas de artesanato e de arte do Japão e remontam ao período neolítico. Entre os tipos estão a louça de barro, o grés, a porcelana e a louça azul e branca.",
+   "motivo": "sujeito ausente; repetição"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/0",
+   "antes": "Os louças de barro foram feitos desde o período Jōmon",
+   "depois": "Objetos de barro são feitos desde o período Jōmon",
+   "motivo": "concordância"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/0",
+   "antes": "O Japão é ainda mais distinguido pela estima incomum que a cerâmica tem dentro de sua tradição artística, devido à",
+   "depois": "O Japão se distingue também pela estima incomum de que a cerâmica goza em sua tradição artística, graças à",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/0",
+   "antes": "importadas da Coréia. Essas porcelanas ficaram conhecidas como Imari wares,",
+   "depois": "importadas da Coreia. Essas porcelanas ficaram conhecidas como porcelana Imari,",
+   "motivo": "ortografia; inglês solto"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/1",
+   "antes": "e alguns eram artistas-potadores, por exemplo,",
+   "depois": "e alguns eram, ao mesmo tempo, artistas e ceramistas, como",
+   "motivo": "termo inexistente; ajuste: artist-potters, sem hierarquizar"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/1",
+   "antes": "e sua influência pesa com a dos oleiros. Outro importante constituinte japonês da arte é a popularidade contínua de gloriados não-vidrados, mesmo depois que a porcelana se tornou popular. Desde o século IV dC, cerâmica japonesa",
+   "depois": "e sua influência se equipara à dos oleiros. Outro traço importante dessa arte no Japão é a popularidade contínua das peças sem vidrado, mesmo depois que a porcelana se popularizou. Desde o século 4 d.C., a cerâmica japonesa",
+   "motivo": "termo absurdo; século"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/1",
+   "antes": "em uma criação exclusivamente japonesa, com a forma resultante sendo distintamente japonesa. Desde meados do século XVII,",
+   "depois": "em criações de feitio distintamente japonês. Desde meados do século 17,",
+   "motivo": "redundância; século"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/1",
+   "antes": "No século XX, uma indústria caseira de cerâmica começou a se enraizar e emergir.",
+   "depois": "No século 20, uma indústria caseira de cerâmica começou a se firmar.",
+   "motivo": "século; redundância"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/2",
+   "antes": "duas tradições estéticas polarizadas. Por um lado, há uma tradição de cerâmica muito simples e aproximadamente acabada, principalmente em louça de barro e usando uma paleta muda de cores da terra.",
+   "depois": "duas tradições estéticas opostas. De um lado, há uma tradição de cerâmica muito simples e de acabamento rústico, sobretudo em louça de barro, com uma paleta discreta de tons terrosos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/2",
+   "antes": "relacionadas à cerimônia do chá japonês e incorporam os princípios estéticos de. A maioria dos produtos raku, onde a decoração final é em parte aleatória, é nesta tradição. A outra tradição é de produtos de fábrica altamente acabados e coloridos,",
+   "depois": "relacionadas à cerimônia do chá japonesa. A maior parte da cerâmica raku, em que a decoração final é em parte aleatória, pertence a essa tradição. A outra tradição é a de peças de fábrica coloridas e de acabamento esmerado,",
+   "motivo": "frase cortada; tradução"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/2",
+   "antes": "de pedras simples, mas perfeitamente formadas e envidraçadas,",
+   "depois": "de peças de grés simples, mas de forma perfeita e vidradas,",
+   "motivo": "tradução literal (stoneware)"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/2",
+   "antes": "No século XVI, uma série de estilos de mercadorias rústicas utilitárias tradicionais,",
+   "depois": "No século 16, vários estilos tradicionais de louça rústica utilitária,",
+   "motivo": "século; tradução"
+  },
+  {
+   "id": "jean-muir",
+   "onde": "l/0",
+   "antes": "(nascido Jean Muir Fullarton;",
+   "depois": "(nascida Jean Muir Fullarton;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jean-muir",
+   "onde": "l/0",
+   "antes": "a primeira artista a ser listada na lista negra",
+   "depois": "a primeira artista a entrar na lista negra",
+   "motivo": "repetição"
+  },
+  {
+   "id": "jean-muir",
+   "onde": "x/0/0",
+   "antes": "Um filho único, Muir nasceu em Suffern, Nova York. Seu pai era um contador público certificado, e sua mãe era uma professora substituta.",
+   "depois": "Filha única, Muir nasceu em Suffern, Nova York. Seu pai era contador e sua mãe, professora substituta.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "jean-muir",
+   "onde": "f/Local de nascimento",
+   "antes": "Sofreu, Nova York",
+   "depois": "Suffern, Nova York",
+   "motivo": "topônimo deturpado"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "l/0",
+   "antes": "Ele era um ídolo matinée e um homem de liderança durante a década de 1930",
+   "depois": "Foi ídolo das matinês e galã na década de 1930",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "l/0",
+   "antes": "a Córix de Guerre",
+   "depois": "a Cruz de Guerra",
+   "motivo": "termo deturpado"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "l/1",
+   "antes": "retomou sua carreira, em Hollywood, bem como sua França natal, tipicamente jogando pistas românticas suaves.",
+   "depois": "retomou a carreira, tanto em Hollywood quanto em sua França natal, em geral em papéis de galã romântico.",
+   "motivo": "tradução literal (playing leads)"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "x/0/0",
+   "antes": "quando Jean de la Lune (Jean da Lua) foi produzido em 1931.",
+   "depois": "com *Jean de la Lune*, produzido em 1931.",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "x/1/0",
+   "antes": "com quem ele foi casado de 1938 a 1940, em última análise, divorciando-se. Enquanto estava em Hollywood, Aumont casou com Maria Montez, uma atriz dominicana. Ela era conhecida como a Rainha de Technicolor",
+   "depois": "com quem foi casado de 1938 a 1940, quando se divorciaram. Em Hollywood, Aumont casou-se com Maria Montez, atriz dominicana conhecida como a Rainha do Technicolor",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "x/1/0",
+   "antes": "tiveram um filho, uma filha, Tina (1946-2006).",
+   "depois": "tiveram uma filha, Tina (1946-2006).",
+   "motivo": "contradição"
+  },
+  {
+   "id": "jean-pierre-aumont",
+   "onde": "x/1/1",
+   "antes": "quando conheceu o príncipe",
+   "depois": "quando ela conheceu o príncipe",
+   "motivo": "sujeito trocado"
+  },
+  {
+   "id": "jean-porter",
+   "onde": "l/0",
+   "antes": "Abbott e Costello in Hollywood",
+   "depois": "Abbott and Costello in Hollywood",
+   "motivo": "título original deturpado"
+  },
+  {
+   "id": "jean-porter",
+   "onde": "l/1",
+   "antes": "Porter era casado com Edward Dmytryk, que era um dos dez de Hollywood,",
+   "depois": "Porter foi casada com Edward Dmytryk, um dos Dez de Hollywood,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jean-porter",
+   "onde": "x/0/0",
+   "antes": "Porter nasceu em Cisco, Texas, de um trabalhador da Texas e Pacific Railway e professor de música. Quando ela tinha um ano de idade, ela foi chamada de \"bebê mais bonito\" no condado de Eastland. Aos 10 anos, ela apresentou um programa de rádio de meia hora no sábado de manhã na estação WRR em Dallas, Texas. Ela também passou um verão trabalhando para a banda Vaudeville de Ted Lewis.",
+   "depois": "Porter nasceu em Cisco, Texas; um de seus pais trabalhava na ferrovia Texas and Pacific Railway, e o outro dava aulas de música. Com um ano de idade, foi eleita o \"bebê mais bonito\" do condado de Eastland. Aos 10 anos, apresentava um programa de rádio de meia hora nas manhãs de sábado na emissora WRR, em Dallas, Texas. Também passou um verão trabalhando com a banda de vaudeville de Ted Lewis.",
+   "motivo": "tradução literal; ajuste: band = banda"
+  },
+  {
+   "id": "jean-porter",
+   "onde": "x/1/0",
+   "antes": "como substituto de Shirley Temple em Até o Fim dos Tempos,",
+   "depois": "como substituta de Shirley Temple em *Till the End of Time*,",
+   "motivo": "gênero; título sem confirmação"
+  },
+  {
+   "id": "jean-porter",
+   "onde": "x/1/1",
+   "antes": "Dmytryk estava enfrentando uma sentença de prisão por um desprezo da acusação do Congresso, demitido da RKO, e impedido de trabalhar nos Estados Unidos. O casal se mudou para a Inglaterra, onde deu à luz o primeiro dos três filhos. Depois que eles foram forçados a voltar para os EUA em 1950 devido ao seu passaporte expirado, Dmytryk foi preso por seis meses sob acusação de desprezo. Porter agora se encontrava em uma situação extremamente difícil, já que não tinha carreira e dinheiro para sustentar sua família.",
+   "depois": "Dmytryk enfrentava uma pena de prisão por desacato ao Congresso, tinha sido demitido da RKO e estava impedido de trabalhar nos Estados Unidos. O casal se mudou para a Inglaterra, onde ela deu à luz o primeiro dos três filhos. Depois que foram forçados a voltar aos EUA em 1950 por causa do passaporte vencido, Dmytryk cumpriu seis meses de prisão por desacato. Porter se viu então numa situação extremamente difícil, sem carreira nem dinheiro para sustentar a família.",
+   "motivo": "tradução literal (contempt = desacato)"
+  },
+  {
+   "id": "jean-willes",
+   "onde": "l/0",
+   "antes": "Willes é familiar para os espectadores modernos por seus papéis em vários temas curtos de Três Patetas.",
+   "depois": "Willes é conhecida do público de hoje por seus papéis em vários curtas-metragens dos Três Patetas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jean-willes",
+   "onde": "x/0/0",
+   "antes": "Ela nasceu em Los Angeles para William Simmons Willes e Velma Harrington Duncan Willes, e passou parte de sua infância em Seattle e parte de Salt Lake City.",
+   "depois": "Nasceu em Los Angeles, filha de William Simmons Willes e Velma Harrington Duncan Willes, e passou parte da infância em Seattle e parte em Salt Lake City.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jean-willes",
+   "onde": "f/Cônjuge",
+   "antes": "Gerard Cowhig Frank Donahue",
+   "depois": "Gerard Cowhig, Frank Donahue",
+   "motivo": "vírgula ausente"
+  },
+  {
+   "id": "jed-prouty",
+   "onde": "l/0",
+   "antes": "como o vagabundo vaudeville booker em The Broadway Melody (1929), o gerente de teatro em Laurel e Hardy Hollywood Party (1934), o publicitário oleoso em A Star is Born (1937), o chefe dos policiais Keystone em Hollywood Cavalcade (1939), e o executivo de rádio de rede em James Stewart Pot o' Gold (1941).",
+   "depois": "como o agente de vaudeville gago de *The Broadway Melody* (1929), o gerente de teatro de *Hollywood Party* (1934), com o Gordo e o Magro, o publicitário untuoso de *Nasce uma Estrela* (1937), o chefe dos Keystone Cops de *Hollywood Cavalcade* (1939) e o executivo de uma rede de rádio de *Pot o' Gold* (1941), com James Stewart.",
+   "motivo": "inglês solto; tradução literal (conferido na base)"
+  },
+  {
+   "id": "jed-prouty",
+   "onde": "x/0/0",
+   "antes": "era um artista vaudeville antes",
+   "depois": "era artista de vaudeville antes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jed-prouty",
+   "onde": "x/0/0",
+   "antes": "Nasce Uma Estrela",
+   "depois": "Nasce uma Estrela",
+   "motivo": "grafia do título"
+  },
+  {
+   "id": "jed-prouty",
+   "onde": "f/Anos de atividade",
+   "antes": "1910–1952 (including stage years before movies)",
+   "depois": "1910–1952 (incluindo os anos de palco antes do cinema)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jed-prouty",
+   "onde": "f/Cônjuge",
+   "antes": "Marion Murray (?-1951; her death)",
+   "depois": "Marion Murray (até a morte dela, em 1951)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jim-bannon",
+   "onde": "l/0",
+   "antes": "por seu trabalho na série I Love a Mystery e Red Ryder durante",
+   "depois": "por seu trabalho em *I Love a Mystery* e *Red Ryder* durante",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "jim-bannon",
+   "onde": "x/0/0",
+   "antes": "onde jogou futebol, beisebol e polo. Em 1944, ele era inelegível (classificado 4-F) para o serviço da Segunda Guerra Mundial, devido a uma úlcera, então serviu como instrutor de voo civil.",
+   "depois": "onde jogou futebol americano, beisebol e polo. Em 1944, foi considerado inapto (classificação 4-F) para o serviço militar na Segunda Guerra Mundial por causa de uma úlcera, e então serviu como instrutor de voo civil.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jim-bannon",
+   "onde": "x/1/0",
+   "antes": "Jack (19402017) e Maggie (b. 1947). No entanto, suas obrigações de contrato Red Ryder tiveram um impacto sobre o casamento,",
+   "depois": "Jack (1940-2017) e Maggie (nascida em 1947). No entanto, as obrigações de Bannon no contrato dos filmes de Red Ryder prejudicaram o casamento,",
+   "motivo": "datas grudadas; inglês solto"
+  },
+  {
+   "id": "jim-bannon",
+   "onde": "x/1/0",
+   "antes": "tornou-se um ator como seus pais.",
+   "depois": "tornou-se ator, como os pais.",
+   "motivo": "estilo"
+  },
+  {
+   "id": "jim-bannon",
+   "onde": "f/Ocupação",
+   "antes": "Ator, anunciador",
+   "depois": "Ator, locutor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-barclay",
+   "onde": "l/0",
+   "antes": "estrelando principalmente em filmes B e cliffhangers,",
+   "depois": "atuando principalmente em filmes B e seriados de aventura,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "joan-barclay",
+   "onde": "x/0/0",
+   "antes": "A filha do Sr. e Sra. P. H. Greear, Barclay nasceu",
+   "depois": "Filha do casal P. H. Greear, Barclay nasceu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-barclay",
+   "onde": "x/0/0",
+   "antes": "\"uma cantora e uma jogadora\"",
+   "depois": "\"uma cantora e intérprete\"",
+   "motivo": "falso sentido (player); ajuste: base diz \"a singer and player\" (ambíguo); \"intérprete\" sem escolher sentido"
+  },
+  {
+   "id": "joan-barclay",
+   "onde": "x/1/h",
+   "antes": "Anos mais tarde.",
+   "depois": "Últimos anos",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "joan-barclay",
+   "onde": "x/1/0",
+   "antes": "ela começou a receber papéis cada vez mais não creditados, uma tendência que só aumentaria com o tempo. Em 1944, ela apareceu em seis filmes, quatro dos quais não foram creditados. Em 1945, ela estrelou o mistério de Charlie Chan, The Shanghai Cobra.",
+   "depois": "ela passou a receber cada vez mais papéis sem crédito, tendência que só aumentaria com o tempo. Em 1944, apareceu em seis filmes, em quatro dos quais sem crédito. Em 1945, atuou no filme de mistério de Charlie Chan *The Shanghai Cobra*.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-caulfield",
+   "onde": "l/0",
+   "antes": "ela começou uma carreira no palco em 1943 que acabou por assinar como atriz com a Paramount Pictures.",
+   "depois": "ela começou em 1943 uma carreira no teatro que a levou a um contrato com a Paramount Pictures.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "joan-caulfield",
+   "onde": "x/1/0",
+   "antes": "Ele correu para 67 apresentações.",
+   "depois": "A peça teve 67 apresentações.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-caulfield",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "joan-caulfield",
+   "onde": "x/2/0",
+   "antes": "com David Niven tendo o segundo faturamento como seu interesse romântico. Ela se separou de Ross, culpando o estresse de trabalhar na Sally, e então descobriu que ela estava grávida.",
+   "depois": "com David Niven em segundo lugar nos créditos, como seu par romântico. Ela se separou de Ross, atribuindo a separação ao estresse do trabalho na série *Sally*, e então descobriu que estava grávida.",
+   "motivo": "tradução literal (billing)"
+  },
+  {
+   "id": "joan-davis",
+   "onde": "l/0",
+   "antes": "Lembrado melhor para a comédia de televisão dos anos 1950 I Married Joan, Davis teve uma carreira de sucesso como atriz de cinema (notavelmente na comédia Abbott e Costello Hold That Ghost), e uma estrela principal da comédia de rádio dos anos 1940.",
+   "depois": "Lembrada sobretudo pela comédia de televisão *I Married Joan*, dos anos 1950, Davis teve uma carreira de sucesso como atriz de cinema (notadamente na comédia *Hold That Ghost*, de Abbott e Costello) e foi uma das principais estrelas da comédia radiofônica dos anos 1940.",
+   "motivo": "gênero; sintaxe"
+  },
+  {
+   "id": "joan-davis",
+   "onde": "l/1",
+   "antes": "que se casaram em St. Paul em 23 de novembro de 1910. Davis era um artista desde a infância.",
+   "depois": "que se casaram em Saint Paul em 23 de novembro de 1910. Davis se apresentava desde a infância.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "joan-davis",
+   "onde": "f/Local de nascimento",
+   "antes": "São Paulo, Minnesota",
+   "depois": "Saint Paul, Minnesota",
+   "motivo": "topônimo traduzido"
+  },
+  {
+   "id": "joan-davis",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, vaudevillian",
+   "depois": "Atriz, artista de vaudeville",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/0/0",
+   "antes": "em Garrett, Indiana, George e Ida Bowersox,",
+   "depois": "em Garrett, Indiana, filho de George e Ida Bowersox,",
+   "motivo": "palavra ausente"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/0/0",
+   "antes": "Ele se juntou a um grupo de palco de ações e viajou",
+   "depois": "Entrou para uma companhia teatral de repertório e viajou",
+   "motivo": "tradução literal (stock company)"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/0/0",
+   "antes": "ele se tornou um dos homens mais populares.",
+   "depois": "ele se tornou um dos galãs mais populares.",
+   "motivo": "tradução literal (leading men)"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/1/0",
+   "antes": "estava dirigindo Gary Cooper em Souls at Sea dentro e fora da costa de Santa Catalina. O ator de 50 anos alugou uma sapateira de 16 pés e navegou até a ilha, esperando conseguir uma parte na foto, só para saber que já havia sido lançada.",
+   "depois": "dirigia Gary Cooper em *Souls at Sea* na ilha de Santa Catalina e em suas águas. O ator de 50 anos alugou um veleiro de 16 pés (cerca de 5 metros) e navegou até a ilha na esperança de conseguir um papel no filme, mas soube que o elenco já estava completo.",
+   "motivo": "absurdo de tradução (sloop, picture, cast)"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/1/0",
+   "antes": "Chuck Palahniuk diz que a lenda popular dita John simplesmente entrou no oceano ao ouvir essa notícia.",
+   "depois": "Segundo Chuck Palahniuk, diz a lenda popular que Bowers simplesmente entrou no mar ao receber a notícia.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "john-bowers",
+   "onde": "x/1/2",
+   "antes": "recebeu uma estrela de cinema na Calçada da Fama de Hollywood em 1709 Vine Street em 1960.",
+   "depois": "recebeu em 1960 uma estrela na Calçada da Fama de Hollywood, no número 1709 da Vine Street.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "john-e-ince-jr",
+   "onde": "l/0",
+   "antes": "foi um ator americano de cinema e cinema, e um diretor de cinema.",
+   "depois": "foi um ator americano de teatro e cinema e diretor de cinema.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "john-e-ince-jr",
+   "onde": "l/0",
+   "antes": "irmão mais velho de Thomas H. Ince, e Ralph Ince.",
+   "depois": "irmão mais velho de Thomas H. Ince e Ralph Ince.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "john-e-ince-jr",
+   "onde": "x/0/0",
+   "antes": "companhia de teatro de ações na",
+   "depois": "companhia teatral de repertório da",
+   "motivo": "tradução literal (stock company)"
+  },
+  {
+   "id": "john-howard",
+   "onde": "x/0/0",
+   "antes": "Ele era um Phi Beta Kappa graduado do que agora é a Universidade Case Western Reserve.",
+   "depois": "Formou-se, como membro da sociedade acadêmica Phi Beta Kappa, no que hoje é a Universidade Case Western Reserve.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/0",
+   "antes": "vários filmes ocidentais de alto perfil,",
+   "depois": "vários faroestes de destaque,",
+   "motivo": "tradução literal (western)"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/0",
+   "antes": "e Gunfight no OK Corral (1957)",
+   "depois": "e *Gunfight at the O.K. Corral* (1957)",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/1",
+   "antes": "Outros papéis no cinema da Irlanda incluem A Walk in the Sun (1945), Joan Of Arc (1948), Spartacus (1960), 55 Days at Pequim (1963), A Queda do Império Romano (1964), Os Aventureiros (1970), e Adeus, Meu Adorável (1975). Ele também apareceu em muitas séries de televisão, nomeadamente The Cheaters (1960-1962). No final dos anos 1960 e 1970, ele trabalhou no cinema italiano, incluindo o Spaghetti Westerns Run, Man, Run (1968), o giallo One on Top of the Other (1969),",
+   "depois": "Outros papéis de Ireland no cinema incluem *A Walk in the Sun* (1945), *Joan of Arc* (1948), *Spartacus* (1960), *55 Days at Peking* (1963), *A Queda do Império Romano* (1964), *Os Aventureiros* (1970) e *Farewell, My Lovely* (1975). Ele também apareceu em muitas séries de televisão, notadamente *The Cheaters* (1960-1962). No fim dos anos 1960 e nos anos 1970, trabalhou no cinema italiano, inclusive no faroeste espaguete *Run, Man, Run* (1968), no giallo *One on Top of the Other* (1969)",
+   "motivo": "nome traduzido como país; títulos deturpados; inglês solto"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/1",
+   "antes": "e o controverso drama de guerra Salon Kitty (1976).",
+   "depois": "e no controverso drama de guerra *Salon Kitty* (1976).",
+   "motivo": "concordância com a correção anterior"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/2",
+   "antes": "a Irlanda foi presenteada com uma estrela na Calçada da Fama de Hollywood por sua contribuição para a indústria da televisão.",
+   "depois": "Ireland recebeu uma estrela na Calçada da Fama de Hollywood por sua contribuição à televisão.",
+   "motivo": "nome traduzido como país"
+  },
+  {
+   "id": "john-merton",
+   "onde": "f/Cônjuge",
+   "antes": "Esther Anita Swarts (married 1921-1940);, Ellen Margaret Curtan (married 1942, 1950)",
+   "depois": "Esther Anita Swarts (1921-1940), Ellen Margaret Curtan (1942, 1950)",
+   "motivo": "inglês e lixo na ficha"
+  },
+  {
+   "id": "john-russell",
+   "onde": "l/0",
+   "antes": "por seu papel como Marechal Dan Troop na série de televisão ABC Western Lawman de 1958 a 1962 e seu papel principal como aventureiro internacional Tim Kelly na série de TV sindicada Soldados da Fortuna de 1955 a 1957.",
+   "depois": "pelo papel do xerife Dan Troop na série de faroeste *Lawman*, da ABC, de 1958 a 1962, e pelo papel principal do aventureiro internacional Tim Kelly na série *Soldiers of Fortune*, vendida a várias emissoras, de 1955 a 1957.",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "john-russell",
+   "onde": "x/0/0",
+   "antes": "Russell nasceu em Los Angeles para o executivo da companhia de seguros John Henry Russell e sua esposa, Amy Requa, a mais velha de três filhos. Ele frequentou a Universidade da Califórnia, Los Angeles como atleta estudantil.",
+   "depois": "Russell nasceu em Los Angeles, filho do executivo de seguros John Henry Russell e de sua esposa, Amy Requa, e era o mais velho de três filhos. Estudou na Universidade da Califórnia em Los Angeles (UCLA), onde foi atleta universitário.",
+   "motivo": "tradução literal; ambiguidade"
+  },
+  {
+   "id": "john-s-robertson",
+   "onde": "l/0",
+   "antes": "foi um ator canadense e mais tarde diretor de cinema talvez mais conhecido por sua adaptação para a tela de 1920 do Dr. Jekyll e Mr. Hyde, estrelado por John Barrymore.",
+   "depois": "foi um ator e, mais tarde, diretor de cinema canadense, talvez mais conhecido por sua adaptação de 1920 de *Dr. Jekyll and Mr. Hyde*, estrelada por John Barrymore.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "john-s-robertson",
+   "onde": "x/0/0",
+   "antes": "Famous PlayersLasky",
+   "depois": "Famous Players-Lasky",
+   "motivo": "hífen ausente"
+  },
+  {
+   "id": "john-s-robertson",
+   "onde": "x/0/0",
+   "antes": "em meio à crescente prevalência de imagens sonoras.",
+   "depois": "com o avanço do cinema falado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-s-robertson",
+   "onde": "x/0/1",
+   "antes": "escrita pelo baixista do grupo Chris Hillman e guitarrista Roger McGuinn",
+   "depois": "escrita pelo baixista do grupo, Chris Hillman, e pelo guitarrista Roger McGuinn",
+   "motivo": "sintaxe"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "john-bowers",
+   "onde": "l/0",
+   "problema": "\"incluindo vários assuntos curtos\" (short subjects = curtas-metragens); \"Nasce Uma Estrela\" com maiúscula indevida (também em x/1/1)"
+  },
+  {
+   "id": "jean-willes",
+   "onde": "x/1/0",
+   "problema": "\"jogador de futebol da NFL\" = jogador de futebol americano"
+  },
+  {
+   "id": "john-merton",
+   "onde": "l/0",
+   "problema": "\"tio-avô do acadêmico Hollis Robbins\": conferir gênero na base (Hollis Robbins pode ser mulher)"
+  },
+  {
+   "id": "japanese-pottery-and-porcelain",
+   "onde": "l/1",
+   "problema": "\"influenciada pelas sensibilidades artísticas de civilizações vizinhas do leste asiático, como cerâmica chinesa e coreana\": enumeração mal construída; \"Ceramistas e oleiros japoneses se inspiraram em seus colegas artísticos\" literal"
+  },
+  {
+   "id": "john-ireland-2",
+   "onde": "l/1",
+   "problema": "títulos misturados: *A Queda do Império Romano* e *Os Aventureiros* em português sem confirmação registrada, demais no original"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "john-ireland-2",
+   "tipo": "duplicado",
+   "motivo": "mesma base (John Ireland) que o verbete john-ireland; decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "isamu-noguchi",
+  "it-started-with-eve",
+  "j-walter-ruben",
+  "jack-perrin",
+  "james-algar",
+  "james-w-horne",
+  "jan-brueghel-the-elder",
+  "jane-randolph",
+  "japanese-pottery-and-porcelain",
+  "jean-muir",
+  "jean-pierre-aumont",
+  "jean-porter",
+  "jean-willes",
+  "jed-prouty",
+  "jim-bannon",
+  "joan-barclay",
+  "joan-caulfield",
+  "joan-davis",
+  "john-bowers",
+  "john-e-ince-jr",
+  "john-howard",
+  "john-ireland-2",
+  "john-merton",
+  "john-russell",
+  "john-s-robertson"
+ ]
+}
