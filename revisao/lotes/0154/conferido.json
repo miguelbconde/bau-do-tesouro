@@ -1,0 +1,1118 @@
+{
+ "edicoes": [
+  {
+   "id": "albert-ray",
+   "onde": "l/0",
+   "antes": "Ele nasceu em New Rochelle, Nova York e morreu",
+   "depois": "Nasceu em New Rochelle, Nova York, e morreu",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "albert-ray",
+   "onde": "f/Local de nascimento",
+   "antes": "Nova Rochelle",
+   "depois": "New Rochelle",
+   "motivo": "nome do lugar"
+  },
+  {
+   "id": "albert-ray",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema roteirista",
+   "depois": "Diretor de cinema, ator, roteirista",
+   "motivo": "lista sem vírgula"
+  },
+  {
+   "id": "aldo-ray",
+   "onde": "l/0",
+   "antes": "como jogador contratado da Columbia Pictures",
+   "depois": "como ator contratado da Columbia Pictures",
+   "motivo": "contract player"
+  },
+  {
+   "id": "aldo-ray",
+   "onde": "l/0",
+   "antes": "The Marrying Kind, Pat e Mike (que",
+   "depois": "The Marrying Kind, Pat and Mike (que",
+   "motivo": "título literal"
+  },
+  {
+   "id": "aldo-ray",
+   "onde": "l/0",
+   "antes": "Sua voz atlética e rude e rasteira o via frequentemente digitado em papéis de \"cara duro\" ao longo de sua carreira, que durou até o final dos anos 80.",
+   "depois": "Sua voz rouca e seu físico atlético fizeram com que fosse frequentemente escalado para papéis de \"durão\" ao longo de sua carreira, que durou até o fim dos anos 1980.",
+   "motivo": "frase sem sentido (typecast)"
+  },
+  {
+   "id": "aldo-ray",
+   "onde": "l/1",
+   "antes": "em recursos de maior perfil, incluindo O Segredo do NIMH (1982)",
+   "depois": "em produções de maior destaque, como The Secret of NIMH (1982)",
+   "motivo": "features; título literal"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "l/0",
+   "antes": "escultor italiano de alto nível baroque",
+   "depois": "escultor italiano do alto barroco",
+   "motivo": "inglês/tradução"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "l/0",
+   "antes": "Ele agora é mais admirado por seus bustos de retrato que têm grande vivacidade e dignidade.",
+   "depois": "Hoje é mais admirado por seus bustos-retrato, de grande vivacidade e dignidade.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/0/0",
+   "antes": "onde ainda jovem, ele foi aprendiz",
+   "depois": "onde, ainda jovem, foi aprendiz",
+   "motivo": "redação"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/0/0",
+   "antes": "Aos vinte anos, Ferdinando I, Duque de Mântua, começou a encomendar obras dele",
+   "depois": "Quando ele tinha vinte anos, Ferdinando I, duque de Mântua, começou a lhe encomendar obras",
+   "motivo": "sujeito deslocado"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/0/0",
+   "antes": "com uma introdução do duque de Mântua ao sobrinho",
+   "depois": "com uma carta de apresentação do duque de Mântua para o sobrinho",
+   "motivo": "introduction"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/1/0",
+   "antes": "ganharam a maioria das principais comissões escultóricas romanas",
+   "depois": "receberam a maioria das principais encomendas de escultura em Roma",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/1/0",
+   "antes": "seu companheiro Bolognese, Domenichino",
+   "depois": "seu conterrâneo bolonhês Domenichino",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/1/0",
+   "antes": "Suas primeiras comissões romanas incluíam terracota e alguns bustos",
+   "depois": "Suas primeiras encomendas romanas incluíram obras em terracota e alguns bustos",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "t",
+   "antes": "Alexander Helios",
+   "depois": "Alexandre Hélio",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "l/0",
+   "antes": "Alexander Helios (final de 40 a.C.",
+   "depois": "Alexandre Hélio (final de 40 a.C.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "l/0",
+   "antes": "filho do faraó Cleópatra VII da dinastia ptolomaica e triunvir romano Marco Antônio. A irmã gêmea fraterna de Alexander era Cleópatra Selene II.",
+   "depois": "filho da faraó Cleópatra VII, da dinastia ptolomaica, e do triúnviro romano Marco Antônio. Sua irmã gêmea (não idêntica) era Cleópatra Selene II.",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "l/0",
+   "antes": "Seu segundo nome em grego antigo significa \"Sol\"; este era o equivalente do segundo nome de sua irmã gêmea Selene (é), que significa \"Lua\".",
+   "depois": "Seu segundo nome, Hélio, significa \"Sol\" em grego antigo e corresponde ao segundo nome de sua irmã gêmea, Selene, que significa \"Lua\".",
+   "motivo": "lixo (é)"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Alexander Helios nasceu e estudou",
+   "depois": "Alexandre Hélio nasceu e foi educado",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Ele era o segundo dos três filhos de Cleópatra",
+   "depois": "Era o segundo dos três filhos homens de Cleópatra",
+   "motivo": "precisão"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Alexander Helios, de seis anos, estava vestido com um traje Median",
+   "depois": "Alexandre Hélio, de seis anos, foi vestido com um traje medo",
+   "motivo": "forma portuguesa; inglês"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Armênia, Mídia, Pártia",
+   "depois": "Armênia, Média, Pártia",
+   "motivo": "nome da região"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Artavasdes I da Mídia Atropatene",
+   "depois": "Artavasdes I da Média Atropatene",
+   "motivo": "nome da região"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "x/0/0",
+   "antes": "Alexandre estava noivo de seu parente distante Iotapa, uma princesa da mídia atropatena",
+   "depois": "Alexandre foi prometido em casamento a uma parente distante, Iotapa, princesa da Média Atropatene",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "f/Nascimento",
+   "antes": "c. 40 BC (presumed, exact date unknown)",
+   "depois": "c. 40 a.C. (data exata desconhecida)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "f/Morte",
+   "antes": "possibly between 29 and 25 BC",
+   "depois": "possivelmente entre 29 e 25 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "l/0",
+   "antes": "Alexandre, o Filellene",
+   "depois": "Alexandre, o Filo-heleno",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "l/0",
+   "antes": "até sua morte em 454 a.C.. Ele foi sucedido por seu filho mais velho, Perdiccas II.",
+   "depois": "até sua morte, em 454 a.C. Foi sucedido por seu filho mais velho, Pérdicas II.",
+   "motivo": "ponto duplo; forma portuguesa"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/0/0",
+   "antes": "Alexander era o único filho de Amyntas I e um cônjuge desconhecido, cujo nome talvez fosse Eurydice. Ele tinha uma irmã chamada Gygaea (é).",
+   "depois": "Alexandre era o único filho de Amintas I e de uma esposa desconhecida, cujo nome talvez fosse Eurídice. Tinha uma irmã chamada Gygaea.",
+   "motivo": "lixo (é); formas portuguesas"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/0/1",
+   "antes": "De acordo com Heródoto, Alexandre casou Gygaea com o general persa Bubares, enquanto um vassalo do Império Aquemênida como suborno para encobrir o assassinato de uma embaixada persa. Mesmo que o casamento",
+   "depois": "Segundo Heródoto, Alexandre, quando era vassalo do Império Aquemênida, deu Gygaea em casamento ao general persa Bubares como suborno para encobrir o assassinato de uma embaixada persa. Embora o casamento",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/0/1",
+   "antes": "ou, pelo menos, boatos de seu tempo na Macedônia. É mais provável que Amyntas tenha arranjado o casamento por volta de 510, ou que Alexander tenha lidado com isso depois que seu pai morreu.",
+   "depois": "ou, pelo menos, de boatos que ouviu quando esteve na Macedônia. É mais provável que Amintas tenha arranjado o casamento por volta de 510 a.C., ou que Alexandre tenha cuidado disso depois da morte do pai.",
+   "motivo": "formas portuguesas; redação"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/1/h",
+   "antes": "Emissão",
+   "depois": "Descendência",
+   "motivo": "issue = descendência"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/1/0",
+   "antes": "Alexander e sua esposa não identificada tiveram pelo menos seis filhos: Perdiccas II, sucedeu Alexander I. Menelaus, pai de Amyntas II da Trácia.",
+   "depois": "Alexandre e sua esposa, cujo nome não se conhece, tiveram pelo menos seis filhos, entre eles Pérdicas II, que o sucedeu, e Menelau, pai de Amintas II.",
+   "motivo": "lista despejada"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/2/0",
+   "antes": "filho de Amyntas II",
+   "depois": "filho de Amintas II",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/2/0",
+   "antes": " Consequentemente, o gráfico abaixo não explica cada complexidade cronológica, genealógica e dinástica. Em vez disso, representa uma reconstrução comum dos primeiros Argeads avançados por historiadores como Hammond, Elizabeth D. Carney e Joseph Roisman.",
+   "depois": "",
+   "motivo": "refere gráfico inexistente"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/2/0",
+   "antes": "dinastia Argead",
+   "depois": "dinastia argéada",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "x/2/0",
+   "antes": "nem seu filho nem um Argead.",
+   "depois": "nem seu filho nem um argéada.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "f/Morte",
+   "antes": "454 BC",
+   "depois": "454 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-i-of-macedon",
+   "onde": "f/Cônjuge",
+   "antes": "unknown",
+   "depois": "desconhecida",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-knox",
+   "onde": "l/1",
+   "antes": "Knox interpretou Control na adaptação da minissérie da BBC de 1979 do espião de John le Carre. Ele atuou em filmes como Europa 51, Vikings, O Dia Mais Longo, Condenado e Modesty Blaise. Ele trabalhava com o diretor Joseph Losey, um colega americano que vivia no Reino Unido.",
+   "depois": "Knox interpretou Control na minissérie da BBC de 1979 adaptada de Tinker Tailor Soldier Spy, de John le Carré. Atuou em filmes como Europa 51, The Vikings, The Longest Day, The Damned e Modesty Blaise. Trabalhou muitas vezes com o diretor americano Joseph Losey, também vítima da lista negra e radicado no Reino Unido.",
+   "motivo": "título perdido; títulos literais; tradução | conferente: mantido 'americano' (base: fellow American blacklistee)"
+  },
+  {
+   "id": "alexander-knox",
+   "onde": "x/0/0",
+   "antes": "Eles estrelaram juntos na peça",
+   "depois": "Os dois atuaram juntos na peça",
+   "motivo": "redação"
+  },
+  {
+   "id": "alexander-knox",
+   "onde": "x/0/0",
+   "antes": "Eles tiveram um filho Andrew Joseph Knox (nascido em 1947, morreu por suicídio em 1987) que se tornou ator",
+   "depois": "Tiveram um filho, Andrew Joseph Knox (1947–1987, morto por suicídio), que se tornou ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "l/0",
+   "antes": "Aleksander Mikhailovich Rodchenko (é 3 de dezembro de 1956) foi um artista russo e soviético, escultor, fotógrafo e designer gráfico. Ele foi um dos fundadores do construtivismo e do design russo, ele era casado com o artista Varvara Stepanova.",
+   "depois": "Aleksandr Mikhailovich Rodchenko (5 de dezembro de 1891 – 3 de dezembro de 1956) foi um artista, escultor, fotógrafo e designer gráfico russo e soviético. Foi um dos fundadores do construtivismo e do design russo. Era casado com a artista Varvara Stepanova.",
+   "motivo": "lixo (é); data da ficha; gênero | conferente: sem 'moderno' acrescentado"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "l/1",
+   "antes": "dos mais versáteis construtivistas e produtivistas artistas a emergir",
+   "depois": "dos mais versáteis artistas construtivistas e produtivistas surgidos",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "l/1",
+   "antes": "antes de se voltar para a montagem de fotos e fotografia. Sua fotografia era socialmente engajada, formalmente inovadora, e oposta a uma estética pictórica. Preocupado com a necessidade de séries de fotos analíticas-documentárias, ele frequentemente filmava seus súditos de ângulos estranhos - geralmente acima ou abaixo - para chocar o espectador e adiar o reconhecimento.",
+   "depois": "antes de se voltar para a fotomontagem e a fotografia. Sua fotografia era socialmente engajada, formalmente inovadora e contrária à estética pictorialista. Preocupado com a necessidade de séries fotográficas analítico-documentais, muitas vezes fotografava seus temas de ângulos inusitados - geralmente de cima ou de baixo - para chocar o espectador e retardar o reconhecimento.",
+   "motivo": "súditos; filmava; tradução"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "l/1",
+   "antes": "como se o examinasse na rodada, em vez de olhar através da mesma fechadura de novo e de novo.",
+   "depois": "como se o examinasse por todos os lados, em vez de olhar sempre pelo mesmo buraco de fechadura.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "l/2",
+   "antes": "e projetou seu logotipo \"Martelo e Sickle\".",
+   "depois": "e por ter criado seu logotipo com a foice e o martelo.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "x/0/0",
+   "antes": "atraindo muita inspiração de revistas de arte",
+   "depois": "tirando muita inspiração de revistas de arte",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "f/Local da morte",
+   "antes": "Moscou, Rússia, URSS, União Soviética",
+   "depois": "Moscou, União Soviética",
+   "motivo": "redundância"
+  },
+  {
+   "id": "alfeios",
+   "onde": "t",
+   "antes": "Alfeios",
+   "depois": "Alfeu",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/0",
+   "antes": "O Alpheios (latim Alpheus), às vezes escrito Alfeiós, é o principal fluxo do sistema de drenagem do Vale do Alpheios, um tipo dendrítico, originário das encostas norte do Monte Taygetus, localizado no centro do Peloponeso da Grécia, e fluindo para o noroeste para as proximidades de Olympia, onde se volta para o oeste e, depois de ser ancorado pela barragem do Golfo de Flokas, uma instalação de A entrada no golfo através de terras agrícolas e através de uma praia de areia despovoada parcialmente bloqueada por um espeto é hidrologicamente não espetacular, com a água muito rasa para ser navegável por qualquer embarcação, exceto a menor.",
+   "depois": "O Alfeu (em grego, Alfeiós; em latim, Alpheus) é o curso principal do sistema de drenagem do vale do Alfeu, de tipo dendrítico. Nasce nas encostas norte do Monte Taígeto, no centro do Peloponeso, na Grécia, e corre para noroeste até as proximidades de Olímpia, onde vira para oeste e, depois de represado pela barragem de Flokas, uma usina hidrelétrica, deságua num golfo do Mar Jônico. Sua entrada no golfo, por terras agrícolas e por uma praia de areia despovoada, parcialmente bloqueada por uma restinga, é hidrologicamente modesta: a água é rasa demais para qualquer embarcação, exceto as menores.",
+   "motivo": "frase truncada e sem sentido (base en) | conferente: repõe a barragem de Flokas (base en); golfo de Kyparissia e Pirgos sem segunda fonte, retirados"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/2",
+   "antes": "Assim, a \"fonte\" dos Alpheios sempre foi",
+   "depois": "Assim, a \"fonte\" do Alfeu sempre foi",
+   "motivo": "forma portuguesa; concordância"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/2",
+   "antes": "conectar os Alpheios através de canais subterrâneos para a região dos \"40 rios\" do planalto da Arcadia central",
+   "depois": "ligar o Alfeu, por canais subterrâneos, à região dos \"40 rios\" do planalto central da Arcádia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/3",
+   "antes": "Os Alpheios de hoje têm pouca semelhança com os Alpheios históricos.",
+   "depois": "O Alfeu de hoje pouco se parece com o Alfeu histórico.",
+   "motivo": "forma portuguesa; concordância"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/4",
+   "antes": "O dendrismo é principalmente à direita. é esquerda, há",
+   "depois": "O dendrismo ocorre principalmente na margem direita. À esquerda, há",
+   "motivo": "lixo (é)"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/4",
+   "antes": "continua como Monte Taygetus",
+   "depois": "continua como Monte Taígeto",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/4",
+   "antes": "Todo o sudoeste de Peloponeso está dividido em Arcadia por esta grande calha, considerada duas bacias, que deve ter sido em algum lugar antes de qualquer dendrismo extenso.",
+   "depois": "Todo o sudoeste do Peloponeso é separado da Arcádia por esta grande calha, considerada como duas bacias, que já devia existir de alguma forma antes de qualquer dendrismo extenso.",
+   "motivo": "frase sem sentido (base en)"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/5",
+   "antes": "A divisão entre as cristas ocorre porque elas foram primordialmente compactadas juntas na orogenia helénica",
+   "depois": "A divisão entre as cristas se deve ao fato de terem sido originalmente comprimidas umas contra as outras na orogenia helênica",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/5",
+   "antes": "Após a extensão do arco helênico, o anel externo das ilhas, abriu o Mar Egeu",
+   "depois": "Depois, a extensão do arco helênico, o anel externo de ilhas, abriu o Mar Egeu",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/6",
+   "antes": "a margem direita do Vale Alpheios tornou-se uma zona defensiva para a proteção da Arcadia central. Durante a chamada invasão Dorian começando cerca de 1000 a.C., os habitantes da era do ferro (Dorians)",
+   "depois": "a margem direita do vale do Alfeu tornou-se uma zona defensiva para a proteção da Arcádia central. Durante a chamada invasão dórica, iniciada por volta de 1000 a.C., os habitantes da Idade do Ferro (os dórios)",
+   "motivo": "inglês; forma portuguesa"
+  },
+  {
+   "id": "alfeios",
+   "onde": "l/6",
+   "antes": "tomar o centro de Arcadia. A população lá manteve sua cultura (Arcado-Chipriota) e independência política. Os Dorianos mantiveram o vale, que é responsável",
+   "depois": "tomar o centro da Arcádia. A população dali manteve sua cultura (arcado-cipriota) e sua independência política. Os dórios ficaram com o vale, o que explica",
+   "motivo": "inglês; forma portuguesa"
+  },
+  {
+   "id": "alfie",
+   "onde": "l/0",
+   "antes": "Após sua estréia no Plaza Theatre",
+   "depois": "Após sua estreia no Plaza Theatre",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "alfie",
+   "onde": "l/1",
+   "antes": "O enredo segue um jovem, um homem mulherengo levando uma vida egocêntrica, focado em seu próprio prazer até que os eventos o obriguem",
+   "depois": "O enredo acompanha um jovem mulherengo que leva uma vida egocêntrica, voltada para o próprio prazer, até que os acontecimentos o obriguem",
+   "motivo": "redação | conferente: subjuntivo após 'até que'"
+  },
+  {
+   "id": "alfie",
+   "onde": "l/1",
+   "antes": "usando-as para sexo e assuntos domésticos",
+   "depois": "usando-as para sexo e para serviços domésticos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alfie",
+   "onde": "x/0/0",
+   "antes": "Alfie Elkins, um belo, egoísta, narcisista motorista de Cockney em Londres, goza",
+   "depois": "Alfie Elkins, um motorista londrino cockney, bonito, egoísta e narcisista, goza",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "alfie",
+   "onde": "x/0/0",
+   "antes": "assim como ele fica sua namorada submissa, Gilda, grávida. Alfie não pensa em roubar combustível e dinheiro do empregador",
+   "depois": "ao mesmo tempo em que engravida sua submissa namorada, Gilda. Alfie não vê problema em roubar combustível e dinheiro do patrão",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "alfie",
+   "onde": "x/0/0",
+   "antes": "e mantê-lo em vez de desistir dele.",
+   "depois": "e criá-lo em vez de entregá-lo para adoção.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/1",
+   "antes": "Depois de fazer sua estréia como atriz quando criança",
+   "depois": "Depois de estrear como atriz ainda criança",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/1",
+   "antes": "Estudante do Ano (2012)",
+   "depois": "Student of the Year (2012)",
+   "motivo": "título literal"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/2",
+   "antes": "um espião disfarçado no thriller Raazi",
+   "depois": "uma espiã infiltrada no thriller Raazi",
+   "motivo": "gênero"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/2",
+   "antes": "O último deles também lhe rendeu o prêmio de Melhor Atriz.",
+   "depois": "Este último também lhe rendeu o National Film Award de Melhor Atriz.",
+   "motivo": "prêmio sem nome"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/2",
+   "antes": "A última delas lhe rendeu um quinto prêmio de Melhor Atriz na Filmfare, seguido por um recorde de sexta posição por sua atuação",
+   "depois": "Este último lhe rendeu um quinto Filmfare de Melhor Atriz; o sexto, um recorde, veio por sua atuação",
+   "motivo": "frase sem sentido | conferente: redação"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "l/3",
+   "antes": "é um investidor e um proeminente endossante da marca",
+   "depois": "é investidora e uma garota-propaganda de destaque",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "alia-bhatt",
+   "onde": "f/Local de nascimento",
+   "antes": "Bombay",
+   "depois": "Bombaim",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "alice-day",
+   "onde": "x/1/0",
+   "antes": "O dia apareceu em 70 filmes",
+   "depois": "Day apareceu em 70 filmes",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "alice-day",
+   "onde": "x/1/0",
+   "antes": "Little Johnny Jones, o título mais conhecido em trechos revisados encenados no filme biográfico de Cohan Yankee Doodle Dandy. Não há cópias conhecidas dos filmes do Dia de Buzzell.",
+   "depois": "Little Johnny Jones, título hoje mais conhecido pelos trechos, em versão revista, encenados na cinebiografia de Cohan Yankee Doodle Dandy. Não se conhecem cópias dos filmes de Day com Buzzell.",
+   "motivo": "nome traduzido; frase sem sentido | conferente: plural, como no texto atual"
+  },
+  {
+   "id": "alice-day",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "alice-day",
+   "onde": "x/2/0",
+   "antes": "Day casou com Jack B. Cohn",
+   "depois": "Day se casou com Jack B. Cohn",
+   "motivo": "redação"
+  },
+  {
+   "id": "alice-day",
+   "onde": "x/3/0",
+   "antes": "13 atrizes chamadas WAMPAS Baby Stars",
+   "depois": "13 atrizes escolhidas como WAMPAS Baby Stars",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-day",
+   "onde": "f/Local da morte",
+   "antes": "Laranja, Califórnia",
+   "depois": "Orange, Califórnia",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "alice-day",
+   "onde": "f/Cônjuge",
+   "antes": "(1930 - 1939, divorce)",
+   "depois": "(1930–1939, divorciados)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/0/0",
+   "antes": "imediatamente pela Avenida Vouliagmenis",
+   "depois": "junto à Avenida Vouliagmenis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/1/h",
+   "antes": "Cultura",
+   "depois": "Educação",
+   "motivo": "título não corresponde ao conteúdo"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/1/0",
+   "antes": "escolas públicas e privadas de notas, além do ensino superior",
+   "depois": "escolas públicas e privadas de todos os níveis, além de ensino superior",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/1/0",
+   "antes": "onde as propinas são necessárias",
+   "depois": "que cobram mensalidade",
+   "motivo": "termo de Portugal"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/2/0",
+   "antes": "uma área de 5.909 km2",
+   "depois": "uma área de 5,909 km²",
+   "motivo": "separador decimal (5,9 km²)"
+  },
+  {
+   "id": "alison-skipworth",
+   "onde": "l/0",
+   "antes": "25 de julho de 18635, julho de 1952)",
+   "depois": "25 de julho de 1863 – 5 de julho de 1952)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "alison-skipworth",
+   "onde": "x/0/0",
+   "antes": "e Elizabeth Rodgers, e ela tinha uma educação particular.",
+   "depois": "e de Elizabeth Rodgers, e recebeu educação particular.",
+   "motivo": "redação"
+  },
+  {
+   "id": "alison-skipworth",
+   "onde": "x/1/0",
+   "antes": "Ela cantou em ópera leve em An Artist's Model.",
+   "depois": "Cantou em opereta em An Artist's Model.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alison-skipworth",
+   "onde": "x/1/0",
+   "antes": "Skipworth voltou para os Estados Unidos, e chegou em casa. Ela se juntou à companhia de Daniel Frohman no Liceu.",
+   "depois": "Skipworth voltou para os Estados Unidos, onde se fixou. Entrou para a companhia de Daniel Frohman no Lyceum Theatre.",
+   "motivo": "frase sem sentido; nome do teatro"
+  },
+  {
+   "id": "ana-mendieta",
+   "onde": "l/0",
+   "antes": "artista de vídeo cubana-americana",
+   "depois": "videoartista cubano-americana",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ana-mendieta",
+   "onde": "l/0",
+   "antes": "através das Operações Pedro Pan e criada em Iowa, lares e instituições adotivas.",
+   "depois": "pela Operação Pedro Pan e criada em Iowa, em lares adotivos e instituições.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ana-mendieta",
+   "onde": "l/1",
+   "antes": "no 34o andar. Ela morava lá com o marido de oito meses, escultor minimalista Carl Andre.",
+   "depois": "no 34º andar. Morava lá com o escultor minimalista Carl Andre, com quem estava casada havia oito meses.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "t",
+   "antes": "Antiga cunhagem grega",
+   "depois": "Cunhagem grega antiga",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "l/0",
+   "antes": "A história da antiga cunhagem grega",
+   "depois": "A história da cunhagem grega antiga",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "l/0",
+   "antes": "em cerca de 480 a.C.. O período",
+   "depois": "em cerca de 480 a.C. O período",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "l/0",
+   "antes": "no século I aC.",
+   "depois": "no século I a.C.",
+   "motivo": "abreviatura"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "x/0/0",
+   "antes": "são moedas Lídias e Gregas Orientais",
+   "depois": "são moedas lídias e greco-orientais",
+   "motivo": "maiúsculas"
+  },
+  {
+   "id": "ancient-greek-coinage",
+   "onde": "x/0/0",
+   "antes": "de cerca de 640 a.C.. Essas moedas foram emitidas pelos não-gregos Lídios",
+   "depois": "de cerca de 640 a.C. Essas moedas foram emitidas pelos lídios, que não eram gregos,",
+   "motivo": "ponto duplo; ordem"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/0",
+   "antes": "três refeições são mencionadas. # Ariston (é) # Dorpon (é) ou Dorpos (é) # Deipnon (é)",
+   "depois": "três refeições são mencionadas: ariston, dorpon (ou dorpos) e deipnon.",
+   "motivo": "lixo de lista"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/1",
+   "antes": "Ariston era a refeição mais cedo, enquanto Dorpon era a refeição mais tarde. Deipnon pode ser qualquer um, sem referência ao tempo.",
+   "depois": "O ariston era a primeira refeição, e o dorpon, a última. O deipnon podia ser qualquer uma delas, sem relação com o horário.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/2",
+   "antes": "Na era posterior, os gregos tinham as refeições de: # Acratisma (é) # Ariston # Deipnon",
+   "depois": "Em época posterior, as refeições dos gregos eram o acratisma, o ariston e o deipnon.",
+   "motivo": "lixo de lista"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/3",
+   "antes": "Acratismo era a refeição inicial (semelhante ao aristo da era homérica), aristonte era a refeição do meio e deipnon era a refeição da noite",
+   "depois": "O acratisma era a primeira refeição (semelhante ao ariston da era homérica), o ariston, a refeição do meio do dia, e o deipnon, a refeição da noite",
+   "motivo": "nomes deformados"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/4",
+   "antes": "Prochoos (é) ou prochous (é) era um jarro ou estrume usado",
+   "depois": "O prochoos (ou prochous) era um jarro ou gomil usado",
+   "motivo": "lixo; ewer ≠ estrume"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/1/0",
+   "antes": "Um almoço rápido (é ariston) foi tomado por volta",
+   "depois": "Um almoço rápido (ariston) era feito por volta",
+   "motivo": "lixo (é)"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "l/0",
+   "antes": "através de novas ideologias e julgamentos",
+   "depois": "por meio de novas ideologias e experimentações",
+   "motivo": "trials ≠ julgamentos"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "l/0",
+   "antes": "Enquanto os ensaios continuaram, onde as teorias foram testadas contra sintomas e resultados, as crenças espirituais puras sobre \"punições\" e \"dons\" foram substituídas por uma base baseada no físico, ou seja, causa e efeito.",
+   "depois": "À medida que prosseguiam as experimentações, em que as teorias eram testadas diante de sintomas e resultados, as crenças puramente espirituais sobre \"punições\" e \"dons\" foram substituídas por uma base física, ou seja, de causa e efeito.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "x/0/0",
+   "antes": "idéias e observações neurológicas",
+   "depois": "ideias e observações neurológicas",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "x/0/0",
+   "antes": "Na Ilíada, Homer descreve lesões de batalha e condições neurológicas que ainda não foram classificadas como neurologia, mas refletem idéias neurológicas. Homer frequentemente",
+   "depois": "Na Ilíada, Homero descreve ferimentos de batalha e condições que ainda não eram classificadas como neurológicas, mas refletem ideias neurológicas. Homero frequentemente",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "x/0/0",
+   "antes": "Isso é visto quando ele escreve Então, picado de agonia o cavalo saltou no alto como a flecha afundou em seu cérebro, e ele jogou em confusão cavalos e carro como ele se contorceu sobre o bronze.",
+   "depois": "Isso se vê quando ele escreve: \"Então, picado de dor, o cavalo empinou quando a flecha se cravou em seu cérebro e, retorcendo-se em torno do bronze, lançou em confusão cavalos e carro.\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ancient-greek-technology",
+   "onde": "l/0",
+   "antes": "A primeira máquina que aproveita as forças naturais (além da vela) e como tal ocupando um lugar especial na história da tecnologia, foi inventada por engenheiros gregos em algum momento entre os séculos III e I aC. Aqui uma grismill romana como descrito por Vitruvius.",
+   "depois": "",
+   "motivo": "legenda de imagem solta"
+  },
+  {
+   "id": "ancient-greek-technology",
+   "onde": "l/1",
+   "antes": "e um gráfico para encontrar números primos",
+   "depois": "e uma tabela para encontrar números primos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-greek-technology",
+   "onde": "l/1",
+   "antes": "Eles desenvolveram levantamentos e matemática para um estado avançado",
+   "depois": "Os gregos levaram a agrimensura e a matemática a um estágio avançado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ancient-rome-and-wine",
+   "onde": "l/2",
+   "antes": "Cato, Columella, Horace, Catullus, Palladius, Plínio, Varro e Virgílio",
+   "depois": "Catão, Columela, Horácio, Catulo, Paládio, Plínio, Varrão e Virgílio",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "ancient-rome-and-wine",
+   "onde": "l/2",
+   "antes": "forneceram uma visão sobre o papel",
+   "depois": "dão uma ideia do papel",
+   "motivo": "redação"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "l/0",
+   "antes": "Andrei Rublev () foi",
+   "depois": "Andrei Rublev foi",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/0/0",
+   "antes": "Ele provavelmente viveu na Trindade Lavra de São Sérgio, perto de Moscou, sob a direção da Nikon de Radonezh, que se tornou hegumen",
+   "depois": "Provavelmente viveu na Lavra da Trindade-São Sérgio, perto de Moscou, sob a direção de Nikon de Radonezh, que se tornou hegúmeno",
+   "motivo": "gênero; forma portuguesa"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/0/0",
+   "antes": "em companhia de Teófanes, o grego e Prokhor",
+   "depois": "em companhia de Teófanes, o Grego, e Prokhor",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/0/0",
+   "antes": "Seu nome era o último da lista de mestres, como o júnior tanto por classe quanto por idade.",
+   "depois": "Seu nome era o último da lista de mestres, por ser o mais novo, tanto em posição quanto em idade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/1/0",
+   "antes": "a Catedral da Dormição, Vladimir em 1408",
+   "depois": "a Catedral da Dormição, em Vladimir, em 1408",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/1/0",
+   "antes": "ao Mosteiro Andrônico de Moscou",
+   "depois": "ao Mosteiro Andronikov, em Moscou",
+   "motivo": "coerência do nome"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/2/0",
+   "antes": "O Stoglavi Sobor (1551)",
+   "depois": "O Concílio dos Cem Capítulos (Stoglav, 1551)",
+   "motivo": "nome em russo"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "f/Morte",
+   "antes": "c. 1430 (aged around 70)",
+   "depois": "c. 1430 (com cerca de 70 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "andrew-wyeth",
+   "onde": "l/1",
+   "antes": "durante o qual ele desenvolveu as habilidades para criar paisagens, ilustrações, figuras e pinturas aquarelas",
+   "depois": "período em que desenvolveu as habilidades para criar paisagens, ilustrações, figuras e aquarelas",
+   "motivo": "redação"
+  },
+  {
+   "id": "andrew-wyeth",
+   "onde": "f/Movimento",
+   "antes": "Regionalista",
+   "depois": "Regionalismo",
+   "motivo": "forma"
+  },
+  {
+   "id": "andrew-wyeth",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/0",
+   "antes": "onde ela apareceu em Lillian Hellman's Watch on the Rhine (1941-1942)",
+   "depois": "onde atuou em Watch on the Rhine, de Lillian Hellman (1941-1942)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/0",
+   "antes": "fez sua estréia no cinema",
+   "depois": "estreou no cinema",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/0",
+   "antes": "como a trama Veda Pierce",
+   "depois": "como a ardilosa Veda Pierce",
+   "motivo": "scheming ≠ trama"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/1",
+   "antes": "The Student's Prince (1954)",
+   "depois": "The Student Prince (1954)",
+   "motivo": "título do filme"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/1",
+   "antes": "Seu último papel no filme",
+   "depois": "Seu último papel no cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/2",
+   "antes": "como The King e eu",
+   "depois": "como The King and I",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "ann-blyth",
+   "onde": "l/2",
+   "antes": "Blyth foi a mais antiga candidata ao Oscar",
+   "depois": "Blyth era a indicada ao Oscar mais velha ainda viva",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ann-richards",
+   "onde": "l/0",
+   "antes": "Dad e Dave Come to Town",
+   "depois": "Dad and Dave Come to Town",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "ann-richards",
+   "onde": "x/0/0",
+   "antes": "de um pai americano (m. 1865). 10 de agosto de 1928) e mãe da Nova Zelândia,",
+   "depois": "de pai americano e mãe neozelandesa,",
+   "motivo": "parêntese truncado"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/0",
+   "antes": "Seu trabalho abrange tanto a tela e palco, e seus elogios incluem um Oscar, um Oscar da Academia Britânica,",
+   "depois": "Seu trabalho abrange o cinema e o teatro, e entre seus prêmios estão um Oscar, um BAFTA,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/1",
+   "antes": "Hathaway foi escalado",
+   "depois": "Hathaway foi escalada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/1",
+   "antes": "Sua descoberta veio quando",
+   "depois": "Seu primeiro grande sucesso veio quando",
+   "motivo": "breakthrough"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/2",
+   "antes": "um jornalista em The Devil Wears Prada 2 (2026)",
+   "depois": "uma jornalista em O Diabo Veste Prada 2 (2026)",
+   "motivo": "gênero; título"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/3",
+   "antes": "pela voz de convidado em Os Simpsons",
+   "depois": "por dublar uma personagem convidada em Os Simpsons",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antoine-jean-gros",
+   "onde": "l/0",
+   "antes": "(16 de março de 177125 de junho de 1835)",
+   "depois": "(16 de março de 1771 – 25 de junho de 1835)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "antoine-jean-gros",
+   "onde": "x/0/0",
+   "antes": "que era um pintor em miniatura",
+   "depois": "que era miniaturista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antoine-jean-gros",
+   "onde": "x/1/0",
+   "antes": "Gros se apoiou em Gênova como retratista.",
+   "depois": "Em Gênova, Gros se sustentou como retratista.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antoine-jean-gros",
+   "onde": "x/1/0",
+   "antes": "Gros foi bem recebida pelo marido",
+   "depois": "Gros foi bem recebido pelo marido dela",
+   "motivo": "gênero"
+  },
+  {
+   "id": "antoine-jean-gros",
+   "onde": "x/2/0",
+   "antes": "Élisabeth Vigée Le Brun formou uma amizade íntima, Le Brun o conhecia desde os sete anos de idade e pintou seu retrato quando ele tinha aquela idade, durante a qual ela tinha notado uma inclinação artística na criança.",
+   "depois": "Élisabeth Vigée Le Brun foi amiga íntima de Gros: conhecia-o desde que ele tinha sete anos e pintou seu retrato nessa idade, quando já notara na criança uma inclinação artística.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "alfeios",
+   "onde": "f/Nascente",
+   "antes": "Alpheios",
+   "depois": "Monte Taígeto (encostas norte)",
+   "motivo": "nome do rio no lugar da nascente (base en)"
+  },
+  {
+   "id": "alison-skipworth",
+   "onde": "x/1/0",
+   "antes": "Lá ela fez sua estréia como Sra. Ware em A Princesa e a Borboleta em 1897.",
+   "depois": "Lá estreou como Sra. Ware em The Princess and the Butterfly, em 1897.",
+   "motivo": "ortografia; título literal"
+  },
+  {
+   "id": "anne-hathaway",
+   "onde": "l/1",
+   "antes": "em seu filme de estréia",
+   "depois": "em seu filme de estreia",
+   "motivo": "ortografia"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "alessandro-algardi",
+   "onde": "x/0/0",
+   "problema": "'duas estátuas de santos, feitas de giz' — material suspeito (provável estuque); conferir na base"
+  },
+  {
+   "id": "alexander-helios",
+   "onde": "l/0",
+   "problema": "'Cleópatra deu o nome de seu filho em homenagem a Alexandre, o Grande' — redação truncada ('deu ao filho o nome de Alexandre em homenagem a...')"
+  },
+  {
+   "id": "alexander-rodchenko",
+   "onde": "x/1/0",
+   "problema": "'acusado de \"formalismo\", uma acusação levantada' — repetição de radical"
+  },
+  {
+   "id": "alimos",
+   "onde": "x/1/0",
+   "problema": "'6 escolas secundárias públicas ... e 5 escolas secundárias' — distinção ginásio/liceu perdida, frase confusa"
+  },
+  {
+   "id": "ancient-rome-and-wine",
+   "onde": "l/2",
+   "problema": "após a edição: 'dão uma ideia do papel ... bem como a compreensão contemporânea' — regência: 'da compreensão'"
+  },
+  {
+   "id": "ancient-greek-cuisine",
+   "onde": "x/0/0",
+   "problema": "'Odisséia' — grafia atual 'Odisseia'"
+  },
+  {
+   "id": "ancient-greek-medicine",
+   "onde": "x/0/0",
+   "problema": "'Odisséia' — grafia atual 'Odisseia'"
+  },
+  {
+   "id": "andrei-rublev",
+   "onde": "x/1/0",
+   "problema": "'Lavra da Trindade de São Sérgio' — uniformizar com 'Lavra da Trindade-São Sérgio' (x/0/0)"
+  }
+ ],
+ "lidos": [
+  "albert-ray",
+  "aldo-ray",
+  "alessandro-algardi",
+  "alexander-helios",
+  "alexander-i-of-macedon",
+  "alexander-knox",
+  "alexander-rodchenko",
+  "alfeios",
+  "alfie",
+  "alia-bhatt",
+  "alice-day",
+  "alimos",
+  "alison-skipworth",
+  "ana-mendieta",
+  "ancient-greek-coinage",
+  "ancient-greek-cuisine",
+  "ancient-greek-medicine",
+  "ancient-greek-technology",
+  "ancient-rome-and-wine",
+  "andrei-rublev",
+  "andrew-wyeth",
+  "ann-blyth",
+  "ann-richards",
+  "anne-hathaway",
+  "antoine-jean-gros"
+ ]
+}

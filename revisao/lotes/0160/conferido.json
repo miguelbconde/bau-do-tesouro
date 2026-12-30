@@ -1,0 +1,937 @@
+{
+ "edicoes": [
+  {
+   "id": "epictetus",
+   "onde": "t",
+   "antes": "Epictetus",
+   "depois": "Epicteto",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/0",
+   "antes": "Epictetus (Epikt tos; 50 135 d.C.) foi um filósofo estóico grego.",
+   "depois": "Epicteto (c. 50 – c. 135 d.C.) foi um filósofo estoico grego.",
+   "motivo": "lixo, datas grudadas, nome"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/0",
+   "antes": "em Nicopolis, no noroeste",
+   "depois": "em Nicópolis, no noroeste",
+   "motivo": "grafia"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/1",
+   "antes": "no final do primeiro século",
+   "depois": "no fim do século 1",
+   "motivo": "século em algarismos"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/1",
+   "antes": "No entanto, ele considerou que os indivíduos são responsáveis",
+   "depois": "No entanto, sustentava que os indivíduos são responsáveis",
+   "motivo": "tradução"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/1",
+   "antes": "Seus ensinamentos foram escritos e publicados por seu aluno Arrian em seus Discursos e Enchiridion.",
+   "depois": "Seus ensinamentos foram registrados por escrito e publicados por seu aluno Arriano nos Discursos e no Enchiridion.",
+   "motivo": "nome português, redação"
+  },
+  {
+   "id": "epictetus",
+   "onde": "l/1",
+   "antes": "incluindo Marcus Aurelius,",
+   "depois": "incluindo Marco Aurélio,",
+   "motivo": "nome português"
+  },
+  {
+   "id": "epictetus",
+   "onde": "f/Nascimento",
+   "antes": "c. AD 50",
+   "depois": "c. 50 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "epictetus",
+   "onde": "f/Morte",
+   "antes": "c. 135 (aged c. 85)",
+   "depois": "c. 135 d.C. (cerca de 85 anos)",
+   "motivo": "inglês [conferente: redação]"
+  },
+  {
+   "id": "epictetus",
+   "onde": "f/Local da morte",
+   "antes": "Nicopolis, Epirus",
+   "depois": "Nicópolis, Epiro",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "epistles-horace",
+   "onde": "l/0",
+   "antes": "de Horace foram",
+   "depois": "de Horácio foram",
+   "motivo": "nome português"
+  },
+  {
+   "id": "epistles-horace",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background = contexto"
+  },
+  {
+   "id": "epistles-horace",
+   "onde": "x/0/0",
+   "antes": "Como um comentarista colocou: \"As Epístolas de Horace podem ser ditas como uma continuação de suas Sátiras na forma de cartas... Mas poucas das epístolas são cartas, exceto na forma... Eles realmente contêm um excelente exemplar de uma carta de introdução (I.9); um pedaço de brincadeira lúdica (I.14); pedaços de correspondência amigável (I.3, I.4 e I.5); enquanto a última, Epístola I.20, está inscrita \"Para Seu Livro\", e forma uma espécie de epílogo às Epístolas que ele já havia escrito. No entanto, como regra, as Epístolas \"são composições como aquelas que o Papa, seguindo a maneira de Horace, nos familiarizou como Ensaios Morais.\"",
+   "depois": "Como observou um comentarista: \"Pode-se dizer que as Epístolas de Horácio são uma continuação de suas Sátiras em forma de cartas... Mas poucas das epístolas são cartas, a não ser na forma... Elas de fato contêm um excelente exemplo de carta de apresentação (I.9), uma peça de brincadeira (I.14) e trechos de correspondência amigável (I.3, I.4 e I.5); a última, a Epístola I.20, intitula-se 'A seu livro' e forma uma espécie de epílogo às epístolas que ele já havia escrito. Mas, em regra, as Epístolas são composições como aquelas que Pope, à maneira de Horácio, tornou conhecidas como Ensaios morais.\"",
+   "motivo": "nome, Papa = Pope, aspas, tradução literal"
+  },
+  {
+   "id": "epistles-horace",
+   "onde": "x/1/0",
+   "antes": "a terceira epístola - a Ars Poetica - é geralmente tratada como uma composição separada. (Para mais discussão, veja o artigo da Wikipedia sobre o Ars Poetica).",
+   "depois": "a terceira epístola, a Ars Poetica (Arte Poética), é geralmente tratada como uma composição separada.",
+   "motivo": "remete à Wikipédia"
+  },
+  {
+   "id": "erle-c-kenton",
+   "onde": "l/0",
+   "antes": "com seu filme mais famoso sendo Ilha das Almas Perdidas estrelado por Charles Laughton.",
+   "depois": "e seu filme mais famoso é Ilha das Almas Perdidas, estrelado por Charles Laughton.",
+   "motivo": "redação"
+  },
+  {
+   "id": "erle-c-kenton",
+   "onde": "x/0/0",
+   "antes": "Isso o levou a entrar na indústria cinematográfica trabalhando na série de filmes da Keystone Cops fazendo várias comédias curtas.",
+   "depois": "Isso o levou à indústria cinematográfica, onde fez várias comédias curtas da série Keystone Cops.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ernest-truex",
+   "onde": "x/1/0",
+   "antes": "quando ele conseguiu o papel de protagonista de Og",
+   "depois": "quando conseguiu o papel principal de Og",
+   "motivo": "redação"
+  },
+  {
+   "id": "ernest-truex",
+   "onde": "x/1/0",
+   "antes": "Sua performance mais famosa é o papel-título de Alfred Hitchcock, O Problema com Harry (1955) como Harry, o cadáver arrastado por todo o campo por vários outros personagens neste filme. Philip esperava ter linhas substanciais para falar no papel, mas Hitchcock decidiu matar o personagem de Harry antes que ele pudesse pronunciar uma palavra. Após essa decepção, Philip decidiu desistir de agir completamente e virou a mão para a jardinagem.",
+   "depois": "Seu trabalho mais famoso é o papel-título de *The Trouble with Harry* (1955), de Alfred Hitchcock: Harry, o cadáver arrastado pelo campo por vários outros personagens. Philip esperava ter falas substanciais no papel, mas Hitchcock decidiu matar o personagem antes que ele pudesse dizer uma palavra. Depois dessa decepção, Philip abandonou de vez a atuação e dedicou-se à jardinagem.",
+   "motivo": "tradução literal de título, 'desistir de agir', 'virou a mão'"
+  },
+  {
+   "id": "ernst-laemmle",
+   "onde": "l/0",
+   "antes": "Ernst dirigiu vários filmes curtos do oeste durante a era do silêncio.",
+   "depois": "Ernst dirigiu vários faroestes curtos na era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "l/0",
+   "antes": "como Lisa Douglas, a esposa do personagem de Eddie Albert Oliver Wendell Douglas,",
+   "depois": "como Lisa Douglas, esposa de Oliver Wendell Douglas, personagem de Eddie Albert,",
+   "motivo": "ordem"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "x/1/0",
+   "antes": "Eva Gabor foi casada cinco vezes. Ela não teve filhos biológicos: Eric Valdemar Drimmer, um massagista sueco que se tornou osteopata e psicólogo.",
+   "depois": "Eva Gabor foi casada cinco vezes e não teve filhos biológicos. O primeiro marido foi Eric Valdemar Drimmer, um massagista sueco que se tornou osteopata e psicólogo.",
+   "motivo": "lista despejada; maridos sem nome"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "x/1/0",
+   "antes": "Eles se casaram em 27 de setembro de 1943, e se divorciaram em 2 de abril de 1949. Eles se casaram em 8 de abril de 1956 e se divorciaram em 20 de março de 1957. Richard Brown, um fabricante de têxteis, que mais tarde se tornou escritor e diretor. Eles se casaram",
+   "depois": "O segundo foi Charles Isaacs, corretor de investimentos americano; casaram-se em 27 de setembro de 1943 e se divorciaram em 2 de abril de 1949. O terceiro foi o cirurgião plástico John Elbert Williams; casaram-se em 8 de abril de 1956 e se divorciaram em 20 de março de 1957. O quarto foi Richard Brown, fabricante de tecidos que mais tarde se tornou escritor e diretor. Eles se casaram",
+   "motivo": "maridos sem nome (base en.wikipedia; nomes na ficha)"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "x/1/0",
+   "antes": "Eles se casaram na Capela Vivian Webb das Escolas Webb, Claremont, Califórnia, em 21 de setembro de 1973.",
+   "depois": "O quinto foi Frank Gard Jameson Sr., executivo do setor aeroespacial; casaram-se na Capela Vivian Webb das Escolas Webb, em Claremont, Califórnia, em 21 de setembro de 1973.",
+   "motivo": "marido sem nome (base)"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "f/Conhecido por",
+   "antes": "Acres Verdes",
+   "depois": "Green Acres",
+   "motivo": "tradução literal de título"
+  },
+  {
+   "id": "eva-novak",
+   "onde": "x/0/0",
+   "antes": "filho de Joseph Jerome Novak, um imigrante de Lišov, Bohemia, Áustria (agora República Tcheca)",
+   "depois": "filha de Joseph Jerome Novak, imigrante de Lišov, Boêmia, Áustria (hoje República Tcheca)",
+   "motivo": "gênero, grafia"
+  },
+  {
+   "id": "eva-novak",
+   "onde": "x/0/0",
+   "antes": "Ela foi batizada católica no dia 17 em St. Wenceslaus. Joseph J Novak, editor do jornal Hlas, congelou a caminho da estação de Baden em 14 de dezembro de 1901, depois que o clima local atingiu -2 ° F, um recorde para aquele dia do mês. Eva tinha 3 anos e Barbara teve 5 filhos.",
+   "depois": "Foi batizada na Igreja Católica no dia 17, na igreja de São Venceslau. Joseph J. Novak, editor do jornal Hlas, morreu congelado a caminho da estação de Baden em 14 de dezembro de 1901, quando a temperatura local chegou a -2 °F (cerca de -19 °C), um recorde para aquele dia. Eva tinha 3 anos, e Barbara ficou com cinco filhos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eva-novak",
+   "onde": "x/0/0",
+   "antes": "trabalhava como cameraman para Desilu.",
+   "depois": "trabalhou como cinegrafista para a Desilu.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "evelyn-venable",
+   "onde": "l/0",
+   "antes": "Ela é uma das várias mulheres que foram sugeridas para ter servido como modelo para a personificação de Columbia no logotipo da Columbia Pictures que foi usado de 1928 a 1936.",
+   "depois": "Ela é uma das várias mulheres apontadas como possível modelo da figura da Columbia no logotipo da Columbia Pictures usado de 1928 a 1936.",
+   "motivo": "redação"
+  },
+  {
+   "id": "evelyn-venable",
+   "onde": "l/1",
+   "antes": "na Rua Vine 1500.",
+   "depois": "no número 1500 da Vine Street.",
+   "motivo": "endereço"
+  },
+  {
+   "id": "faith-domergue",
+   "onde": "l/0",
+   "antes": "Descoberto aos 16 anos pela mídia e pelo magnata da aviação Howard Hughes, ela assinou um contrato com a RKO Radio Pictures de Hughes e foi escalado como o protagonista do thriller Vendetta,",
+   "depois": "Descoberta aos 16 anos pelo magnata da mídia e da aviação Howard Hughes, assinou contrato com a RKO Radio Pictures, de Hughes, e foi escalada como protagonista do thriller Vendetta,",
+   "motivo": "gênero, tradução"
+  },
+  {
+   "id": "faith-domergue",
+   "onde": "l/1",
+   "antes": "como Culto do Cobra, Esta Ilha Terra, Veio de Beneath the Sea, e O Homem Atômico, todos lançados em 1955, ganhando-lhe uma reputação como uma rainha do grito. A carreira de Domergue consistia em",
+   "depois": "como *Cult of the Cobra*, *This Island Earth*, *It Came from Beneath the Sea* e *The Atomic Man*, todos lançados em 1955, o que lhe valeu a fama de rainha do grito. A carreira de Domergue consistiu em",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "faith-domergue",
+   "onde": "f/Nascimento",
+   "antes": "16 de junho de 1924 or 1925",
+   "depois": "16 de junho de 1924 ou 1925",
+   "motivo": "inglês"
+  },
+  {
+   "id": "faith-domergue",
+   "onde": "f/Morte",
+   "antes": "4 de abril de 1999 (age 73–74)",
+   "depois": "4 de abril de 1999 (73 ou 74 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/0",
+   "antes": "retratando eventos, caráter ou outro aspecto da obra. Como trabalho de fã, arte de fã refere-se a obras de arte",
+   "depois": "que retrata eventos, personagens ou outros aspectos da obra. Como toda obra de fã, a fan art refere-se a obras de arte",
+   "motivo": "character = personagem"
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/1",
+   "antes": "aparecendo em publicações de baixa ou não paga, como semiprozines ou fanzines,",
+   "depois": "publicadas em revistas que pagam pouco ou nada, como semiprozines ou fanzines,",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/1",
+   "antes": "Melhor Artista de Fãs",
+   "depois": "Melhor Artista Fã",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/1",
+   "antes": "Como o termo fanfic (embora em menor grau), esse significado tradicional é agora às vezes confundido",
+   "depois": "Como acontece com fanfic (embora em menor grau), esse significado tradicional hoje às vezes se confunde",
+   "motivo": "redação"
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/0/h",
+   "antes": "Formulários",
+   "depois": "Formas",
+   "motivo": "forms = formas"
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/0/0",
+   "antes": "colagens de fotos e cartazes, a arte dos fãs inclui",
+   "depois": "colagens de fotos e cartazes. A fan art inclui",
+   "motivo": "frase emendada"
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/1/0",
+   "antes": "é Motivação criativa é Os artistas de fãs derivam motivação para criar a partir do amor deles por uma obra",
+   "depois": "Os artistas fãs tiram sua motivação do amor por uma obra",
+   "motivo": "lixo de subtítulo"
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/1/0",
+   "antes": "configurações ou batidas de histórias da obra original",
+   "depois": "cenários ou momentos da história da obra original",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "l/0",
+   "antes": "Alegadamente, a aparência eterna de Ward a ajudou",
+   "depois": "Diz-se que a aparência sempre jovem de Ward a ajudou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "l/0",
+   "antes": "Em seu obituário para ela, o New York Times a descreve",
+   "depois": "Em seu obituário, o New York Times a descreveu",
+   "motivo": "redação"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/0/0",
+   "antes": "que era um comerciante de bens secos. Ela tinha um irmão, um irmão, Benton.",
+   "depois": "comerciante de tecidos e armarinho. Ela tinha um irmão, Benton.",
+   "motivo": "dry goods; repetição"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/0",
+   "antes": "um credor de dinheiro britânico e negociante de diamantes",
+   "depois": "um prestamista e negociante de diamantes britânico",
+   "motivo": "tradução [conferente: moneylender sem conotação pejorativa]"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/0",
+   "antes": "e então ela questionou por que as mulheres são tratadas de forma diferente dos homens profissionalmente:",
+   "depois": "e questionou por que as mulheres eram tratadas de forma diferente dos homens na vida profissional.",
+   "motivo": "frase cortada (citação ausente)"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/1",
+   "antes": "(nascido John H. Donovan, 1874-1850), um ator que freq entemente co-estrelou com ela",
+   "depois": "(nascido John H. Donovan), um ator que frequentemente contracenou com ela",
+   "motivo": "data impossível; palavra quebrada"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/2",
+   "antes": "O único filho de Ward, Dorothé Mabel Lewis (1900-1938), foi o resultado de um caso com o Visconde Castlereagh, que em 1915 se tornou o Mais Honroso. O 7o Marquês de Londonderry (1878-1949), um aristocrata anglo-irlandês de Ulster. Casou-se em primeiro lugar,",
+   "depois": "A única filha de Ward, Dorothé Mabel Lewis (1900–1938), nasceu de um caso com o Visconde Castlereagh (1878–1949), aristocrata anglo-irlandês do Ulster, que em 1915 se tornou o 7º Marquês de Londonderry. Dorothé casou-se primeiro,",
+   "motivo": "gênero, tratamento honorífico deslocado"
+  },
+  {
+   "id": "felicia-farr",
+   "onde": "x/1/0",
+   "antes": "ela disse a um repórter de serviço de telefonia: \"Eu tinha menos de idade e superdesenvolvia... a agência alegou que eu tinha 19 anos porque uma lei estadual exigia que modelos de lingerie menores de idade fossem acompanhados\".",
+   "depois": "ela disse a um repórter de agência de notícias: \"Eu era menor de idade e muito desenvolvida... a agência dizia que eu tinha 19 anos porque uma lei estadual exigia que modelos de lingerie menores de idade fossem acompanhadas\".",
+   "motivo": "wire service; tradução"
+  },
+  {
+   "id": "felicia-farr",
+   "onde": "x/1/1",
+   "antes": "Ela apareceu em várias fotos e anúncios de modelos",
+   "depois": "Ela posou para várias fotos e anúncios",
+   "motivo": "tradução"
+  },
+  {
+   "id": "felicia-farr",
+   "onde": "x/2/0",
+   "antes": "um casamento que produziu uma filha,",
+   "depois": "do qual nasceu uma filha,",
+   "motivo": "redação"
+  },
+  {
+   "id": "felicia-farr",
+   "onde": "x/2/0",
+   "antes": "Eles permaneceram casados até sua morte em 2001.",
+   "depois": "Eles permaneceram casados até a morte dele, em 2001.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "l/0",
+   "antes": "Filippo Lippi (é 8 de outubro de 1469)",
+   "depois": "Filippo Lippi (c. 1406 – 8 de outubro de 1469)",
+   "motivo": "lixo; data da ficha"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "l/0",
+   "antes": "Ele era um mestre renascentista de uma oficina de pintura, que ensinou muitos pintores.",
+   "depois": "Foi mestre de uma oficina de pintura onde se formaram muitos pintores.",
+   "motivo": "redação"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "x/0/0",
+   "antes": "Porque ela era muito pobre para criá-lo, ela o colocou no convento carmelita quando ele tinha oito anos. Lá, ele começou a educação.",
+   "depois": "Como ela era pobre demais para criá-lo, colocou-o no convento carmelita quando ele tinha oito anos. Lá, começou seus estudos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "x/0/0",
+   "antes": "conhecido comumente como Carmelitas",
+   "depois": "conhecida comumente como Carmelitas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "f/Conhecido por",
+   "antes": "Pintura, naturalismo inovador a fresco",
+   "depois": "Pintura, naturalismo inovador, afrescos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "filippo-lippi",
+   "onde": "f/Obras notáveis",
+   "antes": "Madonna e Criança Entronizadas",
+   "depois": "Virgem com o Menino entronizada",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "x/0/0",
+   "antes": "visita a notória Costa dos Bárbaros. Fergus fica apaixonado pela atração da mais bela sala de jogos, \"Flaxen\" Tarry, a \"Flame da Costa Barbary\". Fergus é falado em jogar contra o dono (e amante de Flaxen), tubarão-cartão Tito Morell.",
+   "depois": "visita a notória Barbary Coast, bairro boêmio da cidade. Fergus se apaixona pela atração do mais belo salão de jogos, \"Flaxen\" Tarry, a \"Chama da Barbary Coast\". Fergus é convencido a jogar contra o dono do salão (e amante de Flaxen), o trapaceiro de cartas Tito Morell.",
+   "motivo": "tradução literal: 'é falado', 'tubarão-cartão'"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "x/0/1",
+   "antes": "Fergus se prepara para ganhar os afetos de Flaxen",
+   "depois": "Fergus resolve conquistar o afeto de Flaxen",
+   "motivo": "redação"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "x/0/1",
+   "antes": "Fergus faz com que seu amigo Wolf Wylie ensine tudo sobre jogos,",
+   "depois": "Fergus pede ao amigo Wolf Wylie que lhe ensine tudo sobre jogo,",
+   "motivo": "redação"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "x/0/1",
+   "antes": "desafiar o governo de Morell na Costa Bárbara. Ele vai de cassino em cassino, desafiando o campeão de poker residente de cada um a um jogo de heads-up,",
+   "depois": "desafiar o domínio de Morell na Barbary Coast. Ele vai de cassino em cassino, desafiando o campeão de pôquer de cada um para uma partida mano a mano,",
+   "motivo": "tradução literal, inglês"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "x/1/0",
+   "antes": "produções de Super-Luxe",
+   "depois": "produções \"Super-Luxe\"",
+   "motivo": "redação"
+  },
+  {
+   "id": "flame-of-barbary-coast",
+   "onde": "f/Música",
+   "antes": "R. Dale Butts, Morton Scott (uncredited), Mort Glickman (uncredited)",
+   "depois": "R. Dale Butts, Morton Scott (sem crédito), Mort Glickman (sem crédito)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "l/0",
+   "antes": "O voo à meia-noite foi lançado",
+   "depois": "Flight at Midnight foi lançado",
+   "motivo": "título traduzido no meio do texto"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "x/0/0",
+   "antes": "O diretor de campo de Norwark, \"Pop\" Hussey tem muitos problemas. O aeroporto dele está bem equipado, mas uma linha de alta tensão localizada na borda leva a administração a fechá-lo e Hussey tem dois meses para encontrar uma solução. Hussey não tem dinheiro para mover a linha, e o município está fazendo um ouvido surdo. O inspetor da CAA ainda está presente quando um piloto de estudante cai",
+   "depois": "O administrador do aeroporto de Norwark, \"Pop\" Hussey, tem muitos problemas. O aeroporto está bem equipado, mas uma linha de alta tensão em sua borda leva as autoridades a mandar fechá-lo, e Hussey tem dois meses para encontrar uma solução. Ele não tem dinheiro para mudar a linha de lugar, e o condado faz ouvidos moucos. O inspetor da CAA ainda está lá quando um aluno piloto cai",
+   "motivo": "tradução literal [conferente: county = condado]"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "x/0/0",
+   "antes": "Ele também é um verdadeiro romântico e é muitas vezes apaixonado.",
+   "depois": "Ele também é um romântico incorrigível, que vive se apaixonando.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "x/1/0",
+   "antes": "A fotografia do local principal ocorreu no Grand Central Air Terminal e contou com",
+   "depois": "As filmagens principais foram feitas no Grand Central Air Terminal e contaram com",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "f/Elenco",
+   "antes": "Phil Regan Jean Parker Roscoe Turner Robert Armstrong Noah Beery Jr. Harlan Briggs",
+   "depois": "Phil Regan, Jean Parker, Roscoe Turner, Robert Armstrong, Noah Beery Jr., Harlan Briggs",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "flight-at-midnight",
+   "onde": "f/Música",
+   "antes": "Score: Cy Feuer William Lava Songs: Burton Lane (music) Ralph Freed (lyrics)",
+   "depois": "Trilha: Cy Feuer, William Lava; canções: Burton Lane (música), Ralph Freed (letras)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "flight-to-mars",
+   "onde": "l/1",
+   "antes": "que parece ser humanóide",
+   "depois": "que parece ser humanoide",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "flight-to-mars",
+   "onde": "x/0/0",
+   "antes": "inclui o professor Jackson, engenheiro e designer de naves espaciais Jim Barker",
+   "depois": "inclui o professor Jackson, o engenheiro e projetista de naves espaciais Jim Barker",
+   "motivo": "redação"
+  },
+  {
+   "id": "flight-to-mars",
+   "onde": "x/1/0",
+   "antes": "O enredo de Voo para Marte tem algumas semelhanças com o do filme mudo russo Aelita, embora Vôo para Marte seja um \"quickie\" de baixo orçamento em apenas cinco dias.",
+   "depois": "O enredo de Flight to Mars tem algumas semelhanças com o do filme mudo russo Aelita, embora Flight to Mars seja uma produção barata e apressada, filmada em apenas cinco dias.",
+   "motivo": "frase truncada; inglês"
+  },
+  {
+   "id": "flight-to-mars",
+   "onde": "f/Elenco",
+   "antes": "Marguerite Chapman Cameron Mitchell Arthur Franz",
+   "depois": "Marguerite Chapman, Cameron Mitchell, Arthur Franz",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/1",
+   "antes": "Ela se tornou uma líder para Nat Goodwin antes de ir para Vaudeville com o marido.",
+   "depois": "Tornou-se primeira atriz ao lado de Nat Goodwin antes de passar ao vaudeville com o marido.",
+   "motivo": "leading lady [conferente: leading lady for; sem acrescentar companhia]"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/2",
+   "antes": "Ela interpretou a Rainha em Queen of the Moulin Rouge.",
+   "depois": "Ela interpretou a Rainha em *The Queen of the Moulin Rouge*.",
+   "motivo": "título"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/2",
+   "antes": "Sua estreia na tela foi feita sob a bandeira da Universal, de qual empresa ela foi para Goldwyn como co-estrela",
+   "depois": "Estreou no cinema pela Universal, de onde passou à Goldwyn como coestrela",
+   "motivo": "redação"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/2",
+   "antes": "depois para a Paramount-Artcraft, também como co-estrela.",
+   "depois": "depois à Paramount-Artcraft, também como coestrela.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/2",
+   "antes": "Ela tinha altura média e uma pele escura e olhos escuros.",
+   "depois": "Tinha estatura mediana, pele morena e olhos escuros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/3",
+   "antes": "Suas Viúvas (1917), Todos a Bordo (1913), A Garota e o Mágico (1909), A Rainha do Moulin Rouge (1908) e o Sr. Barba Azul (1903).",
+   "depois": "*His Little Widows* (1917), *All Aboard* (1913), *The Girl and the Wizard* (1909), *The Queen of the Moulin Rouge* (1908) e *Mr. Bluebeard* (1903).",
+   "motivo": "títulos traduzidos literalmente (base)"
+  },
+  {
+   "id": "flora-parker-dehaven",
+   "onde": "l/1",
+   "antes": "co-estrela da Paramount Artcraft",
+   "depois": "coestrela da Paramount-Artcraft",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "l/0",
+   "antes": "que não usava o véu do casamento constantemente, e que morre pacificamente, em vez de como resultado de sofrer queimaduras em um incêndio.",
+   "depois": "que não usava o véu de noiva o tempo todo e que morre em paz, e não em consequência de queimaduras sofridas num incêndio.",
+   "motivo": "redação"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "l/0",
+   "antes": "Ela é membro do Hall da Fama",
+   "depois": "Ela faz parte do Hall da Fama",
+   "motivo": "redação"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "x/0/0",
+   "antes": "Reed foi casado com",
+   "depois": "Reed foi casada com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "f/Cônjuge",
+   "antes": "Malcolm Williams (1908–1937; his death)",
+   "depois": "Malcolm Williams (1908–1937, morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "f/Conhecido por",
+   "antes": "Grandes expectativas, o bilhete amarelo",
+   "depois": "Grandes Esperanças, The Yellow Ticket",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "florence-reed",
+   "onde": "f/Anos de atividade",
+   "antes": "1904-1960",
+   "depois": "1904–1960",
+   "motivo": "traço"
+  },
+  {
+   "id": "ford-beebe",
+   "onde": "l/0",
+   "antes": "ao longo dos próximos 60 anos escreveu e / ou dirigiu quase 200 filmes.",
+   "depois": "nos 60 anos seguintes escreveu ou dirigiu quase 200 filmes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ford-beebe",
+   "onde": "x/0/0",
+   "antes": "O único filho deles, Ford Beebe Jr.,",
+   "depois": "O único filho homem, Ford Beebe Jr.,",
+   "motivo": "clareza"
+  },
+  {
+   "id": "ford-beebe",
+   "onde": "x/0/0",
+   "antes": "Na vida de Beebe, ele era casado com Kitty Delevanti,",
+   "depois": "Mais tarde, Beebe casou-se com Kitty Delevanti,",
+   "motivo": "frase truncada (later in life)"
+  },
+  {
+   "id": "ford-beebe",
+   "onde": "f/Local da morte",
+   "antes": "Lago Elsinore, Califórnia",
+   "depois": "Lake Elsinore, Califórnia",
+   "motivo": "nome de cidade"
+  },
+  {
+   "id": "francelia-billington",
+   "onde": "l/0",
+   "antes": "e uma operadora de câmera realizada.",
+   "depois": "e uma talentosa operadora de câmera.",
+   "motivo": "accomplished"
+  },
+  {
+   "id": "francelia-billington",
+   "onde": "x/1/0",
+   "antes": "e ela continuou estrelando em filmes sob sua bandeira quando D.W. Griffith se tornou o diretor-geral do estúdio.",
+   "depois": "e continuou atuando nos filmes do estúdio quando D. W. Griffith se tornou seu diretor-geral.",
+   "motivo": "redação"
+  },
+  {
+   "id": "francelia-billington",
+   "onde": "x/2/0",
+   "antes": "e ele se matou em 1o de novembro de 1925,",
+   "depois": "e Cuneo se matou em 1º de novembro de 1925,",
+   "motivo": "clareza"
+  },
+  {
+   "id": "francelia-billington",
+   "onde": "x/3/0",
+   "antes": "Ela morreu de tuberculose, não havia obituários nos jornais,",
+   "depois": "Ela morreu de tuberculose; não saíram obituários nos jornais,",
+   "motivo": "redação"
+  },
+  {
+   "id": "francelia-billington",
+   "onde": "f/Cônjuge",
+   "antes": "Lester Cuneo (m.1920–div.1925)",
+   "depois": "Lester Cuneo (1920–1925)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/0",
+   "antes": "a \"Triple Crown of Acting\"",
+   "depois": "a \"Tríplice Coroa da Atuação\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/0",
+   "antes": "e quatro prêmios de ator. Reconhecida por seus papéis em filmes independentes de pequeno orçamento, a bilheteria mundial de McDormand ultrapassa US$ 2,2 bilhões.",
+   "depois": "e quatro prêmios do Sindicato dos Atores. Conhecida por papéis em filmes independentes de pequeno orçamento, McDormand soma em seus filmes uma bilheteria mundial de mais de US$ 2,2 bilhões.",
+   "motivo": "Actor Awards; frase sem sujeito"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/1",
+   "antes": "McDormand é casado com",
+   "depois": "McDormand é casada com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/1",
+   "antes": "e um nômade viúvo em Nomadland",
+   "depois": "e uma nômade viúva em Nomadland",
+   "motivo": "gênero"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/1",
+   "antes": "a primeira pessoa a ganhar o Oscar tanto como produtora quanto performer do mesmo filme.",
+   "depois": "a primeira pessoa a ganhar o Oscar como produtora e como intérprete pelo mesmo filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/1",
+   "antes": "a segunda mulher a ganhar a melhor atriz três vezes",
+   "depois": "a segunda mulher a ganhar o Oscar de Melhor Atriz três vezes",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/2",
+   "antes": "que lhe rendeu o Primetime Emmy Awards de",
+   "depois": "que lhe rendeu os Primetime Emmy Awards de",
+   "motivo": "concordância"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/2",
+   "antes": "em um revival de Despertai e Cante! (1984).",
+   "depois": "em uma remontagem de *Awake and Sing!* (1984).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/2",
+   "antes": "Ela foi nomeada para sua performance como Stella Kowalski no revival de 1988 de Um Streetcar chamado Desire.",
+   "depois": "Foi indicada ao Tony por sua atuação como Stella Kowalski na remontagem de 1988 de Um Bonde Chamado Desejo.",
+   "motivo": "título híbrido; falso cognato"
+  },
+  {
+   "id": "frank-powell",
+   "onde": "l/0",
+   "antes": "Ele também é creditado com \"descobrir\" Theda Bara e a escalando em um papel de protagonista no lançamento de 1915 A Fool There Was. Sua atuação nessa produção, sob a direção de Powell, rapidamente ganhou fama como a sedutora mais popular da indústria cinematográfica ou \"vamp\" na tela.",
+   "depois": "Também se atribui a ele a \"descoberta\" de Theda Bara, que escalou como protagonista de A Fool There Was (1915). A atuação dela nesse filme, sob a direção de Powell, logo a tornou famosa como a sedutora mais popular do cinema, a \"vamp\" das telas.",
+   "motivo": "frase sem sujeito; tradução literal"
+  },
+  {
+   "id": "frank-powell",
+   "onde": "f/Morte",
+   "antes": "unknown",
+   "depois": "Desconhecida",
+   "motivo": "inglês"
+  },
+  {
+   "id": "frank-powell",
+   "onde": "f/Ocupação",
+   "antes": "Ator-diretor-produtor-escritor",
+   "depois": "Ator, diretor, produtor, roteirista",
+   "motivo": "redação"
+  },
+  {
+   "id": "frank-powell",
+   "onde": "f/Anos de atividade",
+   "antes": "c. 1897-1920s",
+   "depois": "c. 1897 – década de 1920",
+   "motivo": "inglês"
+  },
+  {
+   "id": "frank-powell",
+   "onde": "f/Local de nascimento",
+   "antes": "Hamilton, Ontário",
+   "depois": "Hamilton, Ontário, Canadá",
+   "motivo": "país (já no texto)"
+  },
+  {
+   "id": "frank-r-strayer",
+   "onde": "l/0",
+   "antes": "dirigiu 14 da série de filmes de Blondie (1938).",
+   "depois": "dirigiu 14 filmes da série Blondie, iniciada em 1938.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "frank-r-strayer",
+   "onde": "x/0/0",
+   "antes": "que mais tarde se tornaria MGM.",
+   "depois": "que mais tarde se tornaria a MGM.",
+   "motivo": "redação"
+  },
+  {
+   "id": "frank-r-strayer",
+   "onde": "f/Ocupação",
+   "antes": "Ator Escritor de cinema Diretor de cinema Produtor de filmes",
+   "depois": "Ator, roteirista, diretor, produtor",
+   "motivo": "lista sem vírgulas"
+  },
+  {
+   "id": "frank-r-strayer",
+   "onde": "f/Anos de atividade",
+   "antes": "1920s-1950s",
+   "depois": "Décadas de 1920 a 1950",
+   "motivo": "inglês"
+  },
+  {
+   "id": "freckles",
+   "onde": "l/0",
+   "antes": "e é estrelado por Tom Brown,",
+   "depois": "e tem no elenco Tom Brown,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "freckles",
+   "onde": "f/Direção",
+   "antes": "Edward Killy William Hamilton Charles Kerr (assistant)",
+   "depois": "Edward Killy, William Hamilton, Charles Kerr (assistente)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "freckles",
+   "onde": "f/Produção",
+   "antes": "Pandro S. Berman William Sistrom (associate)",
+   "depois": "Pandro S. Berman, William Sistrom (associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "freckles",
+   "onde": "f/Elenco",
+   "antes": "Tom Brown Virginia Weidler",
+   "depois": "Tom Brown, Virginia Weidler",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "fannie-ward",
+   "onde": "x/1/2",
+   "antes": "Barney Barnato e em segundo lugar com Terence Conyngham Plunket, 6o Barão Plunket, e teve três filhos.",
+   "depois": "Barney Barnato, e depois com Terence Conyngham Plunket, 6º Barão Plunket, com quem teve três filhos.",
+   "motivo": "redação; ordinal"
+  },
+  {
+   "id": "eva-gabor",
+   "onde": "x/1/0",
+   "antes": "Gabor reivindicou crueldade,",
+   "depois": "Gabor alegou crueldade,",
+   "motivo": "tradução"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "eva-gabor",
+   "onde": "l/0",
+   "problema": "Títulos Disney em inglês sem marcação (The Aristocats, The Rescuers, The Rescuers Down Under); títulos brasileiros usuais: Aristogatas, Bernardo e Bianca, Bernardo e Bianca na Terra dos Cangurus (confirmar)."
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/0",
+   "problema": "Resta 'arte de fã' no fim da frase ('da qual a arte de fã deriva'), inconsistente com 'fan art'."
+  },
+  {
+   "id": "fan-art",
+   "onde": "l/1",
+   "problema": "'a arte dos fãs tradicionalmente descreve' e 'criadas por artistas de fãs': uniformizar para fan art / artistas fãs."
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/0/0",
+   "problema": "'A arte dos fãs pode assumir' e 'os artistas de fãs também podem criar': uniformizar."
+  },
+  {
+   "id": "fan-art",
+   "onde": "x/1/0",
+   "problema": "Repetição 'originalmente elaboradas na obra original'."
+  },
+  {
+   "id": "felicia-farr",
+   "onde": "x/1/0",
+   "problema": "'Farr começou a modelar lingerie aos 15 anos' = trabalhar como modelo de lingerie."
+  },
+  {
+   "id": "florence-reed",
+   "onde": "x/0/0",
+   "problema": "'até sua morte em 1937' ambíguo: é a morte dele (Malcolm Williams)."
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/0",
+   "problema": "'dois Globo de Ouro' → 'dois Globos de Ouro'."
+  },
+  {
+   "id": "frances-mcdormand",
+   "onde": "l/2",
+   "problema": "'estréia' → 'estreia' (ortografia atual)."
+  },
+  {
+   "id": "faith-domergue",
+   "onde": "l/0",
+   "problema": "'(16 de junho de 1924, ou 1925 -' vírgula indevida antes de 'ou'."
+  },
+  {
+   "id": "flight-to-mars",
+   "onde": "l/0",
+   "problema": "'Efeitos especiais foram tratados por' → 'ficaram a cargo de'; 'era designer de produção' sem artigo."
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "epictetus",
+  "epistles-horace",
+  "erle-c-kenton",
+  "ernest-truex",
+  "ernst-laemmle",
+  "eva-gabor",
+  "eva-novak",
+  "evelyn-venable",
+  "faith-domergue",
+  "fan-art",
+  "fannie-ward",
+  "felicia-farr",
+  "filippo-lippi",
+  "flame-of-barbary-coast",
+  "flight-at-midnight",
+  "flight-to-mars",
+  "flora-parker-dehaven",
+  "florence-reed",
+  "ford-beebe",
+  "francelia-billington",
+  "frances-mcdormand",
+  "frank-powell",
+  "frank-r-strayer",
+  "freckles",
+  "fred-f-sears"
+ ]
+}

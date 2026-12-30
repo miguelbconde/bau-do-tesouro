@@ -1,0 +1,1021 @@
+{
+ "edicoes": [
+  {
+   "id": "carmen-jones",
+   "onde": "l/0",
+   "antes": "baseado nas letras e no livro de Oscar Hammerstein II, do musical de 1943, de mesmo nome, com a música",
+   "depois": "baseado nas letras e no libreto de Oscar Hammerstein II para o musical homônimo de 1943, com a música",
+   "motivo": "tradução de 'book' (libreto)"
+  },
+  {
+   "id": "carmen-jones",
+   "onde": "l/0",
+   "antes": "A ópera foi uma adaptação da novela de 1845 Prosper Mérimée, Carmen, de Henri Meilhac e Ludovic Halévy.",
+   "depois": "A ópera, com libreto de Henri Meilhac e Ludovic Halévy, foi uma adaptação da novela Carmen (1845), de Prosper Mérimée.",
+   "motivo": "frase truncada/autoria trocada; conferente: Meilhac e Halévy são os libretistas"
+  },
+  {
+   "id": "carmen-jones",
+   "onde": "l/1",
+   "antes": "Carmen Jones era um filme de CinemaScope e DeLuxe Color que começou a ser filmado nos primeiros 12 meses do empreendimento da Twentieth Century Fox em 1953 para o formato widescreen como seu principal modo de produção. Carmen Jones foi lançada em outubro de 1954, exatamente um ano e um mês depois do primeiro empreendimento da Fox, o épico bíblico The Robe, ter sido aberto nos cinemas.",
+   "depois": "Carmen Jones, filmado em CinemaScope e DeLuxe Color, entrou em produção nos primeiros 12 meses depois que a Twentieth Century Fox adotou, em 1953, o formato widescreen como seu principal modo de produção. Carmen Jones foi lançado em outubro de 1954, exatamente um ano e um mês depois da estreia do primeiro filme da Fox nesse formato, o épico bíblico The Robe.",
+   "motivo": "tradução literal confusa"
+  },
+  {
+   "id": "carmen-jones",
+   "onde": "f/Elenco",
+   "antes": "Harry Belafonte Dorothy Dandridge Pearl Bailey Olga James Joe Adams",
+   "depois": "Harry Belafonte, Dorothy Dandridge, Pearl Bailey, Olga James, Joe Adams",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "carolina-moon",
+   "onde": "l/0",
+   "antes": "sobre um cowboy cantando que vem em auxílio de proprietários de plantações que estão sendo roubados de suas terras por uma empresa de madeira.",
+   "depois": "sobre um caubói cantor que vem em auxílio de fazendeiros que estão sendo espoliados de suas terras por uma madeireira.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carolina-moon",
+   "onde": "x/0/0",
+   "antes": "Enquanto andava no circuito de rodeio, cantando cowboy Gene Autry (Gene Autry)",
+   "depois": "Enquanto percorre o circuito de rodeios, o caubói cantor Gene Autry (Gene Autry)",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "carolina-moon",
+   "onde": "x/0/0",
+   "antes": "Suas esperanças são quebradas quando o cavalo de Caroline Valdena é ferido em um acidente e incapaz de competir no rodeio. Sem esperança de ganhar o prêmio em dinheiro, Stanhope se envolve em um jogo de cartas e perde US $ 1.000 para alguns jogadores. Sem dinheiro, ele se oferece para dar a Valdena, seu único bem, mas os jogadores se recusam.",
+   "depois": "Suas esperanças se desfazem quando Valdena, o cavalo de Caroline, se fere num acidente e fica impedido de competir no rodeio. Sem esperança de ganhar o prêmio, o avô Stanhope entra num jogo de cartas e perde US$ 1.000 para uns jogadores. Sem dinheiro, oferece Valdena, seu único bem, em pagamento, mas os jogadores recusam.",
+   "motivo": "tradução confusa"
+  },
+  {
+   "id": "carolina-moon",
+   "onde": "x/1/0",
+   "antes": "US$77.711 (equivalente a US$ hoje), e um custo negativo de US$77.991,55.",
+   "depois": "US$ 77.711 e um custo do negativo de US$ 77.991,55.",
+   "motivo": "valor vazio; termo; conferente: 'custo do negativo'"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "l/0",
+   "antes": "estrelado por DeWolf Hopper com o apoio principal de Marguerite Marsh, Frank Bennett e Kate Toncray. O cenário da reprodução, escrito por William E. Wing, foi baseado no poema de beisebol de Ernest Thayer de 1888 com o mesmo título.",
+   "depois": "estrelado por DeWolf Hopper, com Marguerite Marsh, Frank Bennett e Kate Toncray nos principais papéis coadjuvantes. O roteiro, escrito por William E. Wing, foi baseado no poema de beisebol de mesmo título, de Ernest Thayer, de 1888.",
+   "motivo": "tradução literal ('cenário da reprodução')"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "l/1",
+   "antes": "inclui o filme entre a lista do National Film Preservation Board de \"7.200 Lost U.S. Silent Feature Films\" produzidos entre 1912 e 1929.",
+   "depois": "inclui o filme na lista do National Film Preservation Board dos 7.200 longas-metragens mudos americanos perdidos, produzidos entre 1912 e 1929.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "x/0/0",
+   "antes": "como descrito em 1916 comentários e notícias, expandiu consideravelmente sobre a vida pessoal de Casey fora do beisebol.",
+   "depois": "conforme descrito em resenhas e notícias de 1916, se estendia bastante sobre a vida pessoal de Casey fora do beisebol.",
+   "motivo": "ordem/tradução"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "x/0/0",
+   "antes": "trabalhando como um escriturário e \"garoto errante\" na loja Hicks' General em Mudville. Embora ele seja um herói de beisebol em sua comunidade, Casey longe do campo de jogo tem poucos amigos",
+   "depois": "trabalhando como balconista e \"menino de recados\" no armazém geral de Hicks, em Mudville. Embora seja um herói do beisebol em sua comunidade, fora do campo Casey tem poucos amigos",
+   "motivo": "tradução literal ('errand boy')"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "x/0/0",
+   "antes": "Só um homem meio idiota e as crianças da cidade como o atleta gigante.",
+   "depois": "Só um homem simplório e as crianças da cidade gostam do atleta gigante.",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "casey-at-the-bat",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "termo"
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "l/0",
+   "antes": "que navegaram para Tróia.",
+   "depois": "que navegaram para Troia.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "l/0",
+   "antes": "e dá o número de navios necessários para transportar os homens para Tróia, oferecendo mais diferenciações de peso. Um catálogo semelhante, embora mais curto, dos troianos e seus aliados segue (2,816-877). Um catálogo semelhante aparece na Pseudo-Apollodoran Bibliotheca.",
+   "depois": "e dá o número de navios necessários para levar os homens a Troia, o que diferencia ainda mais o peso de cada contingente. Segue-se um catálogo semelhante, embora mais curto, dos troianos e seus aliados (2.816-877). Um catálogo parecido aparece na Biblioteca do Pseudo-Apolodoro.",
+   "motivo": "tradução literal; inglês"
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "x/0/h",
+   "antes": "Fundo histórico",
+   "depois": "Contexto histórico",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "x/0/0",
+   "antes": "as questões centrais têm preocupado a extensão da credibilidade histórica da conta, se foi composta pelo próprio Homero, em que medida reflete um documento pré-Homérico ou tradição memorizada, sobrevivendo talvez em parte dos tempos Micênicos, ou se é resultado do desenvolvimento pós-Homérico.",
+   "depois": "as questões centrais têm sido o grau de credibilidade histórica do relato, se ele foi composto pelo próprio Homero, em que medida reflete um documento ou uma tradição memorizada pré-homérica, talvez sobrevivente em parte da época micênica, ou se é fruto de um desenvolvimento pós-homérico.",
+   "motivo": "tradução literal ('conta')"
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "x/0/0",
+   "antes": "enquanto no reino de Odisseia Odisseu inclui Ithaca, Same, Dulichium e Zacynthus, o Catálogo de Navios contém uma lista diferente de ilhas, novamente Ithaca, Same e Zacynthus, mas agora também Neritum, Krocylea e Aegilips. O debate separado sobre a identidade de Homero e a autoria da Ilíada e da Odisséia é convencionalmente chamado de \"a Questão Homerica\".",
+   "depois": "enquanto na Odisseia o reino de Odisseu inclui Ítaca, Same, Dulíquio e Zacinto, o Catálogo de Navios traz uma lista diferente de ilhas: de novo Ítaca, Same e Zacinto, mas agora também Nérito, Crocileia e Egílipe. O debate à parte sobre a identidade de Homero e a autoria da Ilíada e da Odisseia é chamado por convenção de \"a Questão Homérica\".",
+   "motivo": "frase truncada; nomes em português; grafia"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "t",
+   "antes": "Chaeronea",
+   "depois": "Queroneia",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "l/0",
+   "antes": "Chaeronea é uma vila e um antigo município na Beócia",
+   "depois": "Queroneia é uma vila e um antigo município na Beócia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "l/0",
+   "antes": "O assentamento era conhecido como, e renomeado para em 1916. ",
+   "depois": "O povoado era antes conhecido como Kópraina e passou a se chamar Queroneia em 1916. ",
+   "motivo": "nomes perdidos restaurados pela base (en.wikipedia: Kópraina, renomeada Chairóneia em 1916)"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "l/0",
+   "antes": "A unidade municipal tem uma área de 111.445 km2, a comunidade é de 26,995 km2. População 993 (2021). Está localizado perto do Monte Thourion, no vale do rio Cephissus, NW de Tebas.",
+   "depois": "A unidade municipal tem uma área de 111,445 km², e a comunidade, de 26,995 km². População: 993 habitantes (2021). Fica perto do monte Thourion, no vale do rio Cefiso, a noroeste de Tebas.",
+   "motivo": "separador decimal; inglês"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/0/0",
+   "antes": "Primeiro se estabeleceu no período pré-histórico no local agora conhecido como Magoula Balomenou (é é), seu nome mais antigo era Arne, e foi originalmente na costa do Lago Copais (mais tarde drenado).",
+   "depois": "Povoada desde a pré-história no local hoje conhecido como Magoula Balomenou, a cidade tinha como nome mais antigo Arne e ficava originalmente às margens do lago Copais (mais tarde drenado).",
+   "motivo": "lixo '(é é)'; sintaxe"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/1/0",
+   "antes": "Chaeronea estava sujeita a Orchomenus que era, a partir de 600 a.C., um membro da Liga Beotian. No final do século V aC, Chaironeia pertencia a um dos 11 distritos da Boeotian, juntamente com Acraefnium e Copia.",
+   "depois": "Queroneia estava sujeita a Orcômeno, que a partir de 600 a.C. era membro da Liga Beócia. No final do século 5 a.C., Queroneia pertencia a um dos 11 distritos beócios, junto com Acraefnium e Copia.",
+   "motivo": "inglês solto; nomes"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/2/0",
+   "antes": "Chaeronea permaneceu habitada em toda a Antiguidade, e apesar de ter sido devastada durante o terremoto do Golfo do Mali em 551, provavelmente permaneceu em existência durante os séculos seguintes, bem como, como é consistentemente atestado entre as cidades do Tema de Hellas. Restos de uma basílica cristã de três corredores, dedicada a São Paraskevi, sobrevivem.",
+   "depois": "Queroneia permaneceu habitada durante toda a Antiguidade e, apesar de devastada pelo terremoto do golfo Maliaco em 551, provavelmente continuou a existir nos séculos seguintes, pois aparece constantemente entre as cidades do Tema da Hélade. Restam vestígios de uma basílica cristã de três naves, dedicada a Santa Parasceve.",
+   "motivo": "sintaxe; 'Golfo do Mali'; gênero da santa"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/3/0",
+   "antes": "com serviços de parada locais para Atenas e Leianokladi.",
+   "depois": "com trens regionais para Atenas e Leianokladi.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "l/0",
+   "antes": "ficaram conhecidos como Família Addams",
+   "depois": "ficaram conhecidos como a Família Addams",
+   "motivo": "artigo"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/0/0",
+   "antes": "Ele era filho de Grace M. (née Spear; 1879-1843) e Charles Huey Addams (1873-1832), um executivo de uma empresa de piano que estudou para ser arquiteto. Conhecido como \"algo de um patife ao redor da vizinhança\", como amigos de infância lembraram, Addams era distantemente relacionado aos presidentes dos EUA John Adams e John Quincy Adams, apesar das diferentes ortografias de seus sobrenomes, e era primo de primeira-irmã duas vezes removido para a notável reformadora social Jane Addams.",
+   "depois": "Era filho de Grace M. (nascida Spear) e Charles Huey Addams, executivo de uma fábrica de pianos que havia estudado para ser arquiteto. Lembrado pelos amigos de infância como \"um tanto levado na vizinhança\", Addams era parente distante dos presidentes americanos John Adams e John Quincy Adams, apesar da grafia diferente dos sobrenomes, e primo em primeiro grau, com duas gerações de distância, da célebre reformadora social Jane Addams.",
+   "motivo": "datas de morte impossíveis cortadas; tradução literal"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/0/1",
+   "antes": "Addams iria desfrutar do Cemitério Presbiteriano na Mountain Avenue em Westfield quando criança, onde - de acordo com o autor e especialista em Addams Ron MacCloskey - ele se perguntaria como era estar morto. Nos desenhos animados, suas criações ghoulish viviam em Cemetery Ridge com uma visão terrível.",
+   "depois": "Quando criança, Addams gostava de frequentar o Cemitério Presbiteriano da Mountain Avenue, em Westfield, onde, segundo o autor e especialista em Addams Ron MacCloskey, se perguntava como seria estar morto. Em seus cartuns, suas criaturas macabras moravam em Cemetery Ridge, com uma vista sombria.",
+   "motivo": "tradução literal; inglês"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/1/0",
+   "antes": "onde retocou fotos de cadáveres para remover o sangue para aparecer ao lado de histórias de revistas.",
+   "depois": "onde retocava fotos de cadáveres, tirando o sangue, para ilustrar as reportagens da revista.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/2/h",
+   "antes": "Desenhos animados",
+   "depois": "Cartuns",
+   "motivo": "cartoons = cartuns"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/2/0",
+   "antes": "Addams regularmente tinha desenhos animados no The New Yorker, e ele também criou a banda desenhada single-panel Out of This World entre 1955 e 1957.",
+   "depois": "Addams publicava cartuns regularmente na The New Yorker e também criou a tira de painel único Out of This World, entre 1955 e 1957.",
+   "motivo": "inglês; termo"
+  },
+  {
+   "id": "charles-addams",
+   "onde": "x/2/0",
+   "antes": "um aponta uma arma bizarra pela janela em direção à rua, dizendo: \"Raio da morte, fiddlesticks! Não os retarda!\".",
+   "depois": "um deles aponta uma arma bizarra pela janela para a rua e diz: \"Raio da morte, que nada! Nem sequer os atrasa!\"",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/1",
+   "antes": "Seu interesse passou de lei para teatro",
+   "depois": "Seu interesse passou do direito para o teatro",
+   "motivo": "tradução"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/1",
+   "antes": "para patrocinar uma empresa de turismo liderada por Richman",
+   "depois": "para patrocinar uma companhia teatral itinerante liderada por Richman",
+   "motivo": "touring company"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/2",
+   "antes": "Muito antes de entrar em filmes Richman atuou no teatro legítimo.",
+   "depois": "Muito antes de entrar no cinema, Richman atuou no teatro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/2",
+   "antes": "Richman serviu como estrela e diretor para a primeira peça da empresa, David Gray's Gallops,",
+   "depois": "Richman foi o astro e diretor da primeira peça da companhia, Gallops, de David Gray,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/3",
+   "antes": "Richman muitas vezes desempenhou papéis de apoio como figuras autoritárias dignas como o General Tufto no primeiro filme de Technicolor Becky Sharp (1935) e Juiz Thatcher",
+   "depois": "Richman fez muitas vezes papéis coadjuvantes de figuras de autoridade respeitáveis, como o general Tufto em Becky Sharp (1935), o primeiro longa-metragem em Technicolor, e o juiz Thatcher",
+   "motivo": "tradução literal; conferente: Becky Sharp foi o primeiro longa em Technicolor, não o primeiro filme"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/4",
+   "antes": "Richman foi casado com a ex-Jane Grey por 40 anos.",
+   "depois": "Richman foi casado por 40 anos com Jane Grey.",
+   "motivo": "'the former' mal traduzido"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "l/5",
+   "antes": "Em 1o de dezembro de 1940, Richman morreu no Lar de Enfermagem Brady",
+   "depois": "Em 1º de dezembro de 1940, Richman morreu na casa de repouso Brady",
+   "motivo": "grafia; termo"
+  },
+  {
+   "id": "charles-richman",
+   "onde": "f/Local da morte",
+   "antes": "O Bronx, Nova York, EUA",
+   "depois": "Bronx, Nova York, EUA",
+   "motivo": "artigo"
+  },
+  {
+   "id": "charley-grapewin",
+   "onde": "l/0",
+   "antes": "foi um ator americano de vaudeville e circo, escritor e ator de teatro e cinema.",
+   "depois": "foi um artista americano de vaudeville e circo, escritor e ator de teatro e cinema.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "charley-grapewin",
+   "onde": "l/1",
+   "antes": "durante as eras silenciosas e sonoras, principalmente como um contrato Metro-Goldwyn-Mayer durante a década de 1930 e é mais conhecido pelo público moderno",
+   "depois": "nas eras do cinema mudo e sonoro, principalmente como contratado da Metro-Goldwyn-Mayer na década de 1930, e é mais conhecido pelo público de hoje",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charley-grapewin",
+   "onde": "x/0/0",
+   "antes": "até sua morte em 1943.",
+   "depois": "até a morte dela, em 1943.",
+   "motivo": "ambiguidade (ele morreu em 1956)"
+  },
+  {
+   "id": "charley-grapewin",
+   "onde": "f/Ocupação",
+   "antes": "Vaudeville performer, ator",
+   "depois": "Artista de vaudeville, ator",
+   "motivo": "inglês"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/0/0",
+   "antes": "Henry nasceu em Brooklyn, Nova York, filho de",
+   "depois": "Henry nasceu no Brooklyn, Nova York, filha de",
+   "motivo": "gênero"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/0/0",
+   "antes": "Ela começou a modelar muito jovem,",
+   "depois": "Começou a trabalhar como modelo muito jovem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/1/h",
+   "antes": "Ameaça da selva",
+   "depois": "Jungle Menace",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/1/0",
+   "antes": "descreveu filmar a cena em Jungle Menace durante a qual um constritor de boa-fé ataca a heroína Dorothy (Henry).",
+   "depois": "descreveu a filmagem da cena de Jungle Menace em que uma serpente constritora de verdade ataca a heroína Dorothy (Henry).",
+   "motivo": "tradução literal ('de boa-fé')"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/2/h",
+   "antes": "Mais tarde, vida e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/2/0",
+   "antes": "onde ela dirigiu uma agência de emprego com sua mãe. Ela se tornou secretária executiva por 15 anos para o bispo católico de San Diego, Charles F. Buddy.",
+   "depois": "onde dirigiu uma agência de empregos com a mãe. Por 15 anos, foi secretária executiva do bispo católico de San Diego, Charles F. Buddy.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "x/2/1",
+   "antes": "O jornal San Diego Union levou o obituário e notou que ela foi enterrada",
+   "depois": "O jornal San Diego Union publicou seu obituário e informou que ela foi sepultada",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chelsea-girls",
+   "onde": "x/0/0",
+   "antes": "Warhol trouxe a ideia para o filme no quarto dos fundos de Max Kansas City, o ponto noturno favorito de Warhol,",
+   "depois": "Warhol teve a ideia do filme na sala dos fundos do Max's Kansas City, o reduto noturno favorito dele,",
+   "motivo": "tradução literal; nome"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "l/0",
+   "antes": "Chetniks! O Guerrilhas Combatentes é um filme",
+   "depois": "Chetniks! The Fighting Guerrillas é um filme",
+   "motivo": "título traduzido literalmente e com erro"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "l/1",
+   "antes": "O filme foi originalmente intitulado A Sétima Coluna.",
+   "depois": "O título original do projeto era The Seventh Column.",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "l/1",
+   "antes": "O filme foi anunciado na revista Boxoffice na edição de 30 de maio de 1942: \"A Sétima Coluna\", uma história baseada em façanhas do general",
+   "depois": "O filme foi anunciado na edição de 30 de maio de 1942 da revista Boxoffice como \"The Seventh Column\", uma história baseada nas façanhas do general",
+   "motivo": "sintaxe; título"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "l/2",
+   "antes": "neste drama vivo... que chama para fora das manchetes eletrizantes de hoje!",
+   "depois": "neste drama vibrante... saído das manchetes eletrizantes de hoje!",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "l/2",
+   "antes": "e seus guerrilheiros de luta.",
+   "depois": "e seus guerrilheiros combatentes.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "x/0/0",
+   "antes": "revisou o filme favoravelmente também, descrevendo como Draža Mihailović foi vingada e exonerada por eventos após a guerra.",
+   "depois": "também fez uma crítica favorável ao filme, descrevendo como os acontecimentos do pós-guerra reabilitaram e inocentaram Draža Mihailović.",
+   "motivo": "gênero; 'vingada'"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "f/Produção",
+   "antes": "Bryan Foy Sol M. Wurtzel",
+   "depois": "Bryan Foy, Sol M. Wurtzel",
+   "motivo": "separação"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "f/Roteiro",
+   "antes": "Jack Andrews Edward E. Paramore Jr.",
+   "depois": "Jack Andrews, Edward E. Paramore Jr.",
+   "motivo": "separação"
+  },
+  {
+   "id": "chetniks-the-fighting-guerrillas",
+   "onde": "f/Elenco",
+   "antes": "Philip Dorn Anna Sten Shepperd Strudwick Virginia Gilmore Martin Kosleck",
+   "depois": "Philip Dorn, Anna Sten, Shepperd Strudwick, Virginia Gilmore, Martin Kosleck",
+   "motivo": "separação"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "l/0",
+   "antes": "criada por Fred Harman (1938-1964),",
+   "depois": "criada por Fred Harman (publicada de 1938 a 1964),",
+   "motivo": "datas ambíguas"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "l/0",
+   "antes": "O ator Robert Blake era o ator Costarring como o Pequeno Beaver.",
+   "depois": "Robert Blake atuou ao lado dele como Little Beaver.",
+   "motivo": "inglês; repetição"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "x/0/0",
+   "antes": "procura prender o caixa dele, Harrison Colby, a quem ele suspeita que está trocando os certificados de ouro do banco com falsos.",
+   "depois": "procura flagrar seu caixa, Harrison Colby, que ele suspeita estar trocando os certificados-ouro do banco por falsificações.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "x/0/0",
+   "antes": "O Colby preocupado consulta Meeker, que contrata um pistoleiro para matar Hopkins e depois para culpar Jim Douglas pelo assassinato. Douglas, que logo seria libertado da prisão, havia sido formalmente preso e condenado",
+   "depois": "Preocupado, Colby procura Meeker, que contrata um pistoleiro para matar Hopkins e depois pôr a culpa do assassinato em Jim Douglas. Douglas, que logo seria libertado da prisão, havia sido preso e condenado anteriormente",
+   "motivo": "falso cognato ('formerly')"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "x/0/0",
+   "antes": "Hopkins conhece Douglas para dizer a verdade",
+   "depois": "Hopkins se encontra com Douglas para lhe contar a verdade",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cheyenne-wildcat",
+   "onde": "x/0/0",
+   "antes": "sua ala indiana, Little Beaver.",
+   "depois": "seu tutelado indígena, Little Beaver.",
+   "motivo": "falsos cognatos (ward, Indian)"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "l/0",
+   "antes": "Natal em julho é um filme de comédia",
+   "depois": "Christmas in July é um filme de comédia",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "l/1",
+   "antes": "segue um funcionário ambicioso que é enganado a pensar que ganhou US$ 25 mil em um concurso de slogans de uma empresa de café, e começa a usar o prêmio em dinheiro que é dado erroneamente para realizar seus sonhos.",
+   "depois": "acompanha um funcionário de escritório ambicioso que, enganado, pensa ter ganhado US$ 25 mil num concurso de slogans de uma empresa de café e começa a usar o prêmio, entregue por engano, para realizar seus sonhos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "x/0/0",
+   "antes": "está completamente exasperado, ele deve anunciar na rádio nacional os vencedores de um concurso de slogan de US$ 25 mil para sua bebida principal, mas o teimoso Sr. Bildocker tem o júri bloqueado. Envergonhante, o programa termina sem um anúncio.",
+   "depois": "está exasperado: precisa anunciar em rede nacional de rádio os vencedores de um concurso de slogans de US$ 25 mil para sua principal bebida, mas o teimoso Sr. Bildocker deixa o júri num impasse. Para seu constrangimento, o programa termina sem o anúncio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "x/0/1",
+   "antes": "O funcionário Jimmy MacDonald suava uma entrada e sonhava em ganhar, na esperança de provar a si mesmo ao mundo,",
+   "depois": "O funcionário de escritório Jimmy MacDonald quebrou a cabeça para escrever sua inscrição e sonha em ganhar, na esperança de provar seu valor ao mundo,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "x/0/1",
+   "antes": "Betty não entende o slogan punting: \"Se você não consegue dormir à noite, não é o café, é o beliche.\"",
+   "depois": "Betty não entende o slogan, um trocadilho: \"Se você não consegue dormir à noite, não é o café, é o beliche\" (em inglês, \"bunk\" quer dizer tanto \"beliche\" quanto \"bobagem\").",
+   "motivo": "inglês solto; trocadilho perdido"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "x/1/0",
+   "antes": "Os títulos de trabalho para o Natal em julho foram",
+   "depois": "Os títulos provisórios de Christmas in July foram",
+   "motivo": "título; termo"
+  },
+  {
+   "id": "christmas-in-july",
+   "onde": "x/1/0",
+   "antes": "o nome da peça Sturges escreveu em 1931 na qual o filme foi baseado.",
+   "depois": "o nome da peça que Sturges escreveu em 1931 e na qual o filme se baseou.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "cinema-of-australia",
+   "onde": "l/0",
+   "antes": "com a produção de 1906 de A História da Gangue Kelly, sem dúvida o primeiro filme do mundo. Desde então, as tripulações australianas",
+   "depois": "com a produção de 1906 de The Story of the Kelly Gang, possivelmente o primeiro longa-metragem do mundo. Desde então, as equipes australianas",
+   "motivo": "título inventado; 'arguably'; 'crews'"
+  },
+  {
+   "id": "cinema-of-australia",
+   "onde": "l/1",
+   "antes": "incluem cinco filmes de George Miller, Mad Max (1979-2024),",
+   "depois": "incluem os cinco filmes da série Mad Max (1979-2024), de George Miller,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "cinema-of-australia",
+   "onde": "l/1",
+   "antes": "e Moulin Rouge de Baz Luhrmann! (2001).",
+   "depois": "e Moulin Rouge! (2001), de Baz Luhrmann.",
+   "motivo": "título partido"
+  },
+  {
+   "id": "cinema-of-australia",
+   "onde": "x/0/0",
+   "antes": "caracterizou a história do filme do país como um de \"boom and bust\": houve calhas profundas, durante as quais poucos filmes foram feitos por décadas, e picos altos,",
+   "depois": "caracterizou a história do cinema do país como de altos e baixos (\"boom and bust\"): houve fases de baixa profunda, durante as quais poucos filmes foram feitos por décadas, e picos altos,",
+   "motivo": "tradução literal ('troughs')"
+  },
+  {
+   "id": "cinema-of-mexico",
+   "onde": "l/0",
+   "antes": "Vendo uma infinidade de curtas-metragens em 1896, Díaz imediatamente viu",
+   "depois": "Depois de assistir a vários curtas-metragens em 1896, Díaz logo percebeu",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cinema-of-mexico",
+   "onde": "l/0",
+   "antes": "o que fortaleceu a percepção do falecido Porfiriato como um país estável e avançado.",
+   "depois": "o que reforçou a imagem do México do fim do Porfiriato como um país estável e avançado.",
+   "motivo": "'late' = fim de"
+  },
+  {
+   "id": "cinema-of-mexico",
+   "onde": "l/2",
+   "antes": "no 72o British Academy Film Awards.",
+   "depois": "na 72ª edição do British Academy Film Awards.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "l/0",
+   "antes": "O nome dela é às vezes traduzido como",
+   "depois": "O nome dela é às vezes grafado como",
+   "motivo": "termo"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/0/0",
+   "antes": "Du Brey nasceu em Bonner's Ferry, Idaho,",
+   "depois": "Du Brey nasceu em Bonners Ferry, Idaho,",
+   "motivo": "grafia do lugar"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/0/0",
+   "antes": "frequentou uma escola do convento.",
+   "depois": "frequentou um colégio de freiras.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/1/h",
+   "antes": "Mais tarde, vida e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/1/0",
+   "antes": "era o assistente e cuidador da atriz mais velha",
+   "depois": "era a assistente e cuidadora da atriz mais velha",
+   "motivo": "gênero"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/1/1",
+   "antes": "Em 1o de agosto de 1993",
+   "depois": "Em 1º de agosto de 1993",
+   "motivo": "grafia"
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "f/Cônjuge",
+   "antes": "Mark G. Gates (m. 1911; div. 192?)",
+   "depois": "Mark G. Gates (cas. 1911; div. década de 1920)",
+   "motivo": "inglês; lixo '192?'"
+  },
+  {
+   "id": "clancy-street-boys",
+   "onde": "l/0",
+   "antes": "estrelado por East Side Kids. É o primeiro filme de Beaudine com a equipe, ele dirigiria mais alguns na série e muitos no cânone de Bowery Boys. Leo Gorcey casou com a líder feminina Amelita Ward.",
+   "depois": "estrelado pelos East Side Kids. É o primeiro filme de Beaudine com o grupo; ele dirigiria mais alguns da série e muitos dos Bowery Boys. Leo Gorcey se casou com a protagonista feminina, Amelita Ward.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "clancy-street-boys",
+   "onde": "x/0/0",
+   "antes": "batem a traseira dezoito vezes em comemoração ao seu aniversário de dezoito anos. A mãe dele, Molly, fica perturbada quando recebe uma carta do tio dele. Pete Monahan, um amigo de fazendeiro de seu falecido pai, afirmando que ele logo os visitará em Nova York. Molly explica para seu único filho que desde que seu pai mentiu para Pete que ele tinha sete filhos, Pete tem enviado cheques de aniversário para cada criança. Pete não sabe que os McGinnise são tão pobres que nunca poderiam pagar para devolver os cheques.",
+   "depois": "dão-lhe dezoito palmadas no traseiro para comemorar seu aniversário de dezoito anos. A mãe dele, Molly, fica aflita ao receber uma carta do \"tio\" Pete Monahan, fazendeiro amigo do falecido pai de Mugs, anunciando que em breve os visitará em Nova York. Molly explica ao filho único que, como o pai dele mentiu para Pete dizendo ter sete filhos, Pete vinha mandando cheques de aniversário para cada criança. Pete não sabe que os McGinnis são tão pobres que nunca teriam como devolver o dinheiro.",
+   "motivo": "frase partida; tradução literal"
+  },
+  {
+   "id": "clancy-street-boys",
+   "onde": "f/Produção",
+   "antes": "Sam Katzman Jack Dietz",
+   "depois": "Sam Katzman, Jack Dietz",
+   "motivo": "separação"
+  },
+  {
+   "id": "clancy-street-boys",
+   "onde": "f/Elenco",
+   "antes": "Leo Gorcey Bobby Jordan Huntz Hall Noah Beery",
+   "depois": "Leo Gorcey, Bobby Jordan, Huntz Hall, Noah Beery",
+   "motivo": "separação"
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "l/0",
+   "antes": "foi uma atriz e atriz americana do teatro e do cinema.",
+   "depois": "foi uma atriz americana de teatro e cinema.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "x/0/0",
+   "antes": "ela se tornou uma estudante de Ned Wayburn.",
+   "depois": "ela se tornou aluna de Ned Wayburn.",
+   "motivo": "termo"
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "x/2/h",
+   "antes": "Hollywood.",
+   "depois": "Hollywood",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "x/2/0",
+   "antes": "Al Jolson teria exigido que ela tocasse ao lado dele em Big Boy (1930). Ela foi então lançada em River's End (1930).",
+   "depois": "Al Jolson teria exigido que ela atuasse ao lado dele em Big Boy (1930). Em seguida, foi escalada para River's End (1930).",
+   "motivo": "tradução literal ('cast')"
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "x/3/0",
+   "antes": " Ela deu 22 anos.",
+   "depois": "",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "t",
+   "antes": "Cleomenes I",
+   "depois": "Cleômenes I",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "l/0",
+   "antes": "Cleomenes I (grego é; morreu em 490 a.C.) foi o rei Agiad de Esparta de 524 a 490 a.C. Um dos reis espartanos mais importantes, Cleomenes foi fundamental",
+   "depois": "Cleômenes I (morto em 490 a.C.) foi rei de Esparta, da dinastia dos Ágidas, de 524 a 490 a.C. Um dos reis espartanos mais importantes, Cleômenes foi fundamental",
+   "motivo": "lixo '(grego é'; inglês; nome"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "x/0/h",
+   "antes": "Conta de Heródoto",
+   "depois": "O relato de Heródoto",
+   "motivo": "tradução literal ('account')"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "x/0/0",
+   "antes": "A maior parte da vida de Cleomenes é conhecida através das histórias de Heródoto, um historiador ateniense da segunda metade do século V. Ele é um dos personagens mais importantes dos livros 5 e 6, cobrindo as décadas antes das Guerras Persas. O relato de Heródoto, no entanto, contém muitos erros, especialmente na cronologia de vários eventos importantes, e também é muito tendencioso contra Cleomenes. Parece que Heródoto obteve suas informações sobre Cleomenes de seus oponentes: os descendentes de seus meio-irmãos Leonidas e Cleombrotus, bem como os de Demaratus, o outro rei espartano que foi deposto por Cleomenes em 491. Heródoto, por exemplo, afirma que o reinado de Cleomenes foi curto, mas ele governou por cerca de 30 anos. Demaratus recebe tratamento positivo nas histórias, mesmo que ele traiu os gregos para os persas durante a Primeira Invasão da Grécia. Paul Cartledge escreve que Cleomenes sofreu de uma damnatio memoriae dos espartanos, notavelmente por ter corrompido o Oráculo de Delfos em 491.",
+   "depois": "A maior parte da vida de Cleômenes é conhecida pelas Histórias de Heródoto, historiador da segunda metade do século 5 a.C. Ele é um dos personagens mais importantes dos livros 5 e 6, que cobrem as décadas anteriores às Guerras Persas. O relato de Heródoto, no entanto, contém muitos erros, sobretudo na cronologia de vários acontecimentos importantes, e é também muito tendencioso contra Cleômenes. Ao que parece, Heródoto obteve suas informações sobre Cleômenes com os adversários dele: os descendentes de seus meio-irmãos Leônidas e Cleômbroto, bem como os de Demarato, o outro rei espartano, deposto por Cleômenes em 491 a.C. Heródoto afirma, por exemplo, que o reinado de Cleômenes foi curto, mas ele governou por cerca de 30 anos. Demarato recebe tratamento favorável nas Histórias, embora tenha traído os gregos em favor dos persas durante a primeira invasão persa da Grécia. Paul Cartledge escreve que Cleômenes sofreu uma damnatio memoriae por parte dos espartanos, sobretudo por ter subornado o Oráculo de Delfos em 491 a.C.",
+   "motivo": "nomes em português; Heródoto não era ateniense (cortado); falsos cognatos"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "x/1/h",
+   "antes": "Reinar",
+   "depois": "Reinado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "x/1/0",
+   "antes": "Durante os primeiros anos de seu reinado, Cleomenes adotou uma diplomacia prudente, rejeitando expedições estrangeiras quando solicitado, possivelmente devido à ameaça de uma revolta helot que uma derrota em uma guerra no exterior causaria.",
+   "depois": "Nos primeiros anos de seu reinado, Cleômenes adotou uma diplomacia prudente, recusando expedições ao exterior quando solicitado, possivelmente pela ameaça de uma revolta dos hilotas que uma derrota numa guerra externa provocaria.",
+   "motivo": "inglês ('helot'); nome"
+  },
+  {
+   "id": "cleomenes-i",
+   "onde": "f/Morte",
+   "antes": "c. 490 BC",
+   "depois": "c. 490 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "cloaca-maxima",
+   "onde": "t",
+   "antes": "Cloaca Maxima",
+   "depois": "Cloaca Máxima",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "cloaca-maxima",
+   "onde": "l/0",
+   "antes": "O Cloaca Maxima ou, menos frequentemente, Maxima Cloaca, é um dos primeiros sistemas de esgoto do mundo. Seu nome está relacionado com o de Cloacina, uma deusa romana. Construído durante o Reino Romano ou no início da República Romana, foi construído na Roma Antiga para drenar pântanos locais e remover resíduos da cidade. Ele transportava efluentes para o rio Tibre, que corria ao lado da cidade. O esgoto começou no Fórum Augustum e terminou na Ponte Rotto e Ponte Palatino. Começou como um canal ao ar livre, mas se transformou em um esgoto muito maior ao longo do tempo. Agripa renovou e reconstruiu grande parte do esgoto. Este não seria o único desenvolvimento nos esgotos, no primeiro século dC todos os onze aquedutos romanos estavam conectados ao esgoto. Depois que o Império Romano caiu, o esgoto ainda era usado. No século XIX, tornou-se uma atração turística. Algumas partes do esgoto ainda são usadas hoje. Durante seu auge, foi altamente valorizado como um símbolo sagrado da cultura romana e da engenharia romana.",
+   "depois": "A Cloaca Máxima (em latim, Cloaca Maxima ou, menos frequentemente, Maxima Cloaca) é um dos primeiros sistemas de esgoto do mundo. Seu nome está relacionado ao de Cloacina, uma deusa romana. Construída durante o Reino Romano ou no início da República, servia para drenar os pântanos locais e retirar os dejetos da cidade, levando os efluentes para o rio Tibre, que corria ao lado de Roma. O esgoto começava no Fórum de Augusto e terminava junto à Ponte Rotto e à Ponte Palatino. Começou como um canal a céu aberto, mas com o tempo se transformou num esgoto muito maior. Agripa renovou e reconstruiu grande parte dele. Essa não foi a única melhoria: no século 1 d.C., todos os onze aquedutos romanos estavam ligados ao esgoto. Depois da queda do Império Romano, o esgoto continuou em uso. No século 19, tornou-se uma atração turística. Algumas partes ainda são usadas hoje. Em seu auge, foi muito valorizada como símbolo sagrado da cultura e da engenharia romanas.",
+   "motivo": "gênero; repetições; século em algarismos"
+  },
+  {
+   "id": "cloaca-maxima",
+   "onde": "x/0/0",
+   "antes": "Segundo a tradição, pode ter sido inicialmente construído por volta de 600 a.C. sob as ordens do rei de Roma, Tarquinius Priscus.",
+   "depois": "Segundo a tradição, ela teria sido construída por volta de 600 a.C., por ordem do rei de Roma Tarquínio Prisco.",
+   "motivo": "gênero; nome em português"
+  },
+  {
+   "id": "cloaca-maxima",
+   "onde": "x/0/0",
+   "antes": "Antes de construir a Cloaca Maxima, Prisco e seu filho Tarquinius Superbus, trabalharam para transformar a terra pelo fórum romano de um pântano em um terreno de construção sólida, recuperando assim o Velabrum.",
+   "depois": "Antes de construir a Cloaca Máxima, Prisco e seu filho Tarquínio, o Soberbo, trabalharam para transformar o terreno junto ao Fórum Romano, antes um pântano, em solo firme para construção, recuperando assim o Velabro.",
+   "motivo": "nomes em português; sintaxe"
+  },
+  {
+   "id": "clyde-bruckman",
+   "onde": "l/0",
+   "antes": "(30 de junho de 1894, 4 de janeiro de 1955) foi um escritor e diretor de filmes de comédia norte-americano durante a era do silêncio tardio,",
+   "depois": "(30 de junho de 1894 - 4 de janeiro de 1955) foi um roteirista e diretor norte-americano de filmes de comédia do fim da era do cinema mudo,",
+   "motivo": "tradução literal ('late silent era')"
+  },
+  {
+   "id": "clyde-bruckman",
+   "onde": "l/0",
+   "antes": "Laurel e Hardy,",
+   "depois": "O Gordo e o Magro,",
+   "motivo": "nome usual no Brasil"
+  },
+  {
+   "id": "clyde-bruckman",
+   "onde": "f/Cônjuge",
+   "antes": "Lola Margaret Bruckman (1916–1931; her death) Gladys Bruckman (m. 1932)",
+   "depois": "Lola Margaret Bruckman (1916–1931, morte dela), Gladys Bruckman (cas. 1932)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/0",
+   "antes": "Um homem de destaque em blockbusters e filmes independentes desde os anos 2000, ele recebeu vários prêmios, incluindo três Globo de Ouro, um Ator e uma Copa Volpi, além de indicações para um Oscar, um BAFTA e dois Primetime Emmy Awards.",
+   "depois": "Presença de destaque em grandes sucessos de bilheteria e filmes independentes desde os anos 2000, recebeu vários prêmios, entre eles três Globos de Ouro, um Actor Award e uma Copa Volpi, além de indicações ao Oscar, ao BAFTA e a dois Emmys do horário nobre.",
+   "motivo": "tradução literal; nome do prêmio cortado"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/1",
+   "antes": "e ele fez seu avanço no filme de ficção científica Minority Report de Steven Spielberg (2002).",
+   "depois": "e se destacou no filme de ficção científica Minority Report (2002), de Steven Spielberg.",
+   "motivo": "tradução literal ('breakthrough')"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/2",
+   "antes": "a comédia sombria em Bruges (2008)",
+   "depois": "a comédia de humor negro In Bruges (2008)",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/2",
+   "antes": "as comédias escuras Seven Psychopaths",
+   "depois": "as comédias de humor negro Seven Psychopaths",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/2",
+   "antes": "e Dumbo2019.",
+   "depois": "e Dumbo (2019).",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/3",
+   "antes": "e o drama de McDonagh, As Banas de Inisherin.",
+   "depois": "e o drama de McDonagh The Banshees of Inisherin.",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/3",
+   "antes": "e ganhou um Globo de Ouro e um Ator Award na mesma categoria.",
+   "depois": "e ganhou um Globo de Ouro e um Actor Award na mesma categoria.",
+   "motivo": "nome do prêmio"
+  },
+  {
+   "id": "command-decision",
+   "onde": "l/1",
+   "antes": "Embora retratando o bombardeio estratégico da Alemanha nazista na Segunda Guerra Mundial, a ação principal ocorre quase inteiramente dentro dos limites da sede de seu protagonista. Representando a luta política de realizar um grande esforço de guerra,",
+   "depois": "Embora trate do bombardeio estratégico da Alemanha nazista na Segunda Guerra Mundial, a ação principal se passa quase inteiramente no quartel-general do protagonista. Ao retratar a luta política de conduzir um grande esforço de guerra,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "command-decision",
+   "onde": "x/0/0",
+   "antes": "em um acidente de avião após um impulso de ligação. Ele foi promovido de tenente a major e voou cinco missões de combate da Inglaterra em B-17 como artilheiro de cintura,",
+   "depois": "num acidente de avião após uma campanha de venda de bônus de guerra. Foi promovido de tenente a major e voou em cinco missões de combate a partir da Inglaterra, como artilheiro lateral de B-17,",
+   "motivo": "tradução literal ('bond drive')"
+  },
+  {
+   "id": "command-decision",
+   "onde": "x/0/0",
+   "antes": "também foi um bombista durante a guerra.",
+   "depois": "também serviu como bombardeador durante a guerra.",
+   "motivo": "termo"
+  },
+  {
+   "id": "command-decision",
+   "onde": "f/Produção",
+   "antes": "Sidney Franklin Gottfried Reinhardt",
+   "depois": "Sidney Franklin, Gottfried Reinhardt",
+   "motivo": "separação"
+  },
+  {
+   "id": "command-decision",
+   "onde": "f/Elenco",
+   "antes": "Clark Gable Walter Pidgeon Van Johnson Brian Donlevy",
+   "depois": "Clark Gable, Walter Pidgeon, Van Johnson, Brian Donlevy",
+   "motivo": "separação"
+  },
+  {
+   "id": "communist-party-of-greece",
+   "onde": "l/0",
+   "antes": "Foi fundada em 1918",
+   "depois": "Foi fundado em 1918",
+   "motivo": "gênero"
+  },
+  {
+   "id": "communist-party-of-greece",
+   "onde": "l/0",
+   "antes": "É o mais antigo partido político da política grega moderna a ser ainda ativo.",
+   "depois": "É o mais antigo partido ainda em atividade na política grega moderna.",
+   "motivo": "repetição de radical"
+  },
+  {
+   "id": "communist-party-of-greece",
+   "onde": "l/1",
+   "antes": "e seus membros atingiram o pico em meados da década de 1940. A legalização do KKE foi restaurada após a queda da Junta Grega em 1974. O partido conseguiu nomear deputados em todas as eleições desde sua restauração em 1974,",
+   "depois": "e o número de filiados chegou ao auge em meados da década de 1940. O KKE voltou à legalidade após a queda da Junta Militar em 1974. O partido elegeu deputados em todas as eleições desde então,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "communist-party-of-greece",
+   "onde": "l/1",
+   "antes": "Desde o 13o Congresso do KKE em 1991, o partido rejeitou a \"participação e apoio dos governos burgueses\",",
+   "depois": "Desde o 13º Congresso do KKE, em 1991, o partido rejeita a \"participação em governos burgueses e o apoio a eles\",",
+   "motivo": "grafia; sintaxe"
+  },
+  {
+   "id": "communist-party-of-greece",
+   "onde": "l/3",
+   "antes": "também tem sido descrito como nacionalista stalinista, nacionalista ou nacionalista de esquerda,",
+   "depois": "também tem sido descrito como stalinista, nacionalista ou nacionalista de esquerda,",
+   "motivo": "termo deslocado"
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/3/0",
+   "antes": "estação ferroviária de Chaeronea,",
+   "depois": "estação ferroviária de Queroneia,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "charlotte-henry",
+   "onde": "l/0",
+   "antes": "Ela também estrelou a série de Frank Buck Jungle Menace (1937).",
+   "depois": "Ela também estrelou o seriado Jungle Menace (1937), com Frank Buck.",
+   "motivo": "sintaxe"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "catalogue-of-ships",
+   "onde": "t",
+   "problema": "A forma usual em português parece ser 'Catálogo das Naus' (conferir em pt.wikipedia)."
+  },
+  {
+   "id": "catalogue-of-ships",
+   "onde": "l/0",
+   "problema": "'às vezes com um epíteto descritivo que preenche um meio-verso ou articula o fluxo de nomes e parentesco e lugar' continua truncado/sem sentido."
+  },
+  {
+   "id": "charley-grapewin",
+   "onde": "l/1",
+   "problema": "'Como ator de personagens' é tradução literal de 'character actor' (ator característico/coadjuvante)."
+  },
+  {
+   "id": "cinema-of-mexico",
+   "onde": "l/0",
+   "problema": "'final do século XIX' deve ser 'século 19'."
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/1/1",
+   "problema": "Texto diz 'médico Norman Gates'; a ficha diz 'Mark G. Gates'. Conferir na base."
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/1/0",
+   "problema": "'outra fonte ... de 1920' sobre o câncer terminal de Dressler (morta em 1934) parece data errada; conferir na base."
+  },
+  {
+   "id": "claire-du-brey",
+   "onde": "x/0/0",
+   "problema": "Fala de 'mãe irlandesa-americana' e de 'seus pais' sem citar o pai; trecho provavelmente cortado."
+  },
+  {
+   "id": "claudia-dell",
+   "onde": "f/Nascimento",
+   "problema": "Ficha dá 1910; o texto dá 1909. Anos de atividade 1927–1972 contradizem o fim da carreira em 1944."
+  },
+  {
+   "id": "colin-farrell",
+   "onde": "l/3",
+   "problema": "'Emmy Award Primetime de Melhor Ator Principal em uma Série Limitada ou Antologia ou Filme' está truncado/literal."
+  },
+  {
+   "id": "command-decision",
+   "onde": "l/0",
+   "problema": "Peça 'de 1948' que estreou na Broadway em outubro de 1947: conferir datas na base."
+  },
+  {
+   "id": "chaeronea",
+   "onde": "x/1/0",
+   "problema": "'Acraefnium e Copia' ficaram em latim/inglês (Acrefia, Copas)."
+  }
+ ],
+ "propostas": [
+  {
+   "id": "communist-party-of-greece",
+   "tipo": "assunto errado",
+   "motivo": "Verbete sobre partido político atual classificado na seção 'antiguidade'; conferir a seção."
+  }
+ ],
+ "lidos": [
+  "carmen-jones",
+  "carolina-moon",
+  "casey-at-the-bat",
+  "catalogue-of-ships",
+  "chaeronea",
+  "charles-addams",
+  "charles-richman",
+  "charley-grapewin",
+  "charlotte-henry",
+  "chelsea-girls",
+  "chetniks-the-fighting-guerrillas",
+  "cheyenne-wildcat",
+  "christmas-in-july",
+  "cinema-of-australia",
+  "cinema-of-mexico",
+  "claire-du-brey",
+  "clancy-street-boys",
+  "claudia-dell",
+  "cleomenes-i",
+  "cloaca-maxima",
+  "clyde-bruckman",
+  "colin-campbell",
+  "colin-farrell",
+  "command-decision",
+  "communist-party-of-greece"
+ ],
+ "sem_base": false
+}

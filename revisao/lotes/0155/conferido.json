@@ -1,0 +1,1113 @@
+{
+ "edicoes": [
+  {
+   "id": "antonine-wall",
+   "onde": "t",
+   "antes": "Antonine Wall",
+   "depois": "Muralha Antonina",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/0",
+   "antes": "construída pelos romanos em todo o que é agora o Cinturão Central da Escócia, entre o Firth de Clyde e o Firth of Forth. Foi construído uns vinte anos",
+   "depois": "construída pelos romanos atravessando o que hoje é o Cinturão Central da Escócia, entre o Firth of Clyde e o Firth of Forth. Foi construída uns vinte anos",
+   "motivo": "tradução/concordância"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/0",
+   "antes": " Ele se estendeu aproximadamente e era alto e largo. Foram realizadas varreduras de lidar para estabelecer o comprimento da parede",
+   "depois": " Foram realizados levantamentos com lidar para determinar o comprimento da muralha",
+   "motivo": "frase sem as medidas; parede→muralha"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/0",
+   "antes": "Pensa-se que havia uma paliçada de madeira em cima do gramado. A barreira foi a segunda de duas \"grandes muralhas\" criadas pelos romanos na Grã-Bretanha no segundo século dC.",
+   "depois": "Pensa-se que havia uma paliçada de madeira sobre a muralha de relva. A barreira foi a segunda de duas \"grandes muralhas\" criadas pelos romanos na Grã-Bretanha no século 2 d.C.",
+   "motivo": "gramado; século"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/0",
+   "antes": "principalmente porque a muralha de relva e madeira tem resistido em grande parte, ao contrário de seu antecessor sul construído em pedra.",
+   "depois": "principalmente porque a muralha de relva e madeira se desgastou em grande parte, ao contrário de sua predecessora ao sul, construída em pedra.",
+   "motivo": "sentido invertido (weathered away)"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/1",
+   "antes": "As estimativas de quanto tempo levou para ser concluído variam amplamente, com seis e doze anos mais comumente propostos. Antoninus Pio",
+   "depois": "As estimativas de quanto tempo levou para ser concluída variam amplamente, sendo seis e doze anos as mais comumente propostas. Antonino Pio",
+   "motivo": "concordância; nome"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/1",
+   "antes": "O Muro Antonino foi protegido por 16 fortes com pequenos fortes entre eles; o movimento das tropas foi facilitado por uma estrada que ligava todos os locais conhecidos como Caminho Militar.",
+   "depois": "A Muralha Antonina era protegida por 16 fortes, com fortins entre eles; o movimento das tropas era facilitado por uma estrada que ligava todos os locais, conhecida como Caminho Militar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/1",
+   "antes": "Os soldados que construíram o muro",
+   "depois": "Os soldados que construíram a muralha",
+   "motivo": "muralha"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/1",
+   "antes": "O muro foi abandonado apenas oito anos após a conclusão, e as guarnições foram transferidas para trás para o Muro de Adriano.",
+   "depois": "A muralha foi abandonada apenas oito anos após a conclusão, e as guarnições recuaram para a Muralha de Adriano.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "l/1",
+   "antes": "sob os cuidados do Meio Histórico da Escócia",
+   "depois": "sob os cuidados do Historic Environment Scotland",
+   "motivo": "nome de órgão traduzido literalmente"
+  },
+  {
+   "id": "antonine-wall",
+   "onde": "f/Construção",
+   "antes": "AD 142",
+   "depois": "142 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "antrim-short",
+   "onde": "l/2",
+   "antes": "Curta primeira atuação em filmes quando ele tinha 6 anos. Como um jovem, ele teve algum sucesso no palco da Broadway, aparecendo como um menino com a Sra. Fiske e Holbrook Blinn em Nell Salvação (1908) por Edward Sheldon. Enquanto na adolescência ele apareceu",
+   "depois": "Short atuou pela primeira vez em filmes aos 6 anos. Ainda jovem, teve algum sucesso nos palcos da Broadway, aparecendo como menino com a Sra. Fiske e Holbrook Blinn em *Salvation Nell* (1908), de Edward Sheldon. Na adolescência, apareceu",
+   "motivo": "sobrenome traduzido (\"Curta\"); título invertido"
+  },
+  {
+   "id": "antrim-short",
+   "onde": "l/2",
+   "antes": "Ele voltou para a Broadway no Carnaval (1929).",
+   "depois": "Ele voltou à Broadway na peça *Carnival* (1929).",
+   "motivo": "título traduzido como substantivo"
+  },
+  {
+   "id": "antrim-short",
+   "onde": "l/3",
+   "antes": "Short nasceu de dois atores, Lew e Estella Short, e sua irmã era atrizes silenciosas Gertrude Short. Eram primos de Blanche Sweet. Short era casado com Frances Morris, que é mais lembrado pelos fãs de TV como a mãe de George Reeves, Sarah Kent, em As Aventuras do Superman.",
+   "depois": "Short era filho de dois atores, Lew e Estella Short, e sua irmã era a atriz do cinema mudo Gertrude Short. Os irmãos eram primos de Blanche Sweet. Short foi casado com Frances Morris, mais lembrada pelos fãs de TV como Sarah Kent, a mãe do personagem de George Reeves, em As Aventuras do Superman.",
+   "motivo": "\"atrizes silenciosas\"; gênero; sentido"
+  },
+  {
+   "id": "antrim-short",
+   "onde": "f/Morte",
+   "antes": "(age 72)",
+   "depois": "(72 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "antrim-short",
+   "onde": "f/Ocupação",
+   "antes": "ator, performer",
+   "depois": "ator",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "aqua-claudia",
+   "onde": "x/0/0",
+   "antes": "Aqua Claudia foi usado por dez anos",
+   "depois": "Aqua Claudia foi usada por dez anos",
+   "motivo": "concordância"
+  },
+  {
+   "id": "aqua-claudia",
+   "onde": "x/0/0",
+   "antes": "Inscrições honorárias do século V mostram que reparos foram feitos durante o governo de Arcadius e o governo de Honório também. Mais tarde, reparos foram feitos por Belisário durante o século VI, e o papa Adriano I durante o século VIII.",
+   "depois": "Inscrições honorárias do século 5 mostram que também houve reparos nos governos de Arcádio e de Honório. Mais tarde, foram feitos reparos por Belisário, no século 6, e pelo papa Adriano I, no século 8.",
+   "motivo": "nome; séculos"
+  },
+  {
+   "id": "aqua-claudia",
+   "onde": "x/1/0",
+   "antes": "Suas nascentes, o Caeruleus e Curtius, estavam situadas perto do 38o marco",
+   "depois": "Suas nascentes, a Caeruleus e a Curtius, ficavam perto do 38º marco miliário",
+   "motivo": "ordinal; tradução"
+  },
+  {
+   "id": "aqua-claudia",
+   "onde": "x/2/0",
+   "antes": "Pontes visíveis restantes incluem Ponte sul Fosso della Noce, Ponte San Antonio, Ponte delle Forme Rotte, Ponte dellInferno, Ponte Barucelli.",
+   "depois": "Entre as pontes que ainda podem ser vistas estão a Ponte sul Fosso della Noce, a Ponte San Antonio, a Ponte delle Forme Rotte, a Ponte dell'Inferno e a Ponte Barucelli.",
+   "motivo": "apóstrofo perdido; redação"
+  },
+  {
+   "id": "archie-mayo",
+   "onde": "x/1/0",
+   "antes": "Seus filmes incluem \"Todo mundo está feliz\"? (1929) com Ted Lewis, comprado! (1931) com Constance Bennett, Noite após Noite (1932) com George Raft e Mae West, A Porta do Inferno (1930) com James Cagney e Lew Ayres, Cidade da Convenção (1933) com Joan Blondell, O Prefeito do Inferno (1933) com James Cagney, A Floresta Petrificada (1936) com Bette Davis, Leslie Howard e Humphrey Bogart, e As Aventuras de Marco Polo (1938) com Gary Cooper.",
+   "depois": "Seus filmes incluem *Is Everybody Happy?* (1929), com Ted Lewis; *Bought!* (1931), com Constance Bennett; *Night After Night* (1932), com George Raft e Mae West; *Doorway to Hell* (1930), com James Cagney e Lew Ayres; *Convention City* (1933), com Joan Blondell; *The Mayor of Hell* (1933), com James Cagney; *The Petrified Forest* (1936), com Bette Davis, Leslie Howard e Humphrey Bogart; e *The Adventures of Marco Polo* (1938), com Gary Cooper.",
+   "motivo": "títulos traduzidos literalmente e quebrados"
+  },
+  {
+   "id": "archilochus",
+   "onde": "t",
+   "antes": "Arquiloco",
+   "depois": "Arquíloco",
+   "motivo": "acento"
+  },
+  {
+   "id": "archilochus",
+   "onde": "l/0",
+   "antes": "Arquiloco (Arkhílokhos; 680 – c. 645 a.C.) foi um poeta iâmbico do período arcaico da ilha de Paros. Ele é celebrado por seu uso versátil e inovador de medidores poéticos,",
+   "depois": "Arquíloco (Arkhílokhos; c. 680 – c. 645 a.C.) foi um poeta iâmbico do período arcaico, da ilha de Paros. É celebrado pelo uso versátil e inovador da métrica poética,",
+   "motivo": "acento; c.; medidores→métrica"
+  },
+  {
+   "id": "archilochus",
+   "onde": "x/0/0",
+   "antes": "sobre a vida de Arquiloco chegou",
+   "depois": "sobre a vida de Arquíloco chegou",
+   "motivo": "acento"
+  },
+  {
+   "id": "archilochus",
+   "onde": "x/0/0",
+   "antes": "sabe-se, sob a autoridade de Aristóteles, que Arquiloco às vezes",
+   "depois": "sabe-se, pelo testemunho de Aristóteles, que Arquíloco às vezes",
+   "motivo": "acento; tradução"
+  },
+  {
+   "id": "archilochus",
+   "onde": "x/0/0",
+   "antes": "expressando sua indiferença para com a riqueza de Gyges, o rei de Lídia. Não há nada nesses dois fragmentos que sugira que Arquiloco está falando nesses papéis (nós confiamos inteiramente em Aristóteles para o contexto) e possivelmente muitos de seus outros versos envolviam role-playing também.",
+   "depois": "expressando sua indiferença pela riqueza de Giges, rei da Lídia. Nada nesses dois fragmentos sugere que Arquíloco esteja falando por meio de personagens (dependemos inteiramente de Aristóteles para o contexto), e é possível que muitos de seus outros versos também envolvessem esse jogo de papéis.",
+   "motivo": "nomes; inglês solto"
+  },
+  {
+   "id": "archilochus",
+   "onde": "x/0/0",
+   "antes": "dentro da qual Arquiloco compôs, conhecido pelos antigos como iambus.",
+   "depois": "dentro da qual Arquíloco compôs, conhecida pelos antigos como iambo.",
+   "motivo": "acento; concordância"
+  },
+  {
+   "id": "archilochus",
+   "onde": "f/Nascimento",
+   "antes": "c. 680 BC",
+   "depois": "c. 680 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "archilochus",
+   "onde": "f/Morte",
+   "antes": "c. 645 BC (aged c. 35)",
+   "depois": "c. 645 a.C. (c. 35 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "arno-breker",
+   "onde": "l/0",
+   "antes": "que ladeou um lado da entrada da carruagem da nova Chancelaria",
+   "depois": "que ficava de um lado da entrada de carruagens da nova Chancelaria",
+   "motivo": "tradução | conferente: base diz que flanqueava um dos lados"
+  },
+  {
+   "id": "arno-breker",
+   "onde": "x/0/0",
+   "antes": "Breker foi rapidamente aceito pelo negociante de arte Alfred Flechtheim.",
+   "depois": "Breker foi rapidamente aceito pelo marchand Alfred Flechtheim.",
+   "motivo": "termo"
+  },
+  {
+   "id": "arno-breker",
+   "onde": "x/0/0",
+   "antes": "que mais tarde foi descrever Breker como \" Michelangelo da Alemanha\".",
+   "depois": "que mais tarde descreveria Breker como o \"Michelangelo da Alemanha\".",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "arno-breker",
+   "onde": "f/Conhecido por",
+   "antes": "Esculpir",
+   "depois": "Escultura",
+   "motivo": "termo"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "l/0",
+   "antes": "é uma série de elegia instrucional em três livros",
+   "depois": "é uma série de elegias didáticas em três livros",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/0/0",
+   "antes": "No segundo livro, Ovid mostra",
+   "depois": "No segundo livro, Ovídio mostra",
+   "motivo": "nome"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/0/0",
+   "antes": "\"deixando-a sentir sua falta, mas não por muito tempo\", e \"não perguntando sobre a idade dela\"",
+   "depois": "\"deixá-la sentir sua falta, mas não por muito tempo\" e \"não perguntar a idade dela\"",
+   "motivo": "forma verbal"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/0/0",
+   "antes": "Penthesilea",
+   "depois": "Pentesileia",
+   "motivo": "nome"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/0/0",
+   "antes": "\"começar, mas em particular\", \"ter cuidado com falsos amantes\" e \"tentar jovens e velhos amantes\".",
+   "depois": "\"maquiar-se, mas em particular\", \"ter cuidado com falsos amantes\" e \"experimentar amantes jovens e mais velhos\".",
+   "motivo": "making up = maquiar-se (base)"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/0/1",
+   "antes": "O ars amatoria é composto de dísticos elegias, ao invés dos hexâmetros dactilicos, que são mais comumente associados ao poema didático.",
+   "depois": "A Ars amatoria é composta de dísticos elegíacos, e não dos hexâmetros datílicos, mais comumente associados à poesia didática.",
+   "motivo": "termos"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/1/0",
+   "antes": "O trabalho foi um sucesso tão popular",
+   "depois": "A obra fez tanto sucesso",
+   "motivo": "redação"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "x/1/0",
+   "antes": "Em uma recitação inicial, no entanto, S. Vivianus Rhesus, governador romano de Thracia, é notado como tendo saído em desgosto.",
+   "depois": "Numa das primeiras leituras públicas, porém, S. Vivianus Rhesus, governador romano da Trácia, teria saído indignado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "f/Autor",
+   "antes": "Ovid",
+   "depois": "Ovídio",
+   "motivo": "nome"
+  },
+  {
+   "id": "ars-amatoria",
+   "onde": "f/Publicação",
+   "antes": "c. 2 AD",
+   "depois": "c. 2 d.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "arthur-hiller",
+   "onde": "l/0",
+   "antes": "Ele começou sua carreira dirigindo televisão no Canadá e mais tarde nos EUA no final dos anos 1950, ele estava dirigindo filmes, na maioria das vezes comédias, mas também dramas e assuntos românticos, como em Love Story (1970), que foi nomeado para sete Oscars, incluindo para Melhor Diretor.",
+   "depois": "Começou a carreira dirigindo televisão no Canadá e depois nos EUA; no final dos anos 1950, passou a dirigir filmes, na maioria comédias, mas também dramas e histórias românticas, como *Love Story* (1970), indicado a sete Oscars, inclusive o de melhor diretor.",
+   "motivo": "frase emendada; nomeado"
+  },
+  {
+   "id": "arthur-hiller",
+   "onde": "l/1",
+   "antes": "Entre seus filmes notáveis estavam O Hospital (1971),",
+   "depois": "Entre seus filmes notáveis estão *The Hospital* (1971),",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "arthur-hiller",
+   "onde": "l/2",
+   "antes": "Ele serviu como o 19o Presidente",
+   "depois": "Foi o 19º presidente",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "arthur-hiller",
+   "onde": "f/Obras notáveis",
+   "antes": "História de amor",
+   "depois": "*Love Story*",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "arthur-hiller",
+   "onde": "f/Estilo",
+   "antes": "Comédia de pau-latão",
+   "depois": "Comédia pastelão",
+   "motivo": "slapstick"
+  },
+  {
+   "id": "arthur-rosson",
+   "onde": "l/0",
+   "antes": "(incluindo co-direção de Red River)",
+   "depois": "(incluindo a codireção de *Red River*)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "arthur-rosson",
+   "onde": "f/Cônjuge",
+   "antes": "Louise Irana Niedermeyer (divorced) Odetta M Bray (m.1940)",
+   "depois": "Louise Irana Niedermeyer (divorciados), Odetta M. Bray (casados em 1940)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "ascalon",
+   "onde": "l/0",
+   "antes": "antiga cidade portuária do Oriente Próximo na costa mediterrânea do Levante do sul de alto significado histórico e arqueológico. Seus restos mortais estão localizados",
+   "depois": "antiga cidade portuária do Oriente Próximo, na costa mediterrânea do sul do Levante, de grande importância histórica e arqueológica. Suas ruínas ficam",
+   "motivo": "\"restos mortais\""
+  },
+  {
+   "id": "ascalon",
+   "onde": "l/0",
+   "antes": "desde o terceiro milênio aC,",
+   "depois": "desde o terceiro milênio a.C.,",
+   "motivo": "abreviatura"
+  },
+  {
+   "id": "ascalon",
+   "onde": "l/1",
+   "antes": "como uma cidade helenística que persiste no período romano. O cristianismo começou a se espalhar na cidade no século IV dC.",
+   "depois": "como cidade helenística que se manteve no período romano. O cristianismo começou a se espalhar na cidade no século 4 d.C.",
+   "motivo": "tempo verbal; século"
+  },
+  {
+   "id": "ascalon",
+   "onde": "l/1",
+   "antes": "embora estruturas como o Santuário da Cabeça de Husayn sobreviveram.",
+   "depois": "embora estruturas como o Santuário da Cabeça de Husayn tenham sobrevivido.",
+   "motivo": "modo verbal"
+  },
+  {
+   "id": "ascalon",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoamento",
+   "motivo": "settlement"
+  },
+  {
+   "id": "ascalon",
+   "onde": "f/Construção",
+   "antes": "c. 2000 a.C",
+   "depois": "c. 2000 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "ashton-dearholt",
+   "onde": "l/0",
+   "antes": "Às vezes, ele era chamado de Richard Holt.",
+   "depois": "Às vezes era creditado como Richard Holt.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ashton-dearholt",
+   "onde": "x/0/0",
+   "antes": "produzindo e estrelando uma série de Pinto Pete. Ocidental durante a década de 1920. Ele ocasionalmente agia sob o nome de Richard Holt.",
+   "depois": "produzindo e estrelando uma série de faroestes de Pinto Pete durante a década de 1920. Ocasionalmente atuava sob o nome de Richard Holt.",
+   "motivo": "\"Ocidental\" = westerns"
+  },
+  {
+   "id": "ashton-dearholt",
+   "onde": "f/Cônjuge",
+   "antes": "Florence Gilbert (1926–1934) (divorced) Ula Holt (julho de 1935–27 de abril de 1942; his death) Helene Rosson (before 1926; divorced)",
+   "depois": "Florence Gilbert (1926–1934; divorciados), Ula Holt (julho de 1935 – 27 de abril de 1942; morte dele), Helene Rosson (antes de 1926; divorciados)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "l/0",
+   "antes": "(B. Reeves Eason, 2 de outubro de 1886 9 de junho de 1956)",
+   "depois": "(2 de outubro de 1886 – 9 de junho de 1956)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "l/0",
+   "antes": "westerns de baixo orçamento e fotos de ação, mas era como um diretor de segunda unidade e especialista em ação que ele era mais conhecido.",
+   "depois": "faroestes de baixo orçamento e filmes de ação, mas era mais conhecido como diretor de segunda unidade e especialista em cenas de ação.",
+   "motivo": "\"fotos\""
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "l/0",
+   "antes": "durante a famosa carga de cavalaria no final da Carga da Brigada Ligeira (1936), tantos cavalos foram mortos ou feridos tão severamente que eles tiveram que ser sacrificados que tanto o público e a própria Hollywood foram ultrajados, resultando na seleção de estúdios.",
+   "depois": "durante a famosa carga de cavalaria no final de *A Carga da Brigada Ligeira* (1936), tantos cavalos morreram ou ficaram tão feridos, a ponto de precisarem ser sacrificados, que o público e a própria Hollywood se indignaram; com isso, os estúdios passaram a aceitar, nos sets de filmes com animais, representantes de uma entidade de proteção animal, para zelar pela segurança deles.",
+   "motivo": "fim sem sentido; conferido na base | conferente: ajustado à base (estúdios escolheram entidade de proteção animal para ter representantes nos sets)"
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "x/0/h",
+   "antes": "Família e vida pessoal.",
+   "depois": "Família e vida pessoal",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "x/0/0",
+   "antes": "incluindo Nine Tenths of the Law,",
+   "depois": "incluindo *Nine Tenths of the Law*,",
+   "motivo": "título"
+  },
+  {
+   "id": "b-reeves-eason",
+   "onde": "x/0/0",
+   "antes": "depois de ser atingido por um caminhão fora da casa de seus pais, pouco depois das filmagens do Harry Carey, o western mudo The Fox foi concluído, pouco antes de seu sétimo aniversário.",
+   "depois": "depois de ser atropelado por um caminhão em frente à casa dos pais, pouco depois de concluídas as filmagens do faroeste mudo *The Fox*, com Harry Carey, e pouco antes de seu sétimo aniversário.",
+   "motivo": "sintaxe quebrada"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "l/0",
+   "antes": "é um filme de fantasia musical de Natal americano de 1961",
+   "depois": "é um filme musical de fantasia natalino americano de 1961",
+   "motivo": "ordem"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "l/0",
+   "antes": "Annette Funicello como Mary Contrário, e Ed Wynn como o Toymaker.",
+   "depois": "Annette Funicello como Mary Contrary e Ed Wynn como o Fabricante de Brinquedos.",
+   "motivo": "nome traduzido; inglês"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "l/1",
+   "antes": "O filme é baseado na opereta de Victor Herbert Babes, em Toyland, em 1903.",
+   "depois": "O filme é baseado na opereta *Babes in Toyland* (1903), de Victor Herbert.",
+   "motivo": "título quebrado"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "l/1",
+   "antes": "mas Disney foi apenas a segunda versão",
+   "depois": "mas a da Disney foi apenas a segunda versão",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "l/1",
+   "antes": "têm pouca semelhança com o original, como Disney tinha a maioria das letras reescritas e alguns dos tempos da música drasticamente mudou, incluindo a canção memorável \"Toyland\", uma balada lenta, que foi acelerado com apenas o coro cantado em um ritmo de marcha.",
+   "depois": "têm pouca semelhança com o original, pois a Disney mandou reescrever a maior parte das letras e mudou drasticamente o andamento de algumas músicas, incluindo a memorável \"Toyland\", uma balada lenta que foi acelerada, com apenas o refrão cantado em ritmo de marcha.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "babes-in-toyland",
+   "onde": "x/0/0",
+   "antes": "é Desenvolvimento Em 1934, Walt Disney aprovou a aparição de Mickey Mouse no filme de 1934 de Metro-Goldwyn-Mayer,",
+   "depois": "Em 1934, Walt Disney aprovou a aparição de Mickey Mouse no filme de 1934 da Metro-Goldwyn-Mayer,",
+   "motivo": "lixo"
+  },
+  {
+   "id": "baiae",
+   "onde": "l/0",
+   "antes": "por romanos ricos, que construíram vilas aqui a partir de 100 a.C.. Autores antigos atestam que muitos imperadores construídos na Baia, quase competindo com seus antecessores, e eles e seus tribunais muitas vezes ficavam lá.",
+   "depois": "por romanos ricos, que construíram vilas ali a partir de 100 a.C. Autores antigos atestam que muitos imperadores construíram em Baiae, quase competindo com seus antecessores, e que eles e suas cortes muitas vezes se hospedavam lá.",
+   "motivo": "\"tribunais\"; sintaxe"
+  },
+  {
+   "id": "baiae",
+   "onde": "l/1",
+   "antes": "devido à atividade vulcânica local, bradissísmica que levantou ou baixou a terra.",
+   "depois": "devido à atividade vulcânica local, o bradissismo, que eleva ou rebaixa o solo.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "baiae",
+   "onde": "l/2",
+   "antes": "Baiae inspirou cenas a serem retratadas em frascos de vidro antigos feitos para visitantes (provavelmente em Puteoli no final do século III ao início do século IV dC),",
+   "depois": "Cenas de Baiae eram retratadas em frascos de vidro antigos feitos para visitantes (provavelmente em Puteoli, entre o final do século 3 e o início do século 4 d.C.),",
+   "motivo": "tradução; séculos"
+  },
+  {
+   "id": "baiae",
+   "onde": "x/0/0",
+   "antes": "Baiae foi nomeado após Baius (é, Baîos), o timoneiro da nave de Odisseu",
+   "depois": "Baiae recebeu o nome de Baius (em grego, Baîos), o timoneiro do navio de Odisseu",
+   "motivo": "lixo \"é,\""
+  },
+  {
+   "id": "baiae",
+   "onde": "x/0/0",
+   "antes": "Baiae é referido por Silius Italicus como sedes Ithacesia Baii porque foi fundado por Baius. O adjacente \"Golfo Baiano\" (Sinus Baianus) foi nomeado após a cidade.",
+   "depois": "Sílio Itálico se refere a Baiae como sedes Ithacesia Baii porque teria sido fundada por Baius. O vizinho \"Golfo Baiano\" (Sinus Baianus) recebeu o nome da cidade.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "baiae",
+   "onde": "f/Local",
+   "antes": "Campania",
+   "depois": "Campânia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "baiae",
+   "onde": "f/Região",
+   "antes": "Italia",
+   "depois": "Itália",
+   "motivo": "grafia"
+  },
+  {
+   "id": "baiae",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoamento",
+   "motivo": "settlement"
+  },
+  {
+   "id": "baiae",
+   "onde": "f/Culturas",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "balbinus",
+   "onde": "t",
+   "antes": "Balbinus",
+   "depois": "Balbino",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "balbinus",
+   "onde": "l/0",
+   "antes": "Balbinus (em latim: Decimus Caelius Calvinus Balbinus; julho/agosto de 238 d.C.) foi imperador romano com Pupienus por três meses em 238,",
+   "depois": "Balbino (em latim: Decimus Caelius Calvinus Balbinus; c. 178 – julho/agosto de 238 d.C.) foi imperador romano junto com Pupieno por três meses em 238,",
+   "motivo": "nomes; data incompleta (nascimento na ficha)"
+  },
+  {
+   "id": "balbinus",
+   "onde": "x/0/0",
+   "antes": "Não se sabe muito sobre Balbinus antes de sua elevação ao imperador. Foi conjecturado que ele descendia de Publius Coelius Balbinus Vibullius Pio,",
+   "depois": "Não se sabe muito sobre Balbino antes de sua elevação a imperador. Conjectura-se que descendia de Publius Coelius Balbinus Vibullius Pius,",
+   "motivo": "nome; regência"
+  },
+  {
+   "id": "balbinus",
+   "onde": "x/0/0",
+   "antes": "que forneceu muitos políticos de posição consular ao longo do século III, e do político do século I, engenheiro e autor Julius Frontinus.",
+   "depois": "que forneceu muitos políticos de nível consular ao longo do século 3, e do político, engenheiro e autor do século 1 Júlio Frontino.",
+   "motivo": "séculos; nome"
+  },
+  {
+   "id": "balbinus",
+   "onde": "x/0/0",
+   "antes": "De acordo com Herodian ele tinha governado províncias, mas a lista de sete províncias dadas na não confiável Historia Augusta, bem como a declaração de que Balbinus tinha sido tanto Proconsul da Ásia e da África, são susceptíveis de ser mera invenção. Ele certamente tinha sido duas vezes cônsul; seu primeiro consulado certamente não é conhecido, mas acredita-se que tenha sido cerca de 203 ou em julho de 211, ele foi cônsul pela segunda vez em 213 como colega de Caracalla, o que sugere que ele gostou do favor do imperador.",
+   "depois": "Segundo Herodiano, ele havia governado províncias, mas a lista de sete províncias dada na pouco confiável História Augusta, bem como a afirmação de que Balbino teria sido procônsul tanto da Ásia quanto da África, provavelmente são mera invenção. Ele certamente foi cônsul duas vezes; a data do primeiro consulado não é conhecida com certeza, mas acredita-se que tenha sido por volta de 203 ou em julho de 211; foi cônsul pela segunda vez em 213, como colega de Caracala, o que sugere que gozava do favor do imperador.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "balbinus",
+   "onde": "f/Morte",
+   "antes": "July/August 238 (aged approx. 60)",
+   "depois": "julho/agosto de 238 (cerca de 60 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "barbara-payton",
+   "onde": "l/0",
+   "antes": "Payton foi apelidado de \"uma das grandes 'merda' de todos os tempos na história de Hollywood\".",
+   "depois": "Payton foi chamada de \"um dos grandes desastres ambulantes de todos os tempos na história de Hollywood\".",
+   "motivo": "gênero; tradução (hot messes, base)"
+  },
+  {
+   "id": "barbara-payton",
+   "onde": "x/0/0",
+   "antes": "Nascido em Cloquet, Minnesota, Payton era filha de Erwin Lee (Flip) e Mabel Irene (née Todahl) Redfield, filha de imigrantes noruegueses e um dos seis irmãos. Eles abriram",
+   "depois": "Nascida em Cloquet, Minnesota, Payton era filha de Erwin Lee (Flip) Redfield e Mabel Irene Redfield (nascida Todahl); a mãe era filha de imigrantes noruegueses e uma de seis irmãos. O casal abriu",
+   "motivo": "gênero; ambiguidade (base)"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/0",
+   "antes": "A escultura barroca de Gian Lorenzo Bernini é a escultura associada ao estilo barroco do período entre o início do século XVII e meados do século XVIII. Na escultura barroca, grupos de figuras assumiram nova importância, e havia um movimento dinâmico e energia de formas humanas - eles espiralaram em torno de um vórtice central vazio, ou chegaram para fora no espaço circundante. Escultura barroca muitas vezes tinha vários ângulos de visão ideais, e refletia uma continuação geral do Renascimento mover-se longe do relevo para escultura criada na rodada, e projetado para ser colocado no meio de um grande espaço - fontes elaboradas,",
+   "depois": "A escultura barroca é a escultura associada ao estilo barroco do período entre o início do século 17 e meados do século 18. Na escultura barroca, os grupos de figuras ganharam nova importância, e as formas humanas tinham movimento dinâmico e energia: giravam em espiral em torno de um vórtice central vazio ou se projetavam para o espaço circundante. A escultura barroca muitas vezes tinha vários ângulos de visão ideais e dava continuidade ao afastamento renascentista do relevo em favor da escultura de vulto, projetada para ser colocada no meio de um grande espaço; fontes elaboradas,",
+   "motivo": "legenda misturada; tradução literal; séculos"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/0",
+   "antes": "Ecstasy de Santa Teresa",
+   "depois": "Êxtase de Santa Teresa",
+   "motivo": "título"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/1",
+   "antes": "Escultura barroca seguiu a escultura renascentista e maneirista e foi sucedido por Rococo e Escultura Neoclássica.",
+   "depois": "A escultura barroca seguiu a renascentista e a maneirista e foi sucedida pela rococó e pela neoclássica.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/1",
+   "antes": "no final do século XVII. Eventualmente, se espalhou",
+   "depois": "no final do século 17. Por fim, espalhou-se",
+   "motivo": "século; falso cognato"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/2",
+   "antes": "A Reforma Protestante tinha trazido uma parada quase total para a escultura religiosa em grande parte do norte da Europa, e embora a escultura secular, especialmente para bustos de retratos e monumentos de túmulos, continuou, a Idade de Ouro holandesa não tem componente escultural significativo fora da ourivesaria.",
+   "depois": "A Reforma Protestante havia interrompido quase por completo a escultura religiosa em grande parte do norte da Europa e, embora a escultura secular, sobretudo bustos e monumentos funerários, tenha continuado, o Século de Ouro holandês não teve produção escultórica significativa fora da ourivesaria.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/2",
+   "antes": "Os católicos do sul da Holanda viram um florescimento da escultura barroca a partir da segunda metade do século XVII,",
+   "depois": "Os Países Baixos do Sul, católicos, viram um florescimento da escultura barroca a partir da segunda metade do século 17,",
+   "motivo": "Holanda; século"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/2",
+   "antes": "em marfim e madeiras duráveis, como madeira de boxe. Escultores flamengos desempenhariam um papel proeminente na difusão do idioma barroco",
+   "depois": "em marfim e madeiras duráveis, como o buxo. Escultores flamengos desempenhariam um papel proeminente na difusão da linguagem barroca",
+   "motivo": "boxwood"
+  },
+  {
+   "id": "baroque-sculpture",
+   "onde": "l/3",
+   "antes": "No século XVIII, muita escultura continuou em linhas barrocas",
+   "depois": "No século 18, muita escultura continuou em linhas barrocas",
+   "motivo": "século"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "t",
+   "antes": "Banhos em Asnières",
+   "depois": "Banhistas em Asnières",
+   "motivo": "título errado"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "l/0",
+   "antes": "Bathers at Asnières é um óleo de 1884 sobre tela",
+   "depois": "*Banhistas em Asnières* é um óleo sobre tela de 1884",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "l/1",
+   "antes": "Seurat completou a pintura de banhistas em Asnières em 1884, aos 24 anos. Ele se candidatou ao júri do Salão do mesmo ano para ter o trabalho exibido lá, apenas para ser rejeitado. Os banhistas continuaram a confundir",
+   "depois": "Seurat concluiu *Banhistas em Asnières* em 1884, aos 24 anos. Submeteu a obra ao júri do Salão daquele ano para que fosse exposta, mas ela foi rejeitada. A tela continuou a desconcertar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "l/1",
+   "antes": "hoje ela está pendurada na Galeria Nacional, em Londres,",
+   "depois": "hoje está exposta na National Gallery, em Londres,",
+   "motivo": "nome do museu"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "x/0/0",
+   "antes": "e lava a cor das pontes e fábricas no fundo - o azul do céu no horizonte é pálido quase à brancura. Uma aparência brilhante na superfície de Bathers em Asnières sutilmente reforça esse calor e luz solar saturadores.",
+   "depois": "e desbota a cor das pontes e fábricas ao fundo; o azul do céu no horizonte é pálido quase até o branco. O brilho da superfície da tela reforça sutilmente esse calor e essa luz solar intensa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "x/0/0",
+   "antes": "\"ninguém poderia tornar isso envolvente com uma sensibilidade mais primorosamente trémula, uma observação mais penetrante ou mais consistência infalível, do que Seurat\".",
+   "depois": "\"ninguém poderia representar esse envolvimento com uma sensibilidade mais requintadamente trêmula, uma observação mais penetrante ou uma coerência mais infalível do que Seurat\".",
+   "motivo": "tradução da citação"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "f/Museu",
+   "antes": "Galeria Nacional",
+   "depois": "National Gallery",
+   "motivo": "nome do museu"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "t",
+   "antes": "Banhos de Diocleciano",
+   "depois": "Termas de Diocleciano",
+   "motivo": "forma usual"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "l/0",
+   "antes": "Os Banhos de Diocleciano (em latim: Thermae Diocletiani, italiano: Terme di Diocleziano) eram banhos públicos na Roma antiga. Nomeado em homenagem ao imperador Diocleciano e construído entre 298 e 306 d.C., eles eram os maiores dos banhos imperiais. O projeto foi originalmente encomendado por Maximiano ao retornar a Roma no outono de 298 e continuou após a abdicação de Constâncio e Diocleciano, pai de Constantino. O local abriga a Basílica de Santa Maria degli Angeli e dei Martiri, construída dentro das ruínas do século XVI,",
+   "depois": "As Termas de Diocleciano (em latim: Thermae Diocletiani; em italiano: Terme di Diocleziano) eram banhos públicos da Roma antiga. Batizadas em homenagem ao imperador Diocleciano e construídas entre 298 e 306 d.C., eram as maiores das termas imperiais. O projeto foi encomendado por Maximiano ao retornar a Roma no outono de 298 e prosseguiu, após a abdicação dele e de Diocleciano, sob Constâncio, pai de Constantino. O local abriga a Basílica de Santa Maria degli Angeli e dei Martiri, construída dentro das ruínas no século 16,",
+   "motivo": "nomes trocados na abdicação (base); século"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "x/0/0",
+   "antes": "Os banhos ocupam o alto da cúpula nordeste do Viminal, a menor das sete colinas de Roma, bem dentro da Agger da Muralha Servian",
+   "depois": "As termas ocupam o alto da elevação nordeste do Viminal, a menor das sete colinas de Roma, bem dentro do agger da Muralha Serviana",
+   "motivo": "tradução"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "x/0/0",
+   "antes": "O abastecimento de água foi fornecido pelo Aqua Marcia, um aqueduto que serviu a cidade de Roma desde o início do século II.",
+   "depois": "A água vinha da Aqua Marcia, aqueduto que havia muito tempo abastecia a cidade de Roma.",
+   "motivo": "data errada (base: had long served)"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "x/0/0",
+   "antes": "Os banhos também podem ter sido fornecidos pelo Aqua Antoniniana, que foi originalmente posicionado para fornecer banhos de Caracalla no início do século III.",
+   "depois": "As termas também podem ter sido abastecidas pela Aqua Antoniniana, construída originalmente para abastecer as Termas de Caracala no início do século 3.",
+   "motivo": "tradução; século"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "f/Tipo",
+   "antes": "Thermae",
+   "depois": "Termas",
+   "motivo": "latim na ficha"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "f/Construção",
+   "antes": "298306 AD",
+   "depois": "298–306 d.C.",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "t",
+   "antes": "Batalha de Aegospotami",
+   "depois": "Batalha de Egospótamos",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "l/0",
+   "antes": "A Batalha de Aegospotami foi um confronto naval que ocorreu em 405 a.C. e foi a última grande batalha da Guerra do Peloponeso. Na batalha, uma frota espartano sob Lysander destruiu",
+   "depois": "A Batalha de Egospótamos foi um confronto naval ocorrido em 405 a.C., a última grande batalha da Guerra do Peloponeso. Nela, uma frota espartana comandada por Lisandro destruiu",
+   "motivo": "concordância; nomes"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "x/0/0",
+   "antes": "Em 405 a.C., após a severa derrota espartano na Batalha de Arginusae, Lysander, o comandante que tinha sido responsável pelos primeiros sucessos navais espartanos, foi reintegrado no comando. Como a constituição espartano proibiu qualquer comandante de ocupar o cargo de navarch mais de uma vez,",
+   "depois": "Em 405 a.C., após a severa derrota espartana na Batalha das Arginusas, Lisandro, o comandante responsável pelos primeiros sucessos navais espartanos, foi reconduzido ao comando. Como a constituição espartana proibia qualquer comandante de ocupar o cargo de navarco mais de uma vez,",
+   "motivo": "concordância; nomes"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "x/0/1",
+   "antes": "Uma das vantagens de Lysander como comandante era sua estreita relação com o príncipe persa Cyrus. Usando essa conexão, ele rapidamente levantou o dinheiro para começar a reconstruir a frota espartano. Quando Ciro foi chamado para Susa por seu pai Dario, ele deu a Lysander as receitas",
+   "depois": "Uma das vantagens de Lisandro como comandante era sua estreita relação com o príncipe persa Ciro. Graças a ela, levantou rapidamente o dinheiro para começar a reconstruir a frota espartana. Quando Ciro foi chamado a Susa por seu pai, Dario, deu a Lisandro as receitas",
+   "motivo": "nomes; concordância"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "x/0/1",
+   "antes": "Lysander foi capaz de reconstituir",
+   "depois": "Lisandro foi capaz de reconstituir",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "f/Local",
+   "antes": "Aegospotami, Helesponto",
+   "depois": "Egospótamos, Helesponto",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-aegospotami",
+   "onde": "f/Data",
+   "antes": "405 BC",
+   "depois": "405 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "t",
+   "antes": "Batalha de Carrhae",
+   "depois": "Batalha de Carras",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/0",
+   "antes": "A Batalha de Carrhae foi travada em 53 a.C. entre a República Romana e o Império Parta perto da antiga cidade de Carrhae (atual Harran, Turquia). Uma força invasora de sete legiões de infantaria pesada romana sob Marcus Licinius Crasso",
+   "depois": "A Batalha de Carras foi travada em 53 a.C. entre a República Romana e o Império Parta perto da antiga cidade de Carras (atual Harran, Turquia). Uma força invasora de sete legiões de infantaria pesada romana sob o comando de Marco Licínio Crasso",
+   "motivo": "nomes"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/0",
+   "antes": "catafratos blindados e arqueiros de cavalos leves",
+   "depois": "catafratos blindados e arqueiros a cavalo ligeiros",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/0",
+   "antes": "esgotadas por ataques constantes e, eventualmente, esmagadas.",
+   "depois": "esgotadas por ataques constantes e, por fim, esmagadas.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/0",
+   "antes": "É comumente visto como uma das primeiras",
+   "depois": "É comumente vista como uma das primeiras",
+   "motivo": "concordância"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/1",
+   "antes": "Rejeitando uma oferta do rei Armênio Artavasdes II para permitir que Crasso invadisse a Pártia via Armênia, Crasso marchou seu exército diretamente",
+   "depois": "Recusando a oferta do rei armênio Artavasdes II de deixá-lo invadir a Pártia pela Armênia, Crasso conduziu seu exército diretamente",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/1",
+   "antes": "Suas forças entraram em confronto com as tropas de Surena perto de Carrhae.",
+   "depois": "Suas forças entraram em confronto com as tropas de Surena perto de Carras.",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "l/1",
+   "antes": "e sua morte terminou com o Primeiro Triunvirato.",
+   "depois": "e sua morte pôs fim ao Primeiro Triunvirato.",
+   "motivo": "regência"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "f/Local",
+   "antes": "Perto de Carrhae (Harran)",
+   "depois": "Perto de Carras (Harran)",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-carrhae",
+   "onde": "f/Data",
+   "antes": "June 53 BC",
+   "depois": "junho de 53 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-mantinea-362-bc",
+   "onde": "t",
+   "antes": "Batalha de Mantinea (362 a.C.)",
+   "depois": "Batalha de Mantineia (362 a.C.)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "battle-of-mantinea-362-bc",
+   "onde": "l/0",
+   "antes": "A Batalha de Mantinea foi travada em 4 de julho de 362 a.C. entre os tebanos, liderados por Epaminondas e apoiados pelos Arcadianos, Argívos, Messênios, Tessalianos, Eubéios e a Liga de Beócio contra os espartanos, eleanos, atenienses e mantineus. A batalha era determinar qual das duas alianças dominaria a Grécia. No entanto, a morte de Epaminondas e seus sucessores custariam",
+   "depois": "A Batalha de Mantineia foi travada em 4 de julho de 362 a.C. entre os tebanos, liderados por Epaminondas e apoiados por arcádios, argivos, messênios, tessálios, eubeus e pela Liga Beócia, e os espartanos, eleanos, atenienses e mantineus. A batalha deveria decidir qual das duas alianças dominaria a Grécia. No entanto, as mortes de Epaminondas e de seus sucessores custariam",
+   "motivo": "gentílicos; sintaxe"
+  },
+  {
+   "id": "battle-of-mantinea-362-bc",
+   "onde": "l/0",
+   "antes": "juntamente com o impacto sobre os espartanos de mais uma derrota enfraqueceu ambas",
+   "depois": "somada ao impacto de mais uma derrota sobre os espartanos, enfraqueceu ambas",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "battle-of-mantinea-362-bc",
+   "onde": "f/Local",
+   "antes": "Arcadia",
+   "depois": "Arcádia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "battle-of-mantinea-362-bc",
+   "onde": "f/Data",
+   "antes": "4 July 362 BC",
+   "depois": "4 de julho de 362 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/0",
+   "antes": "A Batalha do Bulge teve sua estreia mundial em 16 de dezembro de 1965, o 21o aniversário",
+   "depois": "O filme teve sua estreia mundial em 16 de dezembro de 1965, no 21º aniversário",
+   "motivo": "nome meio traduzido; ordinal"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/1",
+   "antes": "Os cineastas tentaram condensar a Batalha do Bulge, uma batalha",
+   "depois": "Os cineastas tentaram condensar a Batalha das Ardenas, uma batalha",
+   "motivo": "nome da batalha"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/1",
+   "antes": "e filmou partes do filme em terreno e clima, que não se assemelhavam remotamente às condições reais da batalha. Isso os deixou abertos a críticas por falta de precisão histórica. Ainda assim, eles alegaram no final créditos que eles tinham \"re-organizado\" a ordem cronológica dos eventos para maximizar a história dramática.",
+   "depois": "e filmaram partes dele em terreno e clima que nem de longe se pareciam com as condições reais da batalha, o que os expôs a críticas por falta de precisão histórica. Ainda assim, afirmaram nos créditos finais que haviam \"reorganizado\" a ordem cronológica dos eventos para maximizar o efeito dramático.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/2",
+   "antes": "Battle of the Bulge não contém praticamente nenhum retrato de líderes aliados",
+   "depois": "*Battle of the Bulge* praticamente não retrata líderes aliados",
+   "motivo": "título; redação"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/2",
+   "antes": "Isso é provavelmente por causa de controvérsias",
+   "depois": "Isso provavelmente se deve às controvérsias",
+   "motivo": "redação"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "f/Produção",
+   "antes": "Milton Sperling Philip Yordan",
+   "depois": "Milton Sperling, Philip Yordan",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "f/Estúdio",
+   "antes": "Cinerama Productions United States Pictures",
+   "depois": "Cinerama Productions, United States Pictures",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "t",
+   "antes": "Batalha de Ticinus",
+   "depois": "Batalha do Ticino",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/0",
+   "antes": "A Batalha de Ticino foi travada entre as forças cartaginesas de Hannibal e um exército romano sob Públio Cornélio Cipião",
+   "depois": "A Batalha do Ticino foi travada entre as forças cartaginesas de Aníbal e um exército romano sob o comando de Públio Cornélio Cipião",
+   "motivo": "nomes"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/0",
+   "antes": "Aconteceu no país plano na margem direita do rio Ticinus, a oeste do moderno Pavia, no norte da Itália. Hannibal liderou 6 mil cavalarias líbia e ibérica, enquanto Cipião liderou 3.600 cavalarias romana, italiana e gaulesa e um grande mas desconhecido número de soldados de infantaria leve.",
+   "depois": "Ocorreu em terreno plano na margem direita do rio Ticino, a oeste da atual Pavia, no norte da Itália. Aníbal comandava 6 mil cavaleiros líbios e ibéricos, e Cipião, 3.600 cavaleiros romanos, itálicos e gauleses, além de um número grande, mas desconhecido, de soldados de infantaria leve.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/1",
+   "antes": "por Aníbal. Hannibal tinha reunido um grande exército, marchou para fora da Península Ibérica, através da Gália (atual França) e sobre os Alpes em Cisalpina Gália (norte da Itália),",
+   "depois": "por Aníbal. Aníbal havia reunido um grande exército e marchado da Península Ibérica, através da Gália (atual França) e pelos Alpes, até a Gália Cisalpina (norte da Itália),",
+   "motivo": "nomes; sintaxe"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/1",
+   "antes": "Os dois generais comandantes cada um liderou fortes forças para reconnoitre seus adversários. Cipião misturou muitos homens da marinha com sua força de cavalaria principal, antecipando uma escaramuça em larga escala. Hannibal colocou sua cavalaria de ordem no centro de sua linha, com sua cavalaria numidiana nas asas.",
+   "depois": "Cada um dos dois generais conduziu forças fortes para reconhecer o adversário. Cipião misturou muitos lançadores de dardo à sua força principal de cavalaria, prevendo uma escaramuça em larga escala. Aníbal pôs sua cavalaria de ordem cerrada no centro da linha, com a cavalaria ligeira númida nas alas.",
+   "motivo": "inglês solto; \"homens da marinha\" | conferente: base: light Numidian cavalry | conferente: \"pessoalmente\" não está na base"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/2",
+   "antes": "Ao avistar a infantaria romana, o centro cartaginês imediatamente foi carregado e os dardos fugiram de volta pelas fileiras de sua cavalaria. Uma grande cavalaria se seguiu: muitos cavaleiros desmontados para lutar a pé e alguns dos javelinmen romanos reforçaram a linha de combate.",
+   "depois": "Ao avistar a infantaria romana, o centro cartaginês atacou imediatamente, e os lançadores de dardo fugiram de volta pelas fileiras de sua cavalaria. Seguiu-se um grande combate de cavalaria: muitos cavaleiros desmontaram para lutar a pé, e alguns dos lançadores de dardo romanos reforçaram a linha de combate.",
+   "motivo": "tradução sem sentido | conferente: base: On sighting the Roman infantry | conferente: sem acréscimo"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/2",
+   "antes": "Eles então atacaram os dardos ainda desorganizados; a pequena reserva da cavalaria romana, à qual Cipião se apegou;",
+   "depois": "Então atacaram os lançadores de dardo, ainda desorganizados; a pequena reserva de cavalaria romana, à qual Cipião se juntara;",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/3",
+   "antes": "Os romanos quebraram e fugiram, com pesadas baixas. Cipião foi ferido e só foi salvo da morte ou capturado por seu filho de 16 anos. Naquela noite Cipião quebrou acampamento e recuou sobre o Ticinus;",
+   "depois": "As linhas romanas se desfizeram e os soldados fugiram, com pesadas baixas. Cipião foi ferido e só escapou da morte ou da captura graças ao filho de 16 anos. Naquela noite, Cipião levantou acampamento e recuou para além do Ticino;",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/3",
+   "antes": "enquanto Hannibal recrutava entre os gauleses locais. Quando os reforços romanos chegaram em dezembro sob Tibério Longo, Hannibal o derrotou fortemente na batalha da Trébia.",
+   "depois": "enquanto Aníbal recrutava entre os gauleses locais. Quando os reforços romanos chegaram em dezembro, sob Tibério Longo, Aníbal o derrotou duramente na batalha do Trébia.",
+   "motivo": "nomes"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/3",
+   "antes": "Hannibal fez campanha no sul da Itália",
+   "depois": "Aníbal fez campanha no sul da Itália",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "f/Data",
+   "antes": "Late November 218 BC",
+   "depois": "fim de novembro de 218 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "l/1",
+   "antes": "cresceu durante o século XX;",
+   "depois": "cresceu durante o século 20;",
+   "motivo": "século"
+  },
+  {
+   "id": "baths-of-diocletian",
+   "onde": "x/0/0",
+   "antes": "um monumento do século II com vários relevos",
+   "depois": "um monumento do século 2 com vários relevos",
+   "motivo": "século"
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/0",
+   "antes": "Battle of the Bulge é um filme",
+   "depois": "*Battle of the Bulge* é um filme",
+   "motivo": "título"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "aqua-claudia",
+   "onde": "x/0/0",
+   "problema": "\"Tácito sugere que o aqueduto estava em uso até 47 d.C.\" provavelmente inverte \"in use by AD 47\" (já estava em uso em 47); conferir na base."
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/2",
+   "problema": "\"os númidas varreram os dois extremos da linha de batalha\": base diz \"swept round both ends\" = contornaram as duas extremidades."
+  },
+  {
+   "id": "battle-of-ticinus",
+   "onde": "l/3",
+   "problema": "\"os cartagineses se mudaram para o sul na Itália romana\": melhor \"avançaram para o sul, pela Itália romana\"."
+  },
+  {
+   "id": "battle-of-the-bulge",
+   "onde": "l/0",
+   "problema": "\"o 21º aniversário da batalha titular\": \"titular\" é decalque; \"da batalha que dá nome ao filme\". Verificar também título brasileiro (possivelmente \"A Batalha das Ardenas\")."
+  },
+  {
+   "id": "antrim-short",
+   "onde": "l/5",
+   "problema": "\"Hospital de Cinema e Televisão, Calabasas, em Los Angeles\": nome de instituição traduzido literalmente (Motion Picture & Television Country House and Hospital); conferir local na base."
+  },
+  {
+   "id": "bathers-at-asnieres",
+   "onde": "x/0/0",
+   "problema": "\"as bordas das árvores na distância média\": decalque de middle distance = no plano intermediário."
+  },
+  {
+   "id": "ascalon",
+   "onde": "t",
+   "problema": "Título e texto em forma estrangeira (Ascalon/Ashkelon); forma portuguesa usual Ascalão, a confirmar."
+  }
+ ]
+}

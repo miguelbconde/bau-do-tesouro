@@ -1,0 +1,1003 @@
+{
+ "edicoes": [
+  {
+   "id": "bells-of-capistrano",
+   "onde": "l/0",
+   "antes": "é uma história de um cowboy cantando que ajuda um belo dono de rodeio quando seu concorrente fica muito duro",
+   "depois": "conta a história de um caubói cantor que ajuda a bela dona de um rodeio quando o concorrente dela passa a jogar pesado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bells-of-capistrano",
+   "onde": "l/0",
+   "antes": "antes de entrar no serviço para a Segunda Guerra Mundial",
+   "depois": "antes de se alistar para servir na Segunda Guerra Mundial",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bells-of-capistrano",
+   "onde": "x/0/0",
+   "antes": "é uma roupa de rodeio que está prestes a ser tomada pelo",
+   "depois": "é um espetáculo de rodeio que está prestes a ser absorvido pelo",
+   "motivo": "outfit ≠ roupa; conferente: taken over = absorvido"
+  },
+  {
+   "id": "bells-of-capistrano",
+   "onde": "x/0/0",
+   "antes": "da World Wide, entra em uma briga",
+   "depois": "da World Wide, entram em uma briga",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/0",
+   "antes": "dois BAFTA Awards",
+   "depois": "dois prêmios BAFTA",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/0",
+   "antes": "Affleck começou sua carreira quando criança quando estrelou a série educacional",
+   "depois": "Affleck começou a carreira ainda criança, como protagonista da série educativa",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/1",
+   "antes": "que também estrelou. Ele se estabeleceu como um dos principais em filmes de estúdio",
+   "depois": "no qual os dois também atuaram. Firmou-se como protagonista de filmes de grandes estúdios",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/1",
+   "antes": "na biopic Hollywoodland",
+   "depois": "na cinebiografia Hollywoodland",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/2",
+   "antes": "que ele também co-escreveu",
+   "depois": "que ele também coescreveu",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "ben-affleck",
+   "onde": "l/3",
+   "antes": "Affleck é o co-fundador da Iniciativa do Congo Oriental, uma organização sem fins lucrativos baseada em doações e advocacia. Ele é um defensor do Partido Democrata. Affleck e Damon são co-proprietários da produtora Artists Equity e também co-proprietários da Pearl Street Films.",
+   "depois": "Affleck é cofundador da Iniciativa do Congo Oriental, organização sem fins lucrativos que faz doações e defende causas. É apoiador do Partido Democrata. Affleck e Damon são sócios da produtora Artists Equity e também da Pearl Street Films.",
+   "motivo": "falsos cognatos, ortografia"
+  },
+  {
+   "id": "ben-alexander",
+   "onde": "x/1/0",
+   "antes": "Alexander era dono e operou a concessionária de carros Ben Alexander Ford no bairro Highland Park, no nordeste de Los Angeles, de cerca de 1953 até sua morte em 1969, junto com a concessionária de carros Ben Alexander Ford em San Francisco, que foi formada em 1959.",
+   "depois": "Alexander foi dono e administrador da concessionária de carros Ben Alexander Ford no bairro de Highland Park, no nordeste de Los Angeles, de cerca de 1953 até sua morte, em 1969, e também de uma concessionária com o mesmo nome em San Francisco, aberta em 1959.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ben-alexander",
+   "onde": "x/2/0",
+   "antes": "Alexander foi encontrado morto como resultado de um ataque cardíaco em sua casa em Los Angeles quando sua esposa e filhos voltaram de uma viagem de acampamento.",
+   "depois": "Alexander foi encontrado morto, vítima de um ataque cardíaco, em sua casa em Los Angeles, quando a esposa e os filhos voltaram de um acampamento.",
+   "motivo": "redação; conferente: não acrescentar quem o encontrou"
+  },
+  {
+   "id": "ben-alexander",
+   "onde": "x/2/1",
+   "antes": "Ben Alexander foi premiado com três estrelas na Calçada da Fama de Hollywood para televisão, rádio e filmes.",
+   "depois": "Ben Alexander recebeu três estrelas na Calçada da Fama de Hollywood, por televisão, rádio e cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ben-corbett",
+   "onde": "l/1",
+   "antes": "Corbett era um participante de rodeio vencedor de troféus. Ele começou a trabalhar em filmes como um duplo.",
+   "depois": "Corbett foi um competidor de rodeio premiado. Começou a trabalhar no cinema como dublê.",
+   "motivo": "stunt double = dublê"
+  },
+  {
+   "id": "bernard-vorhaus",
+   "onde": "l/0",
+   "antes": "ele era filho de um pai imigrante de Cracóvia",
+   "depois": "era filho de um imigrante de Cracóvia",
+   "motivo": "redundância"
+  },
+  {
+   "id": "bernard-vorhaus",
+   "onde": "l/1",
+   "antes": "mais tarde co-produziu",
+   "depois": "mais tarde coproduziu",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "bernard-vorhaus",
+   "onde": "l/1",
+   "antes": "tornando-se reconhecido por produzir e dirigir cotas rápidas ao lado de",
+   "depois": "tornando-se conhecido por produzir e dirigir \"quota quickies\" (filmes baratos feitos para cumprir a cota de produção britânica), ao lado de",
+   "motivo": "quota quickies ≠ cotas rápidas"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "l/0",
+   "antes": "família da classe trabalhadora dinamarquesa/islandesa",
+   "depois": "família dinamarquesa e islandesa da classe trabalhadora",
+   "motivo": "redação"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "l/0",
+   "antes": "seu pai, que era um escultor de madeira",
+   "depois": "seu pai, que era entalhador",
+   "motivo": "redação"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "l/1",
+   "antes": "Em Roma, Thorvaldsen fez um nome para si mesmo como escultor. Mantendo uma grande oficina na cidade, ele trabalhou em um estilo neo-clássico heróico. Seus patronos residiam por toda a Europa.",
+   "depois": "Em Roma, Thorvaldsen fez nome como escultor. Mantinha uma grande oficina na cidade e trabalhava num estilo neoclássico heroico. Seus clientes estavam espalhados por toda a Europa.",
+   "motivo": "tradução literal, ortografia"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "l/2",
+   "antes": "e o monumento do túmulo do Papa Pio VII, o único trabalho de um não-católico na Basílica de São Pedro",
+   "depois": "e o monumento fúnebre do papa Pio VII, única obra de um não católico na Basílica de São Pedro",
+   "motivo": "redação"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "f/Local de nascimento",
+   "antes": "Copenhaga",
+   "depois": "Copenhague",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "f/Local da morte",
+   "antes": "Copenhaga",
+   "depois": "Copenhague",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "bertel-thorvaldsen",
+   "onde": "f/Conhecido por",
+   "antes": "Esculpir",
+   "depois": "Escultura",
+   "motivo": "ficha"
+  },
+  {
+   "id": "berthold-viertel",
+   "onde": "x/0/0",
+   "antes": "antes de se mudar para o cinema a partir de 1922",
+   "depois": "antes de passar ao cinema, a partir de 1922",
+   "motivo": "redação"
+  },
+  {
+   "id": "berthold-viertel",
+   "onde": "x/0/0",
+   "antes": "da era silenciosa do cinema alemão",
+   "depois": "do cinema mudo alemão",
+   "motivo": "silent = mudo"
+  },
+  {
+   "id": "berthold-viertel",
+   "onde": "x/0/0",
+   "antes": "do movimento New Objectivity",
+   "depois": "do movimento Nova Objetividade",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "berthold-viertel",
+   "onde": "x/1/1",
+   "antes": "foi um escritor de livros e roteiros",
+   "depois": "foi romancista e roteirista",
+   "motivo": "redação"
+  },
+  {
+   "id": "berthold-viertel",
+   "onde": "f/Cônjuge",
+   "antes": "Grete Viertel (m. 19??; div. 1918) Salomea Steuermann Elisabeth Neumann",
+   "depois": "Grete Viertel (div. 1918), Salka Viertel (nascida Salomea Steuermann; 1918–1947), Elisabeth Neumann",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "betty-francisco",
+   "onde": "x/0/0",
+   "antes": "Quando criança, ela atuava em companhias de cinema. Quando ela era mais velha, ela se tornou uma modelo de artistas.",
+   "depois": "Quando criança, atuava em companhias teatrais. Mais velha, tornou-se modelo de artistas.",
+   "motivo": "stock companies = teatro (base)"
+  },
+  {
+   "id": "betty-francisco",
+   "onde": "x/1/0",
+   "antes": "Francisco é creditado em mais de 50 filmes de 1920 a 1934, após o que parece que ela se aposentou da atuação em filmes. Seu primeiro filme foi em 1920, \"Um Cowboy da Broadway\".",
+   "depois": "Francisco aparece nos créditos de mais de 50 filmes de 1920 a 1934; depois disso, ao que parece, deixou de atuar no cinema. Seu primeiro filme foi *A Broadway Cowboy*, de 1920.",
+   "motivo": "gênero, título inventado"
+  },
+  {
+   "id": "betty-ross-clarke",
+   "onde": "x/0/1",
+   "antes": "ex-tenente do Corpo Real Britânico de Voadores",
+   "depois": "ex-tenente do Real Corpo Aéreo britânico (Royal Flying Corps)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "betty-ross-clarke",
+   "onde": "x/0/1",
+   "antes": "onde Clarke estava noivo para se apresentar",
+   "depois": "onde Clarke tinha sido contratada para se apresentar",
+   "motivo": "engaged ≠ noivo; gênero"
+  },
+  {
+   "id": "betty-ross-clarke",
+   "onde": "x/0/2",
+   "antes": "pelos \"talkies\"",
+   "depois": "pelo cinema falado",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "betty-ross-clarke",
+   "onde": "x/0/2",
+   "antes": "atuando principalmente como atriz coadjuvante ou atriz de personagens",
+   "depois": "atuando principalmente como coadjuvante ou atriz de composição",
+   "motivo": "redação"
+  },
+  {
+   "id": "betty-ross-clarke",
+   "onde": "x/0/2",
+   "antes": "começou a produzir peças, dirigir filmes e atuar como diretor de diálogo",
+   "depois": "começou a produzir peças, a dirigir filmes e a trabalhar como diretor de diálogos",
+   "motivo": "redação"
+  },
+  {
+   "id": "beyond-the-time-barrier",
+   "onde": "l/0",
+   "antes": "Ele estrelou Robert Clarke",
+   "depois": "É estrelado por Robert Clarke",
+   "motivo": "redação"
+  },
+  {
+   "id": "beyond-the-time-barrier",
+   "onde": "l/0",
+   "antes": "rodados de volta em Dallas, Texas por Ulmer",
+   "depois": "rodados em sequência por Ulmer em Dallas, no Texas",
+   "motivo": "back-to-back"
+  },
+  {
+   "id": "beyond-the-time-barrier",
+   "onde": "l/1",
+   "antes": "em uma conta dupla com",
+   "depois": "em sessão dupla com",
+   "motivo": "double bill"
+  },
+  {
+   "id": "beyond-the-time-barrier",
+   "onde": "x/0/0",
+   "antes": "voa com sucesso a aeronave experimental X-80 para o voo espacial suborbital, embora ele perca contato de rádio. Quando ele volta para a base aérea, parece abandonado, velho e deserto. Misterioso, ele vê uma cidade futurista no horizonte e vai atrás dela. O major fica inconsciente e capturado.",
+   "depois": "leva com sucesso a aeronave experimental X-80 a um voo espacial suborbital, embora perca o contato por rádio. Quando volta, a base aérea parece abandonada, velha e deserta. Intrigado, ele avista uma cidade futurista no horizonte e vai até lá. O major é deixado inconsciente e capturado.",
+   "motivo": "sem sentido; conferente: desacordado não é transitivo usual"
+  },
+  {
+   "id": "bibliotheca-apollodorus",
+   "onde": "t",
+   "antes": "Biblioteca (Apollodorus)",
+   "depois": "Biblioteca (Apolodoro)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "bibliotheca-apollodorus",
+   "onde": "l/0",
+   "antes": "geralmente datados do primeiro ou segundo século dC. O trabalho é comumente descrito como tendo sido escrito por Apolodorus (ou às vezes Pseudo-Apollodorus), resultado de sua falsa atribuição ao estudioso do século II aC Apolodorus de Atenas.",
+   "depois": "geralmente datada do século 1 ou 2 d.C. A obra costuma ser apresentada como escrita por Apolodoro (ou, às vezes, por Pseudo-Apolodoro), em consequência de ter sido falsamente atribuída ao estudioso Apolodoro de Atenas, do século 2 a.C.",
+   "motivo": "nomes, datas, d.C.; conferente: redundância atribuída/atribuição"
+  },
+  {
+   "id": "bibliotheca-apollodorus",
+   "onde": "x/0/0",
+   "antes": "A Bibliotheca de Pseudo-Apollodorus",
+   "depois": "A Bibliotheca de Pseudo-Apolodoro",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "bibliotheca-apollodorus",
+   "onde": "x/0/0",
+   "antes": "Homer e Hesíodo são os mais freq entemente nomeados junto com outros poetas. Tradição oral e as peças escritas por Ésquilo, Sófocles e Eurípides também foram fatoradas na compilação do mito na Bibliotheca. A Bibliotheca foi escrita no primeiro ou segundo século dC por um autor que é referido como Pseudo-Apollodorus para diferenciar de Apollodorus de Atenas, que não escreveu a Bibliotheca. A maioria dos manuscritos existentes do texto terminam durante a narração das façanhas de Teseu, com lá sobrevivendo apenas dois códices, descobertos no século XIX, que transmitem o restante do trabalho. Na bolsa de estudos posterior, é usado como material de referência.",
+   "depois": "Homero e Hesíodo são os mais citados, ao lado de outros poetas. A tradição oral e as peças de Ésquilo, Sófocles e Eurípides também entraram na compilação dos mitos da Bibliotheca. A obra foi escrita no século 1 ou 2 d.C. por um autor chamado Pseudo-Apolodoro, para distingui-lo de Apolodoro de Atenas, que não a escreveu. A maioria dos manuscritos que chegaram até nós termina durante a narração das façanhas de Teseu; restam apenas dois códices, descobertos no século 19, que transmitem o restante da obra. Nos estudos posteriores, ela é usada como material de referência.",
+   "motivo": "nomes, lixo, tradução literal"
+  },
+  {
+   "id": "bikini-beach",
+   "onde": "x/0/0",
+   "antes": "A escola está fora e os adolescentes vão para a praia.",
+   "depois": "As aulas terminaram e os adolescentes vão para a praia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bikini-beach",
+   "onde": "x/0/0",
+   "antes": "que pode surfar, dirigir e watusi melhor",
+   "depois": "que sabe surfar, dirigir e dançar o watusi melhor",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "bikini-beach",
+   "onde": "x/1/0",
+   "antes": "Scripté O filme foi anunciado",
+   "depois": "O filme foi anunciado",
+   "motivo": "lixo"
+  },
+  {
+   "id": "billion-dollar-brain",
+   "onde": "l/0",
+   "antes": "baseado no romance Billion-Dollar Brain de 1966 de Len Deighton",
+   "depois": "baseado no romance homônimo de Len Deighton, de 1966",
+   "motivo": "redação"
+  },
+  {
+   "id": "billion-dollar-brain",
+   "onde": "l/1",
+   "antes": "Bilhões de dólares é o terceiro filme",
+   "depois": "Billion Dollar Brain é o terceiro filme",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "billion-dollar-brain",
+   "onde": "l/1",
+   "antes": "como diretor de aluguel",
+   "depois": "como diretor contratado",
+   "motivo": "director for hire"
+  },
+  {
+   "id": "billion-dollar-brain",
+   "onde": "x/0/0",
+   "antes": "roubados do governo do centro de pesquisa do Reino Unido em Porton Down. Em Helsinque, ele é conhecido por Anya, que o leva para conhecer seu manipulador, o velho amigo de Harry,",
+   "depois": "roubados do centro de pesquisa do governo britânico em Porton Down. Em Helsinque, ele é recebido por Anya, que o leva até o chefe dela, o velho amigo de Harry,",
+   "motivo": "tradução literal; conferente: her handler (base) = chefe dela"
+  },
+  {
+   "id": "black-friday",
+   "onde": "l/0",
+   "antes": "Black Friday foi um filme mudo",
+   "depois": "Black Friday é um filme mudo",
+   "motivo": "redação"
+  },
+  {
+   "id": "black-friday",
+   "onde": "l/0",
+   "antes": "e um elenco de jogadores contratados da Universal",
+   "depois": "e um elenco de atores contratados da Universal",
+   "motivo": "players = atores"
+  },
+  {
+   "id": "black-friday",
+   "onde": "l/1",
+   "antes": "Fortes recrutam a ajuda de Charles Dalton",
+   "depois": "Strong recruta a ajuda de Charles Dalton",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "black-friday",
+   "onde": "l/1",
+   "antes": "Strong acredita que cometeu adultério, mas segue a esposa para Paris, mas eles sentem falta de conexões.",
+   "depois": "Strong acredita que ela cometeu adultério, mas segue a esposa até Paris; os dois, porém, se desencontram.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "black-friday",
+   "onde": "f/Idioma",
+   "antes": "Inglês intertitles",
+   "depois": "Intertítulos em inglês",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "l/0",
+   "antes": "principalmente ocidentais",
+   "depois": "principalmente faroestes",
+   "motivo": "westerns"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "l/0",
+   "antes": "(1929; não a versão Cagney / Boirt)",
+   "depois": "(1929; não a versão com James Cagney)",
+   "motivo": "nome deformado"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "x/1/0",
+   "antes": "Custer apareceu em filmes não ocidentais",
+   "depois": "Custer apareceu em filmes que não eram faroestes",
+   "motivo": "westerns"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "x/1/0",
+   "antes": "Ele foi anunciado como Bob Custer para filmes ocidentais, começando em 1924, quando ele trabalhou para Films Booking Office. Em 1927, ele formou Bob Custer Production, e de 1928 a 1931 atuou em 20 Westerns para Syndicate.",
+   "depois": "Nos faroestes, foi creditado como Bob Custer a partir de 1924, quando trabalhou para a Film Booking Offices. Em 1927, fundou a Bob Custer Production e, de 1928 a 1931, atuou em 20 faroestes para a Syndicate.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "x/2/0",
+   "antes": "filha do Sr. e Sra. J. P. Cudahy",
+   "depois": "filha do casal J. P. Cudahy",
+   "motivo": "redação"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "f/Cônjuge",
+   "antes": "Anne Elizabeth Cudahy (1926 - 1933, divorce) Mildred Irene Boughers (1948 - 1974, his death)",
+   "depois": "Anne Elizabeth Cudahy (1926–1933, divórcio); Mildred Irene Boughers (1948–1974, morte dele)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "boots-and-saddles",
+   "onde": "l/0",
+   "antes": "mas é transformado em um verdadeiro ocidental por um cowboy cantando",
+   "depois": "mas é transformado num verdadeiro homem do Oeste por um caubói cantor",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "boots-and-saddles",
+   "onde": "x/0/0",
+   "antes": "que prometeu a seu falecido amigo que eles fariam um verdadeiro ocidental de seu filho",
+   "depois": "que haviam prometido ao falecido amigo fazer do filho dele um verdadeiro homem do Oeste",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "l/0",
+   "antes": "Bouleuterion (bouleutērion), também traduzido como e era um edifício",
+   "depois": "O bouleuterion (em grego, bouleutērion) era um edifício",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "l/0",
+   "antes": "Esses representantes se reuniram no bouleuterion para conferir e decidir sobre assuntos públicos. Existem vários bouleuterions existentes em torno da Grécia e suas antigas colônias.",
+   "depois": "Esses representantes se reuniam no bouleuterion para deliberar e decidir sobre assuntos públicos. Restam vários bouleuterions na Grécia e em suas antigas colônias.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "l/0",
+   "antes": "da assembléia",
+   "depois": "da assembleia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "l/0",
+   "antes": "Acreditava-se que os primeiros bouleuterions tinham origem em edifícios de entretenimento, pois sua arquitetura era semelhante a cada bouleuterion. Estes edifícios diferiam em tamanho e estrutura, bem como design.",
+   "depois": "Acreditava-se que os primeiros bouleuterions tinham origem em edifícios de espetáculos, pois a arquitetura deles era semelhante. Esses edifícios variavam de tamanho, estrutura e projeto.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "x/0/0",
+   "antes": "Ele abrigava edifícios como o bouleuterion, mas também era usado para uso público como atletismo ou votação. A ágora era usada pelos cidadãos da Grécia todos os dias, e tem inscrições para expressar suas leis e registros. A Ágora estava cercada de pedras para marcar sua área para não ser invadida por indivíduos. Outros edifícios mantidos dentro da Agora eram templos, estádios, altares e fontes, para o povo da Grécia poder usar.",
+   "depois": "Abrigava edifícios como o bouleuterion, mas também servia a fins públicos, como o atletismo e as votações. Os cidadãos a frequentavam todos os dias, e nela havia inscrições com suas leis e registros. A ágora era delimitada por marcos de pedra, para que sua área não fosse invadida. Dentro dela havia também templos, estádios, altares e fontes para uso da população.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "x/1/h",
+   "antes": "Arquitetura de Bouleuterion Ateniense",
+   "depois": "Arquitetura do bouleuterion ateniense",
+   "motivo": "redação"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "x/1/0",
+   "antes": "O Old Bouleuterion em Atenas tinha dimensões de 23,5 x 23,8 metros, que é maior que o New Bouleuterion. O novo Bouleuterion levou um tamanho menor de 17,5 x 22,5 metros. Não se sabe por que o novo Bouleuterion foi construído. O Bouleuterion antigo difere do Bouleuterion novo em forma como o Bouleuterion novo detém um interior de forma semi-circular e retangular fora, enquanto o Bouleuterion velho detém uma forma retangular dentro e fora.",
+   "depois": "O Antigo Bouleuterion de Atenas media 23,5 x 23,8 metros, mais que o Novo Bouleuterion, que tinha 17,5 x 22,5 metros. Não se sabe por que o novo foi construído. Os dois diferem na forma: o novo tem interior semicircular e exterior retangular, enquanto o antigo é retangular por dentro e por fora.",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "bowery-buckaroos",
+   "onde": "x/0/0",
+   "antes": "a música \"Louie, o Lout\"",
+   "depois": "a música \"Louie the Lout\"",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "bowery-buckaroos",
+   "onde": "x/0/0",
+   "antes": "Louie sai do esconderijo e conta a história de quando era mais jovem e morava em Hangman's Hollow, ele e seu parceiro, Pete Briggs, descobriram ouro. Ele então diz que Pete foi assassinado pelo Blackjack McCoy e foi acusado pelo assassinato e fugiu para a cidade. Ele então mostra a eles um mapa de onde o ouro está escondido... tatuado nas costas.",
+   "depois": "Louie sai do esconderijo e conta que, quando era jovem e morava em Hangman's Hollow, ele e seu sócio, Pete Briggs, descobriram ouro. Diz então que Pete foi assassinado por Blackjack McCoy, que ele próprio foi acusado do crime e fugiu para a cidade grande. Em seguida, mostra aos rapazes um mapa do esconderijo do ouro... tatuado nas próprias costas.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "bowery-buckaroos",
+   "onde": "x/1/h",
+   "antes": "Home media",
+   "depois": "Lançamento em vídeo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bowery-buckaroos",
+   "onde": "f/Elenco",
+   "antes": "Leo Gorcey Huntz Hall Bobby Jordan William Benedict Gabriel Dell",
+   "depois": "Leo Gorcey, Huntz Hall, Bobby Jordan, William Benedict, Gabriel Dell",
+   "motivo": "ficha"
+  },
+  {
+   "id": "bridget-riley",
+   "onde": "l/0",
+   "antes": "pinturas de arte op. Ela vive e trabalha em Londres, Cornualha e Vaucluse na França.",
+   "depois": "pinturas de op art. Vive e trabalha em Londres, na Cornualha e em Vaucluse, na França.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bridget-riley",
+   "onde": "x/0/0",
+   "antes": "Ele era um impressor por profissão e era dono de seu próprio negócio. Em 1938, ele mudou o negócio de impressão, junto com sua família, para Lincolnshire.",
+   "depois": "Era gráfico de profissão e dono do próprio negócio. Em 1938, mudou a gráfica, junto com a família, para Lincolnshire.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bridget-riley",
+   "onde": "x/0/1",
+   "antes": "mudou-se para uma casa de campo em Cornwall. Eles dividiram a casa com uma tia que estudou no Goldsmiths' College, Londres e Riley participaram de palestras dadas por uma série de professores aposentados e não profissionais.",
+   "depois": "mudou-se para uma casa de campo na Cornualha. Dividiam a casa com uma tia que tinha estudado no Goldsmiths' College, em Londres, e Riley teve aulas com diversos professores aposentados e não profissionais.",
+   "motivo": "concordância, nome"
+  },
+  {
+   "id": "bridget-riley",
+   "onde": "x/0/2",
+   "antes": "Ela finalmente se juntou à agência",
+   "depois": "Por fim, entrou na agência",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "bridget-riley",
+   "onde": "x/0/2",
+   "antes": "A exposição da Whitechapel Gallery de Jackson Pollock no inverno de 1958 teve um impacto nela.",
+   "depois": "A exposição de Jackson Pollock na Whitechapel Gallery, no inverno de 1958, causou-lhe forte impressão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bronzino",
+   "onde": "l/0",
+   "antes": "(17 de novembro de 150323 de novembro de 1572)",
+   "depois": "(17 de novembro de 1503 – 23 de novembro de 1572)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "bronzino",
+   "onde": "l/1",
+   "antes": "e desde os seus 30 anos foi mantido ocupado como o pintor da corte",
+   "depois": "e a partir dos 30 anos esteve ocupado como pintor da corte",
+   "motivo": "redação"
+  },
+  {
+   "id": "bronzino",
+   "onde": "l/1",
+   "antes": "muitos assuntos religiosos, e alguns alegóricos",
+   "depois": "muitos temas religiosos e alguns alegóricos",
+   "motivo": "redação"
+  },
+  {
+   "id": "bronzino",
+   "onde": "l/1",
+   "antes": "como Cosimo foi um pioneiro do retrato copiado enviado como um presente diplomático.",
+   "depois": "pois Cosimo foi pioneiro no envio de cópias de retratos como presente diplomático.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "bronzino",
+   "onde": "l/2",
+   "antes": "sem a agitação e emoção daqueles por seu professor. Eles têm sido frequentemente encontrados frios e artificiais, e sua reputação sofreu com o desfavor crítico geral ligado ao maneirismo no século XIX e início do século XX.",
+   "depois": "sem a agitação e a emoção das figuras de seu mestre. Elas foram muitas vezes consideradas frias e artificiais, e a reputação dele sofreu com o desprestígio geral do maneirismo junto à crítica no século 19 e no início do século 20.",
+   "motivo": "tradução literal, séculos"
+  },
+  {
+   "id": "bronzino",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "ficha"
+  },
+  {
+   "id": "buddy-roosevelt",
+   "onde": "l/0",
+   "antes": "25 de junho de 1898, 6 de outubro de 1973",
+   "depois": "25 de junho de 1898 – 6 de outubro de 1973",
+   "motivo": "datas"
+  },
+  {
+   "id": "buddy-roosevelt",
+   "onde": "x/0/0",
+   "antes": "Roosevelt aprendeu a andar quando criança.",
+   "depois": "Roosevelt aprendeu a montar a cavalo ainda criança.",
+   "motivo": "ride ≠ andar"
+  },
+  {
+   "id": "buddy-roosevelt",
+   "onde": "x/0/1",
+   "antes": "Começou a atuar como dublê em 1916, seu primeiro trabalho foi no filme",
+   "depois": "Começou a trabalhar como dublê em 1916, e seu primeiro trabalho foi no filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "buddy-roosevelt",
+   "onde": "f/Local de nascimento",
+   "antes": "Condado de Rio Blanco Colorado",
+   "depois": "Condado de Rio Blanco, Colorado",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/0",
+   "antes": "O busto Nefertiti é um busto de pedra calcária pintado com estuque de Nefertiti",
+   "depois": "O busto de Nefertiti é uma escultura em calcário, recoberta de estuque e pintada, de Nefertiti",
+   "motivo": "redação"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/0",
+   "antes": "Está em exposição no Museu Neues de Berlim.",
+   "depois": "Está exposto no Neues Museum, em Berlim.",
+   "motivo": "nome do museu"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/2",
+   "antes": "incluindo a adega de um banco",
+   "depois": "incluindo o porão de um banco",
+   "motivo": "cellar"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/2",
+   "antes": "e o Museu Altes. Está exposto no Museu Neues, em Berlim, onde foi exibido antes da Segunda Guerra Mundial.",
+   "depois": "e o Altes Museum. Hoje está no Neues Museum, em Berlim, onde já era exposto antes da Segunda Guerra Mundial.",
+   "motivo": "nome do museu, redação"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/2",
+   "antes": "de \"enrolar o busto",
+   "depois": "de \"embrulhar o busto",
+   "motivo": "enrolar é ambíguo"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/3",
+   "antes": "que começou em 1924, uma vez que o busto foi exibido ao público, e mais geralmente alimentou discussões sobre o papel que os museus desempenham na destruição do colonialismo.",
+   "depois": "que começou em 1924, assim que o busto foi exibido ao público, e, de modo mais geral, alimentou o debate sobre o papel dos museus na descolonização.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "l/3",
+   "antes": "assinado pelas escavadeiras alemãs",
+   "depois": "assinado pelos escavadores alemães",
+   "motivo": "escavadeira = máquina"
+  },
+  {
+   "id": "busto-de-nefertiti",
+   "onde": "f/Local",
+   "antes": "Museu Neues Berlim, Alemanha",
+   "depois": "Neues Museum, Berlim, Alemanha",
+   "motivo": "ficha"
+  },
+  {
+   "id": "by-your-leave",
+   "onde": "l/0",
+   "antes": "que teve um curto período no início do ano no Teatro Morosco",
+   "depois": "que teve uma breve temporada no Teatro Morosco no início daquele ano",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "by-your-leave",
+   "onde": "l/0",
+   "antes": "embora várias outras atrizes foram inicialmente programados para aparecer no filme, incluindo Mary Astor e Ann Harding. Ambas as estrelas estavam emprestadas para a RKO de outros estúdios. Ele marcou a estréia",
+   "depois": "embora várias outras atrizes tenham sido escaladas de início, entre elas Mary Astor e Ann Harding. Os dois protagonistas foram emprestados à RKO por outros estúdios. O filme marcou a estreia",
+   "motivo": "concordância, redação"
+  },
+  {
+   "id": "by-your-leave",
+   "onde": "l/0",
+   "antes": "Por sua licença abriu em 9 de novembro de 1934, e recebeu críticas positivas.",
+   "depois": "By Your Leave estreou em 9 de novembro de 1934 e recebeu críticas positivas.",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "by-your-leave",
+   "onde": "f/Elenco",
+   "antes": "Frank Morgan Genevieve Tobin",
+   "depois": "Frank Morgan, Genevieve Tobin",
+   "motivo": "ficha"
+  },
+  {
+   "id": "call-of-the-canyon",
+   "onde": "l/0",
+   "antes": "Smiley Burnette, os Filhos dos Pioneiros e Ruth Terry",
+   "depois": "Smiley Burnette, o grupo Sons of the Pioneers e Ruth Terry",
+   "motivo": "nome de grupo traduzido"
+  },
+  {
+   "id": "call-of-the-canyon",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que lidera um grupo de pecuaristas contra o agente corrupto de uma grande empresa de embalagem que procura desviá-los, reduzindo o preço de compra de carne bovina. O filme apresenta três músicas de Autry e os Filhos dos Pioneiros",
+   "depois": "o filme é sobre um caubói cantor que lidera um grupo de pecuaristas contra o agente corrupto de um grande frigorífico, que tenta lesá-los pagando pouco pelo gado. O filme apresenta três músicas de Autry e dos Sons of the Pioneers",
+   "motivo": "packing company = frigorífico"
+  },
+  {
+   "id": "call-of-the-canyon",
+   "onde": "x/0/0",
+   "antes": "está oferecendo apenas US $ 65 por cabeça de gado. Desconhecido para os fazendeiros, McCoy é um jogador em dívida com um apostador",
+   "depois": "está oferecendo apenas 65 dólares por cabeça de gado. Sem que os fazendeiros saibam, McCoy é um jogador endividado com um agenciador de apostas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "call-of-the-canyon",
+   "onde": "x/0/0",
+   "antes": "o que a empresa de embalagem enviou a ele. Gene encoraja os fazendeiros a ficarem juntos e esperarem enquanto ele viaja para a cidade para falar diretamente com o dono da empresa de embalagem,",
+   "depois": "o que o frigorífico lhe enviou. Gene incentiva os fazendeiros a se manterem unidos e aguardarem, enquanto ele viaja até a cidade para falar diretamente com o dono do frigorífico,",
+   "motivo": "packing company = frigorífico"
+  },
+  {
+   "id": "canaletto",
+   "onde": "l/1",
+   "antes": "ele também pintou visões imaginárias",
+   "depois": "ele também pintou vistas imaginárias",
+   "motivo": "redação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "l/1",
+   "antes": "Ele era um importante impressor usando a técnica de gravura.",
+   "depois": "Foi também um importante gravador, com a técnica da água-forte.",
+   "motivo": "printmaker/etching"
+  },
+  {
+   "id": "canaletto",
+   "onde": "l/1",
+   "antes": "vendida ao rei George III em 1762",
+   "depois": "vendida ao rei Jorge III em 1762",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/0/0",
+   "antes": "Canaletto serviu como aprendiz com seu pai e seu irmão de um pintor de cena teatral.",
+   "depois": "Canaletto foi aprendiz de pintor de cenários teatrais com o pai e o irmão.",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/0/0",
+   "antes": "no Teatro Catrânica",
+   "depois": "no Teatro Capranica",
+   "motivo": "nome do teatro (link da base)"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/0/2",
+   "antes": "Estudando com o mais velho Luca Carlevarijs, um pintor bem conceituado de paisagens urbanas, ele rapidamente se tornou igual a seu mestre.",
+   "depois": "Estudou com o veterano Luca Carlevarijs, conceituado pintor de paisagens urbanas, e logo se igualou ao mestre.",
+   "motivo": "redação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/0/3",
+   "antes": "que também era o comprador do colecionador de arte Lucchese Stefano Conti, perguntou sobre a compra de mais duas \"visões de Veneza\", quando o agente pediu-lhe para considerar em vez do trabalho de",
+   "depois": "que também comprava obras para o colecionador de arte Stefano Conti, de Lucca, quis saber da compra de mais duas \"vistas de Veneza\", e o agente lhe recomendou considerar, em vez disso, o trabalho de",
+   "motivo": "sem sentido; conferente: consultou sobre = regência"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/1/0",
+   "antes": "serem pintadas como bolhas de cor",
+   "depois": "serem pintadas como manchas de cor",
+   "motivo": "redação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/1/0",
+   "antes": "sua gravação da submersão sazonal",
+   "depois": "seu registro da submersão sazonal",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/1/0",
+   "antes": "ao invés de realmente usá-la para rastreamento fotorrealista preciso",
+   "depois": "em vez de realmente usá-la para decalques fotorrealistas precisos",
+   "motivo": "tracing"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/2/h",
+   "antes": "Trabalho adiantado e tardio.",
+   "depois": "Obras iniciais e tardias",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/2/0",
+   "antes": "segundo muitas autoridades, o melhor.",
+   "depois": "segundo muitos especialistas, os melhores.",
+   "motivo": "concordância; conferente: concordância com trabalhos"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/2/0",
+   "antes": "e foi apresentado por Sir George Beaumont em 1823 e 1828",
+   "depois": "e foi doado por Sir George Beaumont em 1823 e 1828",
+   "motivo": "presented = doado"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/2/1",
+   "antes": "Palácio Doge",
+   "depois": "Palácio Ducal",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/2/2",
+   "antes": "A impressão gráfica dele, S.A. Giustina, na Prà della Vale, foi encontrada no Munich Art Hoard 2012.",
+   "depois": "Uma gravura sua, *S. A. Giustina in Prà della Vale*, foi encontrada em 2012 no acervo de arte descoberto em Munique.",
+   "motivo": "inglês solto, título"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/0",
+   "antes": "Muitas de suas fotos foram vendidas para ingleses em sua Grand Tour, primeiro através da agência de Owen Swiny, e mais tarde o banqueiro Joseph Smith.",
+   "depois": "Muitos de seus quadros foram vendidos a ingleses que faziam o Grand Tour, primeiro por intermédio de Owen Swiny e mais tarde do banqueiro Joseph Smith.",
+   "motivo": "fotos ≠ quadros"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/0",
+   "antes": "ao rei George III em 1763",
+   "depois": "ao rei Jorge III em 1763",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/1",
+   "antes": "o mercado de Canaletto foi interrompido",
+   "depois": "o mercado de Canaletto foi prejudicado",
+   "motivo": "redação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/1",
+   "antes": "de \"capricci\" (ou fantasias arquitetônicas) (capricio italiano para fantasia) em seu vedute ideali, mas os retornos não eram altos o suficiente",
+   "depois": "de *capricci* (fantasias arquitetônicas), as suas *vedute ideali*, mas o retorno não foi suficiente",
+   "motivo": "lixo, redação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/2",
+   "antes": "Canaletto viveu na Rua Beak número 41, no distrito de Soho",
+   "depois": "Canaletto morou no número 41 da Beak Street, no distrito do Soho",
+   "motivo": "nome de rua"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/3",
+   "antes": "(incluindo vários da nova Ponte de Westminster",
+   "depois": "(incluindo várias da nova Ponte de Westminster",
+   "motivo": "concordância"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/3",
+   "antes": "2o Conde de Northumberland",
+   "depois": "2º conde de Northumberland",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/3",
+   "antes": "1o Conde de Warwick",
+   "depois": "1º conde de Warwick",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/3",
+   "antes": "da Ponte Walton Velha",
+   "depois": "da Old Walton Bridge",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/4",
+   "antes": "que estavam passando cópias do próprio trabalho de Canaletto e estavam ansiosos para vê-lo retornar a Veneza",
+   "depois": "que vendiam cópias como se fossem obras do próprio Canaletto e estavam ansiosos por vê-lo voltar a Veneza",
+   "motivo": "passing off"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/4/0",
+   "antes": "O pintor, Giuseppe Bernardino Bison, era um seguidor de seu estilo.",
+   "depois": "O pintor Giuseppe Bernardino Bison foi seguidor de seu estilo.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "canaletto",
+   "onde": "f/Obras notáveis",
+   "antes": "O Jardim do Stonemason",
+   "depois": "*The Stonemason's Yard*",
+   "motivo": "título traduzido pela metade"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "beyond-the-time-barrier",
+   "onde": "l/0",
+   "problema": "\"atuou como editora de roteiro\": script supervisor = continuísta"
+  },
+  {
+   "id": "bouleuterion",
+   "onde": "l/0",
+   "problema": "\"Prytaneion\": forma portuguesa usual é Pritaneu"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/4/h",
+   "problema": "título de seção \"Mercado\" não corresponde ao conteúdo (alunos e seguidores); conferir na base"
+  },
+  {
+   "id": "canaletto",
+   "onde": "x/3/0",
+   "problema": "venda a Jorge III em 1763, mas l/1 diz 1762; conferir"
+  },
+  {
+   "id": "bob-custer",
+   "onde": "x/1/0",
+   "problema": "\"O Retorno de Boston Blackie\" parece tradução literal do título The Return of Boston Blackie"
+  },
+  {
+   "id": "bikini-beach",
+   "onde": "x/1/0",
+   "problema": "\"Scripté\" era resto de frase sobre o roteiro (escrito originalmente para os Beatles, segundo a base); só o lixo foi cortado"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "bells-of-capistrano",
+  "ben-affleck",
+  "ben-alexander",
+  "ben-corbett",
+  "bernard-vorhaus",
+  "bertel-thorvaldsen",
+  "berthold-viertel",
+  "betty-francisco",
+  "betty-ross-clarke",
+  "beyond-the-time-barrier",
+  "bibliotheca-apollodorus",
+  "bikini-beach",
+  "billion-dollar-brain",
+  "black-friday",
+  "bob-custer",
+  "boots-and-saddles",
+  "bouleuterion",
+  "bowery-buckaroos",
+  "bridget-riley",
+  "bronzino",
+  "buddy-roosevelt",
+  "busto-de-nefertiti",
+  "by-your-leave",
+  "call-of-the-canyon",
+  "canaletto"
+ ]
+}
