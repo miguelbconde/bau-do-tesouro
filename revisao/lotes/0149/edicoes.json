@@ -1,0 +1,1152 @@
+{
+ "edicoes": [
+  {
+   "id": "ski-party",
+   "onde": "l/0",
+   "antes": "A Festa do Esqui é considerada um filme de festa na praia, com uma mudança de cenário da praia para as pistas de esqui. Embora a cena final coloque todos de volta na praia.",
+   "depois": "Ski Party é considerado um filme do gênero \"festa na praia\", com a ação transferida da praia para as pistas de esqui, embora a cena final leve todos de volta à praia.",
+   "motivo": "título traduzido; frase cortada"
+  },
+  {
+   "id": "ski-party",
+   "onde": "x/0/0",
+   "antes": "com os alunos Linda Hughes (Walley) e Barbara Norris (Craig) são difíceis. Arrogância, bonito, companheiro de classe atlético Freddie (Aron Kincaid) não tem tais problemas e escolhe não resistir a todas as mulheres perseguindo-o. Como presidente do Clube de Esqui, Freddie organiza uma viagem de férias de meio de semestre para o país de esqui (na Floresta Nacional Sawtooth) em Idaho.",
+   "depois": "com as colegas Linda Hughes (Walley) e Barbara Norris (Craig) andam difíceis. O colega Freddie (Aron Kincaid), arrogante, bonito e atlético, não tem esses problemas: todas as mulheres correm atrás dele. Como presidente do Clube de Esqui, Freddie organiza uma viagem nas férias do meio do semestre para uma região de esqui (na Floresta Nacional Sawtooth), em Idaho.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "ski-party",
+   "onde": "x/1/0",
+   "antes": "anunciou que o filme seguiria o Beach Blanket Bingo, e então seria seguido por How to Stuff a Wild Bikini.",
+   "depois": "anunciou que o filme viria depois de *Beach Blanket Bingo* e seria seguido por *How to Stuff a Wild Bikini*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ski-party",
+   "onde": "x/1/0",
+   "antes": "depois de assistir As Meninas na Praia.",
+   "depois": "depois de assistir a *The Girls on the Beach*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "ski-party",
+   "onde": "x/1/0",
+   "antes": "A publicidade chamou de sexto da série.",
+   "depois": "A publicidade o apresentou como o sexto filme da série.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "ski-party",
+   "onde": "f/Música",
+   "antes": "Guy Hemric Jerry Styner Gary Usher Ted Wright",
+   "depois": "Guy Hemric, Jerry Styner, Gary Usher, Ted Wright",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "l/0",
+   "antes": "até que o parceiro é pressionado a chegar a uma conclusão por conta própria, ou então seu raciocínio se quebra e eles são forçados a admitir ignorância.",
+   "depois": "até que o parceiro seja levado a chegar a uma conclusão por conta própria, ou até que seu raciocínio desmorone e ele seja forçado a admitir ignorância.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "l/0",
+   "antes": "do antigo filósofo grego Platão, onde uma versão fictícia de seu professor da vida real Sócrates debate",
+   "depois": "do filósofo grego Platão, nas quais uma versão ficcional de seu mestre, Sócrates, debate",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "l/1",
+   "antes": "uma forma de \"partoria\" (maieutikós; fonte do adjetivo inglês Maieutic) porque é empregado para ajudar seus interlocutores a desenvolver sua compreensão e levá-la para fora deles de uma maneira análoga a uma criança que se desenvolve no útero até que esteja pronta para o nascimento.",
+   "depois": "uma forma de \"arte de partejar\" (maieutikós, de onde vem o adjetivo \"maiêutico\"), porque serve para ajudar seus interlocutores a desenvolver sua compreensão e trazê-la à luz, de modo análogo a uma criança que se desenvolve no útero até estar pronta para nascer.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/0",
+   "antes": "Na segunda metade do século V a.C.",
+   "depois": "Na segunda metade do século 5 a.C.",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/0",
+   "antes": "persuadir uma audiência a aceitar",
+   "depois": "persuadir um público a aceitar",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/1",
+   "antes": "Chaerephon, visitou",
+   "depois": "Querefonte, visitou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/1",
+   "antes": "para responder ao seu enigma.",
+   "depois": "para resolver o enigma.",
+   "motivo": "redação"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/2",
+   "antes": "Platão formalizava o estilo elentico socrático",
+   "depois": "Platão formalizou o estilo elêntico socrático",
+   "motivo": "grafia"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/2",
+   "antes": "como Euthyphro e Ion,",
+   "depois": "como Eutífron e Íon,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/0/2",
+   "antes": "como Theaetetus ou Sophist, Platão",
+   "depois": "como Teeteto ou Sofista, Platão",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/1/0",
+   "antes": "Elenchus (é) é a técnica central do método socrático. A forma latina elenchus (plural elenchi) é usada em inglês como o termo filosófico técnico. A forma adjetiva mais comum em inglês é elentica; elencnica e elenctica também são atuais. Isso também foi muito importante nos primeiros diálogos de Platão.",
+   "depois": "O elenchus é a técnica central do método socrático. A forma latina elenchus (plural elenchi) é usada como termo filosófico técnico. Ele também foi muito importante nos primeiros diálogos de Platão.",
+   "motivo": "lixo; notas sobre o inglês"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/1/1",
+   "antes": "em um pronunciamento Delphic oracular que nenhum homem",
+   "depois": "no pronunciamento do oráculo de Delfos segundo o qual nenhum homem",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/1/2",
+   "antes": "a bondade principal consiste em cuidar da alma preocupada com a verdade moral e a compreensão moral",
+   "depois": "o bem principal consiste em cuidar da alma, voltando-se para a verdade moral e a compreensão moral",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/1/2",
+   "antes": "as teorias normalmente expostas por Sócrates de Platão são quebradas",
+   "depois": "as teorias normalmente expostas pelo Sócrates de Platão são derrubadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/1/2",
+   "antes": "Portanto, mito e método socrático não são feitos por Platão para ser incompatível; eles têm propósitos diferentes, e são frequentemente descritos como a \"mão esquerda\" e \"mão direita\" caminhos para o bem e sabedoria.",
+   "depois": "Portanto, Platão não concebe o mito e o método socrático como incompatíveis; eles têm propósitos diferentes e são frequentemente descritos como os caminhos da \"mão esquerda\" e da \"mão direita\" para o bem e a sabedoria.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/2/0",
+   "antes": " De acordo com Gregory Vlastos, tem os seguintes passos:",
+   "depois": "",
+   "motivo": "lista ausente"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/2/1",
+   "antes": "Um exame elenctico pode levar a um novo, mais refinado, exame do conceito que está sendo considerado, neste caso, convida um exame da alegação: \"Coragem é a sábia resistência da alma\". A maioria das investigações socráticas consistem em uma série de e tipicamente terminam em intrigas conhecidas como aporia.",
+   "depois": "Um exame elêntico pode levar a um novo exame, mais refinado, do conceito em questão. A maioria das investigações socráticas consiste numa série desses exames e costuma terminar num impasse conhecido como aporia.",
+   "motivo": "frase cortada; exemplo sem antecedente"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/2/2",
+   "antes": "Michael Frede aponta que a conclusão de Vlastos no passo 5 acima faz um absurdo da natureza aporética dos primeiros diálogos.",
+   "depois": "Michael Frede aponta que a conclusão final do esquema do elenchus descrito por Gregory Vlastos torna absurda a natureza aporética dos primeiros diálogos.",
+   "motivo": "remete a lista ausente"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/2/2",
+   "antes": "um estado melhorado de ainda não saber o que dizer",
+   "depois": "um estado melhor: o de saber que ainda não sabem o que dizer",
+   "motivo": "redação"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/2/3",
+   "antes": "dentro de um ambiente educacional tradicional de Yeshiva ajuda",
+   "depois": "numa yeshivá tradicional ajuda",
+   "motivo": "redação"
+  },
+  {
+   "id": "socratic-method",
+   "onde": "x/4/0",
+   "antes": "A estrutura que precisa pode parecer diferente em cada sala de aula.",
+   "depois": "A estrutura adotada pode variar de uma sala de aula para outra.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "l/0",
+   "antes": "(Sol Invencível ou Sol Invencível) foi o deus sol oficial do final do Império Romano e um aspecto posterior do, ou substituto para, o velho deus latino Sol.",
+   "depois": "(\"Sol Invicto\" ou \"Sol Invencível\") foi o deus sol oficial do final do Império Romano e um aspecto tardio do antigo deus latino Sol, ou seu substituto.",
+   "motivo": "repetição; redação"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "l/0",
+   "antes": "embora houvesse devotos suficientes no século V que o teólogo cristão Agostinho achou necessário pregar contra eles.",
+   "depois": "e no século 5 ainda havia devotos suficientes para que o teólogo cristão Agostinho achasse necessário pregar contra eles.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "l/1",
+   "antes": "a comunidade acadêmica se dividiu no Sol entre tradicionalistas",
+   "depois": "a comunidade acadêmica se dividiu, quanto ao Sol, entre tradicionalistas",
+   "motivo": "redação"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "l/1",
+   "antes": "tinha se extinguido no primeiro século dC.",
+   "depois": "tinha se extinguido no século 1 d.C.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "l/1",
+   "antes": "todos datados da República anterior.",
+   "depois": "todos datados da época da República.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sol-invictus",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romano",
+   "motivo": "inglês"
+  },
+  {
+   "id": "sonny-tufts",
+   "onde": "l/0",
+   "antes": "incluindo Tão Orgulhosamente Nós Hail! Ele também estrelou o clássico cult Mulher-Gato da Lua.",
+   "depois": "incluindo *So Proudly We Hail!* (1943). Ele também estrelou o clássico cult *Cat-Women of the Moon*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "sonny-tufts",
+   "onde": "x/0/0",
+   "antes": "em uma família bancária proeminente, o filho de",
+   "depois": "numa proeminente família de banqueiros, filho de",
+   "motivo": "redação"
+  },
+  {
+   "id": "sonny-tufts",
+   "onde": "x/0/0",
+   "antes": "para quem a Universidade Tufts é nomeada.",
+   "depois": "que dá nome à Universidade Tufts.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sonny-tufts",
+   "onde": "x/0/1",
+   "antes": "Tufts frequentou a Phillips Exeter Academy, ele mais tarde rompeu com a tradição do banco familiar por não estudar negócios em Harvard e frequentar Yale rival em vez disso e seguir outras atividades. Lá ele jogou para o time de futebol de Yale, serviu como editor da revista de humor do campus The Yale Record, foi introduzido como membro da elite, secreta da sociedade Skull and Bones, e se apresentou no famoso grupo musical de Yale, os Whiffenpoofs.",
+   "depois": "Tufts frequentou a Phillips Exeter Academy e depois rompeu com a tradição bancária da família: em vez de estudar administração em Harvard, foi para a rival Yale e seguiu outros interesses. Lá jogou no time de futebol americano de Yale, foi editor da revista de humor do campus, The Yale Record, foi admitido na sociedade secreta de elite Skull and Bones e se apresentou no famoso grupo musical de Yale, os Whiffenpoofs.",
+   "motivo": "redação truncada"
+  },
+  {
+   "id": "sonny-tufts",
+   "onde": "x/0/2",
+   "antes": "decidiu estudar ópera, atingido pelo desejo durante uma parada em Nápoles. Ele seguiu com um ano de tutela em Paris e mais três nos Estados Unidos.",
+   "depois": "decidiu estudar ópera, vontade que lhe veio durante uma parada em Nápoles. Seguiram-se um ano de aulas em Paris e mais três nos Estados Unidos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/0",
+   "antes": "(Telugu, Tamil, Hindi, Malayalam, Kannada, 13 de agosto de 1963 - 24 de fevereiro de 2018)",
+   "depois": "(13 de agosto de 1963 - 24 de fevereiro de 2018)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/0",
+   "antes": "Seven Filmfare Awards (um Filmfare Lifetime Achievement Award, três Filmfare Awards Sul)",
+   "depois": "sete Filmfare Awards (entre eles um Filmfare Lifetime Achievement Award e três Filmfare Awards South)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/0",
+   "antes": "Sridevi foi homenageado com",
+   "depois": "Sridevi foi homenageada com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/1",
+   "antes": "Sridevi fez sua estréia como uma criança no filme Tamil de 1967 Kandhan Karunai com a idade de quatro anos, e começou a desempenhar papéis principais como uma criança",
+   "depois": "Sridevi estreou como atriz mirim no filme tâmil de 1967 Kandhan Karunai, aos quatro anos, e passou a ter papéis principais ainda criança",
+   "motivo": "redação"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/1",
+   "antes": "no filme Tamil mitológico de 1969",
+   "depois": "no filme tâmil mitológico de 1969",
+   "motivo": "grafia"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/1",
+   "antes": "no filme Tamil Moondru Mudichu. Ela logo se estabeleceu como uma estrela feminina líder do Cinema do Sul da Índia",
+   "depois": "no filme tâmil Moondru Mudichu. Ela logo se firmou como uma das principais estrelas do cinema do sul da Índia",
+   "motivo": "redação"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/1",
+   "antes": "Sigappu Rojakcal (1978)",
+   "depois": "Sigappu Rojakkal (1978)",
+   "motivo": "grafia do título"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/1",
+   "antes": "Premabhishekam (1981), Vazhuvey Kayam (1982), Moondram Porai (1982), Aendram Pirai) e Pream.",
+   "depois": "Premabhishekam (1981), Vazhvey Maayam (1982) e Moondram Pirai (1982).",
+   "motivo": "lixo no fim da lista"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/2",
+   "antes": "Ela emergiu como uma estrela de cinema Hindi líder com",
+   "depois": "Ela se firmou como uma das principais estrelas do cinema hindi com",
+   "motivo": "redação"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/2",
+   "antes": "Sr. Índia (1987)",
+   "depois": "Mr. India (1987)",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/2",
+   "antes": "com o drama de comédia Inglês Vinglish (2012) e teve seu 300o e último papel",
+   "depois": "com a comédia dramática English Vinglish (2012) e teve seu 300º e último papel",
+   "motivo": "título traduzido; grafia"
+  },
+  {
+   "id": "sridevi",
+   "onde": "l/2",
+   "antes": "e para este último foi postumamente premiado com",
+   "depois": "e pelo último foi premiada postumamente com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "l/0",
+   "antes": "(Londres, 1 de agosto de 1894 Los Angeles, 16 de julho de 1956)",
+   "depois": "(1 de agosto de 1894 - 16 de julho de 1956)",
+   "motivo": "locais contraditórios com o próprio verbete"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "x/1/0",
+   "antes": "em Modern Times de Charlie Chaplin, interpretando o pai de Paulette Goddard,",
+   "depois": "em Tempos Modernos, de Charlie Chaplin, como o pai da personagem de Paulette Goddard,",
+   "motivo": "título; redação"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "x/1/0",
+   "antes": "nos filmes Half Shot Shooters, Falsos Alarmes, Patetas e Selas, Três Pequenos Gritos e Slaphappy Sleuths. Sua última aparição com o trio foi de Cash e Hash em 1955. Ele também apareceu em vários filmes de Laurel e Hardy.",
+   "depois": "nos filmes *Half Shot Shooters*, *False Alarms*, *Goofs and Saddles* e *Slaphappy Sleuths*. Sua última aparição com o trio foi em *Of Cash and Hash*, em 1955. Ele também apareceu em vários filmes de O Gordo e o Magro.",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "x/2/1",
+   "antes": "quando ele entrou em colapso, morrendo de um ataque cardíaco repentino. Ele estava vestido como um cowboy para a série de televisão Desilu The Life and Legend of Wyatt Earp",
+   "depois": "quando desmaiou, vítima de um ataque cardíaco fulminante. Estava vestido de caubói para a série de televisão da Desilu *The Life and Legend of Wyatt Earp*",
+   "motivo": "redação"
+  },
+  {
+   "id": "stanley-blystone",
+   "onde": "x/2/1",
+   "antes": "no Cemitério do Parque Memorial Pierce Brothers Valhalla em",
+   "depois": "no cemitério Pierce Brothers Valhalla Memorial Park, em",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "stella-stevens",
+   "onde": "l/0",
+   "antes": "Ela foi nomeada Playmate do Mês em janeiro de 1960, ela começou sua carreira em 1959 no musical Say One for Me, ganhando o Globo de Ouro de Nova Estrela do Ano - Atriz. Ela então estrelou filmes como Girls! Meninas! Meninas! (1962), O Professor Nutty (1963), Como Salvar um Casamento e arruinar sua vida (1968), A Balada de Cabo Hogue (1970) e A Aventura Poseidon (1972).",
+   "depois": "Começou a carreira no cinema em 1959 no musical Say One for Me, que lhe valeu o Globo de Ouro de Nova Estrela do Ano - Atriz. Depois estrelou filmes como *Girls! Girls! Girls!* (1962), *The Nutty Professor* (1963), *How to Save a Marriage and Ruin Your Life* (1968), *The Ballad of Cable Hogue* (1970) e *The Poseidon Adventure* (1972).",
+   "motivo": "repetição; títulos traduzidos literalmente"
+  },
+  {
+   "id": "stella-stevens",
+   "onde": "l/1",
+   "antes": "ela apareceu em três Playboy Pictorials e foi nomeada Playmate do Mês em janeiro de 1960.",
+   "depois": "ela apareceu em três ensaios fotográficos da Playboy e foi escolhida Playmate do Mês em janeiro de 1960.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "stella-stevens",
+   "onde": "l/2",
+   "antes": "Ela era a mãe do ator que se tornou produtor Andrew Stevens e o parceiro de longa data do guitarrista",
+   "depois": "Era mãe do ator e produtor Andrew Stevens e foi companheira de longa data do guitarrista",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "stephen-dunne",
+   "onde": "x/0/0",
+   "antes": "Ele se formou em drama e jornalismo durante seus dois anos e meio na Universidade do Alabama.",
+   "depois": "Estudou teatro e jornalismo durante os dois anos e meio que passou na Universidade do Alabama.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stephen-dunne",
+   "onde": "x/1/0",
+   "antes": "a comédia Pai Profissional (1955)",
+   "depois": "a comédia *Professional Father* (1955)",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "stephen-dunne",
+   "onde": "x/2/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "stephen-dunne",
+   "onde": "x/3/0",
+   "antes": "Dunne casou com",
+   "depois": "Dunne casou-se com",
+   "motivo": "redação"
+  },
+  {
+   "id": "steven-geray",
+   "onde": "l/0",
+   "antes": "foi um ator húngaro nascido americano que apareceu",
+   "depois": "foi um ator americano nascido na Áustria-Hungria, de origem húngara, que apareceu",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "steven-geray",
+   "onde": "l/0",
+   "antes": "Geray apareceu em várias fotos famosas de A e AA, incluindo O Feitiço de Alfred Hitchcock (1945) e Para Pegar um Ladrão (1955), Tudo Sobre a Eva de Joseph L. Mankiewicz (1950) e Os Cavalheiros Preferem Loiras de Howard Hawks (1953). No entanto, foi no cinema noir que ele se tornou um acessório, sendo lançado em mais de uma dúzia de fotos no gênero. Entre eles estavam A Máscara de Dimitrios (1944), Gilda (1946), O Infiel (1947), Em um Lugar Solitário (1950) e A Casa em Telegraph Hill (1951).",
+   "depois": "Geray apareceu em vários filmes famosos de primeira linha, entre eles *Spellbound* (1945) e *To Catch a Thief* (1955), de Alfred Hitchcock, *All About Eve* (1950), de Joseph L. Mankiewicz, e *Gentlemen Prefer Blondes* (1953), de Howard Hawks. Mas foi no filme noir que ele se tornou presença constante, escalado para mais de uma dúzia de filmes do gênero. Entre eles estavam *The Mask of Dimitrios* (1944), Gilda (1946), *The Unfaithful* (1947), *In a Lonely Place* (1950) e *The House on Telegraph Hill* (1951).",
+   "motivo": "\"pictures\" como fotos; títulos traduzidos literalmente"
+  },
+  {
+   "id": "stuart-erwin",
+   "onde": "x/1/0",
+   "antes": "A partir daí, ele atuou em um teatro de ações em Los Angeles.",
+   "depois": "Depois atuou numa companhia teatral de repertório em Los Angeles.",
+   "motivo": "stock theater"
+  },
+  {
+   "id": "stuart-erwin",
+   "onde": "x/2/0",
+   "antes": "Ele entrou em filmes em 1928 em Mother Knows Best.",
+   "depois": "Estreou no cinema em 1928, em Mother Knows Best.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stuart-erwin",
+   "onde": "x/3/0",
+   "antes": "em que ele estrelou em Trouble with Father,",
+   "depois": "estrelando Trouble with Father,",
+   "motivo": "redação"
+  },
+  {
+   "id": "stuart-erwin",
+   "onde": "x/5/0",
+   "antes": "na Capela do Crematório dos Pinheiros em Los Angeles.",
+   "depois": "no Chapel of the Pines Crematory, em Los Angeles.",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "stuart-erwin",
+   "onde": "f/Local de nascimento",
+   "antes": "Vale do Squaw, Condado de Fresno",
+   "depois": "Squaw Valley, Condado de Fresno",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "stuart-walker",
+   "onde": "x/0/0",
+   "antes": "fez sua estréia como ator em 1909",
+   "depois": "fez sua estreia como ator em 1909",
+   "motivo": "grafia"
+  },
+  {
+   "id": "stuart-walker",
+   "onde": "x/0/0",
+   "antes": "como diretora em Detroit e Buffalo.",
+   "depois": "como diretor em Detroit e Buffalo.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "l/0",
+   "antes": "A imagem é baseada na peça Ah, Wilderness! (1933) por Eugene O'Neill, que tinha sido filmado sob esse nome pela MGM em 1935 com Rooney em um papel muito menor como o irmão mais novo. Embora tenha sido concluído em outubro de 1946, o filme ficou na prateleira até 1948.",
+   "depois": "O filme é baseado na peça Ah, Wilderness! (1933), de Eugene O'Neill, que a MGM já havia filmado com esse título em 1935, com Rooney num papel bem menor, o do irmão mais novo. Embora tenha sido concluído em outubro de 1946, o filme ficou engavetado até 1948.",
+   "motivo": "\"picture\" como imagem; redação"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "l/1",
+   "antes": "(um papel originado na peça teatral de Gene Lockhart, interpretada na tela por Wallace Beery em 1935, e mais tarde por Jackie Gleason na Broadway)",
+   "depois": "(papel criado no teatro por Gene Lockhart, interpretado no cinema por Wallace Beery em 1935 e, mais tarde, por Jackie Gleason na Broadway)",
+   "motivo": "sentido trocado"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "l/1",
+   "antes": "Um dos musicais do produtor Arthur Freed, tem figurinos",
+   "depois": "Um dos musicais do produtor Arthur Freed, o filme tem figurinos",
+   "motivo": "redação"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "x/0/h",
+   "antes": "Selecções musicais",
+   "depois": "Números musicais",
+   "motivo": "grafia"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "x/0/0",
+   "antes": "Fonte: \"É a nossa cidade natal\" (cantado por Walter Huston, Mickey Rooney, Gloria De Haven) \"Medo de se apaixonar\" (Mickey Rooney, Gloria De Haven) \"Todos os Avé Danville High\" \"The Stanley Steamer\" (cantado por elenco) (Mickey Rooney, Gloria De Haven, Walter Huston, Agnes Moorehead, etc.) \"Weary Blues\" \"Eu acho que você é o garoto mais doce que eu já conheci\" (cantado por Marilyn Maxwell)",
+   "depois": "Entre as canções do filme estão \"Our Home Town\" (cantada por Walter Huston, Mickey Rooney e Gloria DeHaven), \"Afraid to Fall in Love\" (Mickey Rooney e Gloria DeHaven), \"All Hail Danville High\" (pelo elenco), \"The Stanley Steamer\" (Mickey Rooney, Gloria DeHaven, Walter Huston, Agnes Moorehead e outros), \"Weary Blues\" e \"I Think You're the Sweetest Kid I've Ever Known\" (cantada por Marilyn Maxwell).",
+   "motivo": "lista despejada; títulos traduzidos"
+  },
+  {
+   "id": "summer-holiday",
+   "onde": "f/Elenco",
+   "antes": "Mickey Rooney Gloria DeHaven Agnes Moorehead",
+   "depois": "Mickey Rooney, Gloria DeHaven, Agnes Moorehead",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "summer-stock",
+   "onde": "l/0",
+   "antes": "é um filme musical americano de 1950 da Technicolor produzido",
+   "depois": "é um filme musical americano de 1950, em Technicolor, produzido",
+   "motivo": "redação"
+  },
+  {
+   "id": "summer-stock",
+   "onde": "l/1",
+   "antes": "assim como seu último emparelhamento com Kelly.",
+   "depois": "assim como sua última parceria com Kelly.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "summer-stock",
+   "onde": "l/1",
+   "antes": "uma decisão que o diretor do estúdio Louis B. Mayer disse que ele se arrependeu mais tarde.",
+   "depois": "decisão da qual o chefe do estúdio, Louis B. Mayer, disse mais tarde ter se arrependido.",
+   "motivo": "redação"
+  },
+  {
+   "id": "summer-stock",
+   "onde": "x/0/0",
+   "antes": "é informada por suas duas únicas mãos de fazenda que eles estão saindo porque ela não os paga há muito tempo. A fazenda está em dificuldades financeiras, então ela decide comprar um trator para ajudar com o trabalho, já que as mãos da fazenda se foram. Ela vai para o noivo Orville Wingait, que dirige uma loja local, sobre comprar um trator a crédito.",
+   "depois": "fica sabendo pelos dois únicos empregados da fazenda que eles vão embora porque ela não lhes paga há muito tempo. A fazenda está em dificuldades financeiras, e ela decide comprar um trator para ajudar no trabalho, já que os empregados se foram. Ela procura o noivo, Orville Wingait, que administra uma loja local, para comprar um trator a crédito.",
+   "motivo": "\"farm hands\" como mãos"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/0",
+   "antes": "foi o destinatário de três Filmfare Awards",
+   "depois": "recebeu três Filmfare Awards",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/0",
+   "antes": "Considerado um dos atores mais bem sucedidos e melhores da história do cinema indiano, Dutt era conhecido por seu estilo único e entregava mensagens impactantes",
+   "depois": "Considerado um dos melhores e mais bem-sucedidos atores da história do cinema indiano, Dutt era conhecido por seu estilo único e transmitia mensagens impactantes",
+   "motivo": "redação"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/1",
+   "antes": "Dutt fez sua estréia no cinema em 1955 com a Plataforma Ferroviária do filme Hindi.",
+   "depois": "Dutt estreou no cinema em 1955 com o filme em hindi Railway Platform.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/1",
+   "antes": "Hamraaz, Milão, Mehrani Jaaku, Padosan, Heera, Zakhmee, Nagin Dakur.",
+   "depois": "Hamraaz, Milan, Padosan, Heera e Zakhmee.",
+   "motivo": "título traduzido; lixo na lista"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/1",
+   "antes": "No início dos anos 80, Dutt participou de papéis coadjuvantes",
+   "depois": "A partir do início dos anos 1980, Dutt fez papéis coadjuvantes",
+   "motivo": "redação"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/3",
+   "antes": "casou-se com sua co-estrela da Mãe Índia, Nargis.",
+   "depois": "casou-se com Nargis, sua colega de elenco em Mother India.",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "sunil-dutt",
+   "onde": "l/3",
+   "antes": "representando o eleitorado de Mumbai, no noroeste.",
+   "depois": "representando o distrito eleitoral de Mumbai Noroeste.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "l/0",
+   "antes": "É o primeiro filme baseado em qualquer personagem da DC Comics, e é a primeira ocorrência de Reeves interpretando o papel de Superman como ele faria mais tarde na série de televisão Adventures of Superman.",
+   "depois": "É o primeiro longa-metragem baseado num personagem da DC Comics e a primeira vez que Reeves interpretou o Superman, papel que depois faria na série de televisão Adventures of Superman.",
+   "motivo": "redação"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "l/1",
+   "antes": "que inadvertidamente convoca um par de criaturas subterrâneas, humanoides. O Superman defende as criaturas contra os paranóicos e preconceituosos.",
+   "depois": "que, sem querer, traz à superfície um par de criaturas humanoides subterrâneas. O Superman defende as criaturas contra moradores paranoicos e preconceituosos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "x/0/0",
+   "antes": "para relatar o poço de petróleo mais profundo do mundo. Naquela noite, dois humanoides anãos e peludos emergem pelo poço e assustam o vigia noturno idoso até a morte.",
+   "depois": "para uma reportagem sobre o poço de petróleo mais profundo do mundo. Naquela noite, dois humanoides anões e peludos saem pelo poço e matam de susto o velho vigia noturno.",
+   "motivo": "redação"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "x/0/0",
+   "antes": "em busca de sinais de jogo sujo,",
+   "depois": "em busca de sinais de crime,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "x/0/0",
+   "antes": "por medo de terem atingido o rádio e não o petróleo.",
+   "depois": "por medo de terem atingido rádio (o elemento radioativo), e não petróleo.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "f/Elenco",
+   "antes": "George Reeves Phyllis Coates Jeff Corey J. Farrell MacDonald Stanley Andrews",
+   "depois": "George Reeves, Phyllis Coates, Jeff Corey, J. Farrell MacDonald, Stanley Andrews",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "superman-and-the-mole-men",
+   "onde": "f/Música",
+   "antes": "Darrell Calker Walter Greene",
+   "depois": "Darrell Calker, Walter Greene",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/0",
+   "antes": "em uma variedade de filmes ocidentais, incluindo Tomahawk (1951), O Duelo em Silver Creek (1952)",
+   "depois": "em diversos faroestes, como Tomahawk (1951), *The Duel at Silver Creek* (1952)",
+   "motivo": "falso cognato; título traduzido"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/1",
+   "antes": "A Mulher Vespa (1959).",
+   "depois": "*The Wasp Woman* (1959).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/2",
+   "antes": "Cabot sofria de uma doença mental grave, incluindo depressão",
+   "depois": "Cabot sofria de graves problemas de saúde mental, como depressão",
+   "motivo": "redação"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/3",
+   "antes": "com um bar de levantamento de peso depois",
+   "depois": "com uma barra de halterofilismo depois",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/3",
+   "antes": "sofria de problemas de glândula pituitária",
+   "depois": "sofria de problemas na hipófise",
+   "motivo": "redação"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "l/3",
+   "antes": " por seu matricídio.",
+   "depois": ".",
+   "motivo": "redundância"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "x/0/h",
+   "antes": "1960-86: Reclusão e vida posterior",
+   "depois": "1960-1986: reclusão e últimos anos",
+   "motivo": "redação"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "x/0/0",
+   "antes": "Cabot foi convidado pela CIA",
+   "depois": "Cabot foi convidada pela CIA",
+   "motivo": "gênero"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "x/0/0",
+   "antes": "Cabot logo teve um caso de sete anos com o rei Hussein da Jordânia (do qual a CIA estava ciente)",
+   "depois": "Cabot logo começou com o rei um caso de sete anos (do qual a CIA tinha conhecimento)",
+   "motivo": "repetição"
+  },
+  {
+   "id": "susan-cabot",
+   "onde": "x/0/0",
+   "antes": "Ela recebeu US$ 1.500 em apoio mensal de Hussein. Em 1968, ela se casou com seu segundo marido, Michael Roman, com quem criou Timothy, antes de se divorciar novamente em 1983.",
+   "depois": "Recebia de Hussein uma pensão de US$ 1.500 por mês. Em 1968, casou-se com o segundo marido, Michael Roman, com quem criou Timothy e de quem se divorciou em 1983.",
+   "motivo": "redação"
+  },
+  {
+   "id": "suspense",
+   "onde": "l/0",
+   "antes": "pela ex-skatista olímpica Belita",
+   "depois": "pela ex-patinadora olímpica Belita",
+   "motivo": "termo errado"
+  },
+  {
+   "id": "suspense",
+   "onde": "l/1",
+   "antes": "como \"primeira imagem de um milhão de dólares\" do Monograma.",
+   "depois": "como o \"primeiro filme de um milhão de dólares\" da Monogram.",
+   "motivo": "tradução literal; nome"
+  },
+  {
+   "id": "suspense",
+   "onde": "l/2",
+   "antes": "Embora tenha recebido críticas mistas dos críticos, foi",
+   "depois": "Embora tenha recebido críticas mistas, foi",
+   "motivo": "repetição"
+  },
+  {
+   "id": "suspense",
+   "onde": "l/2",
+   "antes": "Os Reis reuniram Sullivan e Belita no ano seguinte no Gangster, que foi menos bem sucedido.",
+   "depois": "Os irmãos King reuniram Sullivan e Belita no ano seguinte em *The Gangster*, que teve menos sucesso.",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "suspense",
+   "onde": "x/0/0",
+   "antes": "\"um tratamento psicológico do Crime e da Punição\".",
+   "depois": "\"um tratamento psicológico de Crime e castigo\".",
+   "motivo": "título consagrado"
+  },
+  {
+   "id": "suspense",
+   "onde": "x/1/0",
+   "antes": "nas bilheterias do Monogram.",
+   "depois": "nas bilheterias da Monogram.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "suspense",
+   "onde": "f/Produção",
+   "antes": "Frank and Maurice King",
+   "depois": "Frank e Maurice King",
+   "motivo": "inglês"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "l/0",
+   "antes": "e as orquestras Louis Jordan e Will Osborne,",
+   "depois": "e das orquestras de Louis Jordan e Will Osborne,",
+   "motivo": "redação"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "x/0/0",
+   "antes": "Tycoon Daniel Warren, Sr. (Russell Hicks) é contra o filho dele, Danny (Phil Regan) abrir uma boate. O magnata contrata a cantora desempregada Carol Lawrence (Gale Storm) para servir papéis legais sobre Danny para fechar o clube,",
+   "depois": "O magnata Daniel Warren Sr. (Russell Hicks) é contra o filho, Danny (Phil Regan), abrir uma boate. Ele contrata a cantora desempregada Carol Lawrence (Gale Storm) para entregar a Danny os documentos judiciais que fechariam o clube,",
+   "motivo": "inglês; tradução literal"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "x/0/0",
+   "antes": "consertar o encanamento e preencher como garçons. Quando Warren Sr. persiste em seus esforços, Warren Jr. aprende sobre Carol e os documentos legais, causando uma ruptura em seu romance. O mal-entendido é temporário, no entanto, e o clube se abre para um grande sucesso.",
+   "depois": "consertar o encanamento e fazer as vezes de garçons. Como Warren Sr. insiste, Warren Jr. descobre o papel de Carol e dos documentos judiciais, o que abala o romance dos dois. O mal-entendido, porém, é passageiro, e o clube estreia com grande sucesso.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "x/1/h",
+   "antes": "A aparência dos Três Patetas",
+   "depois": "A participação dos Três Patetas",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "x/1/0",
+   "antes": "Este foi o primeiro esforço de Romm como produtor de cinema, ele se estabeleceu na General Amusement Corporation (GAC) no comando de seus teatros. Romm co-produziu Swing Parade de 1946 com a produtora de Monogram Lindsley Parsons.",
+   "depois": "Foi a primeira experiência de Romm como produtor de cinema. Ele coproduziu Swing Parade de 1946 com o produtor da Monogram Lindsley Parsons.",
+   "motivo": "frase sem sentido; gênero"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "f/Produção",
+   "antes": "Lindsley Parsons Harry A. Romm Trem Carr",
+   "depois": "Lindsley Parsons, Harry A. Romm, Trem Carr",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "swing-parade-of-1946",
+   "onde": "f/Elenco",
+   "antes": "Gale Storm Phil Regan Moe Howard Larry Fine Jerome Howard",
+   "depois": "Gale Storm, Phil Regan, Moe Howard, Larry Fine, Jerome Howard",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/0",
+   "antes": ", também conhecido como no Japão, é um comediante, ator e cineasta japonês. Enquanto ele é conhecido principalmente como comediante e apresentador de TV em seu Japão natal, ele é mais conhecido no exterior por seu trabalho como cineasta e ator, bem como apresentador de TV.",
+   "depois": "Takeshi Kitano, também conhecido no Japão como Beat Takeshi, é um comediante, ator e cineasta japonês. Em seu país natal, é conhecido principalmente como comediante e apresentador de TV; no exterior, é mais conhecido por seu trabalho como cineasta e ator.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/1",
+   "antes": "Montando a onda do boom da comédia, ele ganhou popularidade",
+   "depois": "Aproveitando a onda do boom da comédia, ganhou popularidade",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/1",
+   "antes": "como Oretachi Hyōkin-zoku, que registrou a maior audiência de 29,1%, e Takeshi's Castle, que registrou 24,7%,",
+   "depois": "como Oretachi Hyōkin-zoku, que chegou a 29,1% de audiência, e Takeshi's Castle, que chegou a 24,7%,",
+   "motivo": "redação"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/1",
+   "antes": "no filme de Nagisa shima Feliz Natal, Sr. Lawrence (1983).",
+   "depois": "no filme de Nagisa Ōshima *Merry Christmas, Mr. Lawrence* (1983).",
+   "motivo": "nome cortado; título traduzido"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/1",
+   "antes": "depois que Kinji Fukasaku deixou o cargo.",
+   "depois": "depois que Kinji Fukasaku deixou o projeto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/1",
+   "antes": "Kitano completou sua trilogia de crimes com o lançamento de Outrage Coda. Ele também é conhecido internacionalmente por sediar o show de jogos Takeshi's Castle (1986-1990) e estrelando o filme Battle Royale (2000).",
+   "depois": "Kitano concluiu sua trilogia policial com o lançamento de Outrage Coda. Também é conhecido internacionalmente por ter apresentado o programa de jogos Takeshi's Castle (1986-1990) e por atuar no filme Battle Royale (2000).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/2",
+   "antes": "ganhando inúmeros prêmios com o crítico de cinema japonês Nagaharu Yodogawa tendo uma vez apelidado de \"o verdadeiro sucessor\" do influente cineasta Akira Kurosawa.",
+   "depois": "ganhando inúmeros prêmios; o crítico de cinema japonês Nagaharu Yodogawa chegou a chamá-lo de \"o verdadeiro sucessor\" do influente cineasta Akira Kurosawa.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/2",
+   "antes": "Descrito pelos críticos como usando um estilo de atuação que é altamente deadpan ou um estilo de câmera que se aproxima de quase-estase, Kitano",
+   "depois": "Segundo os críticos, Kitano usa um estilo de atuação extremamente impassível e uma câmera quase imóvel;",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/2",
+   "antes": " muitas vezes usa longas tomadas",
+   "depois": " muitas vezes recorre a longas tomadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "tales-of-terror",
+   "onde": "l/0",
+   "antes": "em grande parte com adaptações de Edgar Allan Poe histórias e dirigido por Corman para AIP. O filme foi lançado em 1962 como um filme duplo com Panic no Ano Zero!",
+   "depois": "em grande parte adaptações de contos de Edgar Allan Poe, dirigidos por Corman para a AIP. O filme foi lançado em 1962 em sessão dupla com *Panic in Year Zero!*",
+   "motivo": "ordem inglesa; título"
+  },
+  {
+   "id": "tales-of-terror",
+   "onde": "x/0/0",
+   "antes": "\"O Casco de Amontillado\"), e \"Os Fatos no Caso de M. Valdemar\".",
+   "depois": "\"O Barril de Amontillado\"), e \"O Caso do Sr. Valdemar\".",
+   "motivo": "títulos consagrados em português"
+  },
+  {
+   "id": "tales-of-terror",
+   "onde": "x/1/0",
+   "antes": "em sua mansão decrépita e desconcertada, ela o encontra bêbado, desordenado e deprimido. Ele recusa a companhia dela, insistindo que ela matou a mãe Morella no parto.",
+   "depois": "em sua mansão decrépita, ela o encontra bêbado, desleixado e deprimido. Ele rejeita a companhia dela e insiste que ela matou a mãe, Morella, ao nascer.",
+   "motivo": "redação"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "l/0",
+   "antes": "nome de cortesia Bohu e Ziwei (é), foi um pintor chinês, calígrafo e poeta do período da dinastia Ming.",
+   "depois": "nomes de cortesia Bohu e Ziwei, foi um pintor, calígrafo e poeta chinês da dinastia Ming.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "l/1",
+   "antes": "Mesmo tendo nascido durante a dinastia Ming, muitas de suas pinturas, especialmente as de pessoas, foram ilustradas com elementos de pré-Tang à arte da dinastia Song.",
+   "depois": "Embora ele tenha nascido durante a dinastia Ming, muitas de suas pinturas, especialmente as de figuras humanas, trazem elementos da arte de épocas anteriores, do período pré-Tang à dinastia Song.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "x/0/0",
+   "antes": "veio em primeiro lugar nos exames provinciais",
+   "depois": "ficou em primeiro lugar nos exames provinciais",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "x/0/0",
+   "antes": "para se sentar nos exames nacionais, mas ele e seu amigo Xu Jing (? é 1507)",
+   "depois": "para prestar os exames nacionais, mas ele e seu amigo Xu Jing (morto em 1507)",
+   "motivo": "lixo; tradução literal"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "x/0/0",
+   "antes": "em desgraça, suas grandes esperanças de uma distinta carreira de serviço público correram para sempre.",
+   "depois": "em desgraça, com suas grandes esperanças de uma carreira distinta no serviço público arruinadas para sempre.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "tang-yin",
+   "onde": "f/Morte",
+   "antes": "(aged 53)",
+   "depois": "(aos 53 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "tau",
+   "onde": "l/0",
+   "antes": "Tau (é, minúscula é ou;) é a décima nona letra do alfabeto grego, representando o plosivo dental ou alveolar sem voz.",
+   "depois": "Tau (maiúscula Τ, minúscula τ) é a décima nona letra do alfabeto grego e representa a consoante oclusiva dental ou alveolar surda.",
+   "motivo": "lixo; termo técnico"
+  },
+  {
+   "id": "tau",
+   "onde": "l/1",
+   "antes": "O nome em inglês é pronunciado ou, e em grego é. Isso porque a pronúncia da combinação de letras gregas é pode ter a pronúncia de qualquer uma, ou, dependendo do que se segue e se uma diaerese está presente na segunda vogal ou uma marca de sotaque está presente na primeira vogal na ortografia grega.",
+   "depois": "",
+   "motivo": "pronúncias perdidas; parágrafo sem sentido"
+  },
+  {
+   "id": "tau",
+   "onde": "l/2",
+   "antes": "Tau foi derivado da letra fenícia taw (é). Cartas que surgiram de tau incluem latim T e cirílico Te (é, é).",
+   "depois": "O tau deriva da letra fenícia taw. Entre as letras que surgiram do tau estão o T latino e o Te cirílico (Т, т).",
+   "motivo": "lixo; falso cognato"
+  },
+  {
+   "id": "ted-adams",
+   "onde": "x/0/0",
+   "antes": "mais tarde frequentou Cornell University.",
+   "depois": "mais tarde frequentou a Universidade Cornell.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ted-adams",
+   "onde": "x/1/0",
+   "antes": "Ele trabalhava principalmente em B-Westerns, muitas vezes como um vilão.",
+   "depois": "Trabalhou principalmente em faroestes B, muitas vezes como vilão.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ted-adams",
+   "onde": "x/2/h",
+   "antes": "Mais tarde, vida e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ted-adams",
+   "onde": "x/2/0",
+   "antes": "Adams atuou na televisão Westerns, incluindo",
+   "depois": "Adams atuou em faroestes de televisão, como",
+   "motivo": "inglês"
+  },
+  {
+   "id": "ted-adams",
+   "onde": "x/2/0",
+   "antes": "na Capela dos Pinheiros Crematório em Los Angeles.",
+   "depois": "no Chapel of the Pines Crematory, em Los Angeles.",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "l/0",
+   "antes": "no segundo quarto do século V a.C.,",
+   "depois": "no segundo quarto do século 5 a.C.,",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "x/0/0",
+   "antes": "e o tumulus de Pelops, foi formado pela primeira vez durante os séculos X e IX aC. O templo foi construído entre 472 e 456 a.C.. O templo era de forma peripteral com um pronaos frontal (porcaria), espelhado por um arranjo semelhante na parte de trás do edifício, os opisthodomos.",
+   "depois": "e o túmulo de Pélops, formou-se pela primeira vez nos séculos 10 e 9 a.C. O templo foi construído entre 472 e 456 a.C. Era um templo períptero, com um pronaos (pórtico) na frente, espelhado por um arranjo semelhante na parte de trás do edifício, o opistódomo.",
+   "motivo": "\"porch\" como porcaria; grafia"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "x/0/0",
+   "antes": "em um arranjo de seis por dezenove,",
+   "depois": "num arranjo de seis por treze,",
+   "motivo": "número mal traduzido (base: six by thirteen)"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "x/0/1",
+   "antes": "Pausanias visitou o local no século II dC e afirma",
+   "depois": "Pausânias visitou o local no século 2 d.C. e afirma",
+   "motivo": "forma portuguesa; grafia"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "x/0/1",
+   "antes": "Foi abordado por uma rampa no lado leste.",
+   "depois": "O acesso era feito por uma rampa no lado leste.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "x/1/0",
+   "antes": "A decoração escultural em mármore pariano importado apresentava metopes esculpidos e frisos triglyph, cobertos por frontões cheios de esculturas no estilo Severo, agora atribuído ao \"Mestre Olimpia\" e seu estúdio.",
+   "depois": "A decoração escultórica, em mármore importado de Paros, incluía metopas esculpidas e frisos de tríglifos, encimados por frontões repletos de esculturas no estilo severo, hoje atribuídas ao \"Mestre de Olímpia\" e à sua oficina.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "f/Local",
+   "antes": "Olympia, Grécia",
+   "depois": "Olímpia, Grécia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "temple-of-zeus-olympia",
+   "onde": "f/Altura",
+   "antes": "68 ft",
+   "depois": "68 pés",
+   "motivo": "inglês"
+  },
+  {
+   "id": "the-300-spartans",
+   "onde": "l/0",
+   "antes": "Os 300 Espartanos é um filme épico de 1962,",
+   "depois": "The 300 Spartans é um filme épico de 1962,",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "the-300-spartans",
+   "onde": "x/0/0",
+   "antes": "Acompanhando-o estão Artemisia, a Rainha de Halicarnasso, que seduzir Xerxes com seu charme, e Demaratus,",
+   "depois": "Acompanham-no Artemísia, rainha de Halicarnasso, que seduz Xerxes com seu charme, e Demarato,",
+   "motivo": "verbo truncado; forma portuguesa"
+  },
+  {
+   "id": "the-300-spartans",
+   "onde": "x/1/0",
+   "antes": "O título do filme era Leão de Esparta.",
+   "depois": "O título provisório do filme era *Lion of Sparta*.",
+   "motivo": "frase sem sentido; título"
+  },
+  {
+   "id": "the-300-spartans",
+   "onde": "f/Produção",
+   "antes": "Rudolph Maté George St. George",
+   "depois": "Rudolph Maté, George St. George",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "the-300-spartans",
+   "onde": "f/Elenco",
+   "antes": "Richard Egan Ralph Richardson Diane Baker Barry Coe David Farrar Donald Houston Anna Synodinou",
+   "depois": "Richard Egan, Ralph Richardson, Diane Baker, Barry Coe, David Farrar, Donald Houston, Anna Synodinou",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "takeshi-kitano",
+   "onde": "l/2",
+   "antes": "ou edição que corta imediatamente para o rescaldo de um evento.",
+   "depois": "ou a uma montagem que salta direto para as consequências de um acontecimento.",
+   "motivo": "tradução literal"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "ski-party",
+  "socratic-method",
+  "sol-invictus",
+  "sonny-tufts",
+  "sridevi",
+  "stanley-blystone",
+  "stella-stevens",
+  "stephen-dunne",
+  "steven-geray",
+  "stuart-erwin",
+  "stuart-walker",
+  "summer-holiday",
+  "summer-stock",
+  "sunil-dutt",
+  "superman-and-the-mole-men",
+  "susan-cabot",
+  "suspense",
+  "swing-parade-of-1946",
+  "takeshi-kitano",
+  "tales-of-terror",
+  "tang-yin",
+  "tau",
+  "ted-adams",
+  "temple-of-zeus-olympia",
+  "the-300-spartans"
+ ]
+}

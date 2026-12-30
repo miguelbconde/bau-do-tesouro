@@ -1,0 +1,851 @@
+{
+ "edicoes": [
+  {
+   "id": "compulsion",
+   "onde": "l/0",
+   "antes": "um relato pouco ficcional do julgamento",
+   "depois": "um relato levemente ficcionalizado do julgamento",
+   "motivo": "tradução de thinly fictionalized"
+  },
+  {
+   "id": "compulsion",
+   "onde": "l/1",
+   "antes": "Recebeu críticas positivas dos críticos, que destacaram as performances de chumbo. No Festival de Cinema de Cannes de 1959, o filme foi indicado para a Palma de Ouro",
+   "depois": "Recebeu críticas positivas, que destacaram as atuações dos protagonistas. No Festival de Cannes de 1959, o filme concorreu à Palma de Ouro",
+   "motivo": "redundância; lead performances"
+  },
+  {
+   "id": "compulsion",
+   "onde": "x/0/0",
+   "antes": "Amigos íntimos Judd Steiner e Artie Straus acreditam que se encaixam na filosofia de Friedrich Nietzsche de um \"super-homem\" (Übermensch), e assim estão acima da lei.",
+   "depois": "Os amigos íntimos Judd Steiner e Artie Straus acreditam encarnar o \"super-homem\" (Übermensch) da filosofia de Friedrich Nietzsche e, portanto, estar acima da lei.",
+   "motivo": "redação"
+  },
+  {
+   "id": "compulsion",
+   "onde": "x/0/0",
+   "antes": "ambos são estudantes de direito de pós-graduação com menos de 20 anos",
+   "depois": "ambos são estudantes de direito, com menos de 20 anos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "t",
+   "antes": "Concordia (mitologia)",
+   "depois": "Concórdia (mitologia)",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "l/0",
+   "antes": "Na religião romana antiga, Concordia (\"concord\" ou \"harmonia\" em latim) é a deusa que incorpora o acordo no casamento e na sociedade. Seu equivalente grego é geralmente considerado como Harmonia, com harmonia musical uma metáfora para um ideal de concórdia social ou entente no discurso político da era republicana. Ela era assim frequentemente associada com Pax (\"Paz\") em representar uma sociedade estável. Como tal, ela está mais intimamente relacionada com o conceito grego de homonoia (semelhança), que também foi representado por uma deusa.",
+   "depois": "Na religião romana antiga, Concórdia (em latim Concordia, \"concórdia\" ou \"harmonia\") é a deusa que personifica o entendimento no casamento e na sociedade. Sua equivalente grega costuma ser identificada com Harmonia, sendo a harmonia musical uma metáfora do ideal de concórdia social no discurso político da era republicana. Por isso, era frequentemente associada a Pax (\"Paz\") na representação de uma sociedade estável. Nesse sentido, está mais próxima do conceito grego de homonoia (unanimidade), também representado por uma deusa.",
+   "motivo": "inglês solto; redação; nome em português"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "l/1",
+   "antes": "Concordia Augusta foi cultivada como",
+   "depois": "Concordia Augusta foi cultuada como",
+   "motivo": "cultivada → cultuada"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "x/0/0",
+   "antes": "Na arte romana, a Concordia era frequentemente representada entronizada, usando um longo manto",
+   "depois": "Na arte romana, Concórdia era frequentemente representada sentada num trono, com um longo manto",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "x/0/0",
+   "antes": "De pé, ela era frequentemente mostrada entre duas outras figuras, ou divindades segurando seus próprios atributos ou membros da família imperial apertando as mãos. Ela era frequentemente colocada em uma tríade de deusas, muitas vezes com Pax, Salus ou Securitas, ou Fortuna. Ela também foi emparelhada com Hércules e Mercúrio, representando \"Segurança e Sorte\", respectivamente.",
+   "depois": "De pé, era frequentemente mostrada entre duas outras figuras, fossem divindades segurando seus próprios atributos, fossem membros da família imperial apertando as mãos. Muitas vezes integrava uma tríade de deusas, com Pax, Salus, Securitas ou Fortuna. Também aparecia ao lado de Hércules e de Mercúrio, que representavam, respectivamente, \"Segurança\" e \"Sorte\".",
+   "motivo": "redação"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "x/0/1",
+   "antes": "retratavam a deusa Concordia,",
+   "depois": "retratavam a deusa Concórdia,",
+   "motivo": "nome"
+  },
+  {
+   "id": "concordia-mythology",
+   "onde": "x/1/0",
+   "antes": "O véu e diadema da cabeça de Concordia em um denário da gens Aemília, cunhado por Lucius Aemilius Lepidus Paullus em 62 a.C., foi o modelo para o anverso da moeda comemorativa de 1.000 liras da Itália de 1970, Roma Capitale, projetado pela medalhista e gravadora Laura Cretara.",
+   "depois": "A cabeça velada e com diadema de Concórdia num denário da gens Emília, cunhado por Lúcio Emílio Lépido Paulo em 62 a.C., serviu de modelo para o anverso da moeda comemorativa italiana de 1.000 liras de 1970, Roma Capitale, criada pela medalhista e gravadora Laura Cretara.",
+   "motivo": "redação; nomes"
+  },
+  {
+   "id": "constance-cummings",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana-britânica com uma carreira de mais de 50 anos. Ela estrelou em filmes como",
+   "depois": "foi uma atriz americana e britânica, com uma carreira de mais de 50 anos. Estrelou filmes como",
+   "motivo": "redação"
+  },
+  {
+   "id": "constance-cummings",
+   "onde": "x/0/0",
+   "antes": "a única filha e filha mais nova de Kate Logan",
+   "depois": "a única filha e a caçula de Kate Logan",
+   "motivo": "redação"
+  },
+  {
+   "id": "constance-cummings",
+   "onde": "x/0/1",
+   "antes": "e ela nunca mais viu o pai dela.",
+   "depois": "e ela nunca mais viu o pai.",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "t",
+   "antes": "Constantino III (imperador romano ocidental)",
+   "depois": "Constantino III (imperador romano do Ocidente)",
+   "motivo": "título"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/0",
+   "antes": "Ele foi reconhecido como co-imperador",
+   "depois": "Foi reconhecido como coimperador",
+   "motivo": "grafia"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "Ele prontamente se mudou para a Gália",
+   "depois": "Logo passou para a Gália",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "O imperador sentado do Império Romano do Ocidente, Honório, enviou um exército sob Sarus, o Gótico, para expulsar as forças de Constantino. Após as vitórias iniciais, Sarus foi repelido.",
+   "depois": "O imperador reinante do Império Romano do Ocidente, Honório, enviou um exército comandado pelo godo Saro para expulsar as forças de Constantino. Após vitórias iniciais, Saro foi repelido.",
+   "motivo": "sitting emperor; nome"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "Constantino criou seu filho mais velho para co-imperar como Constante II",
+   "depois": "Constantino elevou seu filho mais velho a coimperador, como Constante II,",
+   "motivo": "redação"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "Honório reconheceu Constantino como co-imperador. Em 409 Gerôncio se rebelou, proclamou seu cliente Maximus imperador e incitou grupos bárbaros na Gália a se levantar. Constans foi enviado para anular a revolta",
+   "depois": "Honório reconheceu Constantino como coimperador. Em 409 Gerôncio se rebelou, proclamou imperador seu protegido Máximo e incitou grupos bárbaros na Gália a se levantar. Constante foi enviado para sufocar a revolta",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "Em 410 Constans foi enviado",
+   "depois": "Em 410 Constante foi enviado",
+   "motivo": "nome"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "l/1",
+   "antes": "Uma força tentando aliviar Constantine foi emboscada. Constantino abdicou, recebeu ordens sagradas e prometeu sua vida entregue. Constantino foi morto e sua cabeça apresentada a Honório em um poste.",
+   "depois": "Uma força que tentava socorrer Constantino caiu numa emboscada. Constantino abdicou, recebeu as ordens sacras e se rendeu sob a promessa de que sua vida seria poupada. Mesmo assim, foi executado, e sua cabeça foi apresentada a Honório espetada num poste.",
+   "motivo": "frase sem sentido; inglês solto"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "f/Nascimento",
+   "antes": "c. 4th century AD",
+   "depois": "século 4 d.C.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "constantine-iii-western-roman-emperor",
+   "onde": "f/Morte",
+   "antes": "c. 411 AD (before 18 September)",
+   "depois": "411 d.C. (antes de 18 de setembro)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "corinne-calvet",
+   "onde": "l/0",
+   "antes": "mas sua persona não conseguiu viver de acordo com essa descrição, embora a culpa tenha sido parcialmente de uma série de filmes medíocres.",
+   "depois": "mas não correspondeu a essa imagem, em parte por culpa de uma série de filmes medíocres.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "corinne-calvet",
+   "onde": "x/0/h",
+   "antes": "Carreira de ator francês.",
+   "depois": "Carreira na França",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "corinne-calvet",
+   "onde": "x/0/0",
+   "antes": "Calvet fez sua estréia na rádio francesa, peças de teatro e cinema na década de 1940.",
+   "depois": "Calvet estreou no rádio, no teatro e no cinema franceses na década de 1940.",
+   "motivo": "redação"
+  },
+  {
+   "id": "corinne-calvet",
+   "onde": "x/1/h",
+   "antes": "Voltar para a Europa",
+   "depois": "Volta à Europa",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "corinne-calvet",
+   "onde": "x/1/0",
+   "antes": "em seguida, foi para a Itália",
+   "depois": "e em seguida foi para a Itália",
+   "motivo": "redação"
+  },
+  {
+   "id": "cover-art",
+   "onde": "t",
+   "antes": "Arte da capa",
+   "depois": "Arte de capa",
+   "motivo": "título"
+  },
+  {
+   "id": "cover-art",
+   "onde": "l/0",
+   "antes": "A arte da capa é um tipo de arte apresentada como uma ilustração ou fotografia do lado de fora de um produto publicado, como um livro (muitas vezes em uma jaqueta de poeira), revista, jornal (tabloid), quadrinhos, videogame (box art), álbum de música (álbum), CD, fita de vídeo, DVD ou podcast. A arte da capa pode incluir",
+   "depois": "Arte de capa é a ilustração ou fotografia apresentada na parte externa de um produto publicado, como um livro (muitas vezes numa sobrecapa), revista, jornal, revista em quadrinhos, videogame, álbum de música, CD, fita de vídeo, DVD ou podcast. A arte de capa pode incluir",
+   "motivo": "dust jacket; inglês solto"
+  },
+  {
+   "id": "cover-art",
+   "onde": "l/0",
+   "antes": "e pode ser artisticamente ligada ao produto (como com a arte por, ou comissionado pelo, o criador do produto).",
+   "depois": "e pode ter ligação artística com o produto (como quando a arte é feita ou encomendada pelo próprio criador do produto).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "cover-art",
+   "onde": "x/0/h",
+   "antes": "Arte da capa do álbum",
+   "depois": "Capas de álbuns",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "cover-art",
+   "onde": "x/0/0",
+   "antes": "A arte da capa de um álbum tem uma longa história que remonta ao final do século XIX. Esta arte é obra de arte criada para um álbum de música e é uma das técnicas mais representativas para mostrar as mudanças e tendências encontradas nas indústrias da música, arte, cultura e tecnologia. Como a música se popularizou, também criou arte de capa. Ao longo dos anos, a arte da capa passou por diferentes estágios e estilos.",
+   "depois": "A arte de capa de álbuns tem uma longa história, que remonta ao final do século 19. É a arte criada para um álbum de música e uma das formas mais representativas das mudanças e tendências da música, da arte, da cultura e da tecnologia. À medida que a música se popularizou, o mesmo aconteceu com a arte de capa. Ao longo dos anos, ela passou por diferentes fases e estilos.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "cover-art",
+   "onde": "x/0/1",
+   "antes": "Os álbuns podem ter arte de capa criada pelo músico, como com as nuvens de Joni Mitchell, ou por um músico associado, como a arte de Bob Dylan para a capa de Música de Big Pink, pela banda, o primeiro álbum da banda de backup de Dylan.",
+   "depois": "Os álbuns podem ter capa criada pelo próprio músico, como *Clouds*, de Joni Mitchell, ou por um músico próximo, como a pintura de Bob Dylan para a capa de *Music from Big Pink*, primeiro álbum de The Band, o grupo que acompanhava Dylan.",
+   "motivo": "título traduzido literalmente; Clouds"
+  },
+  {
+   "id": "creature-from-the-haunted-sea",
+   "onde": "l/0",
+   "antes": "Criatura do Mar Assombrado é um filme",
+   "depois": "*Creature from the Haunted Sea* é um filme",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "creature-from-the-haunted-sea",
+   "onde": "l/0",
+   "antes": "(principalmente Criatura da Lagoa Negra)",
+   "depois": "(principalmente *Creature from the Black Lagoon*)",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "creature-from-the-haunted-sea",
+   "onde": "l/0",
+   "antes": "que está tentando transportar um general cubano exilado com uma porção de tesouro. O Filmgroup lançou o filme como um duplo filme com o Devil's Partner.",
+   "depois": "que tenta levar um general cubano exilado e parte de um tesouro. A Filmgroup lançou o filme em sessão dupla com *The Devil's Partner*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "creature-from-the-haunted-sea",
+   "onde": "x/0/0",
+   "antes": "o jogador e raqueteador americano deportado Renzo Capetto elabora um esquema de enriquecimento rápido e usa seu iate para ajudar um grupo de leais comandados pelo general Tostada",
+   "depois": "o jogador e mafioso americano deportado Renzo Capetto bola um esquema para enriquecer depressa e usa seu iate para ajudar um grupo de legalistas comandados pelo general Tostada",
+   "motivo": "racketeer; loyalists"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "l/0",
+   "antes": "antes de ser refeito como um filme dirigido por Don Siegel.",
+   "depois": "antes de ser refeita para o cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "l/1",
+   "antes": "De seu papel em Crime nas Ruas, Mineo ganhou um apelido de Hollywood, \"The Switchblade Kid\".",
+   "depois": "Pelo papel neste filme, Mineo ganhou em Hollywood o apelido de \"The Switchblade Kid\" (\"o garoto do canivete\").",
+   "motivo": "título inventado; redação"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "l/2",
+   "antes": "Siegel adaptou a peça a um filme expandindo algumas sequências, mas mantendo muito do mesmo elenco. Seu treinador de diálogo creditado no filme foi Sam Peckinpah.",
+   "depois": "Siegel adaptou a peça para o cinema ampliando algumas sequências, mas manteve boa parte do elenco. O preparador de diálogos creditado no filme foi Sam Peckinpah.",
+   "motivo": "redação"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "x/0/0",
+   "antes": "Depois de um barulho entre gangues de rua de Nova York, os Hornets e os Dukes, um jovem é levado cativo e ameaçado com uma tirolesa por Lenny Daniels",
+   "depois": "Depois de uma briga entre gangues de rua de Nova York, os Hornets e os Dukes, um jovem é capturado e ameaçado com uma arma caseira por Lenny Daniels",
+   "motivo": "rumble; zip gun"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "x/1/h",
+   "antes": "Jogo de televisão",
+   "depois": "Teleteatro",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "crime-in-the-streets",
+   "onde": "x/1/0",
+   "antes": "A peça original da televisão foi ao ar em 1955.",
+   "depois": "A peça original foi ao ar na televisão em 1955.",
+   "motivo": "redação"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "t",
+   "antes": "Crystal Palace Dinosaurs",
+   "depois": "Dinossauros do Crystal Palace",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "l/0",
+   "antes": "Os Dinossauros do Palácio de Cristal são uma série de esculturas de dinossauros e outros animais extintos no Crystal Palace Park, no sul de Londres. Eles foram contratados em 1852 para acompanhar o prédio do Crystal Palace após sua realocação da Grande Exposição em Hyde Park. Os modelos foram revelados em 1854, como as primeiras esculturas de dinossauros no mundo.",
+   "depois": "Os Dinossauros do Crystal Palace são uma série de esculturas de dinossauros e outros animais extintos no Crystal Palace Park, no sul de Londres. Foram encomendados em 1852 para acompanhar o edifício do Crystal Palace, transferido do Hyde Park, onde abrigara a Grande Exposição. Os modelos foram apresentados ao público em 1854, como as primeiras esculturas de dinossauros do mundo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "l/1",
+   "antes": "Eles também são conhecidos como o Tribunal Geológico ou Tribunal de Dinossauros, foram classificados como edifícios listados de Grau II de 1973, extensivamente restaurados em 2002, e atualizados para Grau I listado em 2007.",
+   "depois": "Também conhecidos como Geological Court ou Dinosaur Court, foram tombados no Grau II do patrimônio britânico em 1973, amplamente restaurados em 2002 e elevados ao Grau I em 2007.",
+   "motivo": "court ≠ tribunal; redação"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "l/2",
+   "antes": "Eles são de uma ampla gama de eras geológicas, e incluem",
+   "depois": "Pertencem a uma ampla gama de eras geológicas e incluem",
+   "motivo": "redação"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "l/2",
+   "antes": "o estado da ciência no século XIX; os modelos Iguanodon e Megalosaurus são particularmente errados.",
+   "depois": "do estado da ciência no século 19; os modelos do Iguanodon e do Megalosaurus são particularmente equivocados.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "crystal-palace-dinosaurs",
+   "onde": "f/Técnica",
+   "antes": "Clay, cimento",
+   "depois": "Argila, cimento",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cueva-de-las-manos",
+   "onde": "l/0",
+   "antes": "Cueva de las Manos (em espanhol Cave of the Hands ou Cave of Hands) é uma caverna",
+   "depois": "Cueva de las Manos (em espanhol, \"Caverna das Mãos\") é uma caverna",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cueva-de-las-manos",
+   "onde": "l/0",
+   "antes": "É nomeado para as centenas de pinturas de mãos estênceis, em várias colagens, nas paredes das rochas.",
+   "depois": "Deve o nome às centenas de mãos pintadas em estêncil, em várias composições, nas paredes de rocha.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cueva-de-las-manos",
+   "onde": "l/1",
+   "antes": "realizaram a pesquisa mais importante no local em 1964, quando começaram a escavar locais durante um estudo de 30 anos de arte rupestre",
+   "depois": "realizaram a pesquisa mais importante no local a partir de 1964, quando começaram as escavações, num estudo de 30 anos sobre a arte rupestre",
+   "motivo": "redação"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "l/0",
+   "antes": "A Cúria Julia é a terceira chamada Cúria, ou casa do senado, na antiga cidade de Roma. Foi construído em 44 a.C., quando Júlio César substituiu Fausto Cornélio Sula pela Cúria Cornélia reconstruída, que havia substituído a Cúria Hostilia.",
+   "depois": "A Cúria Julia é a terceira cúria com nome próprio, ou casa do Senado, da antiga cidade de Roma. Foi construída em 44 a.C., quando Júlio César substituiu a Cúria Cornélia, reconstruída por Fausto Cornélio Sula, que por sua vez havia substituído a Cúria Hostília.",
+   "motivo": "sentido invertido; redação"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "l/0",
+   "antes": "As alterações dentro do Comitê reduziram",
+   "depois": "As alterações no Comício reduziram",
+   "motivo": "termo deslocado"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "l/1",
+   "antes": "O trabalho foi interrompido pelo assassinato de César na Cúria de Pompeu do Teatro de Pompeu, onde o Senado se encontrava temporariamente enquanto o trabalho estava concluído. O projeto foi finalmente concluído pelo herdeiro e sucessor de César, Augusto César, em 29 a.C..",
+   "depois": "A obra foi interrompida pelo assassinato de César na Cúria de Pompeu, no Teatro de Pompeu, onde o Senado se reunia provisoriamente enquanto a obra não terminava. O projeto foi por fim concluído pelo herdeiro e sucessor de César, Augusto, em 29 a.C.",
+   "motivo": "redação; pontuação"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "l/2",
+   "antes": "Isto é devido à sua conversão na basílica de Sant'Adriano al Foro no século VII e várias restaurações posteriores.",
+   "depois": "Isso se deve à sua conversão na basílica de Sant'Adriano al Foro, no século 7, e a várias restaurações posteriores.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "x/0/0",
+   "antes": "Cúria significa simplesmente \"reunir-se com a casa\". Enquanto o Senado se reunia regularmente na cúria dentro do espaço do comício, havia muitas outras estruturas projetadas para atender quando a necessidade ocorreu: por exemplo, encontrar alguém que não tinha permissão para entrar nas cúrias santificadas do Senado.",
+   "depois": "Cúria significa simplesmente \"casa de reunião\". Embora o Senado se reunisse regularmente na cúria do Comício, havia muitas outras estruturas destinadas a atender necessidades ocasionais: por exemplo, receber alguém que não tinha permissão para entrar nas cúrias consagradas do Senado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "curia-julia",
+   "onde": "f/Construção",
+   "antes": "44-29 a.C",
+   "depois": "44–29 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "cy-endfield",
+   "onde": "f/Morte",
+   "antes": "16 de abril de 1995 (aged 80)",
+   "depois": "16 de abril de 1995 (80 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cy-endfield",
+   "onde": "f/Cônjuge",
+   "antes": "Frances Shurack, married 14 de maio de 1939; Divorced., Maureen Forshaw, married 31 de março de 1956",
+   "depois": "Frances Shurack (casados em 14 de maio de 1939; divorciados), Maureen Forshaw (casados em 31 de março de 1956)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cy-endfield",
+   "onde": "l/0",
+   "antes": "que às vezes também trabalhou como escritor, diretor de teatro e inventor.",
+   "depois": "que às vezes também trabalhou como roteirista, diretor de teatro e inventor.",
+   "motivo": "writer"
+  },
+  {
+   "id": "daniel-mann",
+   "onde": "l/1",
+   "antes": "ele dirigiu mais de 31 longas-metragens e foi feito para a televisão. Considerado um verdadeiro \"diretor de ator\", ele dirigiu sete indicados ao Oscar e duas apresentações vencedoras do Tony Award,",
+   "depois": "dirigiu mais de 31 longas-metragens e filmes para a televisão. Considerado um verdadeiro \"diretor de atores\", dirigiu sete atuações indicadas ao Oscar e duas premiadas com o Tony,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "daniel-mann",
+   "onde": "l/2",
+   "antes": "Ele foi indicado para vários prêmios, incluindo dois Palme d'Or, três Directors Guild of America Awards e um Urso de Ouro.",
+   "depois": "Foi indicado a vários prêmios, entre eles duas vezes à Palma de Ouro, três vezes ao prêmio do Directors Guild of America e uma vez ao Urso de Ouro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "daniel-mann",
+   "onde": "f/Cônjuge",
+   "antes": "Mary Kathleen Williams (1948 -?; divorced) Sherry Presnell (1971-?; divorced)",
+   "depois": "Mary Kathleen Williams (1948–?; divorciados), Sherry Presnell (1971–?; divorciados)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/0",
+   "antes": "Demolidores do Oeste é um filme americano ocidental, composto por 12 capítulos, lançado pela Republic Pictures em 1943",
+   "depois": "*Daredevils of the West* é um seriado americano de faroeste em 12 capítulos, lançado pela Republic Pictures em 1943",
+   "motivo": "título inventado; western"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/0",
+   "antes": "através do território fronteiriço. Há semelhanças de estilo com outros seriados da República lançados durante a guerra, como King of the Mounties e The Masked Marvel.",
+   "depois": "pelo território de fronteira. Tem semelhanças de estilo com outros seriados da Republic lançados durante a guerra, como *King of the Mounties* e *The Masked Marvel*.",
+   "motivo": "nome do estúdio"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/0",
+   "antes": "a passagem segura da Companhia Foster Stage",
+   "depois": "a passagem segura das diligências da Foster Stage Company",
+   "motivo": "redação"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/1",
+   "antes": "Ambos atores nativos americanos que interpretaram o companheiro do Lone Ranger, Tonto, Chefe Thunder Cloud (dos seriados de filmes do Lone Ranger dos anos 1930) e Jay Silverheels (do programa de televisão Lone Ranger dos anos 1950) aparecem na sequência em que Kay Aldridge e Eddie Acuff são mantidos reféns por índios.",
+   "depois": "Os dois atores indígenas que interpretaram Tonto, o companheiro do Lone Ranger, Chief Thunder Cloud (nos seriados do Lone Ranger dos anos 1930) e Jay Silverheels (na série de televisão dos anos 1950), aparecem na sequência em que Kay Aldridge e Eddie Acuff são mantidos reféns por indígenas.",
+   "motivo": "redação; falso cognato"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/2",
+   "antes": "simplesmente nunca foi re-lançado nos cinemas, ou lançado em vídeo porque cinco rolos de som do material de arquivo aparentemente desapareceram não muito tempo depois da exposição original da série. A ausência desses rolos pode ser a razão pela qual a Republic Pictures não teve objeção a vender uma impressão incompleta do seriado ao ator caubói William \"Hopalong Cassidy\" Boyd para uso como arquivo de imagens.",
+   "depois": "apenas nunca foi relançada nos cinemas nem em vídeo, porque cinco rolos de som do material de arquivo aparentemente desapareceram pouco depois da exibição original. A falta desses rolos talvez explique por que a Republic Pictures não se opôs a vender uma cópia incompleta do seriado ao ator de faroestes William \"Hopalong Cassidy\" Boyd, para uso como imagens de arquivo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/2",
+   "antes": "cópias de apenas capítulos 2, 4, 5 e 12",
+   "depois": "cópias apenas dos capítulos 2, 4, 5 e 12",
+   "motivo": "redação"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/3",
+   "antes": "pelo Esquadrão Serial do SerialFest 2008 em Newtown",
+   "depois": "pelo grupo The Serial Squadron, no SerialFest 2008, em Newtown",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "daredevils-of-the-west",
+   "onde": "l/4",
+   "antes": "Demolidores do Ocidente, com áudio restaurado e sequências de diálogos perdidos, foi lançado em DVD pelo Esquadrão Serial, uma organização que restaura seriados de filmes clássicos,",
+   "depois": "*Daredevils of the West*, com áudio restaurado e as sequências de diálogo perdidas, foi lançado em DVD pela The Serial Squadron, organização que restaura seriados clássicos do cinema,",
+   "motivo": "título inventado; nome"
+  },
+  {
+   "id": "david-miller",
+   "onde": "l/1",
+   "antes": "\"é o filme mais realizado de David Miller, que dirige com sentimento eloquente pela paisagem e atenção ao personagem.\" Outros acham que o melhor de Miller é seu thriller noir de 1952 e o veículo de Joan Crawford, Sudden Fear, co-estrelado por Jack Palance e Gloria Grahame. Sudden Fear foi indicado para quatro Oscars de Melhor Atriz (Crawford), Melhor Ator (Palance), Melhor Design de Traje e Melhor Cinematografia por Charles Lang, mas foi um fracasso de bilheteria.",
+   "depois": "\"é o filme mais bem realizado de David Miller, que dirige com sentimento eloquente pela paisagem e atenção aos personagens\". Para outros, o melhor de Miller é *Sudden Fear*, thriller noir de 1952 feito para Joan Crawford, com Jack Palance e Gloria Grahame. *Sudden Fear* foi indicado a quatro Oscars: Melhor Atriz (Crawford), Melhor Ator (Palance), Melhor Figurino e Melhor Fotografia (Charles Lang), mas foi um fracasso de bilheteria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/0",
+   "antes": "e o líder de jure pode ser meramente um titular de cargo legal com pouco poder.",
+   "depois": "enquanto o líder de jure pode ser apenas o ocupante legal do cargo, com pouco poder.",
+   "motivo": "redação"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/1",
+   "antes": "Por definição, de fato, \"contraste\" de jure que significa \"conforme definido pela lei\" ou \"como uma questão de lei\".",
+   "depois": "Por definição, de fato contrasta com de jure, que significa \"conforme definido pela lei\" ou \"por força da lei\".",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/1",
+   "antes": "(uma \"regulamentação de fato\" não é uma classificação legal oficialmente prescrita para um tipo de lei em uma jurisdição particular, mas sim, é um conceito sobre lei(s).",
+   "depois": "(\"regulamentação de fato\" não é uma classificação legal oficial de um tipo de lei numa jurisdição, e sim um conceito sobre leis).",
+   "motivo": "parêntese aberto; redação"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/2",
+   "antes": "em que a participação de mercado é tão grande que resulta na organização escolher cumprir implementando um padrão de negócios com relação à lei de fato dada em vez de alterar os padrões entre diferentes jurisdições e mercados",
+   "depois": "a participação de mercado é tão grande que a organização prefere cumprir a regra, adotando um padrão de negócios único, em vez de variar os padrões entre diferentes jurisdições e mercados",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/3",
+   "antes": "uma \"pena não-vida\" que é longa o suficiente para terminar depois que a pessoa condenada provavelmente teria morrido devido à velhice, ou um tempo suficiente para fazer com que a pessoa condenada \"viver a grande maioria de sua vida na prisão antes de sua libertação.\"",
+   "depois": "uma pena que não é de prisão perpétua, mas é longa o bastante para terminar depois que o condenado provavelmente teria morrido de velhice, ou para que ele \"passe a grande maioria de sua vida na prisão antes de ser libertado\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "de-facto-and-de-jure",
+   "onde": "l/4",
+   "antes": "Na lei dos EUA, particularmente depois de Brown v. A diferença entre segregação de fato (que existia por causa de associações voluntárias e bairros) e segregação de jure (que existia por causa das leis locais) tornou-se distinções importantes para fins de reparação judicial.",
+   "depois": "No direito dos EUA, particularmente depois do caso Brown v. Board of Education, a diferença entre segregação de fato (que existia por causa de associações voluntárias e da composição dos bairros) e segregação de jure (que existia por causa de leis locais) tornou-se importante para fins de reparação judicial.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/0",
+   "antes": "ao permitir que uma asp (cobra egípcia) a mordesse, mas de acordo com os escritores da era romana Strabo, Plutarco e Dio Cássio,",
+   "depois": "deixando-se picar por uma áspide (naja egípcia), mas, segundo os escritores da era romana Estrabão, Plutarco e Dião Cássio,",
+   "motivo": "inglês solto; nomes"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/0",
+   "antes": "Alguns acadêmicos supõem que sua rival política romana Otaviano (mais tarde imperador Augusto) a forçou a se matar de uma maneira que ela escolhesse.",
+   "depois": "Alguns estudiosos supõem que seu rival político romano Otaviano (mais tarde imperador Augusto) a forçou a se matar, da maneira que ela escolhesse.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/0",
+   "antes": "fossem enterrados juntos corretamente.",
+   "depois": "fossem devidamente sepultados juntos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/1",
+   "antes": "após a sua perda na Batalha de Actium, em 31 a.C., na Grécia Romana, após o que Otaviano invadiu o Egito e derrotou suas forças. Cometendo suicídio permitiu que ela evitasse a humilhação",
+   "depois": "após a derrota na Batalha de Áccio, em 31 a.C., na Grécia romana; depois disso, Otaviano invadiu o Egito e derrotou suas forças. O suicídio permitiu que ela evitasse a humilhação",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/1",
+   "antes": "Otaviano, herdeiro rival de Júlio César, matou o filho de Cleópatra, Cesarião (também conhecido como Ptolomeu XV) no Egito, mas poupou seus três filhos com Antônio",
+   "depois": "Otaviano mandou matar no Egito o filho de Cleópatra, Cesarião (também conhecido como Ptolomeu XV), herdeiro rival de Júlio César, mas poupou os três filhos dela com Antônio",
+   "motivo": "redação"
+  },
+  {
+   "id": "death-of-cleopatra",
+   "onde": "l/2",
+   "antes": "envolvendo universalmente a mordida de cobra de uma asp. A morte de Cleópatra tem evocado temas",
+   "depois": "sempre com a picada da áspide. A morte de Cleópatra evocou temas",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "death-valley-gunfighter",
+   "onde": "x/0/0",
+   "antes": "Uma carroça de prata rápida a caminho da Mina dos Irmãos da Sorte para Panamint Wells é invadida pela Gangue do Vale da Morte, a terceira remessa a ser roubada em dois meses.",
+   "depois": "Uma carroça carregada de mercúrio, a caminho da mina dos Lucky Brothers para Panamint Wells, é assaltada pela Gangue do Vale da Morte; é a terceira remessa roubada em dois meses.",
+   "motivo": "quicksilver = mercúrio"
+  },
+  {
+   "id": "death-valley-gunfighter",
+   "onde": "x/0/0",
+   "antes": "estão prestes a dizer aos mineiros que seu salário está pronto quando os bandidos chegarem. Quando Les começa a tossir, ele pega um lenço e é baleado e morto. O xerife Keith Ames, que está cortejando a sobrinha dos irmãos Trudy, cujo pai também foi assassinado por bandidos, envia para Rocky Lane",
+   "depois": "estão prestes a dizer aos mineiros que o pagamento está pronto quando os bandidos chegam. Quando Les começa a tossir e pega um lenço, é baleado e morto. O xerife Keith Ames, que corteja Trudy, sobrinha dos irmãos, cujo pai também foi assassinado por bandidos, manda chamar Rocky Lane",
+   "motivo": "redação"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "l/0",
+   "antes": "adaptado de uma tele-interpretação de 1953 que ele também dirigiu.",
+   "depois": "adaptado de um teleteatro de 1953 que ele também dirigira.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "l/0",
+   "antes": "Em 2002, recebeu o prêmio de membro honorário da vida da DGA.",
+   "depois": "Em 2002, recebeu o título de membro honorário vitalício da DGA.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "x/0/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "x/0/0",
+   "antes": "A Festa de Bacharelado (1957), Desejo Sob os Elmos (1958), Mesas Separadas (1958), Meio da Noite (1959), O Escuro no Topo das Escadas (1960), O Forasteiro (1961), Aquele Toque de Mink (1962), Um Encontro de Águias (1963), Querido Coração (1964), Fitzwilly (1967), Sequestrado (1971) e Noite Cruzada (1982).",
+   "depois": "*The Bachelor Party* (1957), *Desire Under the Elms* (1958), *Separate Tables* (1958), *Middle of the Night* (1959), *The Dark at the Top of the Stairs* (1960), *The Outsider* (1961), *That Touch of Mink* (1962), *A Gathering of Eagles* (1963), *Dear Heart* (1964), *Fitzwilly* (1967), *Kidnapped* (1971) e *Night Crossing* (1982).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "delbert-mann",
+   "onde": "x/1/0",
+   "antes": "de 1942 até sua morte pela doença de Alzheimer em 2001.",
+   "depois": "de 1942 até a morte dela, de doença de Alzheimer, em 2001.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "dick-curtis",
+   "onde": "l/0",
+   "antes": "(nascido Richard Dye, 11 de maio de 1902 03 de janeiro de 1952)",
+   "depois": "(nascido Richard Dye; 11 de maio de 1902 – 3 de janeiro de 1952)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "dick-curtis",
+   "onde": "x/1/0",
+   "antes": "onde desempenhou papéis incidentais até 1935. Seus créditos mais familiares são King Kong (em que Curtis é visível como um membro da tripulação a bordo do navio) e a comédia Wheeler e Woolsey The Nitwits (como um policial).",
+   "depois": "onde fez pequenos papéis até 1935. Seus créditos mais conhecidos são *King Kong* (em que aparece como membro da tripulação do navio) e a comédia de Wheeler e Woolsey *The Nitwits* (como policial).",
+   "motivo": "redação"
+  },
+  {
+   "id": "dick-curtis",
+   "onde": "x/2/0",
+   "antes": "Curtis permaneceu ativo em filmes teatrais no início dos anos 1950. Por esta altura ele abandonou seu bigode cinza para um olhar limpo (como em 1951, serial Government Agents vs. Phantom Legion).",
+   "depois": "Curtis continuou ativo no cinema no início dos anos 1950. Nessa época, tirou o bigode grisalho e passou a aparecer de rosto limpo (como no seriado de 1951 *Government Agents vs. Phantom Legion*).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dio-chrysostom",
+   "onde": "t",
+   "antes": "Dio Crisóstomo",
+   "depois": "Dião Crisóstomo",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "dio-chrysostom",
+   "onde": "l/0",
+   "antes": "Dio Crisóstomo (Dion Chrysostomos), Dio de Prusa ou Cocceianus Dio (40 – 115 d.C.), foi um orador grego, escritor, filósofo e historiador do Império Romano no século I dC. Oitenta de seus Discursos (ou Orações;) são existentes, bem como algumas cartas, um ensaio simulado Encomium on Hair, e alguns outros fragmentos. Seu apelido Chrysostom vem do grego, que significa literalmente \"boca de ouro\".",
+   "depois": "Dião Crisóstomo (Dion Chrysostomos), Dião de Prusa ou Cocceiano Dião (40 – 115 d.C.), foi um orador, escritor, filósofo e historiador grego do Império Romano no século 1 d.C. Chegaram até nós oitenta de seus *Discursos* (ou *Orações*), algumas cartas, um elogio burlesco do cabelo e alguns outros fragmentos. Seu apelido, Crisóstomo, vem do grego e significa literalmente \"boca de ouro\".",
+   "motivo": "parênteses; inglês solto; nomes"
+  },
+  {
+   "id": "dio-chrysostom",
+   "onde": "x/0/0",
+   "antes": "Seu pai, Pasicrates, parece ter dado muito cuidado com a educação de seu filho Dio. No início, ele morava em Prusa",
+   "depois": "Seu pai, Pasícrates, parece ter cuidado muito da educação do filho. No início, Dião morava em Prusa",
+   "motivo": "redação"
+  },
+  {
+   "id": "dio-chrysostom",
+   "onde": "x/0/0",
+   "antes": "parecem ter tido o maior charme para ele, particularmente o estoicismo de Musonius Rufus.",
+   "depois": "parecem tê-lo atraído mais, particularmente o estoicismo de Musônio Rufo.",
+   "motivo": "redação; nome"
+  },
+  {
+   "id": "donald-sutherland",
+   "onde": "l/0",
+   "antes": "incluindo um Emmy Primetime e dois Globo de Ouro, bem como uma indicação ao BAFTA Award. Considerado um dos melhores atores nunca nomeados para um Oscar,",
+   "depois": "incluindo um Emmy Primetime e dois Globos de Ouro, além de uma indicação ao BAFTA. Considerado um dos melhores atores jamais indicados ao Oscar,",
+   "motivo": "redação"
+  },
+  {
+   "id": "donald-sutherland",
+   "onde": "l/1",
+   "antes": "M * A * S * H (1970); e Kelly's Heroes (1970). Ele se estabeleceu com papéis principais em Klute (1971), Don't Look Now (1973), O Dia do Locust (1975), 1900 (1976), Casanova de Fellini (1976), Invasão dos Separadores do Corpo (1978), Pessoas Ordinárias (1980), Olho da Agulha (1981), Uma Temporada Branca Seca (1989), Seis Graus de Separação (1993), Sem Limites (1998), Cowboys Espaciais (2000) e papéis de apoio em Animal House (1998).",
+   "depois": "*M*A*S*H* (1970) e *Kelly's Heroes* (1970). Firmou-se com papéis principais em *Klute* (1971), *Don't Look Now* (1973), *The Day of the Locust* (1975), *1900* (1976), *Casanova de Fellini* (1976), *Invasion of the Body Snatchers* (1978), *Ordinary People* (1980), *Eye of the Needle* (1981), *A Dry White Season* (1989), *Six Degrees of Separation* (1993), *Without Limits* (1998) e *Space Cowboys* (2000), e com papéis coadjuvantes em *Animal House* (1978).",
+   "motivo": "títulos inventados; ano errado (base en e LoC/RogerEbert: 1978)"
+  },
+  {
+   "id": "donald-sutherland",
+   "onde": "l/3",
+   "antes": "criado para Companion (CC) em 2019, introduzido na Calçada da Fama do Canadá em 2000 e na Calçada da Fama de Hollywood em 2011. Ele é o pai de Kiefer, Rossif, e Angus Sutherland, todos atores.",
+   "depois": "promovido a Companheiro (CC) em 2019 e incluído na Calçada da Fama do Canadá em 2000 e na Calçada da Fama de Hollywood em 2011. Era pai de Kiefer, Rossif e Angus Sutherland, todos atores.",
+   "motivo": "inglês solto; tempo verbal"
+  },
+  {
+   "id": "donald-sutherland",
+   "onde": "f/Obras notáveis",
+   "antes": "Filmografia",
+   "depois": "",
+   "motivo": "lixo de ficha"
+  },
+  {
+   "id": "dont-look-back",
+   "onde": "l/0",
+   "antes": "Look Back é um documentário",
+   "depois": "Dont Look Back é um documentário",
+   "motivo": "título cortado"
+  },
+  {
+   "id": "dont-look-back",
+   "onde": "l/1",
+   "antes": "como sendo considerado \"cultural, histórico ou esteticamente significativo\". Em uma pesquisa de 2014 da Sight & Sound, críticos de cinema votaram Dont Look Back o nono melhor",
+   "depois": "por ser considerado \"cultural, histórico ou esteticamente significativo\". Em uma enquete de 2014 da revista Sight & Sound, críticos de cinema elegeram Dont Look Back o nono melhor",
+   "motivo": "redação"
+  },
+  {
+   "id": "dont-look-back",
+   "onde": "x/0/0",
+   "antes": "exibindo e descartando uma série de cartões de sinalização",
+   "depois": "mostrando e descartando uma série de cartazes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dont-look-back",
+   "onde": "x/0/0",
+   "antes": "Allen Ginsberg aparece no fundo, tendo uma discussão com o gerente de estrada de Dylan Bob Neuwirth.",
+   "depois": "Allen Ginsberg aparece ao fundo, conversando com Bob Neuwirth, o assistente de turnê de Dylan.",
+   "motivo": "road manager"
+  },
+  {
+   "id": "dont-look-back",
+   "onde": "x/1/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "x/0/0",
+   "antes": "Nascido e criado em Roswell",
+   "depois": "Nascida e criada em Roswell",
+   "motivo": "gênero"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "x/0/1",
+   "antes": "o que a levou a fazer um teste de tela.",
+   "depois": "o que lhe valeu um teste para o cinema.",
+   "motivo": "screen test"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "x/1/0",
+   "antes": "para seguir uma carreira de ator. Primeiro trabalhando como dançarina vaudeville,",
+   "depois": "para seguir carreira de atriz. Depois de trabalhar primeiro como dançarina de vaudeville,",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "x/1/0",
+   "antes": "ela fez uma transição bem sucedida para filmes falantes.",
+   "depois": "fez com sucesso a transição para o cinema falado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "x/2/0",
+   "antes": "Hill se aposentou e casou com o ator",
+   "depois": "Hill deixou a carreira e se casou com o ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "doris-hill",
+   "onde": "f/Cônjuge",
+   "antes": "George L. Derrick (1932–1933, divorce) Monte Brice (unknown)",
+   "depois": "George L. Derrick (1932–1933, divórcio), Monte Brice",
+   "motivo": "inglês solto"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "compulsion",
+  "concordia-mythology",
+  "constance-cummings",
+  "constantine-iii-western-roman-emperor",
+  "corinne-calvet",
+  "cover-art",
+  "creature-from-the-haunted-sea",
+  "crime-in-the-streets",
+  "crystal-palace-dinosaurs",
+  "cueva-de-las-manos",
+  "curia-julia",
+  "cy-endfield",
+  "daniel-mann",
+  "daredevils-of-the-west",
+  "david-howard",
+  "david-miller",
+  "de-facto-and-de-jure",
+  "death-of-cleopatra",
+  "death-valley-gunfighter",
+  "delbert-mann",
+  "dick-curtis",
+  "dio-chrysostom",
+  "donald-sutherland",
+  "dont-look-back",
+  "doris-hill"
+ ]
+}

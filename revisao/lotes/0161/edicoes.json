@@ -1,0 +1,774 @@
+{
+ "edicoes": [
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "l/0",
+   "antes": "(Paris, 2 de agosto de 1834 Paris, 4 de outubro de 1904)",
+   "depois": "(Colmar, 2 de agosto de 1834 – Paris, 4 de outubro de 1904)",
+   "motivo": "local de nascimento errado (Colmar, como na ficha e na seção) e travessão"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "l/0",
+   "antes": "Sua construção foi iniciada por Viollet-le-Duc, famoso por sua restauração dos marcos medievais mais proeminentes da França, até sua morte e depois completado por Gustave Eiffel.",
+   "depois": "Sua construção foi iniciada por Viollet-le-Duc, famoso pela restauração dos mais importantes monumentos medievais da França, e, após a morte dele, concluída por Gustave Eiffel.",
+   "motivo": "frase truncada/confusa"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "l/1",
+   "antes": "resistência heróica da cidade de Belfort durante o cerco de 1870 a 1871. Suas pinturas raras são geralmente assinadas sob o pseudônimo de",
+   "depois": "resistência heroica da cidade de Belfort durante o cerco de 1870 a 1871. Suas raras pinturas costumam ser assinadas com o pseudônimo de",
+   "motivo": "ortografia e redação"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "x/0/0",
+   "antes": "Ele nasceu de uma família de herança protestante da Alsácia, com seu nome de família adotado de Barthold.",
+   "depois": "Vinha de uma família alsaciana de tradição protestante; o sobrenome era uma adaptação de Barthold.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "x/0/0",
+   "antes": "era o mais novo de seus quatro filhos, e um dos dois únicos a sobreviver à infância, junto com o irmão mais velho",
+   "depois": "era o caçula dos quatro filhos do casal e um dos dois únicos que sobreviveram à infância, junto com o irmão mais velho",
+   "motivo": "redação"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "x/1/0",
+   "antes": "Em 1853, Bartholdi apresentou um grupo escultural com tema de Bom Samaritano ao Salão de Paris de 1853.",
+   "depois": "Em 1853, Bartholdi apresentou ao Salão de Paris um grupo escultórico sobre o tema do Bom Samaritano.",
+   "motivo": "redação e repetição"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "x/1/0",
+   "antes": "Dois anos depois de sua estreia no Salon,",
+   "depois": "Dois anos depois de sua estreia no Salão,",
+   "motivo": "inglês/francês solto"
+  },
+  {
+   "id": "frederic-auguste-bartholdi",
+   "onde": "x/1/0",
+   "antes": "viajou no Iêmen e no Egito",
+   "depois": "viajou pelo Iêmen e pelo Egito",
+   "motivo": "regência"
+  },
+  {
+   "id": "funny-face",
+   "onde": "l/0",
+   "antes": "é um filme de 1957 de comédia romântica musical americano dirigido por Stanley Donen e escrito por Leonard Gershe, contendo várias músicas de George e Ira Gershwin.",
+   "depois": "é um filme musical americano de comédia romântica, de 1957, dirigido por Stanley Donen e escrito por Leonard Gershe, com várias canções de George e Ira Gershwin.",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "funny-face",
+   "onde": "l/0",
+   "antes": "apenas quatro das músicas do musical estão incluídas",
+   "depois": "apenas quatro canções do musical foram aproveitadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "funny-face",
+   "onde": "x/0/0",
+   "antes": "Maggie Prescott, editora de revistas de moda e editora da revista Quality,",
+   "depois": "Maggie Prescott, editora da revista de moda Quality,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "funny-face",
+   "onde": "x/0/0",
+   "antes": "querem modelos que possam \"pensar tão bem quanto parecem\". Os dois fazem um brainstorm e têm a ideia",
+   "depois": "querem modelos que sejam \"tão inteligentes quanto bonitas\". Os dois têm a ideia",
+   "motivo": "tradução literal e anglicismo"
+  },
+  {
+   "id": "funny-face",
+   "onde": "x/1/0",
+   "antes": "e apenas quatro das músicas permanecem.",
+   "depois": "e apenas quatro das canções foram mantidas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "funny-face",
+   "onde": "f/Música",
+   "antes": "Adolph Deutsch, Songs:, George Gershwin, Ira Gershwin, Roger Edens",
+   "depois": "Adolph Deutsch; canções: George Gershwin, Ira Gershwin, Roger Edens",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "l/0",
+   "antes": "é um filme da Republic Pictures. É digno de nota entre os seriados de aventura como contendo um número incomumente alto de lutas, todos encenados pelo diretor William Witney e uma equipe de dublês.",
+   "depois": "é um seriado de cinema da Republic Pictures. Destaca-se entre os seriados de aventura pelo número incomumente alto de lutas, todas coreografadas pelo diretor William Witney e por uma equipe de dublês.",
+   "motivo": "é um seriado (film serial); concordância e redação"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "l/1",
+   "antes": "Ele realmente saiu antes das filmagens estarem completas. Também vê o retorno da esposa de Witney, Maxine Doyle, para atuar pela primeira vez desde que se conheceram no set de um seriado anterior, S. O. S. Guarda Costeira (1937).",
+   "depois": "Na verdade, ele partiu antes do fim das filmagens. O seriado também marca a volta da esposa de Witney, Maxine Doyle, à atuação pela primeira vez desde que os dois se conheceram no set de um seriado anterior, S.O.S. Coast Guard (1937).",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "x/0/0",
+   "antes": "se infiltram nas fronteiras dos Estados Unidos",
+   "depois": "se infiltram nos Estados Unidos",
+   "motivo": "redação"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "x/1/0",
+   "antes": "embora a equipe de produção preferiu ter um personagem não-costumado.",
+   "depois": "embora a equipe de produção preferisse um protagonista sem fantasia de super-herói.",
+   "motivo": "non-costumed; termo sem sentido"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "f/Direção",
+   "antes": "Spencer Gordon Bennet William Witney William J O'Sullivan",
+   "depois": "Spencer Gordon Bennet, William Witney, William J. O'Sullivan",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "f/Elenco",
+   "antes": "Rod Cameron Roland Got Constance Worth Nino Pipitone Noel Cravat George J. Lewis",
+   "depois": "Rod Cameron, Roland Got, Constance Worth, Nino Pipitone, Noel Cravat, George J. Lewis",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "g-men-vs-the-black-dragon",
+   "onde": "f/Duração",
+   "antes": "243 minutos (serial) 100 minutos (TV)",
+   "depois": "243 minutos (seriado); 100 minutos (TV)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gaucho-serenade",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que vai contra um grupo de empresários que conspiram para sequestrar o filho de um ex-parceiro para que ele não deteste contra eles.",
+   "depois": "o filme é sobre um caubói cantor que enfrenta um grupo de empresários que tramam sequestrar o filho de um ex-sócio para impedir que ele testemunhe contra eles.",
+   "motivo": "testify = testemunhar; tradução literal"
+  },
+  {
+   "id": "gaucho-serenade",
+   "onde": "x/0/0",
+   "antes": "saem de Nova York para a Califórnia com seu carro e cavalo. Ao longo do caminho, eles descobrem que o jovem Ronnie Willoughby (Clifford Severn), um estudante de Londres, acidentalmente se escondeu em seu carro.",
+   "depois": "partem de Nova York rumo à Califórnia de carro, levando o cavalo. No caminho, descobrem que o jovem Ronnie Willoughby (Clifford Severn), um estudante de Londres, entrou por engano no carro deles.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gaucho-serenade",
+   "onde": "x/0/0",
+   "antes": "acreditando que eram Jenkins e Carter, enviados por seu pai para levá-lo ao \"ranch\" de seu pai na Califórnia.",
+   "depois": "acreditando que os dois eram Jenkins e Carter, enviados pelo pai para levá-lo ao rancho dele na Califórnia.",
+   "motivo": "inglês solto e repetição"
+  },
+  {
+   "id": "gene-nelson",
+   "onde": "x/0/0",
+   "antes": "Ele foi inspirado a se tornar um dançarino durante sua infância, assistindo Fred Astaire em filmes.",
+   "depois": "Na infância, decidiu tornar-se dançarino ao ver Fred Astaire no cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gene-nelson",
+   "onde": "x/1/0",
+   "antes": "Sua performance ganhou um prêmio mundial de teatro.",
+   "depois": "Seu desempenho lhe valeu um Theatre World Award.",
+   "motivo": "nome do prêmio traduzido literalmente"
+  },
+  {
+   "id": "gene-nelson",
+   "onde": "x/1/0",
+   "antes": "O parceiro de dança profissional de Nelson",
+   "depois": "A parceira de dança profissional de Nelson",
+   "motivo": "gênero"
+  },
+  {
+   "id": "genevieve-tobin",
+   "onde": "x/0/0",
+   "antes": "e foi educado em Paris.",
+   "depois": "e foi educada em Paris.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "genevieve-tobin",
+   "onde": "x/1/0",
+   "antes": "formou um duplo ato com sua irmã Vivian",
+   "depois": "formou uma dupla com a irmã Vivian",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "l/0",
+   "antes": "Gentile da Fabriano (é 1427) foi um pintor italiano conhecido por sua participação no estilo pictórico gótico internacional.",
+   "depois": "Gentile da Fabriano (c. 1370 – 1427) foi um pintor italiano conhecido por sua atuação no estilo gótico internacional.",
+   "motivo": "lixo '(é'; data de nascimento como na ficha"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "l/1",
+   "antes": "e a fuga para o Egito.",
+   "depois": "e a Fuga para o Egito.",
+   "motivo": "título de obra"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "l/1",
+   "antes": "Ele se tornou altamente influente em outros pintores em Florença,",
+   "depois": "Tornou-se muito influente entre outros pintores de Florença,",
+   "motivo": "regência"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "x/0/0",
+   "antes": "íA vida primitiva em Fabriano (c. 1370-1400)é Gentile (di Niccolò di Massio) da Fabriano nasceu por volta de 1370 em ou perto de Fabriano, na Marche.",
+   "depois": "Gentile (di Niccolò di Massio) da Fabriano nasceu por volta de 1370 em Fabriano, nas Marcas, ou perto dali.",
+   "motivo": "lixo (título de seção grudado) e redação"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "x/0/0",
+   "antes": "No entanto, grande parte da vida dos gentios permanece indocumentada.",
+   "depois": "No entanto, grande parte da vida de Gentile continua sem documentação.",
+   "motivo": "nome próprio traduzido como 'gentios'"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "x/0/0",
+   "antes": "uma Madonna e uma Criança (c. 1395400, agora em Berlim)",
+   "depois": "uma Virgem com o Menino (c. 1395–1400, hoje em Berlim)",
+   "motivo": "tradução literal e data grudada"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "x/0/1",
+   "antes": "uma pintura de Madonna com as Crianças, juntamente com os santos Clara e Francis (agora nos Museus Cívicos Pavia) e alguns afrescos representando senhoras em uma sala do Castelo de Visconti.",
+   "depois": "uma pintura da Virgem com o Menino entre santa Clara e são Francisco (hoje nos Museus Cívicos de Pavia) e alguns afrescos representando damas em uma sala do Castelo Visconti.",
+   "motivo": "tradução literal e nome em inglês"
+  },
+  {
+   "id": "gentile-da-fabriano",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "l/0",
+   "antes": "foi um cineasta, escritor, editor e ator americano e canadense. Considerado como um influente pioneiro",
+   "depois": "foi um cineasta, roteirista, montador e ator americano e canadense. Considerado um pioneiro influente",
+   "motivo": "editor = montador (cinema)"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "l/1",
+   "antes": "são amplamente considerados como um dos melhores e mais influentes filmes de terror já feitos, e foram os principais contribuintes para a imagem cultural moderna do zumbi.",
+   "depois": "são amplamente considerados alguns dos melhores e mais influentes filmes de terror já feitos e foram decisivos para a imagem moderna do zumbi na cultura.",
+   "motivo": "concordância e redação"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "l/2",
+   "antes": "Os Crazies (1973)",
+   "depois": "The Crazies (1973)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "l/2",
+   "antes": "são considerados obras de culto menores, assim como sua série de televisão de antologia Tales from the Darkside (1983-1988). Seus empreendimentos fora do horror incluem o filme de drama feminista",
+   "depois": "são considerados clássicos cult menores, assim como sua série de antologia para a televisão Tales from the Darkside (1983-1988). Fora do terror, seus trabalhos incluem o drama feminista",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, roteirista, editor, ator",
+   "depois": "Diretor de cinema, roteirista, montador, ator",
+   "motivo": "editor = montador"
+  },
+  {
+   "id": "george-a-romero",
+   "onde": "f/Conhecido por",
+   "antes": "Filmes baseados em um apocalipse zumbi imaginado",
+   "depois": "Filmes sobre um apocalipse zumbi",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-b-seitz",
+   "onde": "l/0",
+   "antes": "Ele era conhecido por seus roteiros de séries de ação, como Os perigos de Pauline (1914) e Os exploradores de Elaine (1914). Ele também dirigiu vários filmes de comédia de Andy Hardy.",
+   "depois": "Ele era conhecido por seus roteiros de seriados de ação, como The Perils of Pauline (1914) e The Exploits of Elaine (1914). Também dirigiu várias comédias da série Andy Hardy.",
+   "motivo": "títulos traduzidos errado (exploits ≠ exploradores)"
+  },
+  {
+   "id": "george-b-seitz",
+   "onde": "l/1",
+   "antes": "e também escreveu ficção para revistas de celulose \"up-market\", como Adventure e People's Magazine.",
+   "depois": "e também escreveu ficção para revistas pulp mais sofisticadas, como Adventure e People's Magazine.",
+   "motivo": "pulp traduzido como celulose; inglês solto"
+  },
+  {
+   "id": "george-b-seitz",
+   "onde": "l/2",
+   "antes": "quando muitos outros estúdios de cinema na indústria cinematográfica americana foram baseados lá. Ele foi o diretor de mais de cem filmes, o escritor de mais de trinta roteiros, e um ator em sete filmes.",
+   "depois": "quando muitos estúdios da indústria cinematográfica americana ficavam ali. Dirigiu mais de cem filmes, escreveu mais de trinta roteiros e atuou em sete filmes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-b-seitz",
+   "onde": "l/2",
+   "antes": "Embora conhecessem o diretor de fotografia John F. Seitz, eles não eram parentes. Ele era o pai de George B. Seitz Jr., que era um escritor / diretor ativo",
+   "depois": "Ele conhecia o diretor de fotografia John F. Seitz, mas os dois não eram parentes. Foi pai de George B. Seitz Jr., roteirista e diretor ativo",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-beban",
+   "onde": "l/0",
+   "antes": "Beban começou como uma criança performer em São Francisco, Califórnia, e tornou-se um vaudevillian bem conhecido e ator de palco",
+   "depois": "Beban começou como artista mirim em São Francisco, Califórnia, e tornou-se um conhecido artista de vaudeville e ator de teatro",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "george-beban",
+   "onde": "l/0",
+   "antes": "incluindo seus papéis principais na peça O Sinal da Rosa e o filme mudo de 1915 O Italiano. Embora fortemente associado com seus papéis imigrantes italianos, Beban nasceu em São Francisco, não podia falar uma palavra de italiano [não é provável: na Dalmácia o italiano era amplamente falado, o nome de seu pai - Rocco - é de fato italiano, e Telegraph Hill era uma área italiana de São Francisco], e era filho de pais da Dalmácia (na Croácia moderna) e da Irlanda.",
+   "depois": "incluindo os papéis principais na peça The Sign of the Rose e no filme mudo de 1915 The Italian. Embora muito associado a esses papéis de imigrante italiano, Beban nasceu em São Francisco, não falava uma palavra de italiano e era filho de pais vindos da Dalmácia (na atual Croácia) e da Irlanda.",
+   "motivo": "títulos inventados; nota editorial entre colchetes (lixo)"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "l/0",
+   "antes": "foi um ator de cinema americano e cantor talentoso no início do século XX.",
+   "depois": "foi um ator de cinema e talentoso cantor americano do início do século 20.",
+   "motivo": "redação; século em arábicos"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "x/0/h",
+   "antes": "Início da vida, serviço da Primeira Guerra Mundial",
+   "depois": "Primeiros anos e serviço na Primeira Guerra Mundial",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "x/0/0",
+   "antes": "onde correu, e depois frequentou o Instituto de Artes Musicais, o nome original para o que acabaria por se tornar Juilliard School. Houston recebeu dois graus, um em voz, e um para ensinar música.",
+   "depois": "onde praticou atletismo, e depois o Instituto de Artes Musicais, nome original da futura Juilliard School. Houston obteve dois diplomas, um em canto e outro em ensino de música.",
+   "motivo": "tradução literal (ran track; degrees; voice)"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "x/1/0",
+   "antes": "O Sobrinho de Vidro Veneziano (1931)",
+   "depois": "The Venetian Glass Nephew (1931)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "x/2/0",
+   "antes": "Houston planejava voltar aos seus interesses de canto, mas morreu inesperadamente em 12 de novembro de 1944. Depois de um ensaio de um filme, Houston tomou algumas bebidas e desmaiou de um ataque cardíaco. A polícia, achando que ele estava bêbado, o depositou no tanque bêbado. Ele morreu no tanque bêbado ou a caminho do hospital.",
+   "depois": "Houston planejava voltar a dedicar-se ao canto, mas morreu inesperadamente em 12 de novembro de 1944. Depois do ensaio de um filme, tomou alguns drinques e desmaiou, vítima de um ataque cardíaco. A polícia, achando que ele estava bêbado, o pôs numa cela para embriagados. Ele morreu ali ou a caminho do hospital.",
+   "motivo": "drunk tank traduzido literalmente"
+  },
+  {
+   "id": "george-f-houston",
+   "onde": "f/Ocupação",
+   "antes": "Filme, ator de teatro",
+   "depois": "Ator de cinema e de teatro",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "george-k-arthur",
+   "onde": "l/0",
+   "antes": "é mais conhecido como a metade diminuta da equipe de comédia de Dane & Arthur.",
+   "depois": "é mais conhecido como a metade baixinha da dupla cômica Dane & Arthur.",
+   "motivo": "redação"
+  },
+  {
+   "id": "george-k-arthur",
+   "onde": "x/0/0",
+   "antes": "decidiu que o 5'6\" Arthur faria uma boa folha para o ator Karl Dane. O primeiro longa-metragem de Dane & Arthur foi Rookies (1927), e a equipe fez uma série de características econômicas e bem recebidas até o final da era do cinema mudo.",
+   "depois": "decidiu que Arthur, com seu 1,68 m, seria um bom contraponto para o ator Karl Dane. O primeiro longa-metragem de Dane & Arthur foi Rookies (1927), e a dupla fez uma série de longas baratos e bem recebidos até o fim da era do cinema mudo.",
+   "motivo": "foil/features traduzidos literalmente; medida em pés"
+  },
+  {
+   "id": "george-o-hara",
+   "onde": "x/0/0",
+   "antes": "começou sua carreira de ator sob contrato como intérprete do diretor Mack Sennett. Sennett ficou encantado com o belo ator jovem e com fissuras e viu O'Hara como um ídolo matinê potencialmente popular.",
+   "depois": "começou a carreira de ator contratado pelo diretor Mack Sennett. Sennett ficou encantado com o belo jovem ator e viu em O'Hara um potencial ídolo das matinês.",
+   "motivo": "tradução literal; 'com fissuras' sem sentido"
+  },
+  {
+   "id": "george-o-hara",
+   "onde": "x/0/0",
+   "antes": "Love, Honor, e Behave,",
+   "depois": "Love, Honor and Behave,",
+   "motivo": "título original meio traduzido"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "l/0",
+   "antes": "eventualmente recebendo o apelido italiano",
+   "depois": "o que acabou lhe valendo o apelido italiano",
+   "motivo": "falso cognato 'eventualmente'"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "x/0/0",
+   "antes": "e foi treinado sob seu pai, e depois sob Abraham Bloemaert.",
+   "depois": "e foi aluno do pai e, depois, de Abraham Bloemaert.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "x/1/0",
+   "antes": "onde foi registrado pela primeira vez em 1616. Ele era um dos artistas de Utrecht que foi para Roma por volta dessa época, todos os quais estavam profundamente influenciados pela arte recente que encontraram lá. Eles foram chamados de Utrecht Caravaggisti. Os outros três eram Dirk van Baburen, Hendrick ter Bruggen e Jan van Bijlert.",
+   "depois": "onde sua presença é registrada pela primeira vez em 1616. Ele foi um dos artistas de Utrecht que foram para Roma nessa época, todos profundamente influenciados pela arte recente que encontraram lá. Ficaram conhecidos como caravaggistas de Utrecht. Os outros três eram Dirck van Baburen, Hendrick ter Brugghen e Jan van Bijlert.",
+   "motivo": "redação; nomes como no lead"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "x/1/0",
+   "antes": "garantindo importantes comissões para ele em San Silvestro Della Mariro, Montecompatri, e em Santa Maria della Vittoria, Roma.",
+   "depois": "obtendo para ele importantes encomendas em San Silvestro, em Montecompatri, e em Santa Maria della Vittoria, em Roma.",
+   "motivo": "falso cognato 'comissões'; resto sem sentido"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "f/Obras notáveis",
+   "antes": "O Matchmaker",
+   "depois": "A Alcoviteira",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gerard-van-honthorst",
+   "onde": "f/Movimento",
+   "antes": "Utrecht Caravaggism Classicismo",
+   "depois": "Caravaggismo de Utrecht, classicismo",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gerousia",
+   "onde": "l/0",
+   "antes": "A Gerousia (é; também chamada de Senado Espartano)",
+   "depois": "A Gerousia (também chamada de Senado Espartano)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "gerousia",
+   "onde": "l/0",
+   "antes": "chamados gerotes (é, singular: é, geran). Os gerontes tinham que ter pelo menos sessenta anos de idade, foram eleitos por aclamação, e ocuparam o cargo para toda a vida. Após o período clássico, sua filiação, idade mínima e posse foram reduzidas.",
+   "depois": "chamados gerontes (singular: geron). Os gerontes tinham de ter pelo menos sessenta anos de idade, eram eleitos por aclamação e ocupavam o cargo por toda a vida. Após o período clássico, o número de membros, a idade mínima e a duração do mandato foram reduzidos.",
+   "motivo": "lixo, grafia e tradução literal"
+  },
+  {
+   "id": "gerousia",
+   "onde": "x/0/0",
+   "antes": "foi dividido entre três corpos deliberativos, a Gerousia, o Ephorate e a Assembleia. Embora o poder relativo e a importância da Gerousia em relação a esses outros dois corpos",
+   "depois": "era dividido entre três órgãos deliberativos: a Gerousia, o eforato e a Assembleia. Embora o poder e a importância da Gerousia em relação a esses outros dois órgãos",
+   "motivo": "inglês solto e redação"
+  },
+  {
+   "id": "gerousia",
+   "onde": "x/0/0",
+   "antes": "dentro de uma sociedade espartano que concedia grande respeito à velhice, e dentro da Gerousia, os votos do geron \"comum\" carregavam tanto peso quanto o de cada um dos reis.",
+   "depois": "numa sociedade espartana que tinha grande respeito pela velhice; e, dentro da Gerousia, o voto de um geron \"comum\" tinha tanto peso quanto o de cada um dos reis.",
+   "motivo": "concordância e redação"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "l/0",
+   "antes": "é um filme de terror de comédia americano de 1943 e o décimo quarto filme da série East Side Kids, dirigido por William Beaudine. A imagem é estrelada pelo ícone do filme de terror Bela Lugosi e Ava Gardner em um de seus primeiros papéis.",
+   "depois": "é uma comédia de terror americana de 1943, o décimo quarto filme da série East Side Kids, dirigida por William Beaudine. O elenco traz o ícone do cinema de terror Bela Lugosi e Ava Gardner, em um de seus primeiros papéis.",
+   "motivo": "tradução literal (picture = filme)"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "x/0/0",
+   "antes": "Quando a irmã de Glimipy, Betty,",
+   "depois": "Quando a irmã de Glimpy, Betty,",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "x/0/0",
+   "antes": "uma versão coral de \"Beba para mim apenas com seus olhos\". Scruno, Stash e Benny fornecem uma peça central floral - uma coroa funerária roubada.",
+   "depois": "uma versão coral de \"Drink to Me Only with Thine Eyes\". Scruno, Stash e Benny providenciam um arranjo de flores para a festa: uma coroa funerária roubada.",
+   "motivo": "título de canção traduzido literalmente; redação"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "x/0/0",
+   "antes": "uma falsa queixa de que uma gangue notória ameaça romper o processo.",
+   "depois": "uma denúncia falsa de que uma gangue famosa ameaça interromper a cerimônia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "x/0/0",
+   "antes": "Sem o conhecimento de todos, porém, está sendo secretamente usado por um anel de espionagem nazista. O líder deles é Emil, e ele está furioso. A nova casa de Jack será necessária para futuras atividades, pois ambas as casas estão conectadas por túneis secretos.",
+   "depois": "Sem que ninguém saiba, porém, a casa assombrada está sendo usada secretamente por uma rede de espionagem nazista. O líder do grupo, Emil, fica furioso: eles vão precisar da nova casa de Jack para atividades futuras, pois as duas casas são ligadas por túneis secretos.",
+   "motivo": "ring = rede; sujeito ausente"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "f/Produção",
+   "antes": "Jack Dietz (producer) Sam Katzman (producer) Barney A. Sarecky (associate producer)",
+   "depois": "Jack Dietz, Sam Katzman (produtores); Barney A. Sarecky (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "f/Elenco",
+   "antes": "Leo Gorcey Huntz Hall Bela Lugosi Ava Gardner",
+   "depois": "Leo Gorcey, Huntz Hall, Bela Lugosi, Ava Gardner",
+   "motivo": "separar nomes"
+  },
+  {
+   "id": "ghosts-on-the-loose",
+   "onde": "f/Duração",
+   "antes": "67 minutos (DVD) 65 minutos (comprimento do direito autoral)",
+   "depois": "67 minutos (DVD); 65 minutos (no registro de direitos autorais)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "giambologna",
+   "onde": "l/0",
+   "antes": "foi o último escultor renascentista italiano significativo, com uma grande oficina produzindo grandes e pequenas obras em bronze e mármore",
+   "depois": "foi o último escultor de destaque do Renascimento italiano; mantinha uma grande oficina que produzia obras grandes e pequenas em bronze e mármore",
+   "motivo": "redação"
+  },
+  {
+   "id": "giambologna",
+   "onde": "x/0/0",
+   "antes": "deu a Giambologna sua primeira grande comissão,",
+   "depois": "deu a Giambologna sua primeira grande encomenda,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "giambologna",
+   "onde": "x/1/0",
+   "antes": "Giambologna ficou conhecida por um bom senso de ação e movimento, e um acabamento superficial refinado e diferenciado.",
+   "depois": "Giambologna ficou conhecido pelo apurado senso de ação e movimento e pelo acabamento refinado e variado das superfícies.",
+   "motivo": "gênero e redação"
+  },
+  {
+   "id": "giambologna",
+   "onde": "x/1/1",
+   "antes": "Entre suas obras célebres estão o Mercúrio em Vôo, montado em um pé, apoiado por um zephyr.",
+   "depois": "Entre suas obras célebres está o Mercúrio voador, equilibrado num só pé, apoiado sobre uma figura de Zéfiro, o vento.",
+   "motivo": "inglês solto, ortografia e concordância"
+  },
+  {
+   "id": "gino-corrado",
+   "onde": "l/0",
+   "antes": "quase sempre em pequenos papéis como ator.",
+   "depois": "quase sempre em pequenos papéis.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "gino-corrado",
+   "onde": "x/0/0",
+   "antes": "Corrado morreu na Casa de Campo de Cinema e Televisão em Woodland Hills, Califórnia, em 23 de dezembro de 1982, aos 89 anos. Sua sepultura está localizada no Cemitério do Parque Memorial Valhalla, e seu epitáfio de lápide está gravado com a imagem de Corrado do clássico Três Patetas, Micro-Phonies, com a inscrição, \"Forever On The Screen - Forever In Our Hearts\".",
+   "depois": "Corrado morreu na Motion Picture & Television Country House, casa de repouso para profissionais do cinema e da televisão em Woodland Hills, Califórnia, em 23 de dezembro de 1982, aos 89 anos. Está sepultado no cemitério Valhalla Memorial Park, e sua lápide traz gravada uma imagem dele no clássico dos Três Patetas Micro-Phonies, com a inscrição \"Forever On The Screen - Forever In Our Hearts\" (\"Para sempre na tela – para sempre em nossos corações\").",
+   "motivo": "nomes próprios traduzidos literalmente; redação"
+  },
+  {
+   "id": "giorgio-de-chirico",
+   "onde": "l/0",
+   "antes": "(Grécia, 10 de julho de 1888 Roma, 20 de novembro de 1978) foi um artista e escritor greco-italiano nascido em Volos, Grécia. Nos anos anteriores à Primeira Guerra Mundial, ele fundou o movimento artístico, que influenciou",
+   "depois": "(Volos, Grécia, 10 de julho de 1888 – Roma, 20 de novembro de 1978) foi um artista e escritor greco-italiano. Nos anos anteriores à Primeira Guerra Mundial, fundou o movimento artístico da pintura metafísica, que influenciou",
+   "motivo": "frase cortada (movimento sem nome); travessão; repetição"
+  },
+  {
+   "id": "giorgio-de-chirico",
+   "onde": "l/1",
+   "antes": "em um estilo neoclássico ou neo-barroco, enquanto frequentemente revisitando os temas",
+   "depois": "em um estilo neoclássico ou neobarroco, revisitando com frequência os temas",
+   "motivo": "gerúndio em inglês; ortografia"
+  },
+  {
+   "id": "giorgio-de-chirico",
+   "onde": "f/Área",
+   "antes": "figurino, desenho de palco",
+   "depois": "figurino, cenografia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gladden-james",
+   "onde": "x/0/0",
+   "antes": "Em 1914, casou-se com Julia Nagl, formada em 1911 pela Phi Beta Kappa da Universidade de Nebraska e mais tarde atriz da Broadway, com quem apareceu no Oficial 666, no Texas, enquanto fotografava com o governo dos EUA. Eles tiveram um filho, Jacqueline F. James, médica",
+   "depois": "Em 1914, casou-se com Julia Nagl, formada em 1911 pela Universidade de Nebraska, membro da sociedade acadêmica Phi Beta Kappa e mais tarde atriz da Broadway, com quem atuou em Officer 666 e também no Texas, durante um trabalho de filmagem para o governo dos EUA. Tiveram uma filha, Jacqueline F. James, médica",
+   "motivo": "frase sem sentido (conferida na base); filho → filha"
+  },
+  {
+   "id": "gladys-hulette",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema mudo americana de Arcade, Nova York.",
+   "depois": "foi uma atriz americana de cinema mudo, nascida em Arcade, Nova York.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gladys-hulette",
+   "onde": "x/0/h",
+   "antes": "Atriz infantil.",
+   "depois": "Atriz mirim",
+   "motivo": "ponto final em título"
+  },
+  {
+   "id": "gladys-hulette",
+   "onde": "x/0/0",
+   "antes": "Hulette estava entre os principais jogadores de Safo e Phaon que tiveram sua primeira apresentação em Providence, Rhode Island em 4 de outubro de 1907. Ela ajudou a apoiar Bertha Kalich na produção de Percy MacKaye. Quando criança, ela apareceu em Romeu e Julieta (1908) e A Fada do Fumaça (1909).",
+   "depois": "Hulette estava no elenco principal de Sappho and Phaon, peça que estreou em Providence, Rhode Island, em 4 de outubro de 1907. Ela atuou como coadjuvante de Bertha Kalich nessa produção de Percy MacKaye. Quando criança, também apareceu em Romeu e Julieta (1908) e The Smoke Fairy (1909).",
+   "motivo": "players = atores; títulos inventados (conferidos na base)"
+  },
+  {
+   "id": "gladys-hulette",
+   "onde": "x/0/0",
+   "antes": "A Sonata Kreutzer (1906), A Doll's House (1907) e A Curadora de Fé (1910).",
+   "depois": "The Kreutzer Sonata (1906), A Doll's House (1907) e The Faith Healer (1910).",
+   "motivo": "título inventado (conferido na base)"
+  },
+  {
+   "id": "gladys-walton",
+   "onde": "x/0/0",
+   "antes": "sua atuação e sua habilidade de nadar.",
+   "depois": "sua atuação e seu talento para a natação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "glass-art",
+   "onde": "l/0",
+   "antes": "Ele varia em tamanho de obras monumentais e peças de instalação para pendurar paredes e janelas, para obras de arte feitas em estúdios e fábricas, incluindo jóias de vidro e utensílios de mesa.",
+   "depois": "Abrange desde obras monumentais e instalações até peças para paredes e janelas, além de obras feitas em ateliês e fábricas, incluindo joias e utensílios de mesa de vidro.",
+   "motivo": "tradução literal; ortografia"
+  },
+  {
+   "id": "glass-art",
+   "onde": "l/1",
+   "antes": "O vidro foi inventado no século I a.C., e muito usado em vidro romano, que foi altamente desenvolvido com formas como o copo de gaiola para um mercado de luxo.",
+   "depois": "O sopro de vidro foi inventado no século 1 a.C. e muito usado no vidro romano, que alcançou grande refinamento, com peças como o copo-gaiola, destinadas a um mercado de luxo.",
+   "motivo": "erro de fato por tradução (glassblowing); redação"
+  },
+  {
+   "id": "glass-art",
+   "onde": "l/1",
+   "antes": "Vidro de Murano, na Lagoa de Veneza,",
+   "depois": "O vidro de Murano, na Laguna de Veneza,",
+   "motivo": "artigo; Laguna"
+  },
+  {
+   "id": "glass-art",
+   "onde": "l/2",
+   "antes": "Desde o final do século XIX,",
+   "depois": "Desde o final do século 19,",
+   "motivo": "século em arábicos"
+  },
+  {
+   "id": "glass-art",
+   "onde": "l/3",
+   "antes": "A virada do século XIX foi a altura do movimento de vidro de arte antiga enquanto os sopradores de vidro de fábrica estavam sendo substituídos por sopradores de garrafa mecânica e vidro de janela contínua. Grandes ateliers",
+   "depois": "A virada do século 19 para o 20 foi o auge do antigo movimento do vidro artístico, enquanto os sopradores de vidro das fábricas eram substituídos pelo sopro mecânico de garrafas e pela fabricação contínua de vidro para janelas. Grandes ateliês",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "glenn-tryon",
+   "onde": "x/0/0",
+   "antes": "Ele nasceu como Glenn Monroe Kunkel",
+   "depois": "Ele nasceu Glenn Monroe Kunkel",
+   "motivo": "redação"
+  },
+  {
+   "id": "glenn-tryon",
+   "onde": "x/0/0",
+   "antes": "Glenn também era casado com a atriz Lillian Hall",
+   "depois": "Tryon também foi casado com a atriz Lillian Hall",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/0/0",
+   "antes": "Nascido em Pocatello, Idaho,",
+   "depois": "Nascida em Pocatello, Idaho,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/0/0",
+   "antes": "Ela se formou na Escola Politécnica de Long Beach.",
+   "depois": "Ela se formou na Long Beach Polytechnic High School.",
+   "motivo": "nome de escola traduzido errado"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/1/0",
+   "antes": "ela foi vista pelo escoteiro de talentos da Warner Bros. Max Arnow, que assinou um contrato com ela. Sua estreia no cinema foi em 1937, Eles não vão esquecer.",
+   "depois": "ela foi vista por Max Arnow, caçador de talentos da Warner Bros., que a contratou. Sua estreia no cinema foi em They Won't Forget (1937).",
+   "motivo": "scout = caçador de talentos; título inventado"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/2/0",
+   "antes": "Dickson foi casado com o famoso maquiador Perc Westmore em 20 de junho de 1938, em Santa Barbara, Califórnia, e então entrou com um processo de divórcio em 17 de maio de 1940. O divórcio incontestável",
+   "depois": "Dickson casou-se com o famoso maquiador Perc Westmore em 20 de junho de 1938, em Santa Barbara, Califórnia, e pediu o divórcio em 17 de maio de 1940. O divórcio, sem contestação,",
+   "motivo": "gênero e redação"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/2/1",
+   "antes": "a quem ela se divorciou em 1944.",
+   "depois": "de quem se divorciou em 1944.",
+   "motivo": "regência"
+  },
+  {
+   "id": "gloria-dickson",
+   "onde": "x/3/0",
+   "antes": "causado por um cigarro que acendeu uma cadeira superlotada no andar principal, enquanto ela dormia lá em cima. O corpo dela, e o do seu cão de estimação, foram encontrados no banheiro, e ela é suposta ter tentado escapar pela janela do banheiro. Ela morreu de asfixia, as chamas tinham selado os pulmões, e seu corpo tinha sofrido",
+   "depois": "provocado por um cigarro que incendiou uma poltrona estofada no andar térreo, enquanto ela dormia no andar de cima. O corpo dela e o de seu cão foram encontrados no banheiro, e supõe-se que ela tenha tentado escapar pela janela. Ela morreu asfixiada; as chamas haviam queimado seus pulmões, e o corpo sofrera",
+   "motivo": "tradução literal (overstuffed chair; is supposed)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "frederic-auguste-bartholdi",
+  "funny-face",
+  "g-men-vs-the-black-dragon",
+  "gaucho-serenade",
+  "gene-nelson",
+  "genevieve-tobin",
+  "gentile-da-fabriano",
+  "george-a-romero",
+  "george-b-seitz",
+  "george-beban",
+  "george-f-houston",
+  "george-k-arthur",
+  "george-o-hara",
+  "gerard-van-honthorst",
+  "gerousia",
+  "ghosts-on-the-loose",
+  "giambologna",
+  "gino-corrado",
+  "giorgio-de-chirico",
+  "gladden-james",
+  "gladys-hulette",
+  "gladys-walton",
+  "glass-art",
+  "glenn-tryon",
+  "gloria-dickson"
+ ]
+}

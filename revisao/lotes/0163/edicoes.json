@@ -1,0 +1,991 @@
+{
+ "edicoes": [
+  {
+   "id": "hobart-henley",
+   "onde": "x/1/0",
+   "antes": "Ele começou a trabalhar em filmes como O Velho Gay para Pathé em 1919. Ele continuou dirigindo filmes, muitos dos quais foram estreias de estrelas",
+   "depois": "Em 1919, começou a dirigir filmes, como *The Gay Old Dog*, para a Pathé. Continuou dirigindo filmes, muitos dos quais marcaram a estreia de estrelas",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "hobart-henley",
+   "onde": "x/2/0",
+   "antes": "está enterrado na Capela dos Pinheiros, em Los Angeles",
+   "depois": "está sepultado no Chapel of the Pines, em Los Angeles",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "hobart-henley",
+   "onde": "f/Morte",
+   "antes": "(aged 76)",
+   "depois": "(76 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "hobart-henley",
+   "onde": "f/Altura",
+   "antes": "6’2”",
+   "depois": "1,88 m",
+   "motivo": "unidade"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "l/0",
+   "antes": "\"Wyomin'\" é um filme",
+   "depois": "*Home in Wyomin'* é um filme",
+   "motivo": "título cortado"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que ajuda um ex-empregador em apuros com seu rodeio falhando enquanto romancia uma repórter mulher. Em Home in Wyomin',",
+   "depois": "o filme é sobre um caubói cantor que ajuda um ex-patrão a salvar seu rodeio em dificuldades, enquanto namora uma repórter. Em *Home in Wyomin'*,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "l/0",
+   "antes": "a música oficial da campanha de Defesa Bond dos EUA",
+   "depois": "a música oficial da campanha dos Bônus de Defesa dos EUA",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "x/0/0",
+   "antes": "Gene Autry (Gene Autry) aparece em um programa de rádio para promover os Títulos de Defesa dos EUA.",
+   "depois": "Gene Autry (no papel de si mesmo) aparece num programa de rádio para promover os Bônus de Defesa dos EUA.",
+   "motivo": "redação"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "x/0/0",
+   "antes": "zomba do cantor",
+   "depois": "zombam do cantor",
+   "motivo": "concordância"
+  },
+  {
+   "id": "home-in-wyomin",
+   "onde": "x/0/0",
+   "antes": "tentam ter uma história embaraçosa sobre Gene, que conhece o jogo e escapa do par, que antes o ridicularizava na imprensa.",
+   "depois": "tentam arrancar uma história embaraçosa sobre Gene, que percebe o jogo e escapa da dupla, que já o ridicularizara na imprensa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "l/0",
+   "antes": "é um filme de 1959 de comédia musical americano",
+   "depois": "é um filme americano de comédia musical de 1959",
+   "motivo": "ordem"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "x/0/0",
+   "antes": "convenceram seu pai Aaron",
+   "depois": "convencem o pai, Aaron,",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "x/1/0",
+   "antes": "do mais conhecido Old Yeller de Gipson",
+   "depois": "do mais conhecido *Old Yeller*, de Gipson",
+   "motivo": "título"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "x/1/1",
+   "antes": "\"um artigo curto e semifato para uma revista masculina\", mas que \"só cresceu e cresceu. Eu estava escrevendo sobre pessoas reais desde a minha infância e eu não conseguia fazê-las parar e finalmente terminar com um romance completo.\" Ele começou em 1944, colocou de lado, e voltou para ele em 1946. Originalmente, era chamado de Asas Clipeadas.",
+   "depois": "\"um artigo curto, meio verídico, para uma revista masculina\", mas que \"foi crescendo e crescendo. Eu estava escrevendo sobre pessoas reais da minha infância, não conseguia fazê-las parar e acabei com um romance completo.\" Ele começou o livro em 1944, deixou-o de lado e voltou a ele em 1946. Originalmente, chamava-se *Clipped Wings*.",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "x/2/0",
+   "antes": "obter os direitos do filme",
+   "depois": "obter os direitos de filmagem",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "f/Roteiro",
+   "antes": "Fred Gipson Winston Miller",
+   "depois": "Fred Gipson, Winston Miller",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hound-dog-man",
+   "onde": "f/Elenco",
+   "antes": "Fabian Stuart Whitman Carol Lynley Arthur O'Connell",
+   "depois": "Fabian, Stuart Whitman, Carol Lynley, Arthur O'Connell",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "house-of-the-vettii",
+   "onde": "l/0",
+   "antes": "é um domus localizado na cidade romana de Pompéia, que foi preservada pela erupção do Monte Vesúvio em 79 d.C..",
+   "depois": "é uma domus localizada na cidade romana de Pompeia, preservada pela erupção do Monte Vesúvio em 79 d.C.",
+   "motivo": "gênero; grafia; ponto duplo"
+  },
+  {
+   "id": "house-of-the-vettii",
+   "onde": "l/0",
+   "antes": "um Augustalis",
+   "depois": "um augustal",
+   "motivo": "latim solto"
+  },
+  {
+   "id": "house-of-the-vettii",
+   "onde": "l/0",
+   "antes": "da maneira que os historiadores de arte chamam de Pompeia Quarto Estilo",
+   "depois": "no que os historiadores da arte chamam de Quarto Estilo pompeiano",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "house-of-the-vettii",
+   "onde": "l/0",
+   "antes": "abrangendo toda a seção sul do bloco 15. O plano é feito a partir de um típico domus romano, com exceção de um tablínio omitido. Há doze cenas mitológicas em quatro cubículos e um triclinium.",
+   "depois": "ocupando toda a parte sul da ínsula 15. A planta segue a de uma domus romana típica, mas sem tablino. Há doze cenas mitológicas em quatro cubículos e um triclínio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "howard-w-koch",
+   "onde": "l/0",
+   "antes": "No 62o Oscar,",
+   "depois": "Na 62ª cerimônia do Oscar,",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "howard-w-koch",
+   "onde": "l/1",
+   "antes": "e editor de cinema Payton Koch",
+   "depois": "e do montador Payton Koch",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/0",
+   "antes": "Referido como o superstar milenar, ele retratou",
+   "depois": "Chamado de \"o superastro do milênio\", ele interpretou",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/0",
+   "antes": "A partir de 2012, ele apareceu na Forbes India Celebrity 100 várias vezes",
+   "depois": "Desde 2012, figurou várias vezes na lista Celebrity 100 da Forbes India",
+   "motivo": "redação"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/1",
+   "antes": "Roshan tem colaborado com seu pai",
+   "depois": "Roshan colabora com frequência com seu pai",
+   "motivo": "redação"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/1",
+   "antes": "As apresentações no drama de terrorismo de 2000 Fiza e no drama familiar conjunto de 2001 Kabhi Khushi Kabhie Gham",
+   "depois": "Suas atuações no drama sobre terrorismo Fiza (2000) e no drama familiar de elenco coral Kabhi Khushi Kabhie Gham (2001)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/2",
+   "antes": "dirigidos por Siddharth Anand-Bang Bang! (2014), Guerra (2019) e Lutador (2024)",
+   "depois": "dirigidos por Siddharth Anand: Bang Bang! (2014), War (2019) e Fighter (2024)",
+   "motivo": "títulos traduzidos; pontuação"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "l/3",
+   "antes": "Como juiz,",
+   "depois": "Como jurado,",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "f/Local de nascimento",
+   "antes": "Bombay",
+   "depois": "Bombaim",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "f/Ocupação",
+   "antes": "Produtor de atores",
+   "depois": "Ator, produtor",
+   "motivo": "absurdo"
+  },
+  {
+   "id": "hrithik-roshan",
+   "onde": "f/Anos de atividade",
+   "antes": "1980–1986 (as child actor) 2000–presente (actor, producer)",
+   "depois": "1980–1986 (ator mirim); 2000–presente (ator, produtor)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/0",
+   "antes": "como um homem romântico charmoso e vulnerável, e desde então se transformou em um ator de personagem. Seus elogios incluem um Oscar da Academia Britânica e um Globo de Ouro, bem como indicações para dois Primetime Emmy Awards.",
+   "depois": "como galã romântico charmoso e vulnerável e, desde então, tornou-se um ator de composição. Entre seus prêmios estão um BAFTA e um Globo de Ouro, além de duas indicações ao Emmy.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/0",
+   "antes": "US $ 4 bilhões",
+   "depois": "US$ 4 bilhões",
+   "motivo": "formatação"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/1",
+   "antes": "bem como a Copa Volpi de Melhor Ator",
+   "depois": "além da Coppa Volpi de melhor ator",
+   "motivo": "nome do prêmio"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/1",
+   "antes": "como Os Restos do Dia (1993), Sentido e Sensibilidade (1995)",
+   "depois": "como The Remains of the Day (1993), Sense and Sensibility (1995)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/2",
+   "antes": "Grant começou a tomar contra-tipo partes ganhando três indicações ao Prêmio BAFTA por seus papéis como St. Clair Bayfield na comédia biopic",
+   "depois": "Grant passou a aceitar papéis fora de seu tipo habitual e recebeu três indicações ao BAFTA por seus papéis como St. Clair Bayfield na comédia biográfica",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/2",
+   "antes": "no filme de família Paddington 2 (2017), e um homem encantador ainda sinistro",
+   "depois": "no filme familiar Paddington 2 (2017) e um homem encantador, porém sinistro,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/2",
+   "antes": "(2018) e um homem acusado de assassinato",
+   "depois": "(2018) e pelo de um homem acusado de assassinato",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/3",
+   "antes": "antipatia pela profissão de atuação",
+   "depois": "antipatia pela profissão de ator",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugh-grant",
+   "onde": "l/3",
+   "antes": "escândalo de hacking de telefone da News International",
+   "depois": "escândalo dos grampos telefônicos da News International",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/0",
+   "antes": "além de indicações para um Oscar e um Oscar da Academia Britânica",
+   "depois": "além de indicações ao Oscar e ao BAFTA",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/1",
+   "antes": "O papel de Jackman veio como Wolverine, tendo retratado ele através da franquia de filmes X-Men e no Universo Cinematográfico Marvel de X-Men (2000) para Deadpool & Wolverine (2024). Como líder,",
+   "depois": "Seu papel de destaque foi o de Wolverine, que interpretou na franquia de filmes X-Men e no Universo Cinematográfico Marvel, de X-Men (2000) a Deadpool & Wolverine (2024). Como protagonista,",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/1",
+   "antes": "Ele também fez papéis de voz nos filmes",
+   "depois": "Também dublou personagens nos filmes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/2",
+   "antes": "no renascimento de Oklahoma!",
+   "depois": "na remontagem de Oklahoma!",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/2",
+   "antes": "em um concerto de Carousel",
+   "depois": "numa versão em concerto de Carousel",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/2",
+   "antes": "em O Garoto de Oz",
+   "depois": "em The Boy from Oz",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "hugh-jackman",
+   "onde": "l/2",
+   "antes": "Um apresentador quatro vezes do Tony Awards, ele ganhou um Emmy Award por sediar a cerimônia de 2005. Ele também sediou o 81o Oscar em 2009.",
+   "depois": "Apresentou quatro vezes a cerimônia do Tony e ganhou um Emmy por apresentar a de 2005. Também apresentou a 81ª cerimônia do Oscar, em 2009.",
+   "motivo": "falso cognato (host = apresentar)"
+  },
+  {
+   "id": "hugo-fregonese",
+   "onde": "l/1",
+   "antes": "A maioria dos filmes americanos de Fregonês eram ocidentais e melodramas do crime, como Homem no Sótão (1953) e Terça-Feira Negra (1954).",
+   "depois": "A maioria dos filmes americanos de Fregonese eram faroestes e melodramas policiais, como Man in the Attic (1953) e Black Tuesday (1954).",
+   "motivo": "westerns = faroestes; nome; títulos traduzidos"
+  },
+  {
+   "id": "hugo-fregonese",
+   "onde": "l/2",
+   "antes": "prêmio Directors Guild of America de Melhor Direção - Filme",
+   "depois": "prêmio do Sindicato dos Diretores dos EUA (Directors Guild of America) de melhor direção em cinema",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugo-fregonese",
+   "onde": "f/Obras notáveis",
+   "antes": "Savage Pampas Meus seis condenados Noites Decameron soprando Wild Black Terça-feira Marco Polo O segredo do Dr. Mabuse",
+   "depois": "Savage Pampas, My Six Convicts, Decameron Nights, Blowing Wild, Black Tuesday, Marco Polo, The Secret of Dr. Mabuse",
+   "motivo": "títulos picados e traduzidos"
+  },
+  {
+   "id": "hugo-haas",
+   "onde": "l/0",
+   "antes": "escritor de cinema checo",
+   "depois": "roteirista tcheco",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "hugo-haas",
+   "onde": "x/0/0",
+   "antes": "estudaram voz no Conservatório de Brno sob o compositor Leo Janek",
+   "depois": "estudaram canto no Conservatório de Brno com o compositor Leoš Janáček",
+   "motivo": "nome truncado; falso cognato"
+  },
+  {
+   "id": "hugo-haas",
+   "onde": "f/Cônjuge",
+   "antes": "(Czech: Marie Bibikovová-Haasová) (m. 1938)",
+   "depois": "(em tcheco: Marie Bibikovová-Haasová; casados em 1938)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "t",
+   "antes": "Hipocaust",
+   "depois": "Hipocausto",
+   "motivo": "grafia"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "l/0",
+   "antes": "embora Vitrúvio atribui",
+   "depois": "embora Vitrúvio atribua",
+   "motivo": "modo verbal"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "x/0/h",
+   "antes": "Operação romana.",
+   "depois": "Uso romano",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "x/0/0",
+   "antes": "Hipocaustos eram usados para aquecer banhos quentes e outros edifícios públicos",
+   "depois": "Hipocaustos eram usados para aquecer termas e outros edifícios públicos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "x/0/0",
+   "antes": "Foi considerado apropriado e necessário pela classe mercante mais rica para suas vilas, em todo o Império Romano.",
+   "depois": "Os comerciantes mais ricos o consideravam apropriado e necessário em suas vilas, em todo o Império Romano.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "x/1/h",
+   "antes": "Analógicos não-romanos",
+   "depois": "Equivalentes não romanos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hypocaust",
+   "onde": "x/1/0",
+   "antes": "um hipocaust bem preservado construído entre 200 e 400 d.C..",
+   "depois": "um hipocausto bem preservado, construído entre 200 e 400 d.C.",
+   "motivo": "grafia; ponto duplo"
+  },
+  {
+   "id": "i-ve-always-loved-you",
+   "onde": "l/0",
+   "antes": "Eu Sempre Te Amei é um filme",
+   "depois": "*I've Always Loved You* é um filme",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "i-ve-always-loved-you",
+   "onde": "l/1",
+   "antes": "De forma incomum para um filme da República, Eu Sempre Te Amei é uma produção de prestígio de alto orçamento com um diretor de lista A em Borzage.",
+   "depois": "Coisa incomum para um filme da Republic, *I've Always Loved You* é uma produção de prestígio, de alto orçamento, dirigida por um cineasta de primeira linha, Borzage.",
+   "motivo": "nome do estúdio traduzido; tradução literal"
+  },
+  {
+   "id": "i-ve-always-loved-you",
+   "onde": "x/0/0",
+   "antes": "como seu protegido",
+   "depois": "como sua protegida",
+   "motivo": "gênero"
+  },
+  {
+   "id": "i-ve-always-loved-you",
+   "onde": "x/0/0",
+   "antes": "Apesar dos desejos do fazendeiro",
+   "depois": "Contra a vontade do fazendeiro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "i-ve-always-loved-you",
+   "onde": "x/1/0",
+   "antes": "Eu sempre amei você foi apresentado",
+   "depois": "*I've Always Loved You* foi apresentado",
+   "motivo": "título"
+  },
+  {
+   "id": "in-this-our-life",
+   "onde": "l/0",
+   "antes": "Em This Our Life é um filme",
+   "depois": "*In This Our Life* é um filme",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "in-this-our-life",
+   "onde": "l/0",
+   "antes": "um não creditado Raoul Walsh completou o filme",
+   "depois": "Raoul Walsh, sem crédito, concluiu o filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-this-our-life",
+   "onde": "l/1",
+   "antes": "porque lida com discriminação racial",
+   "depois": "porque trata de discriminação racial",
+   "motivo": "redação"
+  },
+  {
+   "id": "in-this-our-life",
+   "onde": "x/0/0",
+   "antes": "Uma noite, com dias até o casamento,",
+   "depois": "Uma noite, a poucos dias do casamento,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "in-this-our-life",
+   "onde": "x/0/0",
+   "antes": "embora um pouco endurecidas",
+   "depois": "embora um tanto endurecida",
+   "motivo": "concordância"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "l/0",
+   "antes": "Blonde Incendiária é um filme",
+   "depois": "*Incendiary Blonde* é um filme",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "l/1",
+   "antes": "anfitriã de boate Texas Guinan, que foi apelidada durante a era da proibição como \"A Rainha das Discotecas\"",
+   "depois": "anfitriã de casa noturna Texas Guinan, apelidada na época da Lei Seca de \"A Rainha das Boates\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "l/2",
+   "antes": "é uma peça sobre bombas incendiárias",
+   "depois": "é um trocadilho com as bombas incendiárias",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "l/2",
+   "antes": "\"Melhor Música, Marcação de um Filme Musical\"",
+   "depois": "de melhor trilha sonora de filme musical",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "x/0/0",
+   "antes": "No funeral do Texas Guinan, seu pai Michael \"Mike\" Guinan lamenta o amigo Tim Callahan no dia em que o Texas conheceu seu amante,",
+   "depois": "No funeral de Texas Guinan, seu pai, Michael \"Mike\" Guinan, relembra com o amigo Tim Callahan o dia em que Texas conheceu seu amante,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "x/1/0",
+   "antes": "Ladd se retirou depois que se alistou no exército",
+   "depois": "Ladd deixou o projeto ao se alistar no Exército",
+   "motivo": "redação"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "x/1/0",
+   "antes": "Hutton foi transferido",
+   "depois": "Hutton foi transferida",
+   "motivo": "gênero"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "f/Roteiro",
+   "antes": "Claude Binyon Frank Butler",
+   "depois": "Claude Binyon, Frank Butler",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "f/Elenco",
+   "antes": "Betty Hutton Arturo de Córdova Charles Ruggles Barry Fitzgerald Albert Dekker",
+   "depois": "Betty Hutton, Arturo de Córdova, Charles Ruggles, Barry Fitzgerald, Albert Dekker",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "incendiary-blonde",
+   "onde": "f/Música",
+   "antes": "Robert Emmett Dolan John Leipold",
+   "depois": "Robert Emmett Dolan, John Leipold",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "invisible-agent",
+   "onde": "x/0/0",
+   "antes": "pela \"bandeira dos anos 40\"",
+   "depois": "pelo \"patriotismo exaltado dos anos 40\"",
+   "motivo": "tradução literal (flag-waving)"
+  },
+  {
+   "id": "invisible-agent",
+   "onde": "x/0/0",
+   "antes": "produções em Monogram como",
+   "depois": "produções da Monogram como",
+   "motivo": "preposição"
+  },
+  {
+   "id": "invisible-agent",
+   "onde": "x/0/0",
+   "antes": "Universal também fez uma entrada neste híbrido com o Agente Invisível. James L. Neibaur, autor de Os filmes de monstros da Universal Studios descreveu",
+   "depois": "A Universal também entrou nesse filão híbrido com *Invisible Agent*. James L. Neibaur, autor de *The Monster Movies of Universal Studios*, descreveu",
+   "motivo": "tradução literal; títulos"
+  },
+  {
+   "id": "invisible-invaders",
+   "onde": "l/0",
+   "antes": "em uma dupla conta com Os Quatro Crânios de Jonathan Drake (1959)",
+   "depois": "em sessão dupla com *The Four Skulls of Jonathan Drake* (1959)",
+   "motivo": "tradução literal; título"
+  },
+  {
+   "id": "invisible-invaders",
+   "onde": "x/0/0",
+   "antes": "está perturbado pelo acidente e renuncia a sua posição e pede mudanças",
+   "depois": "fica abalado com o acidente, demite-se do cargo e cobra mudanças",
+   "motivo": "redação"
+  },
+  {
+   "id": "invisible-invaders",
+   "onde": "x/1/0",
+   "antes": "A produção de Invasores Invisíveis",
+   "depois": "A produção de *Invisible Invaders*",
+   "motivo": "título"
+  },
+  {
+   "id": "irving-cummings",
+   "onde": "x/0/0",
+   "antes": "aos 16 anos em Diplomacia. Sua Broadway, performances incluídas em Long Run (1909) e Object -- Matrimônio (1916). Atuando na Proctor Stock Company,",
+   "depois": "aos 16 anos, em *Diplomacy*. Na Broadway, atuou em *In the Long Run* (1909) e *Object — Matrimony* (1916). Na companhia teatral Proctor Stock Company,",
+   "motivo": "frase sem sentido; títulos (base)"
+  },
+  {
+   "id": "irving-cummings",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "irving-cummings",
+   "onde": "x/1/0",
+   "antes": "eles tinham um filho, roteirista",
+   "depois": "tiveram um filho, o roteirista",
+   "motivo": "redação"
+  },
+  {
+   "id": "irving-cummings",
+   "onde": "f/Cônjuge",
+   "antes": "(m.1917)",
+   "depois": "(casados em 1917)",
+   "motivo": "abreviação inglesa"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/0",
+   "antes": "Paris Burning? é um filme",
+   "depois": "*Is Paris Burning?* é um filme",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/0",
+   "antes": "foi dirigida pelo",
+   "depois": "foi dirigido pelo",
+   "motivo": "concordância"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/0",
+   "antes": "um elenco internacional que inclui francês (",
+   "depois": "um elenco internacional que inclui atores franceses (",
+   "motivo": "redação"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/0",
+   "antes": "Yves Montand), americano (",
+   "depois": "Yves Montand), americanos (",
+   "motivo": "redação"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/0",
+   "antes": "George Chakiris) e alemão (Gert Fröbe, Hannes Messemer, Ernst Fritz F rbringen)",
+   "depois": "George Chakiris) e alemães (Gert Fröbe, Hannes Messemer, Ernst Fritz Fürbringen).",
+   "motivo": "redação; letra perdida no nome"
+  },
+  {
+   "id": "is-paris-burning",
+   "onde": "l/1",
+   "antes": "Foi indicado para Melhor Fotografia (Preto e Branco) e Oscar de Melhor Direção de Arte na 40a edição da Academia e Globo de Ouro de Melhor Trilha Sonora Original.",
+   "depois": "Foi indicado aos Oscars de melhor fotografia (preto e branco) e de melhor direção de arte, e ao Globo de Ouro de melhor trilha sonora original.",
+   "motivo": "frase confusa; número da edição duvidoso cortado"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "l/0",
+   "antes": "Teto Zero,",
+   "depois": "Ceiling Zero,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "l/0",
+   "antes": "e Foi com o Vento.",
+   "depois": "e E o Vento Levou.",
+   "motivo": "título brasileiro de Gone with the Wind"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "x/1/0",
+   "antes": "Depois de anos em companhias de ações de teatro,",
+   "depois": "Depois de anos em companhias teatrais de repertório,",
+   "motivo": "tradução literal (stock companies)"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "x/1/0",
+   "antes": "Ela recebeu críticas brilhantes para o evento Beato (1932) também.",
+   "depois": "Também recebeu críticas excelentes por *Blessed Event* (1932).",
+   "motivo": "título traduzido sem sentido"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "x/2/0",
+   "antes": "ocorreu quando ela se casou com Lovell \"Cowboy\" Underwood quando tinha 19 anos",
+   "depois": "foi com Lovell \"Cowboy\" Underwood, com quem se casou aos 19 anos",
+   "motivo": "redação"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "x/2/0",
+   "antes": "Jewell foi visto em boates",
+   "depois": "Jewell foi vista em boates",
+   "motivo": "gênero"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "x/2/0",
+   "antes": "Se separaram em 1943",
+   "depois": "Separaram-se em 1943",
+   "motivo": "redação"
+  },
+  {
+   "id": "isabel-jewell",
+   "onde": "f/Cônjuge",
+   "antes": "Lovell \"Cowboy\" Underwood (m. 1927; div. 19??) Owen Crump, Paul Marion",
+   "depois": "Lovell \"Cowboy\" Underwood (casados em 1927), Owen Crump, Paul Marion",
+   "motivo": "lixo; inglês solto"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "l/0",
+   "antes": "é um filme de aventura americano do Mar do Sul lançado em 15 de agosto de 1943 pela RPC,",
+   "depois": "é um filme americano de aventura ambientado nos Mares do Sul, lançado em 15 de agosto de 1943 pela PRC (Producers Releasing Corporation),",
+   "motivo": "sigla traduzida; redação"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "l/0",
+   "antes": "e com John Carradine e Gale Sondergaard, cuja performance",
+   "depois": "e estrelado por John Carradine e Gale Sondergaard, cuja atuação",
+   "motivo": "redação"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "l/1",
+   "antes": "A Ilha dos Pecados Esquecidos foi posteriormente reeditado em uma versão cortada de 82 a 74 minutos e renomeada Monção.",
+   "depois": "*Isle of Forgotten Sins* foi depois relançado numa versão reduzida de 82 para 74 minutos, com o título *Monsoon*.",
+   "motivo": "título traduzido; redação (base)"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "l/1",
+   "antes": "O terceiro ator coadjuvante Sidney Toler trabalhou neste título da República Popular da China",
+   "depois": "Sidney Toler, o terceiro coadjuvante do elenco, fez este filme da PRC",
+   "motivo": "PRC virou República Popular da China (base)"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "l/1",
+   "antes": "O título de trabalho de pré-lançamento era Ilha dos Pecados Esquecidos.",
+   "depois": "O título provisório era *Island of Forgotten Sins*.",
+   "motivo": "título traduzido (base)"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "f/Produção",
+   "antes": "Leon Fromkess (in charge of production) Peter R. Van Duinen (producer)",
+   "depois": "Leon Fromkess (chefe de produção), Peter R. Van Duinen (produtor)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "isle-of-forgotten-sins",
+   "onde": "f/Elenco",
+   "antes": "John Carradine Gale Sondergaard",
+   "depois": "John Carradine, Gale Sondergaard",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "l/0",
+   "antes": "Ele veio de Beneath the Sea é",
+   "depois": "*It Came from Beneath the Sea* é",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "l/1",
+   "antes": "Um polvo gigante monstruoso se espalha ao longo da costa oeste da América do Norte depois de se tornar radioativo demais dos testes nucleares no Pacífico Sul para poder caçar sua presa natural no Mindanao Deep.",
+   "depois": "Um polvo gigante e monstruoso semeia a destruição na costa oeste da América do Norte depois de ficar radioativo demais, por causa dos testes nucleares no Pacífico Sul, para conseguir caçar suas presas naturais na Fossa de Mindanao.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "l/2",
+   "antes": "Veio de Beneath the Sea foi lançado como a metade superior de um duplo recurso com Criatura com o Cérebro Átomo.",
+   "depois": "*It Came from Beneath the Sea* foi lançado como atração principal de uma sessão dupla com *Creature with the Atom Brain*.",
+   "motivo": "tradução literal; títulos"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "x/0/0",
+   "antes": "que tinha uma unidade de fotografia B em Columbia",
+   "depois": "que tinha uma unidade de filmes B na Columbia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "x/0/0",
+   "antes": "seria um filme do inferno",
+   "depois": "daria um filmaço",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "f/Elenco",
+   "antes": "Kenneth Tobey Faith Domergue Donald Curtis",
+   "depois": "Kenneth Tobey, Faith Domergue, Donald Curtis",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "it-came-from-beneath-the-sea",
+   "onde": "f/Música",
+   "antes": "(uncredited)",
+   "depois": "(sem crédito)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "it-s-always-fair-weather",
+   "onde": "l/0",
+   "antes": "É sempre justo é um filme",
+   "depois": "*It's Always Fair Weather* é um filme",
+   "motivo": "título traduzido sem sentido"
+  },
+  {
+   "id": "it-s-always-fair-weather",
+   "onde": "l/0",
+   "antes": "que também escreveu as letras do show",
+   "depois": "que também escreveram as letras das canções",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "it-s-always-fair-weather",
+   "onde": "l/2",
+   "antes": "É sempre justo tempo é conhecido por seu tema pessimista, incomum para um musical, que pode ter ferido na bilheteria,",
+   "depois": "*It's Always Fair Weather* é conhecido por seu tom pessimista, incomum num musical, o que pode tê-lo prejudicado nas bilheterias,",
+   "motivo": "título; tradução literal"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/0",
+   "antes": "foi um diretor de filmes mudos americanos",
+   "depois": "foi um diretor americano de filmes mudos",
+   "motivo": "ordem"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/1",
+   "antes": "logo se envolveu no campo de jornais judeus",
+   "depois": "logo se envolveu com a imprensa judaica",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/1",
+   "antes": "com Sins of the Parents como o primeiro lançamento",
+   "depois": "tendo *Sins of the Parents* como primeiro lançamento",
+   "motivo": "redação"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/1",
+   "antes": "imagens incluindo Uma Lei para Ambos e Iluminar a Tua Filha",
+   "depois": "filmes como *One Law for Both* e *Enlighten Thy Daughter*",
+   "motivo": "pictures = filmes; títulos traduzidos"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/2",
+   "antes": "como Fruta Proibida (1915) e Uma Criança à Venda (1920), e filmes de higiene sexual como A Lura Sexual (1916) e Ilumine Sua Filha (1917)",
+   "depois": "como *Forbidden Fruit* (1915) e *A Child for Sale* (1920), e filmes de higiene sexual como *The Sex Lure* (1916) e *Enlighten Thy Daughter* (1917)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/2",
+   "antes": "A GFC terminou com a liberação de 1919 de O Eco da Juventude.",
+   "depois": "A GFC encerrou as atividades com o lançamento de *The Echo of Youth*, em 1919.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "l/4",
+   "antes": "e sobreviveu com sua esposa Liza Einhorn.",
+   "depois": "e deixou a esposa, Liza Einhorn.",
+   "motivo": "tradução literal (survived by)"
+  },
+  {
+   "id": "ivan-abramson",
+   "onde": "f/Morte",
+   "antes": "September 15",
+   "depois": "15 de setembro de 1934",
+   "motivo": "inglês solto; ano do texto"
+  },
+  {
+   "id": "j-searle-dawley",
+   "onde": "l/0",
+   "antes": "Ele também escreveu cenários",
+   "depois": "Ele também escreveu roteiros",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "j-searle-dawley",
+   "onde": "l/0",
+   "antes": "do romance de Mary Shelley em 1818. Enquanto direção de filme e roteiro compunham a maior parte da carreira de Dawley,",
+   "depois": "do romance de Mary Shelley, de 1818. Embora a direção e o roteiro de filmes tenham ocupado a maior parte da carreira de Dawley,",
+   "motivo": "redação"
+  },
+  {
+   "id": "j-searle-dawley",
+   "onde": "l/0",
+   "antes": "para empresas de repertório",
+   "depois": "para companhias de repertório",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "j-searle-dawley",
+   "onde": "f/Cônjuge",
+   "antes": "(1918–1949; his death)",
+   "depois": "(1918–1949, até a morte dele)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "jack-bernhard",
+   "onde": "x/0/0",
+   "antes": "até sua morte em 1997",
+   "depois": "até a morte dele, em 1997",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "jack-bernhard",
+   "onde": "x/1/0",
+   "antes": "Diretoré Decoy (1946) * Querida de Sigma Chi (1946) * Violência (1947) * Águas Perigosas (1948) * O Caçado (1948) * Blonde Ice (1948) * Ilha Desconhecida (1948) * Nomeação com Assassinato (1948) * Patrulha de Alasca (1949) * Busca de Perigo (1949) * A Segunda Face (1950)",
+   "depois": "Como diretor: Decoy (1946); Sweetheart of Sigma Chi (1946); Violence (1947); Perilous Waters (1948); The Hunted (1948); Blonde Ice (1948); Unknown Island (1948); Appointment with Murder (1948); Alaska Patrol (1949); Search for Danger (1949); The Second Face (1950)",
+   "motivo": "lixo; títulos traduzidos literalmente"
+  },
+  {
+   "id": "jack-bernhard",
+   "onde": "f/Local de nascimento",
+   "antes": "Filadélfia, Pensilvânia Estados Unidos",
+   "depois": "Filadélfia, Pensilvânia, EUA",
+   "motivo": "vírgula"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "hobart-henley",
+  "home-in-wyomin",
+  "hound-dog-man",
+  "house-of-the-vettii",
+  "howard-w-koch",
+  "hrithik-roshan",
+  "hugh-grant",
+  "hugh-jackman",
+  "hugo-fregonese",
+  "hugo-haas",
+  "hypocaust",
+  "i-ve-always-loved-you",
+  "in-this-our-life",
+  "incendiary-blonde",
+  "invisible-agent",
+  "invisible-invaders",
+  "irving-cummings",
+  "is-paris-burning",
+  "isabel-jewell",
+  "isle-of-forgotten-sins",
+  "it-came-from-beneath-the-sea",
+  "it-s-always-fair-weather",
+  "ivan-abramson",
+  "j-searle-dawley",
+  "jack-bernhard"
+ ]
+}
