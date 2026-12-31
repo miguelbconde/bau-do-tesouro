@@ -1,0 +1,1123 @@
+{
+ "edicoes": [
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que herda uma fábrica de carne e deve enfrentar uma forte concorrência de um belo rival de negócios.",
+   "depois": "o filme conta a história de um caubói cantor que herda um frigorífico e precisa enfrentar a forte concorrência de uma bela rival nos negócios.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "x/0/0",
+   "antes": "Gene tem uma discussão com Ann que os demite, dando-lhes um dos bois como pagamento de volta.",
+   "depois": "Gene discute com Ann, que demite os dois e lhes dá um dos bois como pagamento dos salários atrasados.",
+   "motivo": "back pay"
+  },
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "x/0/0",
+   "antes": "por suspeita de farfalhar gado",
+   "depois": "por suspeita de roubo de gado",
+   "motivo": "rustling = roubo de gado"
+  },
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "x/0/0",
+   "antes": "que tem procurado o cowboy cantor, finalmente localiza",
+   "depois": "que procurava o caubói cantor, por fim localiza",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "x/1/0",
+   "antes": "Filme e orçamento Passeio, Pé-de-Tender, Passeio foi filmado",
+   "depois": "Ride, Tenderfoot, Ride foi filmado",
+   "motivo": "resto de subtítulo e título traduzido literalmente"
+  },
+  {
+   "id": "ride-tenderfoot-ride",
+   "onde": "x/1/0",
+   "antes": "US$ 74.965 (equivalente a US$ hoje) e um custo negativo",
+   "depois": "US$ 74.965 e um custo de negativo",
+   "motivo": "lixo e termo técnico"
+  },
+  {
+   "id": "ride-the-high-country",
+   "onde": "l/0",
+   "antes": "(em sua performance final)",
+   "depois": "(em sua última atuação)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ride-the-high-country",
+   "onde": "l/1",
+   "antes": "Apesar de uma recepção de bilheteria pobre, foi elogiado e bem considerado pelos críticos,",
+   "depois": "Apesar do fraco desempenho nas bilheterias, foi elogiado e bem avaliado pela crítica,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ride-the-high-country",
+   "onde": "l/1",
+   "antes": "Hartley foi indicado ao prêmio BAFTA de melhor recém-chegado para papéis de protagonista.",
+   "depois": "Hartley foi indicada ao BAFTA de revelação mais promissora em papel principal.",
+   "motivo": "gênero e tradução"
+  },
+  {
+   "id": "ride-the-high-country",
+   "onde": "l/1",
+   "antes": "com os admiradores de Peckinpah citando-o como seu primeiro grande filme.",
+   "depois": "e os admiradores de Peckinpah o citam como seu primeiro grande filme.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "ride-the-high-country",
+   "onde": "l/2",
+   "antes": "como sendo considerado \"cultural, histórica ou esteticamente significativo.",
+   "depois": "por ser considerado \"cultural, histórica ou esteticamente significativo\".",
+   "motivo": "sintaxe e aspas"
+  },
+  {
+   "id": "robert-emmett-tansey",
+   "onde": "l/0",
+   "antes": "Ele era ativo no cinema em vários papéis, dos anos 1910 aos anos 1950.",
+   "depois": "Atuou no cinema em várias funções, dos anos 1910 aos anos 1950.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-emmett-tansey",
+   "onde": "f/Anos de atividade",
+   "antes": "1911–1951 (film)",
+   "depois": "1911–1951 (cinema)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "robert-f-mcgowan",
+   "onde": "x/0/0",
+   "antes": "deixou-o com um manco permanente.",
+   "depois": "deixou-o mancando para sempre.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-f-mcgowan",
+   "onde": "x/0/1",
+   "antes": "começou a trabalhar nas primeiras entradas da série Our Gang.",
+   "depois": "começou a trabalhar nos primeiros filmes da série Our Gang.",
+   "motivo": "entries = filmes"
+  },
+  {
+   "id": "robert-f-mcgowan",
+   "onde": "x/1/0",
+   "antes": "Seu sobrinho, roteirista e diretor Robert A. McGowan, morreu cinco meses depois. Ele também tinha uma filha, Mickie McGowan, uma atriz de voz.",
+   "depois": "Seu sobrinho, o roteirista e diretor Robert A. McGowan, morreu cinco meses depois. Ele também tinha uma filha, Mickie McGowan, dubladora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "l/0",
+   "antes": "Começou em filmes com a companhia Eclair, que foi lançada pela Universal Pictures.",
+   "depois": "Começou no cinema com a companhia Eclair, cujos filmes eram distribuídos pela Universal Pictures.",
+   "motivo": "released through = distribuídos"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "x/0/0",
+   "antes": "Ele também encenava peças de quintal para seus amigos.",
+   "depois": "Também encenava peças no quintal para os amigos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "x/1/0",
+   "antes": "várias empresas de repertório",
+   "depois": "várias companhias de repertório",
+   "motivo": "companies = companhias"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "f/Morte",
+   "antes": "(age 53)",
+   "depois": "(53 anos)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "f/Local de nascimento",
+   "antes": "Worcester, Massachusetts EUA",
+   "depois": "Worcester, Massachusetts, EUA",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "robert-frazer",
+   "onde": "f/Local da morte",
+   "antes": "Los Angeles, Califórnia EUA",
+   "depois": "Los Angeles, Califórnia, EUA",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "robert-hutton",
+   "onde": "x/1/0",
+   "antes": "Sua estréia no cinema como Robert Hutton veio em Destino Tóquio (1943).",
+   "depois": "Sua estreia no cinema, já como Robert Hutton, foi em *Destination Tokyo* (1943).",
+   "motivo": "título traduzido literalmente; ortografia"
+  },
+  {
+   "id": "robert-hutton",
+   "onde": "x/2/0",
+   "antes": "Ele passou seus últimos dias em uma clínica de enfermagem depois de quebrar as costas em um acidente em casa.",
+   "depois": "Passou seus últimos dias em uma casa de repouso, depois de fraturar a coluna num acidente doméstico.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-hutton",
+   "onde": "f/Cônjuge",
+   "antes": "Audrey Emery (m. 1960s; div. 1960s)",
+   "depois": "Audrey Emery (casados e divorciados nos anos 1960)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/0",
+   "antes": "e uma indução ao Hall da Fama dos Inventores Nacionais.",
+   "depois": "e a entrada no National Inventors Hall of Fame (Hall da Fama dos Inventores dos EUA).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/1",
+   "antes": "Em 1963, Moog projetava e vendia seus produtos por vários anos enquanto trabalhava para um doutorado em física de engenharia na Universidade Cornell.",
+   "depois": "Em 1963, Moog já projetava e vendia seus produtos havia vários anos, enquanto fazia doutorado em física de engenharia na Universidade Cornell.",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/1",
+   "antes": "acessíveis, guiados por sugestões",
+   "depois": "acessíveis, guiado por sugestões",
+   "motivo": "concordância"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/1",
+   "antes": "que usa voltagem para controlar o passo. Ele também introduziu conceitos fundamentais de sintetizador, como modularidade, geração de envelopes e roda de passo. Ele é creditado com a introdução de sintetizadores para um público mais amplo e influenciar o desenvolvimento da música popular.",
+   "depois": "que usa a voltagem para controlar a altura do som. Ele também introduziu conceitos fundamentais do sintetizador, como a modularidade, a geração de envelopes e a roda de variação de altura (pitch wheel). É reconhecido por ter levado os sintetizadores a um público mais amplo e por influenciar o desenvolvimento da música popular.",
+   "motivo": "pitch = altura"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/2",
+   "antes": "Moog continuou seu trabalho como um hobby, e ele é considerado um pobre empresário. Sua única patente estava em seu design de filtro de escada transistor; comentaristas especularam que ele teria se tornado extremamente rico se ele tivesse patenteado suas outras inovações, mas que sua disponibilidade no domínio público ajudou",
+   "depois": "Moog encarava seu trabalho como um passatempo e é considerado um mau empresário. Sua única patente foi a de seu filtro em escada a transistores (ladder filter); comentaristas especulam que ele teria ficado riquíssimo se tivesse patenteado suas outras inovações, mas que o fato de estarem em domínio público ajudou",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/3",
+   "antes": "vendeu Moog Music para Norlin",
+   "depois": "vendeu a Moog Music para a Norlin",
+   "motivo": "artigo"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/3",
+   "antes": "e em 2002 renomeou-o Moog Music depois de readquirir",
+   "depois": "e em 2002 rebatizou-a de Moog Music, depois de readquirir",
+   "motivo": "concordância"
+  },
+  {
+   "id": "robert-moog",
+   "onde": "l/3",
+   "antes": "Ele morreu aos 71 anos em Asheville de um tumor cerebral.",
+   "depois": "Morreu aos 71 anos, em Asheville, de um tumor cerebral.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "robert-n-bradbury",
+   "onde": "l/0",
+   "antes": "Robert Bradbury (nascido Ronald E. Bradbury, também conhecido como RN Bradbury ou Robert Bradbury)",
+   "depois": "Robert North Bradbury (nascido Ronald E. Bradbury, também conhecido como R. N. Bradbury ou Robert Bradbury)",
+   "motivo": "nome completo"
+  },
+  {
+   "id": "robert-n-bradbury",
+   "onde": "l/1",
+   "antes": "Bradbury é conhecido por dirigir os primeiros westerns de Poverty Row, estrelados por John Wayne na década de 1930. Ele é o pai do famoso ator Bob Steele.",
+   "depois": "Bradbury é conhecido por ter dirigido os primeiros westerns de John Wayne, feitos na década de 1930 pelos pequenos estúdios baratos da chamada Poverty Row. Era pai do famoso ator Bob Steele.",
+   "motivo": "Poverty Row explicado; sintaxe"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/0",
+   "antes": "Ele é conhecido por estrelar em produções de estúdio",
+   "depois": "É conhecido por estrelar produções de grandes estúdios",
+   "motivo": "regência"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/1",
+   "antes": "Ele fez aparições iniciais em papéis coadjuvantes, incluindo em Vanity Fair (2004)",
+   "depois": "No início, fez papéis coadjuvantes, entre eles em Vanity Fair (2004)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/1",
+   "antes": "Seus cinco filmes - lançados",
+   "depois": "Os cinco filmes da série - lançados",
+   "motivo": "sentido"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/1",
+   "antes": "Pattinson também liderou os dramas românticos",
+   "depois": "Pattinson também protagonizou os dramas românticos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/2",
+   "antes": "em filmes independentes de diretores de autor.",
+   "depois": "em filmes independentes de diretores autorais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/2",
+   "antes": "no horror psicológico de Robert Eggers, no The Lighthouse (2019) e no thriller criminal de Lance Oppenheim, Primetime (2026). Na década de 2020, Pattinson voltou ao cinema mainstream com papéis principais nos filmes de ação de Christopher Nolan Tenet (2020) e The Odyssey (2026), no filme de super-heróis de Matt Reeves, The Batman (2022), e na comédia sombria de Bong Joon Ho, Mickey 17 (2025).",
+   "depois": "no horror psicológico The Lighthouse (2019), de Robert Eggers, e no thriller criminal Primetime (2026), de Lance Oppenheim. Na década de 2020, Pattinson voltou ao cinema comercial com papéis principais nos filmes Tenet (2020) e The Odyssey (2026), de Christopher Nolan, no filme de super-heróis The Batman (2022), de Matt Reeves, e na comédia sombria Mickey 17 (2025), de Bong Joon Ho.",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/3",
+   "antes": "através do qual ele incurou em diferentes produções de cinema e palco.",
+   "depois": "por meio da qual se aventurou em diferentes produções de cinema e teatro.",
+   "motivo": "erro de verbo e concordância"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/3",
+   "antes": "Pattinson começou a se modelar quando criança e tem servido como o rosto da fragrância Dior Homme desde 2013.",
+   "depois": "Pattinson começou a trabalhar como modelo quando criança e é o rosto da fragrância Dior Homme desde 2013.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robert-pattinson",
+   "onde": "l/3",
+   "antes": "as pessoas incluíam Pattinson em sua lista",
+   "depois": "a revista People incluiu Pattinson em sua lista",
+   "motivo": "People = revista"
+  },
+  {
+   "id": "robert-wilcox",
+   "onde": "x/0/0",
+   "antes": "na Passadena Community Playhouse",
+   "depois": "na Pasadena Community Playhouse",
+   "motivo": "grafia"
+  },
+  {
+   "id": "robert-wilcox",
+   "onde": "x/0/1",
+   "antes": "e ser um guarda-costas para um político em Los Angeles.",
+   "depois": "e ser guarda-costas de um político em Los Angeles.",
+   "motivo": "regência"
+  },
+  {
+   "id": "robert-wilcox",
+   "onde": "x/0/2",
+   "antes": "pedidos da polícia por distúrbios domésticos. Barrymore relatou seus ataques com o alcoolismo em sua autobiografia de 1957 - mais tarde um filme - Muito, Muito em breve.",
+   "depois": "chamadas à polícia por brigas domésticas. Barrymore relatou os episódios de alcoolismo do casal em sua autobiografia de 1957, *Too Much, Too Soon*, mais tarde levada ao cinema.",
+   "motivo": "tradução literal e título inventado"
+  },
+  {
+   "id": "robert-wilcox",
+   "onde": "x/1/0",
+   "antes": "Um porteiro descobriu seu corpo em um berço Pullman quando tentou acordar o ator na estação de trem de Rochester.",
+   "depois": "Um cabineiro encontrou seu corpo num leito do vagão Pullman ao tentar acordar o ator na parada da estação de Rochester.",
+   "motivo": "berth = leito; porter = cabineiro"
+  },
+  {
+   "id": "roberto-benigni",
+   "onde": "l/0",
+   "antes": "o filme de comédia do Holocausto Life Is Beautiful (1997), pelo qual recebeu o Oscar de Melhor Ator e Melhor Filme Internacional.",
+   "depois": "A Vida É Bela (1997), comédia sobre o Holocausto pela qual recebeu o Oscar de Melhor Ator e o de Melhor Filme Internacional.",
+   "motivo": "título brasileiro; redação"
+  },
+  {
+   "id": "roberto-benigni",
+   "onde": "l/1",
+   "antes": "Benigni fez sua estréia como ator em Berlinguer de 1977, I Love You, que ele também escreveu,",
+   "depois": "Benigni estreou como ator em *Berlinguer ti voglio bene* (1977), que ele também escreveu,",
+   "motivo": "título partido"
+  },
+  {
+   "id": "roberto-benigni",
+   "onde": "l/1",
+   "antes": "o premiado filme Life Is Beautiful (1997)",
+   "depois": "o premiado A Vida É Bela (1997)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "roberto-benigni",
+   "onde": "l/2",
+   "antes": "Ele também atuou em Federico Fellini, A Voz da Lua (1990), Blake Edwards, Filho do Pantera Rosa (1993), Woody Allen, Para Roma com Amor (2012), e Matteo Garrone, Pinóquio (2019, como Geppetto).",
+   "depois": "Também atuou em A Voz da Lua (1990), de Federico Fellini; em *Son of the Pink Panther* (1993), de Blake Edwards; em Para Roma com Amor (2012), de Woody Allen; e em Pinóquio (2019, como Gepeto), de Matteo Garrone.",
+   "motivo": "sintaxe; título inventado"
+  },
+  {
+   "id": "roberto-benigni",
+   "onde": "f/Estilo",
+   "antes": "Filme de comédia, drama de comédia, tragicomédia",
+   "depois": "Comédia, comédia dramática, tragicomédia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "robin-and-the-7-hoods",
+   "onde": "l/0",
+   "antes": "Ele apresenta Peter Falk e Barbara Rush,",
+   "depois": "O elenco inclui ainda Peter Falk e Barbara Rush,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "robin-and-the-7-hoods",
+   "onde": "l/2",
+   "antes": "que foi nomeado para um Oscar de Melhor Canção Original e alcançou uma vida própria independente do filme.",
+   "depois": "que foi indicada ao Oscar de Melhor Canção Original e ganhou vida própria, independente do filme.",
+   "motivo": "concordância e falso cognato"
+  },
+  {
+   "id": "robin-and-the-7-hoods",
+   "onde": "x/0/0",
+   "antes": "de seu ambicioso tenente, Guy Gisborne.",
+   "depois": "de seu ambicioso braço-direito, Guy Gisborne.",
+   "motivo": "lieutenant"
+  },
+  {
+   "id": "robin-and-the-7-hoods",
+   "onde": "x/0/0",
+   "antes": "A notícia não se encaixa bem com o amigo do Big Jim e colega gangster, Robbo, e uma guerra de gangues irrompe.",
+   "depois": "A notícia não agrada a Robbo, amigo de Big Jim e também gângster, e estoura uma guerra de gangues.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/0/0",
+   "antes": "filho do mestre da banda Arthur Pryor e Maud Russell. Ele tinha um irmão, Arthur Pryor Jr., que também era um mestre de banda.",
+   "depois": "filho do regente de banda Arthur Pryor e de Maud Russell. Tinha um irmão, Arthur Pryor Jr., que também era regente de banda.",
+   "motivo": "bandmaster"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/0/0",
+   "antes": "\"ele e a escola se separaram da companhia por mútuo consentimento.\"",
+   "depois": "\"ele e a escola se separaram de comum acordo\".",
+   "motivo": "parted company"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/1/0",
+   "antes": "A estreia de Pryor no palco veio no cinema quando ele tinha 18 anos, depois que ele trabalhou com várias empresas de teatro de repertório.",
+   "depois": "Pryor estreou no palco aos 18 anos, em companhias de teatro de temporada (stock), e depois trabalhou com várias companhias de repertório.",
+   "motivo": "sentido invertido; conforme base"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/1/0",
+   "antes": "Avental Strings (1930)",
+   "depois": "Apron Strings (1930)",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/1/0",
+   "antes": "e Mes for Margaret (1947)",
+   "depois": "e Message for Margaret (1947)",
+   "motivo": "título truncado"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "roger-pryor",
+   "onde": "x/2/0",
+   "antes": "Casou-se, em segundo lugar, em 1936, com a atriz Ann Sothern, e se divorciaram em 1942.",
+   "depois": "Em 1936, casou-se pela segunda vez, com a atriz Ann Sothern; divorciaram-se em 1942.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "t",
+   "antes": "Rokeby Venus",
+   "depois": "Vênus de Rokeby",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/0",
+   "antes": "O Rokeby Venus (também conhecido como",
+   "depois": "A Vênus de Rokeby (também conhecida como",
+   "motivo": "gênero e forma portuguesa"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/0",
+   "antes": "o principal artista da Idade de Ouro Espanhola. Concluído entre",
+   "depois": "o principal artista do Século de Ouro espanhol. Concluída entre",
+   "motivo": "termo usual; gênero"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/0",
+   "antes": "o trabalho retrata a deusa Vênus",
+   "depois": "a obra retrata a deusa Vênus",
+   "motivo": "redação"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/0",
+   "antes": "olhando para um espelho mantido pelo deus romano do amor físico, seu filho Cupido.",
+   "depois": "olhando para um espelho segurado por seu filho Cupido, deus romano do amor físico.",
+   "motivo": "redação"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/1",
+   "antes": "foram citadas como inspirando Velázquez. As Vênuss nuas",
+   "depois": "foram apontadas como inspiração para Velázquez. As Vênus nuas",
+   "motivo": "redação; erro de digitação"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/1",
+   "antes": "já que os espectadores podem ver seu rosto refletido em sua direção.",
+   "depois": "já que o espectador vê o rosto dela refletido na direção dele.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/1",
+   "antes": "a pintura representa uma partida pictórica, através de seu uso central de um espelho, e porque mostra o corpo de Vênus desviado do observador da pintura.",
+   "depois": "a pintura representa uma ruptura pictórica, pelo papel central do espelho e por mostrar o corpo de Vênus de costas para o observador.",
+   "motivo": "departure = ruptura"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/2",
+   "antes": "A Vênus Rokeby é a única fêmea nua sobrevivente de Velázquez. Nudes eram",
+   "depois": "A Vênus de Rokeby é o único nu feminino de Velázquez que sobreviveu. Nus eram",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/2",
+   "antes": "foram cuidadosamente recolhidos pelo círculo da corte",
+   "depois": "eram colecionados com cuidado pelo círculo da corte",
+   "motivo": "collected"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "l/2",
+   "antes": "para a Galeria Nacional, Londres. Embora tenha sido atacado e danificado em 1914 pela sufragista canadense Mary Richardson, logo foi totalmente restaurado e voltou a ser exibido. Apenas pare de óleo atacou-o novamente e quebrou seu vidro protetor em 2023.",
+   "depois": "para a National Gallery, de Londres. Embora tenha sido atacada e danificada em 1914 pela sufragista canadense Mary Richardson, logo foi totalmente restaurada e voltou a ser exibida. Em 2023, ativistas do grupo Just Stop Oil voltaram a atacá-la e quebraram seu vidro protetor.",
+   "motivo": "nome do grupo traduzido; gênero"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "f/Movimento",
+   "antes": "Idade de Ouro Espanhola",
+   "depois": "Século de Ouro espanhol",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "rokeby-venus",
+   "onde": "f/Museu",
+   "antes": "Galeria Nacional",
+   "depois": "National Gallery",
+   "motivo": "nome do museu"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "t",
+   "antes": "Dacia romana",
+   "depois": "Dácia romana",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/0",
+   "antes": "Dacia romana (também conhecida como; ou Dacia Felix) foi uma província do Império Romano de 106 a 271-275 d.C..",
+   "depois": "Dácia romana (também conhecida como Dacia Felix) foi uma província do Império Romano de 106 a 271-275 d.C.",
+   "motivo": "lixo e pontuação"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/0",
+   "antes": "variou de 650 mil a 1.200 mil. Foi conquistada por Trajano (9817) depois de duas campanhas que devastaram o Reino Daciano de Decebalus.",
+   "depois": "variou de 650 mil a 1,2 milhão. Foi conquistada por Trajano (98–117) depois de duas campanhas que devastaram o Reino Dácio de Decébalo.",
+   "motivo": "datas grudadas; nomes"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/0",
+   "antes": "e a maior parte da Moldávia permaneceu",
+   "depois": "e a maior parte da Moldávia permaneceram",
+   "motivo": "concordância"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/1",
+   "antes": "foi dividido em dois departamentos: Dacia Superior (\"Upper Dacia\") e Dacia Inferior (\"Lower Dacia\", mais tarde chamado Dacia Malvensis).",
+   "depois": "foi dividida em duas partes: Dacia Superior (\"Dácia Superior\") e Dacia Inferior (\"Dácia Inferior\", mais tarde chamada Dacia Malvensis).",
+   "motivo": "inglês esquecido; concordância"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/1",
+   "antes": "As três províncias seriam unificadas em 166 e seriam conhecidas como Tres Daciae (\"Três Dacias\") devido às guerras Marcomânicas em curso.",
+   "depois": "Por causa das Guerras Marcomanas em curso, as três províncias foram unificadas em 166 e passaram a ser conhecidas como Tres Daciae (\"Três Dácias\").",
+   "motivo": "causalidade e redação"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/1",
+   "antes": "Dacia romana foi de grande importância",
+   "depois": "A Dácia romana foi de grande importância",
+   "motivo": "artigo e grafia"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/1",
+   "antes": "Oito deles tinham o mais alto posto de colônia.",
+   "depois": "Oito delas tinham o status mais alto, o de colônia.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "Desde a sua criação, a Dacia Romana sofreu",
+   "depois": "Desde a sua criação, a Dácia romana sofreu",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "Os Dacianos Livres, aliados dos Sarmatianos,",
+   "depois": "Os dácios livres, aliados dos sármatas,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "(Godos, Taifali, Heruli e Bastarnae)",
+   "depois": "(godos, taifalos, hérulos e bastarnas)",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "durante o reinado de Galienus (253-268). Aureliano (270-275) formalmente renunciou à Dacia romana",
+   "depois": "durante o reinado de Galieno (253-268). Aureliano (270-275) renunciou formalmente à Dácia romana",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "na Baixa Moesia. A população romanizada ainda foi abandonada,",
+   "depois": "na Baixa Mésia. A população romanizada, porém, foi deixada para trás,",
+   "motivo": "nomes; tradução"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "o latim falado em Dacia,",
+   "depois": "o latim falado na Dácia,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-dacia",
+   "onde": "l/2",
+   "antes": "(a população romanizada de Dacia)",
+   "depois": "(a população romanizada da Dácia)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/0",
+   "antes": "e confiaram parcialmente em seus assuntos mais inclinados náutica, como os gregos e os egípcios, para construir seus navios. Por causa disso, a marinha nunca foi completamente abraçada pelo Estado romano, e considerada um pouco \"não-romana\".",
+   "depois": "e dependeram em parte de seus súditos de maior tradição náutica, como os gregos e os egípcios, para construir seus navios. Por isso, a marinha nunca foi plenamente abraçada pelo Estado romano e era considerada um tanto \"não romana\".",
+   "motivo": "subjects = súditos"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/2",
+   "antes": "na eventual ascensão",
+   "depois": "na posterior ascensão",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/2",
+   "antes": "a grande batalha naval de Actium terminou as guerras civis culminando",
+   "depois": "a grande batalha naval de Áccio pôs fim às guerras civis, culminando",
+   "motivo": "nome e regência"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/3",
+   "antes": "a marinha foi reduzida principalmente para patrulhar, antipirataria e deveres de transporte.",
+   "depois": "a marinha ficou reduzida sobretudo a tarefas de patrulha, combate à pirataria e transporte.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/3",
+   "antes": "A Marinha também manejava e mantinha embarcações",
+   "depois": "A marinha também tripulava e mantinha embarcações",
+   "motivo": "manned"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/4",
+   "antes": "é margem do Império, em novas conquistas ou,",
+   "depois": "Ainda assim, nas margens do Império, em novas conquistas ou,",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/4",
+   "antes": "reduzida a uma sombra de seu antigo eu,",
+   "depois": "reduzida a uma sombra do que fora,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/4",
+   "antes": "Como as ondas sucessivas do Período de Migração caíram nas fronteiras terrestres do Império atingido, a Marinha só poderia desempenhar um papel secundário.",
+   "depois": "Enquanto sucessivas ondas do Período das Migrações se abatiam sobre as fronteiras terrestres do combalido Império, a marinha só pôde desempenhar um papel secundário.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "l/4",
+   "antes": "e invadiu as margens do Mediterrâneo, até saqueando Roma,",
+   "depois": "e atacou as costas do Mediterrâneo, chegando a saquear Roma,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roman-navy",
+   "onde": "f/País",
+   "antes": "Império Romano (27 a.C. - 3955)",
+   "depois": "Império Romano (27 a.C. - 395)",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "romance-of-the-limberlost",
+   "onde": "x/0/0",
+   "antes": "Laurie é repreendida por sua tia Nora e Chris sendo espancado por seu pai adotivo Corson.",
+   "depois": "Laurie leva uma bronca da tia Nora, e Chris é espancado pelo pai adotivo, Corson.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "romance-of-the-limberlost",
+   "onde": "x/0/0",
+   "antes": "junto com seus amigos animais.",
+   "depois": "além dos animais de que é amiga.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "romance-of-the-limberlost",
+   "onde": "f/Produção",
+   "antes": "Scott R. Dunlap (producer)",
+   "depois": "Scott R. Dunlap",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "romance-of-the-limberlost",
+   "onde": "f/Elenco",
+   "antes": "Jean Parker Eric Linden Marjorie Main",
+   "depois": "Jean Parker, Eric Linden, Marjorie Main",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ron-randell",
+   "onde": "x/0/h",
+   "antes": "Início de vida e carreira",
+   "depois": "Início da vida",
+   "motivo": "título repetido com a seção seguinte"
+  },
+  {
+   "id": "ron-randell",
+   "onde": "x/0/0",
+   "antes": "Ernest Randell (m. 26 de maio de 1946) e Louisa Egan, que se casou em 1912.",
+   "depois": "Ernest Randell (morto em 26 de maio de 1946) e Louisa Egan, que se casaram em 1912.",
+   "motivo": "abreviatura ambígua; concordância"
+  },
+  {
+   "id": "ron-randell",
+   "onde": "x/1/0",
+   "antes": "Randell participou de alguns esboços em um clube de atuação social",
+   "depois": "Randell participou de algumas esquetes num clube social de teatro",
+   "motivo": "sketches = esquetes"
+  },
+  {
+   "id": "ron-randell",
+   "onde": "x/1/0",
+   "antes": "Ele fez sua primeira aparição profissional para o ABC às 14 para as Sessões Infantis.",
+   "depois": "Fez sua primeira apresentação profissional aos 14 anos, nos programas infantis da rádio ABC.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ron-randell",
+   "onde": "x/1/0",
+   "antes": "Randell deixou o cargo de escritório",
+   "depois": "Randell deixou o emprego de escritório",
+   "motivo": "redação"
+  },
+  {
+   "id": "ross-alexander",
+   "onde": "x/0/0",
+   "antes": "Alexander Ross Smith. Jr. em Brooklyn, Nova York, filho de Maud Adelle (Nee Cohen)",
+   "depois": "Alexander Ross Smith Jr. no Brooklyn, Nova York, filho de Maud Adelle (nascida Cohen)",
+   "motivo": "pontuação; inglês"
+  },
+  {
+   "id": "ross-alexander",
+   "onde": "x/0/1",
+   "antes": "mas desistiu antes de se formar.",
+   "depois": "mas abandonou os estudos antes de se formar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ross-alexander",
+   "onde": "x/1/0",
+   "antes": "atirando na cabeça com um rifle 22.",
+   "depois": "com um tiro de rifle calibre 22 na cabeça.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ross-alexander",
+   "onde": "x/2/0",
+   "antes": "\"Ele lamentavelmente diz que não sabe como economizar dinheiro, e adivinha que ele terá que conseguir um gerente de negócios.",
+   "depois": "\"Ele confessa, pesaroso, que não sabe economizar dinheiro, e imagina que terá de arranjar um empresário.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ross-alexander",
+   "onde": "x/2/0",
+   "antes": "Alexander atirou na cabeça com uma pistola 22 no celeiro",
+   "depois": "Alexander deu um tiro na cabeça com uma pistola calibre 22 no celeiro",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "l/0",
+   "antes": "dirigido pelo Rei Vidor,",
+   "depois": "dirigido por King Vidor",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "l/1",
+   "antes": "com lançamentos expandindo para várias cidades até 1953.",
+   "depois": "e o lançamento se estendeu a várias cidades em 1953.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "l/2",
+   "antes": "o filme e seu personagem-título serviu de inspiração para Roberta Lee Streeter cantar sob o nome de Bobbie Gentry.",
+   "depois": "o filme e sua personagem-título inspiraram Roberta Lee Streeter a adotar o nome artístico de Bobbie Gentry.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "x/0/0",
+   "antes": "é Desenvolvimento é King Vidor, que foi contratado como diretor, já havia dirigido",
+   "depois": "King Vidor, contratado como diretor, já havia dirigido",
+   "motivo": "lixo"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "x/0/0",
+   "antes": "devido ao que Vidor sentiu foi \"intervenção quase constante\" de Selznick.",
+   "depois": "devido ao que Vidor considerou uma \"intervenção quase constante\" de Selznick.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "ruby-gentry",
+   "onde": "x/0/0",
+   "antes": "Vidor concordou em dirigir, como ele tinha gostado de trabalhar com Jones.",
+   "depois": "Vidor concordou em dirigir, pois tinha gostado de trabalhar com Jones.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "l/0",
+   "antes": "com direção de arte por seu irmão mais novo Vincent.",
+   "depois": "com direção de arte do irmão mais novo, Vincent.",
+   "motivo": "regência"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "l/0",
+   "antes": "os elementos mestres de 35mm são da ITV Studios Global Entertainment. Um vídeo oficial é via The Criterion Collection.",
+   "depois": "os materiais originais em 35 mm pertencem à ITV Studios Global Entertainment. Há uma edição oficial em vídeo pela The Criterion Collection.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "l/1",
+   "antes": "a música foi de Miklos Rozsa.",
+   "depois": "a música, de Miklós Rózsa.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "f/Roteiro",
+   "antes": "Laurence Stallings (adapted by)",
+   "depois": "Laurence Stallings (adaptação)",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "f/Música",
+   "antes": "Miklos Rozsa",
+   "depois": "Miklós Rózsa",
+   "motivo": "grafia"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "f/Fotografia",
+   "antes": "Lee Garmes A.S.C. W. Howard Greene A.S.C.",
+   "depois": "Lee Garmes, W. Howard Greene",
+   "motivo": "lixo"
+  },
+  {
+   "id": "rudyard-kipling-s-jungle-book",
+   "onde": "f/País",
+   "antes": "Reino Unido Estados Unidos",
+   "depois": "Reino Unido, Estados Unidos",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "russ-meyer",
+   "onde": "l/0",
+   "antes": "com humor campista, sátira astuta e mulheres de peito grande, que atraíram um considerável público de culto.",
+   "depois": "com humor kitsch, sátira astuta e mulheres de seios fartos, que conquistaram um considerável público cult.",
+   "motivo": "camp = kitsch"
+  },
+  {
+   "id": "russ-meyer",
+   "onde": "l/1",
+   "antes": "Faster, Pussycat! Matem! Matem! (1965)",
+   "depois": "*Faster, Pussycat! Kill! Kill!* (1965)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "russ-meyer",
+   "onde": "l/1",
+   "antes": "Abaixo do Vale dos Ultra-Vixens (1979)",
+   "depois": "*Beneath the Valley of the Ultra-Vixens* (1979)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "russ-meyer",
+   "onde": "l/1",
+   "antes": "Além do Vale das Bonecas (1970)",
+   "depois": "*Beyond the Valley of the Dolls* (1970)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "russ-meyer",
+   "onde": "x/0/0",
+   "antes": "entre os poucos filmes de Hollywood que retratam uma mulher morrendo de um aborto ilegal em pré-Roe v. Wade America, cuja versão original é considerada perdida.",
+   "depois": "um dos poucos filmes de Hollywood a retratar uma mulher morrendo em consequência de um aborto ilegal nos Estados Unidos anteriores à decisão Roe v. Wade; a versão original do filme é considerada perdida.",
+   "motivo": "inglês esquecido; sintaxe"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/1",
+   "antes": "Ela apareceu em várias partes pouco creditadas antes de ser escalada como a principal dama na Western Harmony Trail (1944) e no papel-título no filme serial Jungle Queen (1945), suas primeiras performances no cinema creditado.",
+   "depois": "Fez vários pequenos papéis sem crédito antes de ser escalada como protagonista feminina do faroeste Harmony Trail (1944) e para o papel-título do seriado Jungle Queen (1945), seus primeiros papéis creditados no cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/2",
+   "antes": "Roman estrelou pela primeira vez o papel-título de",
+   "depois": "Roman foi protagonista pela primeira vez no papel-título de",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/2",
+   "antes": "foi nomeada para o Globo de Ouro",
+   "depois": "foi indicada ao Globo de Ouro",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/3",
+   "antes": "começou a interpretar papéis de convidado para séries de televisão.",
+   "depois": "começou a fazer participações como convidada em séries de televisão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/3",
+   "antes": "Ela também era passageira a bordo da SS Andrea Doria quando colidiu",
+   "depois": "Estava também entre os passageiros do SS Andrea Doria quando o navio colidiu",
+   "motivo": "sujeito ambíguo"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "l/3",
+   "antes": "na peça Dois para a Serra.",
+   "depois": "na peça *Two for the Seesaw*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "ruth-roman",
+   "onde": "f/Cônjuge",
+   "antes": "Jack Flaxman Mortimer Hall Bud Burton Moss William Ross Wilson",
+   "depois": "Jack Flaxman, Mortimer Hall, Bud Burton Moss, William Ross Wilson",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/0",
+   "antes": "US $ 4 bilhões",
+   "depois": "US$ 4 bilhões",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/0",
+   "antes": "dois Oscars da Academia Britânica",
+   "depois": "dois BAFTAs",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/1",
+   "antes": "Ele começou sua carreira de ator em uma idade jovem, estrelando no Disney Channel The All New Mickey Mouse Club (1993-1995) e dramas adolescentes como",
+   "depois": "Começou a carreira de ator ainda criança, no programa The All New Mickey Mouse Club (1993-1995), do Disney Channel, e em dramas adolescentes como",
+   "motivo": "regência"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/3",
+   "antes": "seu álbum de estréia auto-intitulado",
+   "depois": "seu álbum de estreia homônimo",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/1",
+   "antes": "com sua estréia em",
+   "depois": "com sua estreia em",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/1",
+   "antes": "antes de emergir como um homem de liderança por seu papel Noah Calhoun no drama romântico The Notebook (2004) e mais elogios veio com o thriller psicológico Fracture e comédia-drama Lars e a Garota Real ambos (2007). Para o mais tarde, ele recebeu várias indicações de Melhor Ator em cerimônias de premiação.",
+   "depois": "antes de se firmar como protagonista com o papel de Noah Calhoun no drama romântico The Notebook (2004). Mais elogios vieram com o thriller psicológico Fracture e a comédia dramática Lars e a Garota Real, ambos de 2007. Por este último, recebeu várias indicações de Melhor Ator em premiações.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/2",
+   "antes": "Ele também estrelou em filmes aclamados, incluindo o drama romântico Blue Valentine (2010), a comédia Crazy, Stupid, Love, o drama político The Ides of March ambos (2011), o drama de ação Drive (2011), os dramas biográficos de comédia The Big Short (2015) e First Man (2018)",
+   "depois": "Também estrelou filmes aclamados, como o drama romântico Blue Valentine (2010), a comédia Crazy, Stupid, Love e o drama político The Ides of March (ambos de 2011), o drama de ação Drive (2011), a comédia dramática biográfica The Big Short (2015), o drama biográfico First Man (2018)",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/2",
+   "antes": "Sua maior bilheteria veio com os filmes",
+   "depois": "Teve também grandes bilheterias com os filmes",
+   "motivo": "contradiz frase anterior"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/3",
+   "antes": "Ele é co-proprietário da Tagine, um restaurante marroquino",
+   "depois": "É coproprietário do Tagine, um restaurante marroquino",
+   "motivo": "ortografia e gênero"
+  },
+  {
+   "id": "ryan-gosling",
+   "onde": "l/3",
+   "antes": "Gosling está em um relacionamento com sua atriz Eva Mendes.",
+   "depois": "Gosling é companheiro da atriz Eva Mendes.",
+   "motivo": "pronome deslocado"
+  },
+  {
+   "id": "sailor-s-luck",
+   "onde": "l/1",
+   "antes": "O enredo tem um marinheiro em terra deixando cair para uma garota legal, com uma série de mal-entendidos levando cada um a duvidar da lealdade do outro.",
+   "depois": "Na trama, um marinheiro de licença em terra se apaixona por uma moça direita, e uma série de mal-entendidos leva cada um a duvidar da lealdade do outro.",
+   "motivo": "falling for = se apaixonar"
+  },
+  {
+   "id": "sailor-s-luck",
+   "onde": "x/0/0",
+   "antes": "foi mudado de Sorte de Sailor para Bad Boy",
+   "depois": "foi mudado de Sailor's Luck para Bad Boy",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "sailor-s-luck",
+   "onde": "x/0/0",
+   "antes": "O estúdio reinstalou o título original durante a produção. Fox mais tarde lançou Bad Boy em 1935,",
+   "depois": "O estúdio restabeleceu o título original durante a produção. Mais tarde, a Fox lançou um filme chamado Bad Boy, em 1935,",
+   "motivo": "redação"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "robert-n-bradbury",
+   "tipo": "duplicado",
+   "motivo": "mesma base que robert-north-bradbury (Robert North Bradbury); decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "ride-tenderfoot-ride",
+  "ride-the-high-country",
+  "robert-emmett-tansey",
+  "robert-f-mcgowan",
+  "robert-frazer",
+  "robert-hutton",
+  "robert-moog",
+  "robert-n-bradbury",
+  "robert-pattinson",
+  "robert-wilcox",
+  "roberto-benigni",
+  "robin-and-the-7-hoods",
+  "roger-pryor",
+  "rokeby-venus",
+  "roman-dacia",
+  "roman-navy",
+  "romance-of-the-limberlost",
+  "ron-randell",
+  "ross-alexander",
+  "ruby-gentry",
+  "rudyard-kipling-s-jungle-book",
+  "russ-meyer",
+  "ruth-roman",
+  "ryan-gosling",
+  "sailor-s-luck"
+ ]
+}

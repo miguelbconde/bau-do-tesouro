@@ -1,0 +1,963 @@
+{
+ "edicoes": [
+  {
+   "id": "the-pirate",
+   "onde": "x/0/0",
+   "antes": "fantasia sobre ser varrida pelo lendário pirata",
+   "depois": "sonha em ser arrebatada pelo lendário pirata",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-pirate",
+   "onde": "x/0/0",
+   "antes": "Don Pedro Vargas, o novo prefeito rotundo, maçante e muito mais velho da cidade. Embora Manuela esteja menos do que emocionada, ela relutantemente concorda em se casar com o rico Don Pedro, já que ela é órfã sem dote, e sua tia e tio - que a criaram depois que seus pais morreram - estão lutando financeiramente.",
+   "depois": "Don Pedro Vargas, o prefeito da cidade, gorducho, maçante e muito mais velho que ela. Sem nenhum entusiasmo, Manuela concorda, relutante, em se casar com o rico Don Pedro, pois é órfã e não tem dote, e os tios - que a criaram depois da morte dos pais - passam por dificuldades financeiras.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-pirate",
+   "onde": "f/Música",
+   "antes": "Cole Porter (songs), Lennie Hayton (musical direction)",
+   "depois": "Cole Porter (canções), Lennie Hayton (direção musical)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-producers",
+   "onde": "l/0",
+   "antes": "O filme é sobre um contador educado e um produtor de teatro de vigaristas que planeja ficar rico vendendo ações fraudulentamente em um musical de teatro projetado para falhar. Para este fim, eles encontram um roteiro celebrando Adolf Hitler e os nazistas e trazê-lo para o palco. Por causa desse tema, os Produtores foram controversos desde o início e receberam críticas mistas. Tornou-se um filme de culto, e encontrou uma recepção crítica positiva mais tarde.",
+   "depois": "O filme conta a história de um contador tímido e de um produtor teatral trapaceiro que tramam enriquecer vendendo, de forma fraudulenta, cotas de um musical feito para fracassar. Para isso, escolhem uma peça que celebra Adolf Hitler e os nazistas e a levam ao palco. Por causa desse tema, o filme foi controverso desde o início e recebeu críticas mistas. Tornou-se um filme cult e, mais tarde, passou a ser bem recebido pela crítica.",
+   "motivo": "frases sem sentido; título traduzido"
+  },
+  {
+   "id": "the-producers",
+   "onde": "l/1",
+   "antes": "Os Produtores foram a estreia na direção de Brooks. Para o filme, ele ganhou um Oscar",
+   "depois": "*The Producers* foi a estreia de Brooks na direção. Pelo filme, ele ganhou o Oscar",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-producers",
+   "onde": "l/1",
+   "antes": "colocado em décimo primeiro lugar na lista 100 Anos de Ridas da AFI. Mais tarde, foi adaptado por Brooks e Thomas Meehan como um musical de palco, que foi adaptado para um filme novamente em 2005.",
+   "depois": "ficou em 11º lugar na lista 100 Anos... 100 Risadas, da AFI. Mais tarde, Brooks e Thomas Meehan o adaptaram como musical de teatro, que por sua vez voltou ao cinema em 2005.",
+   "motivo": "nome da lista deturpado; redação"
+  },
+  {
+   "id": "the-purple-v",
+   "onde": "l/0",
+   "antes": "O V roxo marcou a estreia do ator Fritz Kortner no cinema americano. Os atores John Archer e Mary McLeod foram emprestados do M-G-M para a produção.",
+   "depois": "*The Purple V* marcou a estreia do ator Fritz Kortner no cinema americano. Os atores John Archer e Mary McLeod foram emprestados pela MGM para a produção.",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "the-purple-v",
+   "onde": "x/0/0",
+   "antes": "O piloto da Força Aérea Real, Jimmy Thorne (John Archer) e Roger (Peter Lawford) estão voltando de um voo noturno de reconhecimento fotográfico sobre a Alemanha, Jimmy reconhece a área.",
+   "depois": "Quando os pilotos da Força Aérea Real Jimmy Thorne (John Archer) e Roger (Peter Lawford) voltam de um voo noturno de reconhecimento fotográfico sobre a Alemanha, Jimmy reconhece a região.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "the-purple-v",
+   "onde": "x/1/0",
+   "antes": "Toda a ação foi filmada em palcos de som com a filmagem principal começando no início de janeiro de 1943.",
+   "depois": "Todas as cenas foram rodadas em estúdio, e as filmagens começaram no início de janeiro de 1943.",
+   "motivo": "tradução literal (sound stages)"
+  },
+  {
+   "id": "the-purple-v",
+   "onde": "f/Elenco",
+   "antes": "John Archer Mary McLeod Fritz Kortner",
+   "depois": "John Archer, Mary McLeod, Fritz Kortner",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "l/0",
+   "antes": "Essencialmente uma turnê da então nova instalação da Walt Disney Studios em Burbank, Califórnia, o filme live-action / animação estrela Algonquin Round Table membro, ator de cinema, escritor e comediante Robert Benchley e muitos funcionários da Disney, como Ward Kimball, Fred Moore, Norman Ferguson, Clarence Nash e Walt Disney, todos como eles mesmos.",
+   "depois": "Essencialmente uma visita às então novas instalações dos Walt Disney Studios em Burbank, Califórnia, o filme, que mistura atores e animação, é estrelado pelo humorista, escritor e ator Robert Benchley, membro da Mesa Redonda do Algonquin, e por muitos funcionários da Disney, como Ward Kimball, Fred Moore, Norman Ferguson, Clarence Nash e o próprio Walt Disney, todos no papel de si mesmos.",
+   "motivo": "sintaxe inglesa"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "l/1",
+   "antes": "com quatro curtos segmentos animados inseridos no tempo de execução: um segmento preto e branco com Casey Junior de Dumbo; e três desenhos animados Technicolor: Baby Weems (apresentado como um storyboard), Como montar um cavalo de Pateta, e o curta-metragem estendido O Dragão Relutante, baseado na história curta de Kenneth Grahame com o mesmo nome.",
+   "depois": "com quatro curtos segmentos animados ao longo do filme: um em preto e branco, com Casey Junior, de Dumbo, e três desenhos em Technicolor: *Baby Weems* (apresentado como storyboard), *How to Ride a Horse*, com o Pateta, e o curta mais longo O Dragão Relutante, baseado no conto homônimo de Kenneth Grahame.",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "x/0/h",
+   "antes": "Visita de operações de estúdio por Benchley",
+   "depois": "A visita de Benchley ao estúdio",
+   "motivo": "título de seção literal"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "x/0/0",
+   "antes": "Após sua chegada, Benchley esquiva-se de um guia de estúdio excessivamente oficial chamado Humphrey (interpretado por Buddy Pepper). Enquanto ele vagueia pelo estúdio, Benchley se depara com várias operações da Disney e aprende sobre o processo de animação tradicional, algumas das facetas das quais são explicadas por um funcionário chamado Doris (Frances Gifford).",
+   "depois": "Ao chegar, Benchley escapa de um guia do estúdio excessivamente formal chamado Humphrey (interpretado por Buddy Pepper). Enquanto passeia pelo estúdio, Benchley vê várias etapas do trabalho da Disney e conhece o processo da animação tradicional, alguns de cujos aspectos lhe são explicados por uma funcionária chamada Doris (Frances Gifford).",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "f/Direção",
+   "antes": "Alfred Werker (live action) Hamilton Luske (animation) Jack Cutting, Ub Iwerks, Jack Kinney (sequence directors)",
+   "depois": "Alfred Werker (cenas com atores), Hamilton Luske (animação), Jack Cutting, Ub Iwerks, Jack Kinney (diretores de sequência)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "f/Elenco",
+   "antes": "Robert Benchley Frances Gifford Buddy Pepper Nana Bryant",
+   "depois": "Robert Benchley, Frances Gifford, Buddy Pepper, Nana Bryant",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-reluctant-dragon",
+   "onde": "f/Música",
+   "antes": "Frank Churchill Larry Morey",
+   "depois": "Frank Churchill, Larry Morey",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "l/0",
+   "antes": "A Revolta de Mamie Stover é um filme",
+   "depois": "*The Revolt of Mamie Stover* é um filme",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "l/0",
+   "antes": "e a cinematografia de Leo Tover",
+   "depois": "e a fotografia de Leo Tover",
+   "motivo": "termo"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "x/0/0",
+   "antes": "é pressionada a deixar São Francisco pela polícia",
+   "depois": "é forçada pela polícia a deixar São Francisco",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "x/0/0",
+   "antes": "Inicialmente hostil, Mamie suaviza um pouco quando ele começa a usar a história de vida dela para material para sua escrita. Um romance a bordo se desenvolve; Jim se oferece para ajudar Mamie a fazer algo de si mesma, mas dentro dos limites. Quando atracam em Honolulu, Mamie vê por que quando Jim é recebido em terra por sua querida Annalee.",
+   "depois": "Hostil no início, Mamie se abranda um pouco quando ele passa a usar a história de vida dela como material para seus livros. Os dois têm um romance a bordo; Jim se oferece para ajudar Mamie a mudar de vida, mas só até certo ponto. Quando atracam em Honolulu, Mamie entende o porquê: Jim é recebido no cais pela namorada, Annalee.",
+   "motivo": "tradução literal; frase sem sentido"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "x/1/0",
+   "antes": "tinha comprado os direitos do romance de Huie com o mesmo nome.",
+   "depois": "tinha comprado os direitos do romance de Huie.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "the-revolt-of-mamie-stover",
+   "onde": "f/Elenco",
+   "antes": "Jane Russell Richard Egan Joan Leslie Agnes Moorehead",
+   "depois": "Jane Russell, Richard Egan, Joan Leslie, Agnes Moorehead",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-right-to-be-happy",
+   "onde": "l/0",
+   "antes": "O Direito de Ser Feliz é um filme mudo americano de 1916 que se inspira na novela de Charles Dickens de 1843, A Christmas Carol.",
+   "depois": "*The Right to Be Happy* é um filme mudo americano de 1916 inspirado na novela *A Christmas Carol* (1843), de Charles Dickens.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-right-to-be-happy",
+   "onde": "l/0",
+   "antes": " Foi a primeira e única adaptação cinematográfica de uma empresa de cinema americana ou estrangeira durante a era do silêncio. O filme foi dirigido por Rupert Julian e apoiado por um elenco de jogadores do Universal Bluebird, incluindo",
+   "depois": " O filme foi dirigido por Rupert Julian, com um elenco de atores contratados da Bluebird, da Universal, entre eles",
+   "motivo": "frase sem sentido e não confirmada na base; tradução literal (players)"
+  },
+  {
+   "id": "the-right-to-be-happy",
+   "onde": "l/1",
+   "antes": "recebe uma visita do fantasma de seu ex-parceiro de negócios, Jacob Marley, e os espíritos que representam o Natal Passado, Presente e Ainda por Vir.",
+   "depois": "recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos espíritos do Natal Passado, do Natal Presente e do Natal Futuro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-right-to-be-happy",
+   "onde": "l/2",
+   "antes": "Como muitas adaptações cinematográficas, é preciso certas liberdades artísticas com o material de origem. Este filme carregava a marca \"Bluebird Photoplay\" da Universal, designando um recurso mais mainstream e um orçamento maior do que uma produção de Red Feather. Bluebirds também eram conhecidos por obras de arte distintas, como exibido no cartaz do filme Burton Rice desta página.",
+   "depois": "Como muitas adaptações, toma certas liberdades com o original. O filme levava a marca \"Bluebird Photoplay\", da Universal, que indicava um longa de maior apelo popular e orçamento maior que uma produção da marca Red Feather. Os filmes Bluebird também eram conhecidos pelos cartazes de arte marcante, como o deste filme, de Burton Rice.",
+   "motivo": "tradução literal; referência a página da Wikipédia"
+  },
+  {
+   "id": "the-right-to-be-happy",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "l/0",
+   "antes": "O filme Mercury incluiu Os Caçadores de Salvação em sua lista",
+   "depois": "A revista Film Mercury incluiu *The Salvation Hunters* em sua lista",
+   "motivo": "nome deturpado; título traduzido"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "x/0/0",
+   "antes": "Há importantes fragmentos de vida que foram evitados pelo filme porque o Pensamento está em causa e não o Corpo. Um pensamento pode criar e destruir nações, e é ainda mais poderoso porque nasce do sofrimento, vive em silêncio e morre quando faz seu trabalho. Nosso objetivo tem sido fotografar um pensamento - um pensamento que guia os humanos que rastejam perto da terra - cujas vidas são simples - que não começam em lugar nenhum e não terminam em lugar nenhum.",
+   "depois": "O filme abre com um prefácio: \"Há fragmentos importantes da vida que o cinema tem evitado, porque dizem respeito ao Pensamento, e não ao Corpo. Um pensamento pode criar e destruir nações, e é ainda mais poderoso por nascer do sofrimento, viver em silêncio e morrer quando cumpre sua tarefa. Nosso objetivo foi fotografar um pensamento - um pensamento que guia seres humanos que rastejam rente à terra - cujas vidas são simples - que não começam em lugar nenhum e não terminam em lugar nenhum.\"",
+   "motivo": "citação apresentada como enredo (conferido na base)"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "x/1/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "título de seção literal"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "x/1/0",
+   "antes": "assistente-diretor e escritor no filme de Roy William Neill Por Direito Divino (1924) e aceitou a oferta, com a ressalva de que eles substituem seu próprio roteiro, Os Caçadores de Salvação, com o qual Arthur concordou.",
+   "depois": "assistente de direção e roteirista em *By Divine Right* (1924), de Roy William Neill, e aceitou a oferta, com a condição de que filmassem em vez dela um roteiro dele, *The Salvation Hunters*, e Arthur concordou.",
+   "motivo": "sintaxe; títulos traduzidos"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "f/Elenco",
+   "antes": "Georgia Hale George K. Arthur",
+   "depois": "Georgia Hale, George K. Arthur",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-salvation-hunters",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "the-san-antonio-kid",
+   "onde": "l/0",
+   "antes": "Foi o quarto de vinte e três filmes Red Ryder que seriam produzidos pela Republic Pictures e o primeiro sem George \"Gabby\" Hayes que tinha estrelado com Elliott desde que se mudou para a Republic Pictures. A foto foi tirada no estúdio, junto com locais ao ar livre em Iverson Ranch, 1 Iverson Lane, Chatsworth, Los Angeles, CA, EUA.",
+   "depois": "Foi o quarto dos 23 filmes de Red Ryder produzidos pela Republic Pictures e o primeiro sem George \"Gabby\" Hayes, que contracenava com Elliott desde que este passara para a Republic. O filme foi rodado no estúdio e em locações externas no Iverson Ranch, em Chatsworth, Los Angeles.",
+   "motivo": "tradução literal (picture = filme); endereço despejado"
+  },
+  {
+   "id": "the-san-antonio-kid",
+   "onde": "x/0/0",
+   "antes": "descobre petróleo em terra de Ben Taylor (Jack Kirk). Acreditando que os depósitos se estendem às fazendas vizinhas, Garfield liga sua empresa para que o petróleo possa estar presente e então se junta ao arqui-inimigo de Red Ryder, Ace Hanlon (Glenn Strange). Hanlon, o dono do salão local e sua gangue instigam uma onda de terror contra os fazendeiros na esperança de afastar os fazendeiros, comprar suas terras a preços baratos e fazer uma fortuna vendendo-a para a Metropolitan Oil Company para quem Garfield trabalha.",
+   "depois": "descobre petróleo nas terras de Ben Taylor (Jack Kirk). Acreditando que as jazidas se estendem às fazendas vizinhas, Garfield telegrafa à sua empresa avisando que pode haver petróleo e depois se alia ao arqui-inimigo de Red Ryder, Ace Hanlon (Glenn Strange). Hanlon, dono do saloon local, e seu bando desencadeiam uma onda de terror contra os fazendeiros, na esperança de expulsá-los, comprar suas terras a preço baixo e fazer fortuna vendendo-as à Metropolitan Oil Company, para a qual Garfield trabalha.",
+   "motivo": "frase sem sentido; salão = saloon"
+  },
+  {
+   "id": "the-san-antonio-kid",
+   "onde": "x/1/0",
+   "antes": "San Antonio Kid foi baseado nos personagens criados na história em quadrinhos de Fred Harman, Red Ryder. O filme foi lançado em 16 de agosto de 1944 e relançado novamente em 1949.",
+   "depois": "*The San Antonio Kid* baseia-se nos personagens da história em quadrinhos Red Ryder, de Fred Harman. O filme foi lançado em 16 de agosto de 1944 e relançado em 1949.",
+   "motivo": "redação; redundância"
+  },
+  {
+   "id": "the-san-antonio-kid",
+   "onde": "f/Produção",
+   "antes": "Stephen Auer (associate producer)",
+   "depois": "Stephen Auer (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-sand-pebbles",
+   "onde": "l/0",
+   "antes": "Conta a história de um companheiro de primeira classe de um maquinista da Marinha dos EUA, independente e rebelde,",
+   "depois": "Conta a história de um maquinista de primeira classe da Marinha dos EUA, independente e rebelde,",
+   "motivo": "tradução literal (Machinist's Mate)"
+  },
+  {
+   "id": "the-sand-pebbles",
+   "onde": "l/1",
+   "antes": "Robert Anderson adaptou o roteiro do romance de 1962 de mesmo nome de Richard McKenna.",
+   "depois": "Robert Anderson escreveu o roteiro a partir do romance de McKenna, publicado em 1962.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "the-sand-pebbles",
+   "onde": "l/2",
+   "antes": "O Sand Pebbles foi um sucesso crítico e comercial durante seu lançamento geral.",
+   "depois": "*The Sand Pebbles* foi um sucesso de crítica e de público em seu lançamento.",
+   "motivo": "título; redação"
+  },
+  {
+   "id": "the-sand-pebbles",
+   "onde": "l/2",
+   "antes": "e oito Globo de Ouro",
+   "depois": "e a oito Globos de Ouro",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-sand-pebbles",
+   "onde": "x/0/0",
+   "antes": "durante sua era de senhor da guerra, o Mate de primeira classe Jake Holman da Marinha Machinista transfere-se para a canhoneira USS San Pablo da Patrulha do Rio Yangtze como seu novo engenheiro. Quase imediatamente, ele perturba a tripulação quando ele não vai aceitar os refrigerantes que eles usam para fazer a maioria de suas funções. Em vez disso, Holman assume a responsabilidade pessoal da sala de máquinas.",
+   "depois": "na era dos senhores da guerra, o maquinista de primeira classe da Marinha Jake Holman é transferido para a canhoneira USS San Pablo, da Patrulha do Rio Yangtze, como seu novo engenheiro. Quase de imediato, ele incomoda a tripulação ao recusar os cules (trabalhadores chineses) que fazem a maior parte do serviço dos marinheiros. Holman assume pessoalmente a casa de máquinas.",
+   "motivo": "absurdo (coolies = cules, não refrigerantes); tradução literal"
+  },
+  {
+   "id": "the-sandpiper",
+   "onde": "l/0",
+   "antes": "O Sandpiper é um filme de 1965",
+   "depois": "*The Sandpiper* é um filme de 1965",
+   "motivo": "título"
+  },
+  {
+   "id": "the-sandpiper",
+   "onde": "l/0",
+   "antes": "o terceiro de onze filmes estrelados pelo casal de poder. O filme explora a relação entre um diretor reprimido de escola religiosa e um artista de espírito livre da Califórnia nos anos que unem os movimentos beatnik e hippie dos anos 60.",
+   "depois": "o terceiro dos onze filmes estrelados pelo célebre casal. O filme explora a relação entre o diretor reprimido de uma escola religiosa e uma artista de espírito livre da Califórnia, na transição entre os movimentos beatnik e hippie, nos anos 1960.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "the-sandpiper",
+   "onde": "x/0/0",
+   "antes": "é uma mãe solteira, solteira e de espírito livre que vive com seu filho pré-adolescente Danny em uma casa de praia isolada em Big Sur, Califórnia. Ela ganha a vida modesta como artista e ensina o filho por preocupação de que ele será obrigado a seguir normas sociais convencionais sufocantes em uma escola pública. Recentemente, Danny entrou em problemas legais três vezes, um de tocar indecentemente uma garota da sua idade, e atirar em um fawn para entender se a caça é \"divertida\".",
+   "depois": "é uma mãe solteira de espírito livre que vive com o filho pré-adolescente, Danny, numa casa de praia isolada em Big Sur, Califórnia. Ganha a vida modestamente como artista e educa o filho em casa, por temer que numa escola pública ele seja obrigado a seguir normas sociais convencionais e sufocantes. Danny já teve problemas com a lei três vezes, entre elas por tocar de forma indecente uma menina da sua idade e por atirar num filhote de cervo para saber se caçar é \"divertido\".",
+   "motivo": "palavra repetida; inglês (fawn); sintaxe"
+  },
+  {
+   "id": "the-sandpiper",
+   "onde": "x/2/0",
+   "antes": "A personagem Laura Reynolds, cuida de um sandpiper com uma asa quebrada, como Edward Hewitt olha. O pássaro vive em sua casa até que seja curado e depois voa livre, embora volte ocasionalmente. Este sandpiper é usado",
+   "depois": "Laura Reynolds cuida de um maçarico (sandpiper, em inglês) de asa quebrada, enquanto Edward Hewitt observa. O pássaro vive em sua casa até se curar e depois voa livre, embora volte de vez em quando. Esse maçarico é usado",
+   "motivo": "tradução literal; nome da ave"
+  },
+  {
+   "id": "the-sandpiper",
+   "onde": "f/Roteiro",
+   "antes": "Irene Kemp (adaptation), Louis Kemp (adaptation)",
+   "depois": "Irene Kemp (adaptação), Louis Kemp (adaptação)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "l/0",
+   "antes": "estrelado por Victor Mature, apoiado por Karen Steele, James Olson e Claude Akins.",
+   "depois": "estrelado por Victor Mature, com Karen Steele, James Olson e Claude Akins.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "l/0",
+   "antes": "um repelente histórico de tubarões desenvolvido",
+   "depois": "um repelente de tubarões real, desenvolvido",
+   "motivo": "sentido"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "l/1",
+   "antes": "Foi um dos primeiros filmes a focar em tubarões.",
+   "depois": "Foi um dos primeiros filmes a ter tubarões como tema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "x/0/0",
+   "antes": "A pequena equipe de pesquisa lá foi liderada por dez meses pelo tenente-comandante Leonard \"Len\" Evans (Coolidge), um ictiologista anteriormente com a Instituição Scripps, assistido por um químico, Alferes \"Dunk\" Duncan (Olson) e um cinegrafista, suboficial \"Gordy\" Gordon (Akins).",
+   "depois": "A pequena equipe de pesquisa local é chefiada há dez meses pelo tenente-comandante Leonard \"Len\" Evans (Coolidge), ictiólogo que trabalhara na Instituição Scripps, com a ajuda de um químico, o segundo-tenente \"Dunk\" Duncan (Olson), e de um cinegrafista, o suboficial \"Gordy\" Gordon (Akins).",
+   "motivo": "redação; posto"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "x/1/0",
+   "antes": "Samuel Goldwyn Jr. produziu o filme para a Formosa Productions, que foi lançado pela United Artists. Foi o segundo filme de Goldwyn Jr, seguindo Man with the Gun. Ele anunciou em dezembro de 1954, baseado em um roteiro de Art e Jo Napoleon. Chamava-se Sharkfighter.",
+   "depois": "Samuel Goldwyn Jr. produziu o filme pela Formosa Productions, e a United Artists o lançou. Foi o segundo filme de Goldwyn Jr., depois de *Man with the Gun*. Ele anunciou o projeto em dezembro de 1954, com base num roteiro de Art e Jo Napoleon, sob o título *Sharkfighter*.",
+   "motivo": "frases cortadas"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "x/2/h",
+   "antes": "Filmando",
+   "depois": "Filmagens",
+   "motivo": "título de seção literal"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "x/2/0",
+   "antes": "Os Sharkfighters foram filmados em CinemaScope e Technicolor em Cuba com uma narração de abertura de Charles Collingwood e lançado em novembro de 1956 pela United Artists. Tiros na maior parte parecem lugar na Ilha de Pines, ao sul da ilha principal.",
+   "depois": "*The Sharkfighters* foi filmado em CinemaScope e Technicolor em Cuba, com narração de abertura de Charles Collingwood, e lançado em novembro de 1956 pela United Artists. As filmagens parecem ter ocorrido, em sua maior parte, na Ilha de Pinos, ao sul da ilha principal.",
+   "motivo": "frase sem sentido (shooting = filmagem)"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "f/Roteiro",
+   "antes": "Jonathan Robinson Lawrence Roman",
+   "depois": "Jonathan Robinson, Lawrence Roman",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-sharkfighters",
+   "onde": "f/Elenco",
+   "antes": "Victor Mature Karen Steele James Olson Philip Coolidge",
+   "depois": "Victor Mature, Karen Steele, James Olson, Philip Coolidge",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-snows-of-kilimanjaro",
+   "onde": "l/0",
+   "antes": "baseado no conto de Ernest Hemingway de 1936, com o mesmo nome publicado pela primeira vez na revista Esquire em 1936 e depois republicado na Quinta Coluna e nas Primeiras Quarenta e Nove Histórias (1938).",
+   "depois": "baseado no conto homônimo de Ernest Hemingway, publicado pela primeira vez na revista Esquire em 1936 e depois reunido no livro *The Fifth Column and the First Forty-Nine Stories* (1938).",
+   "motivo": "título de livro desmembrado e traduzido; redundância"
+  },
+  {
+   "id": "the-snows-of-kilimanjaro",
+   "onde": "l/0",
+   "antes": "(um personagem inventado para o filme). O final do filme não reflete o conto.",
+   "depois": "(uma personagem criada para o filme). O final do filme é diferente do conto.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "the-snows-of-kilimanjaro",
+   "onde": "l/1",
+   "antes": "As Neves de Kilimanjaro foram um sucesso crítico e comercial após seu lançamento e se tornou o terceiro filme de maior bilheteria de 1952. Foi indicado a dois Oscars no 25o Oscar, de Melhor Fotografia, Melhor Direção de Arte e Cor",
+   "depois": "O filme foi um sucesso de crítica e de público e se tornou o terceiro de maior bilheteria de 1952. Foi indicado a dois Oscars na 25ª cerimônia, de Melhor Fotografia em Cores e Melhor Direção de Arte em Cores",
+   "motivo": "título traduzido; categorias deturpadas"
+  },
+  {
+   "id": "the-snows-of-kilimanjaro",
+   "onde": "x/0/0",
+   "antes": "\"Kilimanjaro é uma montanha coberta de neve de 19,710 pés de altura, e é dito ser a montanha mais alta da África. Perto do cume ocidental há a carcaça seca e congelada de um leopardo. Ninguém explicou o que o leopardo estava procurando naquela altitude, embora o filme omita a segunda frase da citação original.",
+   "depois": "\"O Kilimanjaro é uma montanha coberta de neve, com 19.710 pés de altura, e dizem que é a montanha mais alta da África. Perto do cume ocidental há a carcaça seca e congelada de um leopardo. Ninguém explicou o que o leopardo procurava naquela altitude.\" O filme omite a segunda frase do texto original.",
+   "motivo": "aspas sem fechar; redação"
+  },
+  {
+   "id": "the-spiral-staircase",
+   "onde": "l/0",
+   "antes": "A Escada Espiral é um filme de terror psicológico americano de 1946 dirigido por Robert Siodmak e estrelado por Dorothy McGuire, George Brent e Ethel Barrymore. Situado ao longo de uma noite,",
+   "depois": "*The Spiral Staircase* é um filme de terror psicológico americano de 1946 dirigido por Robert Siodmak e estrelado por Dorothy McGuire, George Brent e Ethel Barrymore. Passado ao longo de uma única noite,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-spiral-staircase",
+   "onde": "l/0",
+   "antes": "por um assassino em série visando mulheres com deficiência",
+   "depois": "por um assassino em série que ataca mulheres com deficiência",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-spiral-staircase",
+   "onde": "l/0",
+   "antes": "Foi adaptado para a tela por Mel Dinelli do romance Some Must Watch (1933) por Ethel Lina White.",
+   "depois": "Mel Dinelli adaptou para o cinema o romance *Some Must Watch* (1933), de Ethel Lina White.",
+   "motivo": "sintaxe inglesa"
+  },
+  {
+   "id": "the-spiral-staircase",
+   "onde": "l/1",
+   "antes": "e lançou McGuire na liderança",
+   "depois": "e escalou McGuire para o papel principal",
+   "motivo": "falso cognato (cast)"
+  },
+  {
+   "id": "the-spiral-staircase",
+   "onde": "l/2",
+   "antes": "A Escada Espiral estreou em Nova York em 6 de fevereiro de 1946 e se tornou um sucesso de bilheteria, ganhando quase US $ 3 milhões. Foi recebido por críticas favoráveis, elogiado por sua cinematografia, atmosfera e suspense. Barrymore ganhou uma indicação ao Oscar de Melhor Atriz Coadjuvante por sua atuação no filme. Nos anos desde o seu lançamento, estudiosos do cinema notaram a Escada Espiral por sua mistura estilística de horror e elementos de cinema noir.",
+   "depois": "*The Spiral Staircase* estreou em Nova York em 6 de fevereiro de 1946 e se tornou um sucesso de bilheteria, rendendo quase US$ 3 milhões. Recebeu críticas favoráveis, que elogiaram a fotografia, a atmosfera e o suspense. Barrymore foi indicada ao Oscar de Melhor Atriz Coadjuvante por sua atuação. Desde o lançamento, estudiosos de cinema têm destacado o filme por mesclar elementos de horror e de filme noir.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "the-story-of-ruth",
+   "onde": "l/0",
+   "antes": "é um filme de 1960 de romance histórico americano dirigido",
+   "depois": "é um filme romântico histórico americano de 1960 dirigido",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "the-story-of-ruth",
+   "onde": "l/0",
+   "antes": "é uma adaptação do Livro Bíblico de Ruth.",
+   "depois": "é uma adaptação do Livro de Rute, da Bíblia.",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "the-story-of-ruth",
+   "onde": "x/0/0",
+   "antes": "é vendida por seu pai, como sua filha mais forte e bonita, a um padre de Chemosh, para ser treinada a serviço da divindade moabita. Meses depois, considerada a candidata mais atraente e imaculada, Ruth é selecionada de uma lista de sacerdotisas em treinamento para serem sacrificadas durante o ritual anual para Chemosh.",
+   "depois": "é vendida pelo pai, por ser a mais forte e bonita de suas filhas, a um sacerdote de Quemós, para ser preparada para servir a essa divindade moabita. Meses depois, considerada a candidata mais atraente e imaculada, Ruth é escolhida entre as sacerdotisas em formação para ser sacrificada no ritual anual a Quemós.",
+   "motivo": "falso cognato (priest = sacerdote); forma portuguesa; concordância"
+  },
+  {
+   "id": "the-story-of-ruth",
+   "onde": "f/Elenco",
+   "antes": "Elana Eden Stuart Whitman Tom Tryon Peggy Wood Viveca Lindfors Jeff Morrow",
+   "depois": "Elana Eden, Stuart Whitman, Tom Tryon, Peggy Wood, Viveca Lindfors, Jeff Morrow",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-talk-of-the-town",
+   "onde": "l/0",
+   "antes": "com um elenco de apoio com Edgar Buchanan e Glenda Farrell. O roteiro foi escrito por Irwin Shaw e Sidney Buchman (e uma adaptação de Dale Van Every) de uma história de Sidney Harmon.",
+   "depois": "com Edgar Buchanan e Glenda Farrell no elenco de apoio. O roteiro foi escrito por Irwin Shaw e Sidney Buchman (com adaptação de Dale Van Every) a partir de uma história de Sidney Harmon.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-talk-of-the-town",
+   "onde": "l/0",
+   "antes": "foi a segunda vez que Grant e Arthur foram emparelhados em um filme, depois de Only Angels Have Wings (1939).",
+   "depois": "foi a segunda vez que Grant e Arthur formaram par num filme, depois de *Only Angels Have Wings* (1939).",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-talk-of-the-town",
+   "onde": "x/0/0",
+   "antes": "é acusado de incêndio criminoso e assassinato, incendiando uma fábrica de lã, matando o capataz da fábrica, Clyde Bracken. No meio do julgamento, Dilg escapa da prisão e procura abrigo em uma cabana remota de propriedade da ex-colega de escola Nora Shelley, sobre quem ele teve uma queda por anos. Shelley, agora professora, alugou a casa desocupada para o verão para o ilustre professor de direito Michael Lightcap, que planeja usar este local isolado para escrever um livro. Tanto Lightcap quanto Dilg chegam em poucos minutos um do outro, então Shelley decide esconder Dilg no sótão.",
+   "depois": "é acusado de incêndio criminoso e homicídio por ter incendiado uma fábrica de lã e causado a morte do capataz, Clyde Bracken. No meio do julgamento, Dilg foge da prisão e se abriga numa casa isolada que pertence a uma antiga colega de escola, Nora Shelley, por quem é apaixonado há anos. Shelley, agora professora, alugou a casa para o verão ao ilustre professor de direito Michael Lightcap, que pretende escrever um livro naquele lugar isolado. Lightcap e Dilg chegam com poucos minutos de diferença, e Shelley decide esconder Dilg no sótão.",
+   "motivo": "redação; sintaxe"
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "onde": "l/0",
+   "antes": "O Caso Thomas Crown é um filme",
+   "depois": "*The Thomas Crown Affair* é um filme",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "onde": "l/0",
+   "antes": "que é contratada para investigar os culpados de um assalto a banco multimilionário orquestrado por Thomas Crown (McQueen).",
+   "depois": "contratada para investigar um assalto milionário a banco planejado por Thomas Crown (McQueen).",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "onde": "l/1",
+   "antes": "ganhando Melhor Canção Original por Michel Legrand \"The Windmills of Your Mind\".",
+   "depois": "e ganhou o de Melhor Canção Original, por \"The Windmills of Your Mind\", de Michel Legrand.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "onde": "l/1",
+   "antes": "estrelando Michelle Yeoh",
+   "depois": "estrelada por Michelle Yeoh",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-thomas-crown-affair",
+   "onde": "x/0/0",
+   "antes": "é um viciado em adrenalina bonito, ousado e culto. Por tédio, ele planeja um assalto de US$ 2,66 milhões de um banco de Boston, com o motorista despejando o dinheiro em uma lata de lixo tranquila. Nenhum dos homens conhece a Coroa cara a cara, nem se conhecem ou se conhecem antes do roubo. Crown recupera o dinheiro depois de secretamente seguir a queda. Ele deposita em uma conta",
+   "depois": "é um homem bonito, ousado e culto, que vive atrás de emoções fortes. Por tédio, planeja um assalto de US$ 2,66 milhões a um banco de Boston, executado por cinco homens; o motorista da fuga larga o dinheiro numa lata de lixo de um cemitério tranquilo. Nenhum dos homens jamais vê Crown cara a cara, nem se conhecem entre si antes do roubo. Crown recolhe o dinheiro depois de seguir às escondidas a entrega. Ele o deposita numa conta",
+   "motivo": "nome traduzido (a Coroa); frases sem sentido (conferido na base)"
+  },
+  {
+   "id": "the-time-machine-2",
+   "onde": "l/0",
+   "antes": "baseado na novela de 1895 do mesmo título de H. G. Wells",
+   "depois": "baseado na novela homônima de H. G. Wells, de 1895",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-time-machine-2",
+   "onde": "l/0",
+   "antes": "a Eloi passiva, infantil e vegetariana e os Morlocks que vivem no subsolo, que se alimentam dos Eloi. Recebeu o Oscar de Melhores Efeitos Especiais por seus efeitos fotográficos de lapso de tempo,",
+   "depois": "os Eloi, passivos, infantis e vegetarianos, e os Morlocks, que vivem no subsolo e se alimentam dos Eloi. Recebeu o Oscar de Melhores Efeitos Especiais por seus efeitos de fotografia acelerada (time-lapse),",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "the-time-machine-2",
+   "onde": "x/0/0",
+   "antes": "quatro amigos chegam para jantar na casa de Londres de seu amigo inventor George. Ele está ausente, então aparece de repente, enredado e exausto. Ele conta o que aconteceu com ele.",
+   "depois": "quatro amigos chegam para jantar na casa londrina de seu amigo George, um inventor. Ele não está, mas de repente aparece, desgrenhado e exausto, e conta o que lhe aconteceu.",
+   "motivo": "tradução literal (disheveled)"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/0",
+   "antes": "O Tingler é um filme",
+   "depois": "*The Tingler* é um filme",
+   "motivo": "título"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/0",
+   "antes": "e estrelando Vincent Price.",
+   "depois": "e é estrelado por Vincent Price.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/1",
+   "antes": "chamado de \"tinteiro\", que se alimenta do medo. A criatura ganhou seu nome fazendo a espinha de seu hospedeiro \"tingle\" quando o hospedeiro está assustado. Em linha com outros filmes de terror do Castelo,",
+   "depois": "chamado de \"tingler\", que se alimenta do medo. A criatura recebeu esse nome porque provoca um formigamento (\"tingle\", em inglês) na espinha do hospedeiro quando ele se assusta. Como em outros filmes de terror de Castle,",
+   "motivo": "nome deturpado; Castle traduzido como Castelo"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/1",
+   "antes": "Castle usou truques para vender o filme. O Tingler continua sendo mais conhecido por um truque chamado \"Percepto!\", um dispositivo vibratório, em algumas das cadeiras de teatro, que a ação na tela ativou.",
+   "depois": "Castle usou truques promocionais para vender o filme. *The Tingler* é mais conhecido até hoje por um truque chamado \"Percepto!\": um dispositivo vibratório instalado em algumas poltronas do cinema e acionado em certos momentos da ação na tela.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/2",
+   "antes": "agora é considerado um filme de culto campestre.",
+   "depois": "agora é considerado um filme cult de estilo camp.",
+   "motivo": "absurdo (camp)"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/3",
+   "antes": "Um romance de sequência,",
+   "depois": "Um romance de continuação,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "l/3",
+   "antes": "ocorrendo e continuando os eventos do filme original cinquenta anos depois; uma gravação de áudio-livro sem abreviações do romance foi lançada",
+   "depois": "que se passa cinquenta anos depois e dá continuidade aos eventos do filme; uma versão integral do romance em audiolivro foi lançada",
+   "motivo": "tradução literal (unabridged)"
+  },
+  {
+   "id": "the-tingler",
+   "onde": "f/Elenco",
+   "antes": "Vincent Price Judith Evelyn",
+   "depois": "Vincent Price, Judith Evelyn",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/0",
+   "antes": "pelo pintor holandês e flamengo Pieter Bruegel, o Velho. O mais antigo dos três, uma miniatura pintada em marfim, foi concluída em 1552-1553, enquanto Bruegel estava em Roma, e agora está perdido. As duas obras sobreviventes são pinturas a óleo em painéis de madeira, às vezes distinguidas pelo prefixo \"Grande\" e \"Pequeno\" e pela sua localização atual: Kunsthistorisches Museum Wien em Viena e o último no Museu Boijmans Van Beuningen em Roterdã. A Torre de Babel em Viena é datada de 1563, enquanto a versão em Roterdão é sem data,",
+   "depois": "pelo pintor flamengo Pieter Bruegel, o Velho. A mais antiga das três, uma miniatura pintada em marfim, foi concluída em 1552-1553, quando Bruegel estava em Roma, e hoje está perdida. As duas obras que sobrevivem são pinturas a óleo sobre painéis de madeira, às vezes distinguidas pelos qualificativos \"Grande\" e \"Pequena\" e pela localização atual: a primeira no Kunsthistorisches Museum, em Viena, e a segunda no Museu Boijmans Van Beuningen, em Roterdã. A Torre de Babel de Viena é datada de 1563, enquanto a versão de Roterdã não tem data,",
+   "motivo": "concordância; sintaxe; grafia do Brasil"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/1",
+   "antes": "seremos espalhados sobre a face de toda a terra. \" Deus pune",
+   "depois": "seremos espalhados sobre a face de toda a terra'.\" Deus pune",
+   "motivo": "aspas"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/1",
+   "antes": "'Venha, vamos construir",
+   "depois": "'Venham, vamos construir",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/2",
+   "antes": "A Torre de Babel em Roterdão é pintada em uma tela de metade da largura e metade da altura da Torre de Babel em Viena.",
+   "depois": "A Torre de Babel de Roterdã é pintada num painel com a metade da largura e da altura da Torre de Babel de Viena.",
+   "motivo": "grafia do Brasil; painel, não tela"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/2",
+   "antes": "a Torre de Roterdã inicialmente",
+   "depois": "a Torre de Roterdã, a princípio,",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/2",
+   "antes": "com a figura principal presumivelmente Nimrod, que acreditava-se em algumas tradições cristãs para ter ordenado a construção da torre.",
+   "depois": "cuja figura principal é presumivelmente Nimrode, que, segundo algumas tradições cristãs, teria ordenado a construção da torre.",
+   "motivo": "sintaxe inglesa; forma portuguesa"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "l/3",
+   "antes": "ambas as pinturas são consideradas como entre seus melhores trabalhos, e são consideradas exemplares",
+   "depois": "ambas as pinturas estão entre seus melhores trabalhos e são tidas como exemplares",
+   "motivo": "repetição"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "f/Artista",
+   "antes": "Pieter Bruegel the Elder",
+   "depois": "Pieter Bruegel, o Velho",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-tower-of-babel-bruegel",
+   "onde": "f/Técnica",
+   "antes": "óleo no painel de madeira",
+   "depois": "óleo sobre painel de madeira",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-turkish-bath",
+   "onde": "t",
+   "antes": "O banho turco",
+   "depois": "O Banho Turco",
+   "motivo": "maiúsculas como no verbete"
+  },
+  {
+   "id": "the-turkish-bath",
+   "onde": "l/0",
+   "antes": "O Banho de Valpinçon (1808)",
+   "depois": "A Banhista de Valpinçon (1808)",
+   "motivo": "título deturpado (The Valpinçon Bather)"
+  },
+  {
+   "id": "the-turkish-bath",
+   "onde": "x/0/0",
+   "antes": "Sua carga é em parte alcançada",
+   "depois": "Sua carga erótica é obtida em parte",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-turkish-bath",
+   "onde": "x/1/0",
+   "antes": "O primeiro comprador do pintor era uma relação de Napoleão III, mas ele o entregou alguns dias depois, sua esposa o achou \"inadequado\" (\"Peu convenable\"). Foi comprado em 1865 por Khalil Bey, um ex-diplomata turco que o adicionou à sua coleção",
+   "depois": "O primeiro comprador da pintura foi um parente de Napoleão III, mas ele a devolveu poucos dias depois, porque sua esposa a achou \"inadequada\" (\"peu convenable\"). Foi comprada em 1865 por Khalil Bey, ex-diplomata turco que a incluiu em sua coleção",
+   "motivo": "falso cognato (relation = parente); sintaxe"
+  },
+  {
+   "id": "the-turkish-bath",
+   "onde": "f/Ano",
+   "antes": "1852–59, modified in 1862",
+   "depois": "1852–1859, modificada em 1862",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-unattainable",
+   "onde": "l/0",
+   "antes": "O Inatingível é um drama mudo americano de 1916 dirigido por Lloyd B. Carleton. O filme é baseado na história de Elwood D. Henning. A foto é de Dorothy Davenport e Emory Johnson.",
+   "depois": "*The Unattainable* é um drama mudo americano de 1916 dirigido por Lloyd B. Carleton. O filme é baseado num conto de Elwood D. Henning e é estrelado por Dorothy Davenport e Emory Johnson.",
+   "motivo": "título traduzido; picture = filme"
+  },
+  {
+   "id": "the-unattainable",
+   "onde": "l/1",
+   "antes": "O filme começa apresentando-nos Bessie Gale, uma frequentadora da boate de Nova York. No seu círculo, ela é conhecida como \"o inatingível\". Um cavalheiro rico começa a persegui-la. Ela encontra alívio de suas atividades românticas ao se juntar a uma companhia de teatro itinerante. A trupe vai para o Oeste. Depois que Bessie perde uma conexão de trem, ela conhece um fazendeiro de ovelhas, e eles se casam. Então, o marido faz",
+   "depois": "O filme apresenta Bessie Gale, frequentadora das boates de Nova York. Em seu círculo, ela é conhecida como \"a Inatingível\". Um cavalheiro rico passa a cortejá-la. Para fugir das investidas dele, ela entra para uma companhia de teatro itinerante. A trupe vai para o Oeste. Depois de perder uma baldeação de trem, Bessie conhece um criador de ovelhas, e os dois se casam. Então o marido faz",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "the-unattainable",
+   "onde": "x/0/0",
+   "antes": "Bessie Gale é uma conhecida coroeira no cabaré de Nova York e na cena teatral. Seus amigos a apelidaram de \"O Inatingível\".",
+   "depois": "Bessie Gale é uma corista conhecida nos cabarés e teatros de Nova York. Os amigos a apelidaram de \"a Inatingível\".",
+   "motivo": "palavra inexistente (chorus girl); gênero"
+  },
+  {
+   "id": "the-unattainable",
+   "onde": "x/0/0",
+   "antes": "Henry Morton é um indivíduo rico que também frequenta a cena do clube. Morton, ao conhecer Bessie, começa sua busca para conquistar seu coração.",
+   "depois": "Henry Morton, homem rico que também frequenta as boates, conhece Bessie e decide conquistar seu coração.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-unattainable",
+   "onde": "f/Idioma",
+   "antes": "Inglês intertitles",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "the-undead",
+   "onde": "l/0",
+   "antes": "Também apresenta os regulares Richard Devon, Dick Miller, Mel Welles e Bruno Vesota. O título original dos autores era O Trance de Diana Love.",
+   "depois": "No elenco estão também Richard Devon, Dick Miller, Mel Welles e Bruno VeSota, atores frequentes nos filmes de Corman. O título original pensado pelos roteiristas era *The Trance of Diana Love*.",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "the-undead",
+   "onde": "l/0",
+   "antes": "Hayes mais tarde estrelou em Ataque da Mulher de 50 Pés (1958). O filme foi lançado em 14 de fevereiro de 1957 pela American International Pictures como um filme duplo com Voodoo Woman.",
+   "depois": "Hayes depois estrelou *Attack of the 50 Foot Woman* (1958). O filme foi lançado em 14 de fevereiro de 1957 pela American International Pictures, em sessão dupla com *Voodoo Woman*.",
+   "motivo": "título traduzido literalmente; redação"
+  },
+  {
+   "id": "the-undead",
+   "onde": "x/0/0",
+   "antes": "planeja mandá-la para um transe por 48 horas",
+   "depois": "pretende deixá-la em transe por 48 horas",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-undead",
+   "onde": "x/1/h",
+   "antes": "Finanças",
+   "depois": "Financiamento",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "the-undead",
+   "onde": "f/Elenco",
+   "antes": "Pamela Duncan Richard Garland Allison Hayes Val Dufour Mel Welles Richard Devon Billy Barty",
+   "depois": "Pamela Duncan, Richard Garland, Allison Hayes, Val Dufour, Mel Welles, Richard Devon, Billy Barty",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "the-v-i-p-s",
+   "onde": "l/0",
+   "antes": "O VIPs (também conhecido como Hotel International) é um filme de comédia e drama britânico de 1963",
+   "depois": "*The V.I.P.s* (também conhecido como *Hotel International*) é uma comédia dramática britânica de 1963",
+   "motivo": "título; redação"
+  },
+  {
+   "id": "the-v-i-p-s",
+   "onde": "l/1",
+   "antes": "e Margaret Rutherford, que ganharam o Oscar de Melhor Atriz Coadjuvante, bem como o Globo de Ouro de Melhor Atriz Coadjuvante - Filme. Os trajes são de Pierre Cardin.",
+   "depois": "e Margaret Rutherford, que ganhou o Oscar de Melhor Atriz Coadjuvante e o Globo de Ouro de Melhor Atriz Coadjuvante em Cinema. Os figurinos são de Pierre Cardin.",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "the-v-i-p-s",
+   "onde": "x/0/0",
+   "antes": "durante uma neblina. Como os voos estão atrasados, os VIPs (pessoas muito importantes) do título interpretam o drama de suas vidas em uma série de histórias ligeiramente interconectadas. Os atrasos causaram",
+   "depois": "num dia de nevoeiro. Com os voos atrasados, os VIPs (\"pessoas muito importantes\") do título vivem seus dramas pessoais numa série de histórias pouco ligadas entre si. Os atrasos causam",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-v-i-p-s",
+   "onde": "x/1/h",
+   "antes": "Casting",
+   "depois": "Escolha do elenco",
+   "motivo": "inglês no título de seção"
+  },
+  {
+   "id": "the-v-i-p-s",
+   "onde": "x/1/0",
+   "antes": "Asquith pretendia que Sophia Loren interpretasse o papel de Taylor, lembrando o sucesso de bilheteria de The Millionairess (1960) que ele fez com Loren no papel principal. No entanto, Taylor, assustado com o apelo que Loren tinha para Burton, convenceu Asquith a contratá-la em vez disso, \"Deixe Sophia ficar em Roma\", ela disse a ele. A taxa de Taylor foi de US $ 1 milhão (357,143).",
+   "depois": "Asquith queria Sophia Loren no papel que ficou com Taylor, lembrando-se do sucesso de bilheteria de *The Millionairess* (1960), que fizera com Loren como protagonista. Mas Taylor, temendo a atração que Loren exercia sobre Burton, convenceu Asquith a contratá-la em seu lugar: \"Deixe Sophia ficar em Roma\", disse ela. O cachê de Taylor foi de US$ 1 milhão.",
+   "motivo": "gênero; falso cognato (fee); número sem unidade"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "t",
+   "antes": "The Wachowskis",
+   "depois": "As Wachowski",
+   "motivo": "inglês no título"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "l/0",
+   "antes": "Lana Wachowski (antiga Larry Wachowski, nascido em 21 de junho de 1965) e Lilly Wachowski (antiga Andy Wachowski, nascido em 29 de dezembro de 1967) são diretores de cinema e televisão, escritores e produtores americanos. Juntos conhecidos como Wachowskis, as irmãs são mulheres trans e trabalharam como equipe de redação e direção durante a maior parte de suas carreiras. Eles fizeram sua estréia como diretor com Bound (1996), e alcançaram fama com Matrix (1999), um grande sucesso de bilheteria pelo qual ganharam o Saturn Award de Melhor Diretor. Eles escreveram e dirigiram duas sequências, Matrix Reloaded e Matrix Revolutions (ambas em 2003), e estavam envolvidos na escrita e produção de outras obras da franquia Matrix.",
+   "depois": "Lana Wachowski (nascida em 21 de junho de 1965) e Lilly Wachowski (nascida em 29 de dezembro de 1967) são diretoras de cinema e televisão, roteiristas e produtoras americanas. Conhecidas em conjunto como as Wachowski, as irmãs são mulheres trans e trabalharam em dupla, escrevendo e dirigindo, durante a maior parte da carreira. Estrearam na direção com *Bound* (1996) e alcançaram a fama com *Matrix* (1999), grande sucesso de bilheteria que lhes deu o Saturn Award de Melhor Direção. Escreveram e dirigiram duas sequências, *Matrix Reloaded* e *Matrix Revolutions* (ambas de 2003), e participaram como roteiristas e produtoras de outras obras da franquia Matrix.",
+   "motivo": "gênero trocado; nomes antigos retirados"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "l/1",
+   "antes": "os Wachowskis escreveram e produziram",
+   "depois": "as Wachowski escreveram e produziram",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "l/1",
+   "antes": "O filme deles, Júpiter Ascendente, e a série da Netflix, Sense8, a última das quais co-criaram com J. Michael Straczynski, estreou em 2015;",
+   "depois": "O filme *Jupiter Ascending* e a série Sense8, da Netflix, criada por elas com J. Michael Straczynski, estrearam em 2015;",
+   "motivo": "título traduzido literalmente; gênero; concordância"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "l/1",
+   "antes": "terminou a série em 2018",
+   "depois": "encerrou a série em 2018",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "l/2",
+   "antes": "os Wachowskis têm trabalhado",
+   "depois": "as Wachowski têm trabalhado",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "f/Ocupação",
+   "antes": "Diretores de cinema e televisão, escritores, produtores",
+   "depois": "Diretoras de cinema e televisão, roteiristas, produtoras",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "f/Cônjuge",
+   "antes": "Karin WinslowLilly:",
+   "depois": "Karin Winslow; Lilly:",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "the-wachowskis",
+   "onde": "f/Obras notáveis",
+   "antes": "Ligado, série Matrix, V de Vingança, Speed Racer, Atlas de nuvens, Júpiter Ascendente, Sense8",
+   "depois": "Bound, série Matrix, V de Vingança, Speed Racer, Cloud Atlas, Jupiter Ascending, Sense8",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/0",
+   "antes": "A Noite do Casamento é um filme americano de 1935, dirigido pelo Rei Vidor",
+   "depois": "*The Wedding Night* é um filme americano de 1935, dirigido por King Vidor",
+   "motivo": "nome traduzido (King Vidor); título"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/0",
+   "antes": "um romancista financeiramente amarrado que retorna",
+   "depois": "um romancista em dificuldades financeiras que volta",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/1",
+   "antes": "filmado no Samuel Goldwyn Studios de início de novembro a início de dezembro de 1934.",
+   "depois": "filmado nos Samuel Goldwyn Studios entre o início de novembro e o início de dezembro de 1934.",
+   "motivo": "redação"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/2",
+   "antes": "com o New York Times chamando-o de \"impressionante e dramaticamente impressionante\". Apesar das críticas, o filme não foi bem nas bilheterias, ganhando apenas US$ 174.081. O Rei Vidor",
+   "depois": "e o New York Times o achou \"dramaticamente impressionante\". Apesar disso, o filme foi mal nas bilheterias, rendendo apenas US$ 174.081. King Vidor",
+   "motivo": "palavra repetida; nome traduzido"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/3",
+   "antes": "A Noite do Casamento foi lançada em formato DVD",
+   "depois": "*The Wedding Night* foi lançado em DVD",
+   "motivo": "título"
+  },
+  {
+   "id": "the-wedding-night",
+   "onde": "l/3",
+   "antes": "no 70o Festival Internacional de Cinema de Berlim, como parte de uma retrospectiva dedicada à carreira do Rei Vidor.",
+   "depois": "no 70º Festival Internacional de Cinema de Berlim, numa retrospectiva dedicada à carreira de King Vidor.",
+   "motivo": "nome traduzido; ordinal"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "the-pirate",
+  "the-producers",
+  "the-purple-v",
+  "the-reluctant-dragon",
+  "the-revolt-of-mamie-stover",
+  "the-right-to-be-happy",
+  "the-salvation-hunters",
+  "the-san-antonio-kid",
+  "the-sand-pebbles",
+  "the-sandpiper",
+  "the-sharkfighters",
+  "the-snows-of-kilimanjaro",
+  "the-spiral-staircase",
+  "the-story-of-ruth",
+  "the-talk-of-the-town",
+  "the-thomas-crown-affair",
+  "the-time-machine-2",
+  "the-tingler",
+  "the-tower-of-babel-bruegel",
+  "the-turkish-bath",
+  "the-unattainable",
+  "the-undead",
+  "the-v-i-p-s",
+  "the-wachowskis",
+  "the-wedding-night"
+ ]
+}

@@ -1,0 +1,1200 @@
+{
+ "edicoes": [
+  {
+   "id": "alex-nicol",
+   "onde": "l/0",
+   "antes": "Nicol apareceu em muitos ocidentais, incluindo The Man from Laramie (1955). Ele apareceu em mais de quarenta filmes, bem como dirigir muitos programas de televisão",
+   "depois": "Nicol apareceu em muitos faroestes, entre eles *The Man from Laramie* (1955). Atuou em mais de quarenta filmes e dirigiu episódios de muitos programas de televisão",
+   "motivo": "westerns = faroestes; sintaxe"
+  },
+  {
+   "id": "alex-nicol",
+   "onde": "l/0",
+   "antes": "Ele também desempenhou muitos papéis na Broadway.",
+   "depois": "Também fez muitos papéis na Broadway.",
+   "motivo": "estilo"
+  },
+  {
+   "id": "alex-nicol",
+   "onde": "f/Cônjuge",
+   "antes": "Jean Fleming (1948-his death) (3 children)",
+   "depois": "Jean Fleming (1948 até a morte dele; 3 filhos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "alfred-hickman",
+   "onde": "x/0/0",
+   "antes": "Em 1894, ele retratou Valentine na Décima Segunda Noite de William Shakespeare no Teatro Daly. Ele ganhou destaque no palco americano como William Bagot em Paul M. Potter's Trilby, um papel que ele interpretou em sua estréia no Museu de Boston e para sua estréia na Broadway no Garden Theatre em 1895.",
+   "depois": "Em 1894, interpretou Valentine em *Noite de Reis*, de William Shakespeare, no Daly's Theatre. Ganhou destaque no palco americano como William Bagot em *Trilby*, de Paul M. Potter, papel que interpretou na estreia da peça no Boston Museum e em sua própria estreia na Broadway, no Garden Theatre, em 1895.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alfred-hickman",
+   "onde": "x/0/0",
+   "antes": "incluindo a realização dos papéis de Hawtrey Treebohm e Lawrence Trenwithou em Tommy Rot (1902) Venderhyphen Jenks em Nancy Brown (1903), e Dr. McPhail em Rain (1926).",
+   "depois": "entre eles os papéis de Hawtrey Treebohm e Lawrence Trenwithou em *Tommy Rot* (1902), Venderhyphen Jenks em *Nancy Brown* (1903) e Dr. McPhail em *Rain* (1926).",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "alice-calhoun",
+   "onde": "x/0/1",
+   "antes": "ela se tornou proprietária de uma cadeia de teatros na área de Los Angeles. Muito bem-sucedido, Calhoun e seu marido",
+   "depois": "ela se tornou proprietária de uma rede de cinemas na região de Los Angeles. Muito bem-sucedidos, Calhoun e o marido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-calhoun",
+   "onde": "x/0/1",
+   "antes": "mas finalmente se reconciliaram, casando novamente em 1948.",
+   "depois": "mas acabaram se reconciliando e se casaram de novo em 1948.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "alice-calhoun",
+   "onde": "x/1/0",
+   "antes": "Calhoun foi introduzida na Calçada da Fama de Hollywood com uma estrela de cinema localizada na 6815 Hollywood Boulevard.",
+   "depois": "Calhoun ganhou uma estrela de cinema na Calçada da Fama de Hollywood, no número 6815 do Hollywood Boulevard.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alice-calhoun",
+   "onde": "f/Cônjuge",
+   "antes": "Mendel B. Silverburg Max Chotiner Max Chotiner",
+   "depois": "Mendel B. Silberberg, Max Chotiner (duas vezes)",
+   "motivo": "lista repetida; grafia igual à do texto"
+  },
+  {
+   "id": "alice-guy",
+   "onde": "l/0",
+   "antes": "(Guy, 1 de julho",
+   "depois": "(1 de julho",
+   "motivo": "lixo"
+  },
+  {
+   "id": "alice-guy",
+   "onde": "l/0",
+   "antes": "a única cineasta feminina do mundo. Seu primeiro filme foi La Fée aux Choux (A Fada dos Cabbages; 1896), e seu último foi Reputações Tarnished (1920). Ela experimentou com o sistema de som sincronizado de Gaumont, e com coloração de cor,",
+   "depois": "a única mulher cineasta do mundo. Seu primeiro filme foi *La Fée aux Choux* (A fada dos repolhos; 1896), e o último, *Tarnished Reputations* (1920). Ela fez experiências com o sistema de som sincronizado da Gaumont, com colorização,",
+   "motivo": "inglês solto; título"
+  },
+  {
+   "id": "alice-guy",
+   "onde": "l/0",
+   "antes": "Solax investiu US$ 100.000 para um novo estúdio em Fort Lee, Nova Jersey, o centro de cinema americano antes do estabelecimento de Hollywood. Naquele ano, ela fez o filme Um Louco e Seu Dinheiro,",
+   "depois": "a Solax investiu US$ 100.000 em um novo estúdio em Fort Lee, Nova Jersey, centro do cinema americano antes do surgimento de Hollywood. Naquele ano, ela fez o filme *A Fool and His Money*,",
+   "motivo": "título inventado; regência"
+  },
+  {
+   "id": "alice-guy",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, roteirista, produtor",
+   "depois": "Diretora de cinema, roteirista, produtora",
+   "motivo": "gênero"
+  },
+  {
+   "id": "alvin-langdon-coburn",
+   "onde": "x/0/0",
+   "antes": "é Infância (18821999)é Coburn nasceu",
+   "depois": "Coburn nasceu",
+   "motivo": "lixo"
+  },
+  {
+   "id": "alvin-langdon-coburn",
+   "onde": "x/0/0",
+   "antes": "mesmo que ela se casou novamente quando ele era adolescente",
+   "depois": "mesmo tendo se casado de novo quando ele era adolescente",
+   "motivo": "gramática"
+  },
+  {
+   "id": "alvin-langdon-coburn",
+   "onde": "x/0/0",
+   "antes": "Foi uma batalha real todos os dias",
+   "depois": "Foi uma verdadeira batalha todos os dias",
+   "motivo": "tradução"
+  },
+  {
+   "id": "alvin-langdon-coburn",
+   "onde": "x/0/1",
+   "antes": "e eles deram a ele uma câmera Kodak",
+   "depois": "que lhe deram uma câmera Kodak",
+   "motivo": "estilo"
+  },
+  {
+   "id": "alvin-langdon-coburn",
+   "onde": "x/0/1",
+   "antes": "o mentorou e o encorajou a assumir a fotografia como carreira",
+   "depois": "passou a orientá-lo, encorajando-o a seguir carreira na fotografia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "l/0",
+   "antes": "outras propriedades de interpretação visual do sistema entre duas ou mais formas de imagem distintas. Estes são famosos por induzir o fenômeno da percepção multiestável. Percepção multiestável é a ocorrência de uma imagem ser capaz de fornecer múltiplas, embora estáveis, percepções.",
+   "depois": "outras propriedades da interpretação feita pelo sistema visual entre duas ou mais formas de imagem distintas. Elas são famosas por induzir o fenômeno da percepção multiestável, que ocorre quando uma imagem é capaz de proporcionar percepções múltiplas, embora estáveis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "l/1",
+   "antes": "ilusão do coelho-pau",
+   "depois": "ilusão do pato-coelho",
+   "motivo": "rabbit–duck illusion"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "l/1",
+   "antes": "o vaso Rubin,",
+   "depois": "o vaso de Rubin",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "l/2",
+   "antes": "Há evidências variadas sobre se imagens ambíguas",
+   "depois": "As evidências divergem sobre se imagens ambíguas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "x/0/0",
+   "antes": "Visão média é o estágio",
+   "depois": "A visão de nível médio é o estágio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "x/0/0",
+   "antes": "(entendendo a cena) e depois da visão inicial (determinando as características básicas de uma imagem)",
+   "depois": "(compreensão da cena) e depois da visão inicial (determinação das características básicas de uma imagem)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambiguous-image",
+   "onde": "x/0/0",
+   "antes": "o espaço negativo desempenhará um papel aqui.",
+   "depois": "o espaço negativo tem papel nesse processo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "l/0",
+   "antes": "(é, depois de 9 de agosto de 1348)",
+   "depois": "(c. 1285/1290 – depois de 9 de agosto de 1348)",
+   "motivo": "lixo; nascimento conforme a ficha"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "l/0",
+   "antes": "Ele estava ativo de aproximadamente",
+   "depois": "Esteve em atividade aproximadamente",
+   "motivo": "estilo"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "x/0/0",
+   "antes": "Individualidade neste momento era incomum",
+   "depois": "Nessa época, a individualidade era incomum",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "x/0/0",
+   "antes": "subseq entes",
+   "depois": "subsequentes",
+   "motivo": "palavra partida"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "x/0/1",
+   "antes": "uma Madonna e Criança (1319",
+   "depois": "uma *Madona com o Menino* (1319",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "onde": "f/Morte",
+   "antes": "c.1348 (aged 57–63)",
+   "depois": "c. 1348 (entre 57 e 63 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ancient-art",
+   "onde": "l/0",
+   "antes": "A arte das sociedades pré-alfabetizadas",
+   "depois": "A arte das sociedades sem escrita",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-art",
+   "onde": "l/0",
+   "antes": "nos séculos anteriores à descoberta européia das Américas, esses avanços são, por motivos de namoro, amplamente cobertos com o tema dedicado da arte pré-colombiana e subtópicos associados,",
+   "depois": "nos séculos anteriores à chegada dos europeus às Américas, por razões de datação essas culturas são tratadas sobretudo no tema próprio da arte pré-colombiana e em subtemas associados,",
+   "motivo": "dating = datação"
+  },
+  {
+   "id": "ancient-art",
+   "onde": "x/0/1",
+   "antes": "Arqueologia revelou algumas civilizações estabelecidas na Arábia Saudita: a civilização Dilmun no leste da Península Arábica, Thamud ao norte do Hejaz, e Kinda e Al-Magar civilização no centro da Península Arábica.",
+   "depois": "A arqueologia revelou algumas civilizações estabelecidas no território da atual Arábia Saudita: a civilização de Dilmun, no leste da Península Arábica; Thamud, no norte do Hejaz; e Kinda e a civilização de Al-Magar, no centro da Península Arábica.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-art",
+   "onde": "x/0/1",
+   "antes": "Na antiguidade, o papel das sociedades da Arábia do Sul, como Saba (Sheba) na produção e comércio de aromáticos não só trouxe riqueza tais reinos, mas também amarrado a Península Arábica em redes de comércio, resultando em influências artísticas de longo alcance.",
+   "depois": "Na Antiguidade, o papel das sociedades do sul da Arábia, como Sabá, na produção e no comércio de aromáticos não só trouxe riqueza a esses reinos, como também ligou a Península Arábica a redes de comércio, o que resultou em influências artísticas de longo alcance.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/0",
+   "antes": "começa no século VIII a.C.",
+   "depois": "começa no século 8 a.C.",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/0",
+   "antes": "uma vitória de Sargão II (722-705 a.C.) da Assíria lá em 709 a.C..",
+   "depois": "uma vitória ali de Sargão II da Assíria (722–705 a.C.), em 709 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/0",
+   "antes": "os reinos da cidade de Chipre ganhou a independência mais uma vez. Após um breve período de dominação egípcia no século VI aC, Chipre caiu sob o domínio persa, até o final do século IV aC viu a derrubada do Império Aquemênida por Alexandre, o Grande.",
+   "depois": "as cidades-reino de Chipre recuperaram a independência. Após um breve período de dominação egípcia no século 6 a.C., Chipre caiu sob o domínio persa, até que, no fim do século 4 a.C., Alexandre, o Grande, derrubou o Império Aquemênida.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/1",
+   "antes": "lutaram juntos pela supremacia",
+   "depois": "disputaram a supremacia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/1",
+   "antes": "traços fenícios e eteocipriot anteriores enfraqueceram junto com o antigo roteiro silábico cipriota",
+   "depois": "os traços fenícios e eteocipriotas anteriores se enfraqueceram, junto com a antiga escrita silábica cipriota",
+   "motivo": "script = escrita"
+  },
+  {
+   "id": "ancient-history-of-cyprus",
+   "onde": "l/1",
+   "antes": "no primeiro século dC,",
+   "depois": "no século 1 d.C.,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/1",
+   "antes": "com alguns dos conceitos mais avançados e invenções esquecidas durante as eras turbulentas da Antiguidade Tardia e do início da Idade Média.",
+   "depois": "e alguns de seus conceitos e invenções mais avançados foram esquecidos durante as eras turbulentas da Antiguidade Tardia e da Alta Idade Média.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/1",
+   "antes": "com alguns em áreas como engenharia civil, materiais de construção, tecnologia de transporte e certas invenções como o ceifador mecânico, não melhorados até o século XIX.",
+   "depois": "alguns, em áreas como engenharia civil, materiais de construção, tecnologia de transporte e certas invenções, como a ceifadeira mecânica, só foram superados no século 19.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/2",
+   "antes": "Com fontes limitadas de poder",
+   "depois": "Com fontes de energia limitadas",
+   "motivo": "power = energia"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/2",
+   "antes": "é explicada nas técnicas",
+   "depois": "se explica pelas técnicas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/2",
+   "antes": "e dispositivos de transporte para viagens terrestres e marítimas",
+   "depois": "e meios de transporte para viagens por terra e por mar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/3",
+   "antes": "Os militares não só foram usados para aquisição territorial e defesa, mas também como uma ferramenta para administradores civis usarem para ajudar os governos provinciais e ajudar em projetos de construção.",
+   "depois": "O exército não servia só para a conquista e a defesa de territórios: era também uma ferramenta dos administradores civis para auxiliar os governos provinciais e as obras de construção.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ancient-roman-technology",
+   "onde": "l/3",
+   "antes": "para soldados a pé, cavalaria",
+   "depois": "para a infantaria, a cavalaria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-de-toth",
+   "onde": "x/1/0",
+   "antes": " Como um relatório de 1994 no The Independent observou, isso levou a um incidente quase mortal:",
+   "depois": "",
+   "motivo": "frase cortada (citação ausente)"
+  },
+  {
+   "id": "andre-de-toth",
+   "onde": "x/1/1",
+   "antes": "incluindo o editor Nicolas de Toth",
+   "depois": "entre eles o montador de cinema Nicolas de Toth",
+   "motivo": "editor = montador"
+  },
+  {
+   "id": "andre-de-toth",
+   "onde": "x/1/1",
+   "antes": "Diana DeToth (nascido em 1948)",
+   "depois": "Diana DeToth (nascida em 1948)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "andre-de-toth",
+   "onde": "f/Cônjuge",
+   "antes": "7, includingVeronica Lake, Marie Louise Stratton, Ann Green",
+   "depois": "7, entre elas Veronica Lake, Marie Louise Stratton e Ann Green",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "l/0",
+   "antes": "seus ângulos e estilo de câmera não-ortodoxos",
+   "depois": "seus ângulos e seu estilo pouco ortodoxos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "l/0",
+   "antes": "fotografia do século XX.",
+   "depois": "fotografia do século 20.",
+   "motivo": "século"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "l/1",
+   "antes": "Esperado por sua família para trabalhar como corretor, Kertész perseguiu a fotografia de forma independente como um autodidata,",
+   "depois": "A família esperava que ele trabalhasse como corretor, mas Kertész se dedicou à fotografia por conta própria, como autodidata,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "l/1",
+   "antes": "quando Kertész parou de aceitar comissões.",
+   "depois": "quando Kertész parou de aceitar encomendas.",
+   "motivo": "comissões = encomendas"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "l/2",
+   "antes": "através de trabalho comissionado",
+   "depois": "com trabalhos por encomenda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/0",
+   "antes": "era o filho do meio de três filhos, incluindo Imre e Jenő. Quando Lipót morreu em 1908 de tuberculose, o viúvo Ernesztin",
+   "depois": "era o filho do meio de três irmãos; os outros eram Imre e Jenő. Quando Lipót morreu de tuberculose, em 1908, a viúva Ernesztin",
+   "motivo": "gênero"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/0",
+   "antes": "providenciou a família e agiu como um pai",
+   "depois": "sustentou a família e fez as vezes de pai",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/0",
+   "antes": "Kertész cresceu em um ritmo de vida e ambiente pastoral que moldaria",
+   "depois": "Kertész cresceu num ambiente rural, de vida tranquila, que marcaria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/1",
+   "antes": "e arranjou sua contratação pela bolsa logo depois. Ao contrário de seu irmão mais velho Imre, que trabalhou na troca em Budapeste",
+   "depois": "e logo depois lhe arranjou emprego na bolsa de valores. Ao contrário do irmão mais velho, Imre, que trabalhou a vida inteira na bolsa de Budapeste",
+   "motivo": "exchange = bolsa"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/1",
+   "antes": " por toda a vida, Kertész",
+   "depois": ", Kertész",
+   "motivo": "reordenado na edição anterior"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/0",
+   "antes": "Érdekes jság",
+   "depois": "Érdekes Újság",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/2",
+   "antes": "Estes incluíram um auto-retrato",
+   "depois": "Entre elas, um autorretrato",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/2",
+   "antes": "sua série de \"Distorções\" fotografias",
+   "depois": "sua série de fotografias \"Distorções\"",
+   "motivo": "ordem"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/3",
+   "antes": "Erzsebet Salomon (mais tarde mudou para Elizabeth Saly, também soletrado Sali), que também trabalhou na troca. Ele começou a persegui-la romanticamente.",
+   "depois": "Erzsebet Salomon (que depois mudou o nome para Elizabeth Saly, também grafado Sali), que também trabalhava na bolsa, e passou a cortejá-la.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/4",
+   "antes": "Kertész decidiu emigrar, estudar em uma das",
+   "depois": "Kertész decidiu emigrar para estudar em uma das",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/4",
+   "antes": "Trabalhando durante o dia na troca",
+   "depois": "Trabalhando de dia na bolsa",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/1/5",
+   "antes": "Érdekes jság",
+   "depois": "Érdekes Újság",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/2/0",
+   "antes": "Kertész estava entre os inúmeros artistas húngaros, incluindo François Kollar, Robert Capa, Emeric Fehér, Brassaï e Julia Bathory. Man Ray, Germaine Krull e Lucien Aigner, que também emigraram para Paris durante este período.",
+   "depois": "Kertész esteve entre os inúmeros artistas que também emigraram para Paris nesse período, entre eles os húngaros François Kollar, Robert Capa, Emeric Fehér, Brassaï e Julia Bathory, além de Man Ray, Germaine Krull e Lucien Aigner.",
+   "motivo": "frase partida"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/4/h",
+   "antes": "Enquanto se aguarda a guerra",
+   "depois": "À espera da guerra",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/4/0",
+   "antes": "com a crescente força na Alemanha do Partido Nazista",
+   "depois": "com o fortalecimento do Partido Nazista na Alemanha",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/4/0",
+   "antes": "Com seu trabalho encomendado caindo e perseguição aos judeus aumentando",
+   "depois": "Com as encomendas caindo e a perseguição aos judeus aumentando",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/4/0",
+   "antes": "o que pode ter salvado sua vida, como quatro anos depois a França cairia sob a ocupação nazista. Foi oferecido trabalho na agência Keystone de Ernie Prince. Em 1936, Kertész e Elizabeth embarcaram na SS Washington",
+   "depois": "o que pode ter salvado suas vidas, já que quatro anos depois a França cairia sob a ocupação nazista. Kertész recebeu uma oferta de trabalho de Ernie Prince, da agência Keystone. Em 1936, ele e Elizabeth embarcaram no SS Washington",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-della-robbia",
+   "onde": "l/0",
+   "antes": "(20 de outubro de 14354 de agosto de 1525) foi uma escultora renascentista italiana, especialmente em cerâmica.",
+   "depois": "(20 de outubro de 1435 – 4 de agosto de 1525) foi um escultor renascentista italiano, sobretudo de cerâmica.",
+   "motivo": "datas grudadas; gênero"
+  },
+  {
+   "id": "andrea-della-robbia",
+   "onde": "x/0/0",
+   "antes": "terracota envidraçada",
+   "depois": "terracota vidrada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-della-robbia",
+   "onde": "x/0/0",
+   "antes": "Andrea se tornou a pupila de Luca, e foi a artista mais importante de esmaltes cerâmicos da época.",
+   "depois": "Andrea se tornou discípulo de Luca e foi o artista mais importante da cerâmica esmaltada de sua época.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "andrea-della-robbia",
+   "onde": "x/0/1",
+   "antes": "no alívio do timpano da reunião de São Domenic e São Francisco",
+   "depois": "no relevo do tímpano com o encontro de São Domingos e São Francisco",
+   "motivo": "relief = relevo"
+  },
+  {
+   "id": "andrea-pisano",
+   "onde": "l/0",
+   "antes": "(Pontedera 12901348 Orvieto) também conhecida como Andrea da Pontedera, foi uma escultora e arquiteta italiana.",
+   "depois": "(Pontedera, 1290 – Orvieto, 1348), também conhecido como Andrea da Pontedera, foi um escultor e arquiteto italiano.",
+   "motivo": "datas grudadas; gênero"
+  },
+  {
+   "id": "andrea-pisano",
+   "onde": "x/0/0",
+   "antes": "Pisano aprendeu a negociar com um ourives.",
+   "depois": "Pisano aprendeu o ofício com um ourives.",
+   "motivo": "trade = ofício"
+  },
+  {
+   "id": "andrea-pisano",
+   "onde": "x/0/1",
+   "antes": "entre 1330-1336. A porta consiste em um número de pequenos painéis de quatrefoil, os oito inferiores contendo figuras únicas das Virtudes, e as cenas restantes da vida de João Batista.",
+   "depois": "entre 1330 e 1336. A porta é composta de vários pequenos painéis quadrilobados: os oito inferiores trazem figuras isoladas das Virtudes, e os restantes, cenas da vida de São João Batista.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andrea-pisano",
+   "onde": "x/0/2",
+   "antes": "o duplo grupo de painéis de alívio",
+   "depois": "o duplo conjunto de painéis em relevo",
+   "motivo": "relief = relevo"
+  },
+  {
+   "id": "andrea-pisano",
+   "onde": "x/0/2",
+   "antes": "O duomo contém as obras mais importantes de Pisano em mármore (agora em seu museu).",
+   "depois": "As obras mais importantes de Pisano em mármore pertencem à catedral e hoje estão em seu museu.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "l/0",
+   "antes": "Lembrado principalmente como pintor de história, Kauffman era um retratista habilidoso, pintor de paisagem e decoração.",
+   "depois": "Lembrada principalmente como pintora de história, Kauffman foi também hábil retratista e pintora de paisagens e de decoração.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "x/0/0",
+   "antes": "em Vorarlberg/Áustria",
+   "depois": "em Vorarlberg, na Áustria",
+   "motivo": "tradução"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "x/0/0",
+   "antes": "movendo-se pela Suíça",
+   "depois": "deslocando-se pela Suíça",
+   "motivo": "tradução"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "x/0/1",
+   "antes": "mostrou talento como músico. Kauffman foi forçado a escolher entre ópera e arte. Ela rapidamente escolheu a arte, como um padre católico disse a ela que a ópera era um lugar perigoso cheio de \"povo semeado\". Por seu décimo segundo ano, ela já havia se tornado conhecida como pintora, com bispos e nobres sentados por ela.",
+   "depois": "mostrou talento como musicista. Kauffman foi forçada a escolher entre a ópera e a arte. Escolheu logo a arte, porque um padre católico lhe disse que a ópera era um lugar perigoso, cheio de \"gente de má fama\". Aos doze anos, já era conhecida como pintora, e bispos e nobres posavam para ela.",
+   "motivo": "gênero; seedy = de má fama"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "f/Local de nascimento",
+   "antes": "(agora em Canton Graubünden, Suíça)",
+   "depois": "(hoje no cantão de Graubünden, Suíça)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "angelica-kauffman",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anish-kapoor",
+   "onde": "l/0",
+   "antes": "frequentou o internato indiano de garotos, a Escola Doon,",
+   "depois": "frequentou a Doon School, internato masculino indiano,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anish-kapoor",
+   "onde": "l/2",
+   "antes": "Uma imagem de Kapoor na seção de ícones culturais britânicos do recém-projetado passaporte britânico em 2015.",
+   "depois": "Uma imagem de Kapoor aparece na seção de ícones culturais britânicos do passaporte britânico redesenhado em 2015.",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "anish-kapoor",
+   "onde": "l/3",
+   "antes": "Prêmio Duemila na 44a Bienal",
+   "depois": "Prêmio Duemila na 44ª Bienal",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anish-kapoor",
+   "onde": "l/3",
+   "antes": "a Comissão Unilever para o Turbine Hall",
+   "depois": "a encomenda Unilever para o Turbine Hall",
+   "motivo": "commission = encomenda"
+  },
+  {
+   "id": "anish-kapoor",
+   "onde": "l/3",
+   "antes": " e o Prêmio Genesis de 2017 por \"ser um dos mais inovadores artistas de Oxford em 2014\".",
+   "depois": " e o Prêmio Genesis de 2017.",
+   "motivo": "citação truncada e trocada"
+  },
+  {
+   "id": "ann-savage",
+   "onde": "l/0",
+   "antes": "a gananciosa fumadora de cigarros fatal no aclamado filme Noir Detour (1945).",
+   "depois": "a femme fatale gananciosa que fuma sem parar no aclamado filme noir *Detour* (1945).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ann-savage",
+   "onde": "l/1",
+   "antes": "produtores de filmes industriais e inspiradores",
+   "depois": "produtores de filmes institucionais e motivacionais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ann-savage",
+   "onde": "l/2",
+   "antes": "como sua mãe em My Winnipeg, \"uma parte que tinha sido inclinada para trazer-lhe um Oscar e que a apresentou a uma legião de novos fãs\".",
+   "depois": "para o papel da mãe dele em *My Winnipeg*, \"um papel que chegou a ser apontado como capaz de lhe render um Oscar e que a apresentou a uma legião de novos fãs\".",
+   "motivo": "tipped = apontado"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/0",
+   "antes": "Cabalá",
+   "depois": "Cabala",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/1",
+   "antes": "que tinham associações com Van Gogh",
+   "depois": "ligados a Van Gogh",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/2",
+   "antes": "Kiefer discute com o passado",
+   "depois": "Kiefer dialoga com o passado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/3",
+   "antes": "Também é característico de seu trabalho encontrar assinaturas e nomes",
+   "depois": "Também é característica de sua obra a presença de assinaturas e nomes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/3",
+   "antes": "Todos estes são sigilos codificados",
+   "depois": "Todos eles são signos codificados",
+   "motivo": "sigilo = segredo em pt"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "l/3",
+   "antes": "Neo-Expressionismo",
+   "depois": "Neoexpressionismo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "anselm-kiefer",
+   "onde": "f/Cônjuge",
+   "antes": "Monika Kiefer,Renate Graf",
+   "depois": "Monika Kiefer, Renate Graf",
+   "motivo": "espaço"
+  },
+  {
+   "id": "anthony-dexter",
+   "onde": "l/0",
+   "antes": "o herói do cinema mudo Rudolph Valentino",
+   "depois": "o galã do cinema mudo Rudolph Valentino",
+   "motivo": "matinee idol"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "l/0",
+   "antes": "nascido na República Checa.",
+   "depois": "nascido na Boêmia, hoje parte da República Tcheca.",
+   "motivo": "grafia do Brasil; conforme o texto"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/0/0",
+   "antes": "em stí nad Labem",
+   "depois": "em Ústí nad Labem",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/0/0",
+   "antes": "que eventualmente se estabeleceu em Dresden",
+   "depois": "que acabou se estabelecendo em Dresden",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/0/1",
+   "antes": "A mãe não era a esposa do pai, Ismael teve um caso de anos com",
+   "depois": "A mãe não era a esposa do pai: Ismael teve um longo caso com",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/0/1",
+   "antes": "para a cidade maior mais próxima no exterior, stí nad Labem (90 km a montante do rio Elba)",
+   "depois": "para a cidade de maior porte mais próxima fora do país, Ústí nad Labem (90 km rio Elba acima)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/0/2",
+   "antes": "que foram destinadas a Dresden",
+   "depois": "destinadas a Dresden",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/1/h",
+   "antes": "Adulto.",
+   "depois": "Vida adulta",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/1/0",
+   "antes": "que se sentou para ele como modelo em 1748. Em 1749, Mengs aceitou uma comissão do Duque de Northumberland",
+   "depois": "que posara para ele como modelo em 1748. Em 1749, Mengs aceitou uma encomenda do duque de Northumberland",
+   "motivo": "tradução"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "x/1/0",
+   "antes": "Executado em 1752, a pintura de Mengs é de tamanho normal,",
+   "depois": "Executada em 1752, a pintura de Mengs tem o tamanho do original,",
+   "motivo": "full-size"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "f/Local de nascimento",
+   "antes": "stí nad Labem, Bohemia, Império Habsburgo",
+   "depois": "Ústí nad Labem, Boêmia, Império Habsburgo",
+   "motivo": "letra perdida; inglês solto"
+  },
+  {
+   "id": "anton-raphael-mengs",
+   "onde": "f/Movimento",
+   "antes": "Neoclássico",
+   "depois": "Neoclassicismo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "t",
+   "antes": "Antonine Plague",
+   "depois": "Peste Antonina",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/0",
+   "antes": "(nomeada pelos imperadores Marcus Aurélio e Lúcio Verus da dinastia Antonina), também conhecida como Peste de Galeno (depois de Galeno,",
+   "depois": "(assim chamada por causa dos imperadores Marco Aurélio e Lúcio Vero, da dinastia Antonina), também conhecida como Peste de Galeno (por causa de Galeno,",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/0",
+   "antes": "Possivelmente foi contratada e espalhada",
+   "depois": "Possivelmente foi contraída e espalhada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/1",
+   "antes": "Estudiosos geralmente acreditavam que a praga era varíola, devido às erupções cutâneas sobre toda a totalidade do corpo que pareciam ser vermelho e preto (Horgan),",
+   "depois": "Os estudiosos em geral acreditavam que a peste era varíola, por causa das erupções vermelhas e pretas que cobriam todo o corpo,",
+   "motivo": "redação; referência solta"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/2",
+   "antes": "Fontes antigas concordam que a praga provavelmente",
+   "depois": "Fontes antigas concordam que a peste provavelmente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/2",
+   "antes": "inverno de 165-166",
+   "depois": "inverno de 165–166",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/2",
+   "antes": "Amiano Marcelino relatou que a praga se espalhou",
+   "depois": "Amiano Marcelino relatou que a peste se espalhou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/2",
+   "antes": "Eutropius afirmou",
+   "depois": "Eutrópio afirmou",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "antonine-plague",
+   "onde": "l/2",
+   "antes": "Cassius Dio, a doença eclodiu novamente nove anos depois, em 189 d.C. e causou até 2.000 mortes por dia na cidade de Roma, 25% dos que foram afetados. A contagem total de mortes",
+   "depois": "Dião Cássio, a doença voltou a irromper nove anos depois, em 189 d.C., e causou até 2.000 mortes por dia na cidade de Roma, um quarto dos que adoeciam. O total de mortos",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "l/0",
+   "antes": "geralmente conhecido como apenas Correggio (também, ), foi",
+   "depois": "geralmente conhecido apenas como Correggio, foi",
+   "motivo": "parênteses vazios"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "l/0",
+   "antes": "da escola Parma do Alto Renascimento",
+   "depois": "da escola de Parma do Alto Renascimento",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "l/0",
+   "antes": "do século XVI. Em seu uso de composição dinâmica, perspectiva ilusionista e preenchimento dramático, Correggio prefigurou a arte barroca do século XVII e a arte rococó do século XVIII. Ele é considerado um mestre do chiaroscuro.",
+   "depois": "do século 16. No uso da composição dinâmica, da perspectiva ilusionista e do escorço dramático, Correggio prenunciou a arte barroca do século 17 e o rococó do século 18. É considerado um mestre do claro-escuro.",
+   "motivo": "foreshortening = escorço; séculos"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/0/0",
+   "antes": "Caso contrário, pouco se sabe",
+   "depois": "Fora isso, pouco se sabe",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/1/h",
+   "antes": "Trabalha em Parma.",
+   "depois": "Obras em Parma",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/1/0",
+   "antes": "A primeira grande comissão de Correggio",
+   "depois": "A primeira grande encomenda de Correggio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/1/0",
+   "antes": "Aqui ele pintou um borrão perfurado por oculi abrindo para vislumbres de querubins brincalhões. Abaixo dos oculis estão lunettas com imagens de estátuas em mármore monocromático fingido.",
+   "depois": "Ali ele pintou um caramanchão vazado por óculos que se abrem para vislumbres de querubins brincalhões. Abaixo dos óculos há lunetas com imagens de estátuas em falso mármore monocromático.",
+   "motivo": "arbor = caramanchão"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/1/0",
+   "antes": "bambini coloridos caprichosos",
+   "depois": "bambini coloridos e travessos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/2/0",
+   "antes": "como descrito em Metamorfoses de Ovídio",
+   "depois": "como descritos nas *Metamorfoses* de Ovídio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "antonio-da-correggio",
+   "onde": "x/2/0",
+   "antes": "seu quarto Ovídio privado no Palazzo Te. No entanto, eles foram dados ao imperador Carlos V e, assim, deixaram a Itália dentro de anos de sua conclusão.",
+   "depois": "sua sala particular dedicada a Ovídio no Palazzo Te. No entanto, as pinturas foram dadas ao imperador Carlos V e, assim, deixaram a Itália poucos anos depois de concluídas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "t",
+   "antes": "Apollo e Daphne (Bernini)",
+   "depois": "Apolo e Dafne (Bernini)",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "l/0",
+   "antes": "Apollo e Daphne é uma escultura",
+   "depois": "*Apolo e Dafne* é uma escultura",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "l/0",
+   "antes": "entre 1622 e 25.",
+   "depois": "entre 1622 e 1625.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "l/0",
+   "antes": "da história de Apolo e Daphne (Phoebus e Daphne), como escrito em Metamorfoses de Ovídio, onde a ninfa Daphne escapa dos avanços de Apolo,",
+   "depois": "da história de Apolo e Dafne (Febo e Dafne), narrada nas *Metamorfoses* de Ovídio, em que a ninfa Dafne escapa das investidas de Apolo",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "x/0/0",
+   "antes": "Apollo e Daphne foram os últimos de uma série de importantes obras encomendadas pelo Cardeal Scipione Borghese de Gian Lorenzo Bernini que ajudaram a definir a escultura barroca. Depois disso, Bernini serviu uma sucessão de papas. Apolo e Daphne foram comissionados depois que Borghese deu um importante trabalho de seu patrocínio, O Estupro de Proserpina (16211922),",
+   "depois": "*Apolo e Dafne* foi a última de uma série de obras importantes que o cardeal Scipione Borghese encomendou a Gian Lorenzo Bernini e que ajudaram a definir a escultura barroca. Depois dela, Bernini trabalhou para uma sucessão de papas. *Apolo e Dafne* foi encomendada depois que Borghese deu uma importante obra de seu patrocínio, *O Rapto de Prosérpina* (1621–1622),",
+   "motivo": "datas grudadas; rape = rapto"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "x/1/0",
+   "antes": "Apollo acha que finalmente pegou Daphne.",
+   "depois": "Apolo acha que finalmente alcançou Dafne.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "x/1/0",
+   "antes": "As cortinas de Apollo transmitem a velocidade com que ele tem perseguido.",
+   "depois": "Os panejamentos esvoaçantes de Apolo transmitem a velocidade da perseguição.",
+   "motivo": "drapes = panejamentos"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "x/2/0",
+   "antes": "Quando Phoebus (Apollo), fadado pela seta de amor de Cupido, vê Daphne, a filha solteira de Peneus,",
+   "depois": "Quando Febo (Apolo), atingido pela flecha de Cupido que desperta o amor, vê Dafne, a filha solteira de Peneu,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollo-and-daphne-bernini",
+   "onde": "x/2/0",
+   "antes": "Mas Daphne foi predestinada pela flecha de amor do Cupido e nega o amor dos homens. Enquanto a Ninfa foge,",
+   "depois": "Mas Dafne foi atingida pela flecha de Cupido que repele o amor e recusa o amor dos homens. Enquanto a ninfa foge,",
+   "motivo": "conforme a base: love-repelling arrow"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "t",
+   "antes": "Apollonia (Ilíria)",
+   "depois": "Apolônia (Ilíria)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/0",
+   "antes": "Apollonia (em grego antigo: é; em grego koine: é; em grego koine: é; em grego koine: é; em grego antigo: é; em grego antigo: é; em grego koine: é; em grego: é; em grego: é; em grego: é, em grego: é, em grego antigo: é, Apoloniates;) foi uma colônia comercial grega que se desenvolveu em uma polis independentes,",
+   "depois": "Apolônia foi uma colônia comercial grega que se tornou uma pólis independente",
+   "motivo": "lixo"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/0",
+   "antes": "Estava localizado na margem",
+   "depois": "Ficava na margem",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/1",
+   "antes": "Apollonia foi talvez a mais importante",
+   "depois": "Apolônia foi talvez a mais importante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/1",
+   "antes": "de Corinto e possivelmente Corcyra, que estabeleceram um acordo comercial em um local costeiro abandonado por convite dos ilírios locais.",
+   "depois": "de Corinto e possivelmente de Córcira, que estabeleceram um entreposto comercial num local costeiro abandonado, a convite dos ilírios locais.",
+   "motivo": "settlement = entreposto"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/1",
+   "antes": "Apollonia gradualmente ganhou",
+   "depois": "Apolônia gradualmente ganhou",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/1",
+   "antes": "a oligarquia de Apollonia",
+   "depois": "a oligarquia de Apolônia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/2",
+   "antes": "A partir do século II a.C., Apolonia aliou-se",
+   "depois": "A partir do século 2 a.C., Apolônia aliou-se",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/2",
+   "antes": "estudou em Apollonia em sua juventude. A cidade começou a declinar no século III dC quando seu porto começou a assorear como resultado de um terremoto. Foi abandonada no século IV dC.",
+   "depois": "estudou em Apolônia na juventude. A cidade começou a declinar no século 3 d.C., quando seu porto começou a assorear em consequência de um terremoto. Foi abandonada no século 4 d.C.",
+   "motivo": "séculos"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/3",
+   "antes": "é mencionado entre os bispados modernos",
+   "depois": "figura entre as dioceses atuais",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "l/3",
+   "antes": "Apollonia também é uma sé titular",
+   "depois": "Apolônia também é uma sé titular",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Assentamento",
+   "motivo": "settlement"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "f/Construção",
+   "antes": "c. 600 a.C",
+   "depois": "c. 600 a.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "apollonia-illyria",
+   "onde": "f/Escavações",
+   "antes": "from 1948 onward",
+   "depois": "a partir de 1948",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "l/0",
+   "antes": "(em latim \"Novo Anio aqueduto\") era um antigo aqueduto romano que abastece",
+   "depois": "(em latim, \"novo aqueduto do Anio\") era um antigo aqueduto romano que abastecia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "l/0",
+   "antes": "em 1o de agosto",
+   "depois": "em 1º de agosto",
+   "motivo": "tradução"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "l/1",
+   "antes": "reformas de Frontinus no sistema de abastecimento de água, suas águas eram usadas para complementar o fluxo de outros aquedutos quando necessário - renderizando águas naqueles muito tortuosos no processo.",
+   "depois": "reformas de Frontino no sistema de abastecimento de água, suas águas eram usadas para complementar o fluxo de outros aquedutos quando necessário, deixando turvas, nesse processo, as águas desses aquedutos.",
+   "motivo": "turbid = turvo; nome em português"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "x/0/0",
+   "antes": "estava faltando em qualidade",
+   "depois": "deixava a desejar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "x/0/0",
+   "antes": "enquanto a dinastia Severan estava no poder, em 201 d.C..",
+   "depois": "durante a dinastia dos Severos, em 201 d.C.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "aqua-anio-novus",
+   "onde": "x/2/0",
+   "antes": "Atravessou o riacho",
+   "depois": "Atravessa o riacho",
+   "motivo": "tradução"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/0/0",
+   "antes": "sua esposa, Erneztin Hoffmann",
+   "depois": "sua esposa, Ernesztin Hoffmann",
+   "motivo": "grafia igual ao resto do texto"
+  },
+  {
+   "id": "andre-kertesz",
+   "onde": "x/2/0",
+   "antes": "ambos irmãos,",
+   "depois": "os dois irmãos",
+   "motivo": "tradução"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "andre-de-toth",
+   "tipo": "duplicado",
+   "motivo": "mesma base que andre-detoth (Andre de Toth); decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "alex-nicol",
+  "alfred-hickman",
+  "alice-calhoun",
+  "alice-guy",
+  "alvin-langdon-coburn",
+  "ambiguous-image",
+  "ambrogio-lorenzetti",
+  "ancient-art",
+  "ancient-history-of-cyprus",
+  "ancient-roman-technology",
+  "andre-de-toth",
+  "andre-kertesz",
+  "andrea-della-robbia",
+  "andrea-pisano",
+  "angelica-kauffman",
+  "anish-kapoor",
+  "ann-savage",
+  "anselm-kiefer",
+  "anthony-dexter",
+  "anton-raphael-mengs",
+  "antonine-plague",
+  "antonio-da-correggio",
+  "apollo-and-daphne-bernini",
+  "apollonia-illyria",
+  "aqua-anio-novus"
+ ]
+}

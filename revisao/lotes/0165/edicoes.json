@@ -1,0 +1,690 @@
+{
+ "edicoes": [
+  {
+   "id": "john-beal",
+   "onde": "x/0/0",
+   "antes": "\"mapeado para uma carreira comercial.\"",
+   "depois": "\"destinado a uma carreira comercial\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-beal",
+   "onde": "x/0/0",
+   "antes": "passou um tempo desenhando desenhos animados para a revista",
+   "depois": "passou um tempo fazendo cartuns para a revista",
+   "motivo": "repetição/tradução"
+  },
+  {
+   "id": "john-beal",
+   "onde": "x/1/h",
+   "antes": "Rádio e televisão.",
+   "depois": "Rádio e televisão",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "john-beal",
+   "onde": "x/1/0",
+   "antes": "Beal em The Cat and the Canary (1939) Durante o verão de 1948,",
+   "depois": "No verão de 1948,",
+   "motivo": "legenda de imagem colada"
+  },
+  {
+   "id": "john-beal",
+   "onde": "x/1/0",
+   "antes": "em The Amazing Mr. Tutt na rádio CBS",
+   "depois": "em *The Amazing Mr. Tutt*, na rádio CBS",
+   "motivo": "título"
+  },
+  {
+   "id": "john-beal",
+   "onde": "x/2/0",
+   "antes": "Beal foi casada com a atriz Helen Craig por 52 anos até sua morte em 1986.",
+   "depois": "Beal foi casado com a atriz Helen Craig por 52 anos, até a morte dela, em 1986.",
+   "motivo": "gênero; ambiguidade"
+  },
+  {
+   "id": "john-beal",
+   "onde": "f/Ocupação",
+   "antes": "Filme, palco e ator de televisão",
+   "depois": "Ator de cinema, teatro e televisão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-berry",
+   "onde": "x/0/0",
+   "antes": "Ele era um artista infantil em Vaudeville, primeiro subiu ao palco aos quatro anos de idade.",
+   "depois": "Foi artista mirim no vaudeville e subiu ao palco pela primeira vez aos quatro anos de idade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-dusty-king",
+   "onde": "x/0/0",
+   "antes": "e trabalhando como rancho no Arizona",
+   "depois": "e peão de rancho no Arizona",
+   "motivo": "tradução (ranch hand)"
+  },
+  {
+   "id": "john-dusty-king",
+   "onde": "x/1/h",
+   "antes": "Hollywood.",
+   "depois": "Hollywood",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "john-dusty-king",
+   "onde": "x/1/0",
+   "antes": "King foi contratado para a Universal Pictures fazer vários filmes e interpretar a liderança no serial Ace Drummond.",
+   "depois": "King foi contratado pela Universal Pictures para fazer vários filmes e interpretar o papel principal no seriado *Ace Drummond*.",
+   "motivo": "tradução (lead, serial)"
+  },
+  {
+   "id": "john-dusty-king",
+   "onde": "x/1/0",
+   "antes": "para interpretar a liderança em um Cinecolor Western, The Gentleman do Arizona em 1939.",
+   "depois": "para interpretar o papel principal num faroeste em Cinecolor, *The Gentleman from Arizona*, em 1939.",
+   "motivo": "tradução; título misturado"
+  },
+  {
+   "id": "john-dusty-king",
+   "onde": "x/1/0",
+   "antes": "na série de faroestes de Range Busters.",
+   "depois": "na série de faroestes Range Busters.",
+   "motivo": "preposição"
+  },
+  {
+   "id": "john-francis-dillon",
+   "onde": "l/0",
+   "antes": "ator da era silenciosa.",
+   "depois": "ator da era do cinema mudo.",
+   "motivo": "tradução (silent era)"
+  },
+  {
+   "id": "john-francis-dillon",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema Ator",
+   "depois": "Diretor de cinema, ator",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "john-g-blystone",
+   "onde": "l/0",
+   "antes": "duas comédias de longa-metragem de Laurel e Hardy, a segunda das quais (Block-Heads)",
+   "depois": "duas comédias de longa-metragem de O Gordo e o Magro (Laurel e Hardy), a segunda das quais (*Block-Heads*)",
+   "motivo": "nome usual no Brasil"
+  },
+  {
+   "id": "john-g-blystone",
+   "onde": "l/0",
+   "antes": "O túmulo dele está localizado no Cemitério do Parque Memorial Valhalla.",
+   "depois": "Está sepultado no Valhalla Memorial Park Cemetery.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/0",
+   "antes": "João II Comneno ou Comneno (13",
+   "depois": "João II Comneno (13",
+   "motivo": "repetição"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/0",
+   "antes": "Aleixo I Comneno e Irene Doukaina",
+   "depois": "Aleixo I Comneno e de Irene Ducena",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/0",
+   "antes": "Como ele nasceu de um imperador reinante, ele tinha o status de um. John era um monarca devoto e dedicado que estava determinado a desfazer os danos que seu império sofreu após a Batalha de Manzikert, meio século antes.",
+   "depois": "Por ter nascido quando o pai já reinava, tinha o status de porfirogênito. João foi um monarca devoto e dedicado, determinado a reparar os danos que o império sofrera depois da Batalha de Manziquerta, meio século antes.",
+   "motivo": "frase cortada (base: porphyrogennetos); nome"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/1",
+   "antes": "John foi avaliado como o maior dos imperadores comnenos. Esta visão tornou-se entrincheirada devido à sua esponsal por George Ostrogorsky em seu influente livro História do Estado Bizantino, onde John é descrito como um governante que, \"... combinava prudência inteligente com energia proposital... e [era] de alto princípio além de seu dia.\"",
+   "depois": "João foi considerado o maior dos imperadores comnenos. Essa visão se consolidou por ter sido defendida por George Ostrogorsky em seu influente livro *História do Estado Bizantino*, onde João é descrito como um governante que \"... combinava prudência inteligente com energia resoluta... e [tinha] princípios elevados para além de seu tempo\".",
+   "motivo": "tradução literal (espousal etc.)"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/1",
+   "antes": "As campanhas de John mudaram",
+   "depois": "As campanhas de João mudaram",
+   "motivo": "nome"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/1",
+   "antes": "muitas cidades, fortalezas e cidades da península da Anatólia",
+   "depois": "muitas vilas, fortalezas e cidades da península da Anatólia",
+   "motivo": "repetição"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/1",
+   "antes": "dos Maeander no oeste",
+   "depois": "do rio Meandro, no oeste,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/1",
+   "antes": "as esperanças de João ficaram desapontadas com a evasividade de seus aliados cruzados e sua relutância em lutar ao lado de suas forças.",
+   "depois": "as esperanças de João foram frustradas pela evasividade dos aliados cruzados e por sua relutância em lutar ao lado das tropas dele.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "l/2",
+   "antes": "Sob John, a população do império recuperou para cerca de 10 milhões de pessoas. O quarto século do reinado",
+   "depois": "Sob João, a população do império voltou a crescer, chegando a cerca de 10 milhões de pessoas. O quarto de século do reinado",
+   "motivo": "nome; quarter-century"
+  },
+  {
+   "id": "john-ii-komnenos",
+   "onde": "f/Cônjuge",
+   "antes": "Irene of Hungary",
+   "depois": "Irene da Hungria",
+   "motivo": "inglês"
+  },
+  {
+   "id": "john-rawlins",
+   "onde": "l/1",
+   "antes": "Sua abordagem sem sentido também fez dele um bom diretor em série, e quando lhe foi dada a chance de um filme de aventura de alto orçamento, ele deu ao seu estúdio um dos maiores sucessos em Arabian Nights.\"",
+   "depois": "Sua abordagem objetiva, sem rodeios, também fez dele um bom diretor de seriados, e, quando teve a chance de fazer um filme de aventura de alto orçamento, deu ao seu estúdio um de seus maiores sucessos com *Arabian Nights*.\"",
+   "motivo": "tradução (no-nonsense; serial)"
+  },
+  {
+   "id": "john-rawlins",
+   "onde": "l/1",
+   "antes": "\"foi um excelente exemplo de um diretor de Bs sem frescuras,",
+   "depois": "ele \"foi um excelente exemplo de diretor de filmes B sem firulas,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-singleton-copley",
+   "onde": "l/0",
+   "antes": "que foram inovadoras em sua prontidão para retratar assuntos modernos e roupas modernas.",
+   "depois": "inovadoras na disposição de retratar temas e trajes modernos.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "john-singleton-copley",
+   "onde": "l/0",
+   "antes": "John Copley, 1o Barão Lyndhurst",
+   "depois": "John Copley, 1º Barão Lyndhurst",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "john-singleton-copley",
+   "onde": "x/0/0",
+   "antes": "Richard Copley, descrito como tabacaria, é dito por vários biógrafos que chegaram a Boston com problemas de saúde e que foram, na época do nascimento de John, para as Índias Ocidentais, onde ele morreu. William H. Whitmore dá a sua morte a partir de 1748,",
+   "depois": "Richard Copley, descrito como comerciante de tabaco, teria chegado a Boston com a saúde abalada, segundo vários biógrafos, e partido, na época do nascimento de John, para as Índias Ocidentais, onde morreu. William H. Whitmore situa sua morte em 1748,",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "john-singleton-copley",
+   "onde": "x/0/0",
+   "antes": "Nenhuma evidência contemporânea foi encontrada por um ano.",
+   "depois": "Não se encontrou documento da época que confirme nenhuma das duas datas.",
+   "motivo": "tradução (either year)"
+  },
+  {
+   "id": "john-st-polis",
+   "onde": "x/0/0",
+   "antes": "ele fez um nome para si mesmo no palco da Broadway",
+   "depois": "ele se destacou nos palcos da Broadway",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-st-polis",
+   "onde": "x/0/0",
+   "antes": "O Retorno de Peter Grimm (1911-192)",
+   "depois": "*The Return of Peter Grimm* (1911–1912)",
+   "motivo": "data cortada (base: 1911–12); título"
+  },
+  {
+   "id": "john-st-polis",
+   "onde": "x/0/0",
+   "antes": "na versão de tela em 1926.",
+   "depois": "na versão para o cinema, de 1926.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-hines",
+   "onde": "l/0",
+   "antes": "durante a era silenciosa, incluindo muitos estrelados.",
+   "depois": "durante a era do cinema mudo, muitos deles como protagonista.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "johnny-hines",
+   "onde": "l/0",
+   "antes": "Mas ele não conseguiu fazer a transição para falar de fotos no final dos anos 1920,",
+   "depois": "Mas não conseguiu fazer a transição para o cinema falado no fim dos anos 1920",
+   "motivo": "tradução (talking pictures)"
+  },
+  {
+   "id": "johnny-hines",
+   "onde": "l/1",
+   "antes": "Charles como diretor durante a era silenciosa, e Samuel como ator de parte pequena durante os primeiros anos de som.",
+   "depois": "Charles, como diretor durante a era do cinema mudo, e Samuel, como ator de pequenos papéis nos primeiros anos do cinema sonoro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "josephine-hutchinson",
+   "onde": "l/0",
+   "antes": "Filho de Frankenstein (1939), Algures na Noite (1946), Ruby Gentry (1952), e Norte pelo Noroeste (1959)",
+   "depois": "O Filho de Frankenstein (1939), *Somewhere in the Night* (1946), *Ruby Gentry* (1952) e Intriga Internacional (1959)",
+   "motivo": "títulos brasileiros; título de Portugal"
+  },
+  {
+   "id": "josephine-hutchinson",
+   "onde": "x/1/0",
+   "antes": "tornou-se membro da companhia de teatro de teatro de teatro de Le Gallienne.",
+   "depois": "tornou-se membro da companhia de teatro de Le Gallienne.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "josephine-hutchinson",
+   "onde": "x/1/0",
+   "antes": "A imprensa rapidamente chamou de \"sombra\" de Le Gallienne,",
+   "depois": "A imprensa logo a chamou de \"sombra\" de Le Gallienne,",
+   "motivo": "objeto faltando"
+  },
+  {
+   "id": "journey-s-end",
+   "onde": "l/1",
+   "antes": "O filme foi banido semanas depois dos nazistas tomarem o poder em 1933.",
+   "depois": "O filme foi proibido semanas depois de os nazistas tomarem o poder, em 1933.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "journey-s-end",
+   "onde": "x/0/0",
+   "antes": "o jovem Raleigh, adorando o herói Stanhope, enquanto Stanhope ama a irmã de Raleigh. Mas o Stanhope que Raleigh encontra agora é um homem mudado que, depois de três anos na frente, virou-se para beber e parece perto de um colapso.",
+   "depois": "o jovem Raleigh idolatrava Stanhope, e Stanhope ama a irmã de Raleigh. Mas o Stanhope que Raleigh encontra agora é um homem mudado que, depois de três anos no front, entregou-se à bebida e parece à beira de um colapso.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "journey-s-end",
+   "onde": "f/Elenco",
+   "antes": "Colin Clive Ian Maclaren David Manners",
+   "depois": "Colin Clive, Ian Maclaren, David Manners",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "journey-s-end",
+   "onde": "f/Estúdio",
+   "antes": "Gainsborough Pictures Tiffany Pictures",
+   "depois": "Gainsborough Pictures, Tiffany Pictures",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "journey-s-end",
+   "onde": "f/País",
+   "antes": "Reino Unido Estados Unidos",
+   "depois": "Reino Unido, Estados Unidos",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "juanita-hansen",
+   "onde": "l/0",
+   "antes": "apareceu em uma variedade de séries até o final dos anos 1910.",
+   "depois": "apareceu em vários seriados até o fim dos anos 1910.",
+   "motivo": "tradução (serials)"
+  },
+  {
+   "id": "juanita-hansen",
+   "onde": "l/0",
+   "antes": "Ela era conhecida por sua vida pessoal problemática e lutava com o vício em cocaína e morfina. Em 1934, ela se tornou limpa e viajou dando palestras",
+   "depois": "Ficou conhecida pela vida pessoal conturbada e lutou contra o vício em cocaína e morfina. Em 1934, livrou-se das drogas e viajou dando palestras",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juanita-hansen",
+   "onde": "l/0",
+   "antes": "e começou sua própria caridade para ajudar a aumentar a conscientização",
+   "depois": "e fundou sua própria entidade beneficente para ajudar a conscientizar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juanita-hansen",
+   "onde": "x/0/0",
+   "antes": "e terminaram seu relacionamento com Pathé.",
+   "depois": "e puseram fim à sua ligação com a Pathé.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "l/0",
+   "antes": "filha mais nova de Germanicus e Agripina, a Elder,",
+   "depois": "filha mais nova de Germânico e Agripina, a Velha,",
+   "motivo": "forma portuguesa; inglês"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "x/0/0",
+   "antes": "e através de sua irmã mais velha Agripina, a jovem tia materna do imperador Nero.",
+   "depois": "e, por meio de sua irmã mais velha, Agripina, a Jovem, tia materna do imperador Nero.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "x/0/0",
+   "antes": "É possível que ela tenha deixado de usar seu cognome depois da da damnatio memoriae de sua tia paterna Livilla (irmã de Germanicus e Cláudio)",
+   "depois": "É possível que ela tenha deixado de usar seu cognome depois da *damnatio memoriae* de sua tia paterna Livila (irmã de Germânico e Cláudio)",
+   "motivo": "repetição; nome"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "x/0/0",
+   "antes": "\"Livilla, filha de Germanicus\", o que sugere que em seu tempo ela foi chamada de \"Julia\" ou \"Livilla\".",
+   "depois": "\"Livilla, filha de Germânico\", o que sugere que, em vida, era conhecida tanto como \"Julia\" quanto como \"Livilla\".",
+   "motivo": "nome; sentido"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "x/0/1",
+   "antes": "Ela nasceu em Lesbos, uma das muitas ilhas gregas durante a grande viagem de seus pais pelo Mediterrâneo Oriental, levando Germanicus à sua base de comando na província imperial da Síria para o império imperium dado a ele por Tibério sobre o território a leste do Mar Adriático. Quando criança, ela estava com sua mãe e irmão Calígula quando eles voltaram para Roma após a morte prematura de Germanicus em Antioquia em 19 d.C..",
+   "depois": "Ela nasceu em Lesbos, uma das muitas ilhas gregas, durante a grande viagem de seus pais pelo Mediterrâneo Oriental, que levava Germânico à sua base de comando na província imperial da Síria, para exercer o *maius imperium* que Tibério lhe dera sobre o território a leste do mar Adriático. Ainda criança, estava com a mãe e o irmão Calígula quando eles voltaram para Roma após a morte prematura de Germânico em Antioquia, em 19 d.C.",
+   "motivo": "tradução sem sentido; ponto duplo"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "f/Nascimento",
+   "antes": "c. 18 AD",
+   "depois": "c. 18 d.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "f/Morte",
+   "antes": "c.",
+   "depois": "c. 41 d.C.",
+   "motivo": "data cortada (base: c. 41)"
+  },
+  {
+   "id": "julia-livilla",
+   "onde": "f/Cônjuge",
+   "antes": "Marcus Vinicius",
+   "depois": "Marco Vinício",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/0/0",
+   "antes": "ela era filha de Edith e Clarence Vlasek, depois que a família se mudou para Los Angeles, Lang treinou",
+   "depois": "ela era filha de Edith e Clarence Vlasek. Depois que a família se mudou para Los Angeles, Lang estudou",
+   "motivo": "frase emendada"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/1/0",
+   "antes": "Ela gradualmente conseguiu papéis de segundo lugar em filmes B para a 20th Century Fox. Ela fez seu papel de estreia em Young Sinners.",
+   "depois": "Aos poucos, passou a fazer papéis de segunda protagonista em filmes B da 20th Century Fox. Seu primeiro papel de destaque foi em *Young Sinners*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/2/0",
+   "antes": "Sua reputação como uma mulher saudável ficou um pouco manchada",
+   "depois": "Sua reputação de moça recatada ficou um pouco manchada",
+   "motivo": "tradução (wholesome)"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/2/0",
+   "antes": "em 1o de abril de 1939. Lang disse mais tarde que não fazia ideia que Roselli era uma mafioso.",
+   "depois": "em 1º de abril de 1939. Lang disse mais tarde que não fazia ideia de que Roselli era mafioso.",
+   "motivo": "ordinal; gênero"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/2/0",
+   "antes": "A Fox Studios havia liberado Lang de seu contrato um ano antes de ela ser casada com Roselli. Ela foi liberada do contrato em 1938, porque contra as ordens do estúdio Fox, ela deixou o Reino Unido, depois que ela foi escalada em So This Is London,",
+   "depois": "A Fox havia dispensado Lang do contrato um ano antes de ela se casar com Roselli. Foi dispensada em 1938 porque, contra as ordens do estúdio, deixou o Reino Unido depois de ser escalada para *So This Is London*,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "june-lang",
+   "onde": "x/2/1",
+   "antes": "depois de lutar como freelancer para restabelecer",
+   "depois": "depois de batalhar como atriz independente para restabelecer",
+   "motivo": "tradução"
+  },
+  {
+   "id": "june-travis",
+   "onde": "l/0",
+   "antes": "June Travis (nascida em 7 de agosto de 1914 - 14 de abril de 2008)",
+   "depois": "June Travis (7 de agosto de 1914 - 14 de abril de 2008)",
+   "motivo": "construção"
+  },
+  {
+   "id": "june-travis",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origem",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "june-travis",
+   "onde": "x/0/0",
+   "antes": "Nascida em junho Dorothea Grabiner,",
+   "depois": "Nascida June Dorothea Grabiner,",
+   "motivo": "nome traduzido como mês"
+  },
+  {
+   "id": "june-travis",
+   "onde": "x/0/1",
+   "antes": "Ela tinha 5'4 \"de altura.",
+   "depois": "Tinha 1,63 m de altura.",
+   "motivo": "medida em pés"
+  },
+  {
+   "id": "june-travis",
+   "onde": "x/1/0",
+   "antes": "e Bernice na Filha de Arnold Grimm, outra novela.",
+   "depois": "e Bernice em *Arnold Grimm's Daughter*, outra novela.",
+   "motivo": "título"
+  },
+  {
+   "id": "jus-gentium",
+   "onde": "l/0",
+   "antes": "Na lei romana e tradições legais influenciadas por ela,",
+   "depois": "No direito romano e nas tradições jurídicas influenciadas por ele,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jus-gentium",
+   "onde": "l/0",
+   "antes": "Era uma forma primitiva de direito internacional, que compreende não um corpo de lei ou código legal, mas a lei consuetudinário que se pensava ser mantida em comum por todos em \"cumprimento racional com os padrões de conduta internacional\".",
+   "depois": "Era uma forma inicial de direito internacional, composta não por um corpo de leis ou código, mas pelo direito consuetudinário que se considerava comum a todos os povos, em \"conformidade racional com os padrões de conduta internacional\".",
+   "motivo": "gramática; tradução"
+  },
+  {
+   "id": "jus-gentium",
+   "onde": "l/1",
+   "antes": "Ao contrário de ius civile,",
+   "depois": "Ao contrário do ius civile,",
+   "motivo": "artigo"
+  },
+  {
+   "id": "jus-gentium",
+   "onde": "l/2",
+   "antes": "desintegrou-se quando nações europeias individuais desenvolveram corpos distintos de lei, a autoridade do Papa declinou, e o colonialismo criou nações sujeitas fora do Ocidente.",
+   "depois": "desintegrou-se quando cada nação europeia desenvolveu seu próprio corpo de leis, a autoridade do papa declinou e o colonialismo criou nações submetidas fora do Ocidente.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kathlyn-williams",
+   "onde": "l/0",
+   "antes": "conhecida por sua beleza loira e palhaçadas ousadas,",
+   "depois": "conhecida por sua beleza loira e por suas cenas de ação ousadas,",
+   "motivo": "tradução (daring stunts)"
+  },
+  {
+   "id": "kathlyn-williams",
+   "onde": "x/0/0",
+   "antes": "Williams foi casado três vezes. Embora muitas biografias erroneamente citam",
+   "depois": "Williams foi casada três vezes. Embora muitas biografias citem erroneamente",
+   "motivo": "gênero; gramática"
+  },
+  {
+   "id": "kathlyn-williams",
+   "onde": "f/Cônjuge",
+   "antes": "Harry Kainer (m.1903–div.1909) Frank R. Allen (m.1913–div.1914) Charles Eyton (m.1916–div.1931)",
+   "depois": "Harry Kainer (1903–1909), Frank R. Allen (1913–1914), Charles Eyton (1916–1931)",
+   "motivo": "abreviações em inglês"
+  },
+  {
+   "id": "kathryn-bigelow",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema, produtor, escritor",
+   "depois": "Diretora de cinema, produtora, roteirista",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kay-aldridge",
+   "onde": "l/0",
+   "antes": "mais conhecida por interpretar heroínas ferozes e ameaçadas em séries em preto e branco",
+   "depois": "mais conhecida por interpretar heroínas destemidas em perigo em seriados em preto e branco",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kay-aldridge",
+   "onde": "x/0/0",
+   "antes": "Lyells, Virginia,",
+   "depois": "Lyells, Virgínia,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "kay-johnson",
+   "onde": "x/0/0",
+   "antes": "O pai de Johnson era o arquiteto Thomas R. Johnson, o arquiteto de vários",
+   "depois": "O pai de Johnson era Thomas R. Johnson, arquiteto de vários",
+   "motivo": "repetição"
+  },
+  {
+   "id": "kay-johnson",
+   "onde": "x/1/0",
+   "antes": "e ela atuou na R.U.R. em Chicago.",
+   "depois": "e ela atuou em *R.U.R.* em Chicago.",
+   "motivo": "preposição"
+  },
+  {
+   "id": "kay-johnson",
+   "onde": "x/2/0",
+   "antes": "Johnson assinou contrato com a Metro-Goldwyn-Mayer por Cecil B. DeMille após uma apresentação de The Silver Cord",
+   "depois": "Johnson foi contratada por Cecil B. DeMille para a Metro-Goldwyn-Mayer depois de uma apresentação de *The Silver Cord*",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kay-johnson",
+   "onde": "x/3/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "kay-linaker",
+   "onde": "x/0/0",
+   "antes": "e se formou em uma escola particular em Connecticut e da Universidade de Nova York.",
+   "depois": "e se formou numa escola particular em Connecticut e na Universidade de Nova York.",
+   "motivo": "preposição"
+  },
+  {
+   "id": "kay-linaker",
+   "onde": "x/1/0",
+   "antes": "Linaker - em 9 de junho de 1953, em Bedford, Nova York - casou-se com",
+   "depois": "Em 9 de junho de 1953, em Bedford, Nova York, Linaker casou-se com",
+   "motivo": "construção"
+  },
+  {
+   "id": "kay-linaker",
+   "onde": "f/Ocupação",
+   "antes": "Escritor de atriz",
+   "depois": "Atriz, roteirista",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kenneth-macdonald",
+   "onde": "x/1/0",
+   "antes": "morreu de câncer de cérebro e pulmão",
+   "depois": "morreu de câncer no cérebro e no pulmão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "kenneth-macdonald",
+   "onde": "f/Cônjuge",
+   "antes": "LaMee Nave MacDonald (1930–1972) (his death) (3 children)",
+   "depois": "LaMee Nave MacDonald (1930–1972; até a morte dele; 3 filhos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "king-of-the-rocket-men",
+   "onde": "l/0",
+   "antes": "é um filme de 1949 de 12 capítulos da Republic Pictures,",
+   "depois": "é um seriado de cinema de 1949, em 12 capítulos, da Republic Pictures,",
+   "motivo": "tradução (serial)"
+  },
+  {
+   "id": "king-of-the-rocket-men",
+   "onde": "l/1",
+   "antes": "Este seriado de filmes é notável por apresentar o único personagem chamado \"Rocket Man\", um apelido aplicado pelos fãs aos outros heróis da República",
+   "depois": "Este seriado é notável por apresentar o único personagem realmente chamado \"Rocket Man\", apelido que os fãs deram aos outros heróis da Republic",
+   "motivo": "nome do estúdio; tradução"
+  },
+  {
+   "id": "king-of-the-rocket-men",
+   "onde": "x/1/h",
+   "antes": "Títulos dos capítulos",
+   "depois": "",
+   "motivo": "seção só com lista despejada"
+  },
+  {
+   "id": "king-of-the-rocket-men",
+   "onde": "x/1/0",
+   "antes": "\"Dr. Vulcano - Traidor\" \"Plunger a Morte\" 13min 20s # \"Evidência Perigosa\" 13min 20s # \"Alto Perigo\" 13min 20s # \"Dicas Fatais\" 13min 20s # \"Mistério do Homem Foguete\" \"Ameaça podre\" 13min 20s # \"Voo Suicídio\" \"Dez segundos para viver\" 13min 20s) \"A Neblina Mortal\" (13min 20s), um capítulo de recapitulação # \"Segredo do Dr. Vulcano\" 13min 20s # \"Vave de Desastre\" (13min 20s)",
+   "depois": "",
+   "motivo": "lista despejada com lixo"
+  },
+  {
+   "id": "king-of-the-rocket-men",
+   "onde": "f/Duração",
+   "antes": "12 capítulos (167 minutos) (serial) 65 minutos (característica)",
+   "depois": "12 capítulos (167 minutos, seriado); 65 minutos (versão em longa-metragem)",
+   "motivo": "tradução (feature)"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "john-beal",
+  "john-berry",
+  "john-dusty-king",
+  "john-francis-dillon",
+  "john-g-blystone",
+  "john-ii-komnenos",
+  "john-miljan",
+  "john-rawlins",
+  "john-singleton-copley",
+  "john-st-polis",
+  "johnny-hines",
+  "josephine-hutchinson",
+  "journey-s-end",
+  "juanita-hansen",
+  "julia-livilla",
+  "june-lang",
+  "june-travis",
+  "jus-gentium",
+  "kathlyn-williams",
+  "kathryn-bigelow",
+  "kay-aldridge",
+  "kay-johnson",
+  "kay-linaker",
+  "kenneth-macdonald",
+  "king-of-the-rocket-men"
+ ]
+}

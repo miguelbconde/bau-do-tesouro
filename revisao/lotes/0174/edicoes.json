@@ -1,0 +1,1005 @@
+{
+ "edicoes": [
+  {
+   "id": "sunny-skies",
+   "onde": "x/0/0",
+   "antes": "um rapaz judeu tímido e palhaço, cujo pai está vendo que seu filho está bem cuidado.",
+   "depois": "um rapaz judeu tímido e brincalhão, cujo pai cuida para que o filho seja bem tratado.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "sunny-skies",
+   "onde": "x/0/1",
+   "antes": "Quando Jim se mete em problemas por causa de sua bebida, ele é forçado a deixar a escola em desgraça, como ele empurrou Dave Randall, uma das estrelas do futebol para o chão, que quebrou o braço.",
+   "depois": "Quando Jim se mete em problemas por causa da bebida, é obrigado a deixar a escola desonrado, pois empurrou ao chão Dave Randall, um dos astros do time de futebol americano, que quebrou o braço.",
+   "motivo": "tradução truncada"
+  },
+  {
+   "id": "sunny-skies",
+   "onde": "x/1/0",
+   "antes": "Em janeiro de 1930, a fotografia principal começou no filme em Hollywood, e foi encerrada em fevereiro,",
+   "depois": "Em janeiro de 1930, as filmagens começaram em Hollywood e terminaram em fevereiro,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sunny-skies",
+   "onde": "f/Elenco",
+   "antes": "Benny Rubin Marceline Day Marjorie Kane",
+   "depois": "Benny Rubin, Marceline Day, Marjorie Kane",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "sunset-in-the-west",
+   "onde": "l/0",
+   "antes": "estrelado pelo \"Rei dos Cowboys\". Roy Rogers e seu trigger palomino, promovido como \"O cavalo mais inteligente dos filmes\".",
+   "depois": "estrelado pelo \"Rei dos Cowboys\", Roy Rogers, e por seu cavalo palomino Trigger, anunciado como \"o cavalo mais inteligente do cinema\".",
+   "motivo": "frase cortada; Trigger é o nome do cavalo"
+  },
+  {
+   "id": "sunset-in-wyoming",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que vai contra uma empresa madeireira cortando a madeira de uma montanha local causando inundações catastróficas e colocando em perigo a vida de fazendeiros do vale.",
+   "depois": "o filme é sobre um caubói cantor que enfrenta uma madeireira cujo desmatamento de uma montanha local causa enchentes catastróficas e põe em perigo a vida dos fazendeiros do vale.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sunset-in-wyoming",
+   "onde": "x/0/0",
+   "antes": "Os fazendeiros se aproximam do gerente da empresa Phipps (John Dilson) e do capataz do acampamento Bull Wilson (Stanley Blystone),",
+   "depois": "Os fazendeiros procuram o gerente da empresa, Phipps (John Dilson), e o capataz do acampamento, Bull Wilson (Stanley Blystone),",
+   "motivo": "falso cognato; pontuação"
+  },
+  {
+   "id": "sworn-enemy",
+   "onde": "l/0",
+   "antes": "Inimigo Jurado é um filme",
+   "depois": "Sworn Enemy é um filme",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "sworn-enemy",
+   "onde": "f/Elenco",
+   "antes": "Robert Young Florence Rice Joseph Calleia Lewis Stone Nat Pendleton",
+   "depois": "Robert Young, Florence Rice, Joseph Calleia, Lewis Stone, Nat Pendleton",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/0/0",
+   "antes": "em 9 de junho de 1897 no subúrbio de Sydney de Double Bay, a Frederick Glasse Bremer e Jessie Bremer (née Platt).",
+   "depois": "em 9 de junho de 1897 em Double Bay, subúrbio de Sydney, filha de Frederick Glasse Bremer e Jessie Bremer (nascida Platt).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/1/h",
+   "antes": "Atriz de cinema silenciosa.",
+   "depois": "Atriz do cinema mudo",
+   "motivo": "silent film = cinema mudo"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/1/0",
+   "antes": "foi testado por Thomas H. Ince.",
+   "depois": "fez um teste para Thomas H. Ince.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/2/1",
+   "antes": "Breamer casou com o Dr. Harry Martin",
+   "depois": "Breamer casou-se com o Dr. Harry Martin",
+   "motivo": "regência"
+  },
+  {
+   "id": "sylvia-breamer",
+   "onde": "x/2/2",
+   "antes": "após o divórcio do aspirante a político Edmund R. Bohan.",
+   "depois": "após se divorciar do aspirante a político Edmund R. Bohan.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/0",
+   "antes": "(nascido em 4 de novembro de 1971), profissionalmente conhecido como Tabu,",
+   "depois": "(nascida em 4 de novembro de 1971), conhecida profissionalmente como Tabu,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/1",
+   "antes": "no filme Telugu Coolie No. 1 (1991). Em 1994, ela ganhou o prêmio Filmfare de Melhor Estreia Feminina por sua atuação no drama de ação Hindi Vijaypath.",
+   "depois": "no filme em télugo Coolie No. 1 (1991). Em 1994, ela ganhou o prêmio Filmfare de Melhor Estreia Feminina por sua atuação no drama de ação em híndi Vijaypath.",
+   "motivo": "nomes de línguas"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/1",
+   "antes": "afetada pela insurgência Punjab",
+   "depois": "afetada pela insurgência no Punjab",
+   "motivo": "preposição"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/2",
+   "antes": "no filme Malayalam Kaalapani (1996), Virasat (1997), Hu Tu Tu (1999) e Astitva (2000), que ganharam seus prêmios de crítica de cinema;",
+   "depois": "no filme em malaiala Kaalapani (1996), em Virasat (1997), Hu Tu Tu (1999) e Astitva (2000), que lhe renderam prêmios da crítica;",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/2",
+   "antes": "que lhe rendeu um quarto prêmio de melhor atriz de Filmfare,",
+   "depois": "que lhe rendeu um quarto prêmio Filmfare de melhor atriz da crítica,",
+   "motivo": "ordem dos termos"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/2",
+   "antes": "Tabu expandiu para o cinema americano com dramas aclamados The Namesake (2006) e Life of Pi (2012), que foram sucessos de bilheteria.",
+   "depois": "Tabu passou também pelo cinema americano, com os aclamados dramas The Namesake (2006) e Life of Pi (2012), que foram sucessos de bilheteria.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "l/3",
+   "antes": " e sua sequência Drishyam: The Conclusion (2026), o filme mais alto.",
+   "depois": " e sua sequência Drishyam: The Conclusion (2026).",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "x/0/h",
+   "antes": "Vida precoce e pessoal.",
+   "depois": "Infância e vida pessoal",
+   "motivo": "early life"
+  },
+  {
+   "id": "tabu-actress",
+   "onde": "x/0/0",
+   "antes": "nasceu em 4 de novembro de 1971 para Jamal Ali Hashmi e Rizwana em uma família muçulmana Hyderabadi. Seu pai era um ator no Paquistão, com alguns papéis bem recebidos na década de 1970, que se mudou de volta para a Índia para viver com sua mãe.",
+   "depois": "nasceu em 4 de novembro de 1971, filha de Jamal Ali Hashmi e Rizwana, numa família muçulmana de Hyderabad. Seu pai era ator no Paquistão, com alguns papéis bem recebidos na década de 1970, e se mudou para a Índia para viver com a mãe de Tabu.",
+   "motivo": "tradução literal; ambiguidade (base)"
+  },
+  {
+   "id": "talent-measurement",
+   "onde": "l/0",
+   "antes": "O talento (em grego antigo: é, talanton, latim:, hebraico bíblico: kikkar é, ugarítico: kkr (é), fenício: kkr (é), siríaco: kakra (é), acadiano: kakkaru ou gaggaru nas tabuletas de Amarna, posteriormente aramaico:) era uma unidade de peso usada no mundo antigo, muitas vezes usada para pesar ouro e prata.",
+   "depois": "O talento (em grego antigo, talanton; em hebraico bíblico, kikkar; em ugarítico e fenício, kkr; em siríaco, kakra; em acadiano, kakkaru ou gaggaru nas tabuletas de Amarna) era uma unidade de peso usada no mundo antigo, muitas vezes para pesar ouro e prata.",
+   "motivo": "restos de código"
+  },
+  {
+   "id": "talent-measurement",
+   "onde": "l/1",
+   "antes": "onde a Arca da Aliança era, pesava",
+   "depois": "onde ficava a Arca da Aliança, pesava",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "talent-measurement",
+   "onde": "l/1",
+   "antes": "A enorme riqueza do rei Salomão é descrita como recebendo 666 talentos de ouro por ano.",
+   "depois": "Ao descrever a enorme riqueza do rei Salomão, a Bíblia diz que ele recebia 666 talentos de ouro por ano.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "talent-measurement",
+   "onde": "l/2",
+   "antes": "Nos poemas de Homero, é sempre usado de ouro e é pensado para ter sido um peso bastante pequeno de aproximadamente, aproximadamente o mesmo que a moeda de ouro posterior ou o dórico persa.",
+   "depois": "Nos poemas de Homero, é sempre usado para o ouro, e acredita-se que fosse um peso bem pequeno, de cerca de 8,5 gramas, aproximadamente o mesmo da moeda de ouro posterior, o estáter, ou do dárico persa.",
+   "motivo": "números perdidos (base); dárico"
+  },
+  {
+   "id": "talent-measurement",
+   "onde": "l/3",
+   "antes": "Em períodos posteriores na Grécia, representava um peso muito maior: aproximadamente 3.000 vezes mais; um talento ático era aproximadamente. A palavra também veio a ser usada como o equivalente do kakkaru ou kikkar do Oriente Médio. Um talento babilônico era. O antigo Israel adotou o talento de peso babilônico, mas depois o revisou. O pesado talento comum, usado no período do Segundo Templo, era. Um talento romano (dividido em 100 libras ou libras) era talento do Ético, aproximadamente. Um talento egípcio era de 80 libras, aproximadamente.",
+   "depois": "Em períodos posteriores na Grécia, representava um peso muito maior, cerca de 3.000 vezes mais: um talento ático tinha aproximadamente 26 kg. A palavra também passou a ser usada como equivalente do kakkaru ou kikkar do Oriente Médio. Um talento babilônico tinha 30,2 kg. O antigo Israel adotou o talento babilônico, mas depois o revisou. O talento comum pesado, usado no período do Segundo Templo, tinha 58,9 kg. Um talento romano (dividido em 100 libras) equivalia a 1⅓ talento ático, cerca de 32,3 kg. Um talento egípcio tinha 80 libras, aproximadamente 27 kg.",
+   "motivo": "números perdidos (base); frases cortadas"
+  },
+  {
+   "id": "tarquinia",
+   "onde": "l/0",
+   "antes": "(século IX a.C., ou período Villanovan)",
+   "depois": "(século 9 a.C., ou período vilanoviano)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "tarquinia",
+   "onde": "l/2",
+   "antes": "A cidade moderna foi renomeada em 1922 após a antiga cidade de Tarquinii (latim) ou Tarch (u)na (etrusco).",
+   "depois": "A cidade moderna recebeu em 1922 o nome da antiga cidade de Tarquinii (em latim) ou Tarch(u)na (em etrusco).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "tarquinia",
+   "onde": "x/0/0",
+   "antes": "Tarchon - o filho ou irmão de Tyrrhenus -",
+   "depois": "Tarchon, filho ou irmão de Tirreno,",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "tarquinia",
+   "onde": "x/0/0",
+   "antes": "todos apontam para a antiguidade e importância cultural. Baseado em achados",
+   "depois": "apontam para sua antiguidade e importância cultural. Com base em achados",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "tarquinia",
+   "onde": "x/0/0",
+   "antes": "quando Demaratus de Corinto trouxe operários gregos. Descendentes de Demaratus",
+   "depois": "quando Demarato de Corinto trouxe operários gregos. Descendentes de Demarato",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "t",
+   "antes": "Templo de Apolo (Delphi)",
+   "depois": "Templo de Apolo (Delfos)",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "l/0",
+   "antes": "localizado na Grécia Central em Delphi.",
+   "depois": "localizado em Delfos, na Grécia Central.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "l/0",
+   "antes": "Apolo, o deus do arco,",
+   "depois": "Apolo, o deus do tiro com arco,",
+   "motivo": "precisão"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "l/0",
+   "antes": "embora as ruínas visíveis vistas na modernidade sejam as do templo construído no século IV a.C. antes de sua destruição sob as ordens de Teodósio I em 390 d.C.",
+   "depois": "e as ruínas visíveis hoje são as do templo construído no século 4 a.C., destruído por ordem de Teodósio I em 390 d.C.",
+   "motivo": "redundância; sintaxe"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "l/0",
+   "antes": "um local importante como Panh 8, o local religioso.",
+   "depois": "um importante local religioso pan-helênico.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "f/Local",
+   "antes": "Delphi",
+   "depois": "Delfos",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "temple-of-apollo-delphi",
+   "onde": "f/Arquiteto",
+   "antes": "Spintharus of Corinth",
+   "depois": "Spintharus de Corinto",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "temple-of-olympian-zeus-athens",
+   "onde": "l/0",
+   "antes": "Foi dedicado a \"Olympian\" Zeus, um nome que se originou de sua posição como chefe",
+   "depois": "Foi dedicado a Zeus Olímpico, epíteto que vem de sua posição de chefe",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "temple-of-olympian-zeus-athens",
+   "onde": "l/0",
+   "antes": "no século VI aC durante",
+   "depois": "no século 6 a.C., durante",
+   "motivo": "grafia"
+  },
+  {
+   "id": "temple-of-olympian-zeus-athens",
+   "onde": "l/0",
+   "antes": "no século II dC, cerca",
+   "depois": "no século 2 d.C., cerca",
+   "motivo": "grafia"
+  },
+  {
+   "id": "temple-of-olympian-zeus-athens",
+   "onde": "l/1",
+   "antes": "foi amplamente extraído para materiais de construção para fornecer projetos de construção em outros lugares da cidade. Hoje, uma parte substancial do templo permanece intacta,",
+   "depois": "foi amplamente usado como pedreira, fornecendo material para construções em outros pontos da cidade. Hoje, uma parte substancial do templo permanece de pé,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "temple-of-olympian-zeus-athens",
+   "onde": "f/Arquiteto",
+   "antes": "Antimachides and Porinus",
+   "depois": "Antimachides e Porinus",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "l/0",
+   "antes": "(reintitulado Cage of Doom no Reino Unido)",
+   "depois": "(lançado no Reino Unido como Cage of Doom)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "l/0",
+   "antes": "do escritor de filmes/TV/impressão Henry Slesar que foi publicado",
+   "depois": "de Henry Slesar, escritor de cinema, TV e literatura, publicado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "l/0",
+   "antes": "em um filme duplo com The Screaming Skull. (Em algumas áreas, aparentemente era duplamente cobrado com a Terra vs. A Aranha ou Os Comedores do Cérebro.)",
+   "depois": "em sessão dupla com The Screaming Skull. (Em algumas regiões, parece ter sido exibido em sessão dupla com Earth vs. the Spider ou The Brain Eaters.)",
+   "motivo": "tradução literal de títulos"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "x/0/0",
+   "antes": "e perceber que seu trabalho precisa",
+   "depois": "e percebendo que seu trabalho precisa",
+   "motivo": "concordância"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "x/0/0",
+   "antes": "ano 5200 d.C..",
+   "depois": "ano 5200 d.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "f/Produção",
+   "antes": "Robert J. Gurney Jr. Samuel Z. Arkoff James H. Nicholson Gene Searchinger",
+   "depois": "Robert J. Gurney Jr., Samuel Z. Arkoff, James H. Nicholson, Gene Searchinger",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "terror-from-the-year-5000",
+   "onde": "f/Elenco",
+   "antes": "Ward Costello Joyce Holden John Stratton Salome Jens Fred Herrick",
+   "depois": "Ward Costello, Joyce Holden, John Stratton, Salome Jens, Fred Herrick",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "l/0",
+   "antes": "Essa Mulher Hamilton, também conhecida como Lady Hamilton,",
+   "depois": "That Hamilton Woman, também conhecido como Lady Hamilton,",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "l/0",
+   "antes": "Emma Hamilton, garota do salão de dança e cortesã,",
+   "depois": "Emma Hamilton, moça de salão de dança e cortesã,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "l/1",
+   "antes": "então os britânicos estavam lutando apenas contra os nazistas e sentiram a necessidade de produzir filmes que tanto aumentariam sua moral quanto os retratariam",
+   "depois": "então os britânicos lutavam sozinhos contra os nazistas e sentiam necessidade de produzir filmes que elevassem seu moral e os retratassem",
+   "motivo": "sentido trocado; gênero"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "l/1",
+   "antes": " Em Rotten Tomatoes, aquela Hamilton Woman tem uma classificação baseada em comentários.",
+   "depois": "",
+   "motivo": "frase com números perdidos"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "f/Elenco",
+   "antes": "Vivien Leigh Laurence Olivier Alan Mowbray",
+   "depois": "Vivien Leigh, Laurence Olivier, Alan Mowbray",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "that-hamilton-woman",
+   "onde": "f/País",
+   "antes": "Estados Unidos Reino Unido",
+   "depois": "Estados Unidos, Reino Unido",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "l/0",
+   "antes": "O Sexo Aventureiro é um filme",
+   "depois": "The Adventurous Sex é um filme",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "l/1",
+   "antes": "entre a lista atualizada de \"7.200 filmes perdidos dos EUA\" de 2021 do National Film Preservation Board, produzida entre 1912 e 1929.",
+   "depois": "na lista atualizada de 2021 do National Film Preservation Board dos \"7.200 filmes mudos americanos perdidos\" produzidos entre 1912 e 1929.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "x/0/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "release"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "x/0/0",
+   "antes": "publicações comerciais anunciaram que o sexo aventureiro já estava reservado nos horários do teatro e previsto para lançamento geral em 1o de fevereiro de 1925. Essa data foi cancelada mais tarde, e a liberação revisada foi adiada por mais de quatro meses.",
+   "depois": "publicações do setor anunciaram que The Adventurous Sex já tinha datas reservadas nos cinemas e lançamento geral previsto para 1º de fevereiro de 1925. Essa data foi cancelada mais tarde, e o lançamento foi adiado por mais de quatro meses.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "f/Elenco",
+   "antes": "Clara Bow Herbert Rawlinson Earle Williams",
+   "depois": "Clara Bow, Herbert Rawlinson, Earle Williams",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "f/Fotografia",
+   "antes": "George Peters Albert Wetzel",
+   "depois": "George Peters, Albert Wetzel",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-adventurous-sex",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "silent = mudo"
+  },
+  {
+   "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+   "onde": "l/0",
+   "antes": "Foi originalmente criado para ser exibido pela Guilda de Cirurgiões em sua sala de reuniões. O Fundo da Viúva dos Cirurgiões",
+   "depois": "Foi originalmente criada para ser exibida pela Guilda de Cirurgiões em sua sala de reuniões. O fundo de viúvas dos cirurgiões",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+   "onde": "l/0",
+   "antes": "do rei William I. O estado holandês a comprou para 32 mil florins",
+   "depois": "do rei Guilherme I. O Estado holandês a comprou por 32 mil florins",
+   "motivo": "nome em português; preposição"
+  },
+  {
+   "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+   "onde": "l/1",
+   "antes": "Alguns dos espectadores são vários médicos que pagaram comissões para serem incluídos na pintura. A pintura está assinada no canto superior esquerdo Rembrant. f[ecit] 1632.",
+   "depois": "Alguns dos espectadores são médicos que pagaram para ser incluídos na pintura. A pintura está assinada no canto superior esquerdo: \"Rembrant. f[ecit] 1632\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background"
+  },
+  {
+   "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
+   "onde": "x/0/0",
+   "antes": "da qual Tulp era anatomista oficial da cidade,",
+   "depois": "à qual Tulp pertencia como anatomista oficial da cidade,",
+   "motivo": "regência"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "l/0",
+   "antes": "O Cérebro Que Não Morreria (também conhecido como A Cabeça Que Não Morreria)",
+   "depois": "The Brain That Wouldn't Die (também conhecido como The Head That Wouldn't Die)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "l/0",
+   "antes": "mas não foi lançado até 3 de maio de 1962, como um duplo filme com Invasion",
+   "depois": "mas só foi lançado em 3 de maio de 1962, em sessão dupla com Invasion",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "l/1",
+   "antes": "junto com um bruto madeireiro e malformado (um de seus experimentos anteriores fracassados)",
+   "depois": "junto com um brutamontes desajeitado e disforme (um de seus experimentos fracassados anteriores)",
+   "motivo": "lumbering ≠ madeireiro"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "l/2",
+   "antes": "O dispositivo específico de um médico louco que descobre uma maneira de manter uma cabeça humana viva tinha sido usado na ficção mais cedo (como a cabeça do professor Dowell de 1925), bem como outras variantes sobre este tema. Ele compartilha vários dispositivos de enredo chave",
+   "depois": "O recurso de um médico louco que descobre como manter viva uma cabeça humana já tinha sido usado antes na ficção (como na história da cabeça do professor Dowell, de 1925), assim como outras variações desse tema. O filme tem vários elementos centrais de enredo em comum",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "l/3",
+   "antes": "O filme estava em domínio público",
+   "depois": "O filme está em domínio público",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "the-brain-that-wouldn-t-die",
+   "onde": "f/Duração",
+   "antes": "71 minutos (teatral) 83 minutos (não cortado)",
+   "depois": "71 minutos (versão de cinema), 83 minutos (versão sem cortes)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "l/0",
+   "antes": "As Pontes em Toko-Ri é um filme",
+   "depois": "The Bridges at Toko-Ri é um filme",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "l/0",
+   "antes": "Dennis Weaver e Earl Holliman fazem aparições no cinema.",
+   "depois": "Dennis Weaver e Earl Holliman também aparecem no filme.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "l/1",
+   "antes": "na Coréia do Norte.",
+   "depois": "na Coreia do Norte.",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "l/1",
+   "antes": "exceto aqueles que lutam na Coréia.",
+   "depois": "exceto para os que lutam na Coreia.",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "x/0/0",
+   "antes": "para pilotar os F9F Panthers na Guerra da Coreia. Voltando de uma missão com dano de batalha, ele é forçado a abandonar e é resgatado",
+   "depois": "para pilotar caças F9F Panther na Guerra da Coreia. Voltando de uma missão com o avião danificado em combate, ele é forçado a pousar no mar e é resgatado",
+   "motivo": "tradução literal (ditch)"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "f/Produção",
+   "antes": "William Perlberg George Seaton",
+   "depois": "William Perlberg, George Seaton",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "f/Elenco",
+   "antes": "William Holden Mickey Rooney Fredric March Grace Kelly Robert Strauss",
+   "depois": "William Holden, Mickey Rooney, Fredric March, Grace Kelly, Robert Strauss",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-bridges-at-toko-ri",
+   "onde": "f/Estúdio",
+   "antes": "Perlberg-Seaton Productions Paramount Pictures Corp.",
+   "depois": "Perlberg-Seaton Productions, Paramount Pictures Corp.",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/0",
+   "antes": "O Cincinnati Kid é um filme",
+   "depois": "The Cincinnati Kid é um filme",
+   "motivo": "título"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/0",
+   "antes": "da era da Depressão, como ele procura estabelecer sua reputação como o melhor.",
+   "depois": "da época da Grande Depressão que procura firmar sua reputação como o melhor.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/0",
+   "antes": "culminando em uma final de poker entre os dois.",
+   "depois": "o que culmina numa partida decisiva de pôquer entre os dois.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/1",
+   "antes": "como um dos The Hollywood Ten.",
+   "depois": "como um dos Dez de Hollywood.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/1",
+   "antes": "descreve o Cincinnati Kid como",
+   "depois": "descreve The Cincinnati Kid como",
+   "motivo": "título"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "l/1",
+   "antes": "Ele considera o filme que lhe permitiu fazer a transição dos filmes cômicos mais leves que ele estava fazendo e assumir filmes e assuntos mais sérios.",
+   "depois": "Considera-o o filme que lhe permitiu passar das comédias leves que vinha fazendo para filmes e assuntos mais sérios.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "f/Roteiro",
+   "antes": "Ring Lardner Jr. Terry Southern",
+   "depois": "Ring Lardner Jr., Terry Southern",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "f/Elenco",
+   "antes": "Steve McQueen Edward G. Robinson Ann-Margret Karl Malden Tuesday Weld",
+   "depois": "Steve McQueen, Edward G. Robinson, Ann-Margret, Karl Malden, Tuesday Weld",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-cincinnati-kid",
+   "onde": "f/Estúdio",
+   "antes": "Filmways Solar Productions",
+   "depois": "Filmways, Solar Productions",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-court-jester",
+   "onde": "l/1",
+   "antes": "um artista de carnaval. Ele é um membro do bando de rebeldes da Raposa Negra (uma paródia de Robin Hood e seus Merry Men) que estão protegendo o verdadeiro rei infantil da Inglaterra medieval de um usurpador. Os eventos fazem com que Hawkins tome a identidade de um aparente bobo da corte, que é na verdade um assassino,",
+   "depois": "um artista de feira. Ele faz parte do bando rebelde da Raposa Negra (paródia de Robin Hood e seus alegres companheiros), que protege de um usurpador o verdadeiro rei da Inglaterra medieval, ainda um bebê. Os acontecimentos levam Hawkins a assumir a identidade de um suposto bobo da corte, que na verdade é um assassino,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-court-jester",
+   "onde": "l/1",
+   "antes": "faz uso pesado de comédia de pastelão e wordplay de raciocínio rápido, e é mais lembrado pelo torção da língua \"O pelota com o veneno está no vaso com o pestle; o cálice do palácio tem a bebida que é verdade!\"",
+   "depois": "faz amplo uso de comédia pastelão e de jogos de palavras ligeiros, e é mais lembrado pelo trava-línguas \"The pellet with the poison's in the vessel with the pestle; the chalice from the palace has the brew that is true!\" (\"A pílula com o veneno está no vaso com o pilão; o cálice do palácio tem a bebida boa!\").",
+   "motivo": "inglês solto; trava-línguas traduzido sem sentido"
+  },
+  {
+   "id": "the-court-jester",
+   "onde": "l/2",
+   "antes": "o Tribunal Jester foi selecionado",
+   "depois": "The Court Jester foi selecionado",
+   "motivo": "título traduzido errado"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "l/0",
+   "antes": "um dispositivo que pode tornar os dispositivos elétricos impotentes.",
+   "depois": "um aparelho capaz de inutilizar equipamentos elétricos.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "l/1",
+   "antes": "e em 1966, foi e como um filme de televisão intitulado Ciclotrodo \"X\". Na década de 1990, The Crimson Ghost era um dos dois seriados da República a serem coloridos.",
+   "depois": "e em 1966 foi reeditado como um filme para a televisão intitulado Cyclotrode \"X\". Na década de 1990, The Crimson Ghost foi um dos dois seriados da Republic a ser colorizados.",
+   "motivo": "frase cortada; nome do estúdio"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "l/2",
+   "antes": "ter adaptado seu rosto semelhante ao crânio em sua iconografia.",
+   "depois": "ter adotado seu rosto de caveira em sua iconografia.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "x/0/0",
+   "antes": "US$ 137,912, embora",
+   "depois": "US$ 137.912, embora",
+   "motivo": "separador de milhar"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "x/0/0",
+   "antes": "Foi a série mais cara da República de 1946.",
+   "depois": "Foi o seriado mais caro da Republic em 1946.",
+   "motivo": "nome do estúdio"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "x/0/0",
+   "antes": "O número de produção da série foi 1597.",
+   "depois": "O número de produção do seriado foi 1597.",
+   "motivo": "coerência"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "f/Direção",
+   "antes": "Fred C. Brannon William Witney",
+   "depois": "Fred C. Brannon, William Witney",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "f/Elenco",
+   "antes": "Charles Quigley Linda Stirling Clayton Moore I. Stanford Jolley",
+   "depois": "Charles Quigley, Linda Stirling, Clayton Moore, I. Stanford Jolley",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-crimson-ghost",
+   "onde": "f/Duração",
+   "antes": "167 minutos (12 capítulos) 100 minutos (versão editada do Ciclotrodo \"X\")",
+   "depois": "167 minutos (12 capítulos), 100 minutos (versão editada Cyclotrode \"X\")",
+   "motivo": "título traduzido; separação"
+  },
+  {
+   "id": "the-delinquents",
+   "onde": "l/0",
+   "antes": "Como a estreia da direção de Altman, ele filmou em sua cidade natal de Kansas City, Missouri, durante o verão de 1956, com um orçamento de US $ 63 mil. Não é apenas o primeiro filme dirigido por Altman, mas também o primeiro a estrelar Tom Laughlin.",
+   "depois": "Em sua estreia na direção, Altman filmou em sua cidade natal, Kansas City (Missouri), no verão de 1956, com orçamento de US$ 63 mil. É não apenas o primeiro filme dirigido por Altman, mas também o primeiro estrelado por Tom Laughlin.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-delinquents",
+   "onde": "f/Produção",
+   "antes": "Elmer Rhoden Jr. Robert Altman",
+   "depois": "Elmer Rhoden Jr., Robert Altman",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-delinquents",
+   "onde": "f/Elenco",
+   "antes": "Tom Laughlin Peter Miller Richard Bakalyan",
+   "depois": "Tom Laughlin, Peter Miller, Richard Bakalyan",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-delinquents",
+   "onde": "f/Música",
+   "antes": "Gene Garf Louis Palange",
+   "depois": "Gene Garf, Louis Palange",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-devil-s-daughter",
+   "onde": "l/0",
+   "antes": "A Filha do Diabo é um filme",
+   "depois": "The Devil's Daughter é um filme",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "the-devil-s-daughter",
+   "onde": "l/1",
+   "antes": "\"7.200 filmes silenciosos perdidos dos EUA\"",
+   "depois": "\"7.200 filmes mudos americanos perdidos\"",
+   "motivo": "silent = mudo"
+  },
+  {
+   "id": "the-devil-s-daughter",
+   "onde": "f/Fotografia",
+   "antes": "David Calcagni, chief Caesar Ponci Arthur Boeger",
+   "depois": "David Calcagni (chefe), Caesar Ponci, Arthur Boeger",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "the-devil-s-daughter",
+   "onde": "f/Idioma",
+   "antes": "Silencio com intertítulos ingleses",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "silent = mudo"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "l/0",
+   "antes": "O diretor Leon Shamroy foi indicado",
+   "depois": "O diretor de fotografia Leon Shamroy foi indicado",
+   "motivo": "Shamroy foi o fotógrafo"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "x/0/0",
+   "antes": "Na 18a dinastia egípcia, a história é narrada como as memórias de um velho homem chamado Sinuhe, vivendo no exílio pelo Mar Vermelho",
+   "depois": "Na 18ª dinastia egípcia, a história é narrada como as memórias de um velho chamado Sinuhe, que vive no exílio à beira do Mar Vermelho",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "x/0/0",
+   "antes": "Os amigos de Sinuhe incluem uma empregada de taberna Merit que gosta dele, o filho de um fabricante de queijos Horemheb servindo como um soldado humilde e um homem de um olho só chamado Kaptah que vem trabalhar como servo na casa de seus pais.",
+   "depois": "Entre os amigos de Sinuhe estão Merit, atendente de taberna que gosta dele; Horemheb, filho de um fabricante de queijos, que serve como simples soldado; e Kaptah, um homem de um olho só que vai trabalhar como criado na casa dos pais de Sinuhe.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "f/Roteiro",
+   "antes": "Philip Dunne Casey Robinson",
+   "depois": "Philip Dunne, Casey Robinson",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "f/Elenco",
+   "antes": "Jean Simmons Victor Mature Gene Tierney Michael Wilding Bella Darvi Peter Ustinov Edmund Purdom",
+   "depois": "Jean Simmons, Victor Mature, Gene Tierney, Michael Wilding, Bella Darvi, Peter Ustinov, Edmund Purdom",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-egyptian-2",
+   "onde": "f/Música",
+   "antes": "Bernard Herrmann Alfred Newman",
+   "depois": "Bernard Herrmann, Alfred Newman",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-eternal-sea",
+   "onde": "l/0",
+   "antes": "O Mar Eterno (também conhecido como A História do Almirante Hoskins)",
+   "depois": "The Eternal Sea (também conhecido como The Admiral Hoskins Story)",
+   "motivo": "títulos traduzidos ao pé da letra"
+  },
+  {
+   "id": "the-eternal-sea",
+   "onde": "l/0",
+   "antes": "Ele continua sendo promovido a almirante e comanda",
+   "depois": "Mais tarde, é promovido a almirante e comanda",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-eternal-sea",
+   "onde": "l/1",
+   "antes": "O Mar Eterno foi uma das produções mais ambiciosas da Republic Pictures, que tradicionalmente tinha feito segundas características de baixo orçamento. Sua liberação foi prejudicada pelos crescentes problemas financeiros do estúdio que levaram ao seu eventual fechamento em 1959.",
+   "depois": "The Eternal Sea foi uma das produções mais ambiciosas da Republic Pictures, que tradicionalmente fazia filmes B de baixo orçamento. Seu lançamento foi prejudicado pelos crescentes problemas financeiros do estúdio, que acabaram levando a seu fechamento em 1959.",
+   "motivo": "tradução literal; falso cognato"
+  },
+  {
+   "id": "the-eternal-sea",
+   "onde": "x/0/0",
+   "antes": "muito mais perto de casa, mas... milhares de quilômetros da única guerra em que ele vai lutar.",
+   "depois": "muito mais perto de casa, mas a milhares de quilômetros da guerra.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "l/0",
+   "antes": "O Temeraire Combatente, puxado para o último lugar para ser quebrado, 1838 é uma pintura de óleo sobre lona do artista inglês Joseph Mallord William Turner, pintado em 1838 e exibido na Academia Real em 1839.",
+   "depois": "O Temerário Combatente (no original, The Fighting Temeraire, tugged to her last berth to be broken up, 1838) é uma pintura a óleo sobre tela do artista inglês Joseph Mallord William Turner, pintada em 1838 e exposta na Royal Academy em 1839.",
+   "motivo": "título traduzido sem sentido; gênero"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "l/1",
+   "antes": "um dos últimos navios de segunda categoria a ter desempenhado um papel na Batalha de Trafalgar, sendo rebocado pelo Tamisa por um rebocador a vapor em 1838, em direção ao seu último atracado em Rotherhithe para ser quebrado para sucata.",
+   "depois": "um dos últimos navios de linha de segunda classe que lutaram na Batalha de Trafalgar, sendo rebocado no Tamisa por um rebocador a vapor em 1838 rumo a seu último ancoradouro, em Rotherhithe, onde seria desmanchado como sucata.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "l/2",
+   "antes": "Em 2020 foi incluído na nova nota",
+   "depois": "Em 2020 foi incluída na nova nota",
+   "motivo": "gênero"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "x/0/0",
+   "antes": "em que ele explorou os assuntos do tempo, o mar e os efeitos da luz.",
+   "depois": "em que explorava temas como o clima, o mar e os efeitos da luz.",
+   "motivo": "tempo = weather"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "x/0/0",
+   "antes": "Turner fazia pequenos esboços e os fazia pintar no estúdio.",
+   "depois": "Turner fazia pequenos esboços e depois os transformava em pinturas no ateliê.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "x/1/0",
+   "antes": "contra um triângulo de céu azul e névoa crescente que a lança em alívio.",
+   "depois": "contra um triângulo de céu azul e névoa que sobe, o que o põe em relevo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-fighting-temeraire",
+   "onde": "f/Museu",
+   "antes": "Galeria Nacional",
+   "depois": "National Gallery",
+   "motivo": "nome do museu, como no texto"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "l/0",
+   "antes": "é um filme de comédia negra estadunidense",
+   "depois": "é um filme estadunidense de comédia de humor negro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "x/0/0",
+   "antes": "quando o jogador de futebol Luther",
+   "depois": "quando o jogador de futebol americano Luther",
+   "motivo": "precisão"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "x/0/0",
+   "antes": "sua perna e mão foram parcialmente paralisados",
+   "depois": "sua perna e sua mão ficaram parcialmente paralisadas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "x/0/0",
+   "antes": "Inicialmente contrariado, Harry vai junto com o esquema depois que sua ex-esposa, Sandy, com quem ele ainda está apaixonado,",
+   "depois": "Inicialmente relutante, Harry entra no esquema depois que sua ex-mulher, Sandy, por quem ainda está apaixonado,",
+   "motivo": "regência"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "x/1/0",
+   "antes": "Ele esperava que isso aumentasse sua carreira nos filmes, mas o estúdio queria um nome maior. Lemmon originalmente tinha outros dois atores propostos para estrelar com ele - Frank Sinatra e Jackie Gleason - mas Wilder insistiu que ele fizesse a foto com Matthau.",
+   "depois": "Esperava que o papel impulsionasse a carreira de Matthau no cinema, mas o estúdio queria um nome mais famoso. Outros dois atores tinham sido propostos para contracenar com Lemmon, Frank Sinatra e Jackie Gleason, mas Wilder insistiu em fazer o filme com Matthau.",
+   "motivo": "tradução literal (picture = filme)"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "f/Elenco",
+   "antes": "Jack Lemmon Walter Matthau Ron Rich Cliff Osmond Judi West",
+   "depois": "Jack Lemmon, Walter Matthau, Ron Rich, Cliff Osmond, Judi West",
+   "motivo": "nomes da ficha sem separação"
+  },
+  {
+   "id": "the-fortune-cookie",
+   "onde": "f/Estúdio",
+   "antes": "The Mirisch Corporation Phalanx Productions Jalem Productions",
+   "depois": "The Mirisch Corporation, Phalanx Productions, Jalem Productions",
+   "motivo": "nomes da ficha sem separação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "sunny-skies",
+  "sunset-in-the-west",
+  "sunset-in-wyoming",
+  "sworn-enemy",
+  "sylvia-breamer",
+  "tabu-actress",
+  "talent-measurement",
+  "tarquinia",
+  "temple-of-apollo-delphi",
+  "temple-of-olympian-zeus-athens",
+  "terror-from-the-year-5000",
+  "that-hamilton-woman",
+  "the-adventurous-sex",
+  "the-anatomy-lesson-of-dr-nicolaes-tulp",
+  "the-brain-that-wouldn-t-die",
+  "the-bridges-at-toko-ri",
+  "the-cincinnati-kid",
+  "the-court-jester",
+  "the-crimson-ghost",
+  "the-delinquents",
+  "the-devil-s-daughter",
+  "the-egyptian-2",
+  "the-eternal-sea",
+  "the-fighting-temeraire",
+  "the-fortune-cookie"
+ ]
+}

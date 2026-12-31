@@ -1,0 +1,1026 @@
+{
+ "edicoes": [
+  {
+   "id": "oscarito",
+   "onde": "x/0/0",
+   "antes": "mas só se tornou um cidadão naturalizado em 1949",
+   "depois": "mas só se naturalizou brasileiro em 1949",
+   "motivo": "redação"
+  },
+  {
+   "id": "oscarito",
+   "onde": "x/0/1",
+   "antes": "Fez sua estreia no circo aos cinco anos em 1914, onde aprendeu a tocar violino, além de ser palhaço, trapézio, acrobata e ator.",
+   "depois": "Estreou no circo aos cinco anos, em 1914; ali aprendeu a tocar violino e foi palhaço, trapezista, acrobata e ator.",
+   "motivo": "trapézio→trapezista; repetição"
+  },
+  {
+   "id": "oscarito",
+   "onde": "x/0/2",
+   "antes": "Fez sua estreia na revues em 1932",
+   "depois": "Estreou no teatro de revista em 1932",
+   "motivo": "inglês/redação"
+  },
+  {
+   "id": "oscarito",
+   "onde": "x/0/3",
+   "antes": "Ele alcançou a maior fama com a dupla de quadrinhos que formou",
+   "depois": "Alcançou a maior fama com a dupla cômica que formou",
+   "motivo": "comic duo≠quadrinhos"
+  },
+  {
+   "id": "oscarito",
+   "onde": "x/0/4",
+   "antes": "Seu corpo foi colocado no salão principal da Assembleia Legislativa do Rio de Janeiro, com a presença de mais de duas mil pessoas.",
+   "depois": "Seu corpo foi velado no salão nobre da Assembleia Legislativa do Rio de Janeiro, com a presença de mais de duas mil pessoas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-lederer",
+   "onde": "l/0",
+   "antes": "mais notavelmente The Jazz Singer, o primeiro filme completo a ter sequências de som, e o curta de Laurel e Hardy, You're Darn Tootin.",
+   "depois": "entre eles The Jazz Singer, o primeiro longa-metragem com sequências faladas, e o curta de O Gordo e o Magro You're Darn Tootin'.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "otto-lederer",
+   "onde": "l/1",
+   "antes": "Em 1925, casou-se com a Segunda Yriondo.",
+   "depois": "Em 1925, casou-se com Segunda Yriondo.",
+   "motivo": "artigo"
+  },
+  {
+   "id": "otto-lederer",
+   "onde": "l/1",
+   "antes": "Ambos tiveram um filho juntos (1908-1940).",
+   "depois": "Os dois tiveram um filho (1908-1940).",
+   "motivo": "redação"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "x/0/0",
+   "antes": "Big Nase Kate",
+   "depois": "Big Nose Kate",
+   "motivo": "nome"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "x/1/0",
+   "antes": "é sequestrado de um treinador de palco. Seus sequestradores o querem por suas habilidades profissionais em Los Mujeres, uma cidade controlada pelo sexo \"justo\". O chefe deles é o chefe do salão do Paraíso, Mae McLeod.",
+   "depois": "é sequestrado de uma diligência. Os sequestradores o querem por suas habilidades profissionais em Los Mujeres, uma cidade controlada pelo \"belo sexo\". A chefe deles é a dona do saloon Paradise, Mae McLeod.",
+   "motivo": "stagecoach=diligência; fair sex; gênero"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "x/2/0",
+   "antes": "de outra produção de Ron Ormond Howco, Mesa das Mulheres Perdidas de 1953 -",
+   "depois": "de outra produção da Howco, de Ron Ormond, Mesa of Lost Women (1953) -",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "f/Direção",
+   "antes": "Sam Newfield Ron Ormond",
+   "depois": "Sam Newfield, Ron Ormond",
+   "motivo": "ficha"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "f/Elenco",
+   "antes": "Marie Windsor Richard Rober Carla Balenda Jackie Coogan Allan Nixon Jacqueline Fontaine",
+   "depois": "Marie Windsor, Richard Rober, Carla Balenda, Jackie Coogan, Allan Nixon, Jacqueline Fontaine",
+   "motivo": "ficha"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "f/Fotografia",
+   "antes": "Ellis W. Carter, A.S.C. Harry C. Neumann, A.S.C.",
+   "depois": "Ellis W. Carter, Harry C. Neumann",
+   "motivo": "ficha"
+  },
+  {
+   "id": "outlaw-women",
+   "onde": "f/Estúdio",
+   "antes": "Ron Ormond Productions Howco",
+   "depois": "Ron Ormond Productions, Howco",
+   "motivo": "ficha"
+  },
+  {
+   "id": "palace-economy",
+   "onde": "t",
+   "antes": "Economia do palácio",
+   "depois": "Economia palaciana",
+   "motivo": "título"
+  },
+  {
+   "id": "palace-economy",
+   "onde": "l/1",
+   "antes": "desde os de homens de tribos envolvidos em economias de subsistência comuns de vários tipos até",
+   "depois": "desde os de tribos com economias de subsistência comunitárias de vários tipos até",
+   "motivo": "redação"
+  },
+  {
+   "id": "palace-economy",
+   "onde": "l/2",
+   "antes": "O palácio está interessado principalmente na criação do capital, que pode então ser descartado como o governante quiser. Alguns podem se tornar capitais de merchandising, para serem vendidos ou trocados com lucro, ou alguns podem ser reinvestidos em outros centros,",
+   "depois": "O palácio está interessado principalmente na criação de capital, do qual o governante pode então dispor como quiser. Parte dele pode virar capital mercantil, para ser vendido ou trocado com lucro, e parte pode ser reinvestida em outros centros,",
+   "motivo": "dispose≠descartar; merchandising"
+  },
+  {
+   "id": "palace-economy",
+   "onde": "l/3",
+   "antes": "Qualquer investimento em uma guerra seria esperado para trazer um retorno de pilhagem e prisioneiros, que se tornou parte da investidura do complexo do palácio.",
+   "depois": "Esperava-se que qualquer investimento numa guerra trouxesse retorno em pilhagem e prisioneiros, que passavam a fazer parte do patrimônio do complexo palaciano.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "l/0",
+   "antes": "(11 de janeiro de 150324 de agosto de 1540)",
+   "depois": "(11 de janeiro de 1503 - 24 de agosto de 1540)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "l/0",
+   "antes": "foi um pintor maneirista italiano e impressor ativo",
+   "depois": "foi um pintor e gravador maneirista italiano, ativo",
+   "motivo": "printmaker=gravador"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "l/0",
+   "antes": "\"sensalidade refinada\" e muitas vezes alongamento de formas e inclui Visão de São Jerônimo (1527) e a icônica, se um tanto anômala Madonna com o Pescoço Longo (1534), e ele continua",
+   "depois": "\"sensualidade refinada\" e, muitas vezes, pelo alongamento das formas; inclui a Visão de São Jerônimo (1527) e a icônica, ainda que um tanto anômala, Madonna com o Pescoço Longo (1534). Ele continua",
+   "motivo": "erro de digitação; redação"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "l/1",
+   "antes": "Isso, em conjunto com a falta de grandes temas principais, resultou em serem menos conhecidos do que outras obras de artistas semelhantes. Ele pintou uma série de retratos importantes, liderando uma tendência na Itália para os três quartos ou figura de comprimento total, anteriormente reservada principalmente para a realeza.",
+   "depois": "Por isso, esses projetos são menos conhecidos do que obras de artistas comparáveis. Ele pintou uma série de retratos importantes, liderando na Itália a tendência ao retrato de três quartos ou de corpo inteiro, antes reservado sobretudo à realeza.",
+   "motivo": "frase sem sentido; three-quarter/full-length"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "x/0/h",
+   "antes": "Bolonha e voltar para Parma",
+   "depois": "Bolonha e volta a Parma",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "x/0/0",
+   "antes": "ele pintou a Madonna e a Criança com Santos (Pinacoteca, Bolonha)",
+   "depois": "ele pintou a Madona com o Menino e santos (Pinacoteca, Bolonha)",
+   "motivo": "Child=Menino"
+  },
+  {
+   "id": "parmigianino",
+   "onde": "x/0/0",
+   "antes": "Madonna com Santa Zacarias (Uffizi)",
+   "depois": "Madonna com São Zacarias (Uffizi)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "l/1",
+   "antes": "Arquette fez sua estréia no cinema",
+   "depois": "Arquette estreou no cinema",
+   "motivo": "grafia"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "l/1",
+   "antes": "Ela já teve papéis principais",
+   "depois": "Teve papéis principais",
+   "motivo": "redação"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "l/1",
+   "antes": "Flerting with Disaster",
+   "depois": "Flirting with Disaster",
+   "motivo": "título"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "l/2",
+   "antes": "Por seu papel como prisioneira na minissérie Escape at Dannemora (2018) e como Dee Dee Blanchard na minissérie The Act (2019), ela ganhou o Globo de Ouro, e um prêmio Emmy Primetime de Melhor Atriz Coadjuvante para The Act. Ela estrelou como Harmony Cobel na série de suspense da Apple TV Severance desde 2022,",
+   "depois": "Por seus papéis como funcionária de presídio na minissérie Escape at Dannemora (2018) e como Dee Dee Blanchard na minissérie The Act (2019), ganhou o Globo de Ouro e, por The Act, o Primetime Emmy de Melhor Atriz Coadjuvante. Desde 2022 interpreta Harmony Cobel na série de suspense Severance, da Apple TV,",
+   "motivo": "prison worker≠prisioneira; redação"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "x/0/0",
+   "antes": "Brenda Olivia \"Mardi\" (née Nowak), que estava envolvido nas artes",
+   "depois": "Brenda Olivia \"Mardi\" (nascida Nowak), que atuava nas artes",
+   "motivo": "née; gênero"
+  },
+  {
+   "id": "patricia-arquette",
+   "onde": "x/0/0",
+   "antes": "seus pais se ofereceram para pegar os aparelhos para os dentes, mas ela se recusou, alegando que não queria parecer perfeita e \"não parecia que caberia quem eu era lá dentro\".",
+   "depois": "seus pais se ofereceram para lhe pôr aparelho nos dentes, mas ela recusou, dizendo que não queria parecer perfeita e que aquilo \"não combinava com quem eu era por dentro\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "patricia-medina",
+   "onde": "l/0",
+   "antes": "Fantasma da Rua Morgue (1954) e Sr. Arkadin (1955)",
+   "depois": "Phantom of the Rue Morgue (1954) e Mr. Arkadin (1955)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "patricia-medina",
+   "onde": "x/0/0",
+   "antes": "Nascida em Liverpool, suas irmãs e ela cresceram em uma mansão em Stanmore. Medina começou a atuar como adolescente no final dos anos 1930, e trabalhou até os papéis principais em meados dos anos 1940, quando ela deixou Londres para Hollywood.",
+   "depois": "Ela e as irmãs cresceram numa mansão em Stanmore. Medina começou a atuar na adolescência, no final dos anos 1930, e chegou a papéis principais em meados dos anos 1940, quando trocou Londres por Hollywood.",
+   "motivo": "redação"
+  },
+  {
+   "id": "patricia-medina",
+   "onde": "x/1/0",
+   "antes": "Nenhuma criança nasceu de qualquer casamento.",
+   "depois": "Não teve filhos em nenhum dos casamentos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "patricia-medina",
+   "onde": "x/2/0",
+   "antes": "de causas naturais no Hospital",
+   "depois": "de causas naturais, no Hospital",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "pegasus",
+   "onde": "t",
+   "antes": "Pegasus",
+   "depois": "Pégaso",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pegasus",
+   "onde": "l/0",
+   "antes": "Pegasus é um cavalo alado na mitologia grega, geralmente descrito como um garanhão branco. Ele foi criado por Poseidon, em seu papel como deus-cavalo, e foi roubado por Medusa, uma das três irmãs Gorgon. Pegasus era irmão de Crisaor, ambos nascidos do sangue de Medusa quando sua mãe foi decapitada por Perseus. Poetas greco-romanos escreveram sobre sua ascensão ao céu depois de seu nascimento e sua reverência a Zeus,",
+   "depois": "Pégaso é um cavalo alado da mitologia grega, geralmente descrito como um garanhão branco. Era filho de Poseidon, em seu papel de deus dos cavalos, e de Medusa, uma das três irmãs Górgonas. Pégaso era irmão de Crisaor, ambos nascidos do sangue de Medusa quando a mãe foi decapitada por Perseu. Poetas greco-romanos escreveram sobre sua subida ao céu depois do nascimento e sua obediência a Zeus,",
+   "motivo": "foaled≠roubado; nomes"
+  },
+  {
+   "id": "pegasus",
+   "onde": "l/1",
+   "antes": "Pegasus é o criador do Hipoceno, a fonte no Monte Helicon. Ele foi capturado pelo herói grego Bellerophon, perto da fonte Peirene, com a ajuda de Atena e Poseidon. Pegasus permitiu que Bellerophon o montasse para derrotar o monstro Chimera, o que levou a muitas outras façanhas. Bellerophon caiu das costas de Pegasus enquanto tentava chegar ao Monte Olimpo. Ambos Pegasus e Bellerophon foram ditos ter morrido nas mãos de Zeus por tentar alcançar o Olimpo. Outros contos têm Zeus trazer Pegasus para o Olimpo para carregar seus raios.",
+   "depois": "Pégaso fez brotar a Hipocrene, a fonte do Monte Hélicon. Foi capturado pelo herói grego Belerofonte, perto da fonte Pirene, com a ajuda de Atena e Poseidon. Pégaso deixou que Belerofonte o montasse para derrotar o monstro Quimera, o que levou a muitas outras façanhas. Belerofonte caiu das costas de Pégaso quando tentava chegar ao Monte Olimpo. Segundo uma versão, Pégaso e Belerofonte morreram ambos pelas mãos de Zeus por tentarem alcançar o Olimpo. Em outras, Zeus leva Pégaso ao Olimpo para carregar seus raios.",
+   "motivo": "nomes; tradução literal"
+  },
+  {
+   "id": "pegasus",
+   "onde": "l/2",
+   "antes": "Também conhecida como constelação, Pegasus é um assunto de muita iconografia,",
+   "depois": "Pégaso, que também dá nome a uma constelação, é tema de muita iconografia,",
+   "motivo": "redação"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/0/0",
+   "antes": "do nome Pegasus como derivado de \"primavera, bem\", referindo-se ao \"pegai de Okeanos, onde ele nasceu\".",
+   "depois": "do nome Pégaso como derivado de \"fonte, nascente\", referindo-se às \"pegai (fontes) de Oceano, onde ele nasceu\".",
+   "motivo": "spring≠primavera"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/0/1",
+   "antes": "Uma etimologia proposta do nome é Luwian 'relâmpago', e, um nome local Luwian-Hittite no sul da Cilícia de uma divindade do tempo associada com trovões e relâmpagos. Os proponentes desta etimologia aduziram o papel de Pegasus,",
+   "depois": "Uma etimologia proposta liga o nome ao luvita pihassas, \"relâmpago\", e a um nome local luvita-hitita, no sul da Cilícia, de um deus do tempo associado a trovões e relâmpagos. Os defensores dessa etimologia citam o papel de Pégaso,",
+   "motivo": "resto de termo cortado (base)"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/0/1",
+   "antes": "mas Robin Lane Fox (2009) criticou como implausível.",
+   "depois": "mas Robin Lane Fox (2009) criticou-a como implausível.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/1/h",
+   "antes": "Springs",
+   "depois": "Fontes",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/1/0",
+   "antes": "em todos os lugares o cavalo alado atingiu seu casco na terra, uma fonte de água inspiradora irrompeu. Uma dessas fontes foi sobre o Monte Helicon das Musas, o Hippocrene (\"primavera de cavalo\"). Antoninus Liberalis sugeriu que foi aberto a mando de Poseidon para evitar que a montanha inchasse com arrebatamento na canção das Musas. Outra fonte associada a Pegasus foi em Troezen. Hesíodo relata como Pegasus estava bebendo tranquilamente de uma fonte quando o herói Bellerophon o capturou. Com base nessa conexão, as Musas também eram chamadas de Pegasides.",
+   "depois": "onde quer que o cavalo alado batesse o casco na terra, brotava uma fonte de água inspiradora. Uma dessas fontes ficava no Monte Hélicon, das Musas: a Hipocrene (\"fonte do cavalo\"). Antonino Liberal sugeriu que ela foi aberta a mando de Poseidon para impedir que a montanha inchasse de enlevo com o canto das Musas. Outra fonte associada a Pégaso ficava em Trezena. Hesíodo relata que Pégaso bebia tranquilamente de uma fonte quando o herói Belerofonte o capturou. Por essa ligação, as Musas também eram chamadas de Pegásides.",
+   "motivo": "spring≠primavera; nomes"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/2/h",
+   "antes": "Thunderbolts",
+   "depois": "Raios",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/3/h",
+   "antes": "iconografia romana",
+   "depois": "Iconografia romana",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/3/0",
+   "antes": "McCartney examina o início da era romana, que combina Pegasus com uma águia carregando um raio. Ele interpreta essa imagem à luz das tradições literárias que descrevem Pegasus como portador do trovão de Zeus ou puxando a carruagem da tempestade de Deus,",
+   "depois": "McCartney examina uma imagem do início da era romana que combina Pégaso com uma águia carregando um raio. Ele a interpreta à luz das tradições literárias que descrevem Pégaso como portador do trovão de Zeus ou puxando a carruagem de tempestade do deus,",
+   "motivo": "frase sem sentido; nome"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/3/0",
+   "antes": "sugerindo que a iconografia romana via Pegasus",
+   "depois": "sugerindo que a iconografia romana via Pégaso",
+   "motivo": "nome"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/4/0",
+   "antes": "Existem várias versões do nascimento do garanhão alado e de seu irmão Chrysaor no lugar distante na borda da Terra, as \"fontes de Oceanus\" de Hesíodo,",
+   "depois": "Existem várias versões do nascimento do garanhão alado e de seu irmão Crisaor num lugar distante, na borda da Terra, as \"fontes de Oceano\" de Hesíodo,",
+   "motivo": "nomes"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/4/2",
+   "antes": "implicando que Poseidon tinha envolvimento em sua fabricação.",
+   "depois": "o que implica que Poseidon participou de sua geração.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/4/3",
+   "antes": "foram cortados no mar por Cronus.",
+   "depois": "foram cortados e lançados ao mar por Cronos.",
+   "motivo": "nome"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/5/h",
+   "antes": "Bellerophon.",
+   "depois": "Belerofonte",
+   "motivo": "nome; ponto"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/5/0",
+   "antes": "Pegasus ajudou o herói Bellerophon em sua luta contra os Chimera. Há histórias variadas sobre como Bellerophon encontrou Pegasus, o mais comum é que o herói foi dito por Polyeidos para dormir no templo de Atena, onde a deusa o visitou durante a noite e lhe presenteou com um freio dourado. Na manhã seguinte, ainda segurando o freio, Bellerophon encontrou Pegasus bebendo na primavera Pierian, pegou-o e, eventualmente, domou-o.",
+   "depois": "Pégaso ajudou o herói Belerofonte em sua luta contra a Quimera. Há várias histórias sobre como Belerofonte encontrou Pégaso; a mais comum é que o adivinho Poliido mandou o herói dormir no templo de Atena, onde a deusa o visitou durante a noite e lhe deu um freio de ouro. Na manhã seguinte, ainda segurando o freio, Belerofonte encontrou Pégaso bebendo na fonte Piéria, capturou-o e, por fim, domou-o.",
+   "motivo": "nomes; spring; eventualmente"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/6/0",
+   "antes": "Hubbard discute vários relatos antigos da captura de Pegasus, incluindo versões em Hesíodo, Pindar e tradição de culto coríntio. Ele destaca o papel de Athena em fornecer o freio que permitiu Pegasus ser domado e conecta este motivo ao culto coríntio de Athena Hippia / Chalinitis. Hubbard também observa a aparição de Pegasus",
+   "depois": "Hubbard discute vários relatos antigos da captura de Pégaso, incluindo versões de Hesíodo, de Píndaro e da tradição de culto coríntia. Ele destaca o papel de Atena ao fornecer o freio que permitiu domar Pégaso e liga esse motivo ao culto coríntio de Atena Hípia/Chalinitis. Hubbard também observa a presença de Pégaso",
+   "motivo": "nomes"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/7/h",
+   "antes": "Perseu.",
+   "depois": "Perseu",
+   "motivo": "ponto"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/7/0",
+   "antes": "A biografia de Michaud, a Universal, relata que quando Pegasus nasceu,",
+   "depois": "A Biographie universelle de Michaud relata que, quando Pégaso nasceu,",
+   "motivo": "título de obra"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/8/0",
+   "antes": "Depois que Bellerophon caiu de Pegasus enquanto tentava alcançar o Olimpo, Pegasus e Athena o deixaram e continuaram até o Olimpo, onde ele foi estabilizado com outros cornos pertencentes a Zeus, e foi dada a tarefa de carregar os raios de Zeus, junto com outros membros de sua comitiva, seus atendentes / servas / porta-escudo / servas, Astrape e Bronte.",
+   "depois": "Depois que Belerofonte caiu de Pégaso ao tentar alcançar o Olimpo, Pégaso e Atena o deixaram e seguiram até o Olimpo, onde Pégaso foi alojado nas estrebarias com outros corcéis de Zeus e recebeu a tarefa de carregar os raios do deus, ao lado de outros membros de seu séquito, Astrape e Bronte.",
+   "motivo": "stabled/steeds; lixo de barras"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/10/0",
+   "antes": "aparecendo principalmente como um defensor ou uma crista. Pegasi também pode aparecer em escutcheons, embora isso seja raro. Um pegaso desenfreado é apresentado nos braços do Templo Interior, enquanto os da família Richardson contêm uma rara representação de um pegaso sejant.",
+   "depois": "aparecendo principalmente como suporte ou como timbre. Pégasos também podem aparecer no próprio escudo, embora isso seja raro. Um pégaso rampante figura nas armas do Inner Temple, e as da família Richardson trazem uma rara representação de um pégaso sentado.",
+   "motivo": "termos de heráldica"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/h",
+   "antes": "emblema da Segunda Guerra Mundial",
+   "depois": "Emblema da Segunda Guerra Mundial",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/0",
+   "antes": "montado no alado Pegasus, foi adotada pelas tropas de pára-quedas recém-elevadas do Reino Unido em 1941 como sua insígnia de manga superior. A imagem simbolizava claramente um guerreiro chegando em uma batalha por via aérea, as mesmas táticas usadas pelos pára-quedistas. A insígnia quadrada da parte superior da manga era Bellerophon/Pegasus, azul claro, sobre um fundo marrom.",
+   "depois": "montado no alado Pégaso, foi adotada pelas tropas paraquedistas recém-criadas do Reino Unido, em 1941, como distintivo da parte superior da manga. A imagem simbolizava claramente um guerreiro chegando à batalha pelo ar, a mesma tática usada pelos paraquedistas. O distintivo quadrado mostrava Belerofonte e Pégaso em azul-claro sobre fundo grená.",
+   "motivo": "raised=criadas; maroon=grená"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/0",
+   "antes": "comandante da 1a Divisão Aerotransportada",
+   "depois": "comandante da 1ª Divisão Aerotransportada",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/0",
+   "antes": "O fundo marrom na insígnia foi usado novamente pelas Forças Aerotransportadas quando adotaram a famosa boina marrom no verão de 1942.",
+   "depois": "O fundo grená do distintivo foi retomado pelas Forças Aerotransportadas quando adotaram a famosa boina grená, no verão de 1942.",
+   "motivo": "maroon=grená"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/0",
+   "antes": "continua a tradição das boinas marrons.",
+   "depois": "continua a tradição das boinas grenás.",
+   "motivo": "maroon=grená"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/9/0",
+   "antes": "Lobell e Powell situam Pegasus dentro da tradição indo-europeia mais ampla de cavalos divinos ou sobrenaturais. Eles observam que a transformação de Pegasus em uma constelação reflete antigas associações entre imagens equinas e renovação sazonal, com a constelação Pegasus ligada",
+   "depois": "Lobell e Powell situam Pégaso na tradição indo-europeia mais ampla de cavalos divinos ou sobrenaturais. Eles observam que a transformação de Pégaso em constelação reflete antigas associações entre imagens equinas e renovação sazonal, com a constelação de Pégaso ligada",
+   "motivo": "nome"
+  },
+  {
+   "id": "pegasus",
+   "onde": "x/11/0",
+   "antes": "a imagem em silhueta de Bellerophon, o guerreiro,",
+   "depois": "a imagem em silhueta do guerreiro Belerofonte,",
+   "motivo": "nome"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "t",
+   "antes": "Pelasgians",
+   "depois": "Pelasgos",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "l/0",
+   "antes": "O nome Pelasgians foi usado",
+   "depois": "O nome pelasgos foi usado",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "l/0",
+   "antes": "Em geral, \"Pelasgian\" passou a significar mais amplamente todos os habitantes indígenas da região do Mar Egeu e suas culturas, e historiador britânico Peter Green comenta sobre ele como \"um termo de espera para",
+   "depois": "Em geral, \"pelásgico\" passou a designar, de modo mais amplo, todos os habitantes nativos da região do Mar Egeu e suas culturas; o historiador britânico Peter Green o descreve como \"um termo genérico para",
+   "motivo": "inglês; holding term"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "l/1",
+   "antes": "Populações identificadas como \"pelasgianas\" falavam",
+   "depois": "Populações identificadas como \"pelásgicas\" falavam",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "l/1",
+   "antes": "descrevessem os Pelasgianos como gregos. Uma tradição também sobreviveu que grande parte da Grécia já tinha sido Pelasgian antes de ser helenizada. Estas partes caíram em grande parte, embora longe de ser exclusivamente, dentro do território que no século V aC foi habitado por aqueles falantes de grego antigo que foram identificados como jônios e eólios.",
+   "depois": "descrevessem os pelasgos como gregos. Também sobreviveu a tradição de que grande parte da Grécia tinha sido pelásgica antes de ser helenizada. Essas partes ficavam, em grande medida, embora longe de exclusivamente, no território que no século 5 a.C. era habitado pelos falantes de grego antigo identificados como jônios e eólios.",
+   "motivo": "inglês; tradução literal; século"
+  },
+  {
+   "id": "pelasgians",
+   "onde": "x/0/0",
+   "antes": "Michael Sakellariou coleta quinze",
+   "depois": "Michael Sakellariou reúne quinze",
+   "motivo": "redação"
+  },
+  {
+   "id": "penmanship",
+   "onde": "t",
+   "antes": "Pensão",
+   "depois": "Escrita à mão",
+   "motivo": "título errado"
+  },
+  {
+   "id": "penmanship",
+   "onde": "l/0",
+   "antes": "Penmanship é a técnica de escrever com a mão usando um instrumento de escrita.",
+   "depois": "A escrita à mão é a técnica de escrever manualmente com um instrumento de escrita.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "penmanship",
+   "onde": "l/0",
+   "antes": "Os vários estilos históricos genéricos e formais de escrita são chamados de mãos, enquanto o estilo de um indivíduo de caligrafia é referido como caligrafia.",
+   "depois": "Os vários estilos históricos, genéricos e formais, de escrita são chamados de \"mãos\", enquanto o estilo de escrita de cada pessoa é chamado de letra.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "penmanship",
+   "onde": "x/0/0",
+   "antes": "que eventualmente se desenvolveu por volta de 3200 a.C. em uma versão modificada chamada cuneiforme que foi impressa em argila molhada com uma cana afiada. Esta forma de escrita eventualmente evoluiu",
+   "depois": "que, por volta de 3200 a.C., se desenvolveu numa versão modificada chamada cuneiforme, impressa em argila molhada com um junco afiado. Essa forma de escrita acabou evoluindo",
+   "motivo": "eventualmente; redação"
+  },
+  {
+   "id": "penmanship",
+   "onde": "x/0/0",
+   "antes": "também começou como um roteiro pictográfico e evoluiu para um sistema de escrita silábica. Dois scripts cursivos foram eventualmente criados, hieráticos, logo após hieróglifos foram inventados, e demóticos (egípcios) no século VII aC. Escribas escreviam esses scripts geralmente em papiro, com tinta em uma caneta de cana.",
+   "depois": "também começou como uma escrita pictográfica e evoluiu para um sistema de escrita silábica. Duas escritas cursivas foram criadas mais tarde: a hierática, logo depois da invenção dos hieróglifos, e a demótica, no século 7 a.C. Os escribas as escreviam geralmente em papiro, com tinta e pena de junco.",
+   "motivo": "script≠roteiro; eventualmente; século"
+  },
+  {
+   "id": "penmanship",
+   "onde": "x/1/h",
+   "antes": "Escrita à mão baseada no roteiro chinês",
+   "depois": "Escrita à mão baseada na escrita chinesa",
+   "motivo": "script≠roteiro"
+  },
+  {
+   "id": "penmanship",
+   "onde": "x/1/0",
+   "antes": "são visualmente muito mais complexos do que os scripts europeus;",
+   "depois": "são visualmente muito mais complexos do que as escritas europeias;",
+   "motivo": "inglês"
+  },
+  {
+   "id": "penmanship",
+   "onde": "x/1/0",
+   "antes": "A forma mais antiga de chinês foi escrito em ossos e conchas (chamado Jiaguwen) no século XIV aC. Outras superfícies de escrita usadas durante esse tempo incluíam bronze, pedra, jade, cerâmica e argila, que se tornaram mais populares após o século XII aC. O roteiro do Grande Selo (Dazhuan) floresceu durante 1100 a.C. e 700 a.C. e apareceu principalmente em vasos de bronze. O script do Selo Menor (Xiaozhuan) é o precursor do complexo moderno chinês, que é mais estilizado que o Selo Maior.",
+   "depois": "A forma mais antiga de chinês escrito aparece em ossos e cascos de tartaruga (a chamada Jiaguwen), no século 14 a.C. Outras superfícies de escrita usadas nessa época incluíam bronze, pedra, jade, cerâmica e argila, que se tornaram mais populares depois do século 12 a.C. A escrita do Grande Selo (Dazhuan) floresceu entre 1100 a.C. e 700 a.C. e aparece principalmente em vasos de bronze. A escrita do Pequeno Selo (Xiaozhuan), mais estilizada que a do Grande Selo, é a precursora da escrita chinesa tradicional moderna.",
+   "motivo": "script≠roteiro; séculos; redação"
+  },
+  {
+   "id": "penny-edwards",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto"
+  },
+  {
+   "id": "penny-edwards",
+   "onde": "f/Cônjuge",
+   "antes": "Ralph H. Winters Jerry Friedman (m. 1964; div. 19??)",
+   "depois": "Ralph H. Winters, Jerry Friedman",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "penny-edwards",
+   "onde": "f/Conhecido por",
+   "antes": "As Dalton Girls, ao norte da Grande Divide, Soldado Pony",
+   "depois": "The Dalton Girls, North of the Great Divide, Pony Soldier",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "percy-kilbride",
+   "onde": "l/0",
+   "antes": "Ele fez uma carreira de \"hicks\" country, mais memorável como Pa Kettle na série de filmes de Ma e Pa Kettle.",
+   "depois": "Fez carreira interpretando caipiras do interior e é mais lembrado como Pa Kettle na série de filmes Ma and Pa Kettle.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "percy-kilbride",
+   "onde": "x/1/0",
+   "antes": "foram atingidos por um motorista enquanto atravessavam a rua",
+   "depois": "foram atropelados por um carro enquanto atravessavam a rua",
+   "motivo": "redação"
+  },
+  {
+   "id": "percy-standing",
+   "onde": "l/0",
+   "antes": "foi um ator de cinema inglês da era do silêncio. Seus papéis no cinema incluem a criatura na segunda adaptação de Frankenstein, Life Without Soul (1915) e Professor Moriarty oposto Sherlock Holmes de Eille Norwood em O Problema Final (1923).",
+   "depois": "foi um ator inglês do cinema mudo. Seus papéis no cinema incluem a criatura na segunda adaptação de Frankenstein, Life Without Soul (1915), e o professor Moriarty, diante do Sherlock Holmes de Eille Norwood, em The Final Problem (1923).",
+   "motivo": "silent era; título traduzido"
+  },
+  {
+   "id": "phil-regan",
+   "onde": "l/0",
+   "antes": "que mais tarde serviu tempo para suborno em um escândalo imobiliário.",
+   "depois": "que mais tarde cumpriu pena de prisão por suborno num escândalo imobiliário.",
+   "motivo": "served time"
+  },
+  {
+   "id": "phil-regan",
+   "onde": "x/0/0",
+   "antes": "Regan teve que parar de estudar e dirigir uma equipe de cavalos no Brooklyn.",
+   "depois": "Regan teve de deixar a escola e passou a conduzir uma parelha de cavalos no Brooklyn.",
+   "motivo": "team of horses"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "t",
+   "antes": "Philhellenism",
+   "depois": "Filelenismo",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "l/0",
+   "antes": "O filohellenismo (\"o amor da cultura e da arte grega\")",
+   "depois": "O filelenismo (\"o amor pela cultura e pela arte gregas\")",
+   "motivo": "grafia"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "l/1",
+   "antes": "O final do século XIX, o filohelenismo europeu foi amplamente encontrado entre os classicistas. O estudo dele se enquadra em Estudos Clássicos de Recepção e é uma continuação da tradição Clássica.",
+   "depois": "No final do século 19, o filelenismo europeu era muito difundido entre os classicistas. Seu estudo faz parte dos Estudos Clássicos de Recepção e dá continuidade à tradição clássica.",
+   "motivo": "frase sem sentido; grafia"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/0/h",
+   "antes": "Antiguidade.",
+   "depois": "Antiguidade",
+   "motivo": "ponto"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/0/0",
+   "antes": "Na antiguidade, o termo philhellene (\"o admirador dos gregos e tudo o que é grego\"), do (é, do é - philos, \"amigo\", \"amante\" + é - Hellen, \"grego\") foi usado para descrever os não-gregos que gostavam da cultura grega antiga e gregos que patrióticos sustentavam sua cultura. O Liddell-Scott Grego-Inglês Lexicon define \"philhellene\" como \"a fond dos helenos, principalmente de príncipes estrangeiros, como Amasis; de reis partas [...]; também de tiranos helênicos, como Jason de Pherae e geralmente de helénico (grego) patriotas. De acordo com Xenofonte, um grego honrado também deve ser um philhellene.",
+   "depois": "Na Antiguidade, o termo fileleno (\"o admirador dos gregos e de tudo o que é grego\"), do grego philos, \"amigo\", \"amante\", + Hellen, \"grego\", foi usado para descrever os não gregos que apreciavam a cultura grega antiga e os gregos que defendiam patrioticamente sua cultura. O léxico grego-inglês de Liddell e Scott define \"fileleno\" como \"afeiçoado aos helenos, sobretudo de príncipes estrangeiros, como Amásis; de reis partas [...]; também de tiranos helênicos, como Jasão de Feras, e em geral de patriotas helênicos (gregos)\". Segundo Xenofonte, um grego honrado também deve ser um fileleno.",
+   "motivo": "lixo de código; inglês; aspas"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/1/h",
+   "antes": "Filhellenos romanos",
+   "depois": "Filelenos romanos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/1/0",
+   "antes": "durante o século III aC.",
+   "depois": "durante o século 3 a.C.",
+   "motivo": "século"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/2/0",
+   "antes": "O filohellenismo também criou um interesse renovado no movimento artístico do neoclassicismo, que idealizou a arte e arquitetura grega clássica do século V, muito em segunda mão,",
+   "depois": "O filelenismo também despertou interesse pelo movimento artístico do neoclassicismo, que idealizou a arte e a arquitetura gregas clássicas do século 5 a.C., em grande parte de segunda mão,",
+   "motivo": "grafia; século"
+  },
+  {
+   "id": "philhellenism",
+   "onde": "x/2/0",
+   "antes": "Gottold Ephraim Lessing",
+   "depois": "Gotthold Ephraim Lessing",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "philip-ford",
+   "onde": "l/0",
+   "antes": "(né Feeney, 16 de outubro de 1900 12 de janeiro de 1976)",
+   "depois": "(nascido Feeney; 16 de outubro de 1900 - 12 de janeiro de 1976)",
+   "motivo": "né; datas grudadas"
+  },
+  {
+   "id": "philip-ford",
+   "onde": "l/0",
+   "antes": "e só mais tarde assumiu o nome de família de \"Ford\" depois que seu pai e tio tinham.",
+   "depois": "e só mais tarde adotou o sobrenome Ford, como já tinham feito o pai e o tio.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "philip-ford",
+   "onde": "l/1",
+   "antes": "Mais tarde, ele se moveu atrás da câmera em várias capacidades, eventualmente, tornando-se um diretor.",
+   "depois": "Mais tarde, passou para trás das câmeras em várias funções, até se tornar diretor.",
+   "motivo": "tradução literal; eventualmente"
+  },
+  {
+   "id": "philip-ford",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema Ator",
+   "depois": "Diretor de cinema, ator",
+   "motivo": "ficha"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/0",
+   "antes": "Filipe I (é Setembro 249), comumente conhecido",
+   "depois": "Filipe I (c. 204 - setembro de 249), comumente conhecido",
+   "motivo": "lixo; inglês"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/0",
+   "antes": "durante a crise do terceiro século.",
+   "depois": "durante a crise do século 3.",
+   "motivo": "século"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/1",
+   "antes": "para uma família de descendência árabe, Philip era prefeito pretoriano durante a campanha de Gordian III contra o Império Sassânida de Shapur I. Quando Gordian morreu",
+   "depois": "numa família de ascendência árabe, Filipe era prefeito do pretório durante a campanha de Gordiano III contra o Império Sassânida de Sapor I. Quando Gordiano morreu",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/1",
+   "antes": "Philip foi proclamado imperador.",
+   "depois": "Filipe foi proclamado imperador.",
+   "motivo": "nome"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/1",
+   "antes": "Em 246, Philip repeliu com sucesso uma incursão pelo Carpi através do Danúbio.",
+   "depois": "Em 246, Filipe repeliu com sucesso uma incursão dos carpos pelo Danúbio.",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/2",
+   "antes": "no final de 248. levando Philip a enviar Décio para Moesia e Panônia.",
+   "depois": "no final de 248, levando Filipe a enviar Décio à Mésia e à Panônia.",
+   "motivo": "pontuação; nomes"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/2",
+   "antes": "Philip foi derrotado em Verona,",
+   "depois": "Filipe foi derrotado em Verona,",
+   "motivo": "nome"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/3",
+   "antes": "Enquanto Philip aderiu publicamente à religião romana, ele foi mais tarde supostamente um cristão, e na metade final do século III e no início do século IV, alguns clérigos católicos mantiveram essa mesma crença.",
+   "depois": "Embora Filipe seguisse publicamente a religião romana, mais tarde se disse que teria sido cristão, crença mantida por alguns clérigos católicos na segunda metade do século 3 e no início do século 4.",
+   "motivo": "falso cognato; redação"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "l/3",
+   "antes": "a afiliação religiosa de Philip continua",
+   "depois": "a filiação religiosa de Filipe continua",
+   "motivo": "nome"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "f/Local de nascimento",
+   "antes": "Filipos, Arábia Petraea, Império Romano",
+   "depois": "Shahba, Arábia Pétrea, Império Romano",
+   "motivo": "Filipos é outra cidade; o texto dá Shahba"
+  },
+  {
+   "id": "philip-the-arab",
+   "onde": "f/Morte",
+   "antes": "September 249 (aged 45)",
+   "depois": "setembro de 249 (45 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "l/0",
+   "antes": "Anna Maria Pierangeli (19 de junho de 1932), conhecida",
+   "depois": "Anna Maria Pierangeli (19 de junho de 1932 - 10 de setembro de 1971), conhecida",
+   "motivo": "data de morte faltando (ficha)"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "l/0",
+   "antes": "Ela ganhou a fita de prata italiana de Melhor Atriz por seu papel de estréia",
+   "depois": "Ela ganhou o Nastro d'Argento (Fita de Prata) italiano de Melhor Atriz por seu papel de estreia",
+   "motivo": "prêmio; grafia"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "l/1",
+   "antes": "Angeli foi tipificado em papéis de \"Inês Europeu\", e interpretou mulheres líderes românticas em",
+   "depois": "Angeli ficou marcada por papéis de \"ingênua europeia\" e interpretou protagonistas românticas em",
+   "motivo": "ingénue; gênero"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "l/1",
+   "antes": "Ela foi indicada para o prêmio BAFTA",
+   "depois": "Foi indicada ao prêmio BAFTA",
+   "motivo": "redação"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "l/2",
+   "antes": "Angeli era conhecida por assuntos românticos de alto perfil com os atores Kirk Douglas e James Dean, e mais tarde seu casamento tumultuado com a cantora Vic Damone. Ela morreu aos 39 anos de uma overdose de barbitúricos. A irmã gêmea,",
+   "depois": "Angeli ficou conhecida por romances muito comentados com os atores Kirk Douglas e James Dean e, mais tarde, por seu casamento tumultuado com o cantor Vic Damone. Morreu aos 39 anos, de overdose de barbitúricos. Sua irmã gêmea,",
+   "motivo": "affairs; gênero"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto"
+  },
+  {
+   "id": "pier-angeli",
+   "onde": "x/0/0",
+   "antes": "Ele entesourou esta relíquia,",
+   "depois": "Ele guardou o bilhete como relíquia,",
+   "motivo": "redação"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/1",
+   "antes": "Após uma carreira de ator, ele ganhou popularidade",
+   "depois": "Depois de atuar no teatro, ganhou popularidade",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/1",
+   "antes": "Após a série ter terminado, Brosnan apareceu em filmes, incluindo O Quarto Protocolo (1987), seus papéis de fuga foram em O Homem-Leitor (1992) e Sra. Doubtfire (1993). Depois de Bond, Brosnan liderou outros grandes filmes,",
+   "depois": "Depois do fim da série, Brosnan apareceu em filmes como The Fourth Protocol (1987); seus papéis de destaque vieram em The Lawnmower Man (1992) e Mrs. Doubtfire (1993). Depois de Bond, Brosnan protagonizou outros grandes filmes,",
+   "motivo": "breakout≠fuga; títulos inventados"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/1",
+   "antes": "Percy Jackson & the Olympicns: The Lightning Thief",
+   "depois": "Percy Jackson & the Olympians: The Lightning Thief",
+   "motivo": "título"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/1",
+   "antes": "Mamma Mia! Aqui Vamos Novamente (2018) e Festival Eurovisão da Canção: A História da Saga do Fogo (2020)",
+   "depois": "Mamma Mia! Here We Go Again (2018) e Eurovision Song Contest: The Story of Fire Saga (2020)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/2",
+   "antes": "ele e o produtor de cinema americano Beau St. Clair fundaram",
+   "depois": "ele e a produtora de cinema americana Beau St. Clair fundaram",
+   "motivo": "gênero"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "l/2",
+   "antes": "no 15o lugar",
+   "depois": "em 15º lugar",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "pierce-brosnan",
+   "onde": "f/Local de nascimento",
+   "antes": "Drogheda, County Louth, Irlanda",
+   "depois": "Drogheda, Condado de Louth, Irlanda",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pierre-bonnard",
+   "onde": "l/0",
+   "antes": "(3 de outubro de 1867, 23 de janeiro de 1947) foi um pintor, ilustrador e impressor francês,",
+   "depois": "(3 de outubro de 1867 - 23 de janeiro de 1947) foi um pintor, ilustrador e gravador francês,",
+   "motivo": "printmaker=gravador; datas"
+  },
+  {
+   "id": "pierre-bonnard",
+   "onde": "x/0/1",
+   "antes": "Ele recebeu seu bacharelado nos clássicos, e, para satisfazer seu pai, entre 1886 e 1887 ganhou sua licença em direito, e começou a praticar como advogado em 1888.",
+   "depois": "Obteve o baccalauréat em letras clássicas e, para satisfazer o pai, formou-se em direito entre 1886 e 1887; começou a exercer a advocacia em 1888.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pillars-of-creation",
+   "onde": "l/0",
+   "antes": "na Nebulosa da Águia da constelação de Serpens, alguns da Terra.",
+   "depois": "na Nebulosa da Águia, na constelação da Serpente.",
+   "motivo": "frase cortada; nome da constelação"
+  },
+  {
+   "id": "pillars-of-creation",
+   "onde": "l/2",
+   "antes": "Lançado em 2007, o Observatório de Raios-X Chandra (AXAF) observou a área em 2001. Não encontrou muitas fontes de raios-X nas torres,",
+   "depois": "O Observatório de Raios-X Chandra (AXAF) observou a área em 2001. Não encontrou muitas fontes de raios X nos pilares,",
+   "motivo": "data de lançamento impossível (antes da observação); towers"
+  },
+  {
+   "id": "pillars-of-creation",
+   "onde": "l/3",
+   "antes": "sendo considerada a imagem mais icônica tirada pelo Telescópio Espacial Hubble e pela National Geographic, observando em seu 20o aniversário que a imagem tinha sido apresentada em tudo, desde \"camisas a cafeeiros\".",
+   "depois": "sendo considerada a imagem mais icônica feita pelo Telescópio Espacial Hubble; a National Geographic observou, em seu 20º aniversário, que a imagem já tinha aparecido em tudo, \"de camisetas a canecas de café\".",
+   "motivo": "coffee mugs≠cafeeiros; redação"
+  },
+  {
+   "id": "plague-of-justinian",
+   "onde": "l/0",
+   "antes": "A praga da peste Justiniana ou Justiniana (541-549 d.C.) foi",
+   "depois": "A Peste de Justiniano, ou praga justiniana (541-549 d.C.), foi",
+   "motivo": "repetição sem sentido"
+  },
+  {
+   "id": "plague-of-justinian",
+   "onde": "l/2",
+   "antes": "As cepas antigas e modernas de Yesínia pestis estão intimamente relacionadas com o ancestral da cepa da peste Justiniana que foi encontrada no Tian Shan,",
+   "depois": "Cepas antigas e modernas de Yersinia pestis aparentadas de perto com a ancestral da cepa da peste de Justiniano foram encontradas no Tian Shan,",
+   "motivo": "grafia; sentido invertido"
+  },
+  {
+   "id": "polly-ann-young",
+   "onde": "x/0/0",
+   "antes": "estava como a principal dama de John Wayne em",
+   "depois": "estava o de par romântico de John Wayne em",
+   "motivo": "leading lady"
+  },
+  {
+   "id": "pompeia-plotina",
+   "onde": "l/0",
+   "antes": "Ela é muitas vezes vista como tendo fornecido aos romanos uma tributação mais justa, uma educação melhorada, ajudava os pobres e criava tolerância na sociedade romana.",
+   "depois": "Costuma-se atribuir a ela uma tributação mais justa para os romanos, melhorias na educação, ajuda aos pobres e maior tolerância na sociedade romana.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pompeia-plotina",
+   "onde": "x/0/0",
+   "antes": "(Escacacena del Campo)",
+   "depois": "(Escacena del Campo)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "pompeia-plotina",
+   "onde": "x/0/1",
+   "antes": "Ela era filha de Lucius Pompeius.",
+   "depois": "Ela era filha de Lúcio Pompeu.",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "pompeia-plotina",
+   "onde": "f/Local de nascimento",
+   "antes": "Tejada la Vieja, Hispania ou Nemausus, Gália",
+   "depois": "Tejada la Vieja, Hispânia, ou Nemausus, Gália",
+   "motivo": "grafia"
+  },
+  {
+   "id": "pompeia-plotina",
+   "onde": "f/Cônjuge",
+   "antes": "Trajan",
+   "depois": "Trajano",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pork-chop-hill",
+   "onde": "l/0",
+   "antes": "entre a 7a Divisão de Infantaria",
+   "depois": "entre a 7ª Divisão de Infantaria",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "pork-chop-hill",
+   "onde": "l/1",
+   "antes": "É também a estreia de Martin Landau e George Shibata, que era um colega de West Point do tenente Joe Clemons, que também atuou como conselheiro técnico no filme.",
+   "depois": "Marca também a estreia no cinema de Martin Landau e de George Shibata, colega de West Point do tenente Joe Clemons, que também atuou como consultor técnico do filme.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pork-chop-hill",
+   "onde": "f/Elenco",
+   "antes": "Gregory Peck Harry Guardino Rip Torn George Peppard James Edwards Bob Steele Woody Strode George Shibata",
+   "depois": "Gregory Peck, Harry Guardino, Rip Torn, George Peppard, James Edwards, Bob Steele, Woody Strode, George Shibata",
+   "motivo": "ficha"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "oscarito",
+  "otto-lederer",
+  "outlaw-women",
+  "palace-economy",
+  "parmigianino",
+  "patricia-arquette",
+  "patricia-medina",
+  "pegasus",
+  "pelasgians",
+  "penmanship",
+  "penny-edwards",
+  "percy-kilbride",
+  "percy-standing",
+  "phil-regan",
+  "philhellenism",
+  "philip-ford",
+  "philip-the-arab",
+  "pier-angeli",
+  "pierce-brosnan",
+  "pierre-bonnard",
+  "pillars-of-creation",
+  "plague-of-justinian",
+  "polly-ann-young",
+  "pompeia-plotina",
+  "pork-chop-hill"
+ ]
+}

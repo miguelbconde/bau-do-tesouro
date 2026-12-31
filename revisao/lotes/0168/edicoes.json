@@ -1,0 +1,998 @@
+{
+ "edicoes": [
+  {
+   "id": "marguerite-marsh",
+   "onde": "l/0",
+   "antes": "americana da era silenciosa",
+   "depois": "americana da era do cinema mudo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "marguerite-marsh",
+   "onde": "x/0/0",
+   "antes": "Marsh era o filho mais velho",
+   "depois": "Marsh era a filha mais velha",
+   "motivo": "gênero"
+  },
+  {
+   "id": "marguerite-marsh",
+   "onde": "x/0/0",
+   "antes": "Warne, nascido em Lawrence",
+   "depois": "Warne, nascida em Lawrence",
+   "motivo": "gênero"
+  },
+  {
+   "id": "marguerite-marsh",
+   "onde": "x/1/0",
+   "antes": "casada com Donald Loveridge com uma filha",
+   "depois": "casada com Donald Loveridge e mãe de uma filha",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "marguerite-marsh",
+   "onde": "x/0/0",
+   "antes": "editora Frances Marsh",
+   "depois": "da montadora de cinema Frances Marsh",
+   "motivo": "film editor"
+  },
+  {
+   "id": "marguerite-marsh",
+   "onde": "x/1/0",
+   "antes": "Margeurite Marsh morava com sua mãe, May e seu padrasto",
+   "depois": "Marguerite Marsh morava com a mãe, May, e o padrasto",
+   "motivo": "grafia e pontuação"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "l/0",
+   "antes": "como uma B filmfemme fatale",
+   "depois": "de femme fatale em filmes B",
+   "motivo": "lixo/inglês"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/0/0",
+   "antes": "algumas fontes de referência citam seu ano",
+   "depois": "algumas fontes de referência citem seu ano",
+   "motivo": "concordância"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/0/0",
+   "antes": "Uma sobrevivente da pólio aos nove anos, a saúde de Blanchard acabou melhorando o suficiente para que ela fugisse de casa e se juntasse a um circo na adolescência.",
+   "depois": "Sobrevivente da poliomielite, que contraiu aos nove anos, Blanchard acabou recuperando a saúde o bastante para fugir de casa e entrar para um circo na adolescência.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/1/0",
+   "antes": "Blanchard foi casado três vezes, com o advogado Reese Hale Taylor, Jr. (1960-1961), George Shepard (1965-1966) e fotógrafo",
+   "depois": "Blanchard foi casada três vezes: com o advogado Reese Hale Taylor, Jr. (1960-1961), com George Shepard (1965-1966) e com o fotógrafo",
+   "motivo": "gênero"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/1/0",
+   "antes": "Todos os sindicatos não tinham filhos.",
+   "depois": "Nenhum dos casamentos teve filhos.",
+   "motivo": "tradução literal (unions)"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/1/1",
+   "antes": "e a conversa levou a não apenas uma análise de Blanchard sobre as percepções que as pessoas têm de \"blonds vs morenas\", mas também revela que ela estudava direito internacional na Universidade do Sul da Califórnia. Lydia pergunta: \"Você estava pensando seriamente em ser advogada?\" Blanchard respondeu: \"Eu estava até descobrir até que ponto eles discriminam as mulheres.\"",
+   "depois": "e a conversa levou não apenas a uma análise de Blanchard sobre as percepções que as pessoas têm de \"loiras versus morenas\", mas também à revelação de que ela estudara direito internacional na Universidade do Sul da Califórnia. Lydia perguntou: \"Você pensava seriamente em ser advogada?\" Blanchard respondeu: \"Pensava, até descobrir o quanto eles discriminam as mulheres.\"",
+   "motivo": "sintaxe e inglês"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/1/2",
+   "antes": "Aposentado do trabalho no cinema após o lançamento de McLintock! em 1963, Blanchard continuou a atuar em algumas séries de televisão até que sua saúde fracassada finalmente a forçou a terminar sua carreira. Sua última performance",
+   "depois": "Afastada do cinema após o lançamento de McLintock!, em 1963, Blanchard continuou a atuar em algumas séries de televisão até que a saúde debilitada a obrigou a encerrar a carreira. Sua última atuação",
+   "motivo": "gênero e tradução literal"
+  },
+  {
+   "id": "mari-blanchard",
+   "onde": "x/1/3",
+   "antes": "ela lutou com a doença nas últimas apresentações e durante seus anos restantes.",
+   "depois": "ela enfrentou a doença durante as últimas atuações e nos anos que lhe restaram.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "marian-marsh",
+   "onde": "x/0/0",
+   "antes": "o mais novo de quatro filhos",
+   "depois": "a mais nova de quatro filhos",
+   "motivo": "gênero"
+  },
+  {
+   "id": "marian-marsh",
+   "onde": "x/0/0",
+   "antes": "sua esposa franco-inglês",
+   "depois": "sua esposa franco-inglesa",
+   "motivo": "concordância"
+  },
+  {
+   "id": "marian-marsh",
+   "onde": "x/0/1",
+   "antes": "uma atriz que se chamava Jean Fenwick e Jean Morgan",
+   "depois": "atriz que usou os nomes artísticos Jean Fenwick e Jean Morgan",
+   "motivo": "sentido"
+  },
+  {
+   "id": "marian-marsh",
+   "onde": "x/1/0",
+   "antes": "Marsh casou com um corretor",
+   "depois": "Marsh casou-se com o corretor",
+   "motivo": "regência"
+  },
+  {
+   "id": "marilyn-diptych",
+   "onde": "l/0",
+   "antes": "Criado logo após a morte de Monroe em agosto de 1962, o trabalho consiste em cinquenta imagens repetidas baseadas em uma publicidade ainda do filme de 1953 Niagara fotografado por Gene Kornman.",
+   "depois": "Criada logo após a morte de Monroe, em agosto de 1962, a obra consiste em cinquenta imagens repetidas, baseadas numa foto publicitária do filme Niagara (1953) feita por Gene Kornman.",
+   "motivo": "publicity still"
+  },
+  {
+   "id": "marilyn-diptych",
+   "onde": "l/1",
+   "antes": "Originalmente comprado diretamente de Warhol por colecionadores de arte Emily Hall Tremaine e Burton Tremaine, a pintura entrou na coleção do Tate",
+   "depois": "Comprada originalmente do próprio Warhol pelos colecionadores de arte Emily Hall Tremaine e Burton Tremaine, a pintura entrou para a coleção da Tate",
+   "motivo": "concordância"
+  },
+  {
+   "id": "marilyn-diptych",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "marilyn-diptych",
+   "onde": "x/0/0",
+   "antes": "produzindo anúncios para sapatos I. Miller",
+   "depois": "produzindo anúncios para a fabricante de sapatos I. Miller",
+   "motivo": "sentido"
+  },
+  {
+   "id": "marilyn-diptych",
+   "onde": "x/1/0",
+   "antes": "Warhol adotou o processo de serigrafia trabalhando em seu estúdio em casa na Avenida Lexington 1342, o que lhe permitiu",
+   "depois": "Warhol adotou a serigrafia quando trabalhava em seu estúdio doméstico, no número 1342 da Avenida Lexington; o processo lhe permitia",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "l/0",
+   "antes": "em sua estréia na direção",
+   "depois": "em sua estreia na direção",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "l/0",
+   "antes": "foi um filme de recrutamento leve em uma era em que",
+   "depois": "foi um filme leve de incentivo ao alistamento, numa época em que",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "x/0/0",
+   "antes": "e descobre que ele é pai",
+   "depois": "e descobre que se tornou pai",
+   "motivo": "sentido"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "x/0/0",
+   "antes": "o porto do esquadrão",
+   "depois": "porto de origem do esquadrão",
+   "motivo": "home port"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "x/0/0",
+   "antes": "Enquanto está sobrecarregado de tristeza, Tex quer cuidar do filho dele como uma criança da Marinha, mas a irmã de Mary, Bernice Farrington (Claire Dodd) tem a intenção de levar o bebê embora.",
+   "depois": "Abalado pelo luto, Tex quer criar o filho como um menino da Marinha, mas a irmã de Mary, Bernice Farrington (Claire Dodd), pretende levar o bebê embora.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "x/1/0",
+   "antes": "O porta-aviões que apareceu no início do Mariners of the Sky é o cruzador pesado mostrado durante um exercício naval. O porta-aviões, no entanto, é identificado como o.",
+   "depois": "O porta-aviões que aparece no início de Mariners of the Sky é o USS Lexington (CV-2), e o cruzador pesado USS Indianapolis (CA-35) é mostrado durante um exercício naval. No filme, porém, o porta-aviões é identificado como USS Saratoga (CV-3).",
+   "motivo": "nomes perdidos; restaurados da base en"
+  },
+  {
+   "id": "mariners-of-the-sky",
+   "onde": "f/Produção",
+   "antes": "Nat Levine (producer), Burt Kelly (associate producer)",
+   "depois": "Nat Levine (produtor), Burt Kelly (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "l/0",
+   "antes": "26 de julho de 1918 28 de novembro de 2015",
+   "depois": "26 de julho de 1918 – 28 de novembro de 2015",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "x/0/0",
+   "antes": "A família dela se mudou para Nova York quando tinha 15 anos.",
+   "depois": "A família se mudou para Nova York quando ela tinha 15 anos.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "x/1/0",
+   "antes": "fez sua estréia na Broadway",
+   "depois": "fez sua estreia na Broadway",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "x/2/0",
+   "antes": "Senhor foi casado três vezes. Ela casou com o ator John Archer em 30 de dezembro de 1941, e eles tiveram dois filhos, incluindo a atriz Anne Archer. Eles se casaram de 1941 até o divórcio em 1955. Seu segundo marido foi o produtor Randolph Hale, com quem ela foi casada de 1958 até sua morte em 1974. Seu terceiro marido foi Harry Volk, ex-CEO do Union Bank e filantropo de Los Angeles, com quem ela se casou de 1976 até sua morte em 2000.",
+   "depois": "Lord foi casada três vezes. Casou-se com o ator John Archer em 30 de dezembro de 1941, e eles tiveram dois filhos, entre eles a atriz Anne Archer. Ficaram casados até o divórcio, em 1955. Seu segundo marido foi o produtor Randolph Hale, com quem foi casada de 1958 até a morte dele, em 1974. Seu terceiro marido foi Harry Volk, ex-presidente do Union Bank e filantropo de Los Angeles, com quem foi casada de 1976 até a morte dele, em 2000.",
+   "motivo": "sobrenome traduzido (\"Senhor\"), gênero, ambiguidade"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "x/2/0",
+   "antes": "Senhor é avó de Tommy Davis, filho de sua filha Anne.",
+   "depois": "Lord era avó de Tommy Davis, filho de sua filha, Anne.",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "marjorie-lord",
+   "onde": "x/3/0",
+   "antes": "suas cinzas foram dadas ao filho dela",
+   "depois": "suas cinzas foram entregues ao filho",
+   "motivo": "redação"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "l/0",
+   "antes": "Metro Goldwyn Mayer. Seu enredo segue uma série de mortes e ataques de vampiros que traz o eminente especialista Professor Zelen para a ajuda de Irena Borotyn",
+   "depois": "Metro-Goldwyn-Mayer. O enredo acompanha uma série de mortes e ataques de vampiros que leva o eminente especialista professor Zelen a ajudar Irena Borotyn",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "l/0",
+   "antes": "Tem sido descrito como um remake falado do silêncio perdido de Browning, Londres Depois da Meia-Noite (1927), embora não credite o filme mais antigo ou seus escritores.",
+   "depois": "Já foi descrito como uma refilmagem falada de London After Midnight (1927), filme mudo de Browning hoje perdido, embora não dê crédito ao filme anterior nem a seus roteiristas.",
+   "motivo": "frase absurda; título literal"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "x/0/0",
+   "antes": "O médico assistente, Dr. Doskil, e o amigo de Sir Karell, Baron Otto von Zinden,",
+   "depois": "O médico que o atendia, Dr. Doskil, e o amigo de Sir Karell, o barão Otto von Zinden,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "x/0/0",
+   "antes": "enquanto o Inspetor de Polícia de Praga Neumann se recusa",
+   "depois": "enquanto o inspetor Neumann, da polícia de Praga, se recusa",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "x/1/0",
+   "antes": "que já havia escrito os romances de O Lobisomem de Paris (1933) e Babouk (1934). O filme tinha o título de trabalho Vampiros de Praga.",
+   "depois": "autor dos romances The Werewolf of Paris (1933) e Babouk (1934). O título provisório do filme era Vampires of Prague.",
+   "motivo": "títulos literais"
+  },
+  {
+   "id": "mark-of-the-vampire",
+   "onde": "f/Duração",
+   "antes": "60 minutos (supostamente originalmente liberado em um corte mais longo)",
+   "depois": "60 minutos (supostamente lançado de início numa versão mais longa)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "martin-garralaga",
+   "onde": "t",
+   "antes": "Martin Garralaga",
+   "depois": "Martín Garralaga",
+   "motivo": "grafia do nome, como no texto"
+  },
+  {
+   "id": "martin-garralaga",
+   "onde": "l/0",
+   "antes": "com a cantora e atriz de ópera Rosa Rey",
+   "depois": "com a cantora de ópera e atriz Rosa Rey",
+   "motivo": "ordem"
+  },
+  {
+   "id": "martin-garralaga",
+   "onde": "x/0/0",
+   "antes": "nos primeiros filmes da Cisco Kid",
+   "depois": "nos primeiros filmes do Cisco Kid",
+   "motivo": "gênero"
+  },
+  {
+   "id": "martin-garralaga",
+   "onde": "x/1/0",
+   "antes": "uma parte de Los Angeles",
+   "depois": "um bairro de Los Angeles",
+   "motivo": "redação"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "l/0",
+   "antes": "O público de hoje pode conhecer Maxine Doyle desde sua aparição no curta musical",
+   "depois": "O público de hoje talvez conheça Maxine Doyle por sua participação no curta musical",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "l/0",
+   "antes": "que foi restaurado e revivido pela Warner Bros.",
+   "depois": "que foi restaurado e relançado pela Warner Bros.",
+   "motivo": "redação"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "x/1/0",
+   "antes": "\"a namorada de Kya\"",
+   "depois": "\"a queridinha da KYA\"",
+   "motivo": "sweetheart; sigla da rádio"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "x/2/0",
+   "antes": "Doyle casou com William Witney, diretor de cinema,",
+   "depois": "Doyle casou-se com o diretor de cinema William Witney",
+   "motivo": "regência"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "x/2/0",
+   "antes": "Eles fugiram depois de planejarem se casar em Los Angeles no fim de semana seguinte. Conhecida em particular como",
+   "depois": "Os dois fugiram para se casar, depois de terem marcado o casamento em Los Angeles para o fim de semana seguinte. Conhecida na vida privada como",
+   "motivo": "sentido"
+  },
+  {
+   "id": "maxine-doyle",
+   "onde": "f/Cônjuge",
+   "antes": "William Witney (m.1938-1973; her death)",
+   "depois": "William Witney (casados de 1938 até a morte dela, em 1973)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/0",
+   "antes": "O megaron (: megara) era o grande salão nos primeiros complexos de palácios gregos antigos e micênicos. Arquitetônico, era um salão retangular que era apoiado por quatro colunas, frente a um pórtico aberto, de dois colunas, e tinha um centro, lareira aberta que desabafava através de um óculo no telhado.",
+   "depois": "O megaron (plural: megara) era o grande salão dos complexos palacianos micênicos e gregos antigos mais remotos. Em termos arquitetônicos, era um salão retangular sustentado por quatro colunas, precedido por um pórtico aberto de duas colunas, e tinha uma lareira central aberta, cuja fumaça saía por um óculo no telhado.",
+   "motivo": "parêntese vazio; frase sem sentido"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/1",
+   "antes": "o trono-sala do wanax",
+   "depois": "a sala do trono do wanax",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/1",
+   "antes": "geralmente apoiada por colunas, seja particular para o Egeu. Megara são por vezes referidos como \"quartos longos\", como definido pela sua forma retangular (não quadrada) e a posição de suas entradas, que estão sempre ao longo da parede mais curta para que a profundidade do espaço seja maior do que a largura. Havia muitas salas ao redor da megaron central, como salas de arquivo, escritórios, salas de óleo, oficinas, oleiros,",
+   "depois": "geralmente sustentado por colunas, seja própria do Egeu. Os megara às vezes são chamados de \"salas longas\", por causa da forma retangular (não quadrada) e da posição das entradas, sempre na parede mais curta, de modo que a profundidade do espaço é maior que a largura. Havia muitas salas em torno do megaron central, como arquivos, escritórios, depósitos de azeite, oficinas, olarias,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/1",
+   "antes": "vinho, óleo e trigo",
+   "depois": "vinho, azeite e trigo",
+   "motivo": "oil = azeite"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/1",
+   "antes": "as técnicas de construção de gado e daub e pisé",
+   "depois": "as técnicas de construção de pau a pique e de taipa (pisé)",
+   "motivo": "wattle and daub"
+  },
+  {
+   "id": "megaron",
+   "onde": "l/2",
+   "antes": "antes do século VIII aC.",
+   "depois": "antes do século 8 a.C.",
+   "motivo": "abreviatura e século"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "l/0",
+   "antes": "Ele começou no palco legítimo na década de 1870 e apareceu pela primeira vez na tela silenciosa em 1917.",
+   "depois": "Ele começou no teatro na década de 1870 e estreou no cinema mudo em 1917.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "x/0/0",
+   "antes": "eventualmente se tornando um companheiro",
+   "depois": "chegando a imediato",
+   "motivo": "eventualmente; mate = imediato"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "x/1/h",
+   "antes": "Casamentos, morte",
+   "depois": "Casamentos e morte",
+   "motivo": "título"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "x/1/0",
+   "antes": "MacDowell foi casado várias vezes, seu casamento mais famoso foi com",
+   "depois": "MacDowell foi casado várias vezes; o mais famoso de seus casamentos foi com",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "f/Cônjuge",
+   "antes": "Fanny Davenport (m.1889–1898, her death)",
+   "depois": "Fanny Davenport (casados de 1889 até a morte dela, em 1898)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "melbourne-macdowell",
+   "onde": "f/Cônjuge",
+   "antes": "Mrs. Caroline Wells Neff",
+   "depois": "Caroline Wells Neff",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "l/0",
+   "antes": "é um filme musical ocidental de 1940",
+   "depois": "é um faroeste musical de 1940",
+   "motivo": "western"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que retorna à sua cidade natal para restaurar a ordem quando seus antigos inimigos de infância assumem a cidade fronteiriça",
+   "depois": "o filme é sobre um caubói cantor que volta à sua cidade natal para restaurar a ordem quando seus inimigos de infância tomam conta da cidade de fronteira",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "l/0",
+   "antes": "e sendo considerado",
+   "depois": "por ser considerado",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "x/0/0",
+   "antes": "ameaça expô-las",
+   "depois": "ameaça denunciá-los",
+   "motivo": "concordância"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "x/0/0",
+   "antes": "Os Wildhacks param a transmissão e batem no Gene.",
+   "depois": "Os Wildhacks interrompem a transmissão e espancam Gene.",
+   "motivo": "redação"
+  },
+  {
+   "id": "melody-ranch",
+   "onde": "x/1/0",
+   "antes": "Mais tarde, Autry lembrou, Miller alegaria incorretamente que recebeu o primeiro beijo de Gene, uma distinção",
+   "depois": "Segundo Autry lembrou mais tarde, Miller afirmaria erroneamente ter recebido o primeiro beijo de Gene, distinção",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "melody-trail",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que vai atrás dos homens que seq estraram o bebê que ele deveria ter sido babá.",
+   "depois": "o filme é sobre um caubói cantor que vai atrás dos homens que sequestraram o bebê de quem ele deveria cuidar.",
+   "motivo": "palavra partida; sintaxe"
+  },
+  {
+   "id": "melody-trail",
+   "onde": "x/0/0",
+   "antes": "assediada pelo ex-ministro do rancho de seu pai",
+   "depois": "assediada pelo ex-capataz do rancho de seu pai",
+   "motivo": "foreman"
+  },
+  {
+   "id": "melody-trail",
+   "onde": "x/0/0",
+   "antes": "depois bate Matt em uma competição de bronco",
+   "depois": "e depois vence Matt numa competição de montaria em cavalo xucro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "melody-trail",
+   "onde": "x/1/0",
+   "antes": "US$ 15.075 (igual a US$ hoje) e um custo negativo de US$ 18.386 (igual a US$ hoje).",
+   "depois": "US$ 15.075 e um custo final de produção (custo do negativo) de US$ 18.386.",
+   "motivo": "valores vazios"
+  },
+  {
+   "id": "melville-w-brown",
+   "onde": "l/0",
+   "antes": "em empresas de ações e vaudeville",
+   "depois": "em companhias teatrais de repertório e no vaudeville",
+   "motivo": "stock companies"
+  },
+  {
+   "id": "melville-w-brown",
+   "onde": "x/0/0",
+   "antes": "em produções locais de vaudeville e empresas de ações, como",
+   "depois": "em produções locais de vaudeville e em companhias teatrais de repertório, como",
+   "motivo": "stock companies"
+  },
+  {
+   "id": "memento-mori",
+   "onde": "l/0",
+   "antes": "Uma lembrança mori (em latim \"lembra-te que tens de morrer\")",
+   "depois": "O memento mori (em latim, \"lembra-te de que hás de morrer\")",
+   "motivo": "termo traduzido"
+  },
+  {
+   "id": "memento-mori",
+   "onde": "l/1",
+   "antes": "Muitas vezes, estes acompanhariam um assunto central diferente dentro de um trabalho mais amplo, como retratos; no entanto, o conceito inclui gêneros independentes, como a arte visual e monumentos de cadáveres em escultura.",
+   "depois": "Muitas vezes, esses elementos acompanham um tema central diferente numa obra maior, como um retrato; mas o conceito abrange também gêneros independentes, como a vanitas e a dança macabra nas artes visuais e os monumentos funerários com cadáveres na escultura.",
+   "motivo": "sentido; base en"
+  },
+  {
+   "id": "memento-mori",
+   "onde": "x/0/0",
+   "antes": "Em inglês, a frase é tipicamente pronunciada.",
+   "depois": "",
+   "motivo": "pronúncia perdida"
+  },
+  {
+   "id": "memento-mori",
+   "onde": "x/0/1",
+   "antes": "Memento é o imperativo de segunda pessoa singular ativo futuro de meminī, \"lembrar, ter em mente\", geralmente servindo como um aviso: \"lembre-se!\" Morī é o presente infinitivo do verbo depoente morior \"morrer\". Assim, a frase literalmente se traduz como \"você deve se lembrar de morrer\", mas pode ser vagamente traduzida como \"lembrar da morte\" ou \"lembrar que você morre\".",
+   "depois": "Memento é o imperativo futuro ativo, segunda pessoa do singular, de meminī, \"lembrar, ter em mente\", e geralmente serve de advertência: \"lembra-te!\" Morī é o infinitivo presente do verbo depoente morior, \"morrer\". Assim, a frase se traduz literalmente como \"lembra-te de morrer\", mas pode ser vertida livremente como \"lembra-te da morte\" ou \"lembra-te de que morrerás\".",
+   "motivo": "terminologia gramatical"
+  },
+  {
+   "id": "memento-mori",
+   "onde": "x/1/0",
+   "antes": "Na antiguidade clássica O filósofo Demócrito treinou-se indo para a solidão e freq entando túmulos. O Fedo de Platão",
+   "depois": "Na Antiguidade clássica, o filósofo Demócrito exercitava-se recolhendo-se à solidão e frequentando túmulos. O Fédon, de Platão",
+   "motivo": "palavra partida; nome usual"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "l/0",
+   "antes": "a partir de um roteiro e história original criada por Tevos e Orville H. Hampton, que é dado crédito na tela apenas para supervisão de diálogo.",
+   "depois": "a partir de roteiro e argumento originais de Tevos e Orville H. Hampton, que recebe crédito na tela apenas pela supervisão de diálogos.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "x/0/0",
+   "antes": "Mãos femininas com enormes garras parecidas com aranhas acariciando \"Doc\" Tucker. As mãos pertencem à aranha Tarantella e um breve beijo entre ela e Tucker termina com o corpo sem vida dele em colapso.",
+   "depois": "Mãos femininas com enormes garras de aranha acariciam \"Doc\" Tucker. As mãos pertencem a Tarantella, e um breve beijo entre ela e Tucker termina com ele caindo morto.",
+   "motivo": "frase sem verbo; tradução literal"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "x/1/0",
+   "antes": "Uma versão inicial do filme intitulado Tarantula foi vista e concedida um selo do Código de Produção de Filme em outubro de 1951. Seu diretor, Herbert Tevos (nascido Herbert Schoelenbach), teria supostamente tido",
+   "depois": "Uma versão inicial do filme, intitulada Tarantula, foi examinada e recebeu o selo do Código de Produção em outubro de 1951. Seu diretor, Herbert Tevos (nascido Herbert Schoelenbach), teria tido",
+   "motivo": "sintaxe; redundância"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "x/1/0",
+   "antes": "Mesa das Mulheres Perdidas é o único filme de Tevos conhecido.",
+   "depois": "Mesa of Lost Women é o único filme conhecido de Tevos.",
+   "motivo": "título literal"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "f/Direção",
+   "antes": "Herbert Tevos, and Ron Ormond",
+   "depois": "Herbert Tevos, Ron Ormond",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "f/Produção",
+   "antes": "G. William Perkins, and Melvin Gordon",
+   "depois": "G. William Perkins, Melvin Gordon",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "f/Elenco",
+   "antes": "Tandra Quinn (the Tarantula Girl)",
+   "depois": "Tandra Quinn",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "f/Fotografia",
+   "antes": "Karl Struss, A.S.C., Gil Warrenton, A.S.C.",
+   "depois": "Karl Struss, Gil Warrenton",
+   "motivo": "siglas soltas"
+  },
+  {
+   "id": "mesa-of-lost-women",
+   "onde": "f/Estúdio",
+   "antes": "A Ron Ormond Production",
+   "depois": "Ron Ormond Productions",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que luta contra homens corruptos do petróleo vendendo ações inúteis de um poço inexistente localizado em terra pertencente a um orfanato mexicano pobre.",
+   "depois": "o filme é sobre um caubói cantor que enfrenta petroleiros corruptos que vendem ações sem valor de um poço inexistente, num terreno que pertence a um pobre orfanato mexicano.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "x/0/0",
+   "antes": "quando seu suéter é pego em sua roupa",
+   "depois": "quando o suéter dela se prende à roupa dele",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "x/0/0",
+   "antes": "para o cowboy cantando",
+   "depois": "para o caubói cantor",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "x/0/0",
+   "antes": "Ela está chateada que o orfanato ainda não tenha visto qualquer retorno sobre o investimento na companhia de petróleo - dinheiro muito necessário",
+   "depois": "Ela está aborrecida porque o orfanato ainda não teve nenhum retorno do investimento na companhia de petróleo, dinheiro muito necessário",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "x/0/0",
+   "antes": "são promotores de petróleo tortos tentando vender a terra em que o pobre orfanato mexicano está localizado.",
+   "depois": "são especuladores de petróleo desonestos que tentam vender o terreno onde fica o pobre orfanato mexicano.",
+   "motivo": "crooked = desonestos"
+  },
+  {
+   "id": "mexicali-rose",
+   "onde": "f/Produção",
+   "antes": "Harry Grey (associate)",
+   "depois": "Harry Grey (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "michael-anderson",
+   "onde": "l/0",
+   "antes": "o épico de aventura de comédia A Volta ao Mundo em 80 Dias",
+   "depois": "a comédia épica de aventura A Volta ao Mundo em 80 Dias",
+   "motivo": "ordem"
+  },
+  {
+   "id": "michael-anderson",
+   "onde": "l/1",
+   "antes": "Anderson recebeu indicações para o Oscar de Melhor Diretor e o Globo de Ouro de Melhor Diretor em 80 Dias. Ele foi duas vezes indicado para o Prêmio Hugo de Melhor Apresentação Dramática (para Logan's Run e para a minissérie Ray Bradbury The Martian Chronicles), e para um Prêmio Directors Guild of America e a Palma de Ouro. Em 2012, ele recebeu o prêmio de Realização Vitalícia do Canadá.",
+   "depois": "Anderson foi indicado ao Oscar e ao Globo de Ouro de Melhor Diretor por A Volta ao Mundo em 80 Dias. Foi duas vezes indicado ao Prêmio Hugo de Melhor Apresentação Dramática (por Logan's Run e pela minissérie The Martian Chronicles, baseada em Ray Bradbury), além de um prêmio do Directors Guild of America e da Palma de Ouro. Em 2012, recebeu um prêmio canadense pelo conjunto da obra.",
+   "motivo": "regência; tradução literal"
+  },
+  {
+   "id": "michael-anderson",
+   "onde": "f/Obras notáveis",
+   "antes": "Os Busters de Barragem ao redor do mundo em 80 Dias Logan's Run",
+   "depois": "The Dam Busters, A Volta ao Mundo em 80 Dias, Logan's Run",
+   "motivo": "lista grudada; título literal"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/1",
+   "antes": "Moore seguiu e ganhou o Oscar de Melhor Documentário de 2002 para Bowling for Columbine",
+   "depois": "Em seguida, Moore ganhou o Oscar de Melhor Documentário de 2002 por Bowling for Columbine",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/1",
+   "antes": "que rendeu US$ 119.194.771 para se tornar o documentário de maior bilheteria nas bilheterias americanas de todos os tempos.",
+   "depois": "que arrecadou US$ 119.194.771 e se tornou o documentário de maior bilheteria de todos os tempos nos Estados Unidos.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/1",
+   "antes": "Seu documentário Sicko examina a saúde nos Estados Unidos",
+   "depois": "Seu documentário Sicko examina o sistema de saúde dos Estados Unidos",
+   "motivo": "sentido"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/1",
+   "antes": "Ele escreveu e estrelou na TV Nation, uma série de televisão satírica de revistas, e The Awful Truth, um programa satírico. Em 2018, ele lançou seu último filme, Fahrenheit 11/9,",
+   "depois": "Ele escreveu e apresentou TV Nation, série satírica de televisão em formato de revista, e The Awful Truth, outro programa satírico. Em 2018, lançou Fahrenheit 11/9,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/1",
+   "antes": "Planeta dos Humanos (2019)",
+   "depois": "Planet of the Humans (2019)",
+   "motivo": "título literal"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/2",
+   "antes": "presidentes Bill Clinton",
+   "depois": "os presidentes Bill Clinton",
+   "motivo": "artigo"
+  },
+  {
+   "id": "michael-moore",
+   "onde": "l/2",
+   "antes": "Alguns críticos de direita criticaram e rotularam Moore como \"propagandista\" e sua propaganda de filmes.",
+   "depois": "Alguns críticos de direita rotularam Moore de \"propagandista\" e seus filmes, de propaganda.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "michelle-yeoh",
+   "onde": "l/0",
+   "antes": "(Berlim, 6 de agosto de 1962)",
+   "depois": "(nascida em 6 de agosto de 1962)",
+   "motivo": "local de nascimento errado (ficha: Ipoh)"
+  },
+  {
+   "id": "michelle-yeoh",
+   "onde": "l/0",
+   "antes": "depois de estrelar em filmes de ação",
+   "depois": "depois de estrelar filmes de ação",
+   "motivo": "regência"
+  },
+  {
+   "id": "michelle-yeoh",
+   "onde": "l/0",
+   "antes": "Sim, Madame (1985), Magníficos Guerreiros (1987), Polícia História 3: Supercop (1992), O Trio Heroico e Tai Chi Master",
+   "depois": "Yes, Madam (1985), Magnificent Warriors (1987), Police Story 3: Supercop (1992), The Heroic Trio e Tai Chi Master",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "michelle-yeoh",
+   "onde": "l/2",
+   "antes": "Transformers: A Ascensão das Feras (2023)",
+   "depois": "Transformers: Rise of the Beasts (2023)",
+   "motivo": "título não confirmado"
+  },
+  {
+   "id": "michelle-yeoh",
+   "onde": "l/2",
+   "antes": "Ela já apareceu no filme de mistério A Assombração em Veneza (2023)",
+   "depois": "Também apareceu no filme de mistério A Haunting in Venice (2023)",
+   "motivo": "título literal; redação"
+  },
+  {
+   "id": "migration-period-art",
+   "onde": "t",
+   "antes": "Arte do Período de Migração",
+   "depois": "Arte do Período das Migrações",
+   "motivo": "forma usual"
+  },
+  {
+   "id": "migration-period-art",
+   "onde": "l/0",
+   "antes": "A arte do período da migração denota a arte dos povos germânicos durante o período da migração (c. 300 - 800). Inclui a arte da migração das tribos germânicas no continente",
+   "depois": "A arte do Período das Migrações designa a arte dos povos germânicos durante o Período das Migrações (c. 300 - 800). Inclui a arte das tribos germânicas em migração no continente",
+   "motivo": "forma usual; sentido"
+  },
+  {
+   "id": "migration-period-art",
+   "onde": "l/0",
+   "antes": "a arte do Período Migratório se desenvolveu",
+   "depois": "a arte do Período das Migrações se desenvolveu",
+   "motivo": "forma usual"
+  },
+  {
+   "id": "migration-period-art",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background"
+  },
+  {
+   "id": "migration-period-art",
+   "onde": "x/0/0",
+   "antes": "os anglos, saxões e jutas",
+   "depois": "os anglos, saxões e jutos",
+   "motivo": "grafia"
+  },
+  {
+   "id": "mildred-davis",
+   "onde": "l/0",
+   "antes": "(22 de fevereiro de 1901 18 de agosto de 1969)",
+   "depois": "(22 de fevereiro de 1901 – 18 de agosto de 1969)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "mildred-davis",
+   "onde": "l/0",
+   "antes": "das comédias silenciosas clássicas de Harold Lloyd e eventualmente se casou com ele.",
+   "depois": "das comédias mudas clássicas de Harold Lloyd e acabou se casando com ele.",
+   "motivo": "eventualmente; tradução literal"
+  },
+  {
+   "id": "mildred-davis",
+   "onde": "x/0/0",
+   "antes": "Midlred Davis era filha de Howard Beckett Davis, ela nasceu na Filadélfia, Pensilvânia, e estudou na Escola de Amigos na Filadélfia. Seu irmão mais novo, treze anos mais novo,",
+   "depois": "Filha de Howard Beckett Davis, Mildred Davis nasceu na Filadélfia, Pensilvânia, e estudou na Friends' School, escola quacre da cidade. Seu irmão, treze anos mais novo,",
+   "motivo": "grafia; sintaxe; repetição"
+  },
+  {
+   "id": "mildred-davis",
+   "onde": "x/1/0",
+   "antes": "e pouco depois se aposentou de atuar em filmes",
+   "depois": "e pouco depois deixou o cinema",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "mildred-davis",
+   "onde": "x/1/1",
+   "antes": "a quem eles renomearam Marjorie Elizabeth Lloyd",
+   "depois": "a quem deram o nome de Marjorie Elizabeth Lloyd",
+   "motivo": "redação"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "l/0",
+   "antes": "O filme tinha os títulos de trabalho na sua idade e maridos burros. Harry Langdon, Betty Blythe, Esther Muir e outros no elenco foram estrelas em filmes mudos.",
+   "depois": "Os títulos provisórios do filme eram At Your Age e Dummy Husbands. Harry Langdon, Betty Blythe, Esther Muir e outros do elenco tinham sido estrelas do cinema mudo.",
+   "motivo": "títulos traduzidos e minúsculos; base en"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "x/0/0",
+   "antes": "perdendo a festa surpresa lançada por sua esposa",
+   "depois": "perdendo a festa surpresa organizada por sua esposa",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "x/0/0",
+   "antes": "Ele tem que ter um manequim consertado.",
+   "depois": "Ele precisa mandar consertar um manequim.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "x/0/0",
+   "antes": "escoltando uma loira estranha",
+   "depois": "acompanhando uma loira desconhecida",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "x/1/0",
+   "antes": "Bob para Jane: \"Você tem lido muitas histórias de detetives.\" Ralph Byrd interpretou o detetive Dick Tracy, em quatro séries de filmes e dois filmes, de 1937 a 1947, e na televisão.",
+   "depois": "Bob para Jane: \"Você anda lendo histórias de detetive demais.\" (Ralph Byrd, que interpreta Bob, viveu o detetive Dick Tracy em quatro seriados de cinema e dois filmes, de 1937 a 1947, e também na televisão.)",
+   "motivo": "nota solta sem contexto; base en"
+  },
+  {
+   "id": "misbehaving-husbands",
+   "onde": "f/Elenco",
+   "antes": "Harry Langdon Betty Blythe Ralph Byrd Esther Muir",
+   "depois": "Harry Langdon, Betty Blythe, Ralph Byrd, Esther Muir",
+   "motivo": "lista grudada"
+  },
+  {
+   "id": "mitchell-lewis",
+   "onde": "l/0",
+   "antes": "cuja carreira como um jogador de contrato Metro-Goldwyn-Mayer englobava ambos os filmes mudos e de som.",
+   "depois": "cuja carreira como ator contratado da Metro-Goldwyn-Mayer abrangeu o cinema mudo e o sonoro.",
+   "motivo": "tradução literal (contract player)"
+  },
+  {
+   "id": "mitchell-lewis",
+   "onde": "l/1",
+   "antes": "o de Sheihk Ilderim em Ben Hur de 1925 na era silenciosa e Ernest Defarge em A Tale of Two Cities (1935) na era sonora,",
+   "depois": "o do xeque Ilderim em Ben-Hur (1925), na era muda, e o de Ernest Defarge em A Tale of Two Cities (1935), na era sonora,",
+   "motivo": "grafia; tradução literal"
+  },
+  {
+   "id": "mitchell-lewis",
+   "onde": "l/1",
+   "antes": "mas sua carreira diminuiria para pequenos papéis",
+   "depois": "mas a carreira acabou se reduzindo a pequenos papéis",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "mitchell-lewis",
+   "onde": "l/1",
+   "antes": "do conselho do Fundo de Alívio de Cinema, agora conhecido como o Fundo de Cinema e Televisão.",
+   "depois": "do conselho do Motion Picture Relief Fund, hoje Motion Picture & Television Fund.",
+   "motivo": "nome traduzido literalmente"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "l/0",
+   "antes": "do romance Moby-Dick de Herman Melville em 1851",
+   "depois": "do romance Moby-Dick (1851), de Herman Melville",
+   "motivo": "ambiguidade da data"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "l/0",
+   "antes": "com apresentações de apoio de James Robertson Justice, Harry Andrews, Bernard Miles, Noel Purcell e Orson Welles como o Padre Mapple.",
+   "depois": "tendo nos papéis coadjuvantes James Robertson Justice, Harry Andrews, Bernard Miles, Noel Purcell e Orson Welles, como o padre Mapple.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "l/1",
+   "antes": "Recebeu críticas positivas de críticos e audiências e foi um sucesso comercial.",
+   "depois": "Foi bem recebido pela crítica e pelo público e foi um sucesso comercial.",
+   "motivo": "falso cognato; repetição"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "l/1",
+   "antes": "no 9o Directors Guild",
+   "depois": "no 9º Directors Guild",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "x/0/0",
+   "antes": "Ray Bradbury informou John Huston que",
+   "depois": "Ray Bradbury contou a John Huston que",
+   "motivo": "regência"
+  },
+  {
+   "id": "moby-dick-2",
+   "onde": "f/País",
+   "antes": "Reino Unido Estados Unidos",
+   "depois": "Reino Unido, Estados Unidos",
+   "motivo": "lista grudada"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "marguerite-marsh",
+  "mari-blanchard",
+  "marian-marsh",
+  "marilyn-diptych",
+  "mariners-of-the-sky",
+  "marjorie-lord",
+  "mark-of-the-vampire",
+  "martin-garralaga",
+  "maxine-doyle",
+  "megaron",
+  "melbourne-macdowell",
+  "melody-ranch",
+  "melody-trail",
+  "melville-w-brown",
+  "memento-mori",
+  "mesa-of-lost-women",
+  "mexicali-rose",
+  "michael-anderson",
+  "michael-moore",
+  "michelle-yeoh",
+  "migration-period-art",
+  "mildred-davis",
+  "misbehaving-husbands",
+  "mitchell-lewis",
+  "moby-dick-2"
+ ]
+}

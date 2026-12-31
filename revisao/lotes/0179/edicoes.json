@@ -1,0 +1,935 @@
+{
+ "edicoes": [
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "l/0",
+   "antes": "Você é um Big Boy Now é um filme",
+   "depois": "*You're a Big Boy Now* é um filme",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "l/0",
+   "antes": "romance homônimo de David Beneditus de 1963",
+   "depois": "romance homônimo de 1963 de David Benedictus",
+   "motivo": "nome do autor (base: David Benedictus)"
+  },
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "l/0",
+   "antes": "Geraldine Page, sua esposa Rip Torn,",
+   "depois": "Geraldine Page, seu marido Rip Torn,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "l/0",
+   "antes": "Page foi indicada ao Oscar e Globo de Ouro por sua atuação, enquanto Hartman e o filme também foram indicados para o último.",
+   "depois": "Page foi indicada ao Oscar e ao Globo de Ouro por sua atuação; Hartman e o filme também foram indicados ao Globo de Ouro.",
+   "motivo": "clareza"
+  },
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "x/0/0",
+   "antes": "escalado como o colega de trabalho duplicous Raef Del Grado",
+   "depois": "escalado como o dissimulado colega de trabalho Raef Del Grado",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "you-re-a-big-boy-now",
+   "onde": "x/0/0",
+   "antes": "Coppola fez o filme por uma taxa de US $ 8.000 e com um orçamento de US $ 800.000 como seu projeto de tese para UCLA. O filme acabou ultrapassando o orçamento e custando quase US$ 1 milhão, o que não foi recuperado até ser vendido para a televisão.",
+   "depois": "Coppola fez o filme por um cachê de US$ 8.000 e com um orçamento de US$ 800.000, como seu trabalho de conclusão de curso na UCLA. O filme acabou estourando o orçamento e custou quase US$ 1 milhão, valor que só foi recuperado quando foi vendido para a televisão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "yukon-flight",
+   "onde": "x/0/0",
+   "antes": "suspeitam de assassinato porque acham o controle bloqueado",
+   "depois": "suspeitam de assassinato porque encontram os comandos travados",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "yukon-flight",
+   "onde": "x/0/0",
+   "antes": "relata que a superintendente dela está desaparecida. Quando ele é encontrado",
+   "depois": "relata que o superintendente de sua mina está desaparecido. Quando ele é encontrado",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "yukon-flight",
+   "onde": "x/1/0",
+   "antes": "Todas as fotos de Renfrew foram feitas a quilômetros do recinto protegido de palcos de som de Hollywood. Câmeras foram montadas onde havia madeira alta e lagos de montanha azuis profundos e sem guardas de porta de palco. Tirar fotos sob tais condições muitas vezes levava a situações incomuns. De acordo com um comunicado de imprensa (a ser tomado com um grão de sal), \"Na elaboração da última foto de Renfrew, Yukon Flight, a trupe Monogram teve que parar de trabalhar na imagem por vários dias para ajudar os guardas florestais a apagar um incêndio florestal. Então, alguns dias depois, James Newill salvou uma garotinha de se afogar.",
+   "depois": "Todos os filmes de Renfrew foram rodados longe dos estúdios fechados de Hollywood. As câmeras eram montadas entre matas altas e lagos de montanha de um azul profundo, sem porteiros de estúdio. Filmar nessas condições muitas vezes levava a situações incomuns. Segundo um comunicado de imprensa (que deve ser lido com reservas), \"durante a filmagem do último filme de Renfrew, Yukon Flight, a equipe da Monogram teve de parar o trabalho por vários dias para ajudar os guardas florestais a apagar um incêndio na mata. Então, alguns dias depois, James Newill salvou uma garotinha de se afogar.\"",
+   "motivo": "picture = filme; tradução literal"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "l/0",
+   "antes": "Zeuxis (de Heraclea) foi um artista grego do final do século V- início do século IV aC famoso",
+   "depois": "Zeuxis (de Heracleia) foi um pintor grego do final do século V e início do século IV a.C., famoso",
+   "motivo": "grafia, a.C."
+  },
+  {
+   "id": "zeuxis",
+   "onde": "l/1",
+   "antes": "com o artista Parrhasius para",
+   "depois": "com o pintor Parrásio para",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "l/1",
+   "antes": "Zeuxis, Timanthes e Parrhasius foram pintores da Escola Jônica de pintura. A Escola Jônica floresceu durante o século IV aC.",
+   "depois": "Zeuxis, Timantes e Parrásio foram pintores da Escola Jônica, que floresceu no século IV a.C.",
+   "motivo": "formas portuguesas, repetição"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "x/0/0",
+   "antes": "Zeuxis nasceu em Heraclea em 464 a.C., provavelmente Heraclea Lucania, na região atual de Basilicata, no \"bota\" sudeste da Itália. Ele pode ter estudado com Demófilo de Himera (Sicília), ou com Neseu de Thasos (uma ilha no norte do Mar Egeu), e / ou com o pintor grego Appollodorus.",
+   "depois": "Zeuxis nasceu em Heracleia em 464 a.C., provavelmente Heracleia Lucânia, na atual Basilicata, no sudeste da \"bota\" italiana. Ele pode ter estudado com Demófilo de Himera (Sicília), com Neseu de Tasos (uma ilha no norte do mar Egeu) ou com o pintor grego Apolodoro.",
+   "motivo": "formas portuguesas, \"e / ou\""
+  },
+  {
+   "id": "zeuxis",
+   "onde": "x/1/0",
+   "antes": "morreu rindo de uma foto de uma velha",
+   "depois": "morreu rindo de um retrato de uma velha",
+   "motivo": "foto -> retrato"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "f/Nascimento",
+   "antes": "c. 464 BCE",
+   "depois": "c. 464 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "f/Local de nascimento",
+   "antes": "Heraclea Lucania",
+   "depois": "Heracleia Lucânia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "zeuxis",
+   "onde": "f/Morte",
+   "antes": "c. 4th century BCE",
+   "depois": "c. século 4 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/0",
+   "antes": "Zhang Ziyi (nascido em 9",
+   "depois": "Zhang Ziyi (nascida em 9",
+   "motivo": "gênero"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/0",
+   "antes": "Nascido e criado em Pequim, Zhang foi admitido na",
+   "depois": "Nascida e criada em Pequim, Zhang foi admitida na",
+   "motivo": "gênero"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/0",
+   "antes": "filme de televisão Touching Starlight (1996). Depois de seu papel de destaque em The Road Home (1999), de Zhang Yimou, que ganhou sua Melhor Atriz no 23o Cem Flores Awards, ela ganhou fama internacional por sua atuação no filme de Ang Lee, Crouching Tiger, Hidden Dragon (2000).",
+   "depois": "filme de televisão *Touching Starlight* (1996). Depois de seu papel de destaque em *The Road Home* (1999), de Zhang Yimou, que lhe valeu o prêmio de Melhor Atriz no 23º Prêmio Cem Flores, ganhou fama internacional por sua atuação em *O Tigre e o Dragão* (2000), de Ang Lee.",
+   "motivo": "inglês solto, tradução literal"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/1",
+   "antes": "em Rush Hour 2 (2001), seguido por Memoirs of a Geisha (2005).",
+   "depois": "em *A Hora do Rush 2* (2001), seguido por *Memórias de uma Gueixa* (2005).",
+   "motivo": "inglês solto; títulos brasileiros"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/1",
+   "antes": "e Casa das Adagas Voadoras (2004)",
+   "depois": "e *O Clã das Adagas Voadoras* (2004)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/1",
+   "antes": "no 24o Hong Kong Film Awards, e em The Grandmaster (2013), pelo qual ela recebeu",
+   "depois": "no 24º Hong Kong Film Awards, e em *O Grande Mestre* (2013), pelo qual recebeu",
+   "motivo": "título brasileiro, ordinal"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/2",
+   "antes": "uma das quatro atrizes da China.",
+   "depois": "uma das \"Quatro Grandes Atrizes\" da China.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/2",
+   "antes": "ela ficou entre os 5 melhores da lista de 100 celebridades da Forbes China",
+   "depois": "ela ficou entre os 5 primeiros da lista das 100 celebridades da Forbes China",
+   "motivo": "clareza"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/2",
+   "antes": "no 11o Festival Internacional",
+   "depois": "no 11º Festival Internacional",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/2",
+   "antes": "Uma das atrizes asiáticas mais reconhecidas do mundo, a Time a chamou de",
+   "depois": "Uma das atrizes asiáticas mais reconhecidas do mundo, foi chamada pela Time de",
+   "motivo": "sujeito deslocado"
+  },
+  {
+   "id": "zhang-ziyi",
+   "onde": "l/2",
+   "antes": "a Ordem Cultural Francesa da Ordem das Artes e dos Letras. Em outubro de 2026, Zhang recebeu um professor honorário da Universidade",
+   "depois": "a Ordem das Artes e das Letras da França. Em outubro de 2026, Zhang recebeu o título de professora honorária da Universidade",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "12-to-the-moon",
+   "onde": "l/0",
+   "antes": "Em algumas áreas, ele tocava com 13 Fantasmas",
+   "depois": "Em algumas regiões, foi exibido com 13 Fantasmas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "12-to-the-moon",
+   "onde": "l/1",
+   "antes": "12 to the Moon foi publicado por Fred Gebhardt sob o pseudônimo Robert A. Wise e publicado em 1961.",
+   "depois": "Uma versão em romance de *12 to the Moon* foi escrita por Fred Gebhardt sob o pseudônimo Robert A. Wise e publicada em 1961.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "12-to-the-moon",
+   "onde": "x/0/0",
+   "antes": "acompanhados por uma pequena menagerie incluindo dois gatos",
+   "depois": "acompanhados por uma pequena coleção de animais, entre eles dois gatos",
+   "motivo": "inglês/francês solto"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/0",
+   "antes": "O Raft of the Medusa - originalmente intitulado Scène de Naufrage (cena de naufrágio) - é uma pintura a óleo de 1818-1919 pelo pintor romântico francês e litógrafo Théodore Géricault (1791-1824). Concluído quando o artista tinha 27 anos, o trabalho tornou-se",
+   "depois": "A Balsa da Medusa (originalmente intitulada Scène de Naufrage, \"cena de naufrágio\") é uma pintura a óleo de 1818–1819 do pintor e litógrafo romântico francês Théodore Géricault (1791–1824). Concluída quando o artista tinha 27 anos, a obra tornou-se",
+   "motivo": "inglês solto, data 1919 errada (ficha: 1818–1819), gênero"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/0",
+   "antes": "naufrágio da fragata naval francesa Méduse",
+   "depois": "naufrágio da fragata francesa Méduse",
+   "motivo": "redundância"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/0",
+   "antes": "Géricault escolheu este trabalho em larga escala para lançar sua carreira",
+   "depois": "Géricault escolheu esta obra de grandes dimensões para lançar sua carreira",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/1",
+   "antes": "De fato, uma dessas relações, um oficial naval e um proprietário de escravos, morreu",
+   "depois": "De fato, um desses parentes, oficial da Marinha e proprietário de escravos, morreu",
+   "motivo": "relations = parentes"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/3",
+   "antes": "Embora o Raft da Medusa retenha",
+   "depois": "Embora A Balsa da Medusa retenha",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "a-balsa-da-medusa-gericault",
+   "onde": "l/3",
+   "antes": "O Louvre adquiriu logo após a morte",
+   "depois": "O Louvre adquiriu a obra logo após a morte",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "a-batalha-de-argel-1966",
+   "onde": "l/0",
+   "antes": "co-escrito e dirigido",
+   "depois": "coescrito e dirigido",
+   "motivo": "grafia"
+  },
+  {
+   "id": "a-batalha-de-argel-1966",
+   "onde": "l/1",
+   "antes": "As ações deles foram atendidas por pára-quedistas franceses tentando recuperar território.",
+   "depois": "Suas ações foram combatidas por paraquedistas franceses que tentavam retomar o território.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-batalha-de-argel-1966",
+   "onde": "l/2",
+   "antes": "no 27o Festival de Veneza",
+   "depois": "no 27º Festival de Veneza",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "a-batalha-de-argel-1966",
+   "onde": "l/2",
+   "antes": "Grupos insurgentes e autoridades estaduais consideram isso um comentário importante sobre a guerra de guerrilha urbana. Na pesquisa Sight and Sounds 2022 dos melhores filmes de todos os tempos, ficou em 45o lugar na lista dos críticos e 22o na lista dos diretores.",
+   "depois": "Grupos insurgentes e autoridades de Estado consideram o filme uma reflexão importante sobre a guerrilha urbana. Na pesquisa de 2022 da revista Sight and Sound sobre os melhores filmes de todos os tempos, ficou em 45º lugar na lista dos críticos e em 22º na dos diretores.",
+   "motivo": "tradução literal, nome da revista, ordinais"
+  },
+  {
+   "id": "a-batalha-de-argel-1966",
+   "onde": "f/Idioma",
+   "antes": "Francês árabe",
+   "depois": "Francês, árabe",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "l/0",
+   "antes": "Um enterro em Ornans (também conhecido como um funeral em Ornans) é uma pintura de 1849-1850 por Gustave Courbet.",
+   "depois": "Um enterro em Ornans (também conhecido como Funeral em Ornans) é uma pintura de 1849–1850 de Gustave Courbet.",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "l/0",
+   "antes": "Trata um funeral ordinário, provincial, com realismo franco, e em grande escala",
+   "depois": "Retrata um funeral comum, provinciano, com realismo franco e numa grande escala",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "l/0",
+   "antes": "Está atualmente exibido no Musée d'Orsay em Paris, França. Foi submetido a tratamento de conservação",
+   "depois": "Está atualmente exposta no Musée d'Orsay, em Paris. Foi submetida a restauro",
+   "motivo": "gênero, redação"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background = contexto"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "x/0/0",
+   "antes": "O outro é xilogravuras dos anos 1830 e 40, como o Lembrança Mortuaire (1830), com uma cruz elevada e um grave escavador à esquerda,",
+   "depois": "O outro são xilogravuras das décadas de 1830 e 1840, como Souvenir Mortuaire (1830), com uma cruz erguida e um coveiro à esquerda,",
+   "motivo": "grave digger = coveiro; título misturado"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "x/0/0",
+   "antes": "avô de Courbet, que morreu um ano antes de criar a pintura.",
+   "depois": "avô de Courbet, que morreu um ano antes de o quadro ser feito.",
+   "motivo": "sujeito errado"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "x/0/0",
+   "antes": "e algumas das figuras em Enterro são ditos se assemelham a membros da família.",
+   "depois": "e diz-se que algumas das figuras do Enterro se parecem com membros dessa família.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "a-burial-at-ornans",
+   "onde": "x/0/0",
+   "antes": "e o povo de Ornans se apresentou como modelos.",
+   "depois": "e moradores de Ornans posaram como modelos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-date-with-judy",
+   "onde": "l/1",
+   "antes": "O filme apresenta a voz de Powell cantando soprano e também apresenta",
+   "depois": "O filme mostra Powell cantando como soprano e traz também",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-date-with-judy",
+   "onde": "x/1/0",
+   "antes": "Um encontro com Judy foi produzido",
+   "depois": "*A Date with Judy* foi produzido",
+   "motivo": "título traduzido inconsistente"
+  },
+  {
+   "id": "a-date-with-judy",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "release = lançamento"
+  },
+  {
+   "id": "a-date-with-judy",
+   "onde": "x/2/0",
+   "antes": "ganhando aluguel de US$ 3.431.000 nos Estados Unidos e Canadá e US$ 1.155 mil em outros lugares, resultando em um lucro",
+   "depois": "rendendo US$ 3.431.000 em receitas de distribuição nos Estados Unidos e no Canadá e US$ 1.155 mil em outros países, o que resultou em um lucro",
+   "motivo": "rentals = receitas de distribuição"
+  },
+  {
+   "id": "a-edward-sutherland",
+   "onde": "l/1",
+   "antes": "começando como um policial Keystone em Tillie's Punctured Romance (1914), que estrelou",
+   "depois": "começando como um dos Keystone Cops em *Tillie's Punctured Romance* (1914), estrelado por",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-edward-sutherland",
+   "onde": "x/0/0",
+   "antes": "em A Woman of Paris (1923)",
+   "depois": "em *A Woman of Paris* (1923)",
+   "motivo": "título"
+  },
+  {
+   "id": "a-edward-sutherland",
+   "onde": "x/1/0",
+   "antes": "Sutherland foi casada cinco vezes.",
+   "depois": "Sutherland foi casado cinco vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "a-edward-sutherland",
+   "onde": "x/1/0",
+   "antes": "no set de É o Velho Jogo do Exército, que ele dirigiu e que também co-estrelou sua tia Blanche Ring. Brooks e Sutherland não tiveram um casamento feliz, havia inúmeros relatos de ambos os lados da infidelidade.",
+   "depois": "no set de *It's the Old Army Game*, que ele dirigiu e no qual também atuava sua tia Blanche Ring. Brooks e Sutherland não tiveram um casamento feliz; houve inúmeros relatos de infidelidade de ambos os lados.",
+   "motivo": "título traduzido literalmente, sintaxe"
+  },
+  {
+   "id": "a-edward-sutherland",
+   "onde": "x/1/0",
+   "antes": "Sutherland viveu e era dono dos apartamentos Calypso",
+   "depois": "Sutherland morava nos apartamentos Calypso, dos quais era dono,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "a-funny-thing-happened-on-the-way-to-the-forum",
+   "onde": "l/0",
+   "antes": "Stephen Sondheim, e livro de Burt Shevelove",
+   "depois": "Stephen Sondheim e libreto de Burt Shevelove",
+   "motivo": "book = libreto"
+  },
+  {
+   "id": "a-funny-thing-happened-on-the-way-to-the-forum",
+   "onde": "l/0",
+   "antes": "e colaboradores regulares do Lester Michael Crawford, Michael Hordern e Roy Kinnear.",
+   "depois": "e os colaboradores habituais de Lester Michael Crawford, Michael Hordern e Roy Kinnear.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "a-funny-thing-happened-on-the-way-to-the-forum",
+   "onde": "l/1",
+   "antes": "do antigo dramaturgo romano Plautus (251-3 a.C.) - especificamente Pseudolus, Miles Gloriosus e Mostellaria -",
+   "depois": "do antigo dramaturgo romano Plauto, especificamente Pseudolus, Miles Gloriosus e Mostellaria,",
+   "motivo": "forma portuguesa; data truncada"
+  },
+  {
+   "id": "a-funny-thing-happened-on-the-way-to-the-forum",
+   "onde": "l/2",
+   "antes": "Foi indicado para Melhor Filme - Musical ou Comédia no 24o Globo de Ouro, enquanto Ken Thorne ganhou um Oscar de Melhor Música, Pontuação de Música, Adaptação ou Tratamento.",
+   "depois": "Foi indicado a Melhor Filme – Musical ou Comédia no 24º Globo de Ouro, e Ken Thorne ganhou o Oscar de Melhor Trilha Sonora Adaptada.",
+   "motivo": "nome da categoria traduzido literalmente"
+  },
+  {
+   "id": "a-funny-thing-happened-on-the-way-to-the-forum",
+   "onde": "f/Música",
+   "antes": "Stephen Sondheim (songs), Ken Thorne (adaptation)",
+   "depois": "Stephen Sondheim (canções), Ken Thorne (adaptação)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "a-guide-for-the-married-man",
+   "onde": "l/0",
+   "antes": "A canção-título, interpretada pelas Tartarugas,",
+   "depois": "A canção-título, interpretada pelo grupo The Turtles,",
+   "motivo": "nome de banda traduzido"
+  },
+  {
+   "id": "a-guide-for-the-married-man",
+   "onde": "x/0/0",
+   "antes": "um conselheiro de investimento bem sucedido no subúrbio",
+   "depois": "um bem-sucedido consultor de investimentos do subúrbio",
+   "motivo": "redação"
+  },
+  {
+   "id": "a-guide-for-the-married-man",
+   "onde": "x/0/0",
+   "antes": "O negócio dele está prosperando, usando uma secretária e uma piscina de oito digitadores.",
+   "depois": "Seu negócio prospera, com uma secretária e uma equipe de oito datilógrafas.",
+   "motivo": "typing pool = equipe de datilógrafas"
+  },
+  {
+   "id": "a-guide-for-the-married-man",
+   "onde": "x/1/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "release = lançamento"
+  },
+  {
+   "id": "a-guide-for-the-married-man",
+   "onde": "x/1/0",
+   "antes": "De acordo com registros da Fox, um guia para o homem casado precisava ganhar US$ 5.900.000 em aluguel para compensar, e ele retornou US$ 7.355.000, resultando em lucro.",
+   "depois": "De acordo com registros da Fox, *A Guide for the Married Man* precisava render US$ 5.900.000 em receitas de distribuição para se pagar e rendeu US$ 7.355.000, dando lucro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "l/0",
+   "antes": "Um Patch de Azul é um filme de drama americano de 1965 dirigido e escrito por Guy Green sobre a amizade entre um negro educado (interpretado por Sidney Poitier) e uma menina analfabeta, cega e branca de 18 anos",
+   "depois": "*A Patch of Blue* é um filme de drama americano de 1965 escrito e dirigido por Guy Green sobre a amizade entre um homem negro instruído (interpretado por Sidney Poitier) e uma jovem branca, cega e analfabeta de 18 anos",
+   "motivo": "título meio traduzido, educated = instruído"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "l/1",
+   "antes": "sua segunda vitória pelo prêmio, após sua vitória em 1959 por O Diário de Anne Frank.",
+   "depois": "seu segundo prêmio na categoria, depois do de 1959 por O Diário de Anne Frank.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "l/2",
+   "antes": "foi a decisão do diretor Guy Green que um patch de azul fosse filmado em preto e branco",
+   "depois": "foi decisão do diretor Guy Green que *A Patch of Blue* fosse filmado em preto e branco",
+   "motivo": "título"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "l/3",
+   "antes": "do livro de 1961, Be Ready with Bells and Drums, da autora",
+   "depois": "do livro de 1961 *Be Ready with Bells and Drums*, da autora",
+   "motivo": "título"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "l/4",
+   "antes": "o filme foi indicado para Oscar de Melhor Atriz em Um Papel Principal (Elizabeth Hartman), Melhor Decoração de Direção de Arte (Black-and-White) (George Davis, Urie McCleary, Henry Grace, Charles S. Thompson), Melhor Cinematografia (Black-and-White) e Melhor Música (Original Music Score). Hartman, de 22 anos, era a mais jovem indicada a Melhor Atriz, um recorde que ela tinha por 10 anos antes de Isabelle Adjani, de 20 anos, quebrar seu recorde em 1975.",
+   "depois": "o filme foi indicado ao Oscar de Melhor Atriz (Elizabeth Hartman), Melhor Direção de Arte em Preto e Branco (George Davis, Urie McCleary, Henry Grace, Charles S. Thompson), Melhor Fotografia em Preto e Branco e Melhor Trilha Sonora Original. Hartman, aos 22 anos, era a mais jovem indicada a Melhor Atriz, recorde que manteve por dez anos, até ser superada em 1975 por Isabelle Adjani, de 20 anos.",
+   "motivo": "inglês solto, categorias"
+  },
+  {
+   "id": "a-patch-of-blue",
+   "onde": "f/Elenco",
+   "antes": "Sidney PoitierShelley Winters",
+   "depois": "Sidney Poitier Shelley Winters",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "abd-al-samad",
+   "onde": "l/0",
+   "antes": "foi alegado por uma especialista líder, Barbara Brend,",
+   "depois": "foi defendido por uma especialista de destaque, Barbara Brend,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "abd-al-samad",
+   "onde": "x/0/0",
+   "antes": "As inscrições em Bl ou. 2265 estão",
+   "depois": "As inscrições do BL Or. 2265 estão",
+   "motivo": "sigla traduzida errado"
+  },
+  {
+   "id": "abd-al-samad",
+   "onde": "x/0/0",
+   "antes": "ambas cenas do pátio, e o de seu pai em uma, à qual Welch acrescenta mais duas miniaturas não-inscritos.",
+   "depois": "ambas cenas de corte, e o de seu pai em uma, à qual Welch acrescenta mais duas miniaturas sem inscrição.",
+   "motivo": "court = corte; concordância"
+  },
+  {
+   "id": "academy-of-athens-modern",
+   "onde": "x/0/0",
+   "antes": "De acordo com ele, a Academia",
+   "depois": "De acordo com ela, a Academia",
+   "motivo": "concordância"
+  },
+  {
+   "id": "academy-of-athens-modern",
+   "onde": "x/1/0",
+   "antes": "A Academia hoje, mantém",
+   "depois": "Hoje, a Academia mantém",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "academy-of-athens-modern",
+   "onde": "x/2/0",
+   "antes": "e do Conselho Internacional de Sindicatos Científicos (ICSU). Também participa do seguinte corpo: Todas as Academias Europeias (ALLEA),",
+   "depois": "e do Conselho Internacional de Uniões Científicas (ICSU). Também participa dos seguintes organismos: All European Academies (ALLEA),",
+   "motivo": "unions = uniões; body = organismo"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "t",
+   "antes": "Achaia (província romana)",
+   "depois": "Acaia (província romana)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/0",
+   "antes": "Achaia, às vezes escrito Achaea, era uma província",
+   "depois": "A Acaia era uma província",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/0",
+   "antes": "partes de Phthiotis, Aetolia e Phocis. No norte, fazia fronteira com as províncias de Epirus vetus e Macedônia.",
+   "depois": "partes da Ftiótida, da Etólia e da Fócida. Ao norte, fazia fronteira com as províncias do Epiro Antigo (Epirus Vetus) e da Macedônia.",
+   "motivo": "formas portuguesas"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/0",
+   "antes": "Lúcio Mumínio, que recebeu o sobrenome \"Acaicus\" ('conquistador de Achaia'). Inicialmente parte da província romana da Macedônia, foi feita em uma província separada por Augusto.",
+   "depois": "Lúcio Múmio, que recebeu o cognome \"Acaico\" ('conquistador da Acaia'). Inicialmente parte da província romana da Macedônia, foi transformada em província separada por Augusto.",
+   "motivo": "formas portuguesas, tradução literal"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/1",
+   "antes": "Achaia era uma província senatorial, livre de homens e legiões militares,",
+   "depois": "A Acaia era uma província senatorial, sem tropas nem legiões,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/1",
+   "antes": "Achaia estava entre",
+   "depois": "A Acaia estava entre",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/1",
+   "antes": "quando sofreu pela primeira vez invasões bárbaras",
+   "depois": "quando sofreu as primeiras invasões bárbaras",
+   "motivo": "redação"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "l/2",
+   "antes": "no tema de Hellas.",
+   "depois": "no tema da Hélade.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "achaia-roman-province",
+   "onde": "f/Capital",
+   "antes": "Corinth",
+   "depois": "Corinto",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "adolf-wolfli",
+   "onde": "l/0",
+   "antes": "associado com a Art Brut (ou seja, \"rough\" ou \"cru\") ou rótulo de arte de fora.",
+   "depois": "associado à art brut (isto é, arte \"bruta\" ou \"crua\") ou ao rótulo de arte outsider.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "adolf-wolfli",
+   "onde": "l/1",
+   "antes": "todos os quais ele meticulosamente numerado, datado e organizado em livros artesanais que consistem em aproximadamente",
+   "depois": "que ele numerou, datou e organizou meticulosamente em livros artesanais com aproximadamente",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "adolf-wolfli",
+   "onde": "x/0/h",
+   "antes": "Assalto sexual de crianças, prisão e hospitalização psiquiátrica",
+   "depois": "Abuso sexual de crianças, prisão e internação psiquiátrica",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "adolf-wolfli",
+   "onde": "f/Estilo",
+   "antes": "Vacui horroroso",
+   "depois": "Horror vacui",
+   "motivo": "expressão latina deturpada"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "l/0",
+   "antes": "(8 de dezembro de 18159 de fevereiro de 1905)",
+   "depois": "(8 de dezembro de 1815 – 9 de fevereiro de 1905)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "l/0",
+   "antes": "Primeiro conhecido como Adolph Menzel",
+   "depois": "Inicialmente conhecido como Adolph Menzel",
+   "motivo": "redação"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "l/1",
+   "antes": "poucas de suas principais pinturas deixaram a Alemanha, como muitos foram rapidamente adquiridos",
+   "depois": "poucas de suas principais pinturas deixaram a Alemanha, pois muitas foram rapidamente adquiridas",
+   "motivo": "as = pois; concordância"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "l/2",
+   "antes": "e foi, apesar de inúmeras amizades, por sua própria admissão separada dos outros. É provável que ele se sentisse socialmente afastado por razões físicas sozinho. Ele tinha uma cabeça grande, e ficava a cerca de 137 cm.",
+   "depois": "e, apesar de inúmeras amizades, era, como ele próprio admitia, distante dos outros. É provável que se sentisse socialmente isolado só por razões físicas: tinha a cabeça grande e media cerca de 1,37 m.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "x/0/h",
+   "antes": "Anos mais tarde.",
+   "depois": "Últimos anos",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "x/1/0",
+   "antes": "\"Adolph Menzel 1815-1805. Das Labyrinth",
+   "depois": "\"Adolph Menzel 1815–1905. Das Labyrinth",
+   "motivo": "data errada (morreu em 1905)"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "x/1/0",
+   "antes": "Kupferstichkabinett (Museu de Impressões e Desenhos), Staatliche Museen zu Berlin - Preußischer Kulturbesitz, 7 de fevereiro",
+   "depois": "Kupferstichkabinett (Gabinete de Gravuras e Desenhos), Staatliche Museen zu Berlin – Preußischer Kulturbesitz, 7 de fevereiro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "adolph-menzel",
+   "onde": "x/1/0",
+   "antes": "Kupferstichkabinett (Museu de Impressões e Desenhos), Staatliche Museen zu Berlin – Preußischer Kulturbesitz, 20 de setembro",
+   "depois": "Kupferstichkabinett (Gabinete de Gravuras e Desenhos), Staatliche Museen zu Berlin – Preußischer Kulturbesitz, 20 de setembro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "affair-in-reno",
+   "onde": "x/0/0",
+   "antes": "diz que é do Registro Reno e quer ter sua visão sobre o caso em torno de Gloria Del Monte",
+   "depois": "diz que é do jornal Reno Register e quer saber a versão dele sobre o caso envolvendo Gloria Del Monte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "affair-in-reno",
+   "onde": "x/0/0",
+   "antes": "empresário milionário JB Del Monte",
+   "depois": "o empresário milionário J. B. Del Monte",
+   "motivo": "redação"
+  },
+  {
+   "id": "affair-in-reno",
+   "onde": "x/1/0",
+   "antes": "\"uma aventura desigual da República\" que \"não tem muito no caminho dos valores de produção, mas compensa isso com ênfase na comédia,",
+   "depois": "\"uma aventura irregular da Republic\" que \"não tem grandes valores de produção, mas compensa isso com a ênfase na comédia,",
+   "motivo": "nome do estúdio, tradução literal"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/0",
+   "antes": "experiências afro-diasporicas",
+   "depois": "experiências afrodiaspóricas",
+   "motivo": "grafia"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/0",
+   "antes": "Enquanto o afrofuturismo é mais comumente associado",
+   "depois": "Embora o afrofuturismo seja mais comumente associado",
+   "motivo": "while = embora"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/2",
+   "antes": "Ytasha L. Womack, escritora de Afrofuturismo: O Mundo da Ficção Científica Negra e da Cultura da Fantasia, define-o",
+   "depois": "Ytasha L. Womack, autora de *Afrofuturism: The World of Black Sci-Fi and Fantasy Culture*, define-o",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/2",
+   "antes": "Ela também segue com uma citação da curadora Ingrid LaFleur,",
+   "depois": "Ela cita também a curadora Ingrid LaFleur,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/2",
+   "antes": "Outros disseram que o gênero",
+   "depois": "Outros afirmam que o gênero",
+   "motivo": "redação"
+  },
+  {
+   "id": "afrofuturism",
+   "onde": "l/3",
+   "antes": "os mitos explicitamente extraterrestres do Parlamento-Funkadelic; Terra, Vento e Fogo com seu simbolismo afrocêntrico evidente, trajes de desempenho ousado e visões esperançosas da soberania negra; A tripulação de Jonzun,",
+   "depois": "os mitos explicitamente extraterrestres do Parliament-Funkadelic; o Earth, Wind & Fire, com seu evidente simbolismo afrocêntrico, figurinos de palco ousados e visões esperançosas da soberania negra; o Jonzun Crew,",
+   "motivo": "nomes de bandas traduzidos"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/0",
+   "antes": "a agoge (em grego ático, ou, em grego dórico) era o pré-requisito do programa de treinamento para o status de espartiato (cidadão). Os rapazes da classe esparcial entravam",
+   "depois": "a agoge era o programa de treinamento exigido para obter o status de espartiata (cidadão). Os rapazes da classe espartiata entravam",
+   "motivo": "resto de grego apagado; grafia"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/0",
+   "antes": "Era considerado violento pelos padrões do dia, e às vezes era fatal. Aqueles que sobreviveram até a fase final (e por volta dos 18 aos 19 anos) teriam a chance de serem selecionados para a Cripta.",
+   "depois": "Era considerada violenta pelos padrões da época, e às vezes era fatal. Os que chegavam à fase final (por volta dos 18 ou 19 anos) tinham a chance de ser selecionados para a Criptia.",
+   "motivo": "concordância, Krypteia = Criptia"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/1",
+   "antes": "O grupo foi dividido em três faixas etárias: paides, paidiskoi e hēbōntes, correspondendo aproximadamente a meninos (72), adolescentes (1220) e homens jovens (2030). Os meninos deliberadamente privados de comida, sono e abrigo. Envolveu cultivar",
+   "depois": "A agoge era dividida em três faixas etárias: paides, paidiskoi e hēbōntes, correspondendo aproximadamente a meninos (7–12 anos), adolescentes (12–20) e homens jovens (20–30). A agoge privava deliberadamente os meninos de comida, sono e abrigo. Envolvia cultivar",
+   "motivo": "faixas etárias grudadas (base: 7–12, 12–20, 20–30); frase sem verbo"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/1",
+   "antes": "Parece ter havido uma batida ritual. Foi intensamente competitivo, e os meninos foram encorajados a usar a violência uns contra os outros; Pelo relato de Plutarco, isso incluiu violência sexual por parte de hēbōntes contra paga, enquanto Xenofonte diz que as relações foram amplamente, mas erroneamente consideradas sexuais. Os participantes eram obrigados a viver em campo aberto ou em casernas, e eram impedidos de contato com famílias de nascimento ou esposas.",
+   "depois": "Parece ter havido espancamentos rituais. Era intensamente competitiva, e os meninos eram encorajados a usar a violência uns contra os outros; pelo relato de Plutarco, isso incluía violência sexual dos hēbōntes contra os paides, enquanto Xenofonte diz que essas relações eram amplamente, mas erroneamente, consideradas sexuais. Os participantes eram obrigados a viver ao ar livre ou em casernas, e eram impedidos de ter contato com a família de origem ou com as esposas.",
+   "motivo": "beating = espancamento; paga -> paides (base)"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/2",
+   "antes": "Os participantes eram filhos de espartatos e mães da classe espartiate",
+   "depois": "Os participantes eram filhos de espartiatas e de mães da classe espartiata",
+   "motivo": "grafia"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/2",
+   "antes": "As meninas da classe esparcial (que não podiam",
+   "depois": "As meninas da classe espartiata (que não podiam",
+   "motivo": "grafia"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/2",
+   "antes": "Helots (escravos), mothax (não-cidadãos livres, que se pensa serem filhos de estupro escravo por espartatos) e outros meninos nascidos livres que não tinham dois pais da classe esparcial também foram excluídos. Os filhos primogênitos das casas governantes, Eurypontid e Agiad, foram isentos; alguns trophimoi (metics muito bem conectados ou perioeci) participaram por permissão especial, assim como os syntrophoi (filhos de mães helot adotadas por espartiates).",
+   "depois": "Os hilotas (escravos), os mothakes (não cidadãos livres, que se pensa serem filhos de escravas violentadas por espartiatas) e outros meninos nascidos livres que não tinham pai e mãe da classe espartiata também eram excluídos. Os primogênitos das casas reais, a dos Euripôntidas e a dos Ágidas, eram isentos; alguns trophimoi (metecos ou periecos muito bem relacionados) participavam por permissão especial, assim como os syntrophoi (filhos de mães hilotas adotados por espartiatas).",
+   "motivo": "formas portuguesas, grafia"
+  },
+  {
+   "id": "agoge",
+   "onde": "l/3",
+   "antes": "A palavra tinha vários significados em grego antigo e vem do verbo (liderar). Não há evidência de que tenha sido usado para se referir ao sistema de educação esparcial até o século III a.C., mas foi usado frequentemente antes disso para significar treinamento, orientação ou disciplina. Fontes não estão claras sobre as origens exatas do. De acordo com Xenofonte, foi introduzido pelo semi-mítico legislador espartano Lycurgus, e estudiosos modernos dataram seu início do século VII ou VI aC. Independentemente disso, a estrutura e o conteúdo do que mudou ao longo do tempo, como a prática caiu em favor e fora de favor durante todo o período helenístico.",
+   "depois": "A palavra tinha vários significados em grego antigo e vem do verbo ágō (conduzir). Não há evidência de que tenha sido usada para designar o sistema de educação espartano antes do século III a.C., mas antes disso era usada com frequência no sentido de treinamento, orientação ou disciplina. As fontes não são claras sobre as origens exatas da agoge. Segundo Xenofonte, ela foi introduzida pelo semimítico legislador espartano Licurgo, e estudiosos modernos dataram seu início do século VII ou VI a.C. De todo modo, a estrutura e o conteúdo da agoge mudaram ao longo do tempo, e a prática ora ganhou, ora perdeu prestígio ao longo do período helenístico.",
+   "motivo": "palavras gregas apagadas (base: agōgē, ágō); Licurgo; a.C."
+  },
+  {
+   "id": "albert-parker",
+   "onde": "l/0",
+   "antes": "também abriu um escritório de agência de atores",
+   "depois": "também abriu uma agência de atores",
+   "motivo": "redundância"
+  },
+  {
+   "id": "albert-russell",
+   "onde": "l/0",
+   "antes": "ator americano da era silenciosa",
+   "depois": "ator americano da era do cinema mudo",
+   "motivo": "silent era = cinema mudo"
+  },
+  {
+   "id": "albert-russell",
+   "onde": "l/1",
+   "antes": "Ele nasceu em Nova York, Nova York, e morreu de pneumonia em Los Angeles, Califórnia. Seu irmão era o ator William Russell, que morreu duas semanas antes de pneumonia.",
+   "depois": "Ele nasceu em Nova York e morreu de pneumonia em Los Angeles, Califórnia. Seu irmão, o ator William Russell, morrera de pneumonia duas semanas antes.",
+   "motivo": "sintaxe ambígua"
+  },
+  {
+   "id": "albert-russell",
+   "onde": "f/Local de nascimento",
+   "antes": "Nova York, Nova York, EUA",
+   "depois": "Nova York, EUA",
+   "motivo": "redundância"
+  },
+  {
+   "id": "albert-russell",
+   "onde": "f/Cônjuge",
+   "antes": "Vola Vale (m.1918–div.1926)",
+   "depois": "Vola Vale (casados em 1918, divorciados em 1926)",
+   "motivo": "abreviaturas em inglês"
+  },
+  {
+   "id": "albert-s-rogell",
+   "onde": "x/0/0",
+   "antes": "Em 1923, ele se mudou para dirigir com a maior ameaça.",
+   "depois": "Em 1923, estreou como diretor com *The Greatest Menace*.",
+   "motivo": "título traduzido como frase (base)"
+  },
+  {
+   "id": "albert-uderzo",
+   "onde": "l/0",
+   "antes": "Ele é mais conhecido como o co-criador",
+   "depois": "Ele é mais conhecido como o cocriador",
+   "motivo": "grafia"
+  },
+  {
+   "id": "albert-uderzo",
+   "onde": "l/0",
+   "antes": "outros quadrinhos como Oumpah-pah",
+   "depois": "outros quadrinhos, como Oumpah-pah",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "albert-uderzo",
+   "onde": "x/0/0",
+   "antes": "Eles se mudaram da Itália para a França com seus dois filhos, primeiro se estabeleceram em Chauny no departamento de Aisne. Eles mudam de local regularmente.",
+   "depois": "Mudaram-se da Itália para a França com os dois filhos e se estabeleceram primeiro em Chauny, no departamento de Aisne. Mudavam de cidade com frequência.",
+   "motivo": "sintaxe, tempo verbal"
+  },
+  {
+   "id": "albert-uderzo",
+   "onde": "x/0/0",
+   "antes": "porque o registrador entendeu mal o sotaque",
+   "depois": "porque o funcionário do registro civil entendeu mal o sotaque",
+   "motivo": "registrar = escrivão"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "you-re-a-big-boy-now",
+  "yukon-flight",
+  "zeuxis",
+  "zhang-ziyi",
+  "12-to-the-moon",
+  "a-balsa-da-medusa-gericault",
+  "a-batalha-de-argel-1966",
+  "a-burial-at-ornans",
+  "a-date-with-judy",
+  "a-edward-sutherland",
+  "a-funny-thing-happened-on-the-way-to-the-forum",
+  "a-guide-for-the-married-man",
+  "a-patch-of-blue",
+  "abd-al-samad",
+  "academy-of-athens-modern",
+  "achaia-roman-province",
+  "adolf-wolfli",
+  "adolph-menzel",
+  "affair-in-reno",
+  "afrofuturism",
+  "agoge",
+  "albert-parker",
+  "albert-russell",
+  "albert-s-rogell",
+  "albert-uderzo"
+ ]
+}
