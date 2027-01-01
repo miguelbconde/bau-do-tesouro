@@ -1,0 +1,1104 @@
+{
+ "edicoes": [
+  {
+   "id": "joan-perry",
+   "onde": "x/1/0",
+   "antes": "Perry ganhou experiência de atuação precoce participando de peças de classe em Tampa, Flórida.",
+   "depois": "Perry começou a atuar cedo, em peças escolares em Tampa, Flórida.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-perry",
+   "onde": "x/1/0",
+   "antes": "ela co-estrelou com atores",
+   "depois": "ela contracenou com atores",
+   "motivo": "redação"
+  },
+  {
+   "id": "joan-perry",
+   "onde": "x/1/1",
+   "antes": "Após sua licença de Columbia no início dos anos 1940, ela foi para a Warner Bros.; seus filmes incluíam Esquadrão Internacional (1941) e Nove Vidas Não São Suficientes (1941).",
+   "depois": "Depois de deixar a Columbia, no início dos anos 1940, ela foi para a Warner Bros.; entre seus filmes ali estão *International Squadron* (1941) e *Nine Lives Are Not Enough* (1941).",
+   "motivo": "falso sentido; títulos traduzidos literalmente"
+  },
+  {
+   "id": "joan-perry",
+   "onde": "x/2/0",
+   "antes": "Perry foi casado três vezes.",
+   "depois": "Perry foi casada três vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "joan-perry",
+   "onde": "x/2/0",
+   "antes": "Eles permaneceram casados até sua morte em 1958.",
+   "depois": "Eles permaneceram casados até a morte dele, em 1958.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "joan-perry",
+   "onde": "x/2/1",
+   "antes": "Joan pediu Hunter, mas apesar de sua profunda conexão, ele recusou,",
+   "depois": "Joan pediu Hunter em casamento, mas, apesar da forte ligação entre os dois, ele recusou,",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/0",
+   "antes": "(Londres, 28 de outubro de 1974)",
+   "depois": "(San Juan, Porto Rico, 28 de outubro de 1974)",
+   "motivo": "local de nascimento errado (ficha/base: San Juan)"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/0",
+   "antes": "Amplamente descrito como um dos atores proeminentes de sua geração",
+   "depois": "Amplamente descrito como um dos atores mais destacados de sua geração",
+   "motivo": "redação"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/0",
+   "antes": "ele recebeu vários elogios, incluindo um Oscar, um Prêmio de Ator,",
+   "depois": "ele recebeu vários prêmios, entre eles um Oscar, um Actor Award (prêmio do Sindicato dos Atores),",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/1",
+   "antes": "no início dos anos 80",
+   "depois": "no início dos anos 1980",
+   "motivo": "padronização"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/1",
+   "antes": "um nome que ele mesmo deu. Ele pegou de volta seu nome de nascimento no início dos anos 90",
+   "depois": "um nome que ele mesmo escolheu. Voltou a usar seu nome de batismo no início dos anos 1990",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/1",
+   "antes": "por sua interpretação de Commodus",
+   "depois": "por sua interpretação de Cômodo",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/1",
+   "antes": "na biopic Walk the Line",
+   "depois": "na cinebiografia Walk the Line",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/2",
+   "antes": "ganhando a Copa Volpi de Melhor Ator e ganhando sua terceira indicação ao Oscar",
+   "depois": "ganhando a Copa Volpi de Melhor Ator e recebendo sua terceira indicação ao Oscar",
+   "motivo": "repetição"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/2",
+   "antes": "na sátira do crime Inherent Vice (2014), e ganhou o Prêmio Festival de Cannes de Melhor Ator",
+   "depois": "na sátira policial Inherent Vice (2014), e ganhou o prêmio de Melhor Ator do Festival de Cannes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/2",
+   "antes": "Por sua atuação como personagem titular de Coringa (2019)",
+   "depois": "Por sua atuação no papel-título de Coringa (2019)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/3",
+   "antes": "Fora de ação, Phoenix é uma ativista dos direitos dos animais.",
+   "depois": "Fora das telas, Phoenix é ativista dos direitos dos animais.",
+   "motivo": "tradução literal; gênero"
+  },
+  {
+   "id": "joe-de-grasse",
+   "onde": "x/0/0",
+   "antes": "Joseph De Grasse estudou e era um graduado de contabilidade de primeira classe e começou sua carreira como jornalista",
+   "depois": "Joseph De Grasse formou-se com distinção em contabilidade e começou a carreira como jornalista",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joe-de-grasse",
+   "onde": "x/0/0",
+   "antes": "embora ele aparecesse como ator em 13 filmes, e escrevesse dois roteiros, seu verdadeiro interesse era dirigir.",
+   "depois": "embora tenha atuado em 13 filmes e escrito dois roteiros, seu verdadeiro interesse era dirigir.",
+   "motivo": "redação"
+  },
+  {
+   "id": "joe-de-grasse",
+   "onde": "x/1/0",
+   "antes": "Os três rolos sobreviventes do filme Triumph de De Grasse foram restaurados",
+   "depois": "Os três rolos que restam do filme *Triumph*, de De Grasse, foram restaurados",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-h-collins",
+   "onde": "l/0",
+   "antes": "escreveu o cenário para mais de uma dúzia de longas. Seu filme de 1917, A Garota Sem Alma, foi",
+   "depois": "escreveu o roteiro de mais de uma dúzia de longas. Seu filme de 1917 *The Girl Without a Soul* foi",
+   "motivo": "falso cognato; título traduzido literalmente"
+  },
+  {
+   "id": "john-hubbard",
+   "onde": "x/0/1",
+   "antes": "Em 1939, Hal Roach assinou com John Hubbard (sob seu nome próprio)",
+   "depois": "Em 1939, Hal Roach contratou John Hubbard (com seu nome verdadeiro)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-hubbard",
+   "onde": "x/0/1",
+   "antes": "Roach viu algo em Hubbard, cujas características bonitas se entregaram a papéis românticos enquanto suas habilidades de diálogo lhe permitiam fazer comédia de farsa. Ele foi apresentado em The Housekeeper's Daughter (1939) e Turnabout (1940), mas quando Roach abandonou os recursos completos para longas-metragens mais curtas, Hubbard encontrou papéis em outros lugares.",
+   "depois": "Roach viu algo em Hubbard, cujos traços bonitos se prestavam a papéis românticos, enquanto seu jeito com o diálogo lhe permitia fazer farsas. Ele teve papéis de destaque em The Housekeeper's Daughter (1939) e Turnabout (1940), mas, quando Roach trocou os longas-metragens por filmes mais curtos, Hubbard foi buscar papéis em outros estúdios.",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "john-hubbard",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "john-hubbard",
+   "onde": "x/1/0",
+   "antes": "em uma casa convalescente em Camarillo",
+   "depois": "em uma casa de repouso em Camarillo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/0",
+   "antes": "João V Paleólogo ou Paleólogo (18",
+   "depois": "João V Paleólogo (18",
+   "motivo": "repetição"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/0",
+   "antes": "para os turcos otomanos, que se elevou como o poder dominante da região.",
+   "depois": "para os turcos otomanos, que se firmaram como a potência dominante da região.",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/1",
+   "antes": "que pecou as jóias da coroa para Veneza, a fim de arrecadar fundos.",
+   "depois": "que empenhou as joias da coroa a Veneza para arrecadar fundos.",
+   "motivo": "erro de tradução (pawned)"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/1",
+   "antes": "contra o filho de João VI, Mateus, e seus turcos otomanos alistados.",
+   "depois": "contra o filho de João VI, Mateus, e os turcos otomanos que este recrutara.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/2",
+   "antes": "O intrigante político continuou a atormentar seu reinado tardio; João foi duas vezes usurpado do trono,",
+   "depois": "As intrigas políticas continuaram a atormentar o fim de seu reinado; João foi destronado duas vezes,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "l/2",
+   "antes": "seu filho mais novo Theodore governou",
+   "depois": "seu filho mais novo, Teodoro, governou",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "f/Morte",
+   "antes": "16 de fevereiro de 1391 (aged 58)",
+   "depois": "16 de fevereiro de 1391",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "f/Local de nascimento",
+   "antes": "Didymoteicho",
+   "depois": "Didimoteico",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "john-v-palaiologos",
+   "onde": "f/Cônjuge",
+   "antes": "Helena Kantakouzene",
+   "depois": "Helena Cantacuzena",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "l/0",
+   "antes": "durante a era silenciosa.",
+   "depois": "da era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "x/0/0",
+   "antes": "ajudando o diretor Lucius J. Henderson",
+   "depois": "como assistente do diretor Lucius J. Henderson",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "x/0/0",
+   "antes": "Ele trabalhou brevemente para Solax Studios, formou a curta duração Ryno Film Company",
+   "depois": "Ele trabalhou brevemente para os Solax Studios, fundou a efêmera Ryno Film Company",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "x/0/0",
+   "antes": "ele se juntou ao pessoal de D. W. Griffith",
+   "depois": "ele entrou para a equipe de D. W. Griffith",
+   "motivo": "redação"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "x/0/0",
+   "antes": "(1914-196)",
+   "depois": "(1914–1916)",
+   "motivo": "data truncada (base: 1914–16)"
+  },
+  {
+   "id": "joseph-pevney",
+   "onde": "x/0/0",
+   "antes": "fez sua estréia em vaudeville como um menino soprano",
+   "depois": "estreou no vaudeville como menino soprano",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "joseph-pevney",
+   "onde": "x/0/0",
+   "antes": "Uma curta carreira como ator de cinema seguiu, sua aparição mais significativa sendo no clássico filme de boxe",
+   "depois": "Seguiu-se uma curta carreira como ator de cinema, com destaque para o clássico filme de boxe",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joseph-pevney",
+   "onde": "x/0/0",
+   "antes": "ele serviu no Corpo de Sinais na Segunda Guerra Mundial, então fez mais tempo no palco.",
+   "depois": "ele serviu no Corpo de Comunicações do Exército na Segunda Guerra Mundial e depois voltou a trabalhar no teatro.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joseph-pevney",
+   "onde": "f/Cônjuge",
+   "antes": "Mitzi Green Philippa Hilber Margo Yvette Collins",
+   "depois": "Mitzi Green, Philippa Hilber, Margo Yvette Collins",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "joseph-w-girard",
+   "onde": "l/1",
+   "antes": "e acabou vendendo sua parte da gráfica e focado em atuar.",
+   "depois": "e acabou vendendo sua parte da gráfica para se dedicar à atuação.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "joseph-w-girard",
+   "onde": "l/2",
+   "antes": "da Companhia Corse Payton Stock em Nova York",
+   "depois": "da companhia de repertório de Corse Payton em Nova York",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "l/0",
+   "antes": "principalmente durante a era silenciosa.",
+   "depois": "sobretudo na era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "x/0/0",
+   "antes": "O divórcio dos pais em 1916 incluiu negociações sobre a renda do palco.",
+   "depois": "O divórcio dos pais, em 1916, incluiu negociações sobre os ganhos dela no palco.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "x/1/0",
+   "antes": "a maioria dos ocidentais silenciosos, começando com A Voz no Fio em 1917. Depois de sua última foto em 1932,",
+   "depois": "a maioria faroestes mudos, a começar por *The Voice on the Wire*, em 1917. Depois de seu último filme, em 1932,",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "x/2/0",
+   "antes": "O casamento de Hill com a estrela ocidental Jack Perrin foi anunciado em 1920, eles se divorciaram em 1937.",
+   "depois": "O casamento de Hill com o astro de faroeste Jack Perrin foi anunciado em 1920; eles se divorciaram em 1937.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "x/2/0",
+   "antes": "ele mudou seu nome para \"Jack Valentine Brown\" quando ele foi naturalizado em 1942.",
+   "depois": "ele mudou o nome para \"Jack Valentine Brown\" ao se naturalizar, em 1942.",
+   "motivo": "redação"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "x/2/0",
+   "antes": "com uma lápide marcada \"Josephine Hill Brown\".",
+   "depois": "sob uma lápide com o nome \"Josephine Hill Brown\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "josephine-hill",
+   "onde": "f/Cônjuge",
+   "antes": "Jack Perrin Jack Valentine Brown",
+   "depois": "Jack Perrin, Jack Valentine Brown",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "josie-sedgwick",
+   "onde": "l/1",
+   "antes": "o ator/diretor Edward Sedgwick",
+   "depois": "o ator e diretor Edward Sedgwick",
+   "motivo": "redação"
+  },
+  {
+   "id": "josie-sedgwick",
+   "onde": "f/Conhecido por",
+   "antes": "O Chefe dos preguiçosos Y, Demolidor Jack, Vida Selvagem",
+   "depois": "*The Boss of the Lazy Y*, *Daredevil Jack*, *Wild Life*",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "l/0",
+   "antes": "Viagem ao Sétimo Planeta é um filme",
+   "depois": "*Journey to the Seventh Planet* é um filme",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "l/1",
+   "antes": "As ideias do filme de astronautas explorando o espaço exterior apenas para confrontar suas paisagens mentais internas e memórias precedem o filme Solaris de 1972 com tema semelhante por uma década completa (embora o romance Solaris tenha sido publicado um ano antes deste filme). O filme também lembra o conto de Ray Bradbury de 1948 \"Marte é o Céu!\"",
+   "depois": "A ideia de astronautas que exploram o espaço apenas para enfrentar as próprias paisagens mentais e memórias antecipa em uma década o filme *Solaris* (1972), de tema semelhante (embora o romance *Solaris* tenha sido publicado um ano antes deste filme). O filme também lembra o conto \"Mars Is Heaven!\" (1948), de Ray Bradbury,",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "x/0/0",
+   "antes": "Eles acordam com segurança, mas notam",
+   "depois": "Eles voltam a si sem danos, mas notam",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "x/0/0",
+   "antes": "Ao desembarcar, a tripulação encontra uma terra florestada estranhamente como a Terra,",
+   "depois": "Ao pousar, a tripulação encontra uma paisagem de florestas estranhamente parecida com a da Terra,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "x/0/0",
+   "antes": "Um dos tripulantes empurra o braço para a barreira, só para que ele fique congelado.",
+   "depois": "Um dos tripulantes enfia o braço na barreira, e o braço fica congelado.",
+   "motivo": "sentido"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "f/Roteiro",
+   "antes": "Ib Melchior Sidney W. Pink",
+   "depois": "Ib Melchior, Sidney W. Pink",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "f/Elenco",
+   "antes": "John Agar Greta Thyssen Carl Ottosen Ove Sprogøe Ann Smyrner Mimi Heinrich",
+   "depois": "John Agar, Greta Thyssen, Carl Ottosen, Ove Sprogøe, Ann Smyrner, Mimi Heinrich",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "f/Música",
+   "antes": "Ib Glindemann Ronald Stein",
+   "depois": "Ib Glindemann, Ronald Stein",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "f/País",
+   "antes": "Dinamarca Estados Unidos",
+   "depois": "Dinamarca, Estados Unidos",
+   "motivo": "grudado"
+  },
+  {
+   "id": "journey-to-the-seventh-planet",
+   "onde": "f/Idioma",
+   "antes": "Inglês dinamarquês",
+   "depois": "Inglês, dinamarquês",
+   "motivo": "grudado"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "l/0",
+   "antes": "(São Paulo, 25 de outubro de 1857 7 de dezembro de 1899) foi um pintor filipino, escultor e ativista político",
+   "depois": "(Badoc, 25 de outubro de 1857 – Hong Kong, 7 de dezembro de 1899) foi um pintor, escultor e ativista político filipino",
+   "motivo": "local errado e datas grudadas (ficha: Badoc, Hong Kong)"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "l/1",
+   "antes": "juntamente com a vitória de prata do pintor filipino Félix Ressurrección Hidalgo, levou a uma celebração que foi um destaque significativo nas memórias dos membros do Movimento Propaganda, com os companheiros Ilustrados brindando a boa saúde dos dois pintores e a irmandade entre Espanha e Filipinas.",
+   "depois": "junto com a medalha de prata do pintor filipino Félix Resurrección Hidalgo, motivou uma celebração que ficou marcada nas memórias dos membros do Movimento de Propaganda, em que os ilustrados brindaram à saúde dos dois pintores e à fraternidade entre Espanha e Filipinas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "l/2",
+   "antes": "Bem considerado pelo trabalho feito na forma de academias europeias de seu tempo, Luna pintou cenas literárias e históricas, algumas com um sublinhado de comentário político.",
+   "depois": "Apreciado por obras feitas ao modo das academias europeias de seu tempo, Luna pintou cenas literárias e históricas, algumas com um fundo de comentário político.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "x/0/0",
+   "antes": "Nascida na cidade de Badoc, Ilocos Norte, no norte das Filipinas, Luna foi a terceira entre as sete crianças de",
+   "depois": "Nascido na cidade de Badoc, Ilocos Norte, no norte das Filipinas, Luna foi o terceiro dos sete filhos de",
+   "motivo": "gênero"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "x/1/h",
+   "antes": "Viajar para o exterior",
+   "depois": "Viagem à Europa",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "juan-luna",
+   "onde": "x/1/0",
+   "antes": "onde Manuel estudou música e pintura de Juan.",
+   "depois": "onde Manuel estudou música e Juan, pintura.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "judith-allen",
+   "onde": "x/1/0",
+   "antes": "Casou-se com boxeador irlandês, lutador profissional, ator e tenor Jack Doyle",
+   "depois": "Casou-se com o boxeador, lutador profissional, ator e tenor irlandês Jack Doyle",
+   "motivo": "redação"
+  },
+  {
+   "id": "judith-allen",
+   "onde": "x/1/0",
+   "antes": "Ela entrou com um processo de US$ 2 milhões contra a herdeira Dodge que ela disse que estava tentando roubar Doyle.",
+   "depois": "Ela moveu um processo de US$ 2 milhões contra uma herdeira da família Dodge que, segundo ela, tentava lhe roubar Doyle.",
+   "motivo": "redação"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/0",
+   "antes": "conhecida por suas grandes obras de instalação de arte colaborativa sobre imagens de nascimento e criação,",
+   "depois": "conhecida por suas grandes instalações colaborativas com imagens de nascimento e criação,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/0",
+   "antes": "Durante a década de 1970, Chicago fundou o primeiro programa de arte feminista nos Estados Unidos na Universidade Estadual da Califórnia, Fresno, que atuou como um catalisador para a arte feminista e educação artística durante a década de 1970.",
+   "depois": "Na década de 1970, Chicago fundou na Universidade Estadual da Califórnia em Fresno o primeiro programa de arte feminista dos Estados Unidos, que serviu de catalisador para a arte feminista e o ensino de arte naquela década.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/1",
+   "antes": "como bordados, contrabalançados com habilidades como soldagem e pirotecnia. Seu trabalho mais conhecido é A Festa do Jantar,",
+   "depois": "como o bordado, em contraponto a técnicas como a soldagem e a pirotecnia. Seu trabalho mais conhecido é *The Dinner Party*,",
+   "motivo": "tradução literal; título traduzido"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/1",
+   "antes": "A Festa do Jantar celebra",
+   "depois": "*The Dinner Party* celebra",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/1",
+   "antes": "incluem o Quilt Internacional de Honra, o Projeto Nascimento, o Powerplay e o Projeto Holocausto.",
+   "depois": "incluem *International Honor Quilt*, *Birth Project*, *Powerplay* e *Holocaust Project*.",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "l/2",
+   "antes": "Chicago foi incluída na revista Time \"100 pessoas mais influentes de 2018\".",
+   "depois": "Chicago foi incluída na lista das \"100 pessoas mais influentes de 2018\" da revista Time.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "judy-chicago",
+   "onde": "x/0/0",
+   "antes": "Como Chicago fez seu nome como artista e veio a conhecer a si mesma como uma mulher, ela não se sentia mais conectada ao sobrenome Cohen. Isso foi devido à dor dela pela morte de seu pai e a conexão perdida com seu nome de casada Gerowitz, após a morte de seu marido. Ela decidiu mudar seu sobrenome para algo independente de estar conectada a um homem por casamento ou herança.",
+   "depois": "À medida que se firmava como artista e se conhecia melhor como mulher, Chicago deixou de se sentir ligada ao sobrenome Cohen. Isso se devia ao luto pela morte do pai e à perda do vínculo com o sobrenome de casada, Gerowitz, após a morte do marido. Ela decidiu adotar um sobrenome que não a ligasse a um homem por casamento ou herança.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/0",
+   "antes": "(Chawla, 13 de novembro de 1967)",
+   "depois": "(Ambala, 13 de novembro de 1967)",
+   "motivo": "local errado (ficha: Ambala)"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/0",
+   "antes": "ela é a receptora de vários elogios, incluindo dois Filmfare Awards. Em 2025, ela é a atriz indiana mais rica, com um patrimônio líquido.",
+   "depois": "ela recebeu vários prêmios, entre eles dois Filmfare Awards. Em 2025, era a atriz indiana mais rica.",
+   "motivo": "tradução literal; frase cortada"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/1",
+   "antes": "Chawla fez sua estréia como atriz com uma breve aparição no filme Hindi Sultanat (1986), e teve seu papel inovador",
+   "depois": "Chawla estreou como atriz com uma breve aparição no filme em hindi Sultanat (1986) e teve seu papel de revelação",
+   "motivo": "ortografia; tradução literal"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/1",
+   "antes": "Deewana Mastana, Sim Boss, Sr. e Sra. Khiladi, e Ishq.",
+   "depois": "Deewana Mastana, Yes Boss, Mr. and Mrs. Khiladi e Ishq.",
+   "motivo": "títulos traduzidos"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/2",
+   "antes": "Chawla começou a jogar contra o tipo de projetos de arte, ganhando aclamação da crítica por suas performances",
+   "depois": "Chawla passou a fazer papéis fora de seu tipo habitual em filmes de arte, sendo aclamada pela crítica por suas atuações",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/2",
+   "antes": "vários filmes de Punjabi, incluindo os biopics",
+   "depois": "vários filmes em punjabi, entre eles as cinebiografias",
+   "motivo": "redação"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/2",
+   "antes": "ela foi uma juíza de talentos na terceira temporada",
+   "depois": "ela foi jurada na terceira temporada",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "juhi-chawla",
+   "onde": "l/3",
+   "antes": "ela é co-proprietária da equipe de críquete da Premier League indiana Kolkata Knight Riders. Junto com Khan, ela co-fundou a produtora Dreamz Unlimited, que produziu três filmes, começando com o auto-estrelado Phir Bhi Dil Hai Hindustani (2000).",
+   "depois": "ela é coproprietária do Kolkata Knight Riders, time de críquete da Indian Premier League. Com Khan, ela fundou a produtora Dreamz Unlimited, que produziu três filmes, a começar por Phir Bhi Dil Hai Hindustani (2000), estrelado pelos dois.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/0",
+   "antes": "Prolifica em filmes independentes e blockbusters desde o início dos anos 90, ela é particularmente conhecida por seus retratos de mulheres",
+   "depois": "Prolífica em filmes independentes e de grande bilheteria desde o início dos anos 1990, ela é conhecida sobretudo por interpretar mulheres",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/0",
+   "antes": "Ela é a vencedora de vários prêmios, incluindo um Oscar, um BAFTA, dois Globo de Ouro e dois Emmy.",
+   "depois": "Ela recebeu vários prêmios, entre eles um Oscar, um BAFTA, dois Globos de Ouro e dois Emmys.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/0",
+   "antes": "e o Prêmio Festival de Cannes de Melhor Atriz)",
+   "depois": "e o prêmio de Melhor Atriz do Festival de Cannes)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/1",
+   "antes": "Moore fez seu avanço com o filme de Robert Altman Short Cuts (1993), seguido por uma performance aclamada pela crítica em Todd Haynes' Safe (1995). A estrelando papéis nos sucessos de bilheteria Nove Meses (1995) e O Mundo Perdido: Jurassic Park (1997) estabeleceu-a como uma mulher de Hollywood. Ela recebeu indicações ao Oscar por seus papéis como atriz pornográfica dos anos 1970 no filme de drama Boogie Nights (1997) e emocionalmente insatisfeitas donas de casa nos dramas de época",
+   "depois": "Moore se destacou com o filme Short Cuts (1993), de Robert Altman, seguido por uma atuação aclamada pela crítica em Safe (1995), de Todd Haynes. Papéis principais nos sucessos de bilheteria Nove Meses (1995) e O Mundo Perdido: Jurassic Park (1997) consolidaram-na como protagonista em Hollywood. Ela recebeu indicações ao Oscar por seus papéis como uma atriz de filmes pornográficos dos anos 1970 no drama Boogie Nights (1997) e como donas de casa emocionalmente insatisfeitas nos dramas de época",
+   "motivo": "tradução literal sem sentido"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/2",
+   "antes": "Filhos dos Homens (2006), Um Homem Solteiro (2009), As Crianças Estão Bem (2010), Louca, Estúpida, Amor (2011)",
+   "depois": "*Children of Men* (2006), *A Single Man* (2009), *The Kids Are All Right* (2010), *Crazy, Stupid, Love* (2011)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/2",
+   "antes": "por seu retrato de uma paciente de Alzheimer",
+   "depois": "por sua interpretação de uma paciente com Alzheimer",
+   "motivo": "redação"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/2",
+   "antes": "Seus lançamentos mais bem-sucedidos vieram com os dois últimos filmes da série de filmes Jogos Vorazes (2014-2015) e o filme espião Kingsman",
+   "depois": "Seus maiores sucessos de bilheteria foram os dois últimos filmes da série Jogos Vorazes (2014–2015) e o filme de espionagem Kingsman",
+   "motivo": "redação"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/2",
+   "antes": "Desde então, ela estrelou em filmes independentes e projetos de streaming, incluindo o drama de Haynes maio dezembro (2023)",
+   "depois": "Desde então, ela estrelou filmes independentes e produções de streaming, entre elas o drama *May December* (2023), de Haynes",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "julianne-moore",
+   "onde": "l/3",
+   "antes": "Em 2015, a Time a nomeou para as 100 pessoas mais influentes da lista mundial e em 2020, o New York Times a nomeou uma das maiores atrizes do século XXI.",
+   "depois": "Em 2015, a revista Time a incluiu em sua lista das 100 pessoas mais influentes do mundo e, em 2020, o New York Times a apontou como uma das maiores atrizes do século 21.",
+   "motivo": "tradução literal; século"
+  },
+  {
+   "id": "june-clyde",
+   "onde": "l/0",
+   "antes": "em filmes pré-Code como",
+   "depois": "em filmes da era anterior ao Código Hays, como",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "june-clyde",
+   "onde": "x/0/1",
+   "antes": "William e Orpha se divorciaram por volta de 1913, quando Orpha levou",
+   "depois": "William e Orpha se divorciaram por volta de 1913, e Orpha levou",
+   "motivo": "redação"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "l/0",
+   "antes": "foi um pintor japonês que viveu durante o período Azuchi-Momoyama",
+   "depois": "Kanō Eitoku (16 de fevereiro de 1543 – 12 de outubro de 1590) foi um pintor japonês que viveu durante o período Azuchi-Momoyama",
+   "motivo": "início do verbete cortado (base)"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/0/0",
+   "antes": "um pintor oficial do xogunato Ashikaga",
+   "depois": "pintor oficial do xogunato Ashikaga",
+   "motivo": "redação"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/0/0",
+   "antes": "aos 10 anos ele teve uma audiência com o shogun Ashikaga Yoshiteru ao lado de Motonobu.",
+   "depois": "aos 10 anos foi recebido pelo xógum Ashikaga Yoshiteru, ao lado de Motonobu.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/0/1",
+   "antes": "Embora existam várias teorias sobre os anos exatos da criação, em seus vinte e poucos anos, ele criou duas obras que agora são consideradas Tesouros Nacionais: e as pinturas intituladas em Jukō-in, um subtemplo do Templo Daitoku-ji. Em tenra idade, ele tinha adquirido habilidades equivalentes às de Kano Motonobu. Ele pintou o em 1565 a pedido de Ashikaga Yoshiteru.",
+   "depois": "Embora haja várias teorias sobre os anos exatos, aos vinte e poucos anos ele criou duas obras hoje consideradas Tesouros Nacionais: o biombo *Rakuchū rakugai zu* e as pinturas em portas corrediças (fusuma) do Jukō-in, um subtemplo do templo Daitoku-ji. Ainda jovem, já tinha habilidade equivalente à de Kanō Motonobu. Ele pintou o *Rakuchū rakugai zu* em 1565, a pedido de Ashikaga Yoshiteru.",
+   "motivo": "nomes das obras faltando (base)"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/0/1",
+   "antes": "O é um retrato do cenário e costumes de Kyoto, e entre os Tesouros Nacionais designados, há apenas dois: a versão conhecida como a edição Uesugi por Kano Eitoku e a edição Funaki por Iwasa Matabei.",
+   "depois": "O *Rakuchū rakugai zu* retrata a paisagem e os costumes de Kyoto; entre as versões dessa obra, só duas são Tesouros Nacionais: a chamada edição Uesugi, de Kanō Eitoku, e a edição Funaki, de Iwasa Matabei.",
+   "motivo": "nome da obra faltando; redação"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/1/0",
+   "antes": "Sua contribuição para o repertório Kanō foi o chamado \"estilo monumental\". (taiga), caracterizada por",
+   "depois": "Sua contribuição para o repertório Kanō foi o chamado \"estilo monumental\" (taiga), caracterizado por",
+   "motivo": "pontuação; concordância"
+  },
+  {
+   "id": "kano-eitoku",
+   "onde": "x/1/0",
+   "antes": "O relato tradicional para este estilo, codificado pelo bisneto de Eitoku, Einō (1631-1697) em sua História da Pintura Japonesa (Honcho gashi), é que resultou em parte das exigências da agenda ocupada de Eitoku, e que incorporava a bravura marcial e política dos senhores da guerra, Nobunaga e Hideyoshi.",
+   "depois": "Segundo a explicação tradicional desse estilo, registrada pelo bisneto de Eitoku, Einō (1631–1697), em sua história da pintura japonesa (*Honchō gashi*), ele resultou em parte da agenda carregada de Eitoku e encarnava a bravura marcial e política dos senhores da guerra Nobunaga e Hideyoshi.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "karl-brown",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema, roteirista e diretor de cinema americano.",
+   "depois": "foi um diretor de fotografia, roteirista e diretor de cinema americano.",
+   "motivo": "repetição (cinematographer)"
+  },
+  {
+   "id": "karl-brown",
+   "onde": "x/0/0",
+   "antes": "que serviu como acompanhante e guardiã de atrizes no Fine Arts Studio",
+   "depois": "que trabalhou como acompanhante e responsável por atrizes no Fine Arts Studio",
+   "motivo": "redação"
+  },
+  {
+   "id": "karl-brown",
+   "onde": "x/1/0",
+   "antes": "de 1922 até sua morte em 1986.",
+   "depois": "de 1922 até a morte dela, em 1986.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "x/1/0",
+   "antes": "mas o sindicato terminou depois de oito anos.",
+   "depois": "mas a união terminou depois de oito anos.",
+   "motivo": "tradução literal (union)"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "x/1/0",
+   "antes": "com sede em Nova York, anuncia:",
+   "depois": "com sede em Nova York, anunciou:",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "x/1/0",
+   "antes": "Esse casamento também terminou em divórcio em 1926, mas produziu um filho, Britt.",
+   "depois": "Esse casamento também terminou em divórcio, em 1926; dele nasceu um filho, Britt.",
+   "motivo": "redação"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "x/1/1",
+   "antes": "MacDonald alegou crueldade, alegando que seu marido tinha disparado um revólver contra ela através de uma porta trancada, deliberadamente queimou-a com cigarros acesos, e às vezes a trancou em uma gaiola. Holmes contra-processou, alegando que MacDonald o envergonhou por ter casos.",
+   "depois": "MacDonald acusou o marido de crueldade, afirmando que ele disparara um revólver contra ela através de uma porta trancada, a queimara de propósito com cigarros acesos e às vezes a trancava numa jaula. Holmes respondeu com outro processo, alegando que MacDonald o humilhara com casos extraconjugais.",
+   "motivo": "repetição; tradução literal"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "x/2/0",
+   "antes": "MacDonald mais tarde na vida sofria de diabetes, que em 1954 finalmente exigiu a amputação da perna direita.",
+   "depois": "No fim da vida, MacDonald sofria de diabetes, que em 1954 acabou exigindo a amputação da perna direita.",
+   "motivo": "redação"
+  },
+  {
+   "id": "katherine-macdonald",
+   "onde": "f/Cônjuge",
+   "antes": "Malcolm A. Strauss (m. 1911; div. 1919) Charles Schoen Johnson (m. 1923; div. 1926); 1 son Christian R. Holmes (m. 1928; div. 1931); 1 daughter",
+   "depois": "Malcolm A. Strauss (1911–1919), Charles Schoen Johnson (1923–1926), Christian R. Holmes (1928–1931)",
+   "motivo": "inglês solto na ficha"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/0/0",
+   "antes": "Nascido em Hammond, Indiana, em 1913, Burke era graduado da Hammond High School.",
+   "depois": "Nascida em Hammond, Indiana, em 1913, Burke formou-se na Hammond High School.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/1/0",
+   "antes": "Burke era um modelo de moda",
+   "depois": "Burke era modelo de moda",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/1/0",
+   "antes": "para interpretar Lota, a Mulher Pantera na Ilha das Almas Perdidas (1932), a primeira adaptação cinematográfica de som do romance de H.G. Wells, A Ilha do Dr. Moreau.",
+   "depois": "para interpretar Lota, a Mulher Pantera, em *Island of Lost Souls* (1932), a primeira adaptação sonora para o cinema do romance A Ilha do Dr. Moreau, de H. G. Wells.",
+   "motivo": "título traduzido; tradução literal"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/1/0",
+   "antes": "Burke foi anunciado como vencedor em 29 de setembro.",
+   "depois": "Burke foi anunciada como vencedora em 29 de setembro.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/2/0",
+   "antes": "ganhar um concurso nacional de Panteras. Eles se separaram menos de dois meses após o casamento, reconciliados, depois se separaram novamente",
+   "depois": "ganhar o concurso nacional da Mulher Pantera. Eles se separaram menos de dois meses após o casamento, reconciliaram-se, separaram-se novamente",
+   "motivo": "sentido; frase truncada"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/2/0",
+   "antes": "Ela também era casada com José Fernandez",
+   "depois": "Ela também foi casada com José Fernandez",
+   "motivo": "redação"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "x/2/0",
+   "antes": "com Forrest Smith, que sobreviveu a ela.",
+   "depois": "com Forrest Smith, que lhe sobreviveu.",
+   "motivo": "redação"
+  },
+  {
+   "id": "kathleen-burke",
+   "onde": "f/Cônjuge",
+   "antes": "Glen Nelson Rardin, Jose Torres Fernandez (m. 1936; div. 19??), Forrest L. Smith (m. 19??)",
+   "depois": "Glen Nelson Rardin, Jose Torres Fernandez (casados em 1936), Forrest L. Smith",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/0/0",
+   "antes": "Nascido em Peoria, Illinois, McGuire foi reconhecido pelos críticos e fãs como uma das estrelas em ascensão no cinema. Escolhida uma das estrelas do bebê WAMPAS em 1922,",
+   "depois": "Nascida em Peoria, Illinois, McGuire foi reconhecida pela crítica e pelos fãs como uma das estrelas em ascensão do cinema. Escolhida uma das WAMPAS Baby Stars de 1922,",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/0/1",
+   "antes": "McGuire recebeu sua educação do Seminário Jennings em Aurora,",
+   "depois": "McGuire estudou no Seminário Jennings, em Aurora,",
+   "motivo": "redação"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/1/0",
+   "antes": "Enquanto estudava na Escola Secundária de Hollywood, assim como dança, McGuire participou de uma exposição no Maryland Hotel",
+   "depois": "Enquanto estudava na Hollywood High School e também dança, McGuire participou de uma apresentação no Maryland Hotel",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/2/0",
+   "antes": "O casamento deles terminou em 1955, após sua morte.",
+   "depois": "O casamento terminou em 1955, com a morte dele.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/2/0",
+   "antes": "interpretando papéis de personagem na televisão.",
+   "depois": "em papéis secundários na televisão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "x/3/0",
+   "antes": "Ela foi deixada por sua filha e uma irmã.",
+   "depois": "Deixou uma filha e uma irmã.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "kathryn-mcguire",
+   "onde": "f/Anos de atividade",
+   "antes": "1919–1930 1958–1959",
+   "depois": "1919–1930, 1958–1959",
+   "motivo": "grudado"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/0",
+   "antes": "Uma das atrizes mais bem pagas da Índia, seus prêmios incluem quatro prêmios de tela e quatro prêmios Zee Cine, ao lado de três indicações ao Filmfare Awards.",
+   "depois": "Uma das atrizes mais bem pagas da Índia, ela recebeu quatro Screen Awards e quatro prêmios Zee Cine, além de três indicações ao Filmfare Awards.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/0",
+   "antes": "e sua habilidade de dançar.",
+   "depois": "e por seu talento para a dança.",
+   "motivo": "redação"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/1",
+   "antes": "Ela recebeu sua primeira tarefa de modelo quando adolescente e mais tarde seguiu uma carreira na moda. Em um desfile de moda em Londres, o cineasta indiano Kaizad Gustad a lançou em Boom (2003), o que foi um fracasso crítico e comercial.",
+   "depois": "Fez seu primeiro trabalho como modelo na adolescência e depois seguiu carreira na moda. Num desfile em Londres, o cineasta indiano Kaizad Gustad a escalou para Boom (2003), fracasso de crítica e de público.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/1",
+   "antes": "devido ao seu comando limitado de Hindi.",
+   "depois": "devido a seu domínio limitado do hindi.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/1",
+   "antes": "Mais sucesso se seguiu com uma série de sucessos de bilheteria,",
+   "depois": "Seguiu-se uma série de sucessos de bilheteria,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/2",
+   "antes": "As performances de Kaif no thriller Nova York (2009) e a comédia romântica Mere Brother Ki Dulhan (2011) foram mais bem recebidas, ganhando suas indicações para o Filmfare Award de Melhor Atriz.",
+   "depois": "As atuações de Kaif no thriller New York (2009) e na comédia romântica Mere Brother Ki Dulhan (2011) foram mais bem recebidas e lhe valeram indicações ao Filmfare Award de Melhor Atriz.",
+   "motivo": "título traduzido; redação"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/2",
+   "antes": "que ficou entre os filmes indianos de maior bilheteria daquela década.",
+   "depois": "que ficaram entre os filmes indianos de maior bilheteria daquela década.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/2",
+   "antes": "surgiram como sucessos de bilheteria.",
+   "depois": "foram sucessos de bilheteria.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/2",
+   "antes": "no thriller de mistério Feliz Natal (2024)",
+   "depois": "no thriller de mistério *Merry Christmas* (2024)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/3",
+   "antes": "Kaif foi destaque consistentemente na lista Celebrity 100 da Forbes India consistentemente na década de 2010. Uma endossante regular da marca, ela lançou",
+   "depois": "Kaif figurou com frequência na lista Celebrity 100 da Forbes India na década de 2010. Garota-propaganda frequente de marcas, ela lançou",
+   "motivo": "repetição; tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/3",
+   "antes": "Ela participa de shows e está envolvida",
+   "depois": "Ela se apresenta em shows e está envolvida",
+   "motivo": "redação"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "l/3",
+   "antes": "Kaif é casada com a atriz Vicky Kaushal",
+   "depois": "Kaif é casada com o ator Vicky Kaushal",
+   "motivo": "gênero"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "x/0/0",
+   "antes": "é uma advogada inglesa e trabalhadora de caridade. Seu pai, Mohammad Kaif, é descendente de Caxemira. Ela disse que seu pai é um empresário nos Estados Unidos, que não está em contato com eles. Ela disse que ele não tinha influência sobre seus irmãos enquanto eles estavam crescendo, e que eles foram criados por sua mãe. Ela tem sete irmãos, três irmãs",
+   "depois": "é uma advogada inglesa dedicada a obras de caridade. Seu pai, Mohammad Kaif, é de origem caxemira. Segundo ela, o pai é um empresário nos Estados Unidos que não mantém contato com a família; ele não teve influência sobre os filhos durante a infância deles, que foram criados pela mãe. Ela tem sete irmãos: três irmãs",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "x/0/0",
+   "antes": "Portanto, Kaif e seus irmãos foram educados em casa por uma série de tutores. Ela disse: \"Nossas transições para crescer foram de Hong Kong, onde nasci,",
+   "depois": "Por isso, Kaif e seus irmãos foram educados em casa por uma série de professores particulares. Ela disse: \"Enquanto crescíamos, fomos de Hong Kong, onde nasci,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "x/0/0",
+   "antes": "então a Polônia em Cracóvia... Depois fomos para a Bélgica, depois para o Havaí, que foi um pouco tempo, e depois viemos para Londres.",
+   "depois": "depois Cracóvia, na Polônia... Depois fomos para a Bélgica, depois para o Havaí, por pouco tempo, e depois viemos para Londres.\"",
+   "motivo": "tradução literal; aspas sem fechar"
+  },
+  {
+   "id": "katrina-kaif",
+   "onde": "f/Ocupação",
+   "antes": "Atriz Empresária",
+   "depois": "Atriz, empresária",
+   "motivo": "grudado"
+  },
+  {
+   "id": "keep-your-powder-dry",
+   "onde": "l/0",
+   "antes": "se juntam ao Corpo de Exércitos das Mulheres durante",
+   "depois": "se alistam no Corpo Feminino do Exército (Women's Army Corps) durante",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "keep-your-powder-dry",
+   "onde": "l/1",
+   "antes": "ganhando US$ 2,7 milhões contra o orçamento de US$ 1,3 milhão.",
+   "depois": "arrecadando US$ 2,7 milhões, para um orçamento de US$ 1,3 milhão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "keep-your-powder-dry",
+   "onde": "x/0/0",
+   "antes": "Socialite Valerie \"Val\" Parks é informada que ela não pode reivindicar seu fundo até que possa demonstrar responsabilidade. Em resposta, ela decide se juntar ao Corpo de Exércitos Femininos (WAC)",
+   "depois": "A socialite Valerie \"Val\" Parks é informada de que só poderá receber o dinheiro de seu fundo fiduciário quando demonstrar responsabilidade. Em resposta, decide alistar-se no Corpo Feminino do Exército (WAC)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "keep-your-powder-dry",
+   "onde": "x/0/0",
+   "antes": "Val e Leigh, designados para o mesmo quartel, imediatamente se chocam, com Leigh agindo com mando em direção ao servil Val.",
+   "depois": "Val e Leigh, designadas para o mesmo alojamento, entram em choque logo de início, com Leigh dando ordens a Val.",
+   "motivo": "gênero; tradução literal sem sentido"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "joe-de-grasse",
+   "tipo": "duplicado",
+   "motivo": "mesma base (Joseph De Grasse) que o verbete joseph-de-grasse; manter um só"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "josie-sedgwick",
+   "onde": "f/Nascimento",
+   "problema": "ficha dá 13 de março de 1898, mas l/0 diz 1899; conferir na base qual ano vale"
+  },
+  {
+   "id": "john-w-noble",
+   "onde": "f/Local de nascimento",
+   "problema": "ficha diz Pottstown, mas x/0/0 diz nascido em Pottsville; conferir na base"
+  },
+  {
+   "id": "joaquin-phoenix",
+   "onde": "l/2",
+   "problema": "'Joker: Folie à Deux' convive com 'Coringa (2019)' no mesmo parágrafo; padronizar (título brasileiro Coringa: Delírio a Dois, se confirmado)"
+  },
+  {
+   "id": "june-clyde",
+   "onde": "x/1/0",
+   "problema": "nome artístico 'Baby Tetrazinia' parece grafia errada (provável Baby Tetrazzini); conferir na base"
+  }
+ ],
+ "lidos": [
+  "joan-perry",
+  "joaquin-phoenix",
+  "joe-de-grasse",
+  "john-h-collins",
+  "john-hubbard",
+  "john-v-palaiologos",
+  "john-w-noble",
+  "joseph-pevney",
+  "joseph-w-girard",
+  "josephine-hill",
+  "josie-sedgwick",
+  "journey-to-the-seventh-planet",
+  "juan-luna",
+  "judith-allen",
+  "judy-chicago",
+  "juhi-chawla",
+  "julianne-moore",
+  "june-clyde",
+  "kano-eitoku",
+  "karl-brown",
+  "katherine-macdonald",
+  "kathleen-burke",
+  "kathryn-mcguire",
+  "katrina-kaif",
+  "keep-your-powder-dry"
+ ]
+}

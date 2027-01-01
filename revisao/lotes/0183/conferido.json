@@ -1,0 +1,827 @@
+{
+ "edicoes": [
+  {
+   "id": "carl-harbaugh",
+   "onde": "l/0",
+   "antes": "Carl Harbaugh (26 de fevereiro de 1960)",
+   "depois": "Carl Harbaugh (1885 ou 1886 – 26 de fevereiro de 1960)",
+   "motivo": "data de nascimento faltando (base)"
+  },
+  {
+   "id": "carl-harbaugh",
+   "onde": "x/0/1",
+   "antes": "Perto do fim de sua carreira, ele continuou a atuar no filme",
+   "depois": "Perto do fim da carreira, continuou a atuar no filme",
+   "motivo": "redação"
+  },
+  {
+   "id": "carl-harbaugh",
+   "onde": "x/0/2",
+   "antes": "no Hospital de Cinema.",
+   "depois": "no Motion Picture Hospital.",
+   "motivo": "nome do hospital (base)"
+  },
+  {
+   "id": "carl-harbaugh",
+   "onde": "f/Morte",
+   "antes": "(aged 74)",
+   "depois": "(74 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/0/0",
+   "antes": "antes de J. Stuart Blackton descobri-lo e voltou seu interesse para atuar.",
+   "depois": "antes de ser descoberto por J. Stuart Blackton e voltar seu interesse para a atuação.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/1/0",
+   "antes": "Ele fez sua estréia no cinema na produção de 1910 Vitagraph Studios de Uncle Tom's Cabin dirigido por J. Stuart Blackton. Entre então e 1930, quando os talkies terminaram sua carreira de ator,",
+   "depois": "Estreou no cinema na produção de 1910 da Vitagraph Studios de *Uncle Tom's Cabin* (adaptação de A Cabana do Pai Tomás), dirigida por J. Stuart Blackton. Daí até 1930, quando o cinema falado encerrou sua carreira de ator,",
+   "motivo": "tradução literal, inglês solto; conferente: retirado o parêntese que parecia título brasileiro do filme"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/1/0",
+   "antes": "tem uma estrela de cinema na Calçada da Fama de Hollywood em 6340 Hollywood Boulevard.",
+   "depois": "tem uma estrela na Calçada da Fama de Hollywood, no número 6340 da Hollywood Boulevard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/2/0",
+   "antes": "viúva de Hillerich e Bradsby, executivo de bastões de beisebol Frank Bradsby, até sua morte em 1947.",
+   "depois": "viúva de Frank Bradsby, executivo da fabricante de tacos de beisebol Hillerich & Bradsby, até a morte dela, em 1947.",
+   "motivo": "frase embaralhada"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "f/Ocupação",
+   "antes": "Palco, ator de cinema",
+   "depois": "Ator de teatro e cinema",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "x/0/0",
+   "antes": "um rabino russo-judaico que nasceu na Rússia, mas cresceu na Austrália, e Anna Jacobson Myers, uma austríaca-judeu.",
+   "depois": "um rabino nascido na Rússia e criado na Austrália, e de Anna Jacobson Myers, judia austríaca.",
+   "motivo": "redundância e concordância; conferente: evitar redundância rabino judeu"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "x/1/0",
+   "antes": "depois que uma pessoa tem uma tragédia em sua vida.",
+   "depois": "depois que uma pessoa passa por uma tragédia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "x/2/0",
+   "antes": "Myers foi casado em",
+   "depois": "Myers foi casada em",
+   "motivo": "gênero"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "x/3/0",
+   "antes": "no Cemitério da Paz em East Los Angeles.",
+   "depois": "no cemitério Home of Peace, em East Los Angeles.",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "f/Morte",
+   "antes": "(aged 81)",
+   "depois": "(81 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "carter-dehaven",
+   "onde": "x/0/0",
+   "antes": "fez sua estréia na Broadway retratando vários papéis no musical de 1903. Outros musicais da Broadway que ele estrelou incluem Miss Dolly Dollars (1905), A Rainha do Moulin Rouge (1908), Hanky Panky (1912), All Aboard (1913), e Suas Viúvas (1917).",
+   "depois": "estreou na Broadway interpretando vários papéis no musical *Whoop-Dee-Doo*, de 1903. Outros musicais da Broadway que estrelou foram *Miss Dolly Dollars* (1905), *The Queen of the Moulin Rouge* (1908), *Hanky Panky* (1912), *All Aboard* (1913) e *His Little Widows* (1917).",
+   "motivo": "título cortado e títulos traduzidos literalmente (base)"
+  },
+  {
+   "id": "carter-dehaven",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "carter-dehaven",
+   "onde": "x/1/0",
+   "antes": "Eles eram frequentemente emparelhados em filmes,",
+   "depois": "Contracenaram com frequência no cinema,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "carter-dehaven",
+   "onde": "x/1/0",
+   "antes": "fez sua primeira aparição no cinema no Modern Times.",
+   "depois": "estreou no cinema em *Tempos Modernos*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "carter-dehaven",
+   "onde": "x/1/0",
+   "antes": "1o de março",
+   "depois": "1º de março",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "catherine-calvert",
+   "onde": "x/0/1",
+   "antes": "Ela fez sua estréia no palco",
+   "depois": "Ela estreou no palco",
+   "motivo": "grafia"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "l/0",
+   "antes": "foi um pintor francês de origem bielorrussa-judaica da Escola de Paris,",
+   "depois": "foi um pintor francês, judeu de origem bielorrussa, da Escola de Paris,",
+   "motivo": "redação"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "l/1",
+   "antes": "com a forma, cor e textura do que representação,",
+   "depois": "com a forma, a cor e a textura do que com a representação,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "x/0/0",
+   "antes": "(Yiddish: é, romanized: Smilovitz)",
+   "depois": "(em iídiche, Smilovitz)",
+   "motivo": "lixo e inglês"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "x/0/0",
+   "antes": "Sarah Sutina (née Khlamovna) (morreu em 1938)",
+   "depois": "Sarah Sutina (nascida Khlamovna; morta em 1938)",
+   "motivo": "francês solto"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "x/0/0",
+   "antes": "Pinchus Krém gne e Michel Kikoine, ele emigrou para Paris, onde estudou na École des Beaux-Arts sob Fernand Cormon.",
+   "depois": "Pinchus Krémègne e Michel Kikoine, emigrou para Paris, onde estudou na École des Beaux-Arts com Fernand Cormon.",
+   "motivo": "nome truncado, tradução literal"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "x/1/0",
+   "antes": "como o epicentro de uma vida intelectual e artística",
+   "depois": "como o epicentro da vida intelectual e artística",
+   "motivo": "redação"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "f/Local de nascimento",
+   "antes": "Minsk Governorate",
+   "depois": "província de Minsk",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "f/Movimento",
+   "antes": "École de Paris",
+   "depois": "Escola de Paris",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "t",
+   "antes": "Chalkidiki",
+   "depois": "Calcídica",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "l/0",
+   "antes": "Chalkidiki, Halkidiki, ou Chalcidice é uma península e unidade regional da Grécia, na costa da Macedônia. A capital de Chalkidiki é a cidade de Polygyros,",
+   "depois": "A Calcídica (em grego, Chalkidiki ou Halkidiki) é uma península e unidade regional da Grécia, na Macedônia. A capital da Calcídica é a cidade de Polígiros,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "l/0",
+   "antes": "Chalkidiki é um destino turístico",
+   "depois": "A Calcídica é um destino turístico",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/0/0",
+   "antes": "Chalkidiki também soletrou Halkidiki ou Chalcidice é nomeado após a antiga cidade-estado grega de Chalcis em Eubeia, que colonizou a área no século VIII aC.",
+   "depois": "O nome vem da antiga cidade-estado grega de Cálcis, na Eubeia, que colonizou a área no século VIII a.C.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/1/0",
+   "antes": "Chalkidiki consiste em uma grande península no noroeste do Mar Egeu, assemelhando-se a uma mão com três \"dedos\" (embora em grego essas penínsulas são muitas vezes referidas como \"pernas\"). De oeste a leste, estes são Kassandra (pico mais alto 350 m), Sithonia (pico mais alto Mt Itamos 817 m), e Athos, uma política especial dentro da Grécia conhecida por seus mosteiros e seu pico mais alto atingindo 2.033 metros acima do nível do mar. Estes \"dedos\" são separados por dois golfos, o Golfo de Toronean e o Golfo Singitic.",
+   "depois": "A Calcídica é uma grande península no noroeste do mar Egeu, semelhante a uma mão com três \"dedos\" (embora em grego essas penínsulas sejam muitas vezes chamadas de \"pernas\"). De oeste para leste, são Cassandra (ponto mais alto, 350 m), Sitônia (ponto mais alto, monte Itamos, 817 m) e Athos, território com regime especial dentro da Grécia, conhecido por seus mosteiros, cujo pico mais alto chega a 2.033 metros acima do nível do mar. Esses \"dedos\" são separados por dois golfos, o Toronaico e o Singítico.",
+   "motivo": "tradução literal e inglês solto"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/1/1",
+   "antes": "Chalkidiki faz fronteira com a unidade regional de Salónica, ao norte, e é delimitada pelo Golfo Termânico,",
+   "depois": "A Calcídica faz fronteira com a unidade regional de Salônica, ao norte, e é delimitada pelo golfo Termaico,",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/2/0",
+   "antes": "O clima de Chalkidiki é principalmente mediterrâneo (Koppen: Csa)",
+   "depois": "O clima da Calcídica é principalmente mediterrâneo (Köppen: Csa)",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/2/0",
+   "antes": "Neves são possíveis, mas não duradouras durante os meses de inverno, enquanto tempestades ocasionais podem ocorrer durante o verão. Poucas áreas como Neos Marmaras têm um clima quente semi-árido",
+   "depois": "Nevadas são possíveis, mas não duradouras, nos meses de inverno, e tempestades ocasionais podem ocorrer no verão. Algumas áreas, como Neos Marmaras, têm clima semiárido quente",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-bryant",
+   "onde": "x/0/0",
+   "antes": "Ele foi educado no Colégio Ardingly em Sussex.",
+   "depois": "Estudou no Ardingly College, em Sussex.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-bryant",
+   "onde": "x/0/1",
+   "antes": "War Brides (1916). Este foi o primeiro filme de Alla Nazimova.",
+   "depois": "War Brides (1916), primeiro filme de Alla Nazimova.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-bryant",
+   "onde": "x/0/1",
+   "antes": "estrelaram ao lado um do outro em vários filmes",
+   "depois": "contracenaram em vários filmes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-bryant",
+   "onde": "f/Local da morte",
+   "antes": "Monte Kisco",
+   "depois": "Mount Kisco",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "charles-butterworth",
+   "onde": "l/0",
+   "antes": "Sua voz distintiva foi a inspiração para os comerciais do Cap'n Crunch criados pelo estúdio Jay Ward: o dublador Daws Butler.",
+   "depois": "Sua voz característica inspirou a do Cap'n Crunch, personagem dos comerciais criados pelo estúdio de Jay Ward e dublado por Daws Butler.",
+   "motivo": "frase embaralhada"
+  },
+  {
+   "id": "charles-butterworth",
+   "onde": "x/1/0",
+   "antes": "no South Bend News-Times e, posteriormente, Chicago.",
+   "depois": "no South Bend News-Times e, depois, em Chicago.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-butterworth",
+   "onde": "x/2/0",
+   "antes": "Ele foi morto em um acidente de carro em 13 de junho de 1946, quando perdeu o controle de seu carro em Sunset Boulevard, em Los Angeles. Ele morreu a caminho do hospital.",
+   "depois": "Sofreu um acidente de carro em 13 de junho de 1946, quando perdeu o controle do veículo na Sunset Boulevard, em Los Angeles, e morreu a caminho do hospital.",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-f-haas",
+   "onde": "x/0/0",
+   "antes": "começando como um extra e, eventualmente, tornando-se assistente de diretor e mais tarde um diretor de filmes não-dramáticos.",
+   "depois": "começando como figurante e chegando por fim a assistente de direção e, mais tarde, a diretor de filmes não dramáticos.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "charles-f-haas",
+   "onde": "x/0/0",
+   "antes": "Corpo de Sinais do Exército. Ele se virou para a televisão na década de 1950, e durante esse período teve um breve período dirigindo filmes de baixo orçamento. No final, no entanto, ele se estabeleceu na televisão,",
+   "depois": "Corpo de Sinaleiros do Exército. Voltou-se para a televisão na década de 1950, período em que também dirigiu, por pouco tempo, filmes de baixo orçamento. Por fim, firmou-se na televisão,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-f-haas",
+   "onde": "x/0/0",
+   "antes": "The Man da U.N.C.L.E.",
+   "depois": "The Man from U.N.C.L.E.",
+   "motivo": "título mutilado"
+  },
+  {
+   "id": "charles-giblyn",
+   "onde": "l/0",
+   "antes": "ator da era do silêncio.",
+   "depois": "ator da era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-giblyn",
+   "onde": "l/1",
+   "antes": "foi o roteirista do Escândalo (1917).",
+   "depois": "foi o roteirista de *Scandal* (1917).",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "charles-k-gerrard",
+   "onde": "l/0",
+   "antes": "1 de janeiro de 1969",
+   "depois": "1º de janeiro de 1969",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "charles-k-gerrard",
+   "onde": "f/Local de nascimento",
+   "antes": "County Carlow",
+   "depois": "condado de Carlow",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "charles-maigne",
+   "onde": "l/0",
+   "antes": "da era do silêncio.",
+   "depois": "da era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-morton",
+   "onde": "l/0",
+   "antes": "Nova York, 26 de outubro de 1966",
+   "depois": "North Hollywood, Califórnia, 26 de outubro de 1966",
+   "motivo": "local da morte errado (base e ficha)"
+  },
+  {
+   "id": "charles-morton",
+   "onde": "x/0/0",
+   "antes": "recebendo sua educação na Madison High School",
+   "depois": "estudando na Madison High School",
+   "motivo": "redação"
+  },
+  {
+   "id": "charles-morton",
+   "onde": "x/0/0",
+   "antes": "depois apareceu em vaudeville, estoque e no estágio legítimo. A carreira de Morton começou no final da era silenciosa, primeiro como um líder, continuou em características sonoras e, finalmente, na televisão.",
+   "depois": "depois atuou no vaudeville, em companhias de repertório e no teatro propriamente dito. A carreira de Morton começou no fim da era do cinema mudo, primeiro como galã, continuou nos filmes sonoros e, por fim, na televisão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-morton",
+   "onde": "f/Ocupação",
+   "antes": "Teatro, cinema, ator de televisão",
+   "depois": "Ator de teatro, cinema e televisão",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-quigley",
+   "onde": "x/0/0",
+   "antes": "gerente de vendas de um negócio de hardware. Ele era graduado em 1924 na New Britain High School,",
+   "depois": "gerente de vendas de uma loja de ferragens. Formou-se em 1924 na New Britain High School",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "charles-quigley",
+   "onde": "x/1/0",
+   "antes": "depois que ele trabalhou com uma companhia de turismo de Expressing Willie. Ele retratou Christian",
+   "depois": "e depois trabalhou numa companhia itinerante da peça *Expressing Willie*. Interpretou Christian",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-quigley",
+   "onde": "x/1/0",
+   "antes": "foi o homem principal de Ethel Barrymore",
+   "depois": "foi galã ao lado de Ethel Barrymore",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-quigley",
+   "onde": "x/2/0",
+   "antes": "Quigley casou com",
+   "depois": "Quigley casou-se com",
+   "motivo": "regência"
+  },
+  {
+   "id": "charles-swickard",
+   "onde": "l/0",
+   "antes": "da era silenciosa.",
+   "depois": "da era do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "charles-swickard",
+   "onde": "f/Anos de atividade",
+   "antes": "(film)",
+   "depois": "(cinema)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "l/0",
+   "antes": "É um trabalho de tempera feito em um estilo realista, retratando uma mulher em uma posição inclinada no chão em um campo sem árvores, principalmente tawny, olhando para uma casa cinza no horizonte, um celeiro, e vários outros pequenos edifícios adjacentes à casa. É realizada pelo Museu de Arte Moderna, em Nova York.",
+   "depois": "É uma têmpera em estilo realista que retrata uma mulher deitada no chão de um campo sem árvores, de tons predominantemente pardos, olhando para uma casa cinza no horizonte, um celeiro e várias outras pequenas construções junto à casa. Pertence ao acervo do Museu de Arte Moderna (MoMA), em Nova York.",
+   "motivo": "tradução literal, inglês solto"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "l/1",
+   "antes": "A pintura foi apresentada na BBC Two Series 100 Great Paintings de 1980.",
+   "depois": "A pintura foi um dos temas da série *100 Great Paintings*, exibida pela BBC Two em 1980.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "x/0/0",
+   "antes": "Ela era firmemente contra usar uma cadeira de rodas, então ela rastejava por toda parte. Wyeth foi inspirado a criar a pintura quando a viu rastejando por um campo",
+   "depois": "Recusava-se a usar cadeira de rodas e se arrastava por toda parte. Wyeth teve a inspiração para a pintura quando a viu se arrastando por um campo",
+   "motivo": "redação"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "x/0/0",
+   "antes": "usando seu irmão mais novo e ela como sujeitos de pinturas de 1940 a 1968.",
+   "depois": "retratando-a, assim como ao irmão mais novo dela, em pinturas de 1940 a 1968.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "x/0/0",
+   "antes": "mas ela não era o modelo principal; a esposa de Wyeth, Betsy, se apresentou como o tronco da pintura.",
+   "depois": "mas não foi a principal modelo; a esposa de Wyeth, Betsy, posou para o tronco da figura.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "f/Técnica",
+   "antes": "Tempera de ovo no painel gessoed",
+   "depois": "Têmpera de ovo sobre painel preparado com gesso",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "cinema-of-taiwan",
+   "onde": "l/0",
+   "antes": "O cinema de Taiwan ou Taiwan está profundamente",
+   "depois": "O cinema de Taiwan está profundamente",
+   "motivo": "repetição"
+  },
+  {
+   "id": "cinema-of-taiwan",
+   "onde": "l/0",
+   "antes": "sob o domínio da ROC",
+   "depois": "sob o governo da República da China",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "cinema-of-taiwan",
+   "onde": "l/0",
+   "antes": "aiqing Wenyi Pian (filme romântico), e aiqing Wenyi Pian (filmes). Começando na segunda década do novo milênio,",
+   "depois": "e aiqing Wenyi Pian (filme romântico). A partir da segunda década do século XXI,",
+   "motivo": "item duplicado sem sentido"
+  },
+  {
+   "id": "cinema-of-taiwan",
+   "onde": "x/1/0",
+   "antes": "o desenvolvimento do cinema taiwanês foi dominado pelo desenvolvimento oficial do estúdio de acampamento. O filme produzido durante esse estágio foi principalmente filmagens de notícias feitas pelo estúdio do governo (empresas de cinema de Taiwan, a Central Motion Picture Corporation, China Film Studio) e propaganda política.",
+   "depois": "o desenvolvimento do cinema taiwanês foi dominado pelos estúdios oficiais. Os filmes dessa fase foram sobretudo cinejornais feitos pelos estúdios do governo (companhias de cinema de Taiwan, a Central Motion Picture Corporation e o China Film Studio) e propaganda política.",
+   "motivo": "tradução literal (base)"
+  },
+  {
+   "id": "cinema-of-taiwan",
+   "onde": "l/0",
+   "antes": "(filme de luta de espadas), e aiqing",
+   "depois": "(filme de luta de espadas) e aiqing",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "chalkidiki",
+   "onde": "x/1/1",
+   "antes": "a oeste, e o Golfo Estrimoniano e o Golfo Ierisso, a leste",
+   "depois": "a oeste, e pelos golfos Estrimoniano e de Ierissos, a leste",
+   "motivo": "regência"
+  },
+  {
+   "id": "cirencester",
+   "onde": "l/0",
+   "antes": "É a casa da Universidade Real Agrícola,",
+   "depois": "É a sede da Royal Agricultural University,",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "cirencester",
+   "onde": "l/1",
+   "antes": "foi por Ptolomeu em 150 d.C..",
+   "depois": "foi feita por Ptolomeu em 150 d.C.",
+   "motivo": "pontuação; conferente: mantida a data como no texto, sem por volta de"
+  },
+  {
+   "id": "cirencester",
+   "onde": "x/0/0",
+   "antes": "das quais o original parece ter sido é (Corinium).",
+   "depois": "das quais a original parece corresponder a Corinium.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "cirencester",
+   "onde": "x/0/0",
+   "antes": "palavra inglesa antiga Ía ('rio')",
+   "depois": "palavra do inglês antigo ēa ('rio')",
+   "motivo": "caractere corrompido"
+  },
+  {
+   "id": "claire-whitney",
+   "onde": "l/0",
+   "antes": "Apenas 21 desses filmes sobrevivem, como a maioria foi perdida.",
+   "depois": "Apenas 21 desses filmes sobreviveram; a maioria se perdeu.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "claire-whitney",
+   "onde": "l/1",
+   "antes": "seguindo o que ela excursionou",
+   "depois": "depois do que excursionou",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claire-whitney",
+   "onde": "f/Cônjuge",
+   "antes": "Jan von Hoegarden (m.1917–ann. 1920) Robert Emmett Keane (m.1921)",
+   "depois": "Jean Léon Ferdinand van Hoegaerden (c. 1917; anulado em 1920), Robert Emmett Keane (c. 1921)",
+   "motivo": "inglês solto, grafia do nome como no texto"
+  },
+  {
+   "id": "clara-williams",
+   "onde": "l/0",
+   "antes": "Louise Glam",
+   "depois": "Louise Glaum",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "clara-williams",
+   "onde": "l/0",
+   "antes": "The Italian e William S. Hart's western, Hell's Hinges,",
+   "depois": "*The Italian* e o faroeste de William S. Hart *Hell's Hinges*,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "clara-williams",
+   "onde": "x/0/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "clara-williams",
+   "onde": "x/0/1",
+   "antes": "havia sido submetido",
+   "depois": "havia sido submetida",
+   "motivo": "gênero"
+  },
+  {
+   "id": "clara-williams",
+   "onde": "x/0/1",
+   "antes": "cinco dias após seu 40o aniversário, ela morreu em sua casa em Los Angeles, seguindo o que a mídia relatou como \"uma doença prolongada\". Ela foi deixada pelo marido e um irmão.",
+   "depois": "cinco dias após seu 40º aniversário, morreu em sua casa em Los Angeles, após o que a imprensa descreveu como \"uma doença prolongada\". Deixou o marido e um irmão.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "clarence-g-badger",
+   "onde": "l/0",
+   "antes": "foi um diretor de cinema americano de filmes nas décadas de 1910, 1920 e 1930. Seus filmes incluem It and Red Hair,",
+   "depois": "foi um diretor de cinema americano, ativo nas décadas de 1910, 1920 e 1930. Seus filmes incluem *It* e *Red Hair*,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "clarence-g-badger",
+   "onde": "l/1",
+   "antes": "para dirigir o rio Rangle (1936) e decidiu se aposentar lá, fazendo apenas mais uma característica,",
+   "depois": "para dirigir *Rangle River* (1936) e decidiu se aposentar lá, fazendo apenas mais um longa-metragem,",
+   "motivo": "título traduzido, falso cognato"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "l/0",
+   "antes": "Ele apareceu pela primeira vez no palco em mais de 90 filmes entre 1918 e 1939, incluindo o Oscar nomeado A Tale of Two Cities (1935)",
+   "depois": "Atuou no teatro e em mais de 90 filmes entre 1918 e 1939, incluindo *A Tale of Two Cities* (1935), indicado ao Oscar,",
+   "motivo": "frase sem sentido; conferente: sem afirmar que começou no teatro"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/0/0",
+   "antes": "Ele se tornou um vendedor de viagens para uma empresa de atacado, vendendo vinagre. Enquanto estava assim envolvido, ele se juntou",
+   "depois": "Tornou-se caixeiro-viajante de uma empresa atacadista, vendendo vinagre. Nessa época, juntou-se",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/0/0",
+   "antes": "o viu agir e garantiu-lhe para o seu filme,",
+   "depois": "o viu atuar e o contratou para seu filme",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/1/h",
+   "antes": "Mais tarde anos e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/1/1",
+   "antes": "Em 1o de novembro de 1939, uma governanta encontrou Gillingwater morta,",
+   "depois": "Em 1º de novembro de 1939, uma governanta encontrou Gillingwater morto,",
+   "motivo": "gênero, ordinal"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/1/1",
+   "antes": "morto, sentada",
+   "depois": "morto, sentado",
+   "motivo": "gênero"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "l/0",
+   "antes": "1 de novembro de 1939",
+   "depois": "1º de novembro de 1939",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/1/1",
+   "antes": "auto-infligido",
+   "depois": "autoinfligido",
+   "motivo": "grafia"
+  },
+  {
+   "id": "cleo-moore",
+   "onde": "l/0",
+   "antes": "geralmente apresentada no papel de uma loira bomba em filmes",
+   "depois": "geralmente escalada como loira explosiva em filmes",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cleo-moore",
+   "onde": "l/0",
+   "antes": "Ela também se tornou uma garota conhecida.",
+   "depois": "Também se tornou uma pin-up conhecida.",
+   "motivo": "termo cortado"
+  },
+  {
+   "id": "cleo-moore",
+   "onde": "x/0/0",
+   "antes": "no Colégio Comercial do Papa em Baton Rouge.",
+   "depois": "no Pope's Commercial College, em Baton Rouge.",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "cleo-ridgely",
+   "onde": "l/0",
+   "antes": "(nascido Freda Cleo Helwig,",
+   "depois": "(nascida Freda Cleo Helwig;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "cleo-ridgely",
+   "onde": "l/0",
+   "antes": "foi uma estrela de filmes silenciosos e sonoros.",
+   "depois": "foi uma estrela do cinema mudo e do falado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cleo-ridgely",
+   "onde": "l/0",
+   "antes": "no qual ela teve um pouco de participação.",
+   "depois": "no qual fez uma pequena participação.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "cleo-ridgely",
+   "onde": "x/1/0",
+   "antes": "as comédias Laurel e Hardy",
+   "depois": "as comédias de O Gordo e o Magro",
+   "motivo": "nome usual no Brasil"
+  },
+  {
+   "id": "cleo-ridgely",
+   "onde": "f/Cônjuge",
+   "antes": "Jaudon M. Ridgely James W. Horne",
+   "depois": "Jaudon M. Ridgely, James W. Horne",
+   "motivo": "vírgula faltando"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "chaim-soutine",
+   "onde": "l/0",
+   "problema": "anglicismo \"fez uma grande contribuição\" (deu grande contribuição)"
+  },
+  {
+   "id": "chaim-soutine",
+   "onde": "x/0/0",
+   "problema": "\"filhos nascidos dos pais\" e \"técnica de visão e pintura\" com redação literal"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "x/0/0",
+   "problema": "\"estava em termos amigáveis com Olson\" (literal de on friendly terms) e \"enquanto ele estava assistindo de uma janela na casa\" truncado/literal"
+  },
+  {
+   "id": "christina-s-world",
+   "onde": "t",
+   "problema": "título em inglês; verificar se há título brasileiro usual (O Mundo de Cristina) em fonte brasileira"
+  },
+  {
+   "id": "claude-gillingwater",
+   "onde": "x/1/1",
+   "problema": "\"de um ferimento de bala autoinfligido\" solto na frase; inglês solto \"Columbarium of Prayer, Niche 10628\""
+  },
+  {
+   "id": "clara-williams",
+   "onde": "x/0/0",
+   "problema": "\"ex-estrela de cinema que o Times relatou ser\" e \"quantidade de prazer a ser apreciado da vida doméstica\" com tradução literal"
+  },
+  {
+   "id": "carmel-myers",
+   "onde": "x/3/0",
+   "problema": "\"que é hebraico para vida\" (anglicismo: que significa vida em hebraico)"
+  },
+  {
+   "id": "carlyle-blackwell",
+   "onde": "x/1/0",
+   "problema": "\"se apresentou no palco ao vivo\" redundante/literal"
+  },
+  {
+   "id": "cleo-moore",
+   "onde": "x/0/1",
+   "problema": "\"que foi assassinado enquanto senador\" (quando era senador)"
+  },
+  {
+   "id": "charles-bryant",
+   "onde": "x/1/1",
+   "problema": "idade \"Bryant, 43\" em 1925 não bate com nascimento em 1879; conferir na base"
+  }
+ ],
+ "lidos": [
+  "carl-harbaugh",
+  "carlyle-blackwell",
+  "carmel-myers",
+  "carter-dehaven",
+  "catherine-calvert",
+  "chaim-soutine",
+  "chalkidiki",
+  "charles-bryant",
+  "charles-butterworth",
+  "charles-f-haas",
+  "charles-giblyn",
+  "charles-k-gerrard",
+  "charles-maigne",
+  "charles-morton",
+  "charles-quigley",
+  "charles-swickard",
+  "christina-s-world",
+  "cinema-of-taiwan",
+  "cirencester",
+  "claire-whitney",
+  "clara-williams",
+  "clarence-g-badger",
+  "claude-gillingwater",
+  "cleo-moore",
+  "cleo-ridgely"
+ ]
+}

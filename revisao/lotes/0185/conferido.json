@@ -1,0 +1,1033 @@
+{
+ "edicoes": [
+  {
+   "id": "desperate-journey",
+   "onde": "l/0",
+   "antes": "Desesperado Journey é",
+   "depois": "*Desperate Journey* é",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "l/0",
+   "antes": "saindo do Terceiro Reich, muitas vezes com os punhos.",
+   "depois": "abrindo caminho para fora do Terceiro Reich, muitas vezes a socos.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "l/1",
+   "antes": "o precursor dos Heróis de Hogan",
+   "depois": "o precursor de *Hogan's Heroes*",
+   "motivo": "título literal"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "x/0/0",
+   "antes": "Lane-Ferris está gravemente ferido",
+   "depois": "Lane-Ferris fica gravemente ferido",
+   "motivo": "redação"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "x/0/0",
+   "antes": "os cinco tripulantes sobreviventes - Forbes, oficial de vôo americano Johnny Hammond, Sargento de Voo. Kirk Edwards, o oficial de vôo Jed Forrest e o sargento de vôo. Lloyd Hollis... são capturados pelos alemães.",
+   "depois": "os cinco tripulantes sobreviventes (Forbes, o oficial aviador americano Johnny Hammond, o sargento de voo Kirk Edwards, o oficial aviador Jed Forrest e o sargento de voo Lloyd Hollis) são capturados pelos alemães.",
+   "motivo": "lista truncada e pontuação"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "f/Elenco",
+   "antes": "Errol Flynn Ronald Reagan",
+   "depois": "Errol Flynn, Ronald Reagan",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "desperate-journey",
+   "onde": "f/Música",
+   "antes": "Max Steiner Leo F. Forbstein",
+   "depois": "Max Steiner, Leo F. Forbstein",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/0/0",
+   "antes": "em uma adaptação de James Barrie, What Every Woman Knows. Em Londres, em 1951, ela apareceu no palco em The Hollow, de Agatha Christie, e Otelo, de Orson Welles.",
+   "depois": "em uma adaptação de *What Every Woman Knows*, de James Barrie. Em Londres, em 1951, atuou no palco em *The Hollow*, de Agatha Christie, e no *Otelo* montado por Orson Welles.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/1/0",
+   "antes": "na série da NBC Western Overland Trail, estrelando William Bendix e Doug McClure. Foster também apareceu em 1960 em outros três NBC Westerns,",
+   "depois": "no faroeste *Overland Trail*, da NBC, estrelado por William Bendix e Doug McClure. Foster também apareceu em 1960 em outros três faroestes da NBC:",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/1/0",
+   "antes": "Have Gun - Will Travel, 4a temporada",
+   "depois": "*Have Gun – Will Travel*, 4ª temporada",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal",
+   "motivo": "ponto no título; seção não trata da morte"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/2/0",
+   "antes": "um roteirista de rádio-televisão de Hollywood",
+   "depois": "um roteirista de rádio e televisão de Hollywood",
+   "motivo": "redação"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "x/2/0",
+   "antes": "Ela pediu custódia e US$ 1 em pensão alimentícia. O casal se reconciliou, mas provou ser temporário, já que se separaram duas vezes mais antes de finalmente se divorciarem em 1959.",
+   "depois": "Pediu a guarda dos filhos e US$ 1 de pensão alimentícia. O casal se reconciliou, mas por pouco tempo: separaram-se mais duas vezes antes do divórcio definitivo, em 1959.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dianne-foster",
+   "onde": "f/Cônjuge",
+   "antes": "Andrew Allan (m. 1951; div. 195?) Joel Murcott Harold Rowe",
+   "depois": "Andrew Allan, Joel Murcott, Harold Rowe",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "dick-haymes",
+   "onde": "x/1/0",
+   "antes": "Haymes experimentou alcoolismo e teve sérios problemas financeiros mais tarde na vida. No início dos anos 1960, ele declarou falência com $500.000 em dívidas.",
+   "depois": "Mais tarde, Haymes enfrentou o alcoolismo e sérios problemas financeiros. No início dos anos 1960, declarou falência com US$ 500 mil em dívidas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "l/0",
+   "antes": "A pintura digital é uma pintura física feita com o uso de eletrônica digital e robótica de pintura a jato dentro do contexto de arte digital ou imagens de arte pictórica feitas com pixels em uma tela de computador que imita obras de arte das histórias tradicionais de pintura e ilustração.",
+   "depois": "No contexto da arte digital, a pintura digital é tanto a pintura física feita com eletrônica digital e robôs de pintura a jato quanto a imagem pictórica feita com pixels na tela do computador, que imita obras da tradição da pintura e da ilustração.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/0/0",
+   "antes": "um estudante de graduação no MIT",
+   "depois": "estudante de pós-graduação no MIT",
+   "motivo": "graduate student"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/0/0",
+   "antes": "O Sketchpad acabou levando à criação do Rand Tablet para trabalhar no projeto GRAIL em 1968, e o primeiro tablet foi criado.",
+   "depois": "O Sketchpad acabou levando à criação, em 1968, do Rand Tablet, para o projeto GRAIL: foi o primeiro tablet.",
+   "motivo": "frase confusa"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/0/0",
+   "antes": "usados em programas CAD (Design Auxiliado por Computador). Tablets gráficos modernos são as ferramentas escolhidas por pintores digitais.",
+   "depois": "usados em programas CAD (projeto assistido por computador). Os tablets gráficos modernos são a ferramenta preferida dos pintores digitais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/1/h",
+   "antes": "Comprimidos",
+   "depois": "Tablets",
+   "motivo": "tablets ≠ comprimidos"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/1/0",
+   "antes": "tem sido uma ideia desde 1968, quando a empresa RAND (Pesquisa e Desenvolvimento) de Santa Monica, desenvolveu",
+   "depois": "existe desde 1968, quando a RAND Corporation, de Santa Monica, desenvolveu",
+   "motivo": "redação"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/1/0",
+   "antes": "Esses digitalizadores foram usados como dispositivo de entrada para muitos sistemas CAD (design assistido por computador) de ponta, bem como empacotados com PCs e software CAD baseado em PC como o AutoCAD.",
+   "depois": "Esses digitalizadores serviram de dispositivo de entrada para muitos sistemas CAD de ponta e também eram vendidos junto com PCs e com programas de CAD para PC, como o AutoCAD.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/2/0",
+   "antes": "A primeira versão deste programa foi introduzida em 22 de janeiro de 1984, na Apple Lisa.",
+   "depois": "A primeira versão do programa foi lançada em 24 de janeiro de 1984, com o primeiro Macintosh.",
+   "motivo": "fato errado na base; confirmado no verbete MacPaint (en.wikipedia)"
+  },
+  {
+   "id": "digital-painting",
+   "onde": "x/2/0",
+   "antes": "e a última versão do MacPaint foi o MacPaint 2.0 lançado em 1998.",
+   "depois": "e a última versão foi o MacPaint 2.0, lançado em 1988; o programa deixou de ser vendido em 1998.",
+   "motivo": "data errada; confirmada no verbete MacPaint (en.wikipedia)"
+  },
+  {
+   "id": "dino",
+   "onde": "l/0",
+   "antes": "Foi uma adaptação de uma teleplay de mesmo nome originalmente transmitida em 1956 no Westinghouse Studio One. A foto foi lançada como parte de um duplo filme em abril de 1957.",
+   "depois": "Foi adaptado de um teleteatro homônimo, exibido originalmente em 1956 no *Westinghouse Studio One*. O filme foi lançado em sessão dupla em abril de 1957.",
+   "motivo": "inglês solto e \"foto\""
+  },
+  {
+   "id": "dino",
+   "onde": "x/0/0",
+   "antes": "onde ele passou vários anos por participar de um assassinato de um vigia noturno quando ele tinha 13 anos. Ele é trazido pelo seu assistente Sr. Mandel para Larry Sheridan (Brian Keith), um assistente na casa de assentamento local, para terapia.",
+   "depois": "onde passou vários anos por ter participado, aos 13 anos, do assassinato de um vigia noturno. O sr. Mandel, que acompanha seu caso, o leva para fazer terapia com Larry Sheridan (Brian Keith), assistente social do centro comunitário do bairro.",
+   "motivo": "tradução literal (settlement house)"
+  },
+  {
+   "id": "dino",
+   "onde": "x/0/0",
+   "antes": "Embora inicialmente hesitante em assumir um novo paciente devido à sua carga de trabalho pesada, ele concorda em ver Dino e continua vendo-o depois que ele conhece o jovem problemático. É revelado que a vida familiar de Dino é problemática e que Dino tem tanto problema em gostar de si mesmo quanto os outros gostam dele. Enquanto ele esteve fora, seu irmão esteve envolvido com uma gangue",
+   "depois": "Embora de início hesite em assumir um novo paciente por excesso de trabalho, Sheridan aceita atender Dino e continua a vê-lo depois de conhecer o jovem problemático. Descobre-se que a vida familiar de Dino é difícil e que ele tem tanta dificuldade em gostar de si mesmo quanto os outros têm em gostar dele. Enquanto ele esteve internado, seu irmão se envolveu com uma gangue",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "dominate",
+   "onde": "t",
+   "antes": "Dominar",
+   "depois": "Dominato",
+   "motivo": "título: termo histórico, não verbo"
+  },
+  {
+   "id": "dominate",
+   "onde": "l/0",
+   "antes": "O Dominado era um período tradicionalmente usado para descrever o Império Romano começando com o reinado do imperador Diocleciano. O termo Dominate é agora raramente usado como modelo analítico em bolsas de estudos modernas.",
+   "depois": "Dominato é o nome tradicionalmente dado ao período do Império Romano que começa com o reinado do imperador Diocleciano. Hoje o termo é raramente usado como modelo analítico nos estudos acadêmicos.",
+   "motivo": "termo e \"bolsas de estudos\""
+  },
+  {
+   "id": "dominate",
+   "onde": "l/1",
+   "antes": "Proposto no século XIX pelo estudioso alemão Theodor Mommsen, ele o contrastou",
+   "depois": "O termo foi proposto no século 19 pelo estudioso alemão Theodor Mommsen, que o contrastou",
+   "motivo": "sujeito e século"
+  },
+  {
+   "id": "dominate",
+   "onde": "l/1",
+   "antes": "passando de um legitimado por um Senado republicano e povo para um onde o imperador se tornou o estado.",
+   "depois": "passando de um império legitimado pelo Senado e pelo povo, à maneira republicana, para um império em que o imperador se tornou o próprio Estado.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "dominate",
+   "onde": "l/2",
+   "antes": "Desde o início do século XX,",
+   "depois": "Desde o início do século 20,",
+   "motivo": "século"
+  },
+  {
+   "id": "dominate",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "dominate",
+   "onde": "x/0/0",
+   "antes": "os conceitos de Principado e Dominado na literatura",
+   "depois": "os conceitos de Principado e Dominato na literatura",
+   "motivo": "termo"
+  },
+  {
+   "id": "dominate",
+   "onde": "x/1/0",
+   "antes": "O conceito de Theodor Mommsen do \"Dominado\" foi fundamentado",
+   "depois": "O conceito de \"Dominato\" de Theodor Mommsen fundamentava-se",
+   "motivo": "termo"
+  },
+  {
+   "id": "dominate",
+   "onde": "x/1/0",
+   "antes": "Os historiadores descreveram o Dominado como",
+   "depois": "Os historiadores descreveram o Dominato como",
+   "motivo": "termo"
+  },
+  {
+   "id": "don-castle",
+   "onde": "l/0",
+   "antes": "(nascido Marion Goodman, Jr. 29 de setembro de 1917",
+   "depois": "(nascido Marion Goodman Jr.; 29 de setembro de 1917",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "don-castle",
+   "onde": "x/0/0",
+   "antes": "onde era colega de quarto com Jack Wrather.",
+   "depois": "onde foi colega de quarto de Jack Wrather.",
+   "motivo": "redação"
+  },
+  {
+   "id": "don-castle",
+   "onde": "x/0/1",
+   "antes": "A semelhança de Castle com Clark Gable começou sua carreira como ator.",
+   "depois": "Foi a semelhança com Clark Gable que deu início à carreira de ator de Castle.",
+   "motivo": "redação"
+  },
+  {
+   "id": "don-castle",
+   "onde": "x/0/2",
+   "antes": "Ele então se mudou para filmes, finalmente assinando com a Paramount Pictures, mas a Segunda Guerra Mundial parou sua carreira. Castle foi convocado para a Força Aérea do Exército, durante o qual fez filmes de treinamento para a Primeira Unidade de Cinema.",
+   "depois": "Passou então ao cinema e acabou contratado pela Paramount Pictures, mas a Segunda Guerra Mundial interrompeu sua carreira. Convocado para as Forças Aéreas do Exército, fez filmes de treinamento para a Primeira Unidade de Cinema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/0/0",
+   "antes": "tinha uma casa em 1805 Harrison Street.",
+   "depois": "tinha uma casa no número 1805 da Harrison Street.",
+   "motivo": "redação"
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/0/0",
+   "antes": "Kenyon estudou no Instituto Packer College",
+   "depois": "Kenyon estudou no Packer Collegiate Institute",
+   "motivo": "nome da escola"
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/0/0",
+   "antes": "em Brooklyn, Nova York. Seu irmão era dentista e o assemblista de Nova York Raymond T. Kenyon.",
+   "depois": "no Brooklyn, Nova York. Seu irmão, Raymond T. Kenyon, era dentista e deputado da Assembleia Estadual de Nova York.",
+   "motivo": "\"assemblista\""
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/1/0",
+   "antes": "na novela Crossroads na NBC",
+   "depois": "na radionovela *Crossroads*, da NBC,",
+   "motivo": "seção é rádio"
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/3/0",
+   "antes": "Kenyon foi casado quatro vezes.",
+   "depois": "Kenyon casou-se quatro vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/3/0",
+   "antes": "Era filho do compositor",
+   "depois": "Ele era filho do compositor",
+   "motivo": "sujeito ambíguo"
+  },
+  {
+   "id": "dorothea-kent",
+   "onde": "l/0",
+   "antes": "ela muitas vezes fazia de idiotas da heroína, e raramente fazia o papel principal.",
+   "depois": "ela muitas vezes fazia a amiga tola da heroína e raramente era a protagonista.",
+   "motivo": "frase sem sentido (base: dumb sidekicks)"
+  },
+  {
+   "id": "dorothea-kent",
+   "onde": "l/1",
+   "antes": "Filha do Sr. e Sra. Anthony Schaeffer",
+   "depois": "Filha do sr. e da sra. Anthony Schaeffer",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothea-kent",
+   "onde": "f/Local de nascimento",
+   "antes": "São José, Missouri, EUA",
+   "depois": "St. Joseph, Missouri, EUA",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "dorothy-arzner",
+   "onde": "l/0",
+   "antes": "desde a era silenciosa dos anos 1920",
+   "depois": "desde a era do cinema mudo, nos anos 1920,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dorothy-arzner",
+   "onde": "l/0",
+   "antes": "Com exceção da longa-metragem da diretora Lois Weber, Arzner foi a única diretora feminina trabalhando em Hollywood",
+   "depois": "Com exceção da veterana diretora Lois Weber, Arzner foi a única mulher a dirigir filmes em Hollywood",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "dorothy-arzner",
+   "onde": "l/0",
+   "antes": "Ela foi uma das poucas mulheres capazes de estabelecer uma carreira de sucesso e longa em Hollywood",
+   "depois": "Foi uma das poucas mulheres a construir uma carreira longa e bem-sucedida em Hollywood",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-arzner",
+   "onde": "l/0",
+   "antes": "a primeira mulher a se juntar à Directors Guild of America e a primeira mulher a dirigir um filme de som.",
+   "depois": "a primeira mulher a se filiar ao Directors Guild of America e a primeira a dirigir um filme sonoro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-arzner",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema",
+   "depois": "Diretora de cinema",
+   "motivo": "gênero"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/0/0",
+   "antes": "Hart era filha do executivo de seguros Walter Hart e Mary Hart.",
+   "depois": "Hart era filha de Walter Hart, executivo do ramo de seguros, e de Mary Hart.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/0/1",
+   "antes": "ela decidiu uma carreira de cantora.",
+   "depois": "ela decidiu seguir carreira de cantora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/1/0",
+   "antes": "Sua primeira grande estreia no cinema foi estrelando ao lado de Randolph Scott e Barbara Britton em Western Gunfighters (1947), um filme de Cinecolor para Columbia.",
+   "depois": "Seu primeiro papel importante no cinema foi ao lado de Randolph Scott e Barbara Britton no faroeste *Gunfighters* (1947), rodado em Cinecolor para a Columbia.",
+   "motivo": "\"Western\" colado ao título"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/2/0",
+   "antes": "Hart foi casado duas vezes e divorciado.",
+   "depois": "Hart casou-se e divorciou-se duas vezes.",
+   "motivo": "gênero e redação"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/2/1",
+   "antes": "Dorothy Hart morreu de Alzheimer",
+   "depois": "Dorothy Hart morreu em decorrência do mal de Alzheimer",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-hart",
+   "onde": "x/2/1",
+   "antes": "Ela sobreviveu com seu filho, uma irmã e três netos.",
+   "depois": "Deixou o filho, uma irmã e três netos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "l/0",
+   "antes": "(Dorothea Davis, 3 de junho de 1921 31 de maio de 1987) foi uma atriz canadense e modelo de John Robert Powers.",
+   "depois": "(nascida Dorothea Davis; 3 de junho de 1921 - 31 de maio de 1987) foi uma atriz canadense e modelo da agência de John Robert Powers.",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "x/0/0",
+   "antes": "Quando adolescente, Patrick era um modelo profissional de fotografia para modas de jovens mulheres em Creed's, Hudson's Bay e Sears catálogos de lojas de departamento, populares no Canadá.",
+   "depois": "Na adolescência, Patrick foi modelo fotográfica profissional de moda jovem feminina nos catálogos das lojas de departamentos Creed's, Hudson's Bay e Sears, populares no Canadá.",
+   "motivo": "gênero e ordem"
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "x/1/0",
+   "antes": "ela foi faturada sob o nome de nascimento",
+   "depois": "ela foi creditada com o nome de nascimento",
+   "motivo": "billed"
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "x/2/0",
+   "antes": "casou-se com a jogadora de hóquei Lynn Patrick",
+   "depois": "casou-se com o jogador de hóquei Lynn Patrick",
+   "motivo": "gênero"
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "x/2/1",
+   "antes": "Alguns anos depois de sua carreira no cinema, ela se casou com o dentista de Beverly Hills, Sterling Trevling \"Doc\". Bowen. O filho dela deste casamento era Sterling Terrence Terry. Bowen (b. 1944).",
+   "depois": "Com alguns anos de carreira no cinema, ela se casou com o dentista de Beverly Hills Sterling Trevling \"Doc\" Bowen. Desse casamento nasceu o filho Sterling Terrence \"Terry\" Bowen (n. 1944).",
+   "motivo": "lixo de pontuação e \"b.\""
+  },
+  {
+   "id": "dorothy-patrick",
+   "onde": "x/3/0",
+   "antes": "Pierce Brothers Westwood em West Los Angeles",
+   "depois": "no cemitério Pierce Brothers Westwood, em West Los Angeles",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-short",
+   "onde": "x/0/0",
+   "antes": "Nascido na Filadélfia",
+   "depois": "Nascida na Filadélfia",
+   "motivo": "gênero"
+  },
+  {
+   "id": "dorothy-short",
+   "onde": "x/0/0",
+   "antes": "em 1933 em uma base experimental.",
+   "depois": "em 1933, em caráter experimental.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dorothy-short",
+   "onde": "x/0/1",
+   "antes": "O ator Dave O'Brien, casado em 1936, no mesmo ano em que apareceram juntos na exploração de baixo orçamento Reefer Madness, que nos tempos modernos se tornou um filme de culto bem conhecido. Ela também apareceu em outro filme anti-maconha,",
+   "depois": "Casou-se com o ator Dave O'Brien em 1936, mesmo ano em que os dois apareceram juntos em *Reefer Madness*, filme de exploração de baixo orçamento que hoje é um conhecido filme cult. Ela também apareceu em outro filme antimaconha,",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/0",
+   "antes": "que trabalhou no cinema Kannada. Considerado um dos maiores",
+   "depois": "que trabalhou no cinema em canarês. Tido como um dos maiores",
+   "motivo": "nome da língua"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/0",
+   "antes": "tem um status de ídolo matinée na diáspora de Kannada, entre os quais ele é popularmente chamado de Nata Saarvabhouma (Imperador de Atores), Bangarada Manushya (Homem de Ouro), Vara Nata (ator de Gifted), Gaana GandharvaCandharva (Imperador de Atores).",
+   "depois": "tem status de ídolo das matinês na diáspora canaresa, que o chama de Nata Saarvabhouma (Imperador dos Atores), Bangarada Manushya (Homem de Ouro), Vara Nata (Ator Dotado) e Gaana Gandharva.",
+   "motivo": "lixo e tradução literal (ajustado pelo conferente)"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/0",
+   "antes": "Ele foi homenageado com Padma Bhushan em 1983 e Dadasaheb Phalke Award em 1995. Ele é o único ator a ganhar o prêmio nacional de canto de playback. Seus 39 filmes foram refeitos 63 vezes em 9 idiomas por 34 atores, tornando-o o primeiro ator cujos filmes foram refeitos mais de cinquenta vezes e o primeiro ator cujos filmes foram refeitos em nove idiomas. Ele foi o primeiro ator na Índia a fazer um papel que foi baseado em James Bond de uma maneira completa. O sucesso de seu filme Jedara Bale é creditado por ter inspirado amplamente um gênero de Indiana Bond em outras indústrias cinematográficas indianas.",
+   "depois": "Recebeu o Padma Bhushan em 1983 e o prêmio Dadasaheb Phalke em 1995. É o único ator a ganhar o prêmio nacional de melhor cantor de playback. Trinta e nove de seus filmes ganharam 63 refilmagens em 9 idiomas, por 34 atores, o que fez dele o primeiro ator com mais de cinquenta refilmagens de seus filmes e o primeiro com filmes refilmados em nove idiomas. Foi o primeiro ator da Índia a interpretar um papel inteiramente inspirado em James Bond. Atribui-se ao sucesso de seu filme *Jedara Bale* boa parte da inspiração para o gênero dos \"Bonds indianos\" em outras indústrias cinematográficas do país.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/0",
+   "antes": "\"25 Maiores Performances Ativas do Cinema Indiano\"",
+   "depois": "\"25 maiores atuações do cinema indiano\"",
+   "motivo": "tradução errada (acting)"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/1",
+   "antes": "depois de sua longa passagem como dramaturgo com Gubbi Veeranna's Gubbi Drama Company, que ele se juntou aos oito anos de idade antes de ter sua primeira chance como protagonista",
+   "depois": "depois de longa passagem pelo teatro na Gubbi Drama Company, de Gubbi Veeranna, à qual se juntou aos oito anos de idade, antes de ter sua primeira chance como protagonista",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/1",
+   "antes": "Ele passou a trabalhar em mais de 205 filmes que ensaiam uma variedade de papéis e se destacando em retratar personagens",
+   "depois": "Atuou depois em mais de 205 filmes, em papéis variados, destacando-se na interpretação de personagens",
+   "motivo": "\"ensaiam\""
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/1",
+   "antes": "13 de seus filmes receberam o Prêmio Nacional de Melhor Filme em Kannada",
+   "depois": "Treze de seus filmes receberam o Prêmio Nacional de Melhor Filme em Canarês",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/1",
+   "antes": "17 de seus filmes receberam prêmios Karnataka em cinco categorias diferentes.",
+   "depois": "Dezessete de seus filmes receberam prêmios estaduais de Karnataka em cinco categorias diferentes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/2",
+   "antes": "Ele cantava principalmente para seus filmes desde 1974.",
+   "depois": "A partir de 1974, cantou sobretudo em seus próprios filmes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/2",
+   "antes": "Por sua interpretação da última música, ele foi premiado com o prêmio de Melhor Cantora de Reproduzir Masculino.",
+   "depois": "Pela interpretação da última, recebeu o prêmio nacional de melhor cantor de playback.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/3",
+   "antes": "Ele é o único ator indiano a ser premiado com o Coronel Kentucky, a maior honra concedida pela Comunidade de Kentucky nos Estados Unidos. Conhecido por seu estilo de vida disciplinado e simples, tanto pessoal quanto profissionalmente, ele também era um ávido artista de música Yoga, Pranayama e Carnatic.",
+   "depois": "É o único ator indiano a receber o título de Coronel do Kentucky, a maior honraria concedida pelo estado americano do Kentucky. Conhecido pelo estilo de vida disciplinado e simples, tanto na vida pessoal quanto na profissional, era também praticante assíduo de ioga e pranayama e de música carnática.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/3",
+   "antes": "Seus olhos foram doados como por seu último desejo.",
+   "depois": "Seus olhos foram doados, como era seu último desejo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/4",
+   "antes": "Rajkumar recebeu onze prêmios Karnataka State Film, incluindo nove de Melhor Ator e dois de Melhor Cantor,",
+   "depois": "Rajkumar recebeu onze prêmios estaduais de cinema de Karnataka, entre eles nove de melhor ator e dois de melhor cantor,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/4",
+   "antes": "Ele detém o recorde de receber o prêmio Filmfare de Melhor Ator - Kannada e Karnataka State Film Award de Melhor Ator o maior número de vezes.",
+   "depois": "Detém o recorde de vitórias no prêmio Filmfare de melhor ator em canarês e no prêmio estadual de Karnataka de melhor ator.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/4",
+   "antes": "Ele é um destinatário do Padma Bhushan (1983) e o Dadasaheb Phalke Award (1995)",
+   "depois": "Recebeu o Padma Bhushan (1983) e o prêmio Dadasaheb Phalke (1995)",
+   "motivo": "\"destinatário\""
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/4",
+   "antes": "a receber um doutorado honorário por atuar.",
+   "depois": "a receber um doutorado honorário pela atuação.",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "f/Local de nascimento",
+   "antes": "Presidência Madras, Raj britânico",
+   "depois": "Presidência de Madras, Índia Britânica",
+   "motivo": "redação"
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "f/Movimento",
+   "antes": "Agitação Gokak",
+   "depois": "Movimento Gokak",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "driftwood",
+   "onde": "l/0",
+   "antes": "filmes de crime que a Republic se especializou.",
+   "depois": "filmes policiais em que a Republic se especializara.",
+   "motivo": "regência"
+  },
+  {
+   "id": "driftwood",
+   "onde": "x/0/0",
+   "antes": "Ela é a única membro da congregação. O padre então morre.",
+   "depois": "Ela é a única pessoa presente na congregação. O pastor então morre.",
+   "motivo": "\"padre\" para reverendo protestante"
+  },
+  {
+   "id": "driftwood",
+   "onde": "x/1/0",
+   "antes": "Em 1o de fevereiro",
+   "depois": "Em 1º de fevereiro",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "driftwood",
+   "onde": "x/1/0",
+   "antes": "e \"ambos tipificam e expandem a inspiração central de Dwan",
+   "depois": "e que \"ao mesmo tempo tipifica e amplia a inspiração central de Dwan",
+   "motivo": "concordância"
+  },
+  {
+   "id": "driftwood",
+   "onde": "f/Elenco",
+   "antes": "Ruth Warrick Walter Brennan Dean Jagger Charlotte Greenwood Natalie Wood",
+   "depois": "Ruth Warrick, Walter Brennan, Dean Jagger, Charlotte Greenwood, Natalie Wood",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "driftwood",
+   "onde": "f/Música",
+   "antes": "Nathan Scott Cy Feuer",
+   "depois": "Nathan Scott, Cy Feuer",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "l/1",
+   "antes": "O filme centra-se nos marinheiros Breezy, que se disfarçam de herdeiros de uma fortuna da empresa, e seu amigo Cookie, como eles se tornam parte de um esquema sofisticado.",
+   "depois": "O filme acompanha o marinheiro Breezy, que se faz passar pelo herdeiro de uma fortuna empresarial, e seu amigo Cookie, que acabam envolvidos num esquema sofisticado.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "l/1",
+   "antes": "recebeu críticas negativas de críticos e autores.",
+   "depois": "foi mal recebido por críticos e autores.",
+   "motivo": "redação"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "x/0/0",
+   "antes": "O Duque da Marinha foi dirigido",
+   "depois": "*Duke of the Navy* foi dirigido",
+   "motivo": "título traduzido só aqui"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "x/0/0",
+   "antes": " Foi produzido por Coyle também. A música para o filme foi feita por Clarence Wheeler, enquanto a cinematografia foi feita por Mack Stengler.",
+   "depois": " A música é de Clarence Wheeler, e a fotografia, de Mack Stengler.",
+   "motivo": "repetição e redação"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "f/Roteiro",
+   "antes": "William Beaudine Gerald Drayson Adams John T. Coyle",
+   "depois": "William Beaudine, Gerald Drayson Adams, John T. Coyle",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "duke-of-the-navy",
+   "onde": "f/Elenco",
+   "antes": "Ralph Byrd Stubby Kruger Veda Ann Borg",
+   "depois": "Ralph Byrd, Stubby Kruger, Veda Ann Borg",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "x/0/0",
+   "antes": "criado em Berlim, DuPont era filho dos jornalistas Hedwig Friedlander e Hermann DuPont,",
+   "depois": "criado em Berlim, Dupont era filho dos jornalistas Hedwig Friedlander e Hermann Dupont,",
+   "motivo": "grafia"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "x/0/0",
+   "antes": "Universidade de Berlim, DuPont começou a trabalhar em 1911 como repórter, colunista e, eventualmente, editor do Berliner Allgemeinen Zeitung.",
+   "depois": "Universidade de Berlim, Dupont começou a trabalhar em 1911 como repórter, colunista e, por fim, editor do *Berliner Allgemeine Zeitung*.",
+   "motivo": "falso cognato e grafia"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "x/1/0",
+   "antes": "Seu primeiro projeto foi Love Me and the World Is Mine no início do verão de 1926, que superou o orçamento (US$ 350.000) e não foi um sucesso.",
+   "depois": "Seu primeiro projeto, no início do verão de 1926, foi *Love Me and the World Is Mine*, que estourou o orçamento (US$ 350 mil) e não fez sucesso.",
+   "motivo": "redação"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "f/Local de nascimento",
+   "antes": "Zeitz, Província da Saxônia Império Alemão",
+   "depois": "Zeitz, Província da Saxônia, Império Alemão",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "f/Local da morte",
+   "antes": "Hollywood, Califórnia Estados Unidos",
+   "depois": "Hollywood, Califórnia, EUA",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "e-a-dupont",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema roteirista",
+   "depois": "Diretor de cinema, roteirista",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "e-c-segar",
+   "onde": "l/0",
+   "antes": "conhecida pelo pseudônimo E. C. Segar, foi uma cartunista americana.",
+   "depois": "conhecido pelo pseudônimo E. C. Segar, foi um cartunista americano.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "e-c-segar",
+   "onde": "l/1",
+   "antes": "\"o gênio desenfreado, tanto quanto eu estava preocupado\".",
+   "depois": "\"o gênio desenfreado, no que me diz respeito\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "e-c-segar",
+   "onde": "x/0/0",
+   "antes": "O filho de Erma Irene (Crisler) e Amzi Andrews Segar, um trabalhador, suas primeiras experiências de trabalho incluíram ajudar seu pai na pintura de casa e na suspensão de papel. Com a habilidade de tocar bateria, ele também forneceu acompanhamento musical para filmes e vaudeville atua no teatro local, onde ele acabou sendo dado o trabalho de projecionista de cinema na Ópera de Chester, onde ele também fez performances ao vivo.",
+   "depois": "Filho de Erma Irene (Crisler) e Amzi Andrews Segar, um trabalhador braçal, teve como primeiros trabalhos ajudar o pai a pintar casas e a colocar papel de parede. Como sabia tocar bateria, também fazia o acompanhamento musical de filmes e de números de vaudeville no teatro local, a Chester Opera House, onde acabou ganhando o posto de projecionista e também se apresentava ao vivo.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "e-c-segar",
+   "onde": "x/0/0",
+   "antes": "Ele fez um curso de cartooning de W. L. Evans, de Cleveland, Ohio. Ele disse que depois do trabalho ele \"acenou as lâmpadas de óleo por volta da meia-noite e trabalhou no curso até as 3 da manhã.\"",
+   "depois": "Fez o curso de cartum de W. L. Evans, de Cleveland, Ohio. Contou que, depois do trabalho, à luz de lampiões a óleo, estudava da meia-noite até as 3 da manhã.",
+   "motivo": "citação sem sentido (ajustado pelo conferente)"
+  },
+  {
+   "id": "e-c-segar",
+   "onde": "x/1/h",
+   "antes": "Mais tarde, vida e morte",
+   "depois": "Últimos anos e morte",
+   "motivo": "título sem sentido"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "l/0",
+   "antes": "Borda da Escuridão (também conhecido como Noruega em Revolta) é um filme da Segunda Guerra Mundial de 1943 dirigido por Lewis Milestone que apresenta Errol Flynn, Ann Sheridan e Walter Huston. O filme é baseado em um roteiro escrito por Robert Rossen, que foi adaptado do romance de 1942 The Edge of Darkness de William Woods.",
+   "depois": "*Edge of Darkness* (também conhecido como *Norway in Revolt*) é um filme de 1943 sobre a Segunda Guerra Mundial, dirigido por Lewis Milestone e estrelado por Errol Flynn, Ann Sheridan e Walter Huston. O roteiro, de Robert Rossen, adapta o romance *The Edge of Darkness* (1942), de William Woods.",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "x/0/0",
+   "antes": "se apegam ao pretexto de viver graciosamente e ignoram os ocupantes. O médico também preferiria permanecer neutro, mas está rasgado.",
+   "depois": "agarram-se à aparência de uma vida refinada e ignoram os ocupantes. O médico preferiria permanecer neutro, mas está dividido.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "x/0/0",
+   "antes": "é um membro da resistência, romanticamente envolvido com seu líder, Gunnar Brogge.",
+   "depois": "é membro da resistência e tem um romance com o líder do grupo, Gunnar Brogge.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "x/0/0",
+   "antes": "Embora ela ame seu irmão, Karen faz saber aos habitantes da cidade que Johann é um Quisling.",
+   "depois": "Embora ame o irmão, Karen avisa aos moradores que Johann é um colaboracionista.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "x/1/0",
+   "antes": "Novel Original Edge of Darkness foi baseado",
+   "depois": "*Edge of Darkness* foi baseado",
+   "motivo": "lixo em inglês"
+  },
+  {
+   "id": "edge-of-darkness",
+   "onde": "x/1/0",
+   "antes": "comprou os direitos do filme em janeiro de 1942 por US$ 30.000.",
+   "depois": "comprou os direitos de adaptação em janeiro de 1942 por US$ 30 mil.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "l/0",
+   "antes": "foi uma atriz da Broadway americana, Florodora, autora e sensação da mídia durante o início dos anos 1900.",
+   "depois": "foi uma atriz americana da Broadway, uma das garotas do musical *Florodora*, escritora e sensação da imprensa no início dos anos 1900.",
+   "motivo": "termo solto"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "l/0",
+   "antes": "Ela era casada com Edwin Stacey de Cincinnati, Ohio, e mais tarde Nat C. Goodwin.",
+   "depois": "Foi casada com Edwin Stacey, de Cincinnati, Ohio, e depois com Nat C. Goodwin.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "x/0/0",
+   "antes": "Seus irmãos incluíam William Patton Thornton",
+   "depois": "Entre os irmãos dele estavam William Patton Thornton",
+   "motivo": "referente ambíguo"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "x/0/0",
+   "antes": "Entre seus primos influentes estavam o juiz de reconstrução militar James Johnston Thornton e Hon. Samuel W. Thornton,",
+   "depois": "Entre os primos influentes dele estavam James Johnston Thornton, juiz no período da Reconstrução militar, e Samuel W. Thornton,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "x/0/1",
+   "antes": "morreu em um asilo em Kankakee",
+   "depois": "morreu em um hospício em Kankakee",
+   "motivo": "redação"
+  },
+  {
+   "id": "edna-goodrich",
+   "onde": "x/0/1",
+   "antes": "Ele sofria de doença mental, derivada de insolação recebida em marcha para a Batalha de Gettysburg.",
+   "depois": "Sofria de doença mental, causada por uma insolação sofrida na marcha para a Batalha de Gettysburg.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-buzzell",
+   "onde": "l/0",
+   "antes": "os filmes dos Irmãos Marx no Circo (1939) e Go West (1940)",
+   "depois": "os filmes dos Irmãos Marx *At the Circus* (1939) e *Go West* (1940)",
+   "motivo": "título mutilado"
+  },
+  {
+   "id": "edward-buzzell",
+   "onde": "l/0",
+   "antes": "Neptuno's Daughter",
+   "depois": "Neptune's Daughter",
+   "motivo": "grafia do título"
+  },
+  {
+   "id": "edward-buzzell",
+   "onde": "l/1",
+   "antes": "a versão cinematográfica de 1929 de Little Johnny Jones com Alice Day, de George M. Cohan. Buzzell apareceu em alguns curtas de Vitaphone e no curta de duas tiras, Technicolor, O Cabaré do Diabo (1930) como assistente de Satanás.",
+   "depois": "a versão cinematográfica de 1929 de *Little Johnny Jones*, de George M. Cohan, ao lado de Alice Day. Buzzell apareceu em alguns curtas da Vitaphone e no curta em Technicolor de dois rolos *The Devil's Cabaret* (1930), como assistente de Satanás.",
+   "motivo": "ordem e título literal"
+  },
+  {
+   "id": "edward-buzzell",
+   "onde": "l/2",
+   "antes": "era editor de música e sócio",
+   "depois": "era editor musical e sócio",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-ellis",
+   "onde": "l/0",
+   "antes": "Ele desempenhou o papel principal em O Homem Fino, bem como em Um Homem para Lembrar.",
+   "depois": "Ele fez o papel-título de *The Thin Man* e também o papel principal de *A Man to Remember*.",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "edward-ellis",
+   "onde": "x/0/0",
+   "antes": "Ele fez sua primeira aparição em Chicago em 1879.",
+   "depois": "Estreou nos palcos em Chicago em 1879.",
+   "motivo": "redação"
+  },
+  {
+   "id": "edward-ellis",
+   "onde": "x/0/0",
+   "antes": "Sua primeira apresentação adulta foi em Mary e John em 1905. Ele percorreu toda a América e também jogou na Inglaterra. Edward Ellis foi um autor dramático e também escreveu o roteiro para a peça de 1934 Affair of a Gentleman.",
+   "depois": "Sua primeira atuação como adulto foi em *Mary and John*, em 1905. Fez turnês por todos os Estados Unidos e também atuou na Inglaterra. Foi ainda dramaturgo e escreveu o texto da peça *Affair of a Gentleman* (1934).",
+   "motivo": "\"jogou\" (played) e título (ajustado pelo conferente)"
+  },
+  {
+   "id": "edward-ellis",
+   "onde": "x/1/0",
+   "antes": "O sindicato deles produziu uma filha,",
+   "depois": "Dessa união nasceu uma filha,",
+   "motivo": "falso cognato (union)"
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "l/0",
+   "antes": "pelos muitos auto-retratos que o artista produziu, incluindo auto-retratos nus. As formas do corpo torcidas e a linha expressiva que caracteriza",
+   "depois": "pelos muitos autorretratos que o artista produziu, inclusive nus. As formas retorcidas do corpo e a linha expressiva que caracterizam",
+   "motivo": "grafia e concordância"
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "x/0/0",
+   "antes": "o mestre da estação de Tulln na ferrovia federal austríaca, nasceu em 1851 em Viena para Karl Ludwig Schiele, um alemão de Ballenstedt e Aloisia Schimak; a mãe de Egon, Marie, nasceu em 1861 em Český Krumlov (Krumau) para Franz Soukup, um pai tcheco de Mirkovice, e Aloisia Poferl, uma mãe alemã.",
+   "depois": "chefe da estação de Tulln da ferrovia estatal austríaca, nasceu em 1851 em Viena, filho de Karl Ludwig Schiele, alemão de Ballenstedt, e de Aloisia Schimak; a mãe de Egon, Marie, nasceu em 1861 em Český Krumlov (Krumau), filha de Franz Soukup, tcheco de Mirkovice, e de Aloisia Poferl, alemã.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "x/0/0",
+   "antes": "Elvira morreu como uma criança de sífilis congênita. Antes do nascimento de Schiele, sua mãe tinha sofrido os natimortos de três filhos.",
+   "depois": "Elvira morreu ainda criança, de sífilis congênita. Antes do nascimento de Schiele, sua mãe tivera três filhos natimortos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "x/1/0",
+   "antes": "tinha queimado os estoques ferroviários que possuía, o que teria apoiado a família financeiramente. A irmã mais velha de Schiele, Melanie, tornou-se a única ganhadora de pão da família quando foi contratada como caixa de bilhetes na estação ferroviária local.",
+   "depois": "queimara as ações de ferrovias que possuía, que teriam garantido o sustento da família. A irmã mais velha de Schiele, Melanie, tornou-se o único arrimo da família ao ser contratada como bilheteira na estação ferroviária local.",
+   "motivo": "tradução literal (stocks, breadwinner)"
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "f/Obras notáveis",
+   "antes": "Mulher sentada com joelhos de Bent, Cardeal e Nun, Morte e a Donzela, A Família",
+   "depois": "Mulher sentada com joelho dobrado, Cardeal e freira, A morte e a donzela, A família",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "eileen-percy",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana nascida na Irlanda da era silenciosa.",
+   "depois": "foi uma atriz americana do cinema mudo, nascida na Irlanda.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "eileen-percy",
+   "onde": "x/0/0",
+   "antes": "Nascido em Belfast",
+   "depois": "Nascida em Belfast",
+   "motivo": "gênero"
+  },
+  {
+   "id": "eileen-percy",
+   "onde": "x/0/0",
+   "antes": "Ela voltou para Brooklyn aos nove anos, frequentando uma escola do convento lá. Depois de se formar no convento,",
+   "depois": "Voltou para o Brooklyn aos nove anos e lá frequentou uma escola de convento. Depois de se formar,",
+   "motivo": "redação"
+  },
+  {
+   "id": "eileen-percy",
+   "onde": "x/0/1",
+   "antes": "correspondente da equipe do Pittsburgh Post-Gazette.",
+   "depois": "correspondente do jornal *Pittsburgh Post-Gazette*.",
+   "motivo": "redação"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "desperate-journey",
+   "onde": "x/1/0",
+   "problema": "\"títulos de guerra\" (war bonds) deve ser \"bônus de guerra\""
+  },
+  {
+   "id": "dr-rajkumar",
+   "onde": "l/4",
+   "problema": "inglês solto: \"oito Filmfare Awards South e um National Film Award\""
+  },
+  {
+   "id": "egon-schiele",
+   "onde": "l/0",
+   "problema": "\"século XX\" deve ser \"século 20\""
+  },
+  {
+   "id": "eileen-percy",
+   "onde": "x/0/0",
+   "problema": "\"viveu em Brooklyn\" deve ser \"viveu no Brooklyn\""
+  },
+  {
+   "id": "doris-kenyon",
+   "onde": "x/0/0",
+   "problema": "\"ministro da Igreja Metodista Episcopal na Igreja Universitária\" confuso (pastor metodista episcopal da University Church)"
+  }
+ ],
+ "lidos": [
+  "desperate-journey",
+  "dianne-foster",
+  "dick-haymes",
+  "digital-painting",
+  "dino",
+  "dominate",
+  "don-castle",
+  "don-weis",
+  "doris-kenyon",
+  "dorothea-kent",
+  "dorothy-arzner",
+  "dorothy-hart",
+  "dorothy-patrick",
+  "dorothy-short",
+  "dr-rajkumar",
+  "driftwood",
+  "duke-of-the-navy",
+  "e-a-dupont",
+  "e-c-segar",
+  "edge-of-darkness",
+  "edna-goodrich",
+  "edward-buzzell",
+  "edward-ellis",
+  "egon-schiele",
+  "eileen-percy"
+ ]
+}

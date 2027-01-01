@@ -1,0 +1,1195 @@
+{
+ "edicoes": [
+  {
+   "id": "machine-gun-kelly",
+   "onde": "l/0",
+   "antes": "como o personagem titular, seu primeiro papel principal em um filme",
+   "depois": "no papel-título, seu primeiro papel de protagonista no cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "machine-gun-kelly",
+   "onde": "x/0/0",
+   "antes": "apelidado de \"Máquina de Armas\" por seu parceiro no crime Flo Becker por causa",
+   "depois": "apelidado de \"Machine Gun\" (metralhadora) por sua parceira no crime, Flo Becker, por causa",
+   "motivo": "tradução, gênero"
+  },
+  {
+   "id": "machine-gun-kelly",
+   "onde": "x/0/0",
+   "antes": "rouba um banco e eventualmente se torna inimigo público # 1.",
+   "depois": "rouba um banco e acaba se tornando o inimigo público número 1.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "machine-gun-kelly",
+   "onde": "x/0/0",
+   "antes": "dominado e ridicularizado pelo Flo.",
+   "depois": "dominado e ridicularizado por Flo.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "machine-gun-kelly",
+   "onde": "x/1/0",
+   "antes": "\"escreveu um roteiro muito bom com personagens fortes e bem-esboçados\", baseado em muitos fatos. Corman contratou R. Wright Campbell com a força de seu trabalho anterior, especialmente Five Guns West.",
+   "depois": "\"escreveu um roteiro muito bom com personagens fortes e bem delineados\", com base em muitos fatos. Corman o contratou por causa de seu trabalho anterior, especialmente *Five Guns West*.",
+   "motivo": "redundância, tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "t",
+   "antes": "Madonna de Bruges",
+   "depois": "Madona de Bruges",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/0",
+   "antes": "A Madonna de Bruges é uma escultura de mármore de Michelangelo da Virgem e da Criança.",
+   "depois": "A Madona de Bruges é uma escultura em mármore da Virgem com o Menino, de Michelangelo.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/1",
+   "antes": "A representação de Michelangelo da Madonna e da Criança difere significativamente das representações anteriores do mesmo assunto, que tendiam a apresentar uma Virgem piedosa sorrindo em uma criança segura em seus braços.",
+   "depois": "A representação da Virgem com o Menino feita por Michelangelo difere muito das anteriores sobre o mesmo tema, que costumavam mostrar uma Virgem devota sorrindo para o Menino que segura nos braços.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/1",
+   "antes": "Enquanto isso, Mary não se apega ao filho ou nem o olha, mas olha para baixo e para longe. Acredita-se que o trabalho foi originalmente destinado a uma peça de altar. Se assim for, então teria sido exibido de frente para a direita e olhando para baixo. A escultura do início do século XVI também exibe o estilo da Pirâmide do Renascimento, frequentemente visto nas obras de Leonardo da Vinci durante o final dos anos 1400.",
+   "depois": "Maria, por sua vez, não se agarra ao filho nem sequer olha para ele: olha para baixo, ao longe. Acredita-se que a obra se destinava originalmente a um retábulo. Se assim for, teria sido exposta voltada para a direita, olhando para baixo. A escultura, do início do século 16, também mostra a composição em pirâmide típica do Renascimento, frequente nas obras de Leonardo da Vinci no final do século 15.",
+   "motivo": "tradução, nome, século"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/2",
+   "antes": "Madonna e Criança compartilham certas semelhanças com a Pietà de Michelangelo, que foi concluída pouco antes - principalmente, o manto de Maria, e o movimento da cortina. A face longa e oval",
+   "depois": "A obra tem certas semelhanças com a Pietà de Michelangelo, concluída pouco antes, principalmente o manto de Maria e o movimento do panejamento. O rosto longo e oval",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/3",
+   "antes": "O trabalho também é notável",
+   "depois": "A obra também se destaca",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/3",
+   "antes": "foi comprado por Giovanni",
+   "depois": "foi comprada por Giovanni",
+   "motivo": "gênero"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/3",
+   "antes": "comerciantes de pano",
+   "depois": "comerciantes de tecidos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/4",
+   "antes": "conquistaram a Holanda austríaca durante as Guerras Revolucionárias Francesas; os cidadãos de Bruges foram ordenados a enviá-la e várias outras valiosas obras de arte para Paris. Foi devolvido",
+   "depois": "conquistaram os Países Baixos Austríacos durante as Guerras Revolucionárias Francesas; os cidadãos de Bruges receberam ordem de enviá-la a Paris, com várias outras obras de arte valiosas. Foi devolvida",
+   "motivo": "tradução"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "l/5",
+   "antes": "com o recuo de soldados alemães, que contrabandearam a escultura para a Alemanha envolta em colchões em um caminhão da Cruz Vermelha. Foi descoberto um ano depois em Altaussee, Áustria, dentro de uma mina de sal e voltou novamente. Agora está na Igreja de Nossa Senhora em Bruges, Bélgica. Isso é representado no filme de 2014 The Monuments Men.",
+   "depois": "quando soldados alemães em retirada a levaram às escondidas para a Alemanha, envolta em colchões, num caminhão da Cruz Vermelha. Foi encontrada um ano depois em Altaussee, na Áustria, dentro de uma mina de sal, e devolvida mais uma vez. Hoje está na Igreja de Nossa Senhora, em Bruges, na Bélgica. O episódio é retratado no filme *The Monuments Men* (2014).",
+   "motivo": "tradução, gênero"
+  },
+  {
+   "id": "madonna-of-bruges",
+   "onde": "f/Museu",
+   "antes": "Onze Lieve Vrouwekerk",
+   "depois": "Igreja de Nossa Senhora (Onze-Lieve-Vrouwekerk)",
+   "motivo": "ficha"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/0",
+   "antes": "(303-10 de agosto de 353)",
+   "depois": "(c. 303 – 10 de agosto de 353)",
+   "motivo": "data grudada"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/0",
+   "antes": "Decidivelmente derrotado",
+   "depois": "Derrotado de forma decisiva",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/1",
+   "antes": "Grande parte do curto reinado de Magnêncio estava preocupado em afirmar sua legitimidade.",
+   "depois": "Grande parte do curto reinado de Magnêncio foi dedicada a afirmar sua legitimidade.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/1",
+   "antes": "não tinha nenhuma reivindicação dinástica ao imperador.",
+   "depois": "não tinha nenhum direito dinástico ao trono imperial.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/1",
+   "antes": "da tirania de Constantes.",
+   "depois": "da tirania de Constante.",
+   "motivo": "nome"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/1",
+   "antes": "pelo governo Constantino. Isto, juntamente com sua incapacidade de neutralizar a guerra civil contra ele, levou historiadores modernos a designar Magnêncio como um usurpador ou \"imperador usurpante\" em vez de um imperador completo na sucessão imperial comum.",
+   "depois": "pelo governo da dinastia constantiniana. Isso, somado à sua incapacidade de vencer a guerra civil travada contra ele, levou os historiadores modernos a considerar Magnêncio um usurpador, e não um imperador de pleno direito na sucessão imperial regular.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/2",
+   "antes": "Talvez a consequência mais importante da revolta de Magnêncio foi",
+   "depois": "Talvez a consequência mais importante da revolta de Magnêncio tenha sido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "magnentius",
+   "onde": "l/2",
+   "antes": "de acordo com Zosimus,",
+   "depois": "de acordo com Zósimo,",
+   "motivo": "nome"
+  },
+  {
+   "id": "magnentius",
+   "onde": "f/Morte",
+   "antes": "10 August 353 (aged c. 50)",
+   "depois": "10 de agosto de 353 (c. 50 anos)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "mahlon-hamilton",
+   "onde": "l/0",
+   "antes": "Ele era filho de um barman nascido em Baltimore, Maryland, o mais velho de quatro filhos, com o resto dos irmãos sendo meninas.",
+   "depois": "Nascido em Baltimore, Maryland, era filho de um barman e o mais velho de quatro filhos; os outros três eram meninas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mahlon-hamilton",
+   "onde": "l/1",
+   "antes": "antes de se voltar para atuar.",
+   "depois": "antes de se dedicar à atuação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mahlon-hamilton",
+   "onde": "l/2",
+   "antes": "em peças como A Grande Questão, Israel, Quando Claudia Sorria, O Caperon e A Noite. Ele começou sua carreira no cinema durante a era silenciosa,",
+   "depois": "em peças como *The Great Question*, *Israel*, *When Claudia Smiles*, *The Chaperon* e *Overnight*. Começou sua carreira no cinema na era do cinema mudo,",
+   "motivo": "títulos inventados; tradução (base)"
+  },
+  {
+   "id": "mahlon-hamilton",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal",
+   "motivo": "ponto solto; seção não trata da morte"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "l/0",
+   "antes": "que ele co-escreveu",
+   "depois": "que ele coescreveu",
+   "motivo": "grafia"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "l/0",
+   "antes": "batedores indianos em uma expedição ao México durante a Guerra Civil Americana para destruir um bando de Apaches que têm invadido bases e assentamentos",
+   "depois": "batedores indígenas em uma expedição ao México durante a Guerra Civil Americana para destruir um bando de apaches que vinha atacando bases e povoados",
+   "motivo": "falso cognato, tradução"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "l/1",
+   "antes": "O filme foi filmado em vários locais no México, filmado em Eastman Color por Pathécolor, impresso pela Technicolor. O Major Dundee ficou famoso por suas filmagens e pós-produção difíceis, que viram o filme ser muito cortado da visão original de Peckinpah.",
+   "depois": "O filme foi rodado em várias locações no México, em Eastmancolor processado pela Pathécolor, com cópias feitas pela Technicolor. *Major Dundee* ficou famoso pelas filmagens e pela pós-produção difíceis, durante as quais o filme foi muito cortado em relação à visão original de Peckinpah.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "l/2",
+   "antes": "mas as revisões retrospectivas foram altamente positivas, após a liberação de um corte estendido mais perto da visão original de Peckinpah em 2005.",
+   "depois": "mas as críticas retrospectivas foram muito positivas depois do lançamento, em 2005, de uma versão estendida mais próxima da visão original de Peckinpah.",
+   "motivo": "falso cognato, tradução"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "f/Música",
+   "antes": "Daniele Amfitheatrof (theatrical cut), Christopher Caliendo (restored cut)",
+   "depois": "Daniele Amfitheatrof (versão de cinema), Christopher Caliendo (versão restaurada)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "major-dundee",
+   "onde": "f/Duração",
+   "antes": "123 minutos (corte teatral), 136 minutos (corte restaurado)",
+   "depois": "123 minutos (versão de cinema), 136 minutos (versão restaurada)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "x/0/0",
+   "antes": "As fortunas são acumuladas por um nincompoop milionários na tentativa de definir aristocracia e riqueza, em vez de realização.",
+   "depois": "as fortunas são acumuladas por milionários tolos que tentam estabelecer uma aristocracia baseada na riqueza, e não no mérito.",
+   "motivo": "inglês solto, frase sem sentido (base)"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "x/0/0",
+   "antes": "Ela diz ao pai, um banqueiro rico, que reclama ao diretor da universidade, e como a universidade é parcialmente financiada por esse mesmo banqueiro, Jones é chamada para explicar.",
+   "depois": "Ela conta ao pai, um banqueiro rico, que reclama ao reitor; como a universidade é financiada em parte por esse mesmo banqueiro, Jones é chamado a se explicar.",
+   "motivo": "tradução, gênero"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "x/0/0",
+   "antes": "decide demiti-lo das aulas",
+   "depois": "decide afastá-lo das aulas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "f/Produção",
+   "antes": "Trem Carr (producer)",
+   "depois": "Trem Carr",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "f/Elenco",
+   "antes": "See below",
+   "depois": "Charles Starrett, Pauline Brooks, George E. Stone, James Burke, Guy Usher",
+   "motivo": "inglês solto; elenco da base"
+  },
+  {
+   "id": "make-a-million",
+   "onde": "f/Fotografia",
+   "antes": "Harry Neumann A.S.C.",
+   "depois": "Harry Neumann",
+   "motivo": "sigla solta"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "l/0",
+   "antes": "diretor de cinema, escritor, produtor",
+   "depois": "diretor de cinema, roteirista, produtor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "l/1",
+   "antes": "durou a era silenciosa e sonora durante a Era de Ouro de Hollywood. Seu trabalho é caracterizado por um \"estilo visual dinâmico\" evidente em todos os gêneros que ele tratou.",
+   "depois": "atravessou a era do cinema mudo e a do cinema falado, durante a Era de Ouro de Hollywood. Seu trabalho se caracteriza por um \"estilo visual dinâmico\", evidente em todos os gêneros em que atuou.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "l/2",
+   "antes": "rotinas de piadas ultrajantes com Keaton e sofisticadas histórias em quadrinhos para a Paramount.",
+   "depois": "números de gags extravagantes com Keaton e comédias sofisticadas para a Paramount.",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "l/3",
+   "antes": "Sua atuação como diretor declinou com o advento do som, sofrendo com o aumento da censura, e sua dificuldade em se adaptar a uma câmera menos móvel e edição de estúdio de seu trabalho. Seus filmes posteriores eram muitas vezes limitados a comédias de família B, como a série da Família Jones, Lum e Abner e os filmes posteriores de Laurel e Hardy.",
+   "depois": "Seu trabalho como diretor declinou com o advento do som, prejudicado pelo aumento da censura, pela dificuldade de se adaptar a uma câmera menos móvel e pela montagem de seus filmes feita pelo estúdio. Seus filmes posteriores limitaram-se muitas vezes a comédias familiares de série B, como a série da Família Jones, Lum e Abner e os últimos filmes de O Gordo e o Magro.",
+   "motivo": "tradução, nome usual"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "l/4",
+   "antes": "têm acesso limitado aos arquivos.",
+   "depois": "têm acesso restrito nos arquivos.",
+   "motivo": "tradução; ajuste do conferente: regência"
+  },
+  {
+   "id": "malcolm-st-clair",
+   "onde": "f/Obras notáveis",
+   "antes": "Yankee Doodle em Berlim Uma Mulher do Mundo",
+   "depois": "*Yankee Doodle in Berlin*, *A Woman of the World*",
+   "motivo": "títulos inventados"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "t",
+   "antes": "Man at the Crossroads",
+   "depois": "O Homem na Encruzilhada",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/0",
+   "antes": "O homem na encruzilhada (1933) foi um afresco",
+   "depois": "*O Homem na Encruzilhada* (1933) foi um afresco",
+   "motivo": "título"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/0",
+   "antes": "Originalmente previsto para ser instalado",
+   "depois": "Previsto originalmente para ser instalado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/0",
+   "antes": "Como originalmente instalado, era uma obra de arte de três painéis. Um painel central, representando um trabalhador controlando máquinas, foi ladeado",
+   "depois": "Tal como foi instalado originalmente, era uma obra em três painéis. Um painel central, que representava um trabalhador controlando máquinas, era ladeado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/1",
+   "antes": "depois que o telégrama de Nova York reclamou",
+   "depois": "depois que o jornal *New York World-Telegram* reclamou",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/1",
+   "antes": "Quando estes foram descobertos, Nelson Rockefeller - na época um diretor do Rockefeller Center - queria Rivera para remover o retrato de Lenin",
+   "depois": "Quando essas imagens foram descobertas, Nelson Rockefeller, na época um diretor do Rockefeller Center, quis que Rivera removesse o retrato de Lenin",
+   "motivo": "tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/2",
+   "antes": "ordenou que o Homem nas Encruzilhadas fosse rebocado e destruído",
+   "depois": "ordenou que *O Homem na Encruzilhada* fosse coberto e destruído",
+   "motivo": "título, tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/2",
+   "antes": "sob o título variante Homem, Controlador do Universo.",
+   "depois": "com o título alternativo *Homem, Controlador do Universo*.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/3",
+   "antes": "nos filmes Cradle Will Rock (1999)",
+   "depois": "nos filmes *Cradle Will Rock* (1999)",
+   "motivo": "título"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "l/3",
+   "antes": "na coleção de Arquibaldo MacLeish de 1933, Frescos para a Cidade do Sr. Rockefeller, bem como no poema de 1933 de E. B. White \"Eu pinto o que vejo: uma balada de integridade artística\".",
+   "depois": "no livro de poemas de Archibald MacLeish *Frescoes for Mr. Rockefeller's City* (1933) e no poema \"I Paint What I See: A Ballad of Artistic Integrity\" (1933), de E. B. White.",
+   "motivo": "nome, títulos inventados"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "f/Movimento",
+   "antes": "Muralista mexicano",
+   "depois": "Muralismo mexicano",
+   "motivo": "ficha"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "f/Cidade",
+   "antes": "Cidade de Nova York",
+   "depois": "Nova York",
+   "motivo": "ficha"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "l/0",
+   "antes": "é uma escultura de bronze no centro de Bruxelas",
+   "depois": "O Manneken Pis é uma escultura de bronze no centro de Bruxelas",
+   "motivo": "frase sem sujeito"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "l/0",
+   "antes": "foi redesenhado pelo escultor Brabantine e colocado em prática em 1619.",
+   "depois": "foi refeito pelo escultor brabantino Jérôme Duquesnoy, o Velho, e instalado em 1619.",
+   "motivo": "inglês solto, nome perdido (ficha)"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "l/0",
+   "antes": "uma réplica foi exibida no local",
+   "depois": "uma réplica fica exposta no local",
+   "motivo": "tradução"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "l/1",
+   "antes": "Devido à sua natureza auto-deliberada, Manneken Pis também é um exemplo de beleza (francês), bem como de humor popular (zwanze) popular em Bruxelas.",
+   "depois": "Por seu caráter autoirônico, o Manneken Pis é também um exemplo de *belgitude* (termo francês para o jeito de ser belga) e do humor popular (*zwanze*) típico de Bruxelas.",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "l/2",
+   "antes": ", na junção do / e do pedestre /.",
+   "depois": ".",
+   "motivo": "nomes de ruas perdidos"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "x/0/h",
+   "antes": "Nomeando",
+   "depois": "Nome",
+   "motivo": "tradução"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "x/0/0",
+   "antes": "Menneke (n) Pis ou Menneke (n) Pist. Na verdade, no dialeto Brabante de Bruxelas (conhecido como Brusselian, e também às vezes referido como Marollian), een manneke significa um homem pequeno, enquanto een menneke significa um menino (é o diminutivo dos homens, significando menino), embora no flamengo moderno (a variante local dos holandeses), menneke também significa um homem pequeno (é sinônimo de mannetje). Hoje em dia, o nome Manneken Pis (holandês, ), geralmente traduzido como \"Pequeno Homem Pissing\" ou \"Pequeno Homem Peeing\" em Inglês, é oficial em francês e holandês.",
+   "depois": "Menneke(n) Pis ou Menneke(n) Pist. No dialeto brabantino de Bruxelas (chamado bruxelense, e às vezes também marolliano), *een manneke* significa um homem pequeno, enquanto *een menneke* significa um menino; já no flamengo moderno (a variante local do neerlandês), *menneke* também significa homem pequeno (é sinônimo de *mannetje*). Hoje, o nome Manneken Pis (em neerlandês), que se costuma traduzir como \"homenzinho que faz xixi\", é o nome oficial tanto em francês quanto em neerlandês.",
+   "motivo": "tradução, inglês solto, parênteses vazios"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "f/Artista",
+   "antes": "Jérôme Duquesnoy the Elder",
+   "depois": "Jérôme Duquesnoy, o Velho",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "manneken-pis",
+   "onde": "f/Ano",
+   "antes": "1619: original version, 1965: existing version",
+   "depois": "1619 (versão original); 1965 (versão atual)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "mare-nostrum",
+   "onde": "l/0",
+   "antes": "e estrela a esposa de Ingram, Alice Terry.",
+   "depois": "e é estrelado pela esposa de Ingram, Alice Terry.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mare-nostrum",
+   "onde": "l/0",
+   "antes": "Vicente Blasco Ibá ez. Há muito tempo que se pensava perdido, o filme foi redescoberto em 1994.",
+   "depois": "Vicente Blasco Ibáñez. Considerado perdido por muito tempo, o filme foi redescoberto em 1994.",
+   "motivo": "grafia, tradução"
+  },
+  {
+   "id": "mare-nostrum",
+   "onde": "x/0/0",
+   "antes": "Quando era um menino, crescendo em uma família espanhola com uma longa e marítima história, Ulysses Ferragut conta histórias do mar; histórias escritas por seu tio aposentado, o \"Triton\". Ele é particularmente fascinado por sua alegação de ter visto uma vez a deusa do mar Amphitrite.",
+   "depois": "Ainda menino, crescendo numa família espanhola de longa tradição marítima, Ulisses Ferragut ouve histórias do mar contadas por seu tio aposentado, o \"Tritão\". Fica especialmente fascinado com a afirmação do tio de ter visto certa vez a deusa do mar Anfitrite.",
+   "motivo": "tradução, nomes"
+  },
+  {
+   "id": "mare-nostrum",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "ficha"
+  },
+  {
+   "id": "margaret-landis",
+   "onde": "x/0/0",
+   "antes": "um bem sucedido diretor",
+   "depois": "um bem-sucedido diretor",
+   "motivo": "grafia"
+  },
+  {
+   "id": "margaret-landis",
+   "onde": "x/1/0",
+   "antes": "Land é casado com o diretor Bertram Bracken em 5 de abril de 1919,",
+   "depois": "Landis casou-se com o diretor Bertram Bracken em 5 de abril de 1919,",
+   "motivo": "nome, tradução"
+  },
+  {
+   "id": "margaret-landis",
+   "onde": "x/1/0",
+   "antes": "O túmulo dela está com o segundo marido, no Cemitério Nacional Fort Rosecrans.",
+   "depois": "Ela está sepultada com o segundo marido no Cemitério Nacional Fort Rosecrans.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/0/0",
+   "antes": "era um comediante e um mestrel,",
+   "depois": "era comediante e artista de espetáculos de menestréis,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/0/0",
+   "antes": "e atuou em peças de verão locais. Enquanto ela morava em Denver, ela estudou atuação.",
+   "depois": "e atuou em temporadas teatrais de verão locais. Enquanto morava em Denver, estudou interpretação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/1/0",
+   "antes": "Ele era afiliado com Famous Players-Lasky",
+   "depois": "Ele trabalhava para a Famous Players-Lasky",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/1/0",
+   "antes": "Uma surra pública foi responsável pela separação.",
+   "depois": "Uma agressão em público provocou a separação.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/1/0",
+   "antes": "terminou com Cruze batendo na esposa sobre seu rosto e corpo. Ela foi derrubada no chão e um de seus dentes foi desalojado.",
+   "depois": "terminou com Cruze batendo no rosto e no corpo da esposa. Ela foi derrubada no chão e perdeu um dente.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/1/0",
+   "antes": "Neely Edwards, uma comediante de cinema,",
+   "depois": "Neely Edwards, um comediante de cinema,",
+   "motivo": "gênero"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/1/0",
+   "antes": "da companhia local do Drunkard. Esta peça foi executada continuamente",
+   "depois": "da montagem local de *The Drunkard*. A peça ficou em cartaz sem interrupção",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/2/0",
+   "antes": "A residência dos Edwards foi na Stewart Street 1930, Santa Monica, Califórnia. Os arranjos funerários foram feitos pelo Forest Lawn Memorial Park.",
+   "depois": "Os Edwards moravam no número 1930 da Stewart Street, em Santa Monica, Califórnia. O funeral ficou a cargo do Forest Lawn Memorial Park.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "l/0",
+   "antes": "STELICHO SERENA EUCHERI THERMANTIA VIVATIS",
+   "depois": "",
+   "motivo": "lixo (inscrição solta)"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "l/1",
+   "antes": "foi a primeira consorte imperatriz de Honório, Imperador Romano do Ocidente. Ela era filha do general Stilicho.",
+   "depois": "foi a primeira esposa e imperatriz consorte de Honório, imperador romano do Ocidente. Era filha do general Estilicão.",
+   "motivo": "tradução, nome"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "l/1",
+   "antes": "Honorius casou com sua irmã, Thermantia.",
+   "depois": "Honório casou-se com a irmã dela, Termância.",
+   "motivo": "nomes, ambiguidade"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "x/0/0",
+   "antes": "Maria era filha de Stilicho, magister militum do Império Romano do Ocidente e Serena. Seus irmãos eram Eucherius e Thermantia. De Consulatu Stilichonis de Claudian relata que seu avô paterno não identificado era um oficial de cavalaria sob Valens, Imperador do Império Romano do Oriente. Orosius esclarece",
+   "depois": "Maria era filha de Estilicão, magister militum do Império Romano do Ocidente, e de Serena. Seus irmãos eram Euquério e Termância. O *De Consulatu Stilichonis*, de Claudiano, relata que seu avô paterno, de nome desconhecido, era oficial de cavalaria sob Valente, imperador do Oriente. Orósio esclarece",
+   "motivo": "nomes, tradução"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "x/0/0",
+   "antes": "para dublar qualquer povo que habita a estepe pontica-caspiana como \" citas\", independentemente de sua língua. Jerome chama Stilicho de semibárbaro, o que tem sido interpretado como significando que a avó paterna de Maria não identificada era romana.",
+   "depois": "de chamar de \"citas\" qualquer povo que habitasse a estepe pôntico-cáspia, fosse qual fosse sua língua. Jerônimo chama Estilicão de semibárbaro, o que tem sido interpretado como indício de que a avó paterna de Maria, de nome desconhecido, era romana.",
+   "motivo": "tradução, nomes"
+  },
+  {
+   "id": "maria-wife-of-honorius",
+   "onde": "f/Cônjuge",
+   "antes": "Honorius",
+   "depois": "Honório",
+   "motivo": "nome"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "l/0",
+   "antes": "20 de outubro de 1904 13 de fevereiro de 1983",
+   "depois": "20 de outubro de 1904 – 13 de fevereiro de 1983",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "x/0/0",
+   "antes": "Nixon foi casado quatro vezes.",
+   "depois": "Nixon foi casada quatro vezes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "x/0/0",
+   "antes": "Nixon casou-se com o herdeiro da loja de departamentos de Chicago, Edward Hillman Jr., na casa de seus pais.",
+   "depois": "Nixon casou-se com Edward Hillman Jr., herdeiro de uma loja de departamentos de Chicago, na casa dos pais dela.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "x/0/0",
+   "antes": "no filme Somos Ricos de Novo.",
+   "depois": "no filme *We're Rich Again*.",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "x/0/0",
+   "antes": "embora seu obituário no Chicago Tribune relata que",
+   "depois": "embora seu obituário no *Chicago Tribune* diga que",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "x/1/0",
+   "antes": "de complicações após cirurgia cardíaca aberta em 13 de fevereiro de 1983, e está enterrado",
+   "depois": "de complicações após uma cirurgia de coração aberto, em 13 de fevereiro de 1983, e está enterrada",
+   "motivo": "tradução, gênero"
+  },
+  {
+   "id": "marian-nixon",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, vaudevillian, dançarina",
+   "depois": "Atriz, artista de vaudeville, dançarina",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/1",
+   "antes": "como uma chorus-girl pelo empresário",
+   "depois": "como corista pelo empresário",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/1",
+   "antes": "William Gillette de \"Sherlock Holmes fama\", sua carreira inicial sendo moldada por esses dois mentores muito mais velhos. Embora geralmente tipificada em papéis femininos leves,",
+   "depois": "William Gillette, famoso por *Sherlock Holmes*; o início de sua carreira foi moldado por esses dois mentores muito mais velhos. Embora geralmente escalada para papéis femininos leves,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/2",
+   "antes": "ela se mudou para filmes,",
+   "depois": "ela passou para o cinema,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/2",
+   "antes": "e terminou como um recluso, evitando",
+   "depois": "e acabou vivendo reclusa, evitando",
+   "motivo": "gênero, tradução"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/3",
+   "antes": "entrevistou e incluiu-a em seu livro Great Stars of the American Stage,",
+   "depois": "a entrevistou e a incluiu em seu livro *Great Stars of the American Stage*,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/3",
+   "antes": "Blum escreveu um resumo rápido e mais preciso",
+   "depois": "Blum escreveu um resumo breve e bastante preciso",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "l/3",
+   "antes": "mas não a via há décadas.",
+   "depois": "mas não a viam havia décadas.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "marie-doro",
+   "onde": "x/0/0",
+   "antes": "Ela destinou 90 mil dólares em sua vontade para o Fundo dos Atores.",
+   "depois": "Deixou em testamento 90 mil dólares para o Actors' Fund.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/0",
+   "antes": "produções européias",
+   "depois": "produções europeias",
+   "motivo": "grafia"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/0",
+   "antes": "um Oscar da Academia Britânica, dois César Awards e um Globo de Ouro. Ela se tornou uma Cavaleiro da Ordem das Artes e Letras na França em 2010 e foi promovida a Oficial em 2016, no mesmo ano em que foi nomeada Cavaleiro da Legião de Honra.",
+   "depois": "um BAFTA, dois Prêmios César e um Globo de Ouro. Tornou-se cavaleira da Ordem das Artes e Letras da França em 2010 e foi promovida a oficial em 2016, no mesmo ano em que foi nomeada cavaleira da Legião de Honra.",
+   "motivo": "tradução, gênero"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "antes": "seguido por sua estréia no cinema em A História de um Garoto Que Queria Ser Beijado (1994).",
+   "depois": "seguido por sua estreia no cinema em *L'Histoire du garçon qui voulait qu'on l'embrasse* (1994).",
+   "motivo": "grafia, título inventado"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "antes": "Ela fez sua estréia em Hollywood",
+   "depois": "Ela fez sua estreia em Hollywood",
+   "motivo": "grafia"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "antes": "ganhou o César Award de Melhor Atriz Coadjuvante",
+   "depois": "ganhou o César de melhor atriz coadjuvante",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "antes": "Édith Piaf em (2007)",
+   "depois": "Édith Piaf em *La Vie en Rose* (2007)",
+   "motivo": "título perdido"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "antes": "Ela ganhou sua segunda indicação ao Oscar",
+   "depois": "Ela recebeu sua segunda indicação ao Oscar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/2",
+   "antes": "Joana d'Arc na Estaca",
+   "depois": "*Jeanne d'Arc au bûcher*",
+   "motivo": "tradução literal de título; ajuste do conferente: título traduzido não confirmado; original de Honegger"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/2",
+   "antes": "tem servido como porta-voz do Greenpeace desde 2001",
+   "depois": "é porta-voz do Greenpeace desde 2001",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/0",
+   "antes": "em uma casa artisticamente inclinada.",
+   "depois": "numa família de artistas.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/0",
+   "antes": "ex-mime (aparecendo em francês em ação), e diretor de teatro",
+   "depois": "ex-mímico e diretor de teatro",
+   "motivo": "inglês solto, lixo"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/0",
+   "antes": "A família residia em um apartamento no 18o andar de um bloco de torre em um complexo habitacional de baixa renda conhecido como HLM na Cité des Grands Ensembles.",
+   "depois": "A família morava num apartamento no 18º andar de um prédio alto de um conjunto habitacional popular (HLM), na Cité des Grands Ensembles.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/0",
+   "antes": "Ela tem dois irmãos mais novos, gêmeos Quentin e Guillaume,",
+   "depois": "Ela tem dois irmãos mais novos, os gêmeos Quentin e Guillaume,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/1",
+   "antes": "imitava Louise Brooks e Greta Garbo no quarto. Ela sonhava em estar em um musical americano e memorizado Cantando na Chuva (1952) e Poltergeist (1982) quando criança.",
+   "depois": "imitava Louise Brooks e Greta Garbo em seu quarto. Sonhava em atuar num musical americano e sabia de cor *Cantando na Chuva* (1952) e *Poltergeist* (1982).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-daw",
+   "onde": "x/0/0",
+   "antes": "Ela pegou o nome artístico de Marjorie Daw, um conto de Thomas Bailey Aldrich. Daw começou a agir como uma adolescente para apoiar seu irmão mais novo e ela mesma após a morte de seus pais.",
+   "depois": "Adotou o nome artístico de Marjorie Daw, título de um conto de Thomas Bailey Aldrich. Começou a atuar na adolescência para sustentar a si mesma e ao irmão mais novo após a morte dos pais.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-daw",
+   "onde": "x/0/0",
+   "antes": "após o advento do filme de som.",
+   "depois": "após o advento do cinema falado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-daw",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto solto"
+  },
+  {
+   "id": "marjorie-daw",
+   "onde": "x/1/0",
+   "antes": "eles não tinham filhos,",
+   "depois": "não tiveram filhos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-morningstar",
+   "onde": "l/0",
+   "antes": "uma artista - exemplificada através de seu relacionamento",
+   "depois": "uma artista, ilustradas por seu relacionamento",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-morningstar",
+   "onde": "l/1",
+   "antes": "uma refeição da Páscoa, uma sequência de sinagoga, e ícones judeus na casa Morgenstern. Essas representações foram uma das primeiras vezes que a religião judaica foi retratada",
+   "depois": "uma ceia de Pessach, uma sequência numa sinagoga e símbolos judaicos na casa dos Morgenstern. Foi uma das primeiras vezes que a religião judaica foi retratada",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-morningstar",
+   "onde": "l/1",
+   "antes": "indicação ao Oscar de Melhor Canção",
+   "depois": "indicação ao Oscar de melhor canção original",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-rambeau",
+   "onde": "l/0",
+   "antes": "antes de estrear em seu primeiro filme de som, Her Man (1930).",
+   "depois": "antes de seu primeiro filme falado, *Her Man* (1930).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marjorie-rambeau",
+   "onde": "l/0",
+   "antes": "e recebeu o Prêmio Nacional de Revisão de Melhor Atriz Coadjuvante por seus papéis em Um Homem Chamado Peter e The View from Pompey's Head.",
+   "depois": "e recebeu o prêmio de melhor atriz coadjuvante do National Board of Review por seus papéis em *A Man Called Peter* e *The View from Pompey's Head*.",
+   "motivo": "erro de tradução, título inventado"
+  },
+  {
+   "id": "marjorie-rambeau",
+   "onde": "x/0/0",
+   "antes": "ela era uma dama da Broadway, estrelando peças como a comédia Sadie Love de 1915.",
+   "depois": "foi uma das principais atrizes da Broadway, estrelando peças como a comédia *Sadie Love*, de 1915.",
+   "motivo": "tradução; ajuste do conferente: repetição estrela/estrelando"
+  },
+  {
+   "id": "marshal-of-laredo",
+   "onde": "l/0",
+   "antes": "Marechal de Laredo é um filme americano de 1945 dirigido por R.G. Springsteen em seu primeiro filme estrelado por Wild Bill Elliott no papel de Red Ryder e co-estrelado como Little Beaver, ator (Bobby) Robert Blake.",
+   "depois": "*Marshal of Laredo* é um filme americano de 1945 dirigido por R. G. Springsteen, seu primeiro filme com Wild Bill Elliott no papel de Red Ryder; Robert (Bobby) Blake faz Little Beaver.",
+   "motivo": "título inventado, tradução"
+  },
+  {
+   "id": "marshal-of-laredo",
+   "onde": "l/0",
+   "antes": "A foto foi tirada no estúdio, junto com locais ao ar livre no Iverson Ranch em Chatsworth, Los Angeles, CA, EUA.",
+   "depois": "O filme foi rodado em estúdio e em locações externas no Iverson Ranch, em Chatsworth, Los Angeles, Califórnia.",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "marshal-of-laredo",
+   "onde": "x/0/0",
+   "antes": "Oh, seu primeiro dia como Marechal de Larado, Red Ryder (Wild Bill Elliott) e sua ala indiana, Little Beaver (Robert Blake) são convocados para o serviço quando o correio bancário da cidade Barton (Tom London) é roubado. No entanto, Barton é capaz de disparar sua arma e o ladrão em fuga que ele reconhece como Ferguson (Bud Geary) que joga o dinheiro que ele roubou em uma calha de água onde é coletado por seu parceiro de crime, Pretty Boy Murphy (Don Costello). Red captura Ferguson, mas Murphy entrega o dinheiro roubado ao chefe da gangue, dono de um sedan, Denver Jack (Roy Barcroft).",
+   "depois": "Em seu primeiro dia como xerife federal de Laredo, Red Ryder (Wild Bill Elliott) e seu protegido indígena, Little Beaver (Robert Blake), entram em ação quando Barton (Tom London), mensageiro do banco da cidade, é assaltado. Barton consegue atirar no ladrão em fuga, que reconhece como Ferguson (Bud Geary); este joga o dinheiro roubado numa calha de água, de onde ele é recolhido por seu comparsa, Pretty Boy Murphy (Don Costello). Red captura Ferguson, mas Murphy entrega o dinheiro ao chefe da quadrilha, Denver Jack (Roy Barcroft), dono de um saloon.",
+   "motivo": "erros de tradução, falso cognato"
+  },
+  {
+   "id": "marshal-of-laredo",
+   "onde": "x/1/0",
+   "antes": "Marechal de Laredo (1945) foi baseado",
+   "depois": "*Marshal of Laredo* (1945) foi baseado",
+   "motivo": "título"
+  },
+  {
+   "id": "marshal-of-laredo",
+   "onde": "f/Duração",
+   "antes": "66 minutos (tempo de execução original)",
+   "depois": "66 minutos (duração original)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marshall-reed",
+   "onde": "x/0/0",
+   "antes": "e ele conseguiu dois grupos de teatro enquanto estava no ensino médio. Antes de se tornar um ator profissional, ele realizou vários trabalhos estranhos, como treinador de cavalos, leitor de contadores, contador e funcionário do correio.",
+   "depois": "e dirigiu dois grupos de teatro no ensino médio. Antes de se tornar ator profissional, fez vários bicos, como treinador de cavalos, leitor de medidores, contador e funcionário dos correios.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "marshall-reed",
+   "onde": "x/1/0",
+   "antes": "ele fez trajes e construiu cenários.",
+   "depois": "fez figurinos e construiu cenários.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "marshall-reed",
+   "onde": "x/1/0",
+   "antes": "ele tinha sua própria empresa na Costa Oeste e atuou em ações de verão em Nova York e Los Angeles.",
+   "depois": "teve sua própria companhia teatral na Costa Oeste e atuou em temporadas de teatro de verão em Nova York e Los Angeles.",
+   "motivo": "erro de tradução"
+  },
+  {
+   "id": "marshall-reed",
+   "onde": "f/Cônjuge",
+   "antes": "Carlyn Miller (m. 19??)",
+   "depois": "Carlyn Miller",
+   "motivo": "lixo"
+  },
+  {
+   "id": "martha-o-driscoll",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema americana de 1937 até 1947.",
+   "depois": "foi uma atriz de cinema americana, em atividade de 1937 a 1947.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-o-driscoll",
+   "onde": "x/0/0",
+   "antes": "As duas mulheres decidiram nomear a escola como seus filhos. Mar veio de Martha e Ken de Kent.",
+   "depois": "As duas decidiram formar o nome da escola com os nomes dos filhos: Mar, de Martha, e Ken, de Kent.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-o-driscoll",
+   "onde": "x/1/0",
+   "antes": "O tenente-comandante Richard D. Adams (Marinha dos EUA)",
+   "depois": "O capitão de corveta Richard D. Adams, da Marinha dos EUA,",
+   "motivo": "tradução de posto"
+  },
+  {
+   "id": "martha-o-driscoll",
+   "onde": "x/1/0",
+   "antes": "mas por causa da Lei de Socorro Civil dos Soldados e Marinheiros de 1940, seria adiada até o final da guerra. Quando Adams foi libertado do serviço ativo",
+   "depois": "mas, por causa da Lei de Amparo Civil a Soldados e Marinheiros de 1940, o processo teria de esperar o fim da guerra. Quando Adams foi dispensado do serviço ativo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-o-driscoll",
+   "onde": "x/1/0",
+   "antes": "O'Driscoll foi concedido o divórcio de Adams.",
+   "depois": "O'Driscoll obteve o divórcio de Adams.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "l/0",
+   "antes": "28 de maio de 1925 2 de novembro de 1971",
+   "depois": "28 de maio de 1925 – 2 de novembro de 1971",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/0/0",
+   "antes": "quando seu pai assumiu o controle de uma agência lá.",
+   "depois": "quando o pai assumiu uma concessionária de automóveis lá.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/0/0",
+   "antes": "Durante a escola, ela participou ativamente de inúmeros shows de estudantes.",
+   "depois": "Na escola, participou ativamente de inúmeros espetáculos estudantis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/0/1",
+   "antes": "como modelo e garota de capa.",
+   "depois": "como modelo e garota de capa de revista.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/1/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/1/0",
+   "antes": "O primeiro papel de Vickers no filme foi",
+   "depois": "O primeiro papel de Vickers no cinema foi",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/2/0",
+   "antes": "Vickers foi casado três vezes",
+   "depois": "Vickers foi casada três vezes",
+   "motivo": "gênero"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/2/1",
+   "antes": "Fora de atuação,",
+   "depois": "Fora da atuação,",
+   "motivo": "tradução"
+  },
+  {
+   "id": "martha-vickers",
+   "onde": "x/3/0",
+   "antes": "no cemitério de Valhalla Memorial Park",
+   "depois": "no cemitério Valhalla Memorial Park",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mary-carlisle",
+   "onde": "l/0",
+   "antes": "como uma ingênua ingênua em vários",
+   "depois": "como ingênua em vários",
+   "motivo": "repetição"
+  },
+  {
+   "id": "mary-carlisle",
+   "onde": "l/1",
+   "antes": "indo além de partes de pouco depois de vir à atenção, ao lado de Gloria Stuart e Ginger Rogers, como uma das 15 garotas selecionadas pela Western Association of Motion como suas estrelas do bebê WAMPAS em 1932. Seu primeiro papel importante foi no filme de 1933, \"Humor da Faculdade\", com Bing Crosby.",
+   "depois": "deixando os papéis pequenos pouco depois de chamar a atenção, ao lado de Gloria Stuart e Ginger Rogers, como uma das 15 jovens escolhidas pela Western Association of Motion Picture Advertisers como WAMPAS Baby Stars de 1932. Seu primeiro papel importante foi no filme *College Humor* (1933), com Bing Crosby.",
+   "motivo": "frase sem sentido, título inventado"
+  },
+  {
+   "id": "mary-carlisle",
+   "onde": "x/0/0",
+   "antes": "Ela se aposentou de filmes pouco depois.",
+   "depois": "Ela deixou o cinema pouco depois.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "mary-carlisle",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, Carlisle era gerente",
+   "depois": "Mais tarde, Carlisle foi gerente",
+   "motivo": "tradução"
+  },
+  {
+   "id": "masashi-kishimoto",
+   "onde": "l/0",
+   "antes": "é um artista de mangá japonês. Sua série de mangá, Naruto, que estava em serialização de 1999 a 2014, vendeu mais de 250 milhões de cópias em todo o mundo em 46 países a partir de maio de 2019. A série foi adaptada em dois animes",
+   "depois": "Masashi Kishimoto é um artista de mangá japonês. Sua série de mangá *Naruto*, publicada em capítulos de 1999 a 2014, havia vendido até maio de 2019 mais de 250 milhões de exemplares em 46 países. A série foi adaptada em duas séries de anime",
+   "motivo": "frase sem sujeito, tradução"
+  },
+  {
+   "id": "masashi-kishimoto",
+   "onde": "l/0",
+   "antes": "e escreveu várias histórias de um tiro. Em 2019, Kishimoto escreveu Samurai 8: O Conto de Hachimaru,",
+   "depois": "e escreveu várias histórias curtas avulsas. Em 2019, Kishimoto escreveu *Samurai 8: The Tale of Hachimaru*,",
+   "motivo": "erro de tradução, título"
+  },
+  {
+   "id": "masashi-kishimoto",
+   "onde": "l/0",
+   "antes": "que ele havia assumido como escritor na série",
+   "depois": "que ele havia assumido como roteirista da série",
+   "motivo": "tradução"
+  },
+  {
+   "id": "masashi-kishimoto",
+   "onde": "x/0/0",
+   "antes": "Sua casa era perto de Hiroshima, onde seu avô se originou. O avô de Kishimoto frequentemente contava histórias de guerra e como isso estava relacionado a rancores.",
+   "depois": "Sua casa ficava perto de Hiroshima, de onde vinha seu avô, que costumava lhe contar histórias da guerra e de como ela se ligava a rancores.",
+   "motivo": "tradução; ajuste do conferente: 'antigos' não está na base"
+  },
+  {
+   "id": "masashi-kishimoto",
+   "onde": "x/0/0",
+   "antes": "como o Dr. Slumps Arale e o protagonista do Doraemons.",
+   "depois": "como Arale, de *Dr. Slump*, e o protagonista de *Doraemon*.",
+   "motivo": "erro de tradução"
+  }
+ ],
+ "propostas": [],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "margaret-landis",
+   "onde": "f/Nascimento",
+   "problema": "ficha diz 1891, texto diz 31 de agosto de 1890; conferir na base"
+  },
+  {
+   "id": "margaret-landis",
+   "onde": "f/Local da morte",
+   "problema": "ficha diz Oakland, texto (x/1/0) diz Alameda; conferir na base"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "l/1",
+   "problema": "'Seu avanço veio no filme' (breakthrough = consagração/grande salto); títulos em inglês onde há título brasileiro (Inception, Contagion etc.)"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/0",
+   "problema": "'La Beauce, uma cidade perto de Orléans': Beauce é uma região; conferir na base"
+  },
+  {
+   "id": "marion-cotillard",
+   "onde": "x/0/1",
+   "problema": "'apareceu no palco pela primeira vez em frente à mãe' (provável 'contracenando com a mãe')"
+  },
+  {
+   "id": "man-at-the-crossroads",
+   "onde": "f/Estado",
+   "problema": "'Palácio de Bellas Artes' mistura línguas (Palácio de Belas Artes / Palacio de Bellas Artes)"
+  },
+  {
+   "id": "mare-nostrum",
+   "onde": "l/0",
+   "problema": "'filme de drama de guerra mudo americano' soa decalcado (melhor 'drama de guerra americano, mudo, de 1926')"
+  },
+  {
+   "id": "marguerite-snow",
+   "onde": "x/0/0",
+   "problema": "'Após a morte dele' ambíguo (refere-se ao pai, mencionado duas frases antes)"
+  }
+ ],
+ "lidos": [
+  "machine-gun-kelly",
+  "madonna-of-bruges",
+  "magnentius",
+  "mahlon-hamilton",
+  "major-dundee",
+  "make-a-million",
+  "malcolm-st-clair",
+  "man-at-the-crossroads",
+  "manneken-pis",
+  "mare-nostrum",
+  "margaret-landis",
+  "marguerite-snow",
+  "maria-wife-of-honorius",
+  "marian-nixon",
+  "marie-doro",
+  "marion-cotillard",
+  "marjorie-daw",
+  "marjorie-morningstar",
+  "marjorie-rambeau",
+  "marshal-of-laredo",
+  "marshall-reed",
+  "martha-o-driscoll",
+  "martha-vickers",
+  "mary-carlisle",
+  "masashi-kishimoto"
+ ]
+}
