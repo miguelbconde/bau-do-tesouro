@@ -1,0 +1,1292 @@
+{
+ "edicoes": [
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/0",
+   "antes": "no Levante, Egito e Norte da África em décadas",
+   "depois": "no Levante, no Egito e no Norte da África em poucas décadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/1",
+   "antes": "mas finalmente não conseguiram",
+   "depois": "mas acabaram não conseguindo",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/2",
+   "antes": "a fronteira se estabilizou nas montanhas Taurus",
+   "depois": "a fronteira se estabilizou nos montes Touro",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/2",
+   "antes": "começaram a lançar suas próprias contra-ofensiva através da fronteira nas montanhas de Touro, e mais longe por mar",
+   "depois": "começaram a lançar suas próprias contraofensivas através da fronteira nos montes Touro e, mais longe, por mar",
+   "motivo": "concordância"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/3",
+   "antes": "pelo califado abássida, que eram menos expansionistas",
+   "depois": "pelo Califado Abássida, menos expansionista",
+   "motivo": "concordância"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/4",
+   "antes": "e os bizantinos sofreram um ressurgimento militar sob a dinastia macedônia. De 976, os bizantinos empurraram as forças árabes de volta à Anatólia, recuperando",
+   "depois": "e os bizantinos tiveram um ressurgimento militar sob a dinastia macedônia. Até 976, os bizantinos fizeram as forças árabes recuar na Anatólia, recuperando",
+   "motivo": "tradução (base: c. 920 a 976)"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/4",
+   "antes": "e parou mais avanços bizantinos",
+   "depois": "e deteve novos avanços bizantinos",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/0/0",
+   "antes": "dos séculos VI e 7 e os recorrentes surtos de peste bubônica (Plaga de Justiniano) deixou ambos",
+   "depois": "dos séculos VI e VII e os recorrentes surtos de peste bubônica (Praga de Justiniano) deixaram ambos",
+   "motivo": "numeração, grafia, concordância"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/0/0",
+   "antes": "terminou com a vitória para os bizantinos",
+   "depois": "terminou com a vitória dos bizantinos",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/0/2",
+   "antes": "o profeta islâmico Muhammad já",
+   "depois": "o profeta islâmico Maomé já",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/0/2",
+   "antes": "Muhammad morreu em 632",
+   "depois": "Maomé morreu em 632",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/1/0",
+   "antes": "levou um exército muçulmano ao norte de Tabuk, no noroeste da Arábia Saudita, com a intenção de engajar preventivamente o exército bizantino, no entanto, o exército bizantino havia recuado de antemão. Embora não tenha sido uma batalha no sentido típico, no entanto, o evento representou o primeiro encontro árabe contra os bizantinos. Não levou, no entanto, imediatamente a um confronto militar.",
+   "depois": "levou um exército muçulmano para o norte, até Tabuk, no noroeste da atual Arábia Saudita, com a intenção de atacar preventivamente o exército bizantino; este, porém, havia recuado antes. Embora não tenha sido uma batalha no sentido usual, o episódio representou o primeiro encontro dos árabes com os bizantinos, mas não levou de imediato a um confronto militar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/1/1",
+   "antes": "Tem sido argumentado que há em uma fonte bizantina possivelmente referenciando a Batalha de Mu'tah tradicionalmente datada de 629, mas isso não é certo. Os primeiros compromissos",
+   "depois": "Já se argumentou que uma fonte bizantina talvez se refira à Batalha de Mu'tah, tradicionalmente datada de 629, mas isso não é certo. Os primeiros confrontos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/2/0",
+   "antes": "foi contratado por um exército bizantino composto por tropas imperiais, bem como impostos locais",
+   "depois": "enfrentou um exército bizantino composto por tropas imperiais e recrutas locais",
+   "motivo": "tradução (engaged; levies)"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/2/1",
+   "antes": "Após a vitória deles no Fahl",
+   "depois": "Após a vitória em Fahl",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/2/1",
+   "antes": "A resposta bizantina envolveu a coleta e envio do número máximo de tropas",
+   "depois": "A resposta bizantina foi reunir e enviar o maior número possível de tropas",
+   "motivo": "redação"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "f/Data",
+   "antes": "629–1050s",
+   "depois": "629–década de 1050",
+   "motivo": "inglês"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Antecedentes",
+   "motivo": "tradução (Background)"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/1/1",
+   "antes": "da expedição Tabuk, e muitos dos detalhes vêm de fontes muçulmanas muito mais tarde.",
+   "depois": "da expedição a Tabuk, e muitos dos detalhes vêm de fontes muçulmanas muito posteriores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/1/1",
+   "antes": "certamente perseguiram uma ofensiva total",
+   "depois": "certamente empreenderam uma ofensiva total",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/1/1",
+   "antes": "mais bem sucedidos",
+   "depois": "mais bem-sucedidos",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "l/1",
+   "antes": "O Exarcado da África foi gradualmente apreendido",
+   "depois": "O Exarcado da África foi gradualmente conquistado",
+   "motivo": "tradução"
+  },
+  {
+   "id": "arab-byzantine-wars",
+   "onde": "x/4/0",
+   "antes": "Tripolitânia foi conquistada, seguida por Sufetula, 150 milhas ao sul de Cartago, e o governador e auto-proclamado Imperador da África, Gregory, foi morto. A força de Abdallah voltou ao Egito em 648 depois que o sucessor de Gregory, Gennadius,",
+   "depois": "A Tripolitânia foi conquistada, seguida por Sufétula, 150 milhas ao sul de Cartago, e o governador e autoproclamado imperador da África, Gregório, foi morto. A força de Abdallah voltou ao Egito em 648 depois que o sucessor de Gregório, Genádio,",
+   "motivo": "nomes; ortografia"
+  },
+  {
+   "id": "arline-judge",
+   "onde": "l/0",
+   "antes": "mas ganhou alguma fama por se casar habitualmente, incluindo dois irmãos. Juiz especializada em interpretar mulheres bastante terrenas de virtude muitas vezes questionável e estava no auge",
+   "depois": "mas ganhou certa fama pelos muitos casamentos, inclusive com dois irmãos. Judge especializou-se em interpretar mulheres desinibidas e de virtude muitas vezes duvidosa, e esteve no auge",
+   "motivo": "nome traduzido; redação"
+  },
+  {
+   "id": "arline-judge",
+   "onde": "l/0",
+   "antes": "como A Era do Consentimento e Caçadores de Sensação, filmes muitas vezes feitos em estúdios de pobreza",
+   "depois": "como *The Age of Consent* e *Sensation Hunters*, muitas vezes feitos nos estúdios baratos da chamada Poverty Row",
+   "motivo": "título inventado; tradução literal"
+  },
+  {
+   "id": "arline-judge",
+   "onde": "x/1/0",
+   "antes": "a quem se divorciou em 1940",
+   "depois": "de quem se divorciou em 1940",
+   "motivo": "regência"
+  },
+  {
+   "id": "arline-judge",
+   "onde": "x/1/1",
+   "antes": "Os outros maridos dela foram: * James Ramage Addams (7 de outubro de 1942 - 24 de julho de 1945) * Vincent Morgan Ryan (3 de agosto de 1945 - 23 de abril de 1947) * Henry J. (Bob) Topping (29 de abril de 1947 - 23 de abril de 1948, irmão do segundo marido Dan Topping) * George Ross III (18 de janeiro de 1949 - 10 de agosto de 1950) * Edward Cooper Heard (9 de abril de 1955 - 2 de 1960)",
+   "depois": "Os outros maridos dela foram James Ramage Addams (7 de outubro de 1942 - 24 de julho de 1945), Vincent Morgan Ryan (3 de agosto de 1945 - 23 de abril de 1947), Henry J. (Bob) Topping, irmão do segundo marido, Dan Topping (29 de abril de 1947 - 23 de abril de 1948), George Ross III (18 de janeiro de 1949 - 10 de agosto de 1950) e Edward Cooper Heard (9 de abril de 1955 - 1960).",
+   "motivo": "lista despejada; data truncada"
+  },
+  {
+   "id": "arline-judge",
+   "onde": "x/1/2",
+   "antes": "A juíza foi encontrada morta",
+   "depois": "Judge foi encontrada morta",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "armida",
+   "onde": "l/0",
+   "antes": "dançarina e vaudevillian mexicana",
+   "depois": "dançarina e artista de vaudeville mexicana",
+   "motivo": "inglês"
+  },
+  {
+   "id": "armida",
+   "onde": "x/0/0",
+   "antes": "Quando ela chegou aos 19 anos, tinha um contrato de longa duração. Ela comprou uma casa onde morava com a família. Ela aspirava mandar",
+   "depois": "Aos 19 anos, já tinha um contrato de longo prazo e comprou uma casa, onde morava com a família. Queria mandar",
+   "motivo": "redação"
+  },
+  {
+   "id": "armida",
+   "onde": "x/0/1",
+   "antes": "Vendrell tinha 152 cm de altura com salto alto e menos dois centímetros sem eles.",
+   "depois": "Vendrell tinha cerca de 1,52 m de altura de salto alto e era alguns centímetros mais baixa sem eles.",
+   "motivo": "tradução (inches)"
+  },
+  {
+   "id": "armida",
+   "onde": "f/Ocupação",
+   "antes": "vaudevillian",
+   "depois": "artista de vaudeville",
+   "motivo": "inglês"
+  },
+  {
+   "id": "armida",
+   "onde": "f/Anos de atividade",
+   "antes": "1927–1951 (film)",
+   "depois": "1927–1951 (cinema)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "armida",
+   "onde": "f/Altura",
+   "antes": "150 cm (4 ft 11 in)",
+   "depois": "150 cm",
+   "motivo": "inglês"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "l/0",
+   "antes": "(16 de outubro de 182716 - janeiro de 1901)",
+   "depois": "(16 de outubro de 1827 - 16 de janeiro de 1901)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "x/0/0",
+   "antes": "era nativa da mesma cidade. Arnold estudou na academia de Düsseldorf sob Schirmer",
+   "depois": "era natural da mesma cidade. Arnold estudou na academia de Düsseldorf com Schirmer",
+   "motivo": "redação"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "x/0/0",
+   "antes": "reconheceu nele um estudante de promessa excepcional",
+   "depois": "reconheceu nele um aluno excepcionalmente promissor",
+   "motivo": "redação"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "x/0/1",
+   "antes": "Depois de servir seu tempo no exército",
+   "depois": "Depois de cumprir o serviço militar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "x/0/2",
+   "antes": "febre tifóide",
+   "depois": "febre tifoide",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "x/1/0",
+   "antes": "no qual ele tratou mitologia antiga. Deste período, estão sua Ninf e Satyr, Heroic Landscape (Diana Hunting), ambos de 1858",
+   "depois": "em que tratou da mitologia antiga. Deste período são *Ninfa e sátiro* e *Paisagem heroica (Diana caçando)*, ambos de 1858",
+   "motivo": "inglês; palavra cortada"
+  },
+  {
+   "id": "arnold-bocklin",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "l/0",
+   "antes": "O filme tem um elenco grande, e as estrelas Kay Kyser e sua banda, Mischa Auer, Joan Davis, Marcy McGuire, Wally Brown e Alan Carney. A foto segue Kyser e sua trupe em uma turnê de bases militares dos EUA em todo o mundo. O filme inclui uma linha, gags de visão, fala dupla, gags de corrida, e outra comédia realizada pela banda de Kyser.",
+   "depois": "O filme tem um grande elenco, estrelado por Kay Kyser e sua banda, Mischa Auer, Joan Davis, Marcy McGuire, Wally Brown e Alan Carney, e acompanha Kyser e sua trupe numa turnê por bases militares americanas mundo afora. Inclui tiradas rápidas, piadas visuais, diálogos de duplo sentido, piadas recorrentes e outros números cômicos apresentados pela banda de Kyser.",
+   "motivo": "tradução literal (one-liners, sight gags)"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "x/0/0",
+   "antes": "\"Para cada batalha frente homens e mulheres da ONU luta - Civis de todas as esferas da vida estão contribuindo seus esforços honestos para a luta. Entre estes, as estrelas mais brilhantes de Hollywood e Broadway fazem sua parte. Damos-lhe as boas vindas para vir nesta turnê do conflito global. Então, aguarde! Aqui estamos... Austrália!\" Corte para o grupo concluindo uma apresentação com Waltzing Matilda. As tropas se juntam.",
+   "depois": "\"Em todas as frentes de batalha onde lutam homens e mulheres das Nações Unidas, civis de todos os setores da vida dão seus esforços sinceros à luta. Entre eles, as estrelas mais brilhantes de Hollywood e da Broadway fazem a sua parte. Convidamos você a nos acompanhar nesta turnê pelo conflito mundial. Então, segure-se! Aqui estamos... Austrália!\" Corta para o grupo encerrando uma apresentação com \"Waltzing Matilda\", que as tropas cantam junto.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "x/0/0",
+   "antes": "que dá um beijo nos garotos. Todos cantam \"Roodle-ee-doo\" e começam \"Grandes Notícias estão em construção\", sua despedida assinatura.",
+   "depois": "que manda um beijo aos rapazes. Todos cantam \"Roodle-ee-doo\" e começam sua tradicional canção de despedida.",
+   "motivo": "título inventado; tradução literal"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "f/Direção",
+   "antes": "Allan Dwan Harry Scott (assistant)",
+   "depois": "Allan Dwan; Harry Scott (assistente)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "f/Elenco",
+   "antes": "Kay Kyser and his band Mischa Auer Joan Davis Marcy McGuire Wally Brown Alan Carney",
+   "depois": "Kay Kyser e sua banda, Mischa Auer, Joan Davis, Marcy McGuire, Wally Brown, Alan Carney",
+   "motivo": "inglês"
+  },
+  {
+   "id": "around-the-world",
+   "onde": "f/Música",
+   "antes": "Score: C. Bakaleinikoff Songs: Jimmy McHugh (music) Harold Adamson (lyrics)",
+   "depois": "Trilha: C. Bakaleinikoff; canções: Jimmy McHugh (música) e Harold Adamson (letras)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "asian-art",
+   "onde": "l/0",
+   "antes": "é tipicamente dividida em blocos largos",
+   "depois": "costuma ser dividida em grandes blocos",
+   "motivo": "redação"
+  },
+  {
+   "id": "asian-art",
+   "onde": "l/0",
+   "antes": "China, Japão, Coréia e arte tibetana",
+   "depois": "China, do Japão e da Coreia, além da arte tibetana",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "asian-art",
+   "onde": "l/1",
+   "antes": "influenciando muito a arte européia, e vice-versa; as culturas eurasianas se misturaram através de métodos como migrações de estepes-nômades",
+   "depois": "influenciando muito a arte europeia, e vice-versa; as culturas da Eurásia se misturaram por meios como as migrações de nômades das estepes",
+   "motivo": "grafia; tradução"
+  },
+  {
+   "id": "asian-art",
+   "onde": "x/0/0",
+   "antes": "datada de cerca de 40.000 atrás, com a cultura Yana do norte da Sibéria datada de cerca de 31.000 a.C..",
+   "depois": "datada de cerca de 40.000 anos atrás, e a cultura Yana, do norte da Sibéria, de cerca de 31.000 a.C.",
+   "motivo": "palavra faltando; pontuação"
+  },
+  {
+   "id": "asian-art",
+   "onde": "x/1/0",
+   "antes": "são dois estilos de pintura na pintura chinesa",
+   "depois": "são dois estilos da pintura chinesa",
+   "motivo": "repetição"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "l/0",
+   "antes": "que tinham acabado de reformar o estúdio depois de ter tido uma fusão problemática por dois anos",
+   "depois": "que tinham acabado de refundar o estúdio depois de uma fusão problemática de dois anos",
+   "motivo": "tradução"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "l/0",
+   "antes": "Recriando o voo que o tornou famoso, Dick Merrill, junto com o co-piloto Jack Lambie reprisam seus papéis na vida real como pilotos.",
+   "depois": "Recriando o voo que os tornou famosos, Dick Merrill e o copiloto Jack Lambie repetem na tela seus papéis da vida real, como pilotos.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "x/0/0",
+   "antes": "ele traz a aeronave, apesar dos avisos de que é muito perigoso",
+   "depois": "ele consegue trazer o avião, apesar dos avisos de que é perigoso demais",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "x/0/0",
+   "antes": "O noivo dela, Baron Hayygard (Ivan Lebedeff) promete que ganhará a Stanley Trophy Race",
+   "depois": "O noivo dela, o barão Hayygard (Ivan Lebedeff), promete que ganhará a corrida do Troféu Stanley",
+   "motivo": "inglês"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "f/Produção",
+   "antes": "Scott R. Dunlap (executive producer), William Berke (associate producer)",
+   "depois": "Scott R. Dunlap (produtor executivo), William Berke (produtor associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "atlantic-flight",
+   "onde": "f/Elenco",
+   "antes": "Jack Lambie, J. Paula Stone",
+   "depois": "Jack Lambie, Paula Stone",
+   "motivo": "lixo"
+  },
+  {
+   "id": "attack-of-the-giant-leeches",
+   "onde": "l/0",
+   "antes": "em uma conta dupla com A Bucket of Blood. Em algumas áreas Leeches jogou em uma conta dupla com",
+   "depois": "em sessão dupla com A Bucket of Blood. Em algumas regiões, Leeches foi exibido em sessão dupla com",
+   "motivo": "tradução literal (double bill)"
+  },
+  {
+   "id": "attack-of-the-giant-leeches",
+   "onde": "l/1",
+   "antes": "Ataque dos Gigantes Leeches foi uma das várias \"características de criatura\"",
+   "depois": "Attack of the Giant Leeches foi um dos vários \"filmes de monstro\"",
+   "motivo": "título inventado; creature features"
+  },
+  {
+   "id": "attack-of-the-giant-leeches",
+   "onde": "x/0/0",
+   "antes": "um grupo de sanguessugas gigantes e inteligentes vivem secretamente sob as profundezas de um pântano profundo",
+   "depois": "um grupo de sanguessugas gigantes e inteligentes vive em segredo nas profundezas de um pântano",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "attack-of-the-giant-leeches",
+   "onde": "x/0/0",
+   "antes": "apesar das autoridades locais culparem o incidente por um jacaré",
+   "depois": "embora as autoridades locais atribuam o incidente a um jacaré",
+   "motivo": "regência"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "t",
+   "antes": "Aurelius Victor",
+   "depois": "Aurélio Vítor",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/0",
+   "antes": "Sexto Aurélio Victor (320-390) foi",
+   "depois": "Sexto Aurélio Vítor (c. 320 - c. 390) foi",
+   "motivo": "nome; datas aproximadas na base"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/0",
+   "antes": "Victor foi o autor",
+   "depois": "Vítor foi o autor",
+   "motivo": "nome"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/0",
+   "antes": "Victor serviu como governador",
+   "depois": "Vítor serviu como governador",
+   "motivo": "nome"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/0",
+   "antes": "ele se tornou prefeito urbi (prefeito urbano)",
+   "depois": "ele se tornou prefeito urbano (praefectus urbi)",
+   "motivo": "latim"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/1",
+   "antes": "é um breve epítome de sua história, e foi originalmente intitulado nos dois manuscritos sobreviventes.",
+   "depois": "é um breve epítome de sua história; nos dois manuscritos que restam, tem o título original de Aurelii Victoris Historiae Abbreviatae.",
+   "motivo": "frase cortada (base)"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/2",
+   "antes": "Aurelius nasceu de uma família pobre",
+   "depois": "Aurélio nasceu numa família pobre",
+   "motivo": "nome"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/2",
+   "antes": "para Julian erigir",
+   "depois": "para Juliano erguer",
+   "motivo": "nome"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "l/3",
+   "antes": "Aurélio sobreviveu à morte do pagão Juliano no reinado do ferozmente antipagão Teodósio I (347-395). Parece que ele se tornou cônsul em 369, e sufocou o cônsul entre 370 e 378.",
+   "depois": "Aurélio sobreviveu à morte do pagão Juliano e chegou ao reinado do ferozmente antipagão Teodósio I (347-395). Parece que foi cônsul em 369 e cônsul sufecto entre 370 e 378.",
+   "motivo": "tradução (suffect consul)"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "x/0/0",
+   "antes": "postulou um manuscrito hipotético, perdido para explicar as semelhanças entre Aurelius Victor, Eutropius,",
+   "depois": "postulou uma obra hipotética e perdida para explicar as semelhanças entre Aurélio Vítor, Eutrópio,",
+   "motivo": "nomes; pontuação"
+  },
+  {
+   "id": "aurelius-victor",
+   "onde": "x/0/0",
+   "antes": "Recentemente, no entanto, esta fonte foi sugerida para ser de fato a história perdida de Aurélio Victor, dos quais suas obras sobreviventes são apenas epítomos.",
+   "depois": "Recentemente, porém, sugeriu-se que essa fonte seria, na verdade, a história perdida de Aurélio Vítor, da qual as obras que restam dele são apenas epítomes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "automotive-design",
+   "onde": "l/0",
+   "antes": "caminhões, ônibus, ônibus e vans",
+   "depois": "caminhões, ônibus e vans",
+   "motivo": "palavra repetida"
+  },
+  {
+   "id": "automotive-design",
+   "onde": "l/1",
+   "antes": "também incluídas na engenharia automotiva, no entanto, os papéis de design não estão associados a requisitos para qualificações de engenheiros profissionais ou fretados.",
+   "depois": "também presentes na engenharia automotiva; as funções de design, porém, não exigem a qualificação de engenheiro profissional ou credenciado.",
+   "motivo": "tradução (chartered)"
+  },
+  {
+   "id": "automotive-design",
+   "onde": "x/0/0",
+   "antes": "O projeto não se concentra apenas na forma externa isolada de peças de automóveis, mas se concentra na combinação",
+   "depois": "O design não se concentra apenas na forma externa isolada das peças do automóvel, mas na combinação",
+   "motivo": "repetição"
+  },
+  {
+   "id": "automotive-design",
+   "onde": "x/1/0",
+   "antes": "painéis de guarnição de portas, headliner, guarnições de pilares, etc.",
+   "depois": "painéis das portas, forro do teto, acabamento das colunas etc.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "automotive-design",
+   "onde": "x/1/0",
+   "antes": "(esqueleto, modelo digital e modelo de argila)",
+   "depois": "(esboços, modelo digital e modelo de argila)",
+   "motivo": "tradução (sketches)"
+  },
+  {
+   "id": "back-in-the-saddle",
+   "onde": "l/0",
+   "antes": "é sobre um cowboy cantando que tenta trazer paz",
+   "depois": "é sobre um caubói cantor que tenta promover a paz",
+   "motivo": "tradução"
+  },
+  {
+   "id": "back-in-the-saddle",
+   "onde": "x/0/0",
+   "antes": "estão em Nova York em um rodeio procurando \"arredondar\" seu novo dono de rancho Tom Bennett (Edward Norris) e trazê-lo de volta para Solitude, Arizona para executar o rancho Bar Cross deixado para ele por seu falecido pai.",
+   "depois": "estão num rodeio em Nova York, tentando \"laçar\" o novo dono do rancho, Tom Bennett (Edward Norris), e levá-lo para Solitude, no Arizona, para administrar o rancho Bar Cross que o falecido pai lhe deixou.",
+   "motivo": "tradução literal (round up, run)"
+  },
+  {
+   "id": "back-in-the-saddle",
+   "onde": "x/0/0",
+   "antes": "Gene o leva para o trem à força",
+   "depois": "Gene o põe no trem à força",
+   "motivo": "redação"
+  },
+  {
+   "id": "backfire",
+   "onde": "l/0",
+   "antes": "com Edmond O'Brien, Dane Clark e Viveca Lindfors em apoio",
+   "depois": "com Edmond O'Brien, Dane Clark e Viveca Lindfors em papéis coadjuvantes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "backfire",
+   "onde": "l/1",
+   "antes": "um filme que também estrela O'Brien e Mayo",
+   "depois": "filme também estrelado por O'Brien e Mayo",
+   "motivo": "redação"
+  },
+  {
+   "id": "backfire",
+   "onde": "l/2",
+   "antes": "Embora o Backfire tenha sido concluído em outubro de 1948, ele não foi liberado até janeiro de 1950.",
+   "depois": "Embora Backfire tenha sido concluído em outubro de 1948, só foi lançado em janeiro de 1950.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "backfire",
+   "onde": "x/0/0",
+   "antes": "Soldado americano Bob Corey, gravemente ferido no final da Segunda Guerra Mundial é um paciente em um hospital do exército passando por várias operações cirúrgicas em sua coluna.",
+   "depois": "O soldado americano Bob Corey, gravemente ferido no fim da Segunda Guerra Mundial, está internado num hospital do exército, onde passa por várias cirurgias na coluna.",
+   "motivo": "redação"
+  },
+  {
+   "id": "backfire",
+   "onde": "x/0/0",
+   "antes": "Os dois homens juntam seus benefícios de inteligência",
+   "depois": "Os dois homens juntam seus benefícios de ex-combatentes",
+   "motivo": "tradução (GI benefits)"
+  },
+  {
+   "id": "backfire",
+   "onde": "f/Roteiro",
+   "antes": "Ivan Goff Larry Marcus Ben Roberts",
+   "depois": "Ivan Goff, Larry Marcus, Ben Roberts",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "backfire",
+   "onde": "f/Elenco",
+   "antes": "Edmond O'Brien Virginia Mayo Gordon MacRae Dane Clark Viveca Lindfors",
+   "depois": "Edmond O'Brien, Virginia Mayo, Gordon MacRae, Dane Clark, Viveca Lindfors",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "bal-du-moulin-de-la-galette",
+   "onde": "l/0",
+   "antes": "(também conhecido como Dance at Le moulin de la Galette)",
+   "depois": "(também conhecido como Baile no Moulin de la Galette)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "bal-du-moulin-de-la-galette",
+   "onde": "l/1",
+   "antes": "Está alojado no Musée d'Orsay em Paris",
+   "depois": "Está no Museu d'Orsay, em Paris,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bal-du-moulin-de-la-galette",
+   "onde": "l/2",
+   "antes": "a pintura foi na coleção do pintor francês Gustave Caillebotte; quando ele morreu, tornou-se propriedade da República Francesa como pagamento pelos deveres de morte. De 1896 a 1929, a pintura foi pendurada no Museu do Luxemburgo, em Paris. De 1929, ele ficou pendurado no Louvre até ser transferido",
+   "depois": "a pintura esteve na coleção do pintor francês Gustave Caillebotte; quando ele morreu, passou a pertencer ao Estado francês como pagamento do imposto sobre a herança. De 1896 a 1929, esteve exposta no Museu do Luxemburgo, em Paris. A partir de 1929, ficou no Louvre até ser transferida",
+   "motivo": "tradução literal (death duties)"
+  },
+  {
+   "id": "bal-du-moulin-de-la-galette",
+   "onde": "x/0/0",
+   "antes": "(78 é 114 cm)",
+   "depois": "(78 × 114 cm)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "bal-du-moulin-de-la-galette",
+   "onde": "x/0/0",
+   "antes": "embora tenha sido catalogada e dada atenção favorável pelos críticos, sua entrada",
+   "depois": "embora a obra tenha sido catalogada e bem recebida pela crítica, o registro",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "l/1",
+   "antes": "Nascido em Wakefield",
+   "depois": "Nascida em Wakefield",
+   "motivo": "gênero"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "l/1",
+   "antes": "e na Royal College of Art",
+   "depois": "e no Royal College of Art",
+   "motivo": "gênero gramatical"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "l/1",
+   "antes": "do movimento de arte Unidade Um",
+   "depois": "do grupo artístico Unit One",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "x/0/0",
+   "antes": "em Wakefield, West Riding of Yorkshire, a filha",
+   "depois": "em Wakefield, West Riding de Yorkshire, filha",
+   "motivo": "inglês"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "x/0/0",
+   "antes": "que em 1921 avançou para o papel de inspetor do condado",
+   "depois": "que em 1921 passou a engenheiro-chefe do condado",
+   "motivo": "tradução (County Surveyor)"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "x/0/0",
+   "antes": "para estudar na Leeds School of Art de 1920. Foi lá que ela conheceu seu colega Yorkshireman, Henry Moore.",
+   "depois": "para estudar na Escola de Arte de Leeds a partir de 1920. Foi lá que conheceu seu conterrâneo de Yorkshire Henry Moore.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "barbara-hepworth",
+   "onde": "f/Local de nascimento",
+   "antes": "West Riding of Yorkshire",
+   "depois": "West Riding de Yorkshire",
+   "motivo": "inglês"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "x/0/0",
+   "antes": "Ela conseguiu seu primeiro contrato de cinema enquanto vivia em Laguna Beach, Califórnia, ela estava assistindo a uma produção de cinema em Laguna quando foi vista e ofereceu um teste de tela, após o qual ela entrou em um contrato de seis meses com a produtora. Quando ela não conseguiu receber nenhum papel por causa de sua falta de experiência, ela se juntou",
+   "depois": "Conseguiu seu primeiro contrato no cinema quando vivia em Laguna Beach, na Califórnia: assistia a uma filmagem em Laguna quando foi notada e convidada para um teste, depois do qual assinou um contrato de seis meses com a produtora. Como não conseguiu nenhum papel por falta de experiência, entrou para",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "x/1/0",
+   "antes": "Read fugiu para o México com um jovem artista chamado William Paul III, mas se divorciaram",
+   "depois": "Read fugiu para se casar no México com um jovem artista chamado William Paul III, mas os dois se divorciaram",
+   "motivo": "tradução (eloped)"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "x/1/0",
+   "antes": "Leia o agente de talentos casado Bill Josephy em Santa Barbara em 27 de dezembro de 1947. Eles tinham dois meninos",
+   "depois": "Read casou-se com o agente de talentos Bill Josephy em Santa Barbara, em 27 de dezembro de 1947. Tiveram dois meninos",
+   "motivo": "nome traduzido como verbo"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "x/2/0",
+   "antes": "quando ligou os jatos de gás de seu fogão e selou as portas e janelas. Ela deixou um bilhete culpando \"doença\".",
+   "depois": "ao abrir o gás do fogão depois de vedar portas e janelas. Deixou um bilhete atribuindo o ato a uma \"doença\".",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "f/Cônjuge",
+   "antes": "William Paul III (1936–1936) (divorced) Bill Josephy (1947–1951) (2 children) (divorced) William Talman (1953–1960) (divorced) (2 children)",
+   "depois": "William Paul III (1936; divorciados), Bill Josephy (1947–1951; divorciados; 2 filhos), William Talman (1953–1960; divorciados; 2 filhos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "barbara-read",
+   "onde": "f/Conhecido por",
+   "antes": "Três meninas inteligentes, a senhora desaparecida",
+   "depois": "*Three Smart Girls*, *The Missing Lady*",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "x/0/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "x/0/0",
+   "antes": "Weeks foi nomeada como uma das 14 garotas selecionadas como uma \"Wampas Baby Star\", que a lançou em uma breve, mas bem sucedida carreira",
+   "depois": "Weeks foi escolhida como uma das 14 \"Wampas Baby Stars\", o que a lançou numa carreira breve, mas bem-sucedida,",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "x/0/0",
+   "antes": "Ela alegou que a colocação nos westerns foi punição pelo chefe da Columbia, Harry Cohn, por recusar seus avanços.",
+   "depois": "Ela contou que ser escalada para westerns foi um castigo do chefe da Columbia, Harry Cohn, por ela ter recusado suas investidas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "x/0/0",
+   "antes": "\"Ele considerou o castigo dos westerns, mas naturalmente",
+   "depois": "\"Ele considerava os westerns um castigo, mas naturalmente",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "x/0/0",
+   "antes": "Um dos filmes que ela mais se orgulhava era Mulher Sem Medo, feito por Goldsmith.",
+   "depois": "Um dos filmes de que ela mais se orgulhava era *Woman Unafraid*, da Goldsmith.",
+   "motivo": "título inventado; regência"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "f/Cônjuge",
+   "antes": "Lewis Parker Guinn Williams (m. 19??; div. 19??) William Cox (m. 19??; div. 19??)",
+   "depois": "Lewis Parker Guinn Williams; William Cox",
+   "motivo": "lixo"
+  },
+  {
+   "id": "barbara-weeks",
+   "onde": "f/Conhecido por",
+   "antes": "Palmy Days, por cuja mão?",
+   "depois": "*Palmy Days*, *By Whose Hand?*",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "basil-i",
+   "onde": "t",
+   "antes": "Basil I",
+   "depois": "Basílio I",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "basil-i",
+   "onde": "l/0",
+   "antes": "Basil I, apelidado de \"O Macedônio\" (811 - 29 de agosto de 886)",
+   "depois": "Basílio I, apelidado de \"o Macedônio\" (c. 811 - 29 de agosto de 886)",
+   "motivo": "nome"
+  },
+  {
+   "id": "basil-i",
+   "onde": "l/0",
+   "antes": "cuja amante ele se casou sob as ordens de seu imperador. Em 866, Michael o proclamou co-imperador. Temendo uma perda de influência, Basil orquestrou o assassinato de Michael",
+   "depois": "com cuja amante se casou por ordem do imperador. Em 866, Miguel o proclamou coimperador. Temendo perder influência, Basílio tramou o assassinato de Miguel",
+   "motivo": "regência; nomes"
+  },
+  {
+   "id": "basil-i",
+   "onde": "l/1",
+   "antes": "Na frente estrangeira, ele",
+   "depois": "Na política externa, ele",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "basil-i",
+   "onde": "l/1",
+   "antes": "por seu filho Leo VI, também rumores de ter sido o filho de Michael III.",
+   "depois": "por seu filho Leão VI, que, segundo rumores, seria na verdade filho de Miguel III.",
+   "motivo": "frase sem sentido; nomes"
+  },
+  {
+   "id": "basil-i",
+   "onde": "f/Nascimento",
+   "antes": "Late 811",
+   "depois": "fim de 811",
+   "motivo": "inglês"
+  },
+  {
+   "id": "basil-i",
+   "onde": "f/Morte",
+   "antes": "811",
+   "depois": "29 de agosto de 886",
+   "motivo": "data errada (o próprio verbete)"
+  },
+  {
+   "id": "battle-hymn",
+   "onde": "l/0",
+   "antes": "na Guerra da Coréia que ajudou",
+   "depois": "na Guerra da Coreia que ajudou",
+   "motivo": "grafia"
+  },
+  {
+   "id": "battle-hymn",
+   "onde": "l/1",
+   "antes": "Doou seus lucros do filme e do livro",
+   "depois": "Hess doou o que ganhou com o filme e o livro",
+   "motivo": "sujeito faltando"
+  },
+  {
+   "id": "battle-hymn",
+   "onde": "l/1",
+   "antes": "Na Coréia do Sul, é conhecida por sua representação do coronel Hess (conhecido como o \"Pai dos órfãos da Guerra da Coréia\"), e é transmitido anualmente durante o Memorial Day.",
+   "depois": "Na Coreia do Sul, o filme é conhecido por retratar o coronel Hess (chamado de \"Pai dos órfãos da Guerra da Coreia\") e é exibido na TV todos os anos no Dia da Memória.",
+   "motivo": "grafia; concordância; inglês"
+  },
+  {
+   "id": "battle-hymn",
+   "onde": "x/0/0",
+   "antes": "tem uma licença artística significativa ao descrever as atividades de vida e guerra de Hess",
+   "depois": "toma consideráveis liberdades artísticas ao retratar a vida e a atuação na guerra de Hess",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "t",
+   "antes": "Batalha dos Hydaspes",
+   "depois": "Batalha do Hidaspes",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "A Batalha dos Hydaspes, também",
+   "depois": "A Batalha do Hidaspes, também",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "os Pauravas sob Porus em maio",
+   "depois": "os Pauravas sob Poro em maio",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "nas margens do rio Hydaspes",
+   "depois": "nas margens do rio Hidaspes",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "campanha indiana de Alexander. No que foi possivelmente o seu mais caro noivado",
+   "depois": "campanha indiana de Alexandre. No que foi possivelmente sua batalha mais custosa",
+   "motivo": "tradução (engagement)"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "e capturou Porus. ",
+   "depois": "e capturou Poro. ",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/0",
+   "antes": "Alexandre poupou Porus",
+   "depois": "Alexandre poupou Poro",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/1",
+   "antes": "a decisão de Alexander de atravessar os Hydaspes inchados de monções para pegar o exército de Porus no flanco",
+   "depois": "a decisão de Alexandre de atravessar o Hidaspes, cheio com as monções, para atacar o exército de Poro pelo flanco",
+   "motivo": "nomes; redação"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/1",
+   "antes": "O envolvimento dos macedônios com os índios em Hydaspes",
+   "depois": "O confronto dos macedônios com os indianos no Hidaspes",
+   "motivo": "tradução; nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/2",
+   "antes": "Após a batalha, Alexander continuou",
+   "depois": "Após a batalha, Alexandre continuou",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/2",
+   "antes": "ele parou no Hifasis (agora chamado de Beas)",
+   "depois": "ele parou no Hífase (hoje rio Beas)",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "l/2",
+   "antes": "A Hifase marcou o maior avanço de Alexandre na Índia, e ao deixar ele \"deixou o Rei Poro",
+   "depois": "O Hífase marcou o maior avanço de Alexandre na Índia e, ao partir, ele \"deixou o rei Poro",
+   "motivo": "nome; redação"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "f/Local",
+   "antes": "Rio Hydaspes (atualmente Rio Jhelum, Paquistão)",
+   "depois": "Rio Hidaspes (atual rio Jhelum, Paquistão)",
+   "motivo": "nome"
+  },
+  {
+   "id": "battle-of-the-hydaspes",
+   "onde": "f/Data",
+   "antes": "May 326 BC",
+   "depois": "maio de 326 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "l/0",
+   "antes": "os exércitos combinados romano-egípcio de Júlio César e Cleópatra VII derrotar os da rival Rainha Arsinoe IV e Rei Ptolomeu XIII",
+   "depois": "os exércitos romano-egípcios de Júlio César e Cleópatra VII derrotarem os de seus rivais, a rainha Arsínoe IV e o rei Ptolomeu XIII,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/0/0",
+   "antes": "Depois de perseguir seu rival Pompeu no Egito, César, recentemente vitorioso em uma guerra civil mais perto de casa, se entrelaçou na guerra civil Alexandrina depois que seu rival, Pompeu Magno, foi morto pelo rei Ptolomeu XIII em uma tentativa de agradar César.",
+   "depois": "César, recém-vitorioso numa guerra civil mais perto de casa, perseguiu seu rival Pompeu Magno até o Egito e se envolveu na guerra civil alexandrina depois que Pompeu foi morto pelo rei Ptolomeu XIII, numa tentativa de agradar a César.",
+   "motivo": "repetição; tradução literal"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/0/1",
+   "antes": "De 48 a.C. a 47 de janeiro a.C.",
+   "depois": "De 48 a.C. a janeiro de 47 a.C.",
+   "motivo": "data embaralhada"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/0/1",
+   "antes": "Ptolomeu foi capturado pela primeira vez, mas depois libertado",
+   "depois": "Ptolomeu foi primeiro capturado, mas depois libertado",
+   "motivo": "redação"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/1/h",
+   "antes": "Aftermath",
+   "depois": "Consequências",
+   "motivo": "inglês"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/1/0",
+   "antes": "desfrutando de uma ligação de cerca de dois meses",
+   "depois": "desfrutando de um romance de cerca de dois meses",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "x/1/0",
+   "antes": "A ex-rainha Arsinoe IV foi marchada por Roma como prisioneira e banida para o Templo de Artemis em Éfeso.",
+   "depois": "A ex-rainha Arsínoe IV foi levada em desfile por Roma como prisioneira e depois exilada no Templo de Ártemis, em Éfeso.",
+   "motivo": "tradução literal; nomes"
+  },
+  {
+   "id": "battle-of-the-nile-47-bc",
+   "onde": "f/Data",
+   "antes": "early 47 BC",
+   "depois": "início de 47 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "l/0",
+   "antes": "é um filme de 1959 de assalto a horror dirigido",
+   "depois": "é um filme de terror e assalto de 1959, dirigido",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "l/0",
+   "antes": "em um duplo filme com",
+   "depois": "em sessão dupla com",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "l/1",
+   "antes": "Hellman trabalhava em vários filmes de Corman e financiava vários filmes que Hellman dirigiria.",
+   "depois": "Hellman trabalharia em vários filmes de Corman, e Corman financiaria vários filmes dirigidos por Hellman.",
+   "motivo": "sujeito trocado"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "x/0/0",
+   "antes": "para dirigir um filme de um roteiro de Roger Corman regular Griffith.",
+   "depois": "para dirigir um filme com roteiro de Griffith, colaborador habitual de Roger Corman.",
+   "motivo": "inglês/ordem"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "x/1/h",
+   "antes": "Casting",
+   "depois": "Elenco",
+   "motivo": "inglês"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "x/1/0",
+   "antes": "era composto principalmente por Corman regular Wolff, Campo, Forest, Sinatra (primo ao famoso ator",
+   "depois": "era composto principalmente por atores habituais de Corman: Wolff, Campo, Forest, Sinatra (primo do famoso ator",
+   "motivo": "inglês; regência"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "x/1/0",
+   "antes": "como Nathalie, a empregada de bar",
+   "depois": "como Nathalie, a garçonete do bar",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "f/Elenco",
+   "antes": "Michael Forest Sheila Noonan Frank Wolff",
+   "depois": "Michael Forest, Sheila Noonan, Frank Wolff",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "beast-from-haunted-cave",
+   "onde": "f/Estúdio",
+   "antes": "Filmgroup Northern Pictures",
+   "depois": "Filmgroup, Northern Pictures",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "beat-the-whites-with-the-red-wedge",
+   "onde": "t",
+   "antes": "Bata os brancos com a Cunha Vermelha",
+   "depois": "Bata os brancos com a cunha vermelha",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "beat-the-whites-with-the-red-wedge",
+   "onde": "l/0",
+   "antes": "Bater os Brancos com a Cunha Vermelha é um cartaz de propaganda bolchevique litográfica de 1919",
+   "depois": "Bata os brancos com a cunha vermelha é um cartaz litográfico de propaganda bolchevique de 1919",
+   "motivo": "coerência com o título; concordância"
+  },
+  {
+   "id": "beat-the-whites-with-the-red-wedge",
+   "onde": "l/1",
+   "antes": "um símbolo recuperado da perseguição da Alemanha nazista a grupos",
+   "depois": "símbolo resgatado da perseguição movida pela Alemanha nazista contra grupos",
+   "motivo": "redação"
+  },
+  {
+   "id": "beat-the-whites-with-the-red-wedge",
+   "onde": "f/Técnica",
+   "antes": "litográfico",
+   "depois": "Litografia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beat-the-whites-with-the-red-wedge",
+   "onde": "f/Museu",
+   "antes": "Vários (impressão)",
+   "depois": "Vários (cópias impressas)",
+   "motivo": "redação"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "l/1",
+   "antes": "pelas fotos na parede à direita",
+   "depois": "pelos quadros na parede da direita",
+   "motivo": "tradução (pictures)"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "l/2",
+   "antes": "o quarto de Van Gogh na 2a Place Lamartine",
+   "depois": "o quarto de Van Gogh no número 2 da Place Lamartine",
+   "motivo": "lixo"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "l/2",
+   "antes": "A porta à direita se abriu para o andar superior",
+   "depois": "A porta à direita dava para o andar superior",
+   "motivo": "tempo verbal"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "x/0/0",
+   "antes": "e explicou seus objetivos e meios para seu irmão Theo: Van Gogh incluiu esboços da composição nesta carta",
+   "depois": "e explicou seus objetivos e meios numa carta ao irmão, Theo. Van Gogh incluiu esboços da composição nessa carta",
+   "motivo": "frase cortada (citação omitida)"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "x/0/0",
+   "antes": "Na carta, Van Gogh explicou que a pintura tinha saído de uma doença que o deixou acamado por dias. Esta versão tem na parede as miniaturas certas dos retratos",
+   "depois": "Na carta, Van Gogh contou que fez a pintura depois de uma doença que o deixou de cama por dias. Esta versão traz, na parede da direita, miniaturas dos retratos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bedroom-in-arles",
+   "onde": "f/Cidade",
+   "antes": "Amesterdão",
+   "depois": "Amsterdã",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "belgae",
+   "onde": "t",
+   "antes": "Belgae",
+   "depois": "Belgas",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "belgae",
+   "onde": "l/0",
+   "antes": "As Belgas eram uma grande confederação",
+   "depois": "Os belgas eram uma grande confederação",
+   "motivo": "gênero"
+  },
+  {
+   "id": "belgae",
+   "onde": "l/0",
+   "antes": "pelo menos no terceiro século aC",
+   "depois": "pelo menos desde o século 3 a.C.",
+   "motivo": "século; abreviatura"
+  },
+  {
+   "id": "belgae",
+   "onde": "l/0",
+   "antes": "e ele os igualou ao Fir Bolg na Irlanda",
+   "depois": "e os identificou com os Fir Bolg da Irlanda",
+   "motivo": "tradução"
+  },
+  {
+   "id": "belgae",
+   "onde": "l/0",
+   "antes": "recebeu o nome das Belgas continentais",
+   "depois": "recebeu o nome dos belgas continentais",
+   "motivo": "gênero"
+  },
+  {
+   "id": "belgae",
+   "onde": "x/0/0",
+   "antes": "(Partípio perfeito fraco do verbo belgen \"ficar com raiva\") e textual \"estar com raiva\" (forte particípio perfeito de verbos obsoletos \"para ficar com raiva\"), bem como",
+   "depois": "(particípio passado fraco do verbo belgen, \"ficar com raiva\"), bem como",
+   "motivo": "grafia; trecho sem sentido cortado"
+  },
+  {
+   "id": "belgae",
+   "onde": "x/0/0",
+   "antes": "(\"inchar, protuberar, bilhar\")",
+   "depois": "(\"inchar, fazer saliência, avolumar-se\")",
+   "motivo": "tradução (billow)"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "l/0",
+   "antes": "que começou sua carreira como uma criança como artista de circo",
+   "depois": "que começou a carreira ainda criança, como artista de circo",
+   "motivo": "redação"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/0/0",
+   "antes": "O pai dela, Billie, conseguiu um show de tendas e vagões que percorreu o centro-oeste dos Estados Unidos.",
+   "depois": "O pai dela, Billie, dirigia um espetáculo itinerante de tendas e carroças que percorria o Meio-Oeste dos Estados Unidos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/1/h",
+   "antes": "Imagens em movimento",
+   "depois": "Cinema",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/1/0",
+   "antes": "Ela apareceu em filmes menores como A Ticket to Red Horse Gulch (Mutual 1914). Ela estrelou vários filmes completos da Triangle Film Corporation, incluindo A Mulher Solitária (1918).",
+   "depois": "Apareceu em filmes menores como A Ticket to Red Horse Gulch (Mutual, 1914) e estrelou vários longas-metragens da Triangle Film Corporation, entre eles *The Lonely Woman* (1918).",
+   "motivo": "tradução; título inventado"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/2/0",
+   "antes": "Bennett foi casado três vezes",
+   "depois": "Bennett foi casada três vezes",
+   "motivo": "gênero"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/2/0",
+   "antes": "que tinha 22 anos quando morreu",
+   "depois": "que tinha 22 anos quando ela morreu",
+   "motivo": "ambiguidade (base)"
+  },
+  {
+   "id": "belle-bennett",
+   "onde": "x/3/0",
+   "antes": "carcinomase geral",
+   "depois": "carcinomatose generalizada",
+   "motivo": "termo médico"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "arab-byzantine-wars",
+  "arline-judge",
+  "armida",
+  "arnold-bocklin",
+  "around-the-world",
+  "asian-art",
+  "atlantic-flight",
+  "attack-of-the-giant-leeches",
+  "aurelius-victor",
+  "automotive-design",
+  "back-in-the-saddle",
+  "backfire",
+  "bal-du-moulin-de-la-galette",
+  "barbara-hepworth",
+  "barbara-read",
+  "barbara-weeks",
+  "basil-i",
+  "battle-hymn",
+  "battle-of-the-hydaspes",
+  "battle-of-the-nile-47-bc",
+  "beast-from-haunted-cave",
+  "beat-the-whites-with-the-red-wedge",
+  "bedroom-in-arles",
+  "belgae",
+  "belle-bennett"
+ ]
+}

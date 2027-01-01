@@ -1,0 +1,599 @@
+{
+ "edicoes": [
+  {
+   "id": "forrest-stanley",
+   "onde": "l/0",
+   "antes": "no filme histórico Quando a Cavalaria Estava em Flor (1922) por Robert G. Vignola e Charles Wilder no filme de mistério do assassinato O Gato e as Canárias (1927) dirigido por Paul Leni. Ele também apareceu na peça de 1912 As Sete Irmãs, ao lado de Laurette Taylor, dirigido por Oliver Morosco.",
+   "depois": "no filme histórico *When Knighthood Was in Flower* (1922), de Robert G. Vignola, e como Charles Wilder no filme de mistério *The Cat and the Canary* (1927), dirigido por Paul Leni. Ele também atuou na peça *The Seven Sisters*, de 1912, ao lado de Laurette Taylor, dirigida por Oliver Morosco.",
+   "motivo": "títulos traduzidos literalmente; 'por'; 'Canárias'; concordância"
+  },
+  {
+   "id": "frances-drake",
+   "onde": "x/0/0",
+   "antes": "sob sua tia Violet Dean. Ela estava lá quando a bolsa caiu em 1929.",
+   "depois": "aos cuidados da tia, Violet Dean. Estava lá quando a Bolsa quebrou, em 1929.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "frances-drake",
+   "onde": "x/1/0",
+   "antes": "casou-se com Hon. Cecil Howard (1908-1985), segundo filho de Henry Howard, 19o Conde de Suffolk.",
+   "depois": "casou-se com o Honorável Cecil Howard (1908-1985), segundo filho de Henry Howard, 19º conde de Suffolk.",
+   "motivo": "tratamento em inglês; ordinal"
+  },
+  {
+   "id": "frances-drake",
+   "onde": "f/Cônjuge",
+   "antes": "Lt. the Hon. Cecil John Arthur Howard, David Brown",
+   "depois": "Cecil John Arthur Howard, David Brown",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "frank-albertson",
+   "onde": "x/0/0",
+   "antes": "Albertson era um nativo de Fergus Falls",
+   "depois": "Albertson era natural de Fergus Falls",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "frank-albertson",
+   "onde": "x/1/0",
+   "antes": "no dia do salto - sábado, 29 de fevereiro de 1964 - aos 55 anos",
+   "depois": "num dia bissexto, sábado, 29 de fevereiro de 1964, aos 55 anos",
+   "motivo": "'leap day' traduzido literalmente"
+  },
+  {
+   "id": "frank-albertson",
+   "onde": "x/1/0",
+   "antes": "Cemitério da Santa Cruz, Culver City",
+   "depois": "Cemitério Holy Cross, em Culver City",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "frank-o-connor",
+   "onde": "l/0",
+   "antes": "Frank O'Connor (morreu em 22 de novembro de 1959) foi um ator e diretor americano envolvido em aproximadamente 300 produções. Ele foi diretor de vários filmes, também escreveu vários roteiros.",
+   "depois": "Frank O'Connor (c. 1881 – 22 de novembro de 1959) foi um ator e diretor americano que participou de aproximadamente 300 produções. Dirigiu vários filmes e também escreveu vários roteiros.",
+   "motivo": "redação; data da ficha"
+  },
+  {
+   "id": "frank-o-connor",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, O'Connor era um escritor freelance e ator de personagens. Depois de uma carreira como diretor de cinema, ele tentou produzir o seu próprio e, nas palavras do San Francisco Examiner, \"foi quebrado\"; ele posteriormente trabalhou como um extra.",
+   "depois": "Mais tarde, O'Connor foi roteirista independente e ator característico. Depois de uma carreira como diretor de cinema, tentou produzir seus próprios filmes e, nas palavras do San Francisco Examiner, \"foi à falência\"; depois disso, trabalhou como figurante.",
+   "motivo": "tradução literal ('character actor', 'went broke', 'extra')"
+  },
+  {
+   "id": "frank-o-connor",
+   "onde": "f/Morte",
+   "antes": "22 de novembro de 1959 (aged 78)",
+   "depois": "22 de novembro de 1959 (78 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "fred-c-newmeyer",
+   "onde": "x/0/0",
+   "antes": "Um nativo de Central City, Colorado, Newmeyer",
+   "depois": "Natural de Central City, Colorado, Newmeyer",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "fred-c-newmeyer",
+   "onde": "x/0/0",
+   "antes": "sendo oito deles filmes. Com Sam Taylor, Newmeyer co-dirigiu",
+   "depois": "oito deles longas-metragens. Com Sam Taylor, Newmeyer codirigiu",
+   "motivo": "'features' = longas; grafia"
+  },
+  {
+   "id": "fred-guiol",
+   "onde": "x/0/0",
+   "antes": "primeiro como um homem de propriedade, mais tarde como assistente de diretor e finalmente escritor e diretor. Dirigiu os primeiros curtas de Laurel e Hardy, enquanto sua famosa parceria de quadrinhos se desenvolvia",
+   "depois": "primeiro como contrarregra, depois como assistente de direção e, por fim, como roteirista e diretor. Dirigiu os primeiros curtas de Laurel e Hardy (O Gordo e o Magro), quando a famosa dupla cômica ainda se formava",
+   "motivo": "'prop man', 'comedy partnership' traduzidos literalmente"
+  },
+  {
+   "id": "fred-thomson",
+   "onde": "x/0/h",
+   "antes": "Nascimento e realização atlética",
+   "depois": "Primeiros anos e carreira de atleta",
+   "motivo": "título literal"
+  },
+  {
+   "id": "fred-thomson",
+   "onde": "x/0/0",
+   "antes": "ele era o terceiro de quatro filhos. Seu pai era um ministro presbiteriano. Seu irmão Samuel Harrison Thomson também frequentou a Universidade de Princeton e ganhou o título de atleta americano por 1919.",
+   "depois": "era o terceiro de quatro filhos homens. O pai era pastor presbiteriano. Seu irmão Samuel Harrison Thomson também estudou na Universidade de Princeton e conquistou o título de atleta mais completo dos Estados Unidos em 1919.",
+   "motivo": "tradução literal (base: all-round athlete of America title for 1919)"
+  },
+  {
+   "id": "fred-thomson",
+   "onde": "x/0/1",
+   "antes": "Ele participou do Seminário Teológico de Princeton de 1910-1913 e ganhou o título de Campeão de All-Around dado pela União Atlética Amadora em 1910, 1911 e 1913.",
+   "depois": "Ele estudou no Seminário Teológico de Princeton de 1910 a 1913 e conquistou o título de campeão de atletismo combinado (all-around) da Amateur Athletic Union em 1910, 1911 e 1913.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fred-thomson",
+   "onde": "x/1/0",
+   "antes": "Thomson e Marion se casaram em 2 de novembro de 1919, na Igreja Batista Memorial em Nova York, com Pickford como dama de honra.",
+   "depois": "Thomson e a roteirista Frances Marion se casaram em 2 de novembro de 1919, na Igreja Batista Memorial, em Nova York, tendo a atriz Mary Pickford como dama de honra.",
+   "motivo": "pessoas não apresentadas no trecho"
+  },
+  {
+   "id": "fred-thomson",
+   "onde": "x/2/0",
+   "antes": "Contratando tétano, que seus médicos inicialmente diagnosticaram erroneamente, ele morreu em Los Angeles no dia de Natal de 1928. Ele foi deixado por sua viúva, a roteirista Frances Marion, e seus filhos",
+   "depois": "Contraiu tétano, que os médicos de início diagnosticaram erroneamente, e morreu em Los Angeles no dia de Natal de 1928. Deixou a viúva, a roteirista Frances Marion, e os filhos",
+   "motivo": "'Contratando'; 'foi deixado por' (survived by)"
+  },
+  {
+   "id": "gail-davis",
+   "onde": "x/0/0",
+   "antes": "é Primeiros anos A filha de um médico de cidade pequena, Davis nasceu em Little Rock, Arkansas, mas foi criada em McGeehe, Arkansas até que sua família se mudou para Little Rock.",
+   "depois": "Filha de um médico de cidade pequena, Davis nasceu em Little Rock, Arkansas, mas foi criada em McGehee, Arkansas, até que a família se mudou para Little Rock.",
+   "motivo": "lixo de título no começo; grafia da cidade"
+  },
+  {
+   "id": "gail-kane",
+   "onde": "l/0",
+   "antes": "(nascido Abigail Kane; 10 de julho de 1885 - 17 de fevereiro de 1966) foi uma atriz de cinema e cinema mudo americana.",
+   "depois": "(nascida Abigail Kane; 10 de julho de 1885 - 17 de fevereiro de 1966) foi uma atriz americana de teatro e de cinema mudo.",
+   "motivo": "gênero; base: stage and silent movie actress"
+  },
+  {
+   "id": "gail-kane",
+   "onde": "x/0/0",
+   "antes": "mas não conseguiu educação adicional para se tornar atriz. Ela se tornou uma aluna dedicada à arte da pantomima. Ela tinha 5,7 metros de altura, pesava 142 libras e tinha cabelos e olhos castanhos escuros.",
+   "depois": "mas abriu mão de seguir estudando para se tornar atriz. Dedicou-se com afinco à arte da pantomima. Tinha 1,70 m de altura, pesava 64 kg e tinha cabelos e olhos castanho-escuros.",
+   "motivo": "base: eschewed additional education; 5'7\" e 142 lb convertidos"
+  },
+  {
+   "id": "gail-kane",
+   "onde": "x/1/h",
+   "antes": "Atriz teatral.",
+   "depois": "Atriz de teatro",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "gail-kane",
+   "onde": "x/1/0",
+   "antes": "Kane se apresentou no Lyceum Theatre em Heap Game Watch em janeiro de 1914. Ela teve um papel significativo em Seven Keys To Baldpate Astor, que foi encenada no Teatro Gaiety, em Londres, em maio de 1914. A comédia foi trazida ao palco por George M. Cohan. Ela se juntou a George Nash em O Homem Milagroso no Astor Theatre.",
+   "depois": "Kane se apresentou no Lyceum Theatre, em Londres, em *Heap Game Watch*, em janeiro de 1914. Teve um papel importante em *Seven Keys to Baldpate*, encenada no Gaiety Theatre, em Londres, em maio de 1914; a comédia foi levada ao palco por George M. Cohan. Contracenou com George Nash em *The Miracle Man*, no Astor Theatre.",
+   "motivo": "resto 'Astor' no título; título traduzido literalmente; base: Lyceum em Londres"
+  },
+  {
+   "id": "gale-robbins",
+   "onde": "x/1/h",
+   "antes": "Modelagem",
+   "depois": "Carreira de modelo",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gale-robbins",
+   "onde": "x/1/0",
+   "antes": "Robbins \"acompanhou a Escola de Modelagem Vera Jones e posou",
+   "depois": "Robbins \"frequentou a escola de modelos Vera Jones e posou",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "gale-robbins",
+   "onde": "x/1/0",
+   "antes": "cujos olhos e dentes são as marcas registradas respectivamente de Murine e Iodent.\"",
+   "depois": "cujos olhos e dentes são os símbolos das marcas Murine e Iodent, respectivamente.\"",
+   "motivo": "redação"
+  },
+  {
+   "id": "gale-robbins",
+   "onde": "x/2/0",
+   "antes": "na categoria de filmes. Sua estrela está localizada na 6510 Hollywood Boulevard.",
+   "depois": "na categoria cinema. Sua estrela fica no número 6510 do Hollywood Boulevard.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "x/0/0",
+   "antes": "A namorada de Kelly e seu irmão Bill Davis continuam perto de Kelly, mesmo que isso faça seus pais infelizes.",
+   "depois": "A namorada de Kelly e o irmão dela, Bill Davis, continuam ao lado dele, mesmo que isso desagrade aos pais dos dois.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "x/0/0",
+   "antes": "O juiz Davis e o pai da Kelly são oponentes em provar Larry Kelly como culpado ou inocente.",
+   "depois": "O juiz Davis e o pai de Kelly se enfrentam para provar a culpa ou a inocência de Larry Kelly.",
+   "motivo": "gênero e frase sem sentido"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "x/1/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "'Release' traduzido como verbo"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "x/1/0",
+   "antes": "como parte de três diferentes sets de Mobster Movies 2005. Direct Source lançou",
+   "depois": "em 2005, como parte de três diferentes coleções de filmes de gângster. A Direct Source lançou",
+   "motivo": "inglês e ordem"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "f/Produção",
+   "antes": "Scott R. Dunlap (executive producer) William T. Lackey (associate producer)",
+   "depois": "Scott R. Dunlap (produtor executivo), William T. Lackey (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gangster-s-boy",
+   "onde": "f/Elenco",
+   "antes": "See below",
+   "depois": "Jackie Cooper",
+   "motivo": "inglês; não há lista abaixo; astro citado no texto"
+  },
+  {
+   "id": "garden-design",
+   "onde": "t",
+   "antes": "Projeto do jardim",
+   "depois": "Projeto de jardins",
+   "motivo": "título"
+  },
+  {
+   "id": "garden-design",
+   "onde": "l/0",
+   "antes": "O design do jardim é a arte",
+   "depois": "O projeto de jardins é a arte",
+   "motivo": "redação"
+  },
+  {
+   "id": "garden-design",
+   "onde": "l/0",
+   "antes": "O projeto do jardim pode ser feito pelo próprio proprietário do jardim, ou por profissionais de diferentes níveis de experiência e experiência. A maioria dos designers profissionais de jardim tem algum treinamento em horticultura e os princípios do design.",
+   "depois": "O projeto de um jardim pode ser feito pelo próprio dono ou por profissionais de diferentes níveis de experiência e especialização. A maioria dos projetistas profissionais de jardins tem alguma formação em horticultura e nos princípios do design.",
+   "motivo": "repetição; regência"
+  },
+  {
+   "id": "garden-design",
+   "onde": "l/0",
+   "antes": "um nível mais formal de treinamento que geralmente requer um diploma avançado e muitas vezes uma licença estadual. Jardineiros amadores também podem atingir um alto nível de experiência de longas horas trabalhando em seus próprios jardins, através de estudos casuais, estudos sérios em programas de jardineiros mestres, ou juntando-se a clubes de jardinagem.",
+   "depois": "formação mais formal, que geralmente exige curso superior avançado e, muitas vezes, licença profissional do estado. Jardineiros amadores também podem chegar a um alto nível de experiência com longas horas de trabalho em seus próprios jardins, com estudos informais, cursos sérios de formação de jardineiros ou a participação em clubes de jardinagem.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "garden-design",
+   "onde": "x/0/1",
+   "antes": "Elementos do projeto do jardim incluem o layout de paisagens duras, como caminhos, paredes, recursos hídricos, áreas de estar e decks, e o softscape, ou seja, as próprias plantas, com consideração por suas necessidades hortícolas, sua aparência sazonal, vida útil,",
+   "depois": "Os elementos do projeto de um jardim incluem o traçado das partes construídas, como caminhos, muros, elementos com água, áreas de estar e decks, e das partes vivas, ou seja, as próprias plantas, levando em conta suas necessidades hortícolas, sua aparência em cada estação, sua longevidade,",
+   "motivo": "'hardscape', 'water features' traduzidos literalmente"
+  },
+  {
+   "id": "garden-design",
+   "onde": "x/0/1",
+   "antes": "Considera-se também as necessidades de manutenção do jardim, incluindo o tempo ou fundos disponíveis para manutenção regular, o que pode afetar a escolha das plantas em termos de velocidade de crescimento, propagação ou auto-semeadura das plantas, seja anual ou perene, tempo de floração,",
+   "depois": "Consideram-se também as necessidades de manutenção do jardim, incluindo o tempo ou o dinheiro disponíveis para os cuidados regulares, o que pode afetar a escolha das plantas quanto à velocidade de crescimento, à propagação ou autossemeadura, ao fato de serem anuais ou perenes, à época de floração",
+   "motivo": "concordância; grafia; redação"
+  },
+  {
+   "id": "garden-design",
+   "onde": "x/1/0",
+   "antes": "Por sua vez, o design pode influenciar os limites, inclusive através da criação de novos. Plantar pode ser usado para modificar uma linha de fronteira existente, suavizando ou ampliando-a.",
+   "depois": "Por sua vez, o projeto pode influenciar os limites, inclusive criando novos. O plantio pode ser usado para modificar uma divisa existente, suavizando-a ou reforçando-a.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gemma-augustea",
+   "onde": "l/0",
+   "antes": "(Latim, Gem of Augustus) é uma antiga camelo romana de baixo relevo, gravada em pedra ônix árabe de dupla camada. É comum concordar que o cortador de gemas que o criou foi Dioscurides ou um de seus discípulos, na segunda ou terceira década do século I dC.",
+   "depois": "(em latim, \"Gema de Augusto\") é um camafeu romano antigo em baixo-relevo, gravado numa pedra de ônix árabe de duas camadas. Em geral se aceita que o gravador de gemas que o criou foi Dioscurides ou um de seus discípulos, na segunda ou terceira década do século 1 d.C.",
+   "motivo": "'camelo' por camafeu; inglês; grafia"
+  },
+  {
+   "id": "gemma-augustea",
+   "onde": "x/0/0",
+   "antes": "é uma gema gravada em baixa resolução de uma pedra ônix árabe de duas camadas.",
+   "depois": "é uma gema gravada em baixo-relevo numa pedra de ônix árabe de duas camadas.",
+   "motivo": "'baixa resolução' absurdo"
+  },
+  {
+   "id": "gemma-augustea",
+   "onde": "x/0/0",
+   "antes": "também permitindo uma grande quantidade de jogo de sombras. O tamanho da gema também facilitava a manipulação e uma cena maior. Ele tem 7,5 polegadas de altura com uma largura de 9 polegadas e uma espessura média de 0,5 polegadas.",
+   "depois": "além de permitir um rico jogo de sombras. O tamanho da gema também facilitou o trabalho e permitiu uma cena maior. Ela tem 19 cm de altura, 23 cm de largura e espessura média de 1,3 cm.",
+   "motivo": "redação; polegadas convertidas"
+  },
+  {
+   "id": "george-blair",
+   "onde": "l/0",
+   "antes": "trabalhou geralmente em recursos de apoio, incluindo muitos B-Westerns. Dois de seus primeiros filmes foram filmes de suspense britânicos",
+   "depois": "trabalhou geralmente em filmes de complemento de programa, incluindo muitos faroestes B. Dois de seus primeiros filmes foram suspenses britânicos",
+   "motivo": "'supporting features' traduzido literalmente"
+  },
+  {
+   "id": "george-blair",
+   "onde": "f/Local da morte",
+   "antes": "Los Angeles, Califórnia Estados Unidos",
+   "depois": "Los Angeles, Califórnia, Estados Unidos",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "george-macquarrie",
+   "onde": "l/0",
+   "antes": "foi um ator americano da era silenciosa.",
+   "depois": "foi um ator americano do cinema mudo.",
+   "motivo": "'silent era'"
+  },
+  {
+   "id": "george-macquarrie",
+   "onde": "f/Morte",
+   "antes": "1873 de abril de 1951",
+   "depois": "abril de 1951",
+   "motivo": "ano grudado"
+  },
+  {
+   "id": "george-nicholls-jr",
+   "onde": "l/0",
+   "antes": "Nascido para mostrar pais de negócios, e filho do prolífico",
+   "depois": "Nascido numa família do meio artístico, filho do prolífico",
+   "motivo": "'born to show business parents' sem sentido"
+  },
+  {
+   "id": "george-nicholls-jr",
+   "onde": "l/0",
+   "antes": "Nicholls começou a dirigir filmes até o final do ano. Sua carreira foi interrompida quando ele morreu em um acidente de carro enquanto dirigia para o local de seu último filme.",
+   "depois": "Nicholls já dirigia filmes no fim daquele ano. Sua carreira foi interrompida quando ele morreu num acidente de carro a caminho da locação de seu último filme.",
+   "motivo": "sentido; ambiguidade de 'dirigia'"
+  },
+  {
+   "id": "george-walsh",
+   "onde": "l/0",
+   "antes": "ele gostava de 40 anos de fama e era um artista com dupla atração, com mulheres amando seu charme sexy e homens apreciando sua bravura masculina.",
+   "depois": "desfrutou de 40 anos de fama e era um artista de duplo apelo: as mulheres adoravam seu charme sedutor, e os homens admiravam sua bravura.",
+   "motivo": "'enjoyed' = desfrutou; redação"
+  },
+  {
+   "id": "george-walsh",
+   "onde": "l/1",
+   "antes": "\"o Apollo da folha de prata\"",
+   "depois": "\"o Apolo da tela prateada\"",
+   "motivo": "'silversheet' traduzido literalmente"
+  },
+  {
+   "id": "george-walsh",
+   "onde": "l/1",
+   "antes": "até a Era de Ouro (22 anos), durante o qual ele foi destaque em aproximadamente 80 produções. Ele estava ligado a",
+   "depois": "até a Era de Ouro (22 anos), durante a qual foi destaque em aproximadamente 80 produções. Esteve ligado a",
+   "motivo": "concordância"
+  },
+  {
+   "id": "georges-de-la-tour",
+   "onde": "l/0",
+   "antes": "que foi temporariamente absorvido na França entre 1641 e 1648. Ele pintou cenas de quiaroscuro principalmente religiosas iluminadas por velas.",
+   "depois": "que foi temporariamente incorporado à França entre 1641 e 1648. Pintou sobretudo cenas religiosas em claro-escuro, iluminadas por velas.",
+   "motivo": "'quiaroscuro'; regência"
+  },
+  {
+   "id": "georges-de-la-tour",
+   "onde": "l/1",
+   "antes": "na confluência das culturas nórdica, italiana e francesa",
+   "depois": "na confluência das culturas do norte da Europa, da Itália e da França",
+   "motivo": "'nordique' = setentrional, não escandinavo"
+  },
+  {
+   "id": "georges-de-la-tour",
+   "onde": "l/2",
+   "antes": "Redescoberta no início do século XX",
+   "depois": "Redescoberto no início do século 20",
+   "motivo": "gênero; século em algarismos"
+  },
+  {
+   "id": "georges-de-la-tour",
+   "onde": "x/0/0",
+   "antes": "na Diocese de Metz, que era tecnicamente parte do Sacro Império Romano, mas tinha sido governado pela França desde 1552. A documentação do batismo revelou que ele era filho de Jean de La Tour, padeiro, e Sybille de La Tour, née Molian. Tem sido sugerido que Sybille veio de uma família parcialmente nobre. Seus pais tiveram sete filhos ao todo, com Georges sendo o segundo filho.",
+   "depois": "no Bispado de Metz, que tecnicamente fazia parte do Sacro Império Romano, mas era governado pela França desde 1552. O registro de batismo revelou que ele era filho de Jean de La Tour, padeiro, e de Sybille de La Tour, nascida Molian. Já se sugeriu que Sybille vinha de uma família em parte nobre. Os pais tiveram sete filhos ao todo, e Georges era o segundo.",
+   "motivo": "concordância; 'née'; redação"
+  },
+  {
+   "id": "georges-de-la-tour",
+   "onde": "f/Obras notáveis",
+   "antes": "O Fortune Teller Joseph o carpinteiro Madalena em um espelho O cartão afiado com o ás de diamantes",
+   "depois": "A Cartomante, São José Carpinteiro, Madalena diante do espelho, O Trapaceiro com o Ás de Ouros",
+   "motivo": "inglês misturado; 'cartão afiado' (card sharp)"
+  },
+  {
+   "id": "gerda-holmes",
+   "onde": "l/0",
+   "antes": "incluindo A Fábula de Elvira e Farina e o Bilhete de Refeição (1915) e O Anel de Ferro (1917)",
+   "depois": "incluindo *The Fable of Elvira and Farina and the Meal Ticket* (1915) e *The Iron Ring* (1917)",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "gerda-holmes",
+   "onde": "l/1",
+   "antes": "Nascido em Chicago, Illinois, Holmes era dinamarquês.",
+   "depois": "Nascida em Chicago, Illinois, Holmes era dinamarquesa.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gerda-holmes",
+   "onde": "l/2",
+   "antes": "\"estil e muito moderno\"",
+   "depois": "\"elegante e muito moderno\"",
+   "motivo": "palavra cortada (base: stylish)"
+  },
+  {
+   "id": "gertrude-messinger",
+   "onde": "f/Anos de atividade",
+   "antes": "1920s–1950s",
+   "depois": "Décadas de 1920 a 1950",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gertrude-messinger",
+   "onde": "f/Cônjuge",
+   "antes": "David Sharpe (1932–1936) (divorced) Henry Walsh Knight (1939–1939) (divorced) Schuyler Anthony Sanford (1939–1995) (death)",
+   "depois": "David Sharpe (1932–1936, divórcio), Henry Walsh Knight (1939, divórcio), Schuyler Anthony Sanford (1939–1995, até a morte dela)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "gertrude-michael",
+   "onde": "l/0",
+   "antes": "às vezes apelidado de Beck Michael",
+   "depois": "às vezes apelidada de Beck Michael",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gertrude-michael",
+   "onde": "x/0/0",
+   "antes": "filho do Sr. e da Sra. Carl H. Michael. Ela se formou na escola de Talladega aos 14 anos. Na juventude, tocava piano e órgão, e começou Little Theatres em duas comunidades.",
+   "depois": "filha do casal Carl H. Michael. Formou-se na escola secundária de Talladega aos 14 anos. Na juventude, tocava piano e órgão, e fundou grupos de teatro amador em duas comunidades.",
+   "motivo": "gênero; 'started little theatres'"
+  },
+  {
+   "id": "gertrude-michael",
+   "onde": "x/1/0",
+   "antes": "Após o fim do relacionamento, Caim, em seu romance Fast One, baseou o personagem do amante alcoólico em Michael.",
+   "depois": "Após o fim do relacionamento, Cain inspirou-se em Michael para criar a personagem da amante alcoólatra de seu romance *Fast One*.",
+   "motivo": "'Caim'; gênero"
+  },
+  {
+   "id": "gertrude-michael",
+   "onde": "f/Ocupação",
+   "antes": "atriz",
+   "depois": "Atriz",
+   "motivo": "maiúscula"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana da era silenciosa.",
+   "depois": "foi uma atriz americana do cinema mudo.",
+   "motivo": "'silent era'"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "x/0/0",
+   "antes": "e foi notado depois de ganhar",
+   "depois": "e chamou a atenção depois de vencer",
+   "motivo": "gênero"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "x/0/0",
+   "antes": "na convenção nacional do Clube Elks de 1920. A vitória incluiu uma oportunidade de receber",
+   "depois": "na convenção nacional da ordem dos Elks de 1920. O prêmio incluía a oportunidade de receber",
+   "motivo": "redação"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "x/1/0",
+   "antes": "Leonard e Olmstead permaneceram casados até morrer em 1968.",
+   "depois": "Leonard e Olmstead permaneceram casados até a morte dele, em 1968.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "gertrude-olmstead",
+   "onde": "x/1/1",
+   "antes": "no Cemitério Glendale's Forest Lawn Memorial Park, perto do marido.",
+   "depois": "no cemitério Forest Lawn Memorial Park, em Glendale, perto do marido.",
+   "motivo": "genitivo inglês"
+  },
+  {
+   "id": "gigi-perreau",
+   "onde": "l/0",
+   "antes": "Ghislaine Elizabeth Marie Thér se Perreau-Saussine",
+   "depois": "Ghislaine Elizabeth Marie Thérèse Perreau-Saussine",
+   "motivo": "letras perdidas"
+  },
+  {
+   "id": "gigi-perreau",
+   "onde": "x/0/0",
+   "antes": "Ghislaine Elizabeth Marie Thér se Perreau-Saussine nasceu em 1941.",
+   "depois": "Ghislaine Elizabeth Marie Thérèse Perreau-Saussine nasceu em 1941.",
+   "motivo": "letras perdidas"
+  },
+  {
+   "id": "gigi-perreau",
+   "onde": "x/0/0",
+   "antes": "também tiveram um pouco de sucesso no cinema e na televisão. Gigi e Gerald apareceram juntos no filme Encanto de 1948. Ela e Janine retrataram irmãs em 1951, no fim de semana com o pai.",
+   "depois": "também tiveram algum sucesso no cinema e na televisão. Gigi e Gerald apareceram juntos no filme *Enchantment*, de 1948. Ela e Janine interpretaram irmãs em *Weekend with Father* (1951).",
+   "motivo": "título de filme traduzido como frase"
+  },
+  {
+   "id": "gigi-perreau",
+   "onde": "x/1/0",
+   "antes": "Perreau, 19, casou-se com o executivo de 35 anos Emil Frank Gallo em 1o de outubro de 1960",
+   "depois": "Aos 19 anos, Perreau casou-se com o executivo Emil Frank Gallo, de 35, em 1º de outubro de 1960",
+   "motivo": "redação; ordinal"
+  },
+  {
+   "id": "gigi-perreau",
+   "onde": "f/Conhecido por",
+   "antes": "Sombra na parede, o show de Betty Hutton, o homem de terno de flanela cinza, siga o sol",
+   "depois": "*Shadow on the Wall*, *The Betty Hutton Show*, *The Man in the Gray Flannel Suit*, *Follow the Sun*",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "gilbert-stuart",
+   "onde": "l/0",
+   "antes": "Gilbert Stuart (Steward, 3 de dezembro",
+   "depois": "Gilbert Stuart (nascido Stewart; 3 de dezembro",
+   "motivo": "base: né Stewart"
+  },
+  {
+   "id": "gilbert-stuart",
+   "onde": "l/0",
+   "antes": "referido como o Retrato de Athenaeum. Stuart manteve o original e usou para pintar",
+   "depois": "chamado de Retrato Athenaeum. Stuart ficou com o original e usou-o para pintar",
+   "motivo": "redação"
+  },
+  {
+   "id": "gilbert-stuart",
+   "onde": "l/1",
+   "antes": "em todo os Estados Unidos",
+   "depois": "em todos os Estados Unidos",
+   "motivo": "concordância"
+  },
+  {
+   "id": "gilbert-stuart",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "gerúndio na ficha"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "forrest-stanley",
+  "frances-drake",
+  "frank-albertson",
+  "frank-o-connor",
+  "fred-c-newmeyer",
+  "fred-guiol",
+  "fred-m-wilcox",
+  "fred-thomson",
+  "gail-davis",
+  "gail-kane",
+  "gale-robbins",
+  "gangster-s-boy",
+  "garden-design",
+  "gemma-augustea",
+  "george-blair",
+  "george-macquarrie",
+  "george-nicholls-jr",
+  "george-walsh",
+  "georges-de-la-tour",
+  "gerda-holmes",
+  "gertrude-messinger",
+  "gertrude-michael",
+  "gertrude-olmstead",
+  "gigi-perreau",
+  "gilbert-stuart"
+ ]
+}

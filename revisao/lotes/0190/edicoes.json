@@ -1,0 +1,1018 @@
+{
+ "edicoes": [
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "l/0",
+   "antes": "em sua estréia atrás da câmera",
+   "depois": "em sua estreia na direção",
+   "motivo": "grafia/tradução"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "l/0",
+   "antes": "em torno de uma rivalidade fictícia entre Ford e seu eventual assassino, Edward O'Kelley (chamado John no filme), sobre uma mulher.",
+   "depois": "em torno de uma rivalidade fictícia, por causa de uma mulher, entre Ford e o homem que acabaria por matá-lo, Edward O'Kelley (chamado John no filme).",
+   "motivo": "falso cognato 'eventual'"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "x/0/0",
+   "antes": "Bob Ford da gangue Jesse James está ferido durante um assalto a banco. Ele conserta na casa de Jesse",
+   "depois": "Bob Ford, do bando de Jesse James, é ferido durante um assalto a banco. Ele se recupera na casa de Jesse",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "x/0/1",
+   "antes": "uma atriz com quem Bob está apaixonado, vem para a cidade para se apresentar no palco. Bob a pega falando com John Kelley, um prospector, e está com ciúmes.",
+   "depois": "uma atriz por quem Bob está apaixonado, chega à cidade para se apresentar no teatro. Bob a flagra conversando com John Kelley, um garimpeiro, e fica com ciúmes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "x/1/0",
+   "antes": "Sam Fuller era um escritor que queria dirigir. Ele ofereceu a Robert L. Lippert um roteiro por um preço baixo, se ele pudesse dirigir também. A taxa de direção de Fuller foi de US$ 5.000.",
+   "depois": "Sam Fuller era um roteirista que queria dirigir. Ofereceu a Robert L. Lippert um roteiro por um preço baixo, desde que pudesse também dirigi-lo. O cachê de Fuller pela direção foi de US$ 5.000.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "título de seção absurdo (Release)"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "x/2/0",
+   "antes": "onde Bob Ford filmou Jesse James.",
+   "depois": "onde Bob Ford matou Jesse James a tiros.",
+   "motivo": "shot = matou a tiros"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "f/Produção",
+   "antes": "Carl K. Hittleman Robert L. Lippert",
+   "depois": "Carl K. Hittleman, Robert L. Lippert",
+   "motivo": "vírgula na lista"
+  },
+  {
+   "id": "i-shot-jesse-james",
+   "onde": "f/Elenco",
+   "antes": "Preston Foster Barbara Britton John Ireland",
+   "depois": "Preston Foster, Barbara Britton, John Ireland",
+   "motivo": "vírgulas na lista"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "t",
+   "antes": "Impressão, Sunrise",
+   "depois": "Impressão, nascer do sol",
+   "motivo": "título português usual"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "l/0",
+   "antes": "Impressão, Sunrise é uma pintura",
+   "depois": "Impressão, nascer do sol é uma pintura",
+   "motivo": "título português usual"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "l/0",
+   "antes": "A pintura é creditada por inspirar o nome do movimento impressionista.",
+   "depois": "Atribui-se a essa pintura a origem do nome do movimento impressionista.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "l/1",
+   "antes": "Impression, Sunrise retrata o porto de Le Havre, a cidade natal de Monet. Geralmente é exibido no Museu Marmottan Monet.",
+   "depois": "Impressão, nascer do sol retrata o porto de Le Havre, cidade natal de Monet. Costuma ficar exposta no Museu Marmottan Monet, em Paris.",
+   "motivo": "título e concordância"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "x/0/0",
+   "antes": "de um quarto de hotel olhando para baixo sobre o porto\".Em 2014, o astrônomo Donald Olson e colegas usaram a posição do Sol, mesas de maré (navios grandes só podiam entrar no porto de Le Hare na maré alta), registros climáticos históricos e a direção das plumas de fumaça retratadas na pintura.",
+   "depois": "de um quarto de hotel com vista para o porto\".",
+   "motivo": "frase truncada sem conclusão (e 'mesas de maré', 'Le Hare'), fato ausente da base atual"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "x/0/1",
+   "antes": "Impression, Sunrise tornou-se o mais famoso da série La Havre de Monet depois de ser estreada em abril de 1874 em Paris na Primeira Exposição Impressionista, uma exposição do grupo \"Painters, Escultores, Gravadores etc. Inc.\" Entre trinta participantes, a exposição foi liderada por",
+   "depois": "Impressão, nascer do sol tornou-se o quadro mais famoso da série de Monet sobre Le Havre depois de ser exposto pela primeira vez, em abril de 1874, em Paris, na Primeira Exposição Impressionista, mostra do grupo \"Sociedade Anônima dos Artistas Pintores, Escultores, Gravadores etc.\" Entre os trinta participantes, a exposição foi encabeçada por",
+   "motivo": "título, 'La Havre', nome do grupo em inglês"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "x/0/1",
+   "antes": "mostrou mais de duzentos trabalhos que foram vistos por cerca de 4.000 pessoas, incluindo alguns críticos bastante antipáticos.",
+   "depois": "mostrou mais de duzentas obras, vistas por cerca de 4.000 pessoas, entre elas alguns críticos bastante hostis.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "impression-sunrise",
+   "onde": "f/Museu",
+   "antes": "Musée Marmottan Monet",
+   "depois": "Museu Marmottan Monet",
+   "motivo": "nome em francês na ficha"
+  },
+  {
+   "id": "in-cold-blood-2",
+   "onde": "l/0",
+   "antes": "Truman Capote's In Cold Blood (geralmente referido como In Cold Blood) é um filme",
+   "depois": "*Truman Capote's In Cold Blood* (geralmente chamado apenas *In Cold Blood*) é um filme",
+   "motivo": "título"
+  },
+  {
+   "id": "in-cold-blood-2",
+   "onde": "l/0",
+   "antes": "Robert Blake como Perry Smith e Scott Wilson como Richard \"Dick\" Hickock, dois homens que matam uma família de quatro em Holcomb, Kansas.",
+   "depois": "O elenco traz Robert Blake como Perry Smith e Scott Wilson como Richard \"Dick\" Hickock, dois homens que matam uma família de quatro pessoas em Holcomb, Kansas.",
+   "motivo": "frase sem verbo"
+  },
+  {
+   "id": "in-cold-blood-2",
+   "onde": "l/1",
+   "antes": "O filme foi filmado em locais onde ocorreram os crimes de Smith e Hickock, incluindo a verdadeira casa de Clutter, onde roubaram e assassinaram quatro membros da família.",
+   "depois": "O filme foi rodado nos locais onde ocorreram os crimes de Smith e Hickock, incluindo a verdadeira casa dos Clutter, onde os dois roubaram e assassinaram quatro membros da família.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "in-cold-blood-2",
+   "onde": "l/2",
+   "antes": "Em Cold Blood foi lançado",
+   "depois": "*In Cold Blood* foi lançado",
+   "motivo": "título mal traduzido"
+  },
+  {
+   "id": "in-cold-blood-2",
+   "onde": "l/2",
+   "antes": "foi indicado para quatro Oscars, incluindo Melhor Diretor e Melhor Roteiro Adaptado, entre outros prêmios. Em 2008, In Cold Blood",
+   "depois": "foi indicado a quatro Oscars, entre eles os de Melhor Diretor e Melhor Roteiro Adaptado, além de outros prêmios. Em 2008, *In Cold Blood*",
+   "motivo": "tradução"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "l/1",
+   "antes": "O filme é incomum, pois não tem diálogo falado, com os personagens desempenhando seus papéis inteiramente através da dança e do mímico.",
+   "depois": "O filme é incomum por não ter diálogos falados: os personagens desempenham seus papéis inteiramente por meio da dança e da mímica.",
+   "motivo": "tradução ('do mímico')"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "l/3",
+   "antes": "O filme leva o nome de uma composição de piano de mesmo nome por Carl Maria von Weber, partes das quais são tocadas durante os créditos de abertura.",
+   "depois": "O filme tem o nome de uma peça para piano de Carl Maria von Weber, da qual trechos são tocados durante os créditos de abertura.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "f/Elenco",
+   "antes": "Gene Kelly Tamara Toumanova Igor Youskevitch Tommy Rall",
+   "depois": "Gene Kelly, Tamara Toumanova, Igor Youskevitch, Tommy Rall",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "f/Música",
+   "antes": "André Previn Jacques Ibert Nicolai Rimsky-Korsakov Conrad Salinger John Hollingsworth",
+   "depois": "André Previn, Jacques Ibert, Nikolai Rimski-Korsakov, Conrad Salinger, John Hollingsworth",
+   "motivo": "vírgulas e grafia"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "f/Fotografia",
+   "antes": "Joseph Ruttenberg Freddie Young",
+   "depois": "Joseph Ruttenberg, Freddie Young",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "invitation-to-the-dance",
+   "onde": "f/Estúdio",
+   "antes": "(animated sequences)",
+   "depois": "(sequências animadas)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "irene-ware",
+   "onde": "l/0",
+   "antes": "e é mais lembrado por seus papéis como Princesa Nadji em Chandu, o Mágico (1932) com Edmund Lowe e Bela Lugosi, e como Boris Karloff e a principal dama de Lugosi em 1935, O Corvo.",
+   "depois": "e é mais lembrada pelos papéis de Princesa Nadji em Chandu, o Mágico (1932), com Edmund Lowe e Bela Lugosi, e de protagonista feminina ao lado de Boris Karloff e Lugosi em O Corvo (1935).",
+   "motivo": "gênero e frase sem sentido"
+  },
+  {
+   "id": "irene-ware",
+   "onde": "x/0/0",
+   "antes": "conseguiu um sedã.",
+   "depois": "tinha um bar.",
+   "motivo": "saloon = bar, não sedã"
+  },
+  {
+   "id": "irene-ware",
+   "onde": "x/1/0",
+   "antes": "escreveu em Bela Lugosi e Boris Karloff a História Expandida de uma Colaboração Assombrante, (McFarland & Company), (2010), que Ware vivia em Encinitas; tinha \"Demência severa\"; e que ela morreu à noite, de \"Pneumonia\", no Centro Médico Ocidental, Santa Ana.",
+   "depois": "escreveu em *Bela Lugosi and Boris Karloff: The Expanded Story of a Haunting Collaboration* (McFarland & Company, 2010) que Ware vivia em Encinitas, tinha \"demência severa\" e morreu durante a noite, de pneumonia, no Western Medical Center, em Santa Ana.",
+   "motivo": "título traduzido literalmente e pontuação"
+  },
+  {
+   "id": "irene-ware",
+   "onde": "f/Local da morte",
+   "antes": "Laranja, Califórnia",
+   "depois": "Orange, Califórnia",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "irene-ware",
+   "onde": "f/Cônjuge",
+   "antes": "(divorced)",
+   "depois": "(divorciados)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema B dos anos 1930 e 1940. Ela estrelou principalmente em papéis de heroína, em westerns.",
+   "depois": "foi uma atriz de filmes B dos anos 1930 e 1940. Atuou sobretudo como mocinha em faroestes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "x/0/0",
+   "antes": "Ela era ativa em jornalismo e dramaturgia na Eagle Rock High School",
+   "depois": "Participava das atividades de jornalismo e teatro da Eagle Rock High School",
+   "motivo": "tradução"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "x/1/0",
+   "antes": "Meredith casou-se com uma de suas colegas de trabalho da Columbia, a diretora assistente Abby Berlin, e se aposentou da tela, retornando apenas uma vez (para Columbia, em 1951) para um papel no melodrama \"B\" Chain of Circumstance.",
+   "depois": "Meredith casou-se com um de seus colegas de trabalho na Columbia, o assistente de direção Abby Berlin, e deixou o cinema, voltando apenas uma vez (para a Columbia, em 1951) para um papel no melodrama B *Chain of Circumstance*.",
+   "motivo": "gênero (Abby Berlin é homem) e tradução"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "x/1/1",
+   "antes": "Em seus cinquenta e poucos anos, ela foi diagnosticada com câncer bucal que resultou na remoção cirúrgica de parte de sua mandíbula e língua, que desfiguraram seu rosto e afetaram seu discurso.",
+   "depois": "Aos cinquenta e poucos anos, foi diagnosticada com câncer bucal, o que levou à remoção cirúrgica de parte da mandíbula e da língua; a cirurgia desfigurou seu rosto e afetou sua fala.",
+   "motivo": "falso cognato 'discurso'"
+  },
+  {
+   "id": "iris-meredith",
+   "onde": "x/1/1",
+   "antes": "convenção de fãs ocidentais e seriais, onde ela usava um véu sobre o rosto e foi tratada como uma convidada especial. O câncer oral finalmente tirou a vida dela",
+   "depois": "convenção de fãs de faroestes e seriados, onde usou um véu sobre o rosto e foi tratada como convidada especial. O câncer acabou por tirar-lhe a vida",
+   "motivo": "western = faroeste; serials = seriados"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "l/0",
+   "antes": "29 de abril de 1923 27 de novembro de 2010",
+   "depois": "29 de abril de 1923 – 27 de novembro de 2010",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "l/0",
+   "antes": "dirigiu filmes de drama peculiares e independentes, enquanto trabalhava como professor",
+   "depois": "dirigiu dramas independentes e excêntricos, enquanto trabalhava como professor",
+   "motivo": "tradução"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "l/0",
+   "antes": "Mais tarde, ele começou a fazer sucessos de alto orçamento como O Império Contra-Ataca, a adaptação de James Bond Nunca Mais Diga Nunca e RoboCop 2. Ao longo de sua carreira, ele recebeu inúmeros elogios, incluindo ser indicado para um Emmy Award e uma Palma de Ouro.",
+   "depois": "Mais tarde, passou a dirigir grandes produções de sucesso, como O Império Contra-Ataca, o filme de James Bond *Never Say Never Again* e RoboCop 2. Ao longo da carreira, recebeu vários reconhecimentos, entre eles indicações ao Emmy e à Palma de Ouro.",
+   "motivo": "título inventado; 'elogios' = accolades"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "x/0/0",
+   "antes": "Quando ele voltou para os Estados Unidos, ele e Paul Coates",
+   "depois": "De volta aos Estados Unidos, ele e Paul Coates",
+   "motivo": "fluência"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "x/0/0",
+   "antes": "Kershner trabalhou como escritor, diretor",
+   "depois": "Kershner trabalhou como roteirista, diretor",
+   "motivo": "writer = roteirista"
+  },
+  {
+   "id": "irvin-kershner",
+   "onde": "x/1/0",
+   "antes": "Ele foi cuidado por seus dois filhos, David e Dana.",
+   "depois": "Foi cuidado pelos dois filhos, David e Dana.",
+   "motivo": "fluência"
+  },
+  {
+   "id": "it-is-the-law",
+   "onde": "l/0",
+   "antes": "É a Lei é um filme americano de 1924",
+   "depois": "*It Is the Law* é um filme americano de 1924",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "it-is-the-law",
+   "onde": "l/0",
+   "antes": "que se casa com Justin Victor (Heyes) sobre o pretendente concorrente Albert Woodruff (Hohl). Buscando vingança por este pequeno, Woodruff finge sua própria morte matando um vagabundo que se assemelha a ele, e enquadra Victor pelo assassinato. Woodruff tenta renovar seu namoro com Allen usando uma identidade presumida, mas ela vê através de seu disfarce. Uma vez que Victor é libertado da prisão, ele mata Woodruff e fica livre porque uma condenação constituiria duplo risco.",
+   "depois": "que se casa com Justin Victor (Heyes), preterindo o pretendente rival Albert Woodruff (Hohl). Em busca de vingança por essa desfeita, Woodruff forja a própria morte matando um andarilho parecido com ele e faz Victor ser condenado pelo crime. Woodruff tenta reatar o namoro com Ruth sob uma identidade falsa, mas ela percebe o disfarce. Quando Victor sai da prisão, mata Woodruff e não é punido, porque não se pode condenar alguém duas vezes pelo mesmo crime.",
+   "motivo": "tradução literal sem sentido ('este pequeno', 'enquadra', 'duplo risco')"
+  },
+  {
+   "id": "it-is-the-law",
+   "onde": "l/1",
+   "antes": "Revisões contemporâneas foram geralmente positivas. Como muitos dos primeiros trabalhos da Fox, provavelmente foi perdido no incêndio do cofre da Fox em 1937.",
+   "depois": "As críticas da época foram em geral positivas. Como muitos dos primeiros filmes da Fox, provavelmente se perdeu no incêndio do depósito de filmes da Fox em 1937.",
+   "motivo": "falsos cognatos"
+  },
+  {
+   "id": "j-p-mcgowan-2",
+   "onde": "x/0/0",
+   "antes": "de Terowie, no sul da Austrália,",
+   "depois": "de Terowie, na Austrália do Sul,",
+   "motivo": "nome do estado"
+  },
+  {
+   "id": "j-p-mcgowan-2",
+   "onde": "x/0/0",
+   "antes": "Ele era um cavaleiro capaz e serviu na Segunda Guerra dos Bôeres com os escoteiros de Montmorency como um piloto de despacho especial.",
+   "depois": "Era um cavaleiro hábil e serviu na Segunda Guerra dos Bôeres na tropa de batedores de Montmorency, como mensageiro especial.",
+   "motivo": "tradução literal (despatch rider)"
+  },
+  {
+   "id": "j-p-mcgowan-2",
+   "onde": "f/Ocupação",
+   "antes": "Ator Diretor Escritor",
+   "depois": "Ator, diretor, roteirista",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "jack-luden",
+   "onde": "x/0/0",
+   "antes": "que desenvolveu a gota de tosse de mentol.",
+   "depois": "que criou a pastilha de mentol para a tosse.",
+   "motivo": "cough drop = pastilha"
+  },
+  {
+   "id": "jack-luden",
+   "onde": "x/0/0",
+   "antes": "ele participou de julgamentos para os Jogos Olímpicos de Verão de 1920. Durante os julgamentos, ele quebrou a perna",
+   "depois": "participou das seletivas para os Jogos Olímpicos de Verão de 1920. Durante as seletivas, quebrou a perna",
+   "motivo": "trials = seletivas"
+  },
+  {
+   "id": "jack-luden",
+   "onde": "x/1/0",
+   "antes": "e preso na prisão estadual de San Quentin, em San Quentin, Califórnia.",
+   "depois": "e encarcerado na Prisão Estadual de San Quentin, na Califórnia.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "jacob-lawrence",
+   "onde": "l/0",
+   "antes": "uma forma de arte popularizada na Europa que atraiu grande inspiração da arte da África Ocidental e Meso-Americana. Por suas composições, Lawrence encontrou inspiração na vida cotidiana no Harlem. Ele trouxe a experiência afro-americana à vida usando pretos e pardos justapostos com cores vivas. Lawrence também ensinou e passou 16 anos como professor",
+   "depois": "uma forma de arte popularizada na Europa que buscou muita inspiração na arte da África Ocidental e da Mesoamérica. Para suas composições, Lawrence se inspirou na vida cotidiana do Harlem. Deu vida à experiência afro-americana usando pretos e marrons justapostos a cores vivas. Lawrence também lecionou e foi professor por 16 anos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jacob-lawrence",
+   "onde": "l/1",
+   "antes": "do século XX, conhecido",
+   "depois": "do século 20, conhecido",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "jacob-lawrence",
+   "onde": "l/1",
+   "antes": "com seu 60-panel The Migration Series, que retratava",
+   "depois": "com *The Migration Series*, série de 60 painéis que retratava",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "jacob-lawrence",
+   "onde": "l/1",
+   "antes": "o Museu de Arte Americana da Casa Reynolda",
+   "depois": "o Reynolda House Museum of American Art",
+   "motivo": "nome deturpado"
+  },
+  {
+   "id": "jacob-lawrence",
+   "onde": "l/1",
+   "antes": "Sua pintura de 1947, Os Construtores, está na Casa Branca.",
+   "depois": "Sua pintura de 1947 *The Builders* está na Casa Branca.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/0",
+   "antes": "para o cinema iraniano pós-1979 Revolução, e ele tem sido associado com a Nova Onda iraniana. Seu trabalho, enraizado no neo-realismo",
+   "depois": "para o cinema iraniano posterior à Revolução de 1979, e é associado à Nova Onda iraniana. Seu trabalho, enraizado no neorrealismo",
+   "motivo": "ordem inglesa e grafia"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/1",
+   "antes": "It Was Just a Accident (2025)",
+   "depois": "*It Was Just an Accident* (2025)",
+   "motivo": "erro no título"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/1",
+   "antes": "Entre inúmeros prêmios, ele é o destinatário do Festival de Cinema de Telluride Silver Medallion e indicações para dois Globo de Ouro e um Oscar.",
+   "depois": "Entre inúmeros prêmios, recebeu o Medalhão de Prata do Festival de Cinema de Telluride, além de indicações a dois Globos de Ouro e a um Oscar.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/2",
+   "antes": "Este não é um filme (2011), Cortina fechada (2013), Táxi (2015) e No Bears (2022) são obras",
+   "depois": "*This Is Not a Film* (2011), *Closed Curtain* (2013), *Taxi* (2015) e *No Bears* (2022) são obras",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/2",
+   "antes": "Seus confrontos legais estão em andamento, com novas sentenças, como uma sentença de um ano de prisão sob a acusação de se envolver em atividades de propaganda contra o Estado iraniano.",
+   "depois": "Seus embates na Justiça continuam, com novas condenações, como a de um ano de prisão sob a acusação de propaganda contra o Estado iraniano.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/3",
+   "antes": "Além de seu cinema, Panahi foi premiado",
+   "depois": "Além dos prêmios por seu cinema, Panahi recebeu",
+   "motivo": "fluência"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "l/3",
+   "antes": "Ele ganhou o Time 100 por 2026.",
+   "depois": "Em 2026, entrou na lista Time 100, da revista Time.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jafar-panahi",
+   "onde": "f/Conhecido por",
+   "antes": "O balão branco O círculo Este não é um táxi de filme Foi apenas um acidente",
+   "depois": "The White Balloon, The Circle, This Is Not a Film, Taxi, It Was Just an Accident",
+   "motivo": "títulos embaralhados"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/0",
+   "antes": "Conhecido por suas performances na tela e no palco, ele recebeu inúmeros elogios, incluindo um BAFTA Award, bem como indicações para um Oscar, três Globo de Ouro, três Tony Awards e um Primetime Emmy Award. Nascido na família Gyllenhaal, ele é filho do diretor de cinema Stephen Gyllenhaal e roteirista Naomi Foner, e o irmão mais novo",
+   "depois": "Conhecido por seus trabalhos no cinema e no teatro, recebeu vários prêmios, entre eles um BAFTA, além de indicações a um Oscar, três Globos de Ouro, três prêmios Tony e um Emmy. Membro da família Gyllenhaal, é filho do diretor de cinema Stephen Gyllenhaal e da roteirista Naomi Foner, e irmão mais novo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/1",
+   "antes": "Gyllenhaal começou a atuar como uma criança, fazendo sua estréia no filme de comédia ocidental City Slickers (1991)",
+   "depois": "Gyllenhaal começou a atuar ainda criança, estreando na comédia de faroeste City Slickers (1991)",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/1",
+   "antes": "Seu avanço veio como Homer Hickam na biopic October Sky (1999), que foi seguido por papéis principais",
+   "depois": "A consagração veio com o papel de Homer Hickam na cinebiografia October Sky (1999), seguida de papéis principais",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/2",
+   "antes": "Gyllenhaal emergiu como um homem líder em filmes como",
+   "depois": "Gyllenhaal firmou-se como protagonista em filmes como",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/2",
+   "antes": "Código Fonte (2011), Fim da Relógio (2012), Prisioneiros (2013)",
+   "depois": "Source Code (2011), End of Watch (2012), Prisoners (2013)",
+   "motivo": "títulos traduzidos literalmente (um absurdo)"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/2",
+   "antes": "para o qual ele foi nomeado para o Primetime Emmy Award de Melhor Ator Principal",
+   "depois": "pela qual foi indicado ao Emmy de Melhor Ator Principal",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jake-gyllenhaal",
+   "onde": "l/3",
+   "antes": "estrelando uma produção West End da peça This Is Our Youth (2002) e produções da Broadway do musical Sunday in the Park com George (2017), bem como as peças Constellations (2014) e Sea Wall / A Life (2019), o último dos quais",
+   "depois": "estrelando uma montagem no West End da peça This Is Our Youth (2002) e montagens na Broadway do musical Sunday in the Park with George (2017) e das peças Constellations (2014) e Sea Wall / A Life (2019), a última das quais",
+   "motivo": "título deturpado e tradução"
+  },
+  {
+   "id": "james-ensor",
+   "onde": "l/0",
+   "antes": "foi um pintor e impressor belga, uma importante influência no expressionismo e surrealismo que viveu em Ostend a maior parte de sua vida.",
+   "depois": "foi um pintor e gravurista belga que viveu em Ostende a maior parte da vida e exerceu importante influência sobre o expressionismo e o surrealismo.",
+   "motivo": "tradução e ordem"
+  },
+  {
+   "id": "james-ensor",
+   "onde": "x/0/0",
+   "antes": "era um homem cultivado que estudava engenharia",
+   "depois": "era um homem culto que havia estudado engenharia",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-ensor",
+   "onde": "x/0/0",
+   "antes": "Ensor exibiu seu trabalho pela primeira vez",
+   "depois": "Ensor expôs seu trabalho pela primeira vez",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-ensor",
+   "onde": "f/Local de nascimento",
+   "antes": "Ostend, Bélgica",
+   "depois": "Ostende, Bélgica",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "james-ensor",
+   "onde": "f/Local da morte",
+   "antes": "Ostend, Bélgica",
+   "depois": "Ostende, Bélgica",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "james-kirkwood-sr",
+   "onde": "x/0/0",
+   "antes": "logo estava interpretando D. W. Griffith.",
+   "depois": "logo estava atuando sob a direção de D. W. Griffith.",
+   "motivo": "tradução errada"
+  },
+  {
+   "id": "james-kirkwood-sr",
+   "onde": "x/0/0",
+   "antes": "que se tornou um escritor de sucesso, ganhando tanto um Tony Award e um Pulitzer Prize para A Chorus Line.",
+   "depois": "que se tornou um escritor de sucesso e ganhou um Tony e um Prêmio Pulitzer por A Chorus Line.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-kirkwood-sr",
+   "onde": "x/0/0",
+   "antes": "Eles \"casaram\" sem clero no campo perto de Santa Barbara. O relacionamento terminou depois que Minter engravidou do filho de Kirkwood e foi submetido a um aborto.",
+   "depois": "Os dois se \"casaram\" sem celebrante, no campo, perto de Santa Barbara. O relacionamento terminou depois que Minter engravidou de Kirkwood e foi submetida a um aborto.",
+   "motivo": "gênero e tradução"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/0",
+   "antes": "Ele é considerado o \"mestre da luz\" muitas vezes criando instalações de arte que misturam luz natural com cor artificial através de aberturas em tetos, transformando assim espaços internos, sempre mudando e mudando de cor.",
+   "depois": "É considerado o \"mestre da luz\" e cria muitas vezes instalações que misturam luz natural e cor artificial por meio de aberturas em tetos, transformando espaços internos que mudam constantemente de cor.",
+   "motivo": "repetição e tradução"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/1",
+   "antes": "uma cratera de cone de cinzas natural localizada fora de Flagstaff, Arizona, que ele está se transformando em um observatório a olho nu maciço; e por sua série de espaços no céu, espaços fechados que enquadram o céu.",
+   "depois": "uma cratera natural de cone de cinzas perto de Flagstaff, Arizona, que ele vem transformando em um enorme observatório a olho nu, e à sua série de skyspaces, recintos fechados que enquadram o céu.",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/2",
+   "antes": "levando monges budistas para fora do Tibete controlado pela China.",
+   "depois": "tirando de avião monges budistas do Tibete controlado pela China.",
+   "motivo": "flying = de avião"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/2",
+   "antes": "em psicologia perceptiva",
+   "depois": "em psicologia da percepção",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/2",
+   "antes": "no programa de pós-graduação em Arte de Estúdio na Universidade",
+   "depois": "no curso de pós-graduação em artes plásticas da Universidade",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "l/3",
+   "antes": "lhe rendeu inúmeros elogios, incluindo ser nomeado um MacArthur Fellow em 1984.",
+   "depois": "lhe rendeu vários reconhecimentos, entre eles a bolsa MacArthur, em 1984.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origem",
+   "motivo": "título de seção (Background)"
+  },
+  {
+   "id": "james-turrell",
+   "onde": "x/0/0",
+   "antes": "treinou como médica e depois",
+   "depois": "formou-se em medicina e depois",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "x/0/0",
+   "antes": "foi anunciado como Harriet Brandon.",
+   "depois": "foi anunciada como Harriet Brandon.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "x/1/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "x/1/0",
+   "antes": "Wiley apareceu em 39 filmes em uma mistura de chumbo, apoio e papéis menores em Hollywood B Movies. Ela teve um papel de liderança raro como a personagem-título em A Fig Leaf for Eve (1944), mas é provavelmente mais lembrado para o filme de terror de 1946 She-Wolf de Londres.",
+   "depois": "Wiley apareceu em 39 filmes, entre papéis principais, coadjuvantes e pequenos, em filmes B de Hollywood. Teve um raro papel principal, como a personagem-título de A Fig Leaf for Eve (1944), mas é provavelmente mais lembrada pelo filme de terror She-Wolf of London (1946).",
+   "motivo": "'chumbo' (lead), gênero, título deturpado"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "x/2/0",
+   "antes": "Wiley era casado com o ator Roger Wister Clark, eles se divorciaram",
+   "depois": "Wiley foi casada com o ator Roger Wister Clark; eles se divorciaram",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "x/3/0",
+   "antes": "Em 27 de maio de 1993, Wiley morreu",
+   "depois": "Em maio de 1993, Wiley morreu",
+   "motivo": "data contradiz abertura e ficha (26 de maio)"
+  },
+  {
+   "id": "jan-wiley",
+   "onde": "f/Cônjuge",
+   "antes": "(m. 19??; div. 1945)",
+   "depois": "(div. 1945)",
+   "motivo": "lixo na ficha"
+  },
+  {
+   "id": "jane-nigh",
+   "onde": "x/0/0",
+   "antes": "e sua mãe trabalhava em pesquisa em um estúdio de cinema.",
+   "depois": "e sua mãe trabalhava no departamento de pesquisa de um estúdio de cinema.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jane-nigh",
+   "onde": "x/1/0",
+   "antes": "Nigh foi casado quatro vezes, com três homens, todos terminando em divórcio. Seu casamento mais longo foi com seu segundo marido, tenente da Marinha John Baker, enquanto ela era casada duas vezes com Norman Davidson Jr.",
+   "depois": "Nigh casou-se quatro vezes, com três homens, e todos os casamentos terminaram em divórcio. O mais longo foi com o segundo marido, o tenente da Marinha John Baker; com Norman Davidson Jr. ela se casou duas vezes.",
+   "motivo": "gênero e tradução"
+  },
+  {
+   "id": "jane-nigh",
+   "onde": "x/1/1",
+   "antes": "Ela teve quatro filhos, três meninas e um menino, embora sua primeira, uma menina, morreu logo após o nascimento em 1952.",
+   "depois": "Teve quatro filhos, três meninas e um menino; a primeira, uma menina, morreu logo após o nascimento, em 1952.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "jane-nigh",
+   "onde": "f/Cônjuge",
+   "antes": "Victor Cutler John E. Baker Norman Davidson, Jr.",
+   "depois": "Victor Cutler, John E. Baker, Norman Davidson Jr.",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/0",
+   "antes": "e sete Goya Awards, além de um Cannes Film Festival Award e dois Volpi Cups.",
+   "depois": "e sete prêmios Goya, além de um prêmio do Festival de Cannes e duas Taças Volpi.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/2",
+   "antes": "Bardem também estrelou em filmes dirigidos por autores, como",
+   "depois": "Bardem também estrelou filmes de cineastas autorais, como",
+   "motivo": "tradução"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/2",
+   "antes": "o drama misterioso de Asghar Farhadi, Everybody Knows (2018), O Bom Chefe de Fernando León de Aranoa (2021), e O Amado de Rodrigo Sorogoyen (2026).",
+   "depois": "o drama de mistério de Asghar Farhadi, Everybody Knows (2018), The Good Boss, de Fernando León de Aranoa (2021), e The Beloved, de Rodrigo Sorogoyen (2026).",
+   "motivo": "títulos traduzidos literalmente (base: The Good Boss, The Beloved)"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/2",
+   "antes": "o filme de swashbuckler Piratas do Caribe: Homens Mortos Não Contam Contos (2017)",
+   "depois": "o filme de capa e espada Pirates of the Caribbean: Dead Men Tell No Tales (2017)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/3",
+   "antes": "Na televisão, ele interpretou José Menendez na série de antologia de crime Monsters: The Lyle e Erik Menendez Story (2024), pelo qual ele ganhou duas indicações ao Primetime Emmy Awards para Melhor Ator Coadjuvante em Série Limitada ou Antologia ou Filme e Melhor Série Limitada ou Antologia (como produtor executivo) e Max Cady no thriller da Apple TV Cape Fear.",
+   "depois": "Na televisão, interpretou José Menendez na série policial de antologia Monsters: The Lyle and Erik Menendez Story (2024), pela qual recebeu duas indicações ao Emmy: de Melhor Ator Coadjuvante em Série Limitada, Antológica ou Filme para TV e de Melhor Série Limitada ou Antológica (como produtor executivo). Também interpretou Max Cady no thriller Cape Fear, da Apple TV.",
+   "motivo": "frase emendada e título deturpado"
+  },
+  {
+   "id": "javier-bardem",
+   "onde": "l/4",
+   "antes": "Bardem casou com a atriz",
+   "depois": "Bardem casou-se com a atriz",
+   "motivo": "regência"
+  },
+  {
+   "id": "jean-brooks",
+   "onde": "l/0",
+   "antes": "(nascido Ruby Matilda Kelly; 23 de dezembro de 1915, 25 de novembro de 1963)",
+   "depois": "(nascida Ruby Matilda Kelly; 23 de dezembro de 1915 – 25 de novembro de 1963)",
+   "motivo": "gênero e datas"
+  },
+  {
+   "id": "jean-brooks",
+   "onde": "l/0",
+   "antes": "como jogadora contratada da RKO Radio Pictures.",
+   "depois": "como atriz contratada da RKO Radio Pictures.",
+   "motivo": "contract player = atriz contratada"
+  },
+  {
+   "id": "jean-brooks",
+   "onde": "l/1",
+   "antes": "Brooks passou sua vida no Texas e Costa Rica. Ela começou sua carreira como cantora e guitarrista de clubes em Nova York antes de ser escalada em várias partes menores em filmes. Mais tarde, ela apareceria em papéis coadjuvantes nas produções em série da Universal Pictures,",
+   "depois": "Brooks passou os primeiros anos de vida no Texas e na Costa Rica. Começou a carreira como cantora e violonista em casas noturnas de Nova York antes de ser escalada para vários pequenos papéis no cinema. Mais tarde, fez papéis coadjuvantes nos seriados da Universal Pictures,",
+   "motivo": "contradição (passou a vida no Texas) e tradução"
+  },
+  {
+   "id": "jean-brooks",
+   "onde": "l/1",
+   "antes": "incluindo O Homem-Leopard de Jacques Tourneur (1943), O noir de horror de Mark Robson A Sétima Vítima (1943), e o drama",
+   "depois": "incluindo The Leopard Man, de Jacques Tourneur (1943), o noir de horror A Sétima Vítima, de Mark Robson (1943), e o drama",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "jean-brooks",
+   "onde": "l/2",
+   "antes": "e uma série de aparições públicas embriagadas resultou em Brooks terminando seu contrato com a RKO. Em 1948, ela fez sua última aparição no filme Mulheres na Noite (1948) antes de abandonar",
+   "depois": "e uma série de aparições públicas embriagada levou ao fim de seu contrato com a RKO. Em 1948, fez sua última aparição no cinema, em Women in the Night, antes de abandonar",
+   "motivo": "tradução e título traduzido literalmente"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/1",
+   "antes": "junto com Filhas Coragem (1939)",
+   "depois": "além de Daughters Courageous (1939)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/1",
+   "antes": "\"O Vento Levou\" (1939)",
+   "depois": "\"E o Vento Levou\" (1939)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/1",
+   "antes": "Lynn foi convidada a se juntar",
+   "depois": "Lynn foi convidado a se juntar",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/2",
+   "antes": "Sua carreira no cinema foi suspensa para o projeto da Segunda Guerra Mundial, onde ele recebeu",
+   "depois": "Sua carreira no cinema foi interrompida quando ele foi convocado para a Segunda Guerra Mundial, na qual recebeu",
+   "motivo": "draft = convocação"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/2",
+   "antes": "Ele voltou para a tela em 1948 e foi popularmente conhecido como A Letter to Three Wives (1949), que foi indicado para melhor filme no Oscar de 1950. Um ano depois, ele se juntou ao elenco de Home Town Story (1951) faturado ao lado de Marilyn Monroe. Seus créditos posteriores na carreira cinematográfica incluem: BUtterfield 8 (1960), junto com Elizabeth Taylor",
+   "depois": "Voltou às telas em 1948 e esteve no popular A Letter to Three Wives (1949), indicado ao Oscar de melhor filme em 1950. Um ano depois, entrou para o elenco de Home Town Story (1951), com o nome nos créditos ao lado de Marilyn Monroe. Entre seus últimos filmes estão BUtterfield 8 (1960), com Elizabeth Taylor",
+   "motivo": "tradução errada (base: 'was in the popular')"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/3",
+   "antes": "Mais tarde em sua carreira, ele encontrou uma série de sucesso de crítica mista estrelando em programas de sucesso como",
+   "depois": "Mais tarde, teve sucesso de crítica variado na televisão, estrelando programas de sucesso como",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "jeffrey-lynn",
+   "onde": "l/4",
+   "antes": "Ator Jeffrey Lynn \"Jeff\" Goldblum é nomeado em honra de Jeffrey Lynn.",
+   "depois": "O ator Jeffrey Lynn \"Jeff\" Goldblum recebeu esse nome em homenagem a Jeffrey Lynn.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/0/0",
+   "antes": "filho do ator Jack Holt e sua esposa, Margaret Woods. Ela era irmã do ator ocidental Tim Holt.",
+   "depois": "filha do ator Jack Holt e de sua esposa, Margaret Woods. Era irmã do ator de faroestes Tim Holt.",
+   "motivo": "gênero e 'ocidental'"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/0/1",
+   "antes": "Sua educação incluía a escola em conventos na Bélgica, Santiago College no Chile, e a Escola do Bispo em La Jolla, Califórnia.",
+   "depois": "Estudou em colégios de freiras na Bélgica, no Santiago College, no Chile, e na Bishop's School, em La Jolla, Califórnia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/1/0",
+   "antes": "em 1950 Holt co-organizou um programa de televisão chamado Panhandle Pete e Jennifer que correu por uma temporada. Durante o resto da década de 1950, ela fez aparições ocasionais na série de televisão Western, como The Gabby Hayes Show e Tales of Wells Fargo, estrelando Dale Robertson.",
+   "depois": "em 1950 Holt foi coapresentadora de um programa de televisão chamado Panhandle Pete and Jennifer, que durou uma temporada. No resto da década de 1950, fez aparições ocasionais em séries de faroeste da televisão, como The Gabby Hayes Show e Tales of Wells Fargo, estrelada por Dale Robertson.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/2/0",
+   "antes": "por suas contribuições ao cinema ocidental.",
+   "depois": "por suas contribuições aos filmes de faroeste.",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/3/0",
+   "antes": "Holt foi casado várias vezes",
+   "depois": "Holt foi casada várias vezes",
+   "motivo": "gênero"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "x/3/1",
+   "antes": "Os casamentos que podem ser confirmados foram: 19 de novembro de 1943, para o major da Marinha William M. Ritchey em Yuma, Arizona. Ela pediu o divórcio depois de quatro meses, e o divórcio foi concedido em 4 de agosto de 1944. Ela entrou com um processo de divórcio de Bakewell em 23 de abril de 1948. O divórcio foi concedido em 10 de junho de 1948, ao executivo de publicidade J. Hugh Davis, em 2 de março de 1951, ao último marido, com quem ela morava na Inglaterra no momento de sua morte, em 1997.",
+   "depois": "Os casamentos que podem ser confirmados foram: em 19 de novembro de 1943, com o major dos Fuzileiros Navais William M. Ritchey, em Yuma, Arizona; ela pediu o divórcio depois de quatro meses, e ele foi concedido em 4 de agosto de 1944. Depois, com William Bakewell; ela entrou com o pedido de divórcio em 23 de abril de 1948, concedido em 10 de junho de 1948. Em 2 de março de 1951, com o executivo de publicidade J. Hugh Davis. Por fim, com Aylmer Hughes Chamberlain, o último marido, com quem vivia na Inglaterra quando morreu, em 1997.",
+   "motivo": "lista de casamentos embaralhada (conferida na base)"
+  },
+  {
+   "id": "jennifer-holt",
+   "onde": "f/Cônjuge",
+   "antes": "(her death)",
+   "depois": "(até a morte dela)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jerry-hopper",
+   "onde": "x/1/0",
+   "antes": "Hopper começou como assistente de escritório na Paramount Pictures antes de se tornar roteirista de rádio e editor antes de se mudar para a cadeira de diretores para várias partes de sua série Musical Parade (1946-1948). Hopper passou a dirigir filmes,",
+   "depois": "Hopper começou como auxiliar de escritório na Paramount Pictures e foi roteirista de rádio e montador antes de passar à direção, em vários episódios da série Musical Parade (1946–1948), do estúdio. Depois, dirigiu filmes",
+   "motivo": "frase emendada e tradução literal"
+  },
+  {
+   "id": "jerry-hopper",
+   "onde": "f/Cônjuge",
+   "antes": "(married 1949-?)",
+   "depois": "(casados em 1949)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jerry-hopper",
+   "onde": "f/Cônjuge",
+   "antes": "(married 1984)",
+   "depois": "(casados em 1984)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "jinx-falkenburg",
+   "onde": "l/0",
+   "antes": "Conhecido como \"Tex e Jinx\"",
+   "depois": "Conhecidos como \"Tex e Jinx\"",
+   "motivo": "concordância"
+  },
+  {
+   "id": "jinx-falkenburg",
+   "onde": "l/0",
+   "antes": "Eles organizaram uma série de entrevistas no final dos anos 1940 e início dos anos 1950 que combinavam conversa fiada de celebridades",
+   "depois": "Apresentaram uma série de programas de entrevistas no final dos anos 1940 e início dos anos 1950 que combinavam conversa leve com celebridades",
+   "motivo": "tradução"
+  },
+  {
+   "id": "jinx-falkenburg",
+   "onde": "x/0/0",
+   "antes": "Os Falkenburgs estavam no centro de um set social no West Side Tennis Club em Hollywood.",
+   "depois": "Os Falkenburg estavam no centro de um círculo social no West Side Tennis Club, em Hollywood.",
+   "motivo": "set = círculo"
+  },
+  {
+   "id": "jinx-falkenburg",
+   "onde": "x/0/0",
+   "antes": "Depois de alguns breves passeios, sua fluência em espanhol ganhou seus papéis menores em uma série de filmes em espanhol",
+   "depois": "Depois de algumas breves aparições, sua fluência em espanhol lhe valeu pequenos papéis em uma série de filmes falados em espanhol",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/0",
+   "antes": "Ela participou ativamente da Escola de Artistas de Nova York nos anos 50.",
+   "depois": "Participou ativamente da Escola de Nova York nos anos 1950.",
+   "motivo": "nome do grupo"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/0",
+   "antes": "mesmo morando na França por grande parte de sua carreira.",
+   "depois": "embora tenha morado na França durante grande parte da carreira.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/1",
+   "antes": "do século XIX, particularmente",
+   "depois": "do século 19, particularmente",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/1",
+   "antes": "Seu trabalho posterior foi informado e restringido por sua saúde em declínio.",
+   "depois": "Sua obra tardia foi marcada e limitada pela saúde em declínio.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/2",
+   "antes": "Mitchell foi uma das poucas pintoras femininas de sua época",
+   "depois": "Mitchell foi uma das poucas pintoras de sua época",
+   "motivo": "redundância"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "l/3",
+   "antes": "que concede bolsas e bolsas a artistas que trabalham e mantém seus arquivos.",
+   "depois": "que concede bolsas e auxílios a artistas em atividade e mantém os arquivos dela.",
+   "motivo": "repetição e tradução"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "f/Local da morte",
+   "antes": "Hospital Americano de Paris Neuilly-sur-Seine",
+   "depois": "Hospital Americano de Paris, Neuilly-sur-Seine",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "joan-mitchell",
+   "onde": "f/Área",
+   "antes": "pasta,",
+   "depois": "pastel,",
+   "motivo": "erro"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "j-p-mcgowan-2",
+   "tipo": "duplicado",
+   "motivo": "mesma base (J. P. McGowan) que j-p-mcgowan; corrigido mesmo assim"
+  }
+ ],
+ "lidos": [
+  "i-shot-jesse-james",
+  "impression-sunrise",
+  "in-cold-blood-2",
+  "invitation-to-the-dance",
+  "irene-ware",
+  "iris-meredith",
+  "irvin-kershner",
+  "it-is-the-law",
+  "j-p-mcgowan-2",
+  "jack-luden",
+  "jacob-lawrence",
+  "jafar-panahi",
+  "jake-gyllenhaal",
+  "james-ensor",
+  "james-kirkwood-sr",
+  "james-turrell",
+  "jan-wiley",
+  "jane-nigh",
+  "javier-bardem",
+  "jean-brooks",
+  "jeffrey-lynn",
+  "jennifer-holt",
+  "jerry-hopper",
+  "jinx-falkenburg",
+  "joan-mitchell"
+ ]
+}

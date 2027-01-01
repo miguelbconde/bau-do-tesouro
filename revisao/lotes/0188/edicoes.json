@@ -1,0 +1,918 @@
+{
+ "edicoes": [
+  {
+   "id": "git-along-little-dogies",
+   "onde": "l/0",
+   "antes": "o filme é sobre um cowboy cantando que é pego em uma guerra entre pecuaristas e pecuaristas, tomando o lado dos fazendeiros até que ele descobre que o petróleo trará uma ferrovia para a cidade. O filme também é conhecido como Serenata do Ocidente no Reino Unido.",
+   "depois": "o filme é sobre um caubói cantor que se vê no meio de uma guerra entre fazendeiros e petroleiros e fica do lado dos fazendeiros até descobrir que o petróleo trará uma ferrovia para a cidade. No Reino Unido, o filme também é conhecido como *Serenade of the West*.",
+   "motivo": "pecuaristas x petroleiros (base); título inventado"
+  },
+  {
+   "id": "git-along-little-dogies",
+   "onde": "x/0/0",
+   "antes": "começa a perfurar petróleo, o cowboy",
+   "depois": "começa a perfurar em busca de petróleo, o caubói",
+   "motivo": "tradução"
+  },
+  {
+   "id": "git-along-little-dogies",
+   "onde": "x/0/0",
+   "antes": "ele atira os pneus no carro dela",
+   "depois": "ele atira nos pneus do carro dela",
+   "motivo": "sentido"
+  },
+  {
+   "id": "git-along-little-dogies",
+   "onde": "x/0/0",
+   "antes": "transmite-o em um programa",
+   "depois": "põe-no no ar num programa",
+   "motivo": "sentido"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/0",
+   "antes": "a \"Triple Crown of Acting\"",
+   "depois": "a chamada \"Tríplice Coroa da Atuação\"",
+   "motivo": "inglês"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/0",
+   "antes": "ela serviu continuamente como membro do Parlamento (MP) por 23 anos, primeiro para Hampstead e Highgate de 1992 a 2010, e depois, após mudanças de fronteira, para Hampstead e Kilburn",
+   "depois": "ela foi deputada no Parlamento por 23 anos seguidos, primeiro por Hampstead e Highgate, de 1992 a 2010, e depois, após mudanças nos limites dos distritos eleitorais, por Hampstead e Kilburn",
+   "motivo": "tradução"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/1",
+   "antes": "mas ela não apareceu pessoalmente para cobrar devido a compromissos de trabalho. Ela também ganhou o prêmio BAFTA de Melhor Atriz em um papel principal para Domingo Sangrento (1971). Seus outros filmes notáveis incluem Mary, Rainha dos Escoceses (1971), Hedda (1975), A Incrível Sarah (1976)",
+   "depois": "mas não compareceu pessoalmente para recebê-los por causa de compromissos de trabalho. Também ganhou o BAFTA de Melhor Atriz por *Sunday Bloody Sunday* (1971). Entre seus outros filmes notáveis estão *Mary, Queen of Scots* (1971), *Hedda* (1975), *The Incredible Sarah* (1976)",
+   "motivo": "tradução; títulos literais inventados"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/1",
+   "antes": "Ela recebeu o prêmio BAFTA e o prêmio Emmy Internacional",
+   "depois": "Recebeu o BAFTA de televisão e o Emmy Internacional",
+   "motivo": "redação"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/2",
+   "antes": "fez sua estréia no teatro Broadway em Marat / Sade (1966). Ela recebeu cinco indicações ao Laurence Olivier Award por seus papéis no teatro West End em",
+   "depois": "estreou na Broadway em *Marat/Sade* (1966). Recebeu cinco indicações ao Laurence Olivier Award por papéis no West End de Londres, em",
+   "motivo": "tradução"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/2",
+   "antes": "sendo o último seu primeiro papel após uma ausência de 25 anos de atuação, que ela reprisou",
+   "depois": "este último seu primeiro papel depois de 25 anos afastada da atuação, que ela repetiu",
+   "motivo": "redação"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/2",
+   "antes": "por seu papel no renascimento de Three Tall Women de Edward Albee (2018)",
+   "depois": "por seu papel na remontagem de *Three Tall Women*, de Edward Albee (2018),",
+   "motivo": "falso cognato revival"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/3",
+   "antes": "Jackson fez a transição de sua carreira para a política de 1992 a 2015, e foi",
+   "depois": "Jackson trocou a atuação pela política de 1992 a 2015 e foi",
+   "motivo": "redação"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/3",
+   "antes": "ministra júnior de transporte de 1997 a 1999 durante o primeiro ministério de Blair",
+   "depois": "ministra de segundo escalão dos Transportes de 1997 a 1999, no primeiro governo Blair",
+   "motivo": "tradução"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "l/3",
+   "antes": "Depois das mudanças de fronteira do eleitorado, ela representou Hampstead e Kilburn de 2010. Nas eleições gerais de 2010, a maioria dos 42 votos, confirmados após uma recontagem, era a margem mais estreita de vitória na Grã-Bretanha. Jackson se demitiu nas eleições gerais de 2015",
+   "depois": "Depois da mudança nos limites do distrito eleitoral, representou Hampstead e Kilburn a partir de 2010. Nas eleições gerais de 2010, sua vantagem de 42 votos, confirmada após recontagem, foi a menor margem de vitória da Grã-Bretanha. Jackson não se candidatou nas eleições gerais de 2015",
+   "motivo": "sentido"
+  },
+  {
+   "id": "glenda-jackson",
+   "onde": "f/Anos de atividade",
+   "antes": "(as actress)",
+   "depois": "(como atriz)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "gloria-shea",
+   "onde": "x/0/0",
+   "antes": "nasceu em Nova York em 30 de maio de 1913.",
+   "depois": "nasceu em Nova York.",
+   "motivo": "ano contradiz o do início e da ficha (1910)"
+  },
+  {
+   "id": "gloria-shea",
+   "onde": "x/0/0",
+   "antes": "Ela é a irmã de William Shea. Enquanto estava no ensino médio, ela trabalhou brevemente em uma loja de departamentos, depois que ela se tornou uma modelo para a agência John Powers.",
+   "depois": "Era irmã de William Shea. Quando cursava o ensino médio, trabalhou por pouco tempo numa loja de departamentos e depois se tornou modelo da agência John Powers.",
+   "motivo": "redação"
+  },
+  {
+   "id": "go-nagai",
+   "onde": "l/0",
+   "antes": ", mais conhecido pelo pseudônimo, é um artista",
+   "depois": "Go Nagai, pseudônimo pelo qual é conhecido, é um artista",
+   "motivo": "frase cortada (nome perdido)"
+  },
+  {
+   "id": "go-nagai",
+   "onde": "l/0",
+   "antes": "projetar os primeiros robôs mecha pilotados por um usuário de dentro de um cockpit com Mazinger Z; além de ajudar a ser pioneiro no gênero de garota mágica com Cutie Honey; o gênero pós-apocalíptico de mangá / anime com violência; Em 2005",
+   "depois": "criar, com Mazinger Z, os primeiros robôs gigantes pilotados de dentro de uma cabine; e ajudar a inaugurar o gênero de garota mágica, com Cutie Honey, e o gênero pós-apocalíptico no mangá e no anime. Em 2005",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "go-nagai",
+   "onde": "x/0/0",
+   "antes": "Enquanto ainda estava na infância, ele, junto com sua mãe e seus quatro irmãos, se mudaram para Tóquio após a morte de seu pai.",
+   "depois": "Ainda criança, mudou-se com a mãe e os quatro irmãos para Tóquio, após a morte do pai.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "go-nagai",
+   "onde": "x/0/0",
+   "antes": "deu-lhe uma cópia do Mundo Perdido)",
+   "depois": "deu-lhe um exemplar de *Lost World*, de Tezuka)",
+   "motivo": "título"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/0",
+   "antes": "Vidro dourado ou vidro sandwich dourado é uma forma de luxo de vidro onde um design decorativo",
+   "depois": "Vidro dourado, ou vidro-sanduíche dourado, é um tipo de vidro de luxo em que um desenho decorativo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/0",
+   "antes": "é especialmente característico do vidro romano do Império Tardio no século III e IV dC, onde os roundéis decorados em ouro de copos e outros vasos eram frequentemente cortados da peça que haviam originalmente decorado e cimentado nas paredes das catacumbas de Roma como marcadores graves para os pequenos recessos onde os corpos foram enterrados.",
+   "depois": "é especialmente característico do vidro romano do Baixo Império, nos séculos 3 e 4 d.C., quando os medalhões decorados a ouro de taças e outros recipientes eram muitas vezes recortados da peça que haviam decorado e cimentados nas paredes das catacumbas de Roma para marcar os pequenos nichos onde os corpos eram sepultados.",
+   "motivo": "tradução literal (marcadores graves)"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/0",
+   "antes": "Navios completos são muito mais raros.",
+   "depois": "Recipientes inteiros são muito mais raros.",
+   "motivo": "vessels = recipientes"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/0",
+   "antes": "e seus vários desenvolvimentos cultuais,",
+   "depois": "e seus vários cultos,",
+   "motivo": "redação"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/0",
+   "antes": "os melhores estão entre os retratos mais vívidos para sobreviver desde os primeiros tempos cristãos. Eles nos olham com uma extraordinária intensidade severa e melancólica.\" A partir do século I dC, a técnica também foi usada para a cor dourada em mosaicos.",
+   "depois": "os melhores estão entre os retratos mais vivos que chegaram até nós dos primeiros tempos cristãos. A partir do século 1 d.C., a técnica também foi usada para obter o dourado nos mosaicos.",
+   "motivo": "citação sem autor e aspas soltas; redação"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/1",
+   "antes": "Ele vem principalmente da Alemanha e Boêmia dos séculos XVIII e 19. Verre églomisé cobre corretamente uma única camada de vidro que é dourada (ou revestida com outros tipos de folha de metal) nas costas, como usado em placas de lojas do século XIX e similares. Um processo foi revivido por Jean-Baptise Glomy (1711-1786)",
+   "depois": "Vem sobretudo da Alemanha e da Boêmia dos séculos 18 e 19. O termo verre églomisé designa propriamente uma única camada de vidro dourada (ou revestida com outros tipos de folha metálica) no verso, como nas tabuletas de lojas do século 19 e similares. O processo foi revivido por Jean-Baptiste Glomy (1711–1786)",
+   "motivo": "tradução; séculos; grafia do nome"
+  },
+  {
+   "id": "gold-glass",
+   "onde": "l/1",
+   "antes": "Vidro de ouro rubi ou \"vidro de cranberry\" é na verdade vermelho, colorido pela adição de óxido de ouro. O vidro de ouro é outra técnica antiga coberta abaixo.",
+   "depois": "O vidro rubi de ouro, ou \"vidro cranberry\", é na verdade vermelho, colorido pela adição de óxido de ouro.",
+   "motivo": "remete a seção inexistente"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/0",
+   "antes": "é uma estátua monolítica de alta do senhor Bahubali em Vindhyagiri, também conhecida como Indra-giri na cidade de Shravanbelagola",
+   "depois": "é uma alta estátua monolítica de Bahubali no morro Vindhyagiri, também chamado Indragiri, na cidade de Shravanabelagola",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/0",
+   "antes": "Esculpido de um único bloco",
+   "depois": "Esculpida em um único bloco",
+   "motivo": "concordância"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/1",
+   "antes": "sacrifício de assuntos mundanos e vida simples. Foi construído por volta de 983",
+   "depois": "renúncia às coisas mundanas e vida simples. Foi construída por volta de 983",
+   "motivo": "tradução; concordância"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/1",
+   "antes": "Foi considerada a estátua mais alta de Jain até 2016. A construção da estátua foi encomendada pelo ministro da dinastia Ganga e comandante Chavundaraya. As áreas vizinhas têm templos Jain conhecidos como basadis e várias imagens dos Tirthankaras. Vindyagiri Hill é uma das duas colinas em Shravanabelagola. O outro é Chandragiri, que também é sede de vários centros Jain antigos, muito mais velhos que a estátua de Gommateshwara. Chandragiri é dedicado à figura Jain Bharat, o irmão de Bahubali e o filho do primeiro Tirthankara Rishabhnath.",
+   "depois": "Foi considerada a estátua jainista mais alta até 2016. A construção foi encomendada por Chavundaraya, ministro e comandante da dinastia Ganga. Nos arredores há templos jainistas conhecidos como basadis e várias imagens dos tirthankaras. O morro Vindhyagiri é um dos dois morros de Shravanabelagola. O outro é Chandragiri, que também abriga vários centros jainistas antigos, muito mais antigos que a estátua de Gommateshwara. Chandragiri é dedicado à figura jainista Bharata, irmão de Bahubali e filho do primeiro tirthankara, Rishabhanatha.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/2",
+   "antes": "O Indólogo alemão Heinrich Zimmer atribuiu essa unção como a razão para a frescura da estátua.",
+   "depois": "O indólogo alemão Heinrich Zimmer atribuiu a essa unção o frescor da estátua.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "l/3",
+   "antes": "O Levantamento Arqueológico da Índia listou a estátua de Gommateshwara em um grupo de monumentos em Shravanabelagola conhecido como o Monumento de Adarsh Smarak.",
+   "depois": "O Serviço Arqueológico da Índia incluiu a estátua de Gommateshwara entre os monumentos de Shravanabelagola classificados como Adarsh Smarak (monumentos-modelo).",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gommateshwara-statue",
+   "onde": "f/Local",
+   "antes": "distrito Hassan",
+   "depois": "distrito de Hassan",
+   "motivo": "redação"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "l/0",
+   "antes": "também conhecido como Une Odalisque ou La Grande Odalisque, é uma pintura a óleo de Jean-Auguste-Dominique Ingres representando uma odalisque, ou concubina, pintada em 1814. Os contemporâneos de Ingres consideraram o trabalho como um sinal de ruptura de Ingres com o neoclassicismo",
+   "depois": "também conhecida como Une Odalisque ou La Grande Odalisque, é uma pintura a óleo de Jean-Auguste-Dominique Ingres que representa uma odalisca, ou concubina, pintada em 1814. Os contemporâneos de Ingres viram na obra um sinal de sua ruptura com o neoclassicismo",
+   "motivo": "concordância; tradução"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "l/1",
+   "antes": "quando foi mostrado pela primeira vez, e é conhecido pelas proporções alongadas e falta de realismo anatômico. A pintura é atualmente de propriedade do Museu do Louvre",
+   "depois": "quando foi exposta pela primeira vez e é conhecida pelas proporções alongadas e pela falta de realismo anatômico. A pintura pertence hoje ao Museu do Louvre",
+   "motivo": "concordância"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "x/0/0",
+   "antes": "a rainha Caroline Murat de Nápoles",
+   "depois": "Carolina Murat, rainha de Nápoles",
+   "motivo": "nome"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "x/0/0",
+   "antes": "Ingres se baseou em obras como Dresden Venus de Giorgione, e Vênus de Urbino de Ticiano como inspiração para sua figura nua reclinada, embora a pose real de uma figura reclinada olhando para trás sobre seu ombro seja diretamente tirada do Retrato de Madame Récamier de 1800 de Jacques-Louis David.",
+   "depois": "Ingres se inspirou em obras como a Vênus de Dresden, de Giorgione, e a Vênus de Urbino, de Ticiano, para sua figura nua reclinada, embora a pose em si, de uma figura reclinada que olha para trás por cima do ombro, tenha sido tirada diretamente do Retrato de Madame Récamier (1800), de Jacques-Louis David.",
+   "motivo": "redação"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "x/0/1",
+   "antes": "em uma pose lânguida como vista por trás com proporções distorcidas",
+   "depois": "em pose lânguida, vista de costas, com proporções distorcidas",
+   "motivo": "redação"
+  },
+  {
+   "id": "grande-odalisque",
+   "onde": "x/0/1",
+   "antes": "cuja Madonna com o pescoço longo também",
+   "depois": "cuja Madona do pescoço longo também",
+   "motivo": "título usual"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/0",
+   "antes": "Ele tinha evoluído principalmente na antiga região de Gandhara, localizada na franja noroeste",
+   "depois": "Desenvolveu-se principalmente na antiga região de Gandhara, no extremo noroeste",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/1",
+   "antes": "seguida pelo imperador Maurya Ashoka convertendo a região ao budismo",
+   "depois": "seguida da conversão da região ao budismo pelo imperador máuria Ashoka",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/1",
+   "antes": "durante os séculos 1o-3o dC. A arte Gandhara atingiu seu auge do século III-5 d.C.,",
+   "depois": "entre os séculos 1 e 3 d.C. A arte Gandhara atingiu o auge entre os séculos 3 e 5 d.C.,",
+   "motivo": "séculos"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/2",
+   "antes": "é caracterizada pelo assunto budista, às vezes adaptando elementos greco-romanos, renderizados em um estilo e formas que são fortemente influenciados pela arte greco-romana.",
+   "depois": "é caracterizada pelos temas budistas, às vezes com elementos greco-romanos adaptados, representados num estilo e em formas fortemente influenciados pela arte greco-romana.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/2",
+   "antes": "terminando o período inicial do aniconismo",
+   "depois": "pondo fim ao período inicial de aniconismo",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "l/3",
+   "antes": "A representação da forma humana em grande escultura teve uma influência considerável, tanto para o sul no resto da Índia, e para o leste, onde a propagação do budismo levou sua influência até o Japão.",
+   "depois": "A representação da figura humana na escultura de grande porte teve influência considerável, tanto ao sul, no resto da Índia, quanto a leste, onde a difusão do budismo a levou até o Japão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "greco-buddhist-art",
+   "onde": "f/Local",
+   "antes": "Ásia Central Sul da Ásia",
+   "depois": "Ásia Central e Sul da Ásia",
+   "motivo": "separação"
+  },
+  {
+   "id": "grover-jones",
+   "onde": "l/0",
+   "antes": "roteirista americano - muitas vezes em parceria com William Slavens McNutt - e diretor de cinema",
+   "depois": "roteirista americano (muitas vezes em parceria com William Slavens McNutt) e diretor de cinema",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "grover-jones",
+   "onde": "l/0",
+   "antes": "Ele era o pai da pioneira americana de polo Sue Sally Hale.",
+   "depois": "Era pai de Sue Sally Hale, pioneira do polo feminino nos Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "grover-jones",
+   "onde": "f/Cônjuge",
+   "antes": "Susan Avery, m.1921-1940",
+   "depois": "Susan Avery (casados de 1921 a 1940)",
+   "motivo": "abreviação inglesa"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/0",
+   "antes": "\"A mensagem lofty da floresta e das correntes\" (Linquan Gaozhi é)",
+   "depois": "\"A elevada mensagem das florestas e dos córregos\" (Linquan Gaozhi)",
+   "motivo": "inglês e lixo"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/0",
+   "antes": "Ele era um profissional da corte, um pintor letrado e bem educado que desenvolveu um sistema incrivelmente detalhado de pinceladas idiomáticas",
+   "depois": "Era pintor profissional da corte, letrado e culto, e desenvolveu um sistema muito detalhado de pinceladas características",
+   "motivo": "tradução"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/0",
+   "antes": "é o início da primavera, datado de 1072.",
+   "depois": "é *Início da primavera*, datada de 1072.",
+   "motivo": "título"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/0",
+   "antes": "\"Perspectiva Flutuante\"",
+   "depois": "\"perspectiva flutuante\"",
+   "motivo": "maiúsculas"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/1",
+   "antes": "O seguinte é um trecho de seu tratado, \"montanhas e águas\":",
+   "depois": "Segue um trecho de seu tratado sobre montanhas e águas:",
+   "motivo": "redação"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/1",
+   "antes": "Quando tais efeitos podem ser vistos em imagens",
+   "depois": "Quando tais efeitos podem ser vistos nas pinturas",
+   "motivo": "redação"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/1",
+   "antes": "como se fossem pintadas recentemente",
+   "depois": "como se tivessem acabado de ser pintadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/2",
+   "antes": "da Dinastia Song.",
+   "depois": "da dinastia Song.",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/3",
+   "antes": "Guo Xi era muitas vezes referido como um \"Mestre da Canção do Norte\" quando se tratava de pintura. Seu trabalho inspirou muitos artistas posteriores e ele até tinha paisagens dedicadas a ele. Sua pintura de pergaminho menos conhecida \"Deep Valley\" retrata um vale sereno de montanha coberto de neve e várias árvores lutando para sobreviver em penhascos precipícios. As lavagens de tinta e pinceladas amorfas são empregadas para modelar superfícies que sugerem os efeitos velantes da atmosfera. Uma das técnicas de Guo Xi era colocar tinta em camadas para construir formas e seu \"Deep Valley\" é uma obra-prima do uso de tinta clara e composição magnífica.",
+   "depois": "Na pintura, Guo Xi era muitas vezes chamado de \"mestre da Song do Norte\". Sua obra inspirou muitos artistas posteriores, e chegou a ter paisagens dedicadas a ele. Sua pintura em rolo *Deep Valley*, menos conhecida, retrata um sereno vale de montanha coberto de neve e várias árvores que lutam para sobreviver em penhascos escarpados. Aguadas de tinta e pinceladas sem contorno definido modelam superfícies que sugerem o efeito velado da atmosfera. Uma das técnicas de Guo Xi era aplicar a tinta em camadas para construir as formas, e *Deep Valley* é uma obra-prima no uso da tinta clara e na composição.",
+   "motivo": "Song traduzido como \"Canção\"; redação"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "l/4",
+   "antes": "\"Nos dias em que ele ia pintar, ele se sentava em uma mesa limpa, por uma janela brilhante, queimando incenso para a direita e esquerda. Ele escolheria os melhores pincéis, a tinta mais requintada, lavaria as mãos e limparia a pedra de tinta, como se estivesse esperando um visitante de posição. Ele esperou até que sua mente estivesse calma e sem perturbações, e então começou.\"",
+   "depois": "\"Nos dias em que ia pintar, sentava-se a uma mesa limpa, junto a uma janela clara, com incenso queimando à direita e à esquerda. Escolhia os melhores pincéis e a tinta mais requintada, lavava as mãos e limpava a pedra de tinta, como se esperasse um visitante importante. Esperava até que sua mente estivesse calma e tranquila, e então começava.\"",
+   "motivo": "tempos verbais"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "f/Movimento",
+   "antes": "Canção do Norte",
+   "depois": "Song do Norte",
+   "motivo": "Song = dinastia"
+  },
+  {
+   "id": "guo-xi",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/0/0",
+   "antes": "Meins começou nos anos 80 como cartunista do Los Angeles Evening Herald antes de se tornar um escritor de comédia para a Fox Film em 1919.",
+   "depois": "Meins começou como cartunista do Los Angeles Evening Herald, antes de se tornar roteirista de comédias da Fox Film, em 1919.",
+   "motivo": "\"anos 80\" impossível (nasceu em 1893)"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/1/0",
+   "antes": "Meins enfrentou acusação por \"acusações morais\", tendo sido acusado de crimes sexuais contra seis jovens. O diretor jurou sua inocência, mas afirmou que o caso arruinaria sua carreira, independentemente do resultado. Ele saiu de casa na noite de quinta-feira, 1o de agosto",
+   "depois": "Meins foi indiciado por \"crimes contra a moral\", acusado de crimes sexuais contra seis jovens. O diretor jurou inocência, mas disse que o caso arruinaria sua carreira, qualquer que fosse o resultado. Saiu de casa na noite de quinta-feira, 1º de agosto",
+   "motivo": "redação"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/1/1",
+   "antes": "supostamente tendo cometido suicídio inalando monóxido de carbono dias antes. Curiosamente, as circunstâncias de sua morte em um carro por asfixia lembravam a morte cinco anos antes da comediante Thelma Todd, a quem ele dirigia com frequência.",
+   "depois": "aparentemente por suicídio, por inalação de monóxido de carbono, dias antes. Curiosamente, as circunstâncias de sua morte, asfixiado num carro, lembravam as da morte da comediante Thelma Todd, cinco anos antes, que ele dirigira com frequência.",
+   "motivo": "redação"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/1/3",
+   "antes": "\"cavalheiro alegre e convivial\"",
+   "depois": "\"cavalheiro alegre e cordial\"",
+   "motivo": "tradução"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/1/3",
+   "antes": "sete filmes da República e Warner no final dos anos 1930 e início dos anos 1940; ele então serviu no Corpo do Exército dos EUA",
+   "depois": "sete filmes da Republic e da Warner no final dos anos 1930 e início dos anos 1940; depois serviu no Exército dos EUA",
+   "motivo": "nome do estúdio"
+  },
+  {
+   "id": "gus-meins",
+   "onde": "x/2/0",
+   "antes": "* Sua Noite Emocionante (1939) * O Trailer Coberto (1939)",
+   "depois": "* His Exciting Night (1939) * The Covered Trailer (1939)",
+   "motivo": "títulos literais inventados"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "l/0",
+   "antes": "(em turco moderno: Hâf z Osman)",
+   "depois": "(em turco moderno: Hâfız Osman)",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "l/0",
+   "antes": "conhecido por melhorar o roteiro e desenvolver um modelo de layout para o hilye que se tornou a abordagem clássica para o design de páginas.",
+   "depois": "conhecido por aperfeiçoar a escrita e criar um modelo de composição para o hilye que se tornou a forma clássica de diagramar a página.",
+   "motivo": "script = escrita"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/0",
+   "antes": "ele era de origem Dervish",
+   "depois": "era de origem dervixe",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/0",
+   "antes": "uma posição que lhe dava grande proteção.",
+   "depois": "posição que dava grande proteção a ele e à família.",
+   "motivo": "base"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/1",
+   "antes": "Ele se tornou um calígrafo realizado e foi um tutor para os sultões",
+   "depois": "Tornou-se um calígrafo consumado e foi professor dos sultões",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/1",
+   "antes": "segurava seu tinteiro como ele escreveu.",
+   "depois": "segurava seu tinteiro enquanto ele escrevia.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/2",
+   "antes": "calígrafo do século XV,",
+   "depois": "calígrafo do século 15,",
+   "motivo": "século"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/3",
+   "antes": "Osman reviveu alguns dos seis roteiros que tinham caído em desuso. Esses roteiros passaram",
+   "depois": "Osman reviveu alguns dos seis estilos clássicos de escrita que tinham caído em desuso. Esses estilos passaram",
+   "motivo": "script = escrita"
+  },
+  {
+   "id": "hafiz-osman",
+   "onde": "x/0/3",
+   "antes": "e gradualmente substituiu o estilo de Hamdullah.",
+   "depois": "que aos poucos substituiu o de Hamdullah.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "l/0",
+   "antes": "é um filme musical de 1952 de Hollywood",
+   "depois": "é um filme musical hollywoodiano de 1952",
+   "motivo": "redação"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "l/2",
+   "antes": "contada através do ballet e da música",
+   "depois": "contada por meio do balé e da música",
+   "motivo": "grafia"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "l/2",
+   "antes": "como O Pato Feio, Thumbelina, As Novas Roupas do Imperador e A Pequena Sereia, são referenciadas.",
+   "depois": "como O Patinho Feio, A Polegarzinha, A Roupa Nova do Imperador e A Pequena Sereia, são citadas.",
+   "motivo": "títulos usuais"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "x/0/0",
+   "antes": "passa o dia girando contos de fadas para as crianças da aldeia. Um dia, o severo professor implora ao burgomestre e vereadores para reduzir o hábito de Hans de distrair os alunos com sua narrativa. Hans finalmente retorna à sua loja, onde seu assistente adolescente, o órfão Peter, implora para ele parar de causar problemas.",
+   "depois": "passa o dia contando contos de fadas para as crianças do lugar. Um dia, o severo professor pede ao burgomestre e aos vereadores que ponham fim ao hábito de Hans de distrair os alunos com suas histórias. Hans por fim volta à sua oficina, onde seu jovem ajudante, o órfão Peter, implora que ele pare de arranjar problemas.",
+   "motivo": "tradução literal (spinning)"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "f/Elenco",
+   "antes": "Danny Kaye Farley Granger Zizi Jeanmaire",
+   "depois": "Danny Kaye, Farley Granger, Zizi Jeanmaire",
+   "motivo": "separação"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "f/Música",
+   "antes": "Walter Scharf Frank Loesser",
+   "depois": "Walter Scharf, Frank Loesser",
+   "motivo": "separação"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "l/0",
+   "antes": "é um filme japonês de 1962",
+   "depois": "*Harakiri* é um filme japonês de 1962",
+   "motivo": "título perdido"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "l/0",
+   "antes": "do runin Hanshirō Tsugumo",
+   "depois": "do rōnin Hanshirō Tsugumo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "l/0",
+   "antes": "diante de uma audiência de samurai.",
+   "depois": "diante de um grupo de samurais.",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "x/0/0",
+   "antes": "diz que ele deseja cometer seppuku dentro do pátio do palácio. Para detê-lo, Saitō Kageyu, o conselheiro sênior daimyōs, conta a história de outror nin, Chijiiwa Motome anteriormente do mesmo clã que Hanshirō.",
+   "depois": "diz que deseja cometer seppuku no pátio do palácio. Para dissuadi-lo, Saitō Kageyu, conselheiro sênior do daimyō, conta a história de outro rōnin, Chijiiwa Motome, que pertencera ao mesmo clã de Hanshirō.",
+   "motivo": "lixo; sentido"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "x/1/0",
+   "antes": "\"Todas as minhas fotos... estão preocupadas em resistir a um poder entrincheirado. É disso que Harakiri se trata, claro,",
+   "depois": "\"Todos os meus filmes... tratam da resistência a um poder estabelecido. É disso que trata Harakiri, claro,",
+   "motivo": "pictures = filmes"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harakiri-1962",
+   "onde": "x/2/0",
+   "antes": "foi libertado no Japão",
+   "depois": "foi lançado no Japão",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harlow",
+   "onde": "l/1",
+   "antes": "outro filme biográfico de Harlow com o mesmo título e assunto",
+   "depois": "outra cinebiografia de Harlow, com o mesmo título e tema",
+   "motivo": "redação"
+  },
+  {
+   "id": "harlow",
+   "onde": "l/2",
+   "antes": "logo após o lançamento da Magna Biopic. Embora o filme tenha falhado comercialmente, foi bem sucedido em lançar a canção de sucesso \"Girl Talk\" de Neal Hefti. A reação crítica foi mista, embora a interpretação de Baker de Harlow tenha recebido elogios, bem como os valores de produção, sets e cinematografia. Por sua atuação, Red Buttons recebeu uma indicação para Melhor Ator Coadjuvante no 23o Globo de Ouro.",
+   "depois": "logo depois do lançamento da cinebiografia da Magna. Embora tenha sido um fracasso comercial, o filme lançou a canção de sucesso \"Girl Talk\", de Neal Hefti. A reação da crítica foi dividida, embora a interpretação de Baker como Harlow tenha sido elogiada, assim como a produção, os cenários e a fotografia. Por sua atuação, Red Buttons recebeu indicação de Melhor Ator Coadjuvante no 23º Globo de Ouro.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harlow",
+   "onde": "x/0/0",
+   "antes": "luta para apoiar um padrasto ganancioso Marino e uma mãe amorosa, mas inconsciente, \"Mama Jean\". Com a ajuda do agente Arthur Landau, ela garante um contrato no estúdio do Richard Manley, inspirado em Howard Hughes.",
+   "depois": "luta para sustentar o padrasto ganancioso, Marino, e a mãe amorosa mas alheia, \"Mama Jean\". Com a ajuda do agente Arthur Landau, consegue um contrato no estúdio de Richard Manley, personagem inspirado em Howard Hughes.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harmon-jones",
+   "onde": "l/0",
+   "antes": "foi um editor e diretor canadense",
+   "depois": "foi um montador e diretor canadense",
+   "motivo": "film editor = montador"
+  },
+  {
+   "id": "harmon-jones",
+   "onde": "l/0",
+   "antes": "Ele é creditado como editor por cerca de 20 longas-metragens até 1950.",
+   "depois": "Foi creditado como montador de cerca de 20 longas-metragens até 1950.",
+   "motivo": "film editor = montador"
+  },
+  {
+   "id": "harmon-jones",
+   "onde": "f/Ocupação",
+   "antes": "Editor e diretor de cinema",
+   "depois": "Montador e diretor de cinema",
+   "motivo": "film editor = montador"
+  },
+  {
+   "id": "harold-goodwin",
+   "onde": "x/0/0",
+   "antes": "na comédia Buster Keaton College de 1927.",
+   "depois": "na comédia *College* (1927), de Buster Keaton.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "harold-goodwin",
+   "onde": "x/0/0",
+   "antes": "\"Ele disse: 'Você joga bola?' Eu disse: 'Sim. Eu costumava brincar na escola, ele diz, você vai fazer.",
+   "depois": "\"Ele disse: 'Você joga bola?' Eu disse: 'Sim. Jogava na escola.' E ele: 'Você serve.'\"",
+   "motivo": "citação truncada; tradução"
+  },
+  {
+   "id": "harold-s-bucquet",
+   "onde": "l/0",
+   "antes": "(Dois-Rodas)",
+   "depois": "(dois rolos)",
+   "motivo": "two-reel"
+  },
+  {
+   "id": "harold-s-bucquet",
+   "onde": "l/1",
+   "antes": "Ele nasceu em Londres, Inglaterra e morreu em Los Angeles, Califórnia. Ele está enterrado no Cemitério Glendale's Forest Lawn Memorial Park.",
+   "depois": "Nasceu em Londres, Inglaterra, e morreu em Los Angeles, Califórnia. Está sepultado no cemitério Forest Lawn Memorial Park, em Glendale.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "harold-schuster",
+   "onde": "l/0",
+   "antes": "foi um editor e diretor de cinema americano. Em 1937, ele fez Asas da Manhã, o primeiro filme de três tiras da Technicolor filmado na Europa.",
+   "depois": "foi um montador e diretor de cinema americano. Em 1937, fez *Wings of the Morning*, o primeiro filme no processo Technicolor de três películas rodado na Europa.",
+   "motivo": "tradução; título literal"
+  },
+  {
+   "id": "harold-schuster",
+   "onde": "l/1",
+   "antes": "o filme noir de 1954 Loophole e o Massacre de Dragoon Wells de 1957.",
+   "depois": "o filme noir *Loophole* (1954) e *Dragoon Wells Massacre* (1957).",
+   "motivo": "título literal"
+  },
+  {
+   "id": "harold-schuster",
+   "onde": "x/0/0",
+   "antes": "Mulheres em todos os lugares (1930) Não aposte nas mulheres (1931) Sempre Adeus (1931) Mais uma Primavera (1935)",
+   "depois": "Women Everywhere (1930) Don't Bet on Women (1931) Always Goodbye (1931) One More Spring (1935)",
+   "motivo": "títulos literais inventados"
+  },
+  {
+   "id": "harold-schuster",
+   "onde": "f/Ocupação",
+   "antes": "Editor Diretor de cinema Ator",
+   "depois": "Montador, diretor de cinema, ator",
+   "motivo": "separação; montador"
+  },
+  {
+   "id": "harpoon",
+   "onde": "x/0/0",
+   "antes": "no final do século XIX",
+   "depois": "no final do século 19",
+   "motivo": "século"
+  },
+  {
+   "id": "harpoon",
+   "onde": "x/1/0",
+   "antes": "no qual toda a equipe de produção embarcou de San Diego para o Alasca",
+   "depois": "no qual toda a equipe de produção partiu de San Diego para o Alasca",
+   "motivo": "redação"
+  },
+  {
+   "id": "harpoon",
+   "onde": "f/Produção",
+   "antes": "Ewing Scott associated George Danches",
+   "depois": "Ewing Scott; George Danches (associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/0/0",
+   "antes": "em 6 de maio de 1897, de Arnauld Michel d'Abbadie d'Arrast, que construiu a rede de bondes de Buenos Aires. d'Abbadie d'Arrast é uma família de origens aristocráticas francesas.",
+   "depois": "em 6 de maio de 1897, filho de Arnauld Michel d'Abbadie d'Arrast, que construiu a rede de bondes de Buenos Aires. Os d'Abbadie d'Arrast são uma família de origem aristocrática francesa.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/0/2",
+   "antes": "Ele estava no exército francês durante a Primeira Guerra Mundial. Ele foi ferido, e enquanto convalescia, ele conheceu George Fitzmaurice, já um diretor,",
+   "depois": "Serviu no exército francês durante a Primeira Guerra Mundial. Foi ferido e, enquanto convalescia, conheceu George Fitzmaurice, então já diretor,",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/2/0",
+   "antes": "Ele foi indicado ao 4o Oscar pela categoria de Melhor História pelo filme Riso. Sua nomeação",
+   "depois": "Foi indicado ao 4º Oscar na categoria de Melhor História pelo filme *Laughter*. A indicação",
+   "motivo": "título literal; nomeação = indicação"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/3/0",
+   "antes": "ex-esposa do rei Vidor. Eles permaneceram casados até sua morte em 1968. Em 1946, o casal deixou os Estados Unidos para viver em Saint-Étienne-de-Ba gorry no Château d'Etchaux, a propriedade da família em Saint-Étienne-de-Ba gorry.",
+   "depois": "ex-mulher de King Vidor. Ficaram casados até a morte dele, em 1968. Em 1946, o casal deixou os Estados Unidos para viver no Château d'Etchaux, propriedade da família em Saint-Étienne-de-Baïgorry.",
+   "motivo": "\"rei Vidor\" = King Vidor; letra perdida; repetição"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/3/1",
+   "antes": "que ficou três vezes (1925, 1926 e 1931) no Château d'Etchaux.",
+   "depois": "que se hospedou três vezes (1925, 1926 e 1931) no Château d'Etchaux.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/3/2",
+   "antes": "e freq entar o cassino regularmente. Ele não descobriu o segredo do martingale. A esposa dele, Eleanor, cobriu as despesas básicas de vida.",
+   "depois": "e frequentar o cassino regularmente. Não descobriu o segredo da martingale (sistema de apostas). Sua mulher, Eleanor, passou a cobrir as despesas básicas.",
+   "motivo": "letra perdida; redação"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "x/3/3",
+   "antes": "e foi enterrado no cemitério de Saint-Étienne-de-Ba gorry.",
+   "depois": "e foi sepultado no cemitério de Saint-Étienne-de-Baïgorry.",
+   "motivo": "letra perdida"
+  },
+  {
+   "id": "harry-d-abbadie-d-arrast",
+   "onde": "f/Ocupação",
+   "antes": "Escritor",
+   "depois": "Roteirista e diretor",
+   "motivo": "coerência com o texto"
+  },
+  {
+   "id": "harry-f-millarde",
+   "onde": "x/0/0",
+   "antes": "começou sua atuação no cinema em 1913 com Kalem Studios em Nova York. Em 1916, dirigiu o primeiro de seus 32 filmes, o mais notável deles foi If Winter Comes (1923) para a Fox Film Corporation, que foi baseado nos livros do autor A. S. M. Hutchinson.",
+   "depois": "começou a atuar no cinema em 1913, nos estúdios Kalem, em Nova York. Em 1916, dirigiu o primeiro de seus 32 filmes, dos quais o mais notável foi *If Winter Comes* (1923), para a Fox Film Corporation, baseado no livro de A. S. M. Hutchinson.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-myers",
+   "onde": "l/0",
+   "antes": "Ele se apresentou em muitos curtas-metragens de comédia com sua esposa Rosemary Theby.",
+   "depois": "Atuou em muitas comédias de curta-metragem com sua mulher, Rosemary Theby.",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-myers",
+   "onde": "x/0/0",
+   "antes": "Passando da arte para o drama, ele atuou por dois anos na Girard Avenue Stock Company",
+   "depois": "Trocando as artes plásticas pelo teatro, atuou por dois anos na companhia de repertório Girard Avenue Stock Company",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harry-northrup",
+   "onde": "l/0",
+   "antes": "ator de cinema americano da era do silêncio.",
+   "depois": "ator americano do cinema mudo.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "harry-von-meter",
+   "onde": "l/0",
+   "antes": "Ele estrelou cerca de 200 filmes no período de 1912 a 1929. Ele se aposentou de atuar assim como os filmes de som estavam começando.",
+   "depois": "Atuou em cerca de 200 filmes, de 1912 a 1929. Deixou de atuar justamente quando começava o cinema falado.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "harry-von-meter",
+   "onde": "x/0/0",
+   "antes": "Ele era membro dos Riders Rugosos durante",
+   "depois": "Foi membro dos Rough Riders durante",
+   "motivo": "nome traduzido literalmente"
+  },
+  {
+   "id": "harry-von-meter",
+   "onde": "x/0/0",
+   "antes": "Em seu início de carreira, ele foi ator de teatro por dezoito anos. Von Meter trabalhou para a empresa de ações Alcazar no Teatro Alcazar em São Francisco, Califórnia, seguido por uma mudança em 1908 para a empresa de ações Valencia no Teatro Valencia na mesma cidade.",
+   "depois": "No início da carreira, foi ator de teatro por dezoito anos. Trabalhou na companhia de repertório do Teatro Alcazar, em São Francisco, Califórnia, e em 1908 passou para a companhia do Teatro Valencia, na mesma cidade.",
+   "motivo": "stock company = companhia de repertório"
+  },
+  {
+   "id": "go-nagai",
+   "onde": "l/0",
+   "antes": "Ele fez sua estréia profissional em 1967",
+   "depois": "Estreou profissionalmente em 1967",
+   "motivo": "grafia"
+  },
+  {
+   "id": "hans-christian-andersen-2",
+   "onde": "l/1",
+   "antes": "o autor dinamarquês do século XIX de muitos",
+   "depois": "o autor dinamarquês do século 19, de muitos",
+   "motivo": "século"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "harold-schuster",
+   "tipo": "duplicado",
+   "motivo": "mesma base que harold-d-schuster"
+  },
+  {
+   "id": "harry-f-millarde",
+   "tipo": "duplicado",
+   "motivo": "mesma base que harry-millarde"
+  }
+ ],
+ "lidos": [
+  "git-along-little-dogies",
+  "glenda-jackson",
+  "gloria-shea",
+  "go-nagai",
+  "gold-glass",
+  "gommateshwara-statue",
+  "grande-odalisque",
+  "greco-buddhist-art",
+  "grover-jones",
+  "guo-xi",
+  "gus-meins",
+  "hafiz-osman",
+  "hans-christian-andersen-2",
+  "harakiri-1962",
+  "harlow",
+  "harmon-jones",
+  "harold-goodwin",
+  "harold-s-bucquet",
+  "harold-schuster",
+  "harpoon",
+  "harry-d-abbadie-d-arrast",
+  "harry-f-millarde",
+  "harry-myers",
+  "harry-northrup",
+  "harry-von-meter"
+ ]
+}

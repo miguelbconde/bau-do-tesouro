@@ -1,0 +1,906 @@
+{
+ "edicoes": [
+  {
+   "id": "harry-woods",
+   "onde": "x/0/0",
+   "antes": "era vendedor de millenery antes",
+   "depois": "era vendedor de artigos de chapelaria antes",
+   "motivo": "millinery"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/0/0",
+   "antes": "por seu papel como gangster Alky Briggs no filme Monkey Business dos Irmãos Marx (1931)",
+   "depois": "pelo papel do gângster Alky Briggs em *Monkey Business* (1931), dos Irmãos Marx",
+   "motivo": "redação"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/0/0",
+   "antes": "ele raramente interpretava capangas comuns, geralmente escalados como os cérebros (o banqueiro ou dono de salão que secretamente dirige a gangue aterrorizando a área) e o brigando por trás da vilania local.",
+   "depois": "ele raramente interpretou capangas comuns; geralmente era escalado como o cérebro por trás da vilania local (o banqueiro ou dono de saloon que dirige em segredo a gangue que aterroriza a região).",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/0/0",
+   "antes": "Outro vilão da tela principal,",
+   "depois": "Outro grande vilão das telas,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/1/0",
+   "antes": "Eles tiveram quatro filhos: uma filha e três filhos,",
+   "depois": "Tiveram quatro filhos: uma menina e três meninos,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/1/0",
+   "antes": "passaram a ter carreiras modestas como jogadores de Hollywood, o último como Craig Woods, o primeiro como Dick Durrell.",
+   "depois": "tiveram carreiras modestas como atores em Hollywood, Harry Jr. como Craig Woods e Richard como Dick Durrell.",
+   "motivo": "players = atores"
+  },
+  {
+   "id": "harry-woods",
+   "onde": "x/1/1",
+   "antes": "Ele sobreviveu com sua esposa, filha e dois filhos.",
+   "depois": "Deixou a esposa, a filha e dois filhos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "l/0",
+   "antes": "foi um pintor japonês e fundador da escola Hasegawa.",
+   "depois": "Hasegawa Tōhaku foi um pintor japonês, fundador da escola Hasegawa.",
+   "motivo": "frase sem sujeito"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "l/1",
+   "antes": "e ele é mais conhecido por suas telas dobráveis, como Pinheiros e Pinheiros e Plantas Florantes (ambos registrados Tesouros Nacionais), ou as pinturas em paredes e portas de correr em Chishaku-in, atribuído a ele e seu filho (também Tesouros Nacionais).",
+   "depois": "e é mais conhecido por seus biombos, como *Pinheiros* e *Pinheiro e plantas floridas* (ambos registrados como Tesouros Nacionais), e pelas pinturas em paredes e portas de correr do templo Chishaku-in, atribuídas a ele e ao filho (também Tesouros Nacionais).",
+   "motivo": "redação; títulos"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "x/0/0",
+   "antes": "Hasegawa Tōhaku, nascido Okumura Tōhaku em 1539 em Nanao, uma cidade na província de Noto (nas proximidades da atual Prefeitura de Ishikawa) para uma família local notável de tintureiros de pano, embora as evidências mostrem que o nome de família original de Tōhaku era Okumura e que ele foi adotado na família Hasegawa.",
+   "depois": "Hasegawa Tōhaku nasceu Okumura Tōhaku em 1539, em Nanao, cidade da província de Noto (na atual província de Ishikawa), numa família local de tintureiros de tecidos; mais tarde foi adotado pela família Hasegawa.",
+   "motivo": "frase truncada (base)"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "x/0/1",
+   "antes": "como pintor de pinturas budistas",
+   "depois": "como pintor de obras budistas",
+   "motivo": "repetição"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "x/0/1",
+   "antes": "Suas fotos incluem: Retrato de Takeda Shingen. (Templo Seikei do Monte Kōya), \"Imagem de Doze Devas\" (Templo Ishikawa Shokaku) e \"Retrato de Nawa Nagatoshi\".",
+   "depois": "Suas obras dessa fase incluem *Retrato de Takeda Shingen* (templo Seikei, no monte Kōya), *Imagem dos Doze Devas* (templo Shokaku, em Ishikawa) e *Retrato de Nawa Nagatoshi*.",
+   "motivo": "fotos = pinturas"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "f/Morte",
+   "antes": "March 19",
+   "depois": "19 de março",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "f/Local da morte",
+   "antes": "Edo (Tokyo), Japão",
+   "depois": "Edo (Tóquio), Japão",
+   "motivo": "grafia"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "f/Obras notáveis",
+   "antes": "Pinheiros (Tesouro Nacional), Pinheiros e Plantas Florantes (Tesouro Nacional)",
+   "depois": "Pinheiros (Tesouro Nacional), Pinheiro e plantas floridas (Tesouro Nacional)",
+   "motivo": "título"
+  },
+  {
+   "id": "hasegawa-tohaku",
+   "onde": "f/Área",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "tradução"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/0",
+   "antes": "significa simplesmente As pilhas em Giverny, obviamente sobre pilhas de palha)",
+   "depois": "significa simplesmente As medas em Giverny)",
+   "motivo": "acréscimo sem base"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/0",
+   "antes": "(Wildenstein Index Numbers 1266-1290)",
+   "depois": "(números 1266 a 1290 do catálogo Wildenstein)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/0",
+   "antes": "embora Monet também produziu cinco pinturas anteriores usando este mesmo assunto pilha. Um precursor da série é o 1884 Haystack Near Giverny (Museu Pushkin).",
+   "depois": "embora Monet também tenha produzido cinco pinturas anteriores com o mesmo tema. Um precursor da série é *Haystack Near Giverny* (1884), do Museu Pushkin.",
+   "motivo": "redação"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/2",
+   "antes": "As maiores coleções de Haystacks são realizadas no",
+   "depois": "As maiores coleções de *Haystacks* estão no",
+   "motivo": "realizar falso cognato"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/3",
+   "antes": "e o Museu de l'Orangerie em Paris",
+   "depois": "e o Musée de l'Orangerie, em Paris",
+   "motivo": "nome"
+  },
+  {
+   "id": "haystacks",
+   "onde": "l/4",
+   "antes": "(que também tem um dos cinco da colheita anterior de 1888-1889), a Galeria Nacional Escocesa, a Galeria Nacional (Inglaterra),",
+   "depois": "(que também tem uma das cinco pinturas anteriores, de 1888-1889), a Galeria Nacional da Escócia, a National Gallery de Londres,",
+   "motivo": "redação"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "l/0",
+   "antes": "Helen Chandler (Dracula, 1 de fevereiro de 1908 Los Angeles, 30 de abril de 1965)",
+   "depois": "Helen Chandler (1 de fevereiro de 1908 – 30 de abril de 1965)",
+   "motivo": "lixo"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "x/0/0",
+   "antes": "Chandler frequentou a Escola Infantil Profissional em Nova York e fez sua estréia na Broadway em 2 de setembro de 1918 no Globe Theatre em Penrod, adaptação de Edward E. Rose da série de histórias Booth Tarkington. Suas primeiras performances incluem a produção de Arthur Hopkins de Richard III, que estrelou John Barrymore, Macbeth em 1921 com Lionel Barrymore; Hedvig em Henrik Ibsen em The Wild Duck em 1925 e Ophelia na versão de 1925 moderna de Hamlet estrelado por Basil Sydney.",
+   "depois": "Chandler frequentou a Professional Children's School, em Nova York, e estreou na Broadway em 2 de setembro de 1918, no Globe Theatre, em *Penrod*, adaptação de Edward E. Rose da série de histórias de Booth Tarkington. Seus primeiros trabalhos incluem a montagem de Arthur Hopkins de *Ricardo III*, estrelada por John Barrymore; *Macbeth*, em 1921, com Lionel Barrymore; Hedvig em *O pato selvagem*, de Henrik Ibsen, em 1925; e Ofélia na versão moderna de *Hamlet* de 1925, estrelada por Basil Sydney.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "x/1/0",
+   "antes": "embora a data e o lugar tenham sido relatados como 1906 em Charleston, Carolina do Sul e Nova York em 1909.",
+   "depois": "embora também se tenham registrado 1906, em Charleston, Carolina do Sul, e 1909, em Nova York.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "x/1/0",
+   "antes": "embora seu irmão se rebelou e desistiu.",
+   "depois": "embora o irmão tenha se rebelado e desistido.",
+   "motivo": "gramática"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "x/1/1",
+   "antes": "Chandler foi casado com",
+   "depois": "Chandler foi casada com",
+   "motivo": "gênero"
+  },
+  {
+   "id": "helen-chandler",
+   "onde": "x/1/2",
+   "antes": "Ela foi hospitalizada várias vezes, mas não conseguiu controlar sua vida. Em 1950, Chandler foi severamente queimada em um incêndio no apartamento, causada por ela adormecer enquanto fumava. Ela sobreviveu, mas seu corpo estava muito desfigurado. Seu alcoolismo continuou inabalável após o acidente.",
+   "depois": "Foi internada várias vezes, sem conseguir controlar o vício. Em 1950, sofreu queimaduras graves num incêndio em seu apartamento, provocado por ter adormecido enquanto fumava. Sobreviveu, mas ficou muito desfigurada. O alcoolismo continuou após o acidente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "helen-ferguson",
+   "onde": "x/0/0",
+   "antes": "Nascido em Decatur",
+   "depois": "Nascida em Decatur",
+   "motivo": "gênero"
+  },
+  {
+   "id": "helen-ferguson",
+   "onde": "x/0/1",
+   "antes": "Ferguson começou a trabalhar em filmes como uma garota de dublê quando tinha 12 anos, embora seus primeiros créditos gravados sejam em 1917. Ela logo estrelou em papéis para a Fox Film Corporation em 1920, que foi quando sua carreira realmente decolou com filmes como Hungry Hearts (1922) para Samuel Goldwyn. Ela era formada principalmente em faroestes, comédias e seriados. Ela foi selecionada como uma das estrelas do bebê WAMPAS em 1922.",
+   "depois": "Ferguson começou a trabalhar em filmes como dublê aos 12 anos, embora seus primeiros créditos registrados sejam de 1917. Passou a ter papéis de destaque na Fox Film Corporation em 1920, quando sua carreira realmente decolou, com filmes como *Hungry Hearts* (1922), para Samuel Goldwyn. Atuou principalmente em faroestes, comédias e seriados. Em 1922 foi escolhida como uma das WAMPAS Baby Stars, as jovens promessas do cinema.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "helen-ferguson",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, publicitário",
+   "depois": "Atriz, publicista",
+   "motivo": "gênero"
+  },
+  {
+   "id": "hello-dolly",
+   "onde": "l/0",
+   "antes": "Dolly! é um filme de 1969 de comédia romântica musical americano baseado no musical da Broadway de 1964 de Michael Stewart, que foi baseado na peça de Thornton Wilder na Broadway de 1954, The Matchmaker.",
+   "depois": "*Hello, Dolly!* é um filme musical americano de comédia romântica de 1969, baseado no musical da Broadway de 1964 de Michael Stewart, que por sua vez se baseou na peça *The Matchmaker* (1954), de Thornton Wilder.",
+   "motivo": "título cortado"
+  },
+  {
+   "id": "hello-dolly",
+   "onde": "l/1",
+   "antes": "uma matchmaker de temperamento forte que viaja para Yonkers, Nova York, para encontrar uma combinação para o miserly \"bem conhecido meio milionário solteiro\" Horace Vandergelder. Ao fazer isso, ela convence sua sobrinha, a sobrinha dele, e os dois funcionários de Horace a viajar para Nova York.",
+   "depois": "uma casamenteira de personalidade forte que viaja para Yonkers, Nova York, para arranjar uma esposa para o avarento Horace Vandergelder, \"o conhecido meio milionário solteiro\". Ao fazer isso, convence a sobrinha dele, o noivo da sobrinha e os dois empregados de Horace a viajar para Nova York.",
+   "motivo": "inglês; frase sem sentido"
+  },
+  {
+   "id": "hello-dolly",
+   "onde": "l/2",
+   "antes": "Olá, Dolly! foi",
+   "depois": "*Hello, Dolly!* foi",
+   "motivo": "título"
+  },
+  {
+   "id": "hello-dolly",
+   "onde": "x/0/0",
+   "antes": "a conhecida viúvo Dolly Levi",
+   "depois": "a conhecida viúva Dolly Levi",
+   "motivo": "gênero"
+  },
+  {
+   "id": "hello-dolly",
+   "onde": "f/Música",
+   "antes": "Jerry Herman (music and lyrics) Score adaptation: Lennie Hayton Lionel Newman",
+   "depois": "Jerry Herman (música e letras); adaptação da trilha: Lennie Hayton, Lionel Newman",
+   "motivo": "inglês"
+  },
+  {
+   "id": "henry-macrae",
+   "onde": "l/0",
+   "antes": "durante a era silenciosa. Um dos pioneiros canadenses no início de Hollywood, MacRae foi creditado com muitas inovações",
+   "depois": "durante a era do cinema mudo. Um dos pioneiros canadenses da Hollywood dos primeiros tempos, MacRae recebeu crédito por muitas inovações",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "henry-macrae",
+   "onde": "l/1",
+   "antes": "MacRae é mais conhecido por filmar os fãs como o chefe da unidade serial da Universal Pictures. Ele entrou para a empresa em 1911 e começou a fazer seriados em 1914, quando o estúdio Pathé, The Perils of Pauline popularizou o formato de capítulo. MacRae permaneceu no comando da produção em série da Universal",
+   "depois": "MacRae é mais conhecido pelos fãs de cinema como chefe da unidade de seriados da Universal Pictures. Entrou para a empresa em 1911 e começou a fazer seriados em 1914, quando *The Perils of Pauline*, da Pathé, popularizou o formato em capítulos. MacRae permaneceu no comando da produção de seriados da Universal",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "henry-macrae",
+   "onde": "l/1",
+   "antes": "Entre seus seriados históricos estão",
+   "depois": "Entre seus seriados marcantes estão",
+   "motivo": "redação"
+  },
+  {
+   "id": "herbert-l-strock",
+   "onde": "x/0/0",
+   "antes": "Durante a Segunda Guerra Mundial, ele serviu na Divisão de Cinema de Ordnance do Exército. Ele foi editor assistente do filme Gaslight para a MGM de 1944.",
+   "depois": "Durante a Segunda Guerra Mundial, serviu na divisão de cinema do serviço de material bélico (Ordnance) do Exército. Foi assistente de montagem de *Gaslight* (1944), da MGM.",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "herbert-l-strock",
+   "onde": "f/Morte",
+   "antes": "30 de novembro de 2005 (age 87)",
+   "depois": "30 de novembro de 2005",
+   "motivo": "inglês"
+  },
+  {
+   "id": "highway-13",
+   "onde": "x/0/0",
+   "antes": "também está em um acidente fatal ao longo da estrada",
+   "depois": "também sofre um acidente fatal na estrada",
+   "motivo": "redação"
+  },
+  {
+   "id": "highway-13",
+   "onde": "x/0/0",
+   "antes": "Ele recomenda trazer seu amigo de guerra para investigar.",
+   "depois": "Ele recomenda chamar um amigo dos tempos da guerra para investigar.",
+   "motivo": "redação"
+  },
+  {
+   "id": "highway-13",
+   "onde": "x/1/0",
+   "antes": "O produtor William Stephen fez isso em vez de Banana Boat.",
+   "depois": "O produtor William Stephens fez este filme no lugar de *Banana Boat*.",
+   "motivo": "nome como na ficha; redação"
+  },
+  {
+   "id": "highway-13",
+   "onde": "f/Produção",
+   "antes": "William Stephens executive Robert L. Lippert",
+   "depois": "William Stephens; produtor executivo: Robert L. Lippert",
+   "motivo": "inglês"
+  },
+  {
+   "id": "highway-dragnet",
+   "onde": "x/0/0",
+   "antes": "Jim Henry, ex-sargento da Marinha da Guerra da Coréia, recentemente liberado, está em Las Vegas para visitar Paul, um velho amigo da guerra. Enquanto em um cassino, Jim é atraído e acaba em uma briga com o ex-modelo Terry Smith (Mary Beth Hughes); eles acabam nos braços um do outro. Na manhã seguinte, enquanto pegava carona, a polícia de Las Vegas pegou Jim e o levou para um apartamento onde o tenente Joe White Eagle (Reed Hadley) revela o corpo morto de Terry, estrangulado.",
+   "depois": "Jim Henry, ex-sargento dos Fuzileiros Navais, veterano da Guerra da Coreia recém-dispensado, está em Las Vegas para visitar Paul, um velho amigo da guerra. Num cassino, Jim se sente atraído pela ex-modelo Terry Smith (Mary Beth Hughes) e acaba discutindo com ela; depois os dois terminam nos braços um do outro. Na manhã seguinte, quando Jim pede carona, a polícia de Las Vegas o detém e o leva a um apartamento, onde o tenente Joe White Eagle (Reed Hadley) lhe mostra o corpo de Terry, estrangulada.",
+   "motivo": "redação; gênero"
+  },
+  {
+   "id": "highway-dragnet",
+   "onde": "x/1/0",
+   "antes": "uma viagem que ele levou para o Mar de Salton",
+   "depois": "uma viagem que ele fez ao Mar de Salton",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "highway-dragnet",
+   "onde": "x/1/0",
+   "antes": "todas essas casas antigas que foram desertas",
+   "depois": "todas aquelas casas antigas abandonadas",
+   "motivo": "redação"
+  },
+  {
+   "id": "highway-dragnet",
+   "onde": "x/1/0",
+   "antes": "um grande clímax para uma foto - algum tipo de perseguição",
+   "depois": "um grande clímax para um filme: algum tipo de perseguição",
+   "motivo": "picture = filme"
+  },
+  {
+   "id": "highway-dragnet",
+   "onde": "x/1/0",
+   "antes": "Então, comecei com o clímax do filme e trabalhei para criar minha história.",
+   "depois": "Então, comecei pelo clímax e, a partir dele, criei minha história.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hilary-swank",
+   "onde": "l/0",
+   "antes": "Conhecida por seus papéis de liderança no cinema, ela recebeu inúmeros prêmios, incluindo dois Oscars, um Ator, dois Critics' Choice Awards e dois Globo de Ouro, bem como a nomeação para um BAFTA Award.",
+   "depois": "Conhecida por seus papéis de protagonista no cinema, recebeu inúmeros prêmios, incluindo dois Oscars, um Actor Award, dois Critics' Choice Awards e dois Globos de Ouro, além de uma indicação ao BAFTA.",
+   "motivo": "nome de prêmio truncado"
+  },
+  {
+   "id": "hilary-swank",
+   "onde": "l/1",
+   "antes": "Swank assumiu papéis iniciais em",
+   "depois": "Seus primeiros papéis foram em",
+   "motivo": "redação"
+  },
+  {
+   "id": "hilary-swank",
+   "onde": "l/1",
+   "antes": "por seus retratos de Brandon Teena",
+   "depois": "por interpretar Brandon Teena",
+   "motivo": "redação"
+  },
+  {
+   "id": "hilary-swank",
+   "onde": "l/2",
+   "antes": "o último dos quais ganhou suas indicações ao Actor Award e ao Globo de Ouro",
+   "depois": "este último lhe valeu indicações ao Actor Award e ao Globo de Ouro",
+   "motivo": "redação"
+  },
+  {
+   "id": "hilary-swank",
+   "onde": "l/2",
+   "antes": ", a segunda mais tarde, da qual ela também produziu.",
+   "depois": ", esta última também produzida por ela.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/0/0",
+   "antes": "e, como tal, a cultura que se segue é cheia de diferentes aspectos da vida que são afetados pela arte. Há 64 artes tradicionais que são seguidas que começam com os clássicos da música e variam até a aplicação e adorno de jóias. Como religião e cultura são inseparáveis com símbolos recorrentes do hinduísmo, como os deuses e suas reencarnações, a flor de lótus, membros extras e até mesmo as artes tradicionais fazem suas aparições em muitas esculturas, pinturas, música e dança.",
+   "depois": "e sua cultura abrange muitos aspectos da vida marcados pela arte. Há 64 artes tradicionais, que vão da música clássica à aplicação e ao adorno de joias. Como religião e cultura são inseparáveis, símbolos recorrentes do hinduísmo, como os deuses e suas reencarnações, a flor de lótus e os membros extras, e até as próprias artes tradicionais aparecem em muitas esculturas, pinturas, músicas e danças.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/1/0",
+   "antes": "é As primeiras representações de divindades hindus (3o-2o séculos aC) é",
+   "depois": "",
+   "motivo": "lixo (subtítulo solto)"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/2/h",
+   "antes": "Primeiros socorros (século I a.C.)",
+   "depois": "Primeiros relevos (século I a.C.)",
+   "motivo": "first reliefs"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/2/0",
+   "antes": "podem representar Brahmins e o culto do Shiva Linga. Estes relevos de Mathura são datados de cerca de 100 a.C..",
+   "depois": "podem representar brâmanes e o culto do linga de Shiva. Estes relevos de Mathura são datados de cerca de 100 a.C.",
+   "motivo": "inglês; pontuação"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/3/h",
+   "antes": "Arte hindu sob os Guptas (século IV a.C.)",
+   "depois": "Arte hindu sob os Guptas (século IV d.C.)",
+   "motivo": "era errada (texto diz 380 d.C.)"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/3/0",
+   "antes": "dos Guptas relacionados à arte hindu",
+   "depois": "dos Guptas relacionada à arte hindu",
+   "motivo": "concordância"
+  },
+  {
+   "id": "hindu-art",
+   "onde": "x/3/0",
+   "antes": "dois Shiva Lingas",
+   "depois": "dois lingas de Shiva",
+   "motivo": "inglês"
+  },
+  {
+   "id": "history-of-animation",
+   "onde": "l/1",
+   "antes": "produções desenhadas à mão européias",
+   "depois": "produções europeias desenhadas à mão",
+   "motivo": "grafia"
+  },
+  {
+   "id": "history-of-animation",
+   "onde": "l/1",
+   "antes": "sombreamento detalhado e destaques detalhados",
+   "depois": "sombreamento e realces detalhados",
+   "motivo": "highlights; repetição"
+  },
+  {
+   "id": "history-of-animation",
+   "onde": "l/1",
+   "antes": "contornos gritantes e pouca sombra",
+   "depois": "contornos nítidos e pouco sombreamento",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "l/0",
+   "antes": "A história da dança é difícil de acessar porque",
+   "depois": "A história da dança é difícil de reconstituir porque",
+   "motivo": "redação"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "l/0",
+   "antes": "Está cheio de simbolismo que expõe a herança cultural de uma comunidade, cada estilo sendo único um do outro. Dançar pode ajudar a contar uma história, transmitir sentimentos e emoções, e se conectar com os outros e nós mesmos.",
+   "depois": "Está cheia de simbolismo que expõe a herança cultural de uma comunidade, e cada estilo é único. Dançar pode ajudar a contar uma história, transmitir sentimentos e emoções e nos conectar com os outros e com nós mesmos.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "x/0/h",
+   "antes": "Early dance",
+   "depois": "Primeiras danças",
+   "motivo": "inglês"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "x/0/0",
+   "antes": "como a rocha Bhimbetka abriga pinturas na Índia de milhares de anos atrás e túmulo egípcio representando figuras dançantes de 3.300 a.C..",
+   "depois": "como as pinturas dos abrigos rochosos de Bhimbetka, na Índia, de milhares de anos atrás, e pinturas de túmulos egípcios com figuras dançantes de 3300 a.C.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "x/1/h",
+   "antes": "Meios de comunicação social e de ligação",
+   "depois": "Comunicação social e vínculos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "x/2/0",
+   "antes": "foram realizadas como um ritual para os deuses que os ancestrais acreditavam que precisavam ser mantidos entretidos pela paz mundial.",
+   "depois": "eram rituais para os deuses, que, segundo os antepassados, precisavam ser mantidos entretidos para garantir a paz no mundo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "history-of-dance",
+   "onde": "x/2/0",
+   "antes": "Ao longo da história, podemos notar que a dança tinha muitos usos, como também a dança comunitária, colheita e adoração. A evolução da dança começou como origens populares para apresentações em tribunal e agora teatro ou até filmes de cinema.",
+   "depois": "Ao longo da história, a dança teve muitos usos, como a dança comunitária, a da colheita e a de adoração. Ela evoluiu das origens populares para as apresentações na corte e, hoje, para o teatro e até o cinema.",
+   "motivo": "court = corte"
+  },
+  {
+   "id": "history-of-printing",
+   "onde": "l/0",
+   "antes": "no 4o milênio a.C.",
+   "depois": "no 4º milênio a.C.",
+   "motivo": "grafia"
+  },
+  {
+   "id": "history-of-printing",
+   "onde": "l/0",
+   "antes": "Inicialmente um método de impressão de padrões em panos como seda, impressão de blocos de madeira para textos em papel originados na China Tang no século VII, para a disseminação da produção de livros e impressão de blocos de madeira em outras partes da Ásia, como Coréia e Japão. O Sutra de Diamante Budista Chinês,",
+   "depois": "Inicialmente um método de estampar padrões em tecidos como a seda, a xilogravura passou a ser usada para imprimir textos em papel na China da dinastia Tang, no século VII, o que levou à disseminação da produção de livros e da impressão xilográfica em outras partes da Ásia, como a Coreia e o Japão. O Sutra do Diamante, texto budista chinês",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "history-of-printing",
+   "onde": "l/0",
+   "antes": "e o dinheiro de papel impresso mais antigo usando o tipo de metal móvel para imprimir os códigos de identificação foram feitos em 1161. A tecnologia também se espalhou para fora da China, com o livro impresso mais antigo existente usando metal tipo móvel sendo o Jikji, impresso na Coréia em 1377",
+   "depois": "e as cédulas mais antigas impressas com tipos móveis de metal para os códigos de identificação foram feitas em 1161. A tecnologia também se espalhou para fora da China: o livro mais antigo que se conserva impresso com tipos móveis de metal é o Jikji, impresso na Coreia em 1377",
+   "motivo": "redação"
+  },
+  {
+   "id": "history-of-printing",
+   "onde": "l/1",
+   "antes": "criou a primeira impressora baseada em prensas mecânicas conhecidas anteriormente e um processo para produzir metal em massa. No final do século XV, sua invenção e circulação em larga escala da Bíblia de Gutenberg tornou-se responsável por uma indústria de publicação de livros econômica em expansão, espalhando-se globalmente pela Europa renascentista e, eventualmente, entre os editores e impressoras coloniais que surgiram nas colônias americanas britânicas.",
+   "depois": "criou a primeira prensa tipográfica, baseada em prensas mecânicas já conhecidas, e um processo para produzir tipos de metal em massa. No fim do século XV, sua invenção e a ampla circulação da Bíblia de Gutenberg deram origem a uma indústria editorial barata e em expansão, que se espalhou pela Europa renascentista e, por fim, chegou aos editores e impressores coloniais surgidos nas colônias britânicas da América.",
+   "motivo": "frase sem sentido; falso cognato"
+  },
+  {
+   "id": "hondo",
+   "onde": "l/0",
+   "antes": "Hondo é um filme ocidental 3D de 1953 da Warnercolor,",
+   "depois": "Hondo é um faroeste de 1953 em 3D e Warnercolor,",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "hondo",
+   "onde": "l/0",
+   "antes": "baseado no conto de 1952 do Collier \"O Presente de Cochise\" de Louis L'Amour.",
+   "depois": "baseado no conto \"The Gift of Cochise\", de Louis L'Amour, publicado na revista Collier's em 1952.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hondo",
+   "onde": "l/1",
+   "antes": "A filmagem foi além do cronograma,",
+   "depois": "As filmagens atrasaram,",
+   "motivo": "redação"
+  },
+  {
+   "id": "hondo",
+   "onde": "l/1",
+   "antes": "com o ataque Apache nos vagões circulares do Exército e colonos",
+   "depois": "com o ataque apache às carroças do Exército e dos colonos, dispostas em círculo,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "hondo",
+   "onde": "f/Direção",
+   "antes": "John Farrow John Ford (uncredited, final scenes only)",
+   "depois": "John Farrow, John Ford (sem crédito, só as cenas finais)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hondo",
+   "onde": "f/Produção",
+   "antes": "Robert M. Fellows John Wayne",
+   "depois": "Robert M. Fellows, John Wayne",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hondo",
+   "onde": "f/Elenco",
+   "antes": "John Wayne Geraldine Page Ward Bond Michael Pate James Arness",
+   "depois": "John Wayne, Geraldine Page, Ward Bond, Michael Pate, James Arness",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hondo",
+   "onde": "f/Música",
+   "antes": "Hugo W. Friedhofer Emil Newman",
+   "depois": "Hugo W. Friedhofer, Emil Newman",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "hondo",
+   "onde": "f/Fotografia",
+   "antes": "Robert Burks Louis Clyde Stoumen Archie J. Stout",
+   "depois": "Robert Burks, Louis Clyde Stoumen, Archie J. Stout",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hoosier-schoolboy",
+   "onde": "x/0/0",
+   "antes": "Ela faz check-in no Noble Hotel quando um jovem bellhop chamado Shockey Carter (Mickey Rooney) traz sua mala para o quarto. Quando Shockey volta lá embaixo, ele encontra alguns colegas saindo de um baile. Um deles, Roger Townsend, cai um quarto no chão e diz a Shockey para \"Comprar seu velho outro quarto.\"",
+   "depois": "Ela se hospeda no Noble Hotel, e um jovem mensageiro chamado Shockey Carter (Mickey Rooney) leva sua mala para o quarto. Quando Shockey volta para o térreo, encontra alguns colegas de escola saindo de um baile. Um deles, Roger Townsend, joga uma moeda de 25 centavos no chão e diz a Shockey: \"Compre mais uma garrafa para o seu velho.\"",
+   "motivo": "frase sem sentido (quarter/quart)"
+  },
+  {
+   "id": "hoosier-schoolboy",
+   "onde": "f/Produção",
+   "antes": "Ken Goldsmith (associate producer)",
+   "depois": "Ken Goldsmith (produtor associado)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hoosier-schoolboy",
+   "onde": "f/Elenco",
+   "antes": "Mickey Rooney Anne Nagel Frank Shields",
+   "depois": "Mickey Rooney, Anne Nagel, Frank Shields",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hostile-country",
+   "onde": "l/0",
+   "antes": "É a primeira entrada na série de filmes de ação e cinemas de B movie do início dos anos 1950. Este remake de No Man's Range (1935) centra-se em dois vaqueiros à deriva que tropeçam em uma violenta guerra de alcance por um passe de montanha bloqueado, descobrindo uma conspiração envolvendo roubo de terra, personificação e um dono de rancho desaparecido.",
+   "depois": "É o primeiro filme de uma série de faroestes B do início dos anos 1950. Esta refilmagem de *No Man's Range* (1935) acompanha dois vaqueiros errantes que se veem no meio de uma violenta disputa de pastagens em torno de uma passagem de montanha bloqueada e descobrem uma conspiração que envolve roubo de terras, falsa identidade e um dono de rancho desaparecido.",
+   "motivo": "frases sem sentido"
+  },
+  {
+   "id": "hostile-country",
+   "onde": "x/0/0",
+   "antes": "através do Deacon Pass, uma rota ilegalmente barricada",
+   "depois": "pelo Deacon Pass, uma passagem bloqueada ilegalmente",
+   "motivo": "redação"
+  },
+  {
+   "id": "hostile-country",
+   "onde": "x/1/0",
+   "antes": "destinado a pequenos teatros e audiências de matinê de sábado. O diretor Thomas Carr, um prolífico criador de BWesterns, contou com cidades conhecidas do estúdio, sequências de ação de ações e um cronograma de filmagem apertado típico do gênero.",
+   "depois": "destinado a pequenos cinemas e ao público das matinês de sábado. O diretor Thomas Carr, prolífico realizador de faroestes B, valeu-se das cidades cenográficas do estúdio, de cenas de ação de arquivo e de um cronograma de filmagem apertado, típico do gênero.",
+   "motivo": "falsos cognatos; lixo"
+  },
+  {
+   "id": "hostile-country",
+   "onde": "f/Produção",
+   "antes": "Murray Lerner Ron Ormond Ira Webb Robert L. Lippert",
+   "depois": "Murray Lerner, Ron Ormond, Ira Webb, Robert L. Lippert",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hostile-country",
+   "onde": "f/Elenco",
+   "antes": "James Ellison Raymond Hatton Julie Adams",
+   "depois": "James Ellison, Raymond Hatton, Julie Adams",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "hot-rod-rumble",
+   "onde": "l/0",
+   "antes": "Hot Rod Rumble é um drama de crime de corrida de drags de 1957, preto e branco, dirigido por Leslie H. Martinson. É estrelado por Leigh Snowden e Richard Hartuniano.",
+   "depois": "Hot Rod Rumble é um drama policial de 1957, em preto e branco, sobre corridas de arrancada, dirigido por Leslie H. Martinson. É estrelado por Leigh Snowden e Richard Hartunian.",
+   "motivo": "tradução literal; nome"
+  },
+  {
+   "id": "hot-rod-rumble",
+   "onde": "l/1",
+   "antes": "Hot Rot Rumble foi o único filme de Hartuniano. O filme desmembrou um romance e sua trilha",
+   "depois": "*Hot Rod Rumble* foi o único filme de Hartunian. O filme deu origem a um romance, e sua trilha",
+   "motivo": "erro de digitação; spawned"
+  },
+  {
+   "id": "hot-rod-rumble",
+   "onde": "x/1/0",
+   "antes": "Distribuição de Hot Rod Rumble nos EUA foi por artistas aliados. O filme foi exibido em uma nota dupla com o musical Calypso Joe (1957). Associado British-Pathé cuidou da distribuição no Reino Unido, onde o filme foi concedido uma certificação U, depois de cortes não especificados foram feitos, pelo British Board of Film Censors (BBFC) em 3 de junho de 1957. O U-cert permitiu que fosse exibido para audiências de todas as idades.",
+   "depois": "A distribuição de *Hot Rod Rumble* nos EUA ficou a cargo da Allied Artists. O filme foi exibido em sessão dupla com o musical *Calypso Joe* (1957). A Associated British-Pathé cuidou da distribuição no Reino Unido, onde, depois de cortes não especificados, o filme recebeu do British Board of Film Censors (BBFC), em 3 de junho de 1957, o certificado U, que permitia exibi-lo para públicos de todas as idades.",
+   "motivo": "nomes traduzidos; redação"
+  },
+  {
+   "id": "howard-hickman",
+   "onde": "l/0",
+   "antes": "Ele era um homem de palco talentoso, que entrou em filmes através dos auspícios do produtor Thomas H. Ince.",
+   "depois": "Homem de teatro talentoso, chegou ao cinema pelas mãos do produtor Thomas H. Ince.",
+   "motivo": "redação"
+  },
+  {
+   "id": "howard-hickman",
+   "onde": "x/0/0",
+   "antes": "Quando era criança, mudou-se para San Jose.",
+   "depois": "Ainda criança, mudou-se para San Jose.",
+   "motivo": "redação"
+  },
+  {
+   "id": "howard-hickman",
+   "onde": "x/1/0",
+   "antes": "Ele passou a atuar em teatro de repertório com o Teatro Alcazar, Morosco, e Melborne MacDowell empresas, entre outros.",
+   "depois": "Passou a atuar em teatro de repertório com as companhias do Alcazar Theatre, de Morosco e de Melbourne MacDowell, entre outras.",
+   "motivo": "ordem inglesa"
+  },
+  {
+   "id": "howard-hickman",
+   "onde": "x/1/0",
+   "antes": "Hickman escreveu e retratou Gabby em The Skirt (1921).",
+   "depois": "Hickman escreveu *The Skirt* (1921) e interpretou nela o papel de Gabby.",
+   "motivo": "redação"
+  },
+  {
+   "id": "howard-hickman",
+   "onde": "x/2/0",
+   "antes": "70o aniversário",
+   "depois": "70º aniversário",
+   "motivo": "grafia"
+  },
+  {
+   "id": "howard-higgin",
+   "onde": "l/0",
+   "antes": "foi um escritor e diretor de filmes norte-americano",
+   "depois": "foi um roteirista e diretor de cinema norte-americano",
+   "motivo": "redação"
+  },
+  {
+   "id": "howard-higgin",
+   "onde": "x/0/0",
+   "antes": "mas seu interesse no teatro resultou em seus estágios de design para John Cort e depois no estúdio de cinema First National Pictures como um garoto de propriedade. Higgin era gerente de produção de Cecil De Mille's Forbidden Fruit (1921). O primeiro trabalho de Higgin foi uma comédia de 1922 para o lendário Wallace Reid, Rent Free.",
+   "depois": "mas seu interesse pelo teatro o levou a criar cenários para John Cort e, depois, a trabalhar como contrarregra no estúdio First National Pictures. Higgin foi gerente de produção de *Forbidden Fruit* (1921), de Cecil B. DeMille. Seu primeiro trabalho foi *Rent Free*, comédia de 1922 com o lendário Wallace Reid.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "howard-higgin",
+   "onde": "x/0/0",
+   "antes": "Seus filmes posteriores incluem High Voltage e Skyscraper, e ele trabalhou com Wallace Beery, Clark Gable (como escritor / diretor do papel de Gable como o vilão inóspito em O Deserto Pintado), Carole Lombard, Bette Davis (na Casa do Inferno),",
+   "depois": "Seus filmes posteriores incluem *High Voltage* e *Skyscraper*, e ele trabalhou com Wallace Beery, Clark Gable (como roteirista e diretor de *The Painted Desert*, em que Gable fez o vilão), Carole Lombard, Bette Davis (em *Hell's House*),",
+   "motivo": "títulos; lixo"
+  },
+  {
+   "id": "hugo-ballin",
+   "onde": "x/0/0",
+   "antes": "Quando a capital do estado de Wisconsin foi construída no início do século XX, Ballin criou 26 murais para seu interior.",
+   "depois": "Quando o Capitólio estadual de Wisconsin foi construído, no início do século XX, Ballin criou 26 murais para seu interior.",
+   "motivo": "capitol = Capitólio"
+  },
+  {
+   "id": "hugo-ballin",
+   "onde": "x/0/0",
+   "antes": "Ele logo também dirigiu, escreveu e produziu filmes mudos para sua própria produtora.",
+   "depois": "Logo também passou a dirigir, escrever e produzir filmes mudos por sua própria produtora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "l/0",
+   "antes": "Hugo van der Goes (é 1482) foi um pintor flamengo que foi um dos pintores holandeses mais significativos e originais do final do século XV.",
+   "depois": "Hugo van der Goes (c. 1430/1440 – 1482) foi um pintor flamengo, um dos pintores neerlandeses mais importantes e originais do final do século XV.",
+   "motivo": "lixo; Netherlandish"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "x/0/0",
+   "antes": "provavelmente nasceu em Ghent ou nas proximidades de Ghent por volta do ano 1440.",
+   "depois": "provavelmente nasceu em Gante ou nas proximidades por volta de 1440.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "x/0/0",
+   "antes": "guilda de pintores de Ghent. Os patrocinadores de sua associação foram Joos van Wassenhove, mestre pintor em Ghent de 1464, e Daneel Ruthaert. É provável que ele tenha treinado em outro lugar antes de se tornar um mestre em Ghent.",
+   "depois": "guilda de pintores de Gante. Seus padrinhos na guilda foram Joos van Wassenhove, mestre pintor em Gante desde 1464, e Daneel Ruthaert. É provável que tenha se formado em outro lugar antes de se tornar mestre em Gante.",
+   "motivo": "forma portuguesa; redação"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "x/1/0",
+   "antes": "em uma comparação com seu Altar de Portinari (Uffizi, Florença) de 1470, para o qual existe uma clara atribuição de autoria de van der Goes.",
+   "depois": "na comparação com seu Tríptico Portinari (Uffizi, Florença), de 1470, cuja autoria é claramente atribuída a van der Goes.",
+   "motivo": "coerência com l/0"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "f/Morte",
+   "antes": "1482 (aged 42 to 52)",
+   "depois": "1482",
+   "motivo": "inglês"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "f/Local de nascimento",
+   "antes": "provavelmente Ghent",
+   "depois": "provavelmente Gante",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "hugo-van-der-goes",
+   "onde": "f/Movimento",
+   "antes": "Pintura neerlandesa, renascimento do norte",
+   "depois": "Pintura neerlandesa primitiva, Renascimento do Norte",
+   "motivo": "redação"
+  },
+  {
+   "id": "huntley-gordon",
+   "onde": "l/0",
+   "antes": "na era do cinema silencioso",
+   "depois": "na era do cinema mudo",
+   "motivo": "silent"
+  },
+  {
+   "id": "huntley-gordon",
+   "onde": "x/0/0",
+   "antes": "em uma mina de prata, contratar, como um viajante comercial, e ser dono de uma fábrica de cigarros antes de se estabelecer no palco e ao mesmo tempo atuou com Ethel Barrymore. Seus créditos na Broadway incluíam Life (1914) e Nossa Sra. McChesney (1915).",
+   "depois": "em uma mina de prata, como empreiteiro e como caixeiro-viajante, e foi dono de uma fábrica de cigarros antes de se firmar no teatro, onde chegou a atuar com Ethel Barrymore. Seus trabalhos na Broadway incluíram *Life* (1914) e *Our Mrs. McChesney* (1915).",
+   "motivo": "redação; título"
+  },
+  {
+   "id": "huntley-gordon",
+   "onde": "x/0/1",
+   "antes": "quando teve uma chance de Thomas Ince. Gordon já foi modelo para o Arrow Collars, ele já foi pintado pelo",
+   "depois": "quando Thomas Ince lhe deu uma oportunidade. Gordon foi modelo dos colarinhos Arrow e chegou a ser pintado pelo",
+   "motivo": "redação"
+  },
+  {
+   "id": "huntley-gordon",
+   "onde": "f/Morte",
+   "antes": "7 de dezembro de 1956 (aged 77)",
+   "depois": "7 de dezembro de 1956",
+   "motivo": "inglês"
+  },
+  {
+   "id": "i-killed-that-man",
+   "onde": "l/0",
+   "antes": "é um remake do filme de 1933 O Mate do Diabo que Rosen também dirigiu.",
+   "depois": "é uma refilmagem de *The Devil's Mate* (1933), também dirigido por Rosen.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "i-killed-that-man",
+   "onde": "x/0/0",
+   "antes": "Ross é informado que não houve comutação de sua execução. Sem nunca ter feito uma confissão, Ross passa a contar à multidão os verdadeiros eventos do que aconteceu quando seu benfeitor prometeu a ele sua libertação, mas depois cai morto, vítima de um dardo venenoso.",
+   "depois": "Ross é informado de que sua pena não foi comutada. Sem nunca ter confessado, ele começa a contar ao grupo o que realmente aconteceu, dizendo que seu benfeitor lhe prometera a libertação, mas cai morto, vítima de um dardo envenenado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "i-killed-that-man",
+   "onde": "f/Produção",
+   "antes": "Maurice King Frank King",
+   "depois": "Maurice King, Frank King",
+   "motivo": "vírgula"
+  },
+  {
+   "id": "i-killed-that-man",
+   "onde": "f/Elenco",
+   "antes": "Ricardo Cortez Joan Woodbury Iris Adrian",
+   "depois": "Ricardo Cortez, Joan Woodbury, Iris Adrian",
+   "motivo": "vírgulas"
+  },
+  {
+   "id": "i-killed-that-man",
+   "onde": "f/Música",
+   "antes": "Johnny Lange Lew Porter",
+   "depois": "Johnny Lange, Lew Porter",
+   "motivo": "vírgula"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "howard-hickman",
+   "tipo": "duplicado",
+   "motivo": "mesma base que howard-c-hickman (Howard Hickman); manter só um"
+  }
+ ],
+ "lidos": [
+  "harry-woods",
+  "hasegawa-tohaku",
+  "haystacks",
+  "helen-chandler",
+  "helen-ferguson",
+  "hello-dolly",
+  "henry-macrae",
+  "herbert-l-strock",
+  "highway-13",
+  "highway-dragnet",
+  "hilary-swank",
+  "hindu-art",
+  "history-of-animation",
+  "history-of-dance",
+  "history-of-printing",
+  "hondo",
+  "hoosier-schoolboy",
+  "hostile-country",
+  "hot-rod-rumble",
+  "howard-hickman",
+  "howard-higgin",
+  "hugo-ballin",
+  "hugo-van-der-goes",
+  "huntley-gordon",
+  "i-killed-that-man"
+ ]
+}

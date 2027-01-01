@@ -1,0 +1,1186 @@
+{
+ "edicoes": [
+  {
+   "id": "nancy-gates",
+   "onde": "l/0",
+   "antes": "Nancy Gates (Nova York, 1 de fevereiro de 1926 24 de março de 2019)",
+   "depois": "Nancy Gates (1 de fevereiro de 1926 – 24 de março de 2019)",
+   "motivo": "local errado (ela nasceu em Dallas, como diz o texto) e travessão faltando"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "x/0/0",
+   "antes": "Gates nasceu para o Sr. e Sra. Virgil Gates, em Dallas, Texas.",
+   "depois": "Gates nasceu em Dallas, Texas, filha do casal Virgil Gates.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "x/0/0",
+   "antes": "apresentando um número de sapato macio, abrirá o show de estilo.",
+   "depois": "apresentando um número de dança soft shoe, abrirá o desfile de moda.",
+   "motivo": "\"soft shoe number\" = número de dança soft shoe"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto em título"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "x/1/0",
+   "antes": "Eles tiveram quatro filhos, filhas gêmeas Cindy e Cathy, e filhos que se tornaram produtores de Hollywood, Jeffrey M. Hayes e Chip Hayes.",
+   "depois": "Tiveram quatro filhos: as gêmeas Cindy e Cathy e dois filhos que se tornaram produtores em Hollywood, Jeffrey M. Hayes e Chip Hayes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "x/1/0",
+   "antes": "Ela era casada com o advogado e empresário de Hollywood, J. William Hayes, que conheceu",
+   "depois": "Ela foi casada com o advogado e empresário de Hollywood J. William Hayes, a quem conheceu",
+   "motivo": "redação"
+  },
+  {
+   "id": "nancy-gates",
+   "onde": "f/Ocupação",
+   "antes": "Filme, atriz de televisão",
+   "depois": "Atriz de cinema e televisão",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nancy-olson",
+   "onde": "l/0",
+   "antes": "Ela fez sua estréia no cinema Canadian Pacific (1949), antes de ganhar destaque como Betty Schaefer em Billy Wilder's Sunset Boulevard (1950), pelo qual ela ganhou uma indicação para o Oscar de Melhor Atriz Coadjuvante. Mais tarde, ela co-estrelou com William Holden em mais três filmes Union Station (1950), Force of Arms (1951) e Submarine Command (1951).",
+   "depois": "Estreou no cinema em *Canadian Pacific* (1949), antes de ganhar destaque como Betty Schaefer em *Sunset Boulevard* (1950), de Billy Wilder, que lhe valeu uma indicação ao Oscar de Melhor Atriz Coadjuvante. Depois contracenou com William Holden em mais três filmes: *Union Station* (1950), *Force of Arms* (1951) e *Submarine Command* (1951).",
+   "motivo": "inglês solto (\"Billy Wilder's\"), redação, títulos"
+  },
+  {
+   "id": "nancy-olson",
+   "onde": "l/1",
+   "antes": "Mais tarde, ela alcançou uma nova geração de audiências através de várias produções de Walt Disney, incluindo Pollyanna (1960) O Professor Ausente (1961) e sua sequência, Filho de Flubber (1963), e apareceu no filme de desastre Airport 1975 (1974) que a reuniu com sua co-estrela de Sunset Boulevard Gloria Swanson. Mais tarde, ela se aposentou da atuação em meados dos anos 80, com raras aparições na tela depois. Olson é o mais antigo candidato ao Oscar e uma das últimas estrelas sobreviventes da Era de Ouro de Hollywood.",
+   "depois": "Mais tarde, conquistou uma nova geração de público em várias produções da Walt Disney, entre elas *Pollyanna* (1960), *The Absent-Minded Professor* (1961) e sua continuação, *Son of Flubber* (1963), e apareceu no filme-catástrofe *Airport 1975* (1974), que a reuniu com Gloria Swanson, sua colega de elenco em *Sunset Boulevard*. Deixou a atuação em meados dos anos 1980, com raras aparições depois disso. Olson é a mais idosa indicada ao Oscar ainda viva e uma das últimas estrelas sobreviventes da Era de Ouro de Hollywood.",
+   "motivo": "falso cognato (audiência), títulos traduzidos ao pé da letra, gênero, repetição"
+  },
+  {
+   "id": "nancy-olson",
+   "onde": "x/0/0",
+   "antes": "Olson se tornou a terceira esposa",
+   "depois": "Olson tornou-se a terceira esposa",
+   "motivo": "redação"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/0/0",
+   "antes": "Nessa referência, ela é descrita como \"5 pés. 7 polegadas. em altura. 130 libras. Com \"tez clara, cabelo castanho dourado, olhos azuis\". A boa aparência dos filhos era muito apreciada no auge de sua carreira.",
+   "depois": "Nessa referência, ela é descrita com 5 pés e 7 polegadas de altura (cerca de 1,70 m), 130 libras (cerca de 59 kg), \"tez clara, cabelo castanho-dourado e olhos azuis\". A beleza de Childers era muito apreciada no auge de sua carreira.",
+   "motivo": "frase quebrada; \"good looks\" de Childers, não dos filhos (base)"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/0/0",
+   "antes": "Ela já foi eleita a mulher mais bonita do Japão, e contemporâneos também a compararam com a lendária Sarah Bernhardt. Muitas vezes empregada como modelo, Childers gostava da atenção de artistas dos Estados Unidos,",
+   "depois": "Certa vez foi eleita a mulher mais bonita do Japão, e contemporâneos também a comparavam, na aparência, à lendária Sarah Bernhardt. Muitas vezes contratada como modelo, Childers atraía a atenção de artistas de todo o país,",
+   "motivo": "redação (conferido na base)"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/1/0",
+   "antes": "A atriz se referiu ao noivo como seu Soldado Chocolate.",
+   "depois": "A atriz chamava o noivo de seu \"Soldado de Chocolate\".",
+   "motivo": "redação"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/1/1",
+   "antes": "Em dezembro de 1929, ela foi divorciada de Luther A. Reed, escritor de cenários de Hollywood e diretor de cinema, por causa da deserção.",
+   "depois": "Em dezembro de 1929, ela obteve o divórcio de Luther A. Reed, roteirista e diretor de cinema de Hollywood, por abandono do lar.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/1/1",
+   "antes": "concedeu US$ 250 por mês de pensão alimentícia. Os filhos alegaram que Reed a abandonou após nove anos de vida de casada.",
+   "depois": "fixou uma pensão de US$ 250 por mês. Childers alegou que Reed a abandonara após nove anos de casamento.",
+   "motivo": "erro: quem alegou foi Childers (base)"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/2/0",
+   "antes": "Quando Louis B. Mayer descobriu que Childers tinha passado por tempos difíceis em anos posteriores, ele concedeu a ela um contrato vitalício da MGM. Ela continuou a desempenhar papéis numerosos, muitas vezes não creditados, no início dos anos 1950.",
+   "depois": "Quando Louis B. Mayer soube que Childers passava por dificuldades nos últimos anos, deu-lhe um contrato vitalício com a MGM. Ela continuou a fazer numerosos papéis, muitas vezes sem crédito, até o início dos anos 1950.",
+   "motivo": "redação"
+  },
+  {
+   "id": "naomi-childers",
+   "onde": "x/2/0",
+   "antes": "Ela está enterrada no Cemitério do Parque Memorial Valhalla.",
+   "depois": "Está sepultada no cemitério Valhalla Memorial Park.",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/1",
+   "antes": "é reconhecido como uma obra-prima do movimento da câmera fluida, produzido em um momento em que a maioria das fotos da câmera eram estáticas. Muitas técnicas inovadoras foram usadas para fazer o filme, incluindo corte rápido, extensos close-ups, uma grande variedade de fotos de câmeras de mão, filmagens de localização, tomadas de ponto de vista, configurações de múltiplas câmeras, exposição múltipla, superposição, câmera subaquática, imagens caleidoscópicas, tintura de filme, tela dividida e fotos de mosaico, projeção de várias telas e outros efeitos visuais. Um renascimento de Napoleão em meados da década de 1950 influenciou os cineastas da Nova Onda Francesa. O filme usou a cinematografia Keller-Dorian para suas sequências de cores.",
+   "depois": "é reconhecido como uma obra-prima da câmera em movimento fluido, feito numa época em que a maioria das tomadas era estática. Muitas técnicas inovadoras foram usadas no filme, entre elas montagem rápida, longos closes, grande variedade de tomadas com câmera na mão, filmagens em locação, tomadas em ponto de vista subjetivo, uso de várias câmeras, exposição múltipla, superposição, câmera subaquática, imagens caleidoscópicas, tingimento da película, tela dividida e mosaicos de imagens, projeção em várias telas e outros efeitos visuais. Uma reexibição de Napoleão em meados da década de 1950 influenciou os cineastas da Nouvelle Vague. O filme usou o processo Keller-Dorian em suas sequências em cores.",
+   "motivo": "tradução literal (\"fotos\" = tomadas, \"renascimento\" = reexibição)"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/2",
+   "antes": "onde ele gerencia uma luta de bola de neve como uma campanha militar, mas ele sofre os insultos de outros meninos.",
+   "depois": "onde comanda uma guerra de bolas de neve como se fosse uma campanha militar, mas sofre os insultos dos outros meninos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/2",
+   "antes": "é recompensado com uma promoção ao general brigadeiro.",
+   "depois": "é recompensado com a promoção a general de brigada.",
+   "motivo": "posto militar"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/2",
+   "antes": "O governo de emergência o acusa de proteger a Assembleia Nacional. Sucedendo nisso, ele é promovido",
+   "depois": "O governo de emergência o encarrega de proteger a Assembleia Nacional. Bem-sucedido, ele é promovido",
+   "motivo": "sentido invertido (\"charges him with\" = encarrega)"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/2",
+   "antes": "e a impulsiona para a vitória em uma invasão da Itália.",
+   "depois": "e o conduz à vitória na invasão da Itália.",
+   "motivo": "redação"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/3",
+   "antes": "uma cronologia de grande triunfo e derrota que terminou com",
+   "depois": "uma crônica de grandes triunfos e derrotas que terminaria com",
+   "motivo": "redação"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "l/4",
+   "antes": "mas depois de exibi-lo em Londres, foi cortado drasticamente em comprimento, e apenas o painel central das sequências de três telas Polyvision foi mantido antes de receber uma liberação limitada nos Estados Unidos. Lá, o filme foi recebido indiferentemente em um momento em que os talkies estavam começando a aparecer.",
+   "depois": "mas, depois de exibido em Londres, teve a duração drasticamente reduzida, e só o painel central das sequências Polyvision em três telas foi mantido, antes de um lançamento limitado nos Estados Unidos. Lá, o filme foi recebido com indiferença, numa época em que os filmes falados começavam a surgir.",
+   "motivo": "tradução literal, inglês solto"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "f/Música",
+   "antes": "Arthur Honegger (France), Werner Heymann (Germany)",
+   "depois": "Arthur Honegger (França), Werner Heymann (Alemanha)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "f/Duração",
+   "antes": "562 minutos (veja abaixo)",
+   "depois": "562 minutos",
+   "motivo": "remissão a trecho inexistente"
+  },
+  {
+   "id": "napoleao-1927",
+   "onde": "f/Idioma",
+   "antes": "Filme silencioso com intertítulos",
+   "depois": "Filme mudo com intertítulos",
+   "motivo": "termo usual"
+  },
+  {
+   "id": "naumachia",
+   "onde": "t",
+   "antes": "Naumachia",
+   "depois": "Naumaquia",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "naumachia",
+   "onde": "l/0",
+   "antes": "Uma naumachia (em latim, do grego antigo /, literalmente \"combate naval naval\") era uma batalha naval simulada encenada como entretenimento de massa pelos romanos antigos. O estadiamento normalmente ocorreria em uma bacia especialmente suja, também conhecida como naumachia.",
+   "depois": "Uma naumaquia (em latim, naumachia, do grego antigo, literalmente \"combate naval\") era uma batalha naval simulada, encenada como espetáculo de massa pelos antigos romanos. A encenação costumava ocorrer numa bacia escavada especialmente para isso, também chamada de naumaquia.",
+   "motivo": "lixo, palavra repetida, \"suja\" por escavada"
+  },
+  {
+   "id": "naumachia",
+   "onde": "x/0/h",
+   "antes": "Os primeiros naumachiae",
+   "depois": "As primeiras naumaquias",
+   "motivo": "gênero e forma portuguesa"
+  },
+  {
+   "id": "naumachia",
+   "onde": "x/0/0",
+   "antes": "A primeira naumachia conhecida foi dada por Júlio César em Roma em 46 a.C. por ocasião de seu triunfo quádruplo. Depois de ter uma bacia cavada perto do Tibre, capaz de manter verdadeiros birremes, trirremes e quinquerremes, ele fez 2.000 combatentes e 4.000 remadores, todos prisioneiros de guerra, lutar. Em 2 a.C., para a inauguração do Templo de Marte Ultor (\"Marte o Vingador\"), Augusto deu uma naumachia maior baseada no modelo de César. Esta naumachia descreveu uma batalha entre os gregos e os persas e exigiu uma bacia que era 365 por 550 metros, que foi criada sobre o Tibre. Res Gestó (. 23) afirmou que 3000 homens, sem contar remadores, lutaram em 30 embarcações com carneiros e vários barcos menores.",
+   "depois": "A primeira naumaquia conhecida foi oferecida por Júlio César em Roma, em 46 a.C., por ocasião de seu quádruplo triunfo. Depois de mandar cavar uma bacia perto do Tibre, capaz de comportar verdadeiras birremes, trirremes e quinquerremes, pôs para lutar 2.000 combatentes e 4.000 remadores, todos prisioneiros de guerra. Em 2 a.C., para a inauguração do Templo de Marte Ultor (\"Marte, o Vingador\"), Augusto ofereceu uma naumaquia maior, segundo o modelo de César. Essa naumaquia representou uma batalha entre gregos e persas e exigiu uma bacia de 365 por 550 metros, criada do outro lado do Tibre. As Res Gestae (cap. 23) afirmam que 3.000 homens, sem contar os remadores, lutaram em 30 navios com esporão e vários barcos menores.",
+   "motivo": "tradução literal (\"carneiros\" = esporões), lixo, nome da obra"
+  },
+  {
+   "id": "naumachia",
+   "onde": "x/1/h",
+   "antes": "Edifício Naumachia.",
+   "depois": "A construção das naumaquias",
+   "motivo": "tradução literal, ponto em título"
+  },
+  {
+   "id": "naumachia",
+   "onde": "x/1/0",
+   "antes": "A naumachia de César era provavelmente uma bacia simples cavada no terreno de baixa altitude nas margens norte ou sul do Tibre, e alimentada por suas águas; a localização exata é desconhecida; provavelmente Trastevere ou o Campus Martius. A naumachia de Augusto é mais conhecida: em seu Res Gesto (23), o próprio Augusto indica que a bacia mediu 1800 é 1200 pés romanos (aproximadamente 533 é 355 metros). Plínio, o Velho (História Natural, 16, 200), descreve uma ilha formada no centro, provavelmente retangular e conectada à costa por uma ponte onde os espectadores privilegiados provavelmente se sentaram.",
+   "depois": "A naumaquia de César era provavelmente uma simples bacia cavada no terreno baixo da margem norte ou sul do Tibre e alimentada por suas águas; a localização exata é desconhecida, provavelmente o Trastevere ou o Campo de Marte. A naumaquia de Augusto é mais conhecida: em suas Res Gestae (23), o próprio Augusto indica que a bacia media 1.800 por 1.200 pés romanos (aproximadamente 533 por 355 metros). Plínio, o Velho (História Natural, 16, 200), descreve uma ilha no centro, provavelmente retangular e ligada à margem por uma ponte, onde os espectadores privilegiados provavelmente se sentavam.",
+   "motivo": "lixo (\"é\" por \"por\"), nome da obra, redação"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/0",
+   "antes": "por pessoas que fazem depressões ou incisões rasas no chão do deserto, removendo pedras e deixando sujeira de cores diferentes exposta.",
+   "depois": "por pessoas que abriam depressões ou incisões rasas no chão do deserto, removendo pedras e deixando exposta a terra de cor diferente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/1",
+   "antes": "A maioria das linhas atravessam a paisagem, mas também há desenhos figurativos de animais e plantas. O comprimento combinado de todas as linhas é mais do que, e o grupo cobre uma área de cerca de. As linhas são tipicamente profundas. Eles foram feitos removendo a camada superior de pedrinhas revestidas de óxido férrico marrom-avermelhado para revelar um subsolo cinza-amarelo. A largura das linhas varia consideravelmente, mas mais da metade é um pouco maior que a largura. Em alguns lugares eles podem ser apenas amplos, e em outros, amplos.",
+   "depois": "A maioria das linhas corre em linha reta pela paisagem, mas também há desenhos figurativos de animais e plantas. O comprimento somado de todas as linhas passa de 1.300 km, e o conjunto cobre uma área de cerca de 50 km². As linhas têm em geral de 10 a 15 cm de profundidade. Foram feitas removendo-se a camada superior de pedrinhas cobertas de óxido de ferro marrom-avermelhado, para revelar um subsolo cinza-amarelado. A largura das linhas varia muito, mas mais da metade tem pouco mais de 33 cm. Em alguns lugares podem ter apenas 30 cm de largura e, em outros, chegar a 1,8 m.",
+   "motivo": "medidas perdidas na tradução (restauradas da base)"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/2",
+   "antes": "Algumas das linhas de Nazca formam formas que são melhor vistas do ar (em torno de ), embora também sejam visíveis a partir do sopé circundante e outros lugares altos. As formas são geralmente feitas de uma linha contínua. Os maiores são longos.",
+   "depois": "Algumas das linhas de Nazca formam figuras que são mais bem vistas do ar (a cerca de 500 m de altura), embora também sejam visíveis dos morros em volta e de outros lugares altos. As figuras são geralmente feitas de uma linha contínua. As maiores têm cerca de 370 m de comprimento.",
+   "motivo": "medidas perdidas (base), parênteses vazio"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/2",
+   "antes": "Mudanças extremamente raras no clima podem alterar temporariamente os projetos gerais.",
+   "depois": "Mudanças extremamente raras no clima podem alterar temporariamente os desenhos.",
+   "motivo": "\"designs\" = desenhos"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/3",
+   "antes": "Os números variam em complexidade.",
+   "depois": "As figuras variam em complexidade.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "l/3",
+   "antes": "Estudiosos diferem na interpretação do propósito dos projetos, mas em geral, eles atribuem significado religioso a eles. Eles foram designados em 1994 como Patrimônio Mundial da UNESCO.",
+   "depois": "Os estudiosos divergem na interpretação da finalidade dos desenhos, mas em geral lhes atribuem significado religioso. As linhas foram declaradas Patrimônio Mundial pela UNESCO em 1994.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/0/0",
+   "antes": "O principal PE-1S Panamericana Sur corre paralelo a ele. A principal concentração de desenhos é em um retângulo 10, ao sul da aldeia de San Miguel de la Pascana.",
+   "depois": "A rodovia Panamericana Sur (PE-1S) corre paralela a ele. A principal concentração de desenhos fica num retângulo de 10 por 4 km, ao sul do povoado de San Miguel de la Pascana.",
+   "motivo": "frase quebrada, medida perdida (base)"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/1/h",
+   "antes": "Histórico gravado",
+   "depois": "História registrada",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/1/1",
+   "antes": "as primeiras a denunciá-las no século XX foram pilotos militares e civis peruanos. Em 1927, o arqueólogo peruano Toribio Mejía Xesspe os viu enquanto caminhava pelo sopé. Ele discutiu em uma conferência em Lima em 1939.",
+   "depois": "os primeiros a notá-las no século XX foram pilotos militares e civis peruanos. Em 1927, o arqueólogo peruano Toribio Mejía Xesspe as viu enquanto caminhava pelos morros. Ele falou sobre elas numa conferência em Lima em 1939.",
+   "motivo": "\"denunciar\" absurdo, gênero, frase incompleta"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/1/2",
+   "antes": "Enquanto no Peru, em 1940-1941, para estudar sistemas de irrigação antigos, ele voou sobre as linhas e percebeu que um estava na forma de um pássaro.",
+   "depois": "Quando estava no Peru, em 1940-1941, para estudar antigos sistemas de irrigação, sobrevoou as linhas e percebeu que uma delas tinha a forma de um pássaro.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/2/h",
+   "antes": "2024 Descobertas assistidas por IA",
+   "depois": "Descobertas com ajuda de IA em 2024",
+   "motivo": "ordem do inglês"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/2/0",
+   "antes": "baleias assassinas",
+   "depois": "orcas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/3/0",
+   "antes": "Paul Kosok e Maria Reiche avançaram um propósito relacionado à astronomia e cosmologia,",
+   "depois": "Paul Kosok e Maria Reiche propuseram uma finalidade ligada à astronomia e à cosmologia,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/3/0",
+   "antes": "onde o sol e outros corpos celestes se levantaram ou se puseram nos solstícios. Muitas culturas indígenas pré-históricas nas Américas e em outros lugares construíram obras de terra que combinavam esse avistamento astronômico com sua cosmologia religiosa, assim como a cultura do Mississippi",
+   "depois": "onde o sol e outros corpos celestes nasciam ou se punham nos solstícios. Muitas culturas indígenas pré-históricas nas Américas e em outros lugares construíram obras de terra que combinavam essa observação astronômica com sua cosmologia religiosa, como fez a cultura do Mississippi",
+   "motivo": "redação"
+  },
+  {
+   "id": "nazca-lines",
+   "onde": "x/3/0",
+   "antes": "tem túmulos que são orientados a admitir a luz no solstício de inverno.",
+   "depois": "tem túmulos orientados para receber a luz no solstício de inverno.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "l/0",
+   "antes": "(nascido Helen Foster-Barham;",
+   "depois": "(nascida Helen Foster-Barham;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "l/0",
+   "antes": "Ela usou \"a garota do país de Deus\" como seu apelido depois de estrelar \"O País de Deus e a Mulher\".",
+   "depois": "Ganhou o apelido de \"a garota do país de Deus\" depois de estrelar *God's Country and the Woman*.",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "l/1",
+   "antes": "Nascida em Victoria, Colúmbia Britânica, em 1892, sua família se mudou para Seattle, Washington, em 1904. Ela se interessou por artes cênicas enquanto estava de férias em família no Reino Unido e se juntou a um grupo vaudeville em 1905.",
+   "depois": "Nascida em Victoria, Colúmbia Britânica, em 1892, mudou-se com a família para Seattle, Washington, em 1904. Interessou-se pelas artes cênicas durante férias da família no Reino Unido e entrou para uma companhia de vaudeville em 1905.",
+   "motivo": "sujeito deslocado"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "l/2",
+   "antes": "ela formou sua própria empresa e adaptou Wapi, o Walrus, de James Oliver Curwood, para o De Volta para o País de Deus. Durante a produção do filme, ela teve um caso com Bert Van Tuyle e se divorciou de Ernst.",
+   "depois": "ela fundou sua própria produtora e adaptou o conto \"Wapi, the Walrus\", de James Oliver Curwood, no filme *Back to God's Country*. Durante a produção, teve um caso com Bert Van Tuyle e divorciou-se de Ernest.",
+   "motivo": "título traduzido pela metade, nome errado"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "l/2",
+   "antes": "Van Tuyle e Shipman formaram outra empresa e produziram alguns filmes, incluindo The Grub-Stake, antes de irem à falência. Ela tentou reviver sua carreira cinematográfica e se mudou pelos Estados Unidos até sua morte.",
+   "depois": "Van Tuyle e Shipman fundaram outra produtora e fizeram alguns filmes, entre eles *The Grub-Stake*, antes de irem à falência. Ela tentou retomar a carreira no cinema e mudou-se várias vezes pelos Estados Unidos até morrer.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nell-shipman",
+   "onde": "f/Ocupação",
+   "antes": "Atriz, roteirista, diretor, produtor, treinador de animais",
+   "depois": "Atriz, roteirista, diretora, produtora, treinadora de animais",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nelson-mcdowell",
+   "onde": "l/1",
+   "antes": "antes de ganhar A.B. e D.D.S. pela Northwestern University em Chicago.",
+   "depois": "antes de se formar bacharel em artes (A.B.) e cirurgião-dentista (D.D.S.) pela Northwestern University, em Chicago.",
+   "motivo": "siglas soltas"
+  },
+  {
+   "id": "nelson-mcdowell",
+   "onde": "l/2",
+   "antes": "Sua estreia no cinema veio em 1910 com Biograph.",
+   "depois": "Estreou no cinema em 1910, na Biograph.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nelson-mcdowell",
+   "onde": "l/3",
+   "antes": "McDowell morreu em Hollywood, Califórnia, depois de se matar.",
+   "depois": "McDowell morreu em Hollywood, Califórnia, depois de dar um tiro em si mesmo.",
+   "motivo": "precisão (base: \"shot himself\")"
+  },
+  {
+   "id": "nicholas-roerich",
+   "onde": "l/1",
+   "antes": "Um ávido entusiasta da música, ele também encontrou sucesso em set design, principalmente para Sergei Diaghilev Ballets Russes e para a estréia de 1913 do balé modernista de Igor Stravinsky, O Rito da Primavera.",
+   "depois": "Grande amante da música, também teve sucesso como cenógrafo, sobretudo para os Ballets Russes de Sergei Diaghilev e para a estreia, em 1913, do balé modernista de Igor Stravinsky *A Sagração da Primavera*.",
+   "motivo": "inglês solto, título usual em português"
+  },
+  {
+   "id": "nicholas-roerich",
+   "onde": "l/2",
+   "antes": "A obra de arte de Roerich tem sido conhecida por suas qualidades etéreas",
+   "depois": "A obra de Roerich é conhecida por suas qualidades etéreas",
+   "motivo": "redação"
+  },
+  {
+   "id": "nicholas-roerich",
+   "onde": "l/3",
+   "antes": "ele lançou e liderou o movimento Banner of Peace que culminou no chamado Pacto de Roerich",
+   "depois": "lançou e liderou o movimento Bandeira da Paz, que culminou no chamado Pacto Roerich",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "nicholas-roerich",
+   "onde": "l/4",
+   "antes": "idéias espirituais",
+   "depois": "ideias espirituais",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "nicholas-roerich",
+   "onde": "f/Ocupação",
+   "antes": "Pintor, arqueólogo, figurino e designer de balés, óperas e dramas",
+   "depois": "Pintor, arqueólogo, figurinista e cenógrafo de balés, óperas e peças de teatro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nick-grinde",
+   "onde": "x/0/0",
+   "antes": "Mais tarde, mudou-se para Nova York e trabalhou em Vaudeville. Grinde tornou-se um escritor de cinema de Hollywood e diretor no final dos anos 1920,",
+   "depois": "Mais tarde, mudou-se para Nova York e trabalhou no vaudeville. Grinde tornou-se roteirista e diretor em Hollywood no final dos anos 1920,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nick-grinde",
+   "onde": "x/0/0",
+   "antes": "um dos primeiros especialistas em cinema B dos EUA. Entre os filmes notáveis estão O Homem que Não Podia Pendurar com Boris Karloff, e o primeiro filme de Ronald Reagan: O Amor Está no Ar (1937). Como roteirista, ele é creditado como co-roteirista de Laurel e Hardy's Babes em Toyland (1934).",
+   "depois": "um dos primeiros especialistas em filmes B dos EUA. Entre seus filmes notáveis estão *The Man They Could Not Hang*, com Boris Karloff, e o primeiro filme de Ronald Reagan, *Love Is on the Air* (1937). Como roteirista, é creditado como corroteirista de *Babes in Toyland* (1934), com O Gordo e o Magro.",
+   "motivo": "títulos traduzidos ao pé da letra (\"não podia pendurar\"), inglês solto"
+  },
+  {
+   "id": "nick-grinde",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema roteirista",
+   "depois": "Diretor de cinema, roteirista",
+   "motivo": "vírgula faltando"
+  },
+  {
+   "id": "night-tide",
+   "onde": "l/0",
+   "antes": "Foi filmado em 1960, estreou em 1961, mas foi adiado de lançamento geral até 1963.",
+   "depois": "Foi filmado em 1960 e estreou em 1961, mas seu lançamento comercial foi adiado até 1963.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "night-tide",
+   "onde": "l/1",
+   "antes": "como um filme duplo com Battle Beyond the Sun.",
+   "depois": "em sessão dupla com *Battle Beyond the Sun*.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "night-tide",
+   "onde": "x/0/0",
+   "antes": "Mora diz que ela ganha a vida no píer aparecendo como uma sereia em uma atração de show lateral sob o nome de Mora, a Sereia, uma meia-mulher, meio-peixe, no calçadão, operado pelo capitão Murdock.",
+   "depois": "Mora conta que ganha a vida no píer fazendo o papel de sereia numa atração de feira, com o nome de Mora, a Sereia, metade mulher, metade peixe, no calçadão; a atração é dirigida pelo capitão Murdock.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "night-tide",
+   "onde": "x/0/0",
+   "antes": "ele a encontrou como órfão vivendo na ilha grega de Mykonos. O Capitão Murdock se refere a ela como seu \"para o lado\". Johnny se familiariza com o operador e sua filha Ellen, que avisa Johnny que Mora pode ser perigosa, já que seus dois namorados se afogaram em circunstâncias misteriosas.",
+   "depois": "ele a encontrou órfã, vivendo na ilha grega de Míconos. O capitão Murdock se refere a ela como sua \"tutelada\". Johnny conhece o operador do carrossel e a filha dele, Ellen, que o avisa de que Mora pode ser perigosa, já que dois de seus namorados anteriores se afogaram em circunstâncias misteriosas.",
+   "motivo": "gênero, absurdo (\"ward\" = tutelada, conferido na base)"
+  },
+  {
+   "id": "night-tide",
+   "onde": "f/Estúdio",
+   "antes": "Phoenix Films Virgo Productions",
+   "depois": "Phoenix Films, Virgo Productions",
+   "motivo": "vírgula faltando"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/1",
+   "antes": "no estúdio de Henry Lehrman, fazendo shorts com pastelão. L-KO era notório",
+   "depois": "no estúdio L-KO, de Henry Lehrman, fazendo curtas de pastelão. O L-KO era notório",
+   "motivo": "inglês solto (\"shorts\"), nome do estúdio"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/1",
+   "antes": "também favoreceu cenas de ação em grande escala.",
+   "depois": "também gostava de cenas de ação em grande escala.",
+   "motivo": "redação"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/1",
+   "antes": "capaz de encenar cenas impressionantes e cheias de dublês em horários de filmagens rápidas. Em meados da década de 1920, ele fez as comédias de curta duração, lançadas pela Universal Pictures.",
+   "depois": "capaz de encenar cenas impressionantes, cheias de acrobacias, em cronogramas de filmagem apertados. Em meados da década de 1920, fez comédias de curta-metragem lançadas pela Universal Pictures.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/2",
+   "antes": "para competir com os recursos do Gene Autry que varrem o país. O estúdio selecionou Dick Foran para estrelar. Para tornar a série o mais econômica possível, os filmes de Foran pegaram emprestados imagens de ação dos westerns de John Wayne da Warner de 1932-1933. Noel Smith foi contratado para filmar as novas cenas, e isso levou a uma série constante de tarefas de baixo orçamento para o estúdio.",
+   "depois": "para competir com os filmes de Gene Autry, que faziam sucesso em todo o país. O estúdio escolheu Dick Foran como astro. Para baratear ao máximo a série, os filmes de Foran aproveitavam cenas de ação dos westerns de John Wayne feitos pela Warner em 1932-1933. Noel Smith foi contratado para filmar as cenas novas, o que lhe rendeu uma sequência constante de trabalhos de baixo orçamento no estúdio.",
+   "motivo": "tradução literal (\"features\" = longas, não \"recursos\")"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/2",
+   "antes": "Smith era chamado para dirigir o último filme em uma série de desvanecimento, para que pudesse ser concluído rapidamente e barato.",
+   "depois": "Smith era chamado para dirigir o último filme de séries em declínio, para que fosse concluído de forma rápida e barata.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/3",
+   "antes": "Ele voltou para a Universal, onde ele correu através de um recurso de exploração sobre a entrada da América na guerra (Burma Convoy, 1941).",
+   "depois": "Voltou para a Universal, onde dirigiu às pressas um filme apelativo sobre a entrada dos Estados Unidos na guerra (*Burma Convoy*, 1941).",
+   "motivo": "frase absurda"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/3",
+   "antes": "Este seria seu último filme até cinco anos depois, quando",
+   "depois": "Seria seu último filme por cinco anos, até que",
+   "motivo": "redação"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/4",
+   "antes": "queria terminar o contrato caro do ator Dennis Morgan.",
+   "depois": "queria encerrar o caro contrato do ator Dennis Morgan.",
+   "motivo": "redação"
+  },
+  {
+   "id": "noreen-nash",
+   "onde": "l/0",
+   "antes": "após o que ela teve papéis principalmente principais em filmes B",
+   "depois": "depois do que fez sobretudo papéis principais em filmes B",
+   "motivo": "repetição de radical"
+  },
+  {
+   "id": "noreen-nash",
+   "onde": "x/0/0",
+   "antes": "Seus pais eram Albert, que estava na indústria de bebidas, e Gail Roth, professora.",
+   "depois": "Seus pais eram Albert, que trabalhava no ramo de bebidas, e Gail Roth, professora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "noreen-nash",
+   "onde": "f/Anos de atividade",
+   "antes": "1943–1962 (actress), 1980–2015 (writer)",
+   "depois": "1943–1962 (atriz), 1980–2015 (escritora)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "noreen-nash",
+   "onde": "f/Conhecido por",
+   "antes": "O Sulista, Gigante, o Garrafão Vermelho",
+   "depois": "The Southerner, Giant, The Red Stallion",
+   "motivo": "títulos traduzidos ao pé da letra (\"Garrafão\" absurdo)"
+  },
+  {
+   "id": "norman-lindsay",
+   "onde": "l/1",
+   "antes": "Um nacionalista vocal, ele desenhou um desenho semanal para o Boletim de 1900 a 1958.",
+   "depois": "Nacionalista declarado, fez um desenho semanal para a revista *The Bulletin* de 1900 a 1958.",
+   "motivo": "nome de revista traduzido, redação"
+  },
+  {
+   "id": "norman-lindsay",
+   "onde": "l/1",
+   "antes": "avançou firmemente visões anti-modernistas como na arte australiana. Quando o amigo e crítico literário Bertram Stevens argumentou que as crianças gostam de ler sobre fadas em vez de comida, Lindsay escreveu e ilustrou O Pudim Mágico (1918),",
+   "depois": "defendeu com firmeza posições antimodernistas na arte australiana. Quando o amigo e crítico literário Bertram Stevens argumentou que as crianças preferem ler sobre fadas a ler sobre comida, Lindsay escreveu e ilustrou *The Magic Pudding* (1918),",
+   "motivo": "frase truncada, título"
+  },
+  {
+   "id": "norman-lindsay",
+   "onde": "l/2",
+   "antes": "Lindsay era conhecida por suas atitudes de larrikin e filosofia libertina pessoal, bem como suas batalhas com o que ele chamou de \"wowserismo\" (conservatismo moral estrito).",
+   "depois": "Lindsay era conhecido por seu espírito irreverente e sua filosofia pessoal libertina, bem como por suas batalhas contra o que chamava de \"wowserism\" (moralismo rigoroso).",
+   "motivo": "gênero, termo local sem explicação"
+  },
+  {
+   "id": "norman-lindsay",
+   "onde": "x/0/0",
+   "antes": "Jane Lindsay era a filha mais velha do Thomas Williams, um artista amador, que se tornou uma presença significativa na vida de seus netos Creswick.",
+   "depois": "Jane Lindsay era a filha mais velha de Thomas Williams, artista amador, que teve presença marcante na vida dos netos em Creswick.",
+   "motivo": "redação"
+  },
+  {
+   "id": "norman-tokar",
+   "onde": "l/0",
+   "antes": "foi um diretor americano, ator e escritor ocasional e produtor de serial television e filmes, que dirigiu muitos dos primeiros episódios de Leave it to Beaver, e encontrou seu maior sucesso",
+   "depois": "foi um diretor americano de séries de televisão e de cinema, além de ator e, ocasionalmente, roteirista e produtor. Dirigiu muitos dos primeiros episódios de *Leave It to Beaver* e alcançou seu maior sucesso",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "norman-tokar",
+   "onde": "l/0",
+   "antes": "dirigindo mais de uma dúzia de filmes para Walt Disney Productions, abrangendo os anos 1950 a 1970.",
+   "depois": "dirigindo mais de uma dúzia de filmes para a Walt Disney Productions, entre os anos 1950 e 1970.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "t",
+   "antes": "Nude Descendo uma Escadaria, no 2",
+   "depois": "Nu Descendo uma Escada, nº 2",
+   "motivo": "título meio em inglês; forma usual em português"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "l/0",
+   "antes": "Nude Descending a Staircase, No. 2 (em francês: Nu descendente un escalier no 2) é uma pintura",
+   "depois": "*Nu Descendo uma Escada, nº 2* (em francês, *Nu descendant un escalier n° 2*) é uma pintura",
+   "motivo": "título em francês deturpado"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "l/0",
+   "antes": "no Salão dos Independantes de 1912",
+   "depois": "no Salão dos Independentes de 1912",
+   "motivo": "grafia"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "l/0",
+   "antes": "na Exposição de Arte Cubista de Galeries Dalmau,",
+   "depois": "na Exposição de Arte Cubista das Galeries Dalmau,",
+   "motivo": "redação"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "l/1",
+   "antes": "Nude Descendente de uma Escadaria, o número 2 foi reproduzido por Guillaume Apollinaire em seu livro de 1913, Les Peintres Cubistes, Méditations Estéticas.",
+   "depois": "A pintura foi reproduzida por Guillaume Apollinaire em seu livro de 1913 *Les Peintres Cubistes, Méditations Esthétiques*.",
+   "motivo": "título deturpado"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal (\"background\")"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "x/0/0",
+   "antes": "particularmente Mulher de Muybridge andando para baixo de sua série de 1887, publicada como A Figura Humana em Movimento.",
+   "depois": "em especial a sequência fotográfica de Muybridge de uma mulher descendo uma escada, de sua série de 1887, publicada como *The Human Figure in Motion*.",
+   "motivo": "tradução literal, título traduzido"
+  },
+  {
+   "id": "nude-descending-a-staircase-no-2",
+   "onde": "x/1/0",
+   "antes": "como um legado dos Arensbergs.",
+   "depois": "como legado dos Arensberg.",
+   "motivo": "plural de sobrenome"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/0",
+   "antes": "conhecido mononimamente como Nutan era uma atriz indiana que trabalhava em filmes hindi.",
+   "depois": "conhecida simplesmente como Nutan, foi uma atriz indiana do cinema em hindi.",
+   "motivo": "gênero, termo técnico"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/0",
+   "antes": "por sua atuação naturalista em partes de mulheres conflituosas muitas vezes consideradas não convencionais.",
+   "depois": "por sua atuação naturalista em papéis de mulheres em conflito, muitas vezes considerados pouco convencionais.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/0",
+   "antes": "dramas socio-realistas.",
+   "depois": "dramas de realismo social.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/1",
+   "antes": "Nascida em Bombaim, na cinegrafista Kumarsen Samarth e na atriz Shobhna Samarth,",
+   "depois": "Nascida em Bombaim, filha do cineasta Kumarsen Samarth e da atriz Shobhna Samarth,",
+   "motivo": "tradução literal, gênero"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/1",
+   "antes": "e foi ganhar o prêmio em outras quatro ocasiões por seus papéis em Sujata (1959), Bandini (1963), Milão (1967)",
+   "depois": "e ganhou o prêmio em mais quatro ocasiões por seus papéis em Sujata (1959), Bandini (1963), Milan (1967)",
+   "motivo": "redação; título de filme traduzido por engano"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/1",
+   "antes": "Saraswaticandra (1968)",
+   "depois": "Saraswatichandra (1968)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "nutan",
+   "onde": "l/2",
+   "antes": "Nutan começou a interpretar papéis de personagem",
+   "depois": "Nutan passou a fazer papéis de coadjuvante",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "nutan",
+   "onde": "x/0/0",
+   "antes": "também eram atores.",
+   "depois": "também eram atrizes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "nutan",
+   "onde": "x/0/0",
+   "antes": "Ela tinha duas irmãs: a atriz Tanuja e Chatura e um irmão Jaideep.",
+   "depois": "Tinha duas irmãs, a atriz Tanuja e Chatura, e um irmão, Jaideep.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "nutan",
+   "onde": "x/0/0",
+   "antes": "Sua sobrinha Kajol mais tarde compartilhou seu recorde de mais vitórias em Melhor Atriz de Filmfare.",
+   "depois": "Mais tarde, a sobrinha Kajol igualou seu recorde de vitórias no prêmio Filmfare de Melhor Atriz.",
+   "motivo": "redação"
+  },
+  {
+   "id": "nutan",
+   "onde": "f/Local da morte",
+   "antes": "Bombay, Maharashtra, Índia",
+   "depois": "Bombaim, Maharashtra, Índia",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/0",
+   "antes": "Planeta dos Macacos é um filme de ficção científica americano de 1968 dirigido por Franklin J. Schaffner a partir de um roteiro de Michael Wilson e Rod Serling, vagamente baseado",
+   "depois": "*O Planeta dos Macacos* é um filme de ficção científica americano de 1968, dirigido por Franklin J. Schaffner a partir de um roteiro de Michael Wilson e Rod Serling, livremente baseado",
+   "motivo": "título, redação"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/0",
+   "antes": "os humanos são primitivos mudos usando peles de animais.",
+   "depois": "os humanos são primitivos mudos que se vestem com peles de animais.",
+   "motivo": "redação"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/1",
+   "antes": "O roteiro do Planeta dos Macacos,",
+   "depois": "O roteiro de *O Planeta dos Macacos*,",
+   "motivo": "redação"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/1",
+   "antes": "menos cara de descrever do que a do romance original.",
+   "depois": "menos cara de retratar do que a do romance original.",
+   "motivo": "redação"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/1",
+   "antes": "com sequências de deserto filmadas em e ao redor de Lake Powell, Glen Canyon National Recreation Area.",
+   "depois": "com as sequências no deserto filmadas no lago Powell e arredores, na Área Nacional de Recreação de Glen Canyon.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/2",
+   "antes": "Planet of the Apes estreou em 8 de fevereiro de 1968,",
+   "depois": "*O Planeta dos Macacos* estreou em 8 de fevereiro de 1968,",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/2",
+   "antes": "O filme foi um sucesso de bilheteria, ganhando uma vida doméstica bruta de US $ 33,3 milhões. Foi inovador por suas técnicas de maquiagem protéticas pelo artista John Chambers e foi bem recebido pelo público e pela crítica, sendo indicado para Melhor Design de Traje e Melhor Trilha Sonora Original no 41o Oscar, e ganhando um Oscar honorário de Chambers. Em 2001, Planet of the Apes foi selecionado",
+   "depois": "O filme foi um sucesso de bilheteria, com arrecadação total de US$ 33,3 milhões no mercado americano. Foi inovador pelas técnicas de maquiagem protética do artista John Chambers e foi bem recebido pelo público e pela crítica: foi indicado aos prêmios de Melhor Figurino e Melhor Trilha Sonora Original na 41ª cerimônia do Oscar, e Chambers recebeu um Oscar honorário. Em 2001, o filme foi selecionado",
+   "motivo": "tradução literal (\"vida doméstica bruta\"), inglês solto"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/3",
+   "antes": "O sucesso de Planet of the Apes lançou uma franquia, incluindo quatro sequências, bem como uma série de televisão, séries animadas, histórias em quadrinhos e vários merchandising.",
+   "depois": "O sucesso do filme deu origem a uma franquia, com quatro continuações, além de uma série de televisão, séries animadas, histórias em quadrinhos e diversos produtos licenciados.",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/3",
+   "antes": "Beneath the Planet of the Apes, enquanto dirigia seu primeiro filme",
+   "depois": "*Beneath the Planet of the Apes*, enquanto dirigia seu primeiro filme",
+   "motivo": "título em itálico"
+  },
+  {
+   "id": "o-planeta-dos-macacos-1968",
+   "onde": "l/3",
+   "antes": "que começou com Rise of the Planet of the Apes em 2011.",
+   "depois": "que começou com *Rise of the Planet of the Apes* em 2011.",
+   "motivo": "título em itálico"
+  },
+  {
+   "id": "ogata-korin",
+   "onde": "l/1",
+   "antes": "Kōrin é mais conhecido por suas telas de dobramento byōbu, como Irises e Red and White Plum Blossoms (ambos registrados Tesouros Nacionais), e suas pinturas em cerâmica e laca produzida por seu irmão Kenzan (1663-1743). Também um prolífico designer, ele trabalhou com uma variedade de objetos decorativos e práticos, como ventiladores redondos, caixas de escrita (suzuribako) executadas em relevo (makie) ou inrō (casos de medicina).",
+   "depois": "Kōrin é mais conhecido por seus biombos (byōbu), como *Irises* (Íris) e *Red and White Plum Blossoms* (Ameixeiras vermelhas e brancas em flor), ambos registrados como Tesouros Nacionais, e por suas pinturas sobre peças de cerâmica e laca produzidas por seu irmão Kenzan (1663-1743). Designer prolífico, trabalhou com uma variedade de objetos decorativos e práticos, como leques redondos, caixas de escrita (suzuribako) decoradas em maki-e e inrō (estojos de remédios).",
+   "motivo": "tradução literal (\"ventiladores\" = leques, \"casos de medicina\")"
+  },
+  {
+   "id": "ogata-korin",
+   "onde": "l/2",
+   "antes": "Na verdade, o termo \"Rinpa\", cunhado no período Meiji, significa \"escola de [Ká]rin\". Em particular, ele teve uma influência duradoura sobre Sakai Hōitsu (1761-1828), que replicava muitas de suas pinturas e popularizava seu trabalho, organizando a primeira exposição das pinturas de K rin",
+   "depois": "De fato, o termo \"Rinpa\", cunhado no período Meiji, significa \"escola de [Kō]rin\". Ele teve uma influência duradoura sobretudo sobre Sakai Hōitsu (1761-1828), que reproduziu muitas de suas pinturas e popularizou seu trabalho, organizando a primeira exposição das pinturas de Kōrin",
+   "motivo": "caracteres corrompidos, redação"
+  },
+  {
+   "id": "ogata-korin",
+   "onde": "f/Morte",
+   "antes": "June 2",
+   "depois": "2 de junho de 1716",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ogata-korin",
+   "onde": "f/Área",
+   "antes": "Pintura, Lacquerware, Design têxtil",
+   "depois": "Pintura, laca, design têxtil",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "l/1",
+   "antes": "em Berlim, um laboratório de pesquisa espacial.",
+   "depois": "em Berlim, um laboratório de pesquisa sobre o espaço.",
+   "motivo": "ambiguidade (não é pesquisa espacial/astronáutica)"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "l/2",
+   "antes": "na 50a Bienal de Veneza em 2003 e, mais tarde, naquele ano, instalou o Projeto Meteorológico, que tem sido descrito como \"um marco na arte contemporânea\", no Turbine Hall of Tate Modern, em Londres.",
+   "depois": "na 50ª Bienal de Veneza, em 2003, e, mais tarde naquele ano, instalou *The Weather Project*, descrito como \"um marco da arte contemporânea\", no Turbine Hall da Tate Modern, em Londres.",
+   "motivo": "título traduzido ao pé da letra, inglês solto"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "l/3",
+   "antes": "incluindo a intervenção do rio Verde, realizada em várias cidades entre 1998 e 2001;",
+   "depois": "entre eles a intervenção *Green River*, realizada em várias cidades entre 1998 e 2001;",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "l/3",
+   "antes": "e as Cachoeiras de Nova York, encomendado pelo Public Art Fund em 2008. Olafur também criou o troféu do Prêmio Revelação. Como grande parte de seu trabalho, a escultura explora o terreno comum entre arte e ciência. É moldado na forma de um toróide, lembrando formas naturais encontradas de buracos negros e galáxias a conchas e bobinas de DNA.",
+   "depois": "e *The New York City Waterfalls*, encomendado pelo Public Art Fund em 2008. Olafur também criou o troféu do Breakthrough Prize. Como grande parte de seu trabalho, a escultura explora o terreno comum entre arte e ciência. Tem a forma de um toroide, que lembra formas encontradas na natureza, de buracos negros e galáxias a conchas e à dupla hélice do DNA.",
+   "motivo": "títulos e nome de prêmio traduzidos, redação"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "x/0/0",
+   "antes": "Localizado em um antigo depósito de trem de três andares ao lado do Hamburger Bahnhof, o estúdio se mudou para uma antiga cervejaria em Prenzlauer Berg em 2008.",
+   "depois": "Instalado antes num antigo depósito ferroviário de três andares ao lado da Hamburger Bahnhof, o estúdio mudou-se em 2008 para uma antiga cervejaria em Prenzlauer Berg.",
+   "motivo": "sentido confuso"
+  },
+  {
+   "id": "olafur-eliasson",
+   "onde": "f/Local de nascimento",
+   "antes": "Copenhaga, Dinamarca",
+   "depois": "Copenhague, Dinamarca",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/0",
+   "antes": "Sarah Caroline Sinclair (Colman, 30 de janeiro de 1974)",
+   "depois": "Sarah Caroline Sinclair (nascida Colman; 30 de janeiro de 1974)",
+   "motivo": "parêntese truncado"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/1",
+   "antes": "Formado na Escola de Teatro Bristol Old Vic, o avanço de Colman veio na comédia do Channel 4 Peep Show (2003-2015).",
+   "depois": "Formada pela Bristol Old Vic Theatre School, Colman ganhou projeção com a série de comédia *Peep Show* (2003-2015), do Channel 4.",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/1",
+   "antes": "Flores (2016-2018)",
+   "depois": "*Flowers* (2016-2018)",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/1",
+   "antes": "o prêmio BAFTA de Melhor Performance Comédia Feminina",
+   "depois": "o BAFTA de Melhor Atuação Feminina em Comédia",
+   "motivo": "ordem do inglês"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/3",
+   "antes": "Colman alcançou reconhecimento maior por sua interpretação de Anne, Rainha da Grã-Bretanha no filme de comédia negra The Favourite (2018),",
+   "depois": "Colman alcançou reconhecimento ainda maior com sua interpretação da rainha Ana da Grã-Bretanha na comédia de humor negro *A Favorita* (2018),",
+   "motivo": "forma portuguesa do nome, título"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/3",
+   "antes": "nos dramas O Pai (2020) e A Filha Perdida (2021).",
+   "depois": "nos dramas *The Father* (2020) e *A Filha Perdida* (2021).",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/3",
+   "antes": "Paddington no Peru (2024)",
+   "depois": "*Paddington in Peru* (2024)",
+   "motivo": "título traduzido ao pé da letra"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "x/0/1",
+   "antes": "Ela foi educada em particular na Norwich High School for Girls",
+   "depois": "Estudou em escolas particulares: primeiro na Norwich High School for Girls",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "x/0/1",
+   "antes": "O primeiro papel de Colman foi como Jean Brodie em uma produção escolar de O Primeiro de Miss Jean Brodie aos 16 anos.",
+   "depois": "O primeiro papel de Colman, aos 16 anos, foi o de Jean Brodie numa montagem escolar de *The Prime of Miss Jean Brodie*.",
+   "motivo": "título absurdo (\"O Primeiro de\")"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "x/0/1",
+   "antes": "ela apareceu no Channel 4 série The Word em 1995 sob seu apelido \"Colly\", fez o teste para o Cambridge University Footlights Dramatic Club e conheceu futuros co-estrelas David Mitchell e Robert Webb.",
+   "depois": "ela apareceu em 1995 na série *The Word*, do Channel 4, com o apelido \"Colly\", fez teste para o Cambridge University Footlights Dramatic Club e conheceu David Mitchell e Robert Webb, futuros colegas de elenco.",
+   "motivo": "ordem do inglês"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "x/0/2",
+   "antes": "eu sempre amei o nome dela.\" Colman disse ao The Independent em 2013.",
+   "depois": "eu sempre amei o nome dela\", disse Colman ao The Independent em 2013.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "omphalos",
+   "onde": "t",
+   "antes": "Omphalos",
+   "depois": "Ônfalo",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "omphalos",
+   "onde": "l/0",
+   "antes": "Um omphalos é um artefato de pedra religiosa. Em grego antigo, a palavra significa \"umbigo\". Entre os gregos antigos, era uma crença generalizada que Delfos era o centro do mundo. De acordo com os mitos sobre a fundação do Oráculo Delphic, Zeus, em sua tentativa de localizar o centro da Terra, lançou duas águias das duas extremidades do mundo, e as águias, começando simultaneamente e voando em igual velocidade, cruzaram seus caminhos acima da área de Delphi, e assim que foi o lugar onde Zeus colocou a pedra.",
+   "depois": "Um ônfalo (em grego, omphalos) é um artefato religioso de pedra. Em grego antigo, a palavra significa \"umbigo\". Entre os gregos antigos, era crença generalizada que Delfos era o centro do mundo. Segundo os mitos sobre a fundação do Oráculo de Delfos, Zeus, tentando localizar o centro da Terra, soltou duas águias das duas extremidades do mundo; as águias, partindo ao mesmo tempo e voando com igual velocidade, cruzaram seus caminhos sobre Delfos, e foi ali que Zeus colocou a pedra.",
+   "motivo": "forma portuguesa, inglês solto, frase truncada"
+  },
+  {
+   "id": "omphalos",
+   "onde": "l/1",
+   "antes": "Omphalos é também o nome da pedra dada a Cronus.",
+   "depois": "Ônfalo é também o nome da pedra dada a Crono.",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "omphalos",
+   "onde": "x/0/h",
+   "antes": "Delphi",
+   "depois": "Delfos",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "omphalos",
+   "onde": "x/0/0",
+   "antes": "A maioria dos relatos localiza os omphalos Delphi no aditon (parte sagrada do templo) perto da Pythia (oráculo). A escultura de pedra em si, que pode ser uma cópia, tem uma escultura de uma rede atada cobrindo sua superfície e um centro oco, se alargando em direção à base. Os omphalos representam a pedra que Rhea envolveu em panos, fingindo que era Zeus, para enganar Cronus. (Cronus foi o pai que engoliu seus filhos para impedi-los de usurpar ele como ele havia deposto seu próprio pai, Urano.)",
+   "depois": "A maioria dos relatos situa o ônfalo de Delfos no ádito (a parte sagrada do templo), perto da Pítia (o oráculo). A própria pedra esculpida, que pode ser uma cópia, tem uma rede de nós esculpida sobre a superfície e o centro oco, que se alarga em direção à base. O ônfalo representa a pedra que Reia envolveu em panos, fingindo que era Zeus, para enganar Crono. (Crono era o pai que engolia os filhos para impedir que o destronassem, como ele próprio havia deposto seu pai, Urano.)",
+   "motivo": "inglês solto, formas portuguesas, sintaxe"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "l/0",
+   "antes": "Um, Dois, Três é um filme de comédia política estadunidense de 1961 dirigido por Billy Wilder, e escrito por Wilder e I. A. L. Diamond. É baseado na peça de 1929, Egy, kettő, három, de Ferenc Molnár, com uma \"trama emprestada em parte\" Ninotchka, um filme de 1939 co-escrito por Wilder.",
+   "depois": "*One, Two, Three* é uma comédia política americana de 1961 dirigida por Billy Wilder e escrita por Wilder e I. A. L. Diamond. É baseada na peça *Egy, kettő, három* (1929), de Ferenc Molnár, com uma trama \"emprestada em parte\" de *Ninotchka*, filme de 1939 coescrito por Wilder.",
+   "motivo": "título traduzido ao pé da letra, preposição faltando"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "l/0",
+   "antes": "Seria a última aparição de Cagney até Ragtime em 1981, 20 anos depois.",
+   "depois": "Seria a última aparição de Cagney no cinema até *Ragtime*, em 1981, 20 anos depois.",
+   "motivo": "redação"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "x/0/0",
+   "antes": "Cagney decidiu assumir o papel principalmente porque era para ser baleado na Alemanha: enquanto crescia no bairro de Yorkville, em Manhattan, ele tinha boas lembranças da área, que era \"diferença com imigrantes alemães\". Horst Buchholz era um jovem ator europeu que tinha acabado recentemente Os Sete Magníficos com Yul Brynner, Eli Wallach e Steve McQueen;",
+   "depois": "Cagney aceitou o papel principalmente porque o filme seria rodado na Alemanha: tendo crescido no bairro de Yorkville, em Manhattan, guardava boas lembranças da área, que era \"repleta de imigrantes alemães\". Horst Buchholz era um jovem ator europeu que acabara de fazer *The Magnificent Seven*, com Yul Brynner, Eli Wallach e Steve McQueen;",
+   "motivo": "absurdo (\"shot\" = filmado), citação sem sentido, título"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "x/0/0",
+   "antes": "Durante a produção de Um, Dois, Três, Buchholz se tornou o único ator que Cagney não gostou abertamente.",
+   "depois": "Durante a produção, Buchholz tornou-se o único ator de quem Cagney declaradamente não gostava.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "f/Roteiro",
+   "antes": "I. A. L. Diamond Billy Wilder",
+   "depois": "I. A. L. Diamond, Billy Wilder",
+   "motivo": "vírgula faltando"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "f/Elenco",
+   "antes": "James Cagney Horst Buchholz Pamela Tiffin Arlene Francis",
+   "depois": "James Cagney, Horst Buchholz, Pamela Tiffin, Arlene Francis",
+   "motivo": "vírgulas faltando"
+  },
+  {
+   "id": "one-two-three",
+   "onde": "f/Estúdio",
+   "antes": "The Mirisch Company Pyramid Productions, A. G.",
+   "depois": "The Mirisch Company, Pyramid Productions A.G.",
+   "motivo": "vírgula deslocada"
+  },
+  {
+   "id": "ophelia-millais",
+   "onde": "t",
+   "antes": "Ophelia (Milais)",
+   "depois": "Ofélia (Millais)",
+   "motivo": "nome do pintor errado; forma portuguesa"
+  },
+  {
+   "id": "ophelia-millais",
+   "onde": "l/0",
+   "antes": "Ophelia é uma pintura de 1852 do artista britânico John Everett Millais.",
+   "depois": "*Ofélia* (*Ophelia*) é uma pintura de 1852 do artista britânico John Everett Millais.",
+   "motivo": "título"
+  },
+  {
+   "id": "ophelia-millais",
+   "onde": "l/0",
+   "antes": "retrata a jovem Ofélia na peça Hamlet",
+   "depois": "retrata a jovem Ofélia, da peça *Hamlet*,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ophelia-millais",
+   "onde": "l/1",
+   "antes": "recebeu respostas mistas quando exibida",
+   "depois": "teve recepção dividida quando exibida",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ophelia-millais",
+   "onde": "x/1/0",
+   "antes": "Millais permaneceu nas margens do rio Hogsmill em Old Malden - dentro de um lançamento de pedra de onde o companheiro pré-rafaelita William Holman Hunt pintou A Luz do Mundo - por até 11 horas por dia,",
+   "depois": "Millais trabalhou às margens do rio Hogsmill, em Old Malden – a um tiro de pedra do lugar onde o colega pré-rafaelita William Holman Hunt pintou *A Luz do Mundo* –, por até 11 horas por dia,",
+   "motivo": "tradução literal (\"stone's throw\")"
+  },
+  {
+   "id": "ortygia",
+   "onde": "t",
+   "antes": "Ortygia",
+   "depois": "Ortígia",
+   "motivo": "forma portuguesa (já usada no texto)"
+  },
+  {
+   "id": "ortygia",
+   "onde": "l/0",
+   "antes": "Ortygia é uma pequena ilha",
+   "depois": "Ortígia é uma pequena ilha",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "ortygia",
+   "onde": "l/1",
+   "antes": "O nome vem do grego antigo, que significa \"quail\".",
+   "depois": "O nome vem do grego antigo e significa \"codorna\".",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ortygia",
+   "onde": "x/0/0",
+   "antes": "Ortygia é uma pequena ilha que forma o centro histórico da cidade de Siracusa, Sicília. Ele contém muitos dos marcos mais antigos da cidade, incluindo o Templo de Apolo, a Fonte de Arethusa, e a Catedral de Siracusa, originalmente um templo grego.",
+   "depois": "A ilha abriga muitos dos marcos mais antigos da cidade, entre eles o Templo de Apolo, a Fonte de Aretusa e a Catedral de Siracusa, originalmente um templo grego.",
+   "motivo": "repetição da introdução, grafia"
+  },
+  {
+   "id": "ortygia",
+   "onde": "x/0/1",
+   "antes": "Em 2005, Ortygia foi inscrita como parte do Patrimônio Mundial da UNESCO \"Syracuse e a Necrópole Rocheira de Pantalica\". A ilha representa o núcleo da antiga Siracusa, mostrando camadas contínuas de influências gregas, romanas e bizantinas, árabes e normandas.",
+   "depois": "Em 2005, Ortígia foi inscrita como parte do sítio do Patrimônio Mundial da UNESCO \"Siracusa e a Necrópole Rochosa de Pantalica\". A ilha representa o núcleo da antiga Siracusa e mostra camadas sucessivas de influências gregas, romanas, bizantinas, árabes e normandas.",
+   "motivo": "inglês solto, pontuação"
+  },
+  {
+   "id": "ortygia",
+   "onde": "x/1/0",
+   "antes": "Na mitologia grega, Ortygia está associada a várias lendas. De acordo com o Hino Homero de Delian Apollo, a deusa Leto parou em Ortygia para dar à luz Artemis, que então ajudou sua mãe a Delos, onde Apollo nasceu. Outras fontes sugerem que os gêmeos nasceram em Delos ou Ortygia, embora Strabo tenha identificado Ortygia como um nome antigo para Delos.",
+   "depois": "Na mitologia grega, Ortígia está associada a várias lendas. Segundo o Hino Homérico a Apolo Délio, a deusa Leto parou em Ortígia para dar à luz Ártemis, que depois ajudou a mãe a chegar a Delos, onde nasceu Apolo. Outras fontes sugerem que os gêmeos nasceram em Delos ou em Ortígia, embora Estrabão tenha identificado Ortígia como um nome antigo de Delos.",
+   "motivo": "inglês solto, formas portuguesas, frase truncada"
+  },
+  {
+   "id": "olivia-colman",
+   "onde": "l/1",
+   "antes": "That Mitchell e Webb Look",
+   "depois": "That Mitchell and Webb Look",
+   "motivo": "título original deturpado"
+  },
+  {
+   "id": "noel-m-smith",
+   "onde": "l/2",
+   "antes": "uma série de westerns \"cantando cowboys\"",
+   "depois": "uma série de westerns de \"caubóis cantores\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "norman-tokar",
+   "onde": "x/0/0",
+   "antes": "Depois disso, Tokar se mudou para o rádio, mais notavelmente The Aldrich Family,",
+   "depois": "Depois disso, Tokar passou para o rádio, sobretudo em The Aldrich Family,",
+   "motivo": "tradução literal"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "nazca-lines",
+   "tipo": "duplicado",
+   "motivo": "mesma base (Nazca lines) que o verbete linhas-de-nazca; decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "nancy-gates",
+  "nancy-olson",
+  "naomi-childers",
+  "napoleao-1927",
+  "naumachia",
+  "nazca-lines",
+  "nell-shipman",
+  "nelson-mcdowell",
+  "nicholas-roerich",
+  "nick-grinde",
+  "night-tide",
+  "noel-m-smith",
+  "noreen-nash",
+  "norman-lindsay",
+  "norman-tokar",
+  "nude-descending-a-staircase-no-2",
+  "nutan",
+  "o-planeta-dos-macacos-1968",
+  "ogata-korin",
+  "olafur-eliasson",
+  "olivia-colman",
+  "omphalos",
+  "one-two-three",
+  "ophelia-millais",
+  "ortygia"
+ ]
+}

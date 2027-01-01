@@ -1,0 +1,1004 @@
+{
+ "edicoes": [
+  {
+   "id": "eileen-sedgwick",
+   "onde": "l/0",
+   "antes": "atriz americana da era silenciosa",
+   "depois": "atriz americana da era do cinema mudo",
+   "motivo": "tradução"
+  },
+  {
+   "id": "eileen-sedgwick",
+   "onde": "x/0/1",
+   "antes": "após o que ela \"encontrava trabalho constante\". Antes da mudança, Sedgwick era conhecida como \"Rainha dos Seriados\" e foi tipificada em papéis em filmes ocidentais. A atriz desapareceu por tempo suficiente para que as listas de elenco não incluíssem mais Eileen Sedgwick.",
+   "depois": "depois do que passou a \"encontrar trabalho constante\". Antes da mudança, Sedgwick era conhecida como \"Rainha dos Seriados\" e tinha ficado presa a papéis em faroestes. A atriz sumiu por tempo suficiente para que as listas de elenco deixassem de incluir o nome Eileen Sedgwick.",
+   "motivo": "tradução literal; faroestes"
+  },
+  {
+   "id": "eileen-sedgwick",
+   "onde": "f/Conhecido por",
+   "antes": "Bestas do Paraíso, a Rainha Diamante, a Chama do Circo",
+   "depois": "Beasts of Paradise, The Diamond Queen, The Lure of the Circus",
+   "motivo": "títulos originais (base); 'Chama do Circo' errado"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "l/0",
+   "antes": "Descrito pelo The Guardian como uma \"estrela versátil dos anos internacionais de Hollywood, cujo trabalho abrange comédias românticas, épicos de época e westerns espaguete\", ela passou a estrelar ao lado de",
+   "depois": "Descrita pelo The Guardian como uma \"estrela versátil da fase internacional de Hollywood, cujo trabalho abrange comédias românticas, épicos de época e westerns spaghetti\", contracenou com",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "l/0",
+   "antes": "e foi dirigido por André De Toth",
+   "depois": "e foi dirigida por André De Toth",
+   "motivo": "gênero"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "l/1",
+   "antes": "ela abordou a popularidade e status de \"importações italianas de Hollywood\" Sophia Loren, Gina Lollobrigida e Claudia Cardinale. A aparência dela deu a entender que ela era uma \"apelidada de Audrey Hepburn com apelo sexual\". Fora de sua carreira no cinema, Martinelli era membro da glitterati, casada com uma condecoração italiana,",
+   "depois": "ela chegou perto da popularidade e do prestígio das \"importações italianas\" de Hollywood: Sophia Loren, Gina Lollobrigida e Claudia Cardinale. Sua aparência lhe valeu o apelido de \"Audrey Hepburn com sex appeal\". Fora do cinema, Martinelli frequentava a alta roda internacional, foi casada com um conde italiano",
+   "motivo": "frases sem sentido (count = conde)"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "x/0/0",
+   "antes": "Se separaram em 1960, mas a anulação oficial foi seis anos depois.",
+   "depois": "Separaram-se em 1960, mas a anulação oficial só saiu seis anos depois.",
+   "motivo": "redação"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "x/0/0",
+   "antes": "Willy Rizzo, o fotógrafo do Paris Match e designer de móveis dos anos 1970.",
+   "depois": "Willy Rizzo, fotógrafo da Paris Match e, nos anos 1970, designer de móveis.",
+   "motivo": "redação"
+  },
+  {
+   "id": "elsa-martinelli",
+   "onde": "f/Cônjuge",
+   "antes": "Count Franco Mancinelli di San Vito",
+   "depois": "Conde Franco Mancinelli Scotti di San Vito",
+   "motivo": "inglês; nome como no texto"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "l/0",
+   "antes": "foi um pintor e impressor alemão",
+   "depois": "foi um pintor e gravador alemão",
+   "motivo": "printmaker = gravador"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "l/0",
+   "antes": "foi um dos primeiros pintores de pintura a óleo e aquarela do início do século XX a explorar a cor. Ele é conhecido por sua pincelada e escolha expressiva de cores.",
+   "depois": "foi um dos primeiros pintores a óleo e aquarelistas do início do século 20 a explorar a cor. É conhecido por suas pinceladas e pela escolha expressiva das cores.",
+   "motivo": "repetição; século"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "l/0",
+   "antes": "paisagens de tempestade vivas e brilhantes florais",
+   "depois": "paisagens de tempestade vívidas e flores brilhantes",
+   "motivo": "tradução"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "l/2",
+   "antes": "Mesmo que sua arte tenha sido incluída",
+   "depois": "Embora sua arte tenha sido incluída",
+   "motivo": "redação"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "x/0/0",
+   "antes": "Ele percebeu sua inadequação para a vida na fazenda, e que ele e seus três irmãos não eram de todo iguais.",
+   "depois": "Percebeu que não servia para a vida na fazenda e que era muito diferente de seus três irmãos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "x/1/0",
+   "antes": "que era popular neste momento.",
+   "depois": "que era popular naquela época.",
+   "motivo": "redação"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "x/1/0",
+   "antes": "o colecionador Gustav Schieller",
+   "depois": "o colecionador Gustav Schiefler",
+   "motivo": "grafia do nome (base)"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "x/1/0",
+   "antes": "ambos os quais defenderiam seu trabalho mais tarde na vida. Desde aquele ano, ele se nomeou em homenagem ao seu local de nascimento.",
+   "depois": "que mais tarde defenderiam seu trabalho. A partir desse ano, adotou o nome de sua terra natal.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "emil-nolde",
+   "onde": "f/Obras notáveis",
+   "antes": "(191112)",
+   "depois": "(1911–12)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "l/0",
+   "antes": "(né Courtet, 4 de janeiro de 1857 - 20 de janeiro de 1938) foi um caricaturista francês do Movimento Incoerente, cartunista e animador, chamado",
+   "depois": "(nascido Courtet; 4 de janeiro de 1857 - 20 de janeiro de 1938) foi um caricaturista, cartunista e animador francês, ligado ao movimento Incoerente, chamado",
+   "motivo": "francês; ordem"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "x/0/0",
+   "antes": "fazendo com que a família se mudasse de uma casa em Paris para outra.",
+   "depois": "o que obrigou a família a mudar várias vezes de casa em Paris.",
+   "motivo": "redação"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "x/1/0",
+   "antes": "e Émile vivia com sua mãe doente até sua morte em 1863.",
+   "depois": "e Émile viveu com a mãe doente até a morte dela, em 1863.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "x/1/0",
+   "antes": "na Ecole professionnelle de Pantin, um internato conhecido como Instituto Vaudron, após seu fundador.",
+   "depois": "na École professionnelle de Pantin, um internato conhecido como Instituto Vaudron, nome de seu fundador.",
+   "motivo": "tradução de 'after'"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "x/2/h",
+   "antes": "Fim dos hidropatas",
+   "depois": "Fim dos Hidropatas",
+   "motivo": "nome do grupo"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "x/2/0",
+   "antes": "Cohl casou em 12 de novembro de 1881, sua esposa o deixou para um autor. Ao mesmo tempo, André Gill foi internado no asilo mental de Charenton. Ele conseguiu se recuperar",
+   "depois": "Cohl casou-se em 12 de novembro de 1881; a esposa mais tarde o deixou por um escritor. Nessa mesma época, André Gill foi internado no asilo de alienados de Charenton. Gill conseguiu se recuperar",
+   "motivo": "redação; sujeito ambíguo"
+  },
+  {
+   "id": "emile-cohl",
+   "onde": "f/Cônjuge",
+   "antes": "Unknown spouse; Suzanne Delpy (junho de 1896)",
+   "depois": "Primeira esposa (nome desconhecido); Suzanne Delpy (junho de 1896)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "enid-markey",
+   "onde": "l/0",
+   "antes": "a companheira \"jungle\" de Tarzan e mais tarde sua esposa. Markey atuou como Jane duas vezes em 1918, fazendo uma aparição com Elmo Lincoln nos filmes Tarzan of The Apes e The Romance of Tarzan.",
+   "depois": "a companheira de Tarzan na selva e, mais tarde, sua esposa. Markey interpretou Jane duas vezes em 1918, contracenando com Elmo Lincoln nos filmes *Tarzan of the Apes* e *The Romance of Tarzan*.",
+   "motivo": "inglês solto; redação"
+  },
+  {
+   "id": "enid-markey",
+   "onde": "x/0/0",
+   "antes": "A educação dela veio no internato em Denver.",
+   "depois": "Estudou num internato em Denver.",
+   "motivo": "redação"
+  },
+  {
+   "id": "enid-markey",
+   "onde": "x/1/0",
+   "antes": "Markey casou com o executivo",
+   "depois": "Markey casou-se com o executivo",
+   "motivo": "regência"
+  },
+  {
+   "id": "environmental-art",
+   "onde": "l/0",
+   "antes": "A arte ambiental evoluiu para longe de preocupações formais, por exemplo, obras de terra monumentais usando a terra como material escultural, em direção a uma relação mais profunda",
+   "depois": "A arte ambiental afastou-se de preocupações formais (por exemplo, obras monumentais de land art, que usam a terra como material escultórico) em direção a uma relação mais profunda",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "environmental-art",
+   "onde": "l/0",
+   "antes": "Abordagens sociais e ecológicas integradas desenvolvidas como uma postura ética e restauradora surgiram na década de 1990.",
+   "depois": "Na década de 1990 surgiram abordagens sociais e ecológicas integradas, desenvolvidas como postura ética e restauradora.",
+   "motivo": "redação"
+  },
+  {
+   "id": "environmental-art",
+   "onde": "l/1",
+   "antes": "O conceito é melhor entendido em relação à arte histórica da terra e do campo evolutivo da arte ecológica. O campo é interdisciplinar no fato de que artistas ambientais abraçam idéias da ciência e da filosofia. A prática abrange a mídia tradicional, novas mídias e formas críticas de produção social. O trabalho abrange uma gama completa de condições paisagísticas/ambientais desde o rural, até o suburbano e urbano, bem como o industrial urbano/rural.",
+   "depois": "O conceito é mais bem entendido em relação à land art histórica e ao campo, ainda em evolução, da arte ecológica. O campo é interdisciplinar, pois os artistas ambientais acolhem ideias da ciência e da filosofia. A prática abrange meios tradicionais, novas mídias e formas críticas de produção social. As obras cobrem toda a gama de paisagens e ambientes, do rural ao suburbano e ao urbano, além das áreas industriais urbanas e rurais.",
+   "motivo": "tradução literal (land art)"
+  },
+  {
+   "id": "environmental-art",
+   "onde": "x/0/h",
+   "antes": "Desafiando as formas esculturais tradicionais",
+   "depois": "Desafio às formas escultóricas tradicionais",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "environmental-art",
+   "onde": "x/0/0",
+   "antes": "especialmente arte específica do local, arte da terra e arte povera - tendo surgido da crescente crítica de formas e práticas esculturais tradicionais",
+   "depois": "especialmente a arte site-specific, a land art e a arte povera -, tendo surgido da crescente crítica às formas e práticas escultóricas tradicionais",
+   "motivo": "termos da arte"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "l/0",
+   "antes": "antes de seu desaparecimento para a modernização. A maioria de suas fotografias foram publicadas pela primeira vez por Berenice Abbott após sua morte.",
+   "depois": "antes que desaparecessem com a modernização. A maioria de suas fotografias só foi publicada, pela primeira vez, por Berenice Abbott depois da morte dele.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "x/0/0",
+   "antes": "morreu pouco depois; ele era órfão aos sete anos.",
+   "depois": "morreu pouco depois; ele ficou órfão aos sete anos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "x/1/h",
+   "antes": "Mudar-se para Paris",
+   "depois": "Mudança para Paris",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "x/1/0",
+   "antes": "Attget mudou-se para Paris em 1878. Ele falhou no exame de admissão para a classe de atuação, mas foi admitido em sua segunda tentativa. Porque ele foi convocado para o serviço militar, ele podia assistir à aula apenas em meio período, e ele foi expulso da escola de teatro.",
+   "depois": "Atget mudou-se para Paris em 1878. Foi reprovado no exame de admissão ao curso de interpretação, mas foi aprovado na segunda tentativa. Como foi convocado para o serviço militar, só podia frequentar as aulas em meio período, e acabou expulso da escola de teatro.",
+   "motivo": "grafia do nome; redação"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "x/2/1",
+   "antes": "Este último o encomendou em 1906",
+   "depois": "Esta última o contratou em 1906",
+   "motivo": "concordância"
+  },
+  {
+   "id": "eugene-atget",
+   "onde": "x/3/h",
+   "antes": "Anos posteriores e herança criativa",
+   "depois": "Últimos anos e legado",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "l/0",
+   "antes": "Eugenie Besser (25 de dezembro de 1868 - 28 de maio de 1934) foi uma atriz franco-americana que estrelou filmes mudos e características do início da era do cinema de som, começando em 1910. Seu papel mais proeminente é o da mãe do personagem-título no primeiro filme de talkie, The Jazz Singer.",
+   "depois": "Eugenie Besserer (25 de dezembro de 1868 - 28 de maio de 1934) foi uma atriz franco-americana que atuou em filmes mudos e em longas-metragens do início do cinema sonoro, a partir de 1910. Seu papel mais conhecido é o da mãe do personagem-título do primeiro filme falado, *The Jazz Singer*.",
+   "motivo": "nome errado; tradução literal"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "x/0/0",
+   "antes": "A experiência teatral inicial de Besser veio",
+   "depois": "A experiência teatral inicial de Besserer veio",
+   "motivo": "nome"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "x/0/0",
+   "antes": "Quando jovem, ela desempenhou um papel juvenil com Maurice Barrymore. Ela se apresentou na Ópera Pike's em Portland, Oregon. Em outra temporada, Besser atuou",
+   "depois": "Quando jovem, fez um papel juvenil ao lado de Maurice Barrymore. Fez uma temporada na Pike's Opera House, em Portland, Oregon. Em outra temporada, Besserer atuou",
+   "motivo": "nome; tradução"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "x/1/0",
+   "antes": "Besser casou-se com",
+   "depois": "Besserer casou-se com",
+   "motivo": "nome"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "x/2/0",
+   "antes": "Em 29 de maio de 1934, Besser morreu em sua casa em Hollywood, aos 64 anos. Uma missa fúnebre foi realizada na Igreja de Santa Teresa, com um rosário no Mortuário Colonial dos Irmãos Edwards, Venice Boulevard, em Los Angeles.",
+   "depois": "Em maio de 1934, Besserer morreu em sua casa em Hollywood. Uma missa fúnebre foi celebrada na Igreja de Santa Teresa, e o terço foi rezado na funerária Edwards Brothers Colonial Mortuary, no Venice Boulevard, em Los Angeles.",
+   "motivo": "nome; a base se contradiz na data (28 ou 29) e idade (64 ou 65), retirei o detalhe conflitante"
+  },
+  {
+   "id": "eugenie-besserer",
+   "onde": "f/Morte",
+   "antes": "28 de maio de 1934 (aged 65)",
+   "depois": "28 de maio de 1934",
+   "motivo": "inglês; idade conflitante na base"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "l/0",
+   "antes": "Ela é uma das artistas que inaugurou o movimento",
+   "depois": "Ela é uma das artistas que inauguraram o movimento",
+   "motivo": "concordância"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "x/0/0",
+   "antes": "em uma família de judeus observadores",
+   "depois": "em uma família de judeus praticantes",
+   "motivo": "observant = praticante"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "x/0/0",
+   "antes": "Eles estavam a bordo de um dos últimos trens de transporte Kinder.",
+   "depois": "As duas estavam a bordo de um dos últimos trens do Kindertransport.",
+   "motivo": "nome próprio truncado"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "x/0/2",
+   "antes": "Sua morte aos 34 anos terminou uma carreira que se tornaria altamente influente, apesar de ter apenas uma década.",
+   "depois": "Sua morte aos 34 anos encerrou uma carreira de apenas uma década, que se revelaria altamente influente.",
+   "motivo": "redação"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "x/1/0",
+   "antes": "Ela desistiu apenas um ano depois. Quando Hesse tinha 18 anos, ela se internou na revista Seventeen.",
+   "depois": "Abandonou o curso apenas um ano depois. Aos 18 anos, Hesse fez estágio na revista Seventeen.",
+   "motivo": "interned = estagiou"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "x/1/0",
+   "antes": "Enquanto em Yale, Hesse estudou com Josef Albers e foi fortemente influenciado",
+   "depois": "Em Yale, Hesse estudou com Josef Albers e foi fortemente influenciada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "eva-hesse",
+   "onde": "f/Cônjuge",
+   "antes": "Tom Doyle (1961–66; divorced)",
+   "depois": "Tom Doyle (1961–66; divorciados)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "evalyn-knapp",
+   "onde": "l/0",
+   "antes": "Ela era uma atriz serial de filmes B na década de 1930. Ela era a irmã mais nova do líder da orquestra Orville Knapp.",
+   "depois": "Na década de 1930, atuou em seriados e filmes B. Era a irmã mais nova do líder de orquestra Orville Knapp.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "evalyn-knapp",
+   "onde": "x/0/0",
+   "antes": "ela foi a patrocinadora principal do corpo de cadetes da escola",
+   "depois": "ela foi a madrinha principal do corpo de cadetes da escola",
+   "motivo": "sponsor = madrinha"
+  },
+  {
+   "id": "evalyn-knapp",
+   "onde": "x/1/0",
+   "antes": "Ele foi o médico que a tratou por ferimentos resultantes da queda dela.",
+   "depois": "Ele foi o médico que a tratou dos ferimentos sofridos numa queda.",
+   "motivo": "referência a trecho ausente"
+  },
+  {
+   "id": "evalyn-knapp",
+   "onde": "x/2/0",
+   "antes": "cinco dias antes de seu 75o aniversário",
+   "depois": "cinco dias antes de seu 75º aniversário",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "evalyn-knapp",
+   "onde": "f/Cônjuge",
+   "antes": "(1934–1977; his death)",
+   "depois": "(1934–1977; morte dele)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "l/0",
+   "antes": "principalmente em filmes ocidentais.",
+   "depois": "principalmente em faroestes.",
+   "motivo": "westerns"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "x/0/0",
+   "antes": "Nascido em Douglas, Arizona, Finley, um equestre talentoso, começou como dublê no filme The Texas Rangers de 1936, interpretando o dublê da atriz Jean Parker,",
+   "depois": "Nascida em Douglas, Arizona, Finley, exímia amazona, começou como dublê no filme *The Texas Rangers*, de 1936, substituindo a atriz Jean Parker,",
+   "motivo": "gênero; tradução"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "x/0/0",
+   "antes": "e mais tarde no filme de 1939 The Light That Failed.",
+   "depois": "e mais tarde no filme *The Light That Failed*, de 1939.",
+   "motivo": "redação"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "x/0/0",
+   "antes": "na Arizona Frontier, lançado em 1940.",
+   "depois": "em *Arizona Frontier*, lançado em 1940.",
+   "motivo": "título"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "x/0/0",
+   "antes": "em Trail Riders, e em 1943",
+   "depois": "em *Trail Riders*, e em 1943",
+   "motivo": "título"
+  },
+  {
+   "id": "evelyn-finley",
+   "onde": "x/0/0",
+   "antes": "em Comandos Cowboy.",
+   "depois": "em *Cowboy Commandos*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "l/0",
+   "antes": "é enquadrada pela Patission Street, Panepistimiou Street e Alexandras Avenue.",
+   "depois": "é delimitada pela rua Patission, pela rua Panepistimiou e pela avenida Alexandras.",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "x/0/h",
+   "antes": "Funcionalidades",
+   "depois": "Características",
+   "motivo": "features = características"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "x/0/0",
+   "antes": "e Strefi Hill estão",
+   "depois": "e a colina de Strefi estão",
+   "motivo": "inglês"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "x/0/0",
+   "antes": "Localizado na praça Exarcheia é um dos mais antigos cinemas de verão de Atenas, chamado \"Vox\", bem como o edifício Antonopoulos apartamento, conhecido como o \"Edifício Azul\", por causa de sua cor original, que é um exemplo típico",
+   "depois": "Na praça Exarcheia ficam um dos mais antigos cinemas de verão de Atenas, o \"Vox\", e o edifício de apartamentos Antonopoulos, conhecido como \"Edifício Azul\" por causa de sua cor original, exemplo típico",
+   "motivo": "sintaxe quebrada"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "x/1/0",
+   "antes": "nos confins da cidade",
+   "depois": "nos limites da cidade",
+   "motivo": "redação"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "x/1/0",
+   "antes": "a revolta politécnica de Atenas de novembro de 1973",
+   "depois": "o levante da Politécnica de Atenas, em novembro de 1973",
+   "motivo": "nome do evento"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "f/Tipo",
+   "antes": "Vizinhança",
+   "depois": "Bairro",
+   "motivo": "neighbourhood = bairro"
+  },
+  {
+   "id": "fail-safe",
+   "onde": "l/0",
+   "antes": "É estrelado por um elenco, com Henry Fonda,",
+   "depois": "Tem um elenco coral, com Henry Fonda,",
+   "motivo": "ensemble cast"
+  },
+  {
+   "id": "fail-safe",
+   "onde": "l/1",
+   "antes": "antes que ele possa implantar um primeiro ataque nuclear.",
+   "depois": "antes que ele desfira um primeiro ataque nuclear.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "fail-safe",
+   "onde": "l/2",
+   "antes": "Foi uma decepção comercial, mas foi bem recebida pelos críticos.",
+   "depois": "Foi uma decepção comercial, mas bem recebido pela crítica.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "fail-safe",
+   "onde": "f/Produção",
+   "antes": "Sidney Lumet Charles H. Maguire Max E. Youngstein",
+   "depois": "Sidney Lumet, Charles H. Maguire, Max E. Youngstein",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/1",
+   "antes": "Viajantes entre Montanhas e Correntes, um grande pergaminho suspenso,",
+   "depois": "*Viajantes entre Montanhas e Riachos*, um grande rolo vertical,",
+   "motivo": "streams = riachos; hanging scroll"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/1",
+   "antes": "e uma pintura seminal da escola Northern Song. Estabelece um ideal na pintura monumental da paisagem para que os pintores posteriores retornassem uma e outra vez para inspiração. A perspectiva clássica chinesa de três aviões é evidente",
+   "depois": "e uma pintura seminal do período Song do Norte. Estabeleceu um ideal de pintura monumental de paisagem ao qual os pintores posteriores voltariam repetidas vezes em busca de inspiração. A perspectiva clássica chinesa de três planos é evidente",
+   "motivo": "planes = planos; inglês"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/1",
+   "antes": "Um trem de cavalo mal pode ser visto emergindo de uma madeira na base de um precipício imponente.",
+   "depois": "Mal se vê uma tropa de mulas saindo de um bosque ao pé de um precipício imponente.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/2",
+   "antes": "A historiadora Patricia Ebrey explica sua visão sobre a pintura que:",
+   "depois": "A historiadora Patricia Ebrey descreve assim a pintura:",
+   "motivo": "redação"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/3",
+   "antes": "...na terra, apresentado ao nível dos olhos, é executado em pinceladas nítidas e bem definidas. Pedras de jutting, arbustos duros, um trem de mula na estrada, e um templo na floresta no penhasco são todos vividamente retratados. Há uma ruptura adequada entre o primeiro plano e o alto pico central atrás, que é tratado como se fosse um pano de fundo, suspenso e encaixado em um slot atrás do primeiro plano. Há figuras humanas nesta cena, mas é fácil imaginá-las dominadas pela magnitude e mistério de seus arredores.",
+   "depois": "...o primeiro plano, apresentado à altura dos olhos, é executado em pinceladas nítidas e bem definidas. Rochas salientes, arbustos robustos, uma tropa de mulas na estrada e um templo no bosque do penhasco são todos retratados com vivacidade. Há uma ruptura clara entre o primeiro plano e o alto pico central ao fundo, tratado como se fosse um pano de fundo suspenso e encaixado atrás do primeiro plano. Há figuras humanas nesta cena, mas é fácil imaginá-las esmagadas pela magnitude e pelo mistério do ambiente.",
+   "motivo": "inglês solto; tradução literal"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "l/4",
+   "antes": "A obra-prima do fã Travellers Among Mountains and Streams tem uma assinatura perdida e meio escondida redescoberta apenas em 1958.",
+   "depois": "A obra-prima de Fan, *Viajantes entre Montanhas e Riachos*, tem uma assinatura perdida e meio escondida, só redescoberta em 1958.",
+   "motivo": "'do fã' = de Fan; inglês"
+  },
+  {
+   "id": "fan-kuan",
+   "onde": "f/Movimento",
+   "antes": "Estilo paisagem do norte",
+   "depois": "Estilo de paisagem do norte",
+   "motivo": "redação"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "l/0",
+   "antes": "exibem suas últimas coleções em desfiles de moda para compradores e a mídia que influencia as próximas tendências da moda para as estações atuais e próximas.",
+   "depois": "exibem suas coleções mais recentes em desfiles para compradores e para a imprensa, influenciando as tendências da moda da estação atual e das seguintes.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "l/1",
+   "antes": "em ordem cronológica, Nova York, Londres, Milão e Paris. A coleção das semanas de moda nestas capitais, acompanhadas por semanas de moda menores em outros lugares durante este período, são referidos como meses de moda.",
+   "depois": "em ordem cronológica: Nova York, Londres, Milão e Paris. O conjunto das semanas de moda nessas capitais, acompanhadas de semanas menores em outros lugares no mesmo período, é chamado de mês da moda.",
+   "motivo": "concordância; redação"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "l/2",
+   "antes": "O que começou como roupas de marketing em espaços públicos como pistas de corrida se transformou em eventos altamente divulgados em si mesmos. Na década de 2000, os temas da sustentabilidade começaram a surgir nas semanas de moda e se tornaram populares na próxima década.",
+   "depois": "O que começou como divulgação de roupas em espaços públicos, como hipódromos, transformou-se em eventos de grande repercussão por si sós. Na década de 2000, a sustentabilidade começou a aparecer como tema nas semanas de moda e ganhou força na década seguinte.",
+   "motivo": "tradução literal (racecourses)"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "l/2",
+   "antes": "no século XX.",
+   "depois": "no século 20.",
+   "motivo": "século"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "l/3",
+   "antes": "Semanas de moda nos últimos anos refletiram",
+   "depois": "Nos últimos anos, as semanas de moda refletiram",
+   "motivo": "redação"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "x/0/0",
+   "antes": "marcas como a Patagônia praticavam",
+   "depois": "marcas como a Patagonia praticavam",
+   "motivo": "nome da marca"
+  },
+  {
+   "id": "fashion-week",
+   "onde": "x/0/0",
+   "antes": "Os designers foram chamados para cortar o número total de coleções por ano em troca de roupas mais duráveis que prolongavam a vida útil e minimizavam o desperdício. Da mesma forma, os compradores foram encorajados a comprar menos peças duradouras.",
+   "depois": "Os estilistas foram chamados a reduzir o número de coleções por ano em favor de roupas mais duráveis, que tivessem vida útil maior e reduzissem o desperdício. Da mesma forma, os consumidores foram incentivados a comprar menos peças, e mais duradouras.",
+   "motivo": "sentido invertido; redação"
+  },
+  {
+   "id": "fear-2",
+   "onde": "x/0/0",
+   "antes": "um professor que tem uma margem como penhor, embora",
+   "depois": "um professor que também trabalha como penhorista, embora",
+   "motivo": "sideline as pawnbroker"
+  },
+  {
+   "id": "fear-2",
+   "onde": "x/0/0",
+   "antes": "mas anota detalhes no apartamento do professor, incluindo a caixa forte e o cofre de parede onde ele guarda seu dinheiro e um pesado pôquer de lareira.",
+   "depois": "mas repara em detalhes do apartamento do professor, como a caixa-forte e o cofre de parede onde ele guarda seu dinheiro, e um pesado atiçador de lareira.",
+   "motivo": "poker = atiçador"
+  },
+  {
+   "id": "fear-2",
+   "onde": "x/1/0",
+   "antes": "dão uma crítica positiva ao filme. \"Este filme de baixo orçamento não é nada puro Dostoiévski,",
+   "depois": "fazem uma avaliação positiva do filme: \"Este filme de baixo orçamento não é Dostoiévski puro,",
+   "motivo": "redação"
+  },
+  {
+   "id": "feminist-art-movement",
+   "onde": "l/0",
+   "antes": "que vê a escultura e a pintura como superiores ao trabalho feminino de artes e ofícios, como tecelagem, costura, acolchoamento e cerâmica. Mulheres artistas têm derrubado a visão tradicional, por exemplo, usando materiais não convencionais em esculturas suaves, novas técnicas como recheio, enforcamento e drapeamento, e para novos propósitos,",
+   "depois": "que vê a escultura e a pintura como superiores aos ofícios tradicionalmente tidos como trabalho feminino, como tecelagem, costura, acolchoado e cerâmica. Artistas mulheres vêm derrubando essa visão tradicional, por exemplo, usando materiais não convencionais em esculturas moles, novas técnicas como enchimento, suspensão e drapeado, e com novos propósitos,",
+   "motivo": "hanging = suspensão; soft sculpture"
+  },
+  {
+   "id": "feminist-art-movement",
+   "onde": "l/1",
+   "antes": "Tem sido chamado de \"o movimento internacional mais influente de qualquer durante o período pós-guerra.\"",
+   "depois": "Já foi chamado de \"o movimento internacional mais influente de todo o pós-guerra\".",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "l/0",
+   "antes": "Fireball 500 é um filme de 1966, misturado com o gênero de filme de festa de praia.",
+   "depois": "Fireball 500 é um filme de 1966 que mistura elementos do gênero dos filmes de festa na praia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "l/0",
+   "antes": "um piloto de carros de ações forçado a correr no moonshine.",
+   "depois": "um piloto de stock car obrigado a transportar bebida clandestina (moonshine).",
+   "motivo": "stock car; run moonshine"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "x/0/0",
+   "antes": "Corredor de stock \"Fireball\" Dave Owens da Califórnia vai correr em Spartanburg,",
+   "depois": "O piloto de stock car Dave \"Fireball\" Owens, da Califórnia, vai correr em Spartanburg,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "x/1/h",
+   "antes": "Atirando",
+   "depois": "Filmagens",
+   "motivo": "shooting = filmagens"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "x/1/0",
+   "antes": "(No mesmo mês, AIP começou",
+   "depois": "(No mesmo mês, a AIP começou",
+   "motivo": "artigo"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "f/Produção",
+   "antes": "James H. Nicholson Samuel Z. Arkoff Burt Topper",
+   "depois": "James H. Nicholson, Samuel Z. Arkoff, Burt Topper",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "fireball-500",
+   "onde": "f/Elenco",
+   "antes": "Frankie Avalon Annette Funicello Fabian Chill Wills Harvey Lembeck Julie Parrish",
+   "depois": "Frankie Avalon, Annette Funicello, Fabian, Chill Wills, Harvey Lembeck, Julie Parrish",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "l/0",
+   "antes": "uma guerra entre Messenia e Esparta. Começou em 743 a.C. e terminou em 724 a.C., de acordo com as datas dadas por Pausanias.",
+   "depois": "uma guerra entre a Messênia e Esparta. Começou em 743 a.C. e terminou em 724 a.C., segundo as datas dadas por Pausânias.",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "l/1",
+   "antes": "Ambos os lados utilizaram um incidente explosivo para resolver a rivalidade pela guerra em grande escala. A guerra foi prolongada em 20 anos. O resultado foi uma vitória espartano. Messenia foi despovoada pela emigração dos Aqueus para outros estados. Aqueles que não emigraram foram reduzidos socialmente a helots, ou servos.",
+   "depois": "Os dois lados aproveitaram um incidente explosivo para resolver a rivalidade numa guerra em grande escala. A guerra se arrastou por 20 anos. O resultado foi uma vitória espartana. A Messênia foi despovoada pela emigração dos aqueus para outros Estados. Os que não emigraram foram rebaixados socialmente a hilotas, ou servos.",
+   "motivo": "concordância; nomes em português"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "l/1",
+   "antes": "em 370 a.C..",
+   "depois": "em 370 a.C.",
+   "motivo": "ponto duplo"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "x/0/0",
+   "antes": "Pausanias diz que a campanha de abertura foi um ataque surpresa a Ampheia por uma força espartano comandado por Alcmenes, Agiad rei de Esparta, no segundo ano da 9a Olimpíada. O fim da guerra foi o abandono do Monte Ithome no primeiro ano da 14a Olimpíada. O tempo da guerra é tão claramente fixado",
+   "depois": "Pausânias diz que a campanha de abertura foi um ataque surpresa a Anfeia por uma força espartana comandada por Alcmenes, rei ágida de Esparta, no segundo ano da 9ª Olimpíada. O fim da guerra foi o abandono do monte Itome, no primeiro ano da 14ª Olimpíada. A época da guerra está tão claramente fixada",
+   "motivo": "concordância; inglês; nomes"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "x/0/0",
+   "antes": "muitas vezes datados por ele.",
+   "depois": "muitas vezes datados por ela.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "x/0/0",
+   "antes": "Pausanias evidentemente teve acesso",
+   "depois": "Pausânias evidentemente teve acesso",
+   "motivo": "nome"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "x/0/0",
+   "antes": "mas Pausanias dá uma avaliação de suas duas fontes principais, o poema épico de Rianos de Bene para a primeira metade e a história em prosa de Myron de Priene",
+   "depois": "mas Pausânias avalia suas duas fontes principais: o poema épico de Riano de Bene, para a primeira metade, e a história em prosa de Míron de Priene",
+   "motivo": "nomes em português"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "x/0/0",
+   "antes": "Nada sobrevive agora das fontes, exceto fragmentos.",
+   "depois": "Dessas fontes, restam hoje apenas fragmentos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "f/Local",
+   "antes": "Messenia",
+   "depois": "Messênia",
+   "motivo": "grafia"
+  },
+  {
+   "id": "first-messenian-war",
+   "onde": "f/Data",
+   "antes": "743 BC – 724 BC",
+   "depois": "743 a.C. – 724 a.C.",
+   "motivo": "BC"
+  },
+  {
+   "id": "flame-of-the-islands",
+   "onde": "x/0/0",
+   "antes": "Rosalind Dee (DeCarlo)",
+   "depois": "Rosalind Dee (De Carlo)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "flame-of-the-islands",
+   "onde": "x/0/0",
+   "antes": "Há rumores de que ela é amante de Carlton Hammond, ele é um homem mais velho e rico, que morre de um ataque cardíaco. Evelyn Hammond, sua esposa e uma inválida, a vê no funeral.",
+   "depois": "Dizem que ela é amante de Carlton Hammond, um homem mais velho e rico, que morre de ataque cardíaco. Evelyn Hammond, a esposa inválida dele, a vê no funeral.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "flame-of-the-islands",
+   "onde": "x/0/1",
+   "antes": "ela vai jantar com a amiga Wade Evans (Zachary Scott).",
+   "depois": "ela vai jantar com o amigo Wade Evans (Zachary Scott).",
+   "motivo": "gênero"
+  },
+  {
+   "id": "flame-of-the-islands",
+   "onde": "x/0/1",
+   "antes": "Rosalind está intrigada com as descrições coloridas de Cyril de um clube de elite, alta sociedade e cassino à beira-mar, então ela pergunta sobre os planos de Cyril com Wade.",
+   "depois": "Intrigada com as descrições vivas que Cyril faz de um clube de elite, com cassino à beira-mar e frequentado pela alta sociedade, Rosalind pergunta a Wade sobre os planos de Cyril.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flame-of-the-islands",
+   "onde": "f/Elenco",
+   "antes": "Yvonne De Carlo Howard Duff Zachary Scott",
+   "depois": "Yvonne De Carlo, Howard Duff, Zachary Scott",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "l/0",
+   "antes": "Os críticos concordaram que Presley fez uma de suas melhores atuações como o \"Pacer Burton\", de sangue misto, um papel dramático. O filme foi dirigido por Don Siegel e tinha um título de trabalho de Estrela Negra.",
+   "depois": "Os críticos concordaram que Presley teve uma de suas melhores atuações no papel dramático de Pacer Burton, um mestiço. O filme foi dirigido por Don Siegel e teve como título provisório *Black Star*.",
+   "motivo": "redação; título de trabalho traduzido literalmente"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "l/1",
+   "antes": "O filme alcançou o número 12 nas paradas de bilheteria.",
+   "depois": "O filme chegou ao 12º lugar nas paradas de bilheteria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "x/0/0",
+   "antes": "DesenvolvimentoãO filme foi baseado",
+   "depois": "O filme foi baseado",
+   "motivo": "lixo"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "x/1/h",
+   "antes": "Atirando",
+   "depois": "Filmagens",
+   "motivo": "shooting = filmagens"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "f/Elenco",
+   "antes": "Elvis Presley Barbara Eden Dolores del Río Steve Forrest John McIntire",
+   "depois": "Elvis Presley, Barbara Eden, Dolores del Río, Steve Forrest, John McIntire",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "f/Música",
+   "antes": "Cyril J. Mockridge and Elvis Presley",
+   "depois": "Cyril J. Mockridge e Elvis Presley",
+   "motivo": "inglês"
+  },
+  {
+   "id": "flight-nurse",
+   "onde": "l/0",
+   "antes": "Enfermeira de Voo (também conhecida como Anjos Assumir e Anjos sobre a Coréia) é um filme de guerra de drama americano de 1953",
+   "depois": "Flight Nurse (também conhecido como *Angels Take Over* e *Angels over Korea*) é um drama de guerra americano de 1953",
+   "motivo": "títulos traduzidos literalmente (base)"
+  },
+  {
+   "id": "flight-nurse",
+   "onde": "x/0/1",
+   "antes": "\"as enfermeiras de vôo nunca pegam seus homens\". A enfermeira chefe, a capitã Martha Ackerman, envia-os em suas várias tarefas. Polly é levada para um avião de transporte C-47 para se encontrar com o técnico médico Sargento Frank Swan e pilotos Capitãos Bill Eaton e Tommy Metcalf.",
+   "depois": "\"as enfermeiras de voo nunca ficam com seus homens\". A enfermeira-chefe, capitã Martha Ackerman, envia-as para suas diversas tarefas. Polly é levada a um avião de transporte C-47, onde encontra o técnico de saúde sargento Frank Swan e os pilotos, capitães Bill Eaton e Tommy Metcalf.",
+   "motivo": "gênero; plural; ortografia"
+  },
+  {
+   "id": "flight-nurse",
+   "onde": "x/1/0",
+   "antes": "O avião visto na Flight Nurse incluiu o Douglas",
+   "depois": "Os aviões vistos em *Flight Nurse* incluíram o Douglas",
+   "motivo": "concordância"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/0/0",
+   "antes": "nasceu de George Gleistein e Maude Kern em Chicago, onde cresceu antes de se mudar para Los Angeles com 14 anos (c. 1918) com seu irmão e mãe na esperança de descobrir uma carreira na indústria cinematográfica.",
+   "depois": "nasceu em Chicago, filha de George Gleistein e Maude Kern, e ali cresceu antes de se mudar para Los Angeles aos 14 anos (c. 1918) com o irmão e a mãe, na esperança de seguir carreira no cinema.",
+   "motivo": "regência; redação"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/0/0",
+   "antes": "apareceram juntos no filme, em The Lucky Dog (1921).",
+   "depois": "apareceram juntos num filme, *The Lucky Dog* (1921).",
+   "motivo": "redação"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/0/0",
+   "antes": "ela trabalhou para a Al Christie e Fox Studios",
+   "depois": "ela trabalhou para Al Christie e para os estúdios Fox",
+   "motivo": "redação"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e casamentos.",
+   "depois": "Vida pessoal e casamentos",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/1/0",
+   "antes": "ela se casou com o empresário Ashton Dearholt e deu a ele dois filhos, Lee e Caryl Lee.",
+   "depois": "ela se casou com o empresário Ashton Dearholt, com quem teve dois filhos, Lee e Caryl Lee.",
+   "motivo": "redação"
+  },
+  {
+   "id": "florence-gilbert",
+   "onde": "x/1/1",
+   "antes": " com a co-estrela Ula Holt no reboque e insistiu que Holt pudesse viver na casa de Dearholt.",
+   "depois": ", trazendo a reboque a colega de elenco Ula Holt, e insistiu que Holt morasse na casa dos Dearholt.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "l/0",
+   "antes": "dirigido pelo ex-representante de Chaplin, Billy West,",
+   "depois": "dirigido por Billy West, ex-imitador de Chaplin,",
+   "motivo": "impersonator = imitador"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "l/0",
+   "antes": "O filme é o primeiro da equipe no gênero de filme espião.",
+   "depois": "É o primeiro filme do grupo no gênero de espionagem.",
+   "motivo": "redação"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "x/0/0",
+   "antes": "embora ele leve a gangue a trabalhar em seu jalopy. Uma vez na companhia de aviação, ele passa o tempo flertando com uma enfermeira de vôo",
+   "depois": "embora leve a turma ao trabalho em seu calhambeque. Na companhia de aviação, passa o tempo flertando com uma enfermeira de voo",
+   "motivo": "inglês; ortografia"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "x/1/0",
+   "antes": "O título do filme era Air Devils.",
+   "depois": "O título provisório do filme era *Air Devils*.",
+   "motivo": "working title"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "f/Direção",
+   "antes": "Billy West (as William West)",
+   "depois": "Billy West (como William West)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "flying-wild",
+   "onde": "f/Música",
+   "antes": "Johnny Lange Lew Porter",
+   "depois": "Johnny Lange, Lew Porter",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "exarcheia",
+   "onde": "l/0",
+   "antes": "um empresário do século XIX chamado Exarchos",
+   "depois": "um empresário do século 19 chamado Exarchos",
+   "motivo": "século"
+  },
+  {
+   "id": "flaming-star",
+   "onde": "l/2",
+   "antes": "foi nomeada Flaming Star Avenue após o filme.",
+   "depois": "recebeu o nome de Flaming Star Avenue em homenagem ao filme.",
+   "motivo": "tradução de 'after'"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "faroeste-b",
+   "tipo": "assunto errado",
+   "motivo": "Título 'Faroeste B', mas o texto é o artigo 'B movies (Hollywood Golden Age)' sobre filmes B em geral; além disso a tradução está muito ruim ('duplo recurso', 'característica', 'fotos', 'jogar', 'roupas ainda menores', 'Realart Studio' solto no meio). Decidir: retitular como 'Filme B (Era de Ouro de Hollywood)' e retraduzir, ou trocar pelo artigo B Western."
+  }
+ ],
+ "lidos": [
+  "eileen-sedgwick",
+  "elsa-martinelli",
+  "emil-nolde",
+  "emile-cohl",
+  "enid-markey",
+  "environmental-art",
+  "eugene-atget",
+  "eugenie-besserer",
+  "eva-hesse",
+  "evalyn-knapp",
+  "evelyn-finley",
+  "exarcheia",
+  "fail-safe",
+  "fan-kuan",
+  "faroeste-b",
+  "fashion-week",
+  "fear-2",
+  "feminist-art-movement",
+  "fireball-500",
+  "first-messenian-war",
+  "flame-of-the-islands",
+  "flaming-star",
+  "flight-nurse",
+  "florence-gilbert",
+  "flying-wild"
+ ]
+}

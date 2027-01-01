@@ -1,0 +1,921 @@
+{
+ "edicoes": [
+  {
+   "id": "lilli-palmer",
+   "onde": "l/0",
+   "antes": "1914 27 de janeiro",
+   "depois": "1914 – 27 de janeiro",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "lilli-palmer",
+   "onde": "l/0",
+   "antes": "por sua performance em",
+   "depois": "por sua atuação em",
+   "motivo": "anglicismo"
+  },
+  {
+   "id": "lilli-palmer",
+   "onde": "l/1",
+   "antes": "a comédia O Prazer de Sua Companhia (1961), o filme de terror espanhol A Casa que Gritou (1969), e na minissérie",
+   "depois": "a comédia *The Pleasure of His Company* (1961), o filme de terror espanhol *La residencia* (1969) e a minissérie",
+   "motivo": "títulos traduzidos literalmente; regência"
+  },
+  {
+   "id": "lilli-palmer",
+   "onde": "l/1",
+   "antes": "ganhou a Copa Volpi, e a Deutscher Filmpreis três vezes.",
+   "depois": "ganhou a Copa Volpi e, três vezes, o Deutscher Filmpreis.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lilli-palmer",
+   "onde": "x/1/0",
+   "antes": "Ela sobreviveu ao marido, filho, irmãs e seu ex-marido.",
+   "depois": "Deixou o marido, o filho, as irmãs e o ex-marido.",
+   "motivo": "\"was survived by\" traduzido ao contrário"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/0",
+   "antes": "(em latim: Limes Germanic border), ou \"Limes Germanic\", é",
+   "depois": "(em latim, \"fronteira germânica\") é",
+   "motivo": "lixo de tradução"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/0",
+   "antes": "de cerca de 83 d.C. a 260 d.C.. A fronteira usava um limite natural, como um rio ou tipicamente um banco de terra e vala com uma paliçada de madeira e torres de vigia em intervalos, e um sistema de fortes ligados foi construído atrás deles.",
+   "depois": "de cerca de 83 a 260 d.C. A fronteira aproveitava um limite natural, como um rio, ou, mais comumente, um aterro e um fosso com uma paliçada de madeira e torres de vigia a intervalos; atrás dela foi construído um sistema de fortes interligados.",
+   "motivo": "redação e ponto duplo"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/1",
+   "antes": "O caminho das limas mudou",
+   "depois": "O traçado do limes mudou",
+   "motivo": "\"limas\" absurdo"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/1",
+   "antes": "da saída do Mar do Norte do Reno até",
+   "depois": "da foz do Reno, no Mar do Norte, até",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/2",
+   "antes": "O Limes Germanicus foi dividido em: * O Limes Germânico Inferior, que se estendia do Mar do Norte em Katwijk, na Holanda, ao longo dos principais ramos do Baixo Reno (atual Oude Rijn, Leidse Rijn, Kromme Rijn, Nederrijn) * O Limes Germânico Superior começou do Reno em Rheinbrohl (Neurch-Ostrito) e atravessou as montanhas de Taunus até o rio Main (Neuwied).",
+   "depois": "O Limes Germanicus dividia-se em: o Limes Germânico Inferior, que se estendia do Mar do Norte, em Katwijk, nos Países Baixos, ao longo dos principais braços do Baixo Reno (atuais Oude Rijn, Leidse Rijn, Kromme Rijn e Nederrijn); o Limes Germânico Superior, que partia do Reno em Rheinbrohl (distrito de Neuwied) e atravessava os montes Taunus até o rio Main (a leste de Hanau), seguia pelo Main até Miltenberg e ia de Osterburken para o sul, até Lorch, em linha quase reta de mais de 70 km; e o Limes Rético, que se estendia de Lorch para o leste até Eining (perto de Kelheim), no Danúbio.",
+   "motivo": "lista despejada, lixo \"(Neurch-Ostrito)\" e trecho cortado; conforme a base"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/3",
+   "antes": "O comprimento total foi. Incluiu pelo menos",
+   "depois": "O comprimento total era de 568 km. Incluía pelo menos",
+   "motivo": "frase cortada; número da base"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/3",
+   "antes": "e o fluxo principal do Danúbio",
+   "depois": "e o curso principal do Danúbio",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/3",
+   "antes": "sem a necessidade de transporte de água",
+   "depois": "sem necessidade de transporte fluvial",
+   "motivo": "redação"
+  },
+  {
+   "id": "limes-germanicus",
+   "onde": "l/3",
+   "antes": "vias navegáveis, fords, estradas",
+   "depois": "vias navegáveis, vaus, estradas",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/0",
+   "antes": "O limitenei (latim, também chamado de ripenses), significando",
+   "depois": "Os limitanei (em latim; também chamados ripenses), nomes que significam",
+   "motivo": "grafia e concordância"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/0",
+   "antes": "(da palavra latina limas significa fronteira)",
+   "depois": "(do latim limes, fronteira)",
+   "motivo": "\"limas\" errado"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/0",
+   "antes": "foram uma parte importante do final do exército romano e do início",
+   "depois": "foram parte importante do exército romano tardio e do início",
+   "motivo": "redação"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/0",
+   "antes": "Os limites, ao contrário dos comitatenses, palatīni e scholae, guarneceram fortificações ao longo das fronteiras do Império Romano e normalmente não eram esperados para lutar longe de suas fortificações.",
+   "depois": "Os limitanei, ao contrário dos comitatenses, palatini e scholae, guarneciam fortificações ao longo das fronteiras do Império Romano, e em geral não se esperava que lutassem longe delas.",
+   "motivo": "\"limites\" por limitanei; redação"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/1",
+   "antes": "Os limitanos eram de status inferior e de menor remuneração do que os comitanteses e palatīnī, e a distinção de papel e status entre scholae, palatini, comitatenses e limitanos substituíra em grande parte o mais antigo entre pretorianos, legionários e auxiliares. Os limites e palatini incluíam",
+   "depois": "Os limitanei tinham status e soldo inferiores aos dos comitatenses e palatini, e a distinção de papel e status entre scholae, palatini, comitatenses e limitanei substituíra em grande parte a distinção mais antiga entre pretorianos, legionários e auxiliares. Tanto os limitanei quanto os palatini incluíam",
+   "motivo": "nomes deformados; frase sem sentido; conforme a base"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/2",
+   "antes": "no século III ou 4 e seu desaparecimento no século VI ou 7.",
+   "depois": "no século III ou IV e seu desaparecimento no século VI ou VII.",
+   "motivo": "séculos em romanos"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/2",
+   "antes": "flotilhas de rio, mas depois do século V eles eram soldados de meio período",
+   "depois": "flotilhas fluviais, mas depois do século V passaram a ser soldados de tempo parcial",
+   "motivo": "redação"
+  },
+  {
+   "id": "limitanei",
+   "onde": "l/3",
+   "antes": "eles operavam como guardas de fronteira e policiais alfandegários e para evitar ataques em pequena escala. Eles podem ter expulsado ataques de média escala sem o apoio dos exércitos de campo. Edward Luttwak viu seu papel como um papel fundamental em uma estratégia de defesa em profundidade em combinação com os exércitos de campo provinciais.",
+   "depois": "eles atuavam como guardas de fronteira e fiscais alfandegários e impediam ataques de pequena escala. Podem ter repelido ataques de média escala sem o apoio dos exércitos de campanha. Edward Luttwak via neles uma peça fundamental de uma estratégia de defesa em profundidade, em conjunto com os exércitos de campanha provinciais.",
+   "motivo": "redação truncada"
+  },
+  {
+   "id": "little-annie-rooney",
+   "onde": "l/0",
+   "antes": "é um filme de comédia e drama mudo americano de 1925",
+   "depois": "é uma comédia dramática muda americana de 1925",
+   "motivo": "redação"
+  },
+  {
+   "id": "little-annie-rooney",
+   "onde": "l/0",
+   "antes": "uma das atrizes mais bem sucedidas da era silenciosa, era mais conhecida ao longo de sua carreira por seus retratos icônicos de garotas sem dinheiro. Depois de gerar apenas modesta receita de bilheteria interpretando adultos em seus dois filmes anteriores, Pickford escreveu e produziu Little Annie Rooney para atender ao público de cinema mudo. Embora ela tivesse 33 anos, Pickford interpretou o papel principal, uma garota irlandesa que vivia nas favelas de Nova York.",
+   "depois": "uma das atrizes mais bem-sucedidas da era do cinema mudo, foi conhecida ao longo de toda a carreira por suas interpretações de meninas pobres. Depois de obter bilheteria apenas modesta interpretando mulheres adultas em seus dois filmes anteriores, Pickford escreveu e produziu Little Annie Rooney para agradar a seu público. Aos 33 anos, interpretou a protagonista, uma menina irlandesa que vivia nos cortiços de Nova York.",
+   "motivo": "\"era silenciosa\"; redação"
+  },
+  {
+   "id": "little-annie-rooney",
+   "onde": "l/1",
+   "antes": "Restaurada pela Academia de Artes e Ciências Cinematográficas em 2014, a pequena Annie Rooney é lembrada hoje",
+   "depois": "Restaurado pela Academia de Artes e Ciências Cinematográficas em 2014, Little Annie Rooney é lembrado hoje",
+   "motivo": "título traduzido no meio da frase; concordância"
+  },
+  {
+   "id": "little-annie-rooney",
+   "onde": "x/0/0",
+   "antes": "Annie Rooney é uma jovem que passa os dias causando estragos nos tenentes com uma gangue de crianças e sua gangue rival, os Kid Kellys.",
+   "depois": "Annie Rooney é uma menina que passa os dias aprontando nos cortiços com uma turma de crianças e com a turma rival, os Kid Kellys.",
+   "motivo": "\"tenentes\" por tenements (cortiços)"
+  },
+  {
+   "id": "little-annie-rooney",
+   "onde": "f/Idioma",
+   "antes": "Silencio (Intertítulos em inglês)",
+   "depois": "Mudo (intertítulos em inglês)",
+   "motivo": "ficha"
+  },
+  {
+   "id": "lloyd-whitlock",
+   "onde": "l/0",
+   "antes": "começou a trabalhar durante a era silenciosa de Hollywood. Nascido em 1891, ele apareceu",
+   "depois": "começou a trabalhar na era do cinema mudo de Hollywood. Apareceu",
+   "motivo": "\"era silenciosa\"; repetição"
+  },
+  {
+   "id": "lloyd-whitlock",
+   "onde": "l/0",
+   "antes": "ele ficou conhecido por fazer grandes filmes no oeste.",
+   "depois": "ficou conhecido por seus papéis em faroestes.",
+   "motivo": "tradução absurda"
+  },
+  {
+   "id": "lloyd-whitlock",
+   "onde": "x/0/0",
+   "antes": "fez a transição para os talkies",
+   "depois": "fez a transição para o cinema falado",
+   "motivo": "inglês esquecido"
+  },
+  {
+   "id": "lloyd-whitlock",
+   "onde": "x/0/0",
+   "antes": "O casal tinha uma filha juntos.",
+   "depois": "O casal teve uma filha.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lois-collier",
+   "onde": "x/0/0",
+   "antes": "Chaperoneada pela avó, ela visitou Hollywood quando tinha 15 anos, mais tarde se descrevendo como \"esforçada em filmes\" na época.",
+   "depois": "Acompanhada pela avó, visitou Hollywood aos 15 anos; mais tarde, disse que na época era \"fascinada pelo cinema\".",
+   "motivo": "anglicismo; tradução sem sentido"
+  },
+  {
+   "id": "lois-collier",
+   "onde": "x/1/h",
+   "antes": "Filme",
+   "depois": "Cinema",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "lois-collier",
+   "onde": "x/1/0",
+   "antes": "A carreira de Collier começou como modelo na comédia romântica Women Must Dress de 1935. De 1940 a 1949, sua carreira seria ativa e um pouco bem sucedida, com ela desempenhando papéis principalmente heroína em filmes B.",
+   "depois": "A carreira de Collier começou com o papel de uma modelo na comédia romântica Women Must Dress (1935). De 1940 a 1949, teve uma carreira ativa e razoavelmente bem-sucedida, sobretudo em papéis de mocinha em filmes B.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lois-collier",
+   "onde": "x/1/0",
+   "antes": "ao lado de estrelas ocidentais Bob Steele",
+   "depois": "ao lado dos astros de faroeste Bob Steele",
+   "motivo": "\"estrelas ocidentais\""
+  },
+  {
+   "id": "lois-collier",
+   "onde": "x/1/0",
+   "antes": "The Flying Disc Man de Marte.",
+   "depois": "Flying Disc Man from Mars.",
+   "motivo": "título metade traduzido"
+  },
+  {
+   "id": "lois-collier",
+   "onde": "f/Conhecido por",
+   "antes": "Uma noite em Casablanca, Caçadores da Cordilheira, Os Plainsmen Fantasmas, Boston Blackie",
+   "depois": "Uma Noite em Casablanca, The Phantom Plainsmen, Boston Blackie",
+   "motivo": "títulos traduzidos literalmente; corta o não identificado"
+  },
+  {
+   "id": "lois-hall",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana e, mais conhecida como Lois Willows após seu casamento, um membro ativo das comunidades da Fé Bahá'í da Califórnia e Havaí.",
+   "depois": "foi uma atriz americana e, já conhecida como Lois Willows depois do casamento, membro ativo das comunidades da Fé Bahá'í da Califórnia e do Havaí.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lois-hall",
+   "onde": "x/0/0",
+   "antes": "Ela cresceu inicialmente em Pengilly, Minnesota, onde ele trabalhava como vendedora de telhas. Inicialmente, o pai dela se mudou para Long Beach, Califórnia, onde trabalhou como corretor de imóveis por volta de 1935-40, e então toda a família se mudou para lá na infância de Hall e passou a frequentar a Woodrow Wilson High School como era chamado então. Foi também onde uma professora de arte a conectou com a chance de trabalhar em set design e foi conectada com a Pasadena Playhouse, que era sua entrada no teatro e vendo atores.",
+   "depois": "Cresceu primeiro em Pengilly, Minnesota, onde o pai trabalhava como vendedor de telhas. Depois, o pai mudou-se para Long Beach, na Califórnia, onde trabalhou como corretor de imóveis por volta de 1935–1940; em seguida, toda a família foi para lá, e Hall passou a frequentar a Woodrow Wilson High School, como a escola se chamava então. Foi lá que uma professora de artes lhe deu a oportunidade de trabalhar com cenografia e a pôs em contato com a Pasadena Playhouse, sua porta de entrada no teatro.",
+   "motivo": "gênero trocado; frases sem sentido"
+  },
+  {
+   "id": "lois-hall",
+   "onde": "x/1/0",
+   "antes": "Ela era membro da Fé Bahá'í e serviu em uma variedade de capacidades em mais de quarenta anos. O endereço dos pais dela em 1950 era visível hospedando reuniões bahá'ís ocasionais do verão de 1948, embora Hall estivesse morando em Los Angeles em 1950. Hall era visível dando palestras sobre a religião em 1951. Em 1953, Hall casou com Maurice Sheppard \"Maury\" Willows Jr., ex-chefe de polícia estadual Robert B. Powers representou a Assembléia Espiritual Bahá'í de Los Angeles por realizar o serviço. Em 1957, o casal sediou o casamento bahá'í de Lisa Montell em sua casa em Benedict Canyon, Los Angeles. Por volta de 1960, o casal era visível no Havaí promovendo a religião e a vida. Em 1961, eles participaram da convenção nacional bahá'í para os EUA em Chicago, e também participaram do primeiro Congresso Mundial Bahá'í, que foi realizado em Londres em 1963. Em 1964, eles serviram na assembléia espiritual de Honolulu. De 1968 em diante, Maurice e o casal foram vistos no sul da Califórnia novamente, onde ela teve alguns trabalhos de atuação. Em 1984, o casal deu uma sessão de aulas na Escola Bahá'í Bosch. Na década de 1990, Hall era conhecido como um secretário de longa data da Assembléia Espiritual Local dos Bahá'ís de Los Angeles. Ela também trabalhou com o Conselho de Relações Humanas da cidade de Los Angeles, planejando eventos transculturais e ajudando a organizar aulas de tutoria e enriquecimento pós-escolar para jovens em risco. Em 1994, os bahá'ís da área de Los Angeles deram a eles uma festa em reconhecimento de seus muitos anos de serviço. A maneira como eles lidavam com suas reuniões informais para introduzir a religião às pessoas em suas casas no Havaí e na Califórnia foi elogiada por muitos indivíduos, incluindo a juíza Dorothy Wright Nelson e seu marido, e pela Casa Universal de Justiça, a instituição eleita que governa a comunidade bahá'í em todo o mundo.",
+   "depois": "Ela era membro da Fé Bahá'í e exerceu diversas funções ao longo de mais de quarenta anos. A partir do verão de 1948, a casa dos pais dela recebia reuniões bahá'ís ocasionais, embora em 1950 Hall já morasse em Los Angeles. Em 1951, Hall dava palestras sobre a religião. Em 1953, casou-se com Maurice Sheppard \"Maury\" Willows Jr.; o ex-chefe da polícia estadual Robert B. Powers representou a Assembleia Espiritual Bahá'í de Los Angeles na cerimônia. Em 1957, o casal sediou o casamento bahá'í de Lisa Montell em sua casa em Benedict Canyon, Los Angeles. Por volta de 1960, o casal estava no Havaí, divulgando a religião. Em 1961, participaram da convenção nacional bahá'í dos EUA, em Chicago, e também do primeiro Congresso Mundial Bahá'í, realizado em Londres em 1963. Em 1964, serviram na assembleia espiritual de Honolulu. De 1968 em diante, o casal voltou ao sul da Califórnia, onde ela teve alguns trabalhos como atriz. Em 1984, o casal deu uma série de aulas na Escola Bahá'í Bosch. Na década de 1990, Hall era conhecida como secretária de longa data da Assembleia Espiritual Local dos Bahá'ís de Los Angeles. Ela também trabalhou com o Conselho de Relações Humanas da cidade de Los Angeles, planejando eventos interculturais e ajudando a organizar aulas de reforço e atividades extracurriculares para jovens em situação de risco. Em 1994, os bahá'ís da região de Los Angeles ofereceram ao casal uma festa em reconhecimento a seus muitos anos de serviço. A forma como conduziam reuniões informais para apresentar a religião em suas casas no Havaí e na Califórnia foi elogiada por muitas pessoas, entre elas a juíza Dorothy Wright Nelson e seu marido, e pela Casa Universal de Justiça, a instituição eleita que governa a comunidade bahá'í em todo o mundo.",
+   "motivo": "frases sem sentido (\"era visível\"), gênero trocado, \"Maurice e o casal\", ortografia"
+  },
+  {
+   "id": "lois-january",
+   "onde": "x/0/0",
+   "antes": "ela foi induzida a fazer show business pela mãe nascida no Texas, Lucile Clara (Buck), a quem Lois descreveu como \"aborrecida\".",
+   "depois": "foi levada ao mundo do espetáculo pela mãe, a texana Lucile Clara (Buck).",
+   "motivo": "anglicismo; citação sem sentido cortada"
+  },
+  {
+   "id": "lois-january",
+   "onde": "x/0/0",
+   "antes": "Janeiro frequentou",
+   "depois": "January frequentou",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "lois-january",
+   "onde": "x/1/0",
+   "antes": "Em abril de 1937, janeiro casou com",
+   "depois": "Em abril de 1937, January casou-se com",
+   "motivo": "sobrenome traduzido"
+  },
+  {
+   "id": "lois-january",
+   "onde": "x/1/0",
+   "antes": "Jan (nascido em 1949)",
+   "depois": "Jan (nascida em 1949)",
+   "motivo": "gênero"
+  },
+  {
+   "id": "lois-january",
+   "onde": "x/2/0",
+   "antes": "de Alzheimer em",
+   "depois": "de doença de Alzheimer, em",
+   "motivo": "redação"
+  },
+  {
+   "id": "lois-january",
+   "onde": "f/Ocupação",
+   "antes": "Filme, atriz de televisão e cantora",
+   "depois": "Atriz de cinema e televisão, cantora",
+   "motivo": "ficha"
+  },
+  {
+   "id": "lois-january",
+   "onde": "f/Cônjuge",
+   "antes": "Abraham Meyer (1937–1940, divorce) Bill Gernnant (1941–?, divorce)",
+   "depois": "Abraham Meyer (1937–1940, divórcio), Bill Gernnant (1941–?, divórcio)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "lois-moran",
+   "onde": "x/0/0",
+   "antes": "\"minha pessoa mais querida do mundo ao lado da mãe\"",
+   "depois": "\"a pessoa mais querida do mundo para mim, depois da mamãe\"",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "lois-moran",
+   "onde": "x/2/0",
+   "antes": "para escrever uma comédia para artistas unidos. Moran se tornou uma musa temporária para o autor, e ele reescreveu Rosemary Hoyt, um dos personagens centrais de Tender é a Noite (que tinha sido um homem em rascunhos anteriores), para espelhar de perto ela.",
+   "depois": "para escrever uma comédia para a United Artists. Moran tornou-se por algum tempo musa do autor, que reformulou Rosemary Hoyt, uma das personagens centrais de *Suave é a noite* (nos primeiros rascunhos, um homem), para que se parecesse muito com ela.",
+   "motivo": "nome do estúdio traduzido; título; redação"
+  },
+  {
+   "id": "lois-moran",
+   "onde": "x/2/1",
+   "antes": "secretária assistente de comércio, temporariamente se aposentando de sua carreira de atriz.",
+   "depois": "secretário-assistente de Comércio, e afastou-se temporariamente da carreira de atriz.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "lois-moran",
+   "onde": "x/3/0",
+   "antes": "espalhadas no país Red Rock, no Arizona.",
+   "depois": "espalhadas na região de Red Rock, no Arizona.",
+   "motivo": "\"Red Rock Country\" traduzido literalmente"
+  },
+  {
+   "id": "lon-mccallister",
+   "onde": "l/0",
+   "antes": "mais conhecido por \"brincar de gentil, garotos jovens do país.\" Outro disse que \"tinha um apelo ingenuo que o tornava um favorito do público familiar, e estava particularmente em casa em ambientes ao ar livre com cães e cavalos. Em última análise, sua infantilidade perene e leve estatura se tornaram uma desvantagem para papéis mais maduros.",
+   "depois": "mais conhecido por \"interpretar rapazes gentis do interior\". Outro afirmou que ele \"tinha um apelo ingênuo que o tornava um favorito do público familiar, e ficava especialmente à vontade em cenas ao ar livre, com cães e cavalos\". Com o tempo, seu jeito de eterno garoto e sua baixa estatura tornaram-se uma desvantagem em papéis mais maduros.",
+   "motivo": "tradução literal; aspas sem fechar"
+  },
+  {
+   "id": "lon-mccallister",
+   "onde": "x/0/0",
+   "antes": "dirigido por George Cukor que, deu a McAllister um grande close e se tornou um amigo.",
+   "depois": "dirigido por George Cukor, que deu a McCallister um grande close e se tornou seu amigo.",
+   "motivo": "grafia do nome; pontuação"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "l/0",
+   "antes": "E.B. Derr para Pathé Exchange",
+   "depois": "E.B. Derr para a Pathé Exchange",
+   "motivo": "regência"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "l/0",
+   "antes": "baseado em um bem sucedido ato vaudeville alemão",
+   "depois": "baseado num bem-sucedido número de vaudeville alemão",
+   "motivo": "redação"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "l/0",
+   "antes": "A produção alemã foi traduzida para o palco americano",
+   "depois": "A peça alemã foi adaptada para o palco americano",
+   "motivo": "redação"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "x/0/0",
+   "antes": "se transforma em um philandering Don Juan quando o relógio bate 8 horas. Sua esposa, Madeline, está fora há vários meses, e não é esperado de volta tão cedo.",
+   "depois": "se transforma num Don Juan mulherengo quando o relógio bate oito horas. Sua esposa, Madeline, está fora há vários meses e não deve voltar tão cedo.",
+   "motivo": "inglês esquecido; gênero"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "x/0/0",
+   "antes": "em um esforço para reduzir a possibilidade de qualquer desvio por Richard. Sem o conhecimento dela, ele fez planos para sair na cidade naquela noite",
+   "depois": "para tentar evitar qualquer deslize de Richard. Sem que ela saiba, ele planeja sair pela cidade naquela noite",
+   "motivo": "redação"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "x/0/0",
+   "antes": "que, uma esposa solitária, deseja se divorciar de seu marido por negligência.",
+   "depois": "esposa solitária que deseja se divorciar do marido por abandono.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lonely-wives",
+   "onde": "f/Elenco",
+   "antes": "Edward Everett Horton Esther Ralston Laura La Plante Patsy Ruth Miller",
+   "depois": "Edward Everett Horton, Esther Ralston, Laura La Plante, Patsy Ruth Miller",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "loophole",
+   "onde": "l/0",
+   "antes": "pelo ex-editor Harold D. Schuster",
+   "depois": "pelo ex-montador Harold D. Schuster",
+   "motivo": "falso cognato (film editor)"
+  },
+  {
+   "id": "loophole",
+   "onde": "x/0/0",
+   "antes": "infiltra-se em um grupo de examinadores em um banco na delegacia de Hollywood. Enquanto os examinadores auditam os ganhos, Tate, com a ajuda de sua cúmplice Vera, rouba US$ 50.000 da caixa de caixa do caixa do Mike Donovan. Quando o banco fecha por um dia, Donovan descobre a escassez, embora ele não relate imediatamente e saia para o fim de semana. Donovan conta à esposa Ruthie sobre o incidente, que o encoraja a contar a Jim Starling, o gerente do banco.",
+   "depois": "infiltra-se num grupo de auditores que inspeciona uma agência bancária em Hollywood. Enquanto os auditores conferem as contas, Tate, com a ajuda da cúmplice Vera, rouba US$ 50 mil da gaveta do caixa Mike Donovan. Ao fim do expediente, Donovan descobre o desfalque, mas não o comunica de imediato e sai para o fim de semana. Conta o ocorrido à esposa, Ruthie, que o incentiva a avisar Jim Starling, o gerente do banco.",
+   "motivo": "\"caixa de caixa do caixa\"; \"delegacia\"; redação"
+  },
+  {
+   "id": "loophole",
+   "onde": "f/Elenco",
+   "antes": "Barry Sullivan Dorothy Malone Charles McGraw",
+   "depois": "Barry Sullivan, Dorothy Malone, Charles McGraw",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/0/0",
+   "antes": "nasceu como Isidoro Louis Bernard Edmon van Dommelen em Sint-Oedenrode, filho ilegítimo de um tenente separado, mas não divorciado, do Isidoro do Exército Oeste-Indiano Louis Bernard Edmon Tellegen (1836-1902) e sua parceira",
+   "depois": "nasceu Isidor Louis Bernard Edmon van Dommelen em Sint-Oedenrode, filho ilegítimo de Isidor Louis Bernard Edmon Tellegen (1836–1902), tenente do Exército das Índias Ocidentais, separado mas não divorciado, e de sua companheira",
+   "motivo": "ordem embaralhada; nome partido"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/1/0",
+   "antes": "Em 1910, Tellegen e Bernhardt viajaram para os Estados Unidos, onde o New York Times publicou pela primeira vez, e depois se retratou, o anúncio de seu casamento iminente.",
+   "depois": "Em 1910, Tellegen e Sarah Bernhardt viajaram para os Estados Unidos, onde o New York Times publicou, e depois desmentiu, o anúncio de que os dois iam se casar.",
+   "motivo": "redação; Bernhardt não apresentada"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/1/0",
+   "antes": "Les Amours de la reine Élisabeth (Rainha Elizabeth),",
+   "depois": "Les Amours de la reine Élisabeth,",
+   "motivo": "parêntese desnecessário"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/2/0",
+   "antes": "primeiro com um escultor em 1903, e depois com Farrar em 1916.",
+   "depois": "primeiro com uma escultora, em 1903, e depois com Geraldine Farrar, em 1916.",
+   "motivo": "gênero; Farrar não apresentada"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/2/0",
+   "antes": "Manuel Rosenberg para o Cincinnati Post, 1922 Em 25 de dezembro de 1929, Tellegen sofreu queimaduras em seu rosto quando ele adormeceu enquanto fumava. Na época, ele estava se preparando para uma partida fora da cidade para uma peça. Para reparar o dano, Tellegen foi submetido a uma extensa cirurgia plástica.",
+   "depois": "Em 25 de dezembro de 1929, Tellegen sofreu queimaduras no rosto ao adormecer fumando. Na época, preparava-se para viajar para atuar numa peça fora da cidade. Para reparar o dano, submeteu-se a uma extensa cirurgia plástica.",
+   "motivo": "resto de legenda de imagem; redação"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/3/h",
+   "antes": "Mais tarde carreira e morte",
+   "depois": "Fim da carreira e morte",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/3/0",
+   "antes": "sua autobiografia Mulheres têm sido gentis.",
+   "depois": "sua autobiografia, *Women Have Been Kind*.",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "lou-tellegen",
+   "onde": "x/3/1",
+   "antes": "embora essa informação tenha sido mantida longe dele. Tellegen logo se tornou desanimado.",
+   "depois": "embora a notícia lhe tenha sido escondida. Logo Tellegen ficou desanimado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "louise-allbritton",
+   "onde": "l/1",
+   "antes": "Pittsburgh (1942), Quem Fez? (1942), Filho de Drácula (1943), O Ovo e Eu (1947), e Sentado Bonito (1948).",
+   "depois": "*Pittsburgh* (1942), *Who Done It?* (1942), *Son of Dracula* (1943), *The Egg and I* (1947) e *Sitting Pretty* (1948).",
+   "motivo": "títulos traduzidos literalmente (\"Sentado Bonito\")"
+  },
+  {
+   "id": "louise-allbritton",
+   "onde": "x/0/0",
+   "antes": "(née Barron)",
+   "depois": "(nascida Barron)",
+   "motivo": "francês esquecido"
+  },
+  {
+   "id": "louise-allbritton",
+   "onde": "x/1/0",
+   "antes": "Ela foi casada com o correspondente de notícias da CBS e autor Charles Collingwood de 1946 até sua morte e se aposentou vários anos após o casamento.",
+   "depois": "Foi casada de 1946 até morrer com o correspondente da CBS e escritor Charles Collingwood, e deixou a carreira alguns anos depois do casamento.",
+   "motivo": "redação"
+  },
+  {
+   "id": "louise-bourgeois",
+   "onde": "l/0",
+   "antes": "prolífica pintora e gráfica.",
+   "depois": "prolífica pintora e gravadora.",
+   "motivo": "printmaker = gravadora"
+  },
+  {
+   "id": "louise-bourgeois",
+   "onde": "l/0",
+   "antes": "Esses temas se conectam a eventos de sua infância que ela considerava um processo terapêutico. Embora Bourgeois tenha exibido com",
+   "depois": "Esses temas ligam-se a acontecimentos de sua infância, e ela considerava seu trabalho um processo terapêutico. Embora Bourgeois tenha exposto com",
+   "motivo": "frase sem sentido; falso cognato"
+  },
+  {
+   "id": "louise-bourgeois",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Origens",
+   "motivo": "\"Background\" traduzido literalmente"
+  },
+  {
+   "id": "louise-bourgeois",
+   "onde": "x/0/0",
+   "antes": "Seus pais possuíam uma galeria que lidava principalmente com tapeçarias antigas. Alguns anos depois de seu nascimento, sua família se mudou de Paris e montou uma oficina para restauração de tapeçaria abaixo de seu apartamento em Choisy-le-Roi, para o qual Bourgeois preencheu os projetos onde eles se tornaram usados.",
+   "depois": "Seus pais tinham uma galeria que comerciava sobretudo tapeçarias antigas. Alguns anos depois de seu nascimento, a família deixou Paris e montou uma oficina de restauração de tapeçarias embaixo do apartamento em Choisy-le-Roi, onde Bourgeois completava os desenhos nas partes gastas.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "louise-bourgeois",
+   "onde": "x/0/1",
+   "antes": "\"Eu tenho paz de espírito, só através do estudo de regras ninguém poderia mudar.\"",
+   "depois": "\"Eu só tinha paz de espírito estudando regras que ninguém podia mudar.\"",
+   "motivo": "citação truncada"
+  },
+  {
+   "id": "louise-huff",
+   "onde": "x/0/0",
+   "antes": "Ela fez sua estréia no cinema em 1913 com In The Bishop's Carriage and Caprice.",
+   "depois": "Estreou no cinema em 1913, com In the Bishop's Carriage e Caprice.",
+   "motivo": "inglês esquecido; ortografia"
+  },
+  {
+   "id": "louise-huff",
+   "onde": "x/0/0",
+   "antes": "Ela se casou com Jones em 1914 e tiveram uma filha, Mary Louise em 1915. Em 1916, ela conseguiu o papel de ingenuidade ao lado de Jack Pickford na comédia de Booth Tarkington Seventeen.",
+   "depois": "Casou-se com Jones em 1914, e em 1915 tiveram uma filha, Mary Louise. Em 1916, conseguiu o papel de mocinha ingênua ao lado de Jack Pickford em Seventeen, comédia de Booth Tarkington.",
+   "motivo": "\"papel de ingenuidade\"; redação"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "l/0",
+   "antes": "1904 2 de fevereiro",
+   "depois": "1904 – 2 de fevereiro",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/0/1",
+   "antes": "como uma garota extra e \"banhando\" antes de ganhar papéis de liderança em comédias",
+   "depois": "como figurante e \"beldade de maiô\" antes de conseguir papéis principais em comédias",
+   "motivo": "tradução sem sentido"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/0/1",
+   "antes": "em séries cheias de ação como The Radio King e With Stanley na África em 1922.",
+   "depois": "em seriados de ação como The Radio King e With Stanley in Africa, em 1922.",
+   "motivo": "título metade traduzido"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/0/2",
+   "antes": "tendo retratado o personagem",
+   "depois": "tendo interpretado a personagem",
+   "motivo": "gênero"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/0/2",
+   "antes": "Ela estrelou apenas cinco filmes em sua carreira",
+   "depois": "Estrelou apenas cinco filmes sonoros em sua carreira",
+   "motivo": "\"talkies\" omitido (base)"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/2/0",
+   "antes": "durou até 1962, sua morte.",
+   "depois": "durou até a morte dele, em 1962.",
+   "motivo": "redação (base)"
+  },
+  {
+   "id": "louise-lorraine",
+   "onde": "x/2/0",
+   "antes": "Ela está enterrada no Forest Lawn, Hollywood Hills Cemetery.",
+   "depois": "Está sepultada no cemitério Forest Lawn de Hollywood Hills.",
+   "motivo": "redação"
+  },
+  {
+   "id": "love-in-the-afternoon",
+   "onde": "l/0",
+   "antes": "um notório magnata americano de negócios de playboy de meia-idade e a filha de 20 e poucos anos",
+   "depois": "um notório magnata americano, playboy de meia-idade, e a filha de vinte e poucos anos",
+   "motivo": "frase embaralhada"
+  },
+  {
+   "id": "love-in-the-afternoon",
+   "onde": "x/0/0",
+   "antes": "Um dia, ela ouviu ele fornecer um cliente, \"Monsieur X\", prova das tentativas diárias de sua esposa com o magnata americano Frank Flannagan na Suíte 14 do Paris Ritz. Monsieur X promete atirar em Flannagan naquela noite.",
+   "depois": "Um dia, ela o ouve entregar a um cliente, \"Monsieur X\", provas dos encontros diários da mulher dele com o magnata americano Frank Flannagan na suíte 14 do Ritz de Paris. Monsieur X jura matar Flannagan a tiros naquela noite.",
+   "motivo": "\"trysts\" por \"tentativas\"; regência"
+  },
+  {
+   "id": "love-in-the-afternoon",
+   "onde": "x/0/0",
+   "antes": "Atirando na suíte dele, ela encontra",
+   "depois": "Entrando às pressas na suíte dele, ela encontra",
+   "motivo": "\"dashing\" traduzido como \"atirando\""
+  },
+  {
+   "id": "luca-della-robbia",
+   "onde": "l/0",
+   "antes": "(também, 1399/1400-482) foi",
+   "depois": "(1399 ou 1400 – 1482) foi",
+   "motivo": "lixo e data truncada"
+  },
+  {
+   "id": "luca-della-robbia",
+   "onde": "l/0",
+   "antes": "Della Robbia é conhecida por sua estátua colorida de terracota, uma técnica que ele inventou e passou para seu sobrinho Andrea della Robbia e para os sobrinhos Giovanni",
+   "depois": "Della Robbia é conhecido por sua estatuária colorida em terracota, técnica que inventou e transmitiu ao sobrinho Andrea della Robbia e aos sobrinhos-netos Giovanni",
+   "motivo": "gênero; grand-nephews"
+  },
+  {
+   "id": "luca-della-robbia",
+   "onde": "l/0",
+   "antes": "Embora um escultor de pedra, depois de desenvolver sua técnica no início da década de 1440, ele trabalhou principalmente em terracota.",
+   "depois": "Embora fosse escultor de pedra, depois de desenvolver sua técnica, no início da década de 1440, passou a trabalhar principalmente em terracota.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "luca-della-robbia",
+   "onde": "l/1",
+   "antes": "conhecido por seu charme",
+   "depois": "conhecido por seu encanto",
+   "motivo": "redação"
+  },
+  {
+   "id": "luca-della-robbia",
+   "onde": "l/1",
+   "antes": "A Natividade e Madonna e Criança. Em pedra, seu trabalho mais famoso é também sua primeira grande comissão, a galeria de coro, Cantoria na Catedral de Florença (1431-1438).",
+   "depois": "A Natividade e Virgem com o Menino. Em pedra, seu trabalho mais famoso é também sua primeira grande encomenda: a galeria do coro (Cantoria) da Catedral de Florença (1431–1438).",
+   "motivo": "\"Madonna e Criança\"; \"comissão\""
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "l/0",
+   "antes": "mais notável por estrelar George Jessel em seu primeiro filme sobrevivente. Além de sequências com diálogo audível ou sequências de fala, o filme apresenta uma partitura musical sincronizada, canto e efeitos sonoros, juntamente com intertítulos ingleses. O som foi gravado usando o sistema Tiffany-Tone usando equipamentos de fotófonos da RCA.",
+   "depois": "lembrado sobretudo por ser o primeiro filme estrelado por George Jessel que chegou até nós. Além de trechos falados, tem trilha musical sincronizada, canções e efeitos sonoros, com intertítulos em inglês. O som foi gravado pelo sistema Tiffany-Tone, com equipamento Photophone da RCA.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "l/0",
+   "antes": "que originalmente tinha a intenção de estrelar Jessel",
+   "depois": "que originalmente seria estrelado por Jessel",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "l/1",
+   "antes": "Devido a ser um filme publicado em 1929, ele entrou no domínio público em 1 de janeiro de 2025.",
+   "depois": "Por ser de 1929, o filme entrou em domínio público em 1º de janeiro de 2025.",
+   "motivo": "redação"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "x/0/h",
+   "antes": "Sumário",
+   "depois": "Enredo",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "x/0/0",
+   "antes": "mas ele não gosta disso - ele quer ser um artista, algo que ele sabe",
+   "depois": "mas não gosta disso: quer ser artista, algo que ele sabe",
+   "motivo": "redação"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "f/Direção",
+   "antes": "Norman Taurog Charles C. Wilson",
+   "depois": "Norman Taurog, Charles C. Wilson",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "f/Roteiro",
+   "antes": "Isadore Bernstein George Jessel Harry Braxton",
+   "depois": "Isadore Bernstein, George Jessel, Harry Braxton",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "f/Fotografia",
+   "antes": "Harry Jackson Frank Zucker",
+   "depois": "Harry Jackson, Frank Zucker",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "f/Duração",
+   "antes": "10 bobinas (8900 pés)",
+   "depois": "10 rolos",
+   "motivo": "unidade em pés"
+  },
+  {
+   "id": "lucky-boy",
+   "onde": "f/Idioma",
+   "antes": "Som (Parte-Talkie) (Intertítulos em inglês)",
+   "depois": "Sonoro (parcialmente falado), com intertítulos em inglês",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "lynne-overman",
+   "onde": "l/0",
+   "antes": "foi uma atriz americana. Nos filmes, ele costumava fazer um ajudante.",
+   "depois": "foi um ator americano. No cinema, costumava interpretar o companheiro do herói.",
+   "motivo": "gênero trocado; \"sidekick\""
+  },
+  {
+   "id": "lynne-overman",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "lynne-overman",
+   "onde": "x/1/1",
+   "antes": "Overmann morreu",
+   "depois": "Overman morreu",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "lynne-overman",
+   "onde": "f/Cônjuge",
+   "antes": "Emily Helen Drange (m. 1932)",
+   "depois": "Emily Helen Drange",
+   "motivo": "data conflita com o texto (1922); cortada"
+  },
+  {
+   "id": "lysis-dialogue",
+   "onde": "t",
+   "antes": "Lysis (diálogo)",
+   "depois": "Lísis (diálogo)",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "lysis-dialogue",
+   "onde": "l/0",
+   "antes": "Lysis (genitivo caso é, mostrando o caule é-, a partir do qual a tradução pouco frequente Lysides), é um diálogo de Platão que discute a natureza da philia (é), muitas vezes traduzido como amizade, enquanto o conteúdo original da palavra era de um vínculo muito maior e mais íntimo. Geralmente é classificado como um diálogo precoce.",
+   "depois": "Lísis é um diálogo de Platão que discute a natureza da philia, termo muitas vezes traduzido como amizade, embora o sentido original da palavra fosse o de um vínculo muito mais amplo e íntimo. Costuma ser classificado entre os primeiros diálogos de Platão.",
+   "motivo": "lixo de caracteres gregos perdidos"
+  },
+  {
+   "id": "lysis-dialogue",
+   "onde": "l/1",
+   "antes": "Os personagens principais são Sócrates, os meninos Lysis e Menexenus que são amigos, bem como Hippothales, que está em amor não correspondido com Lysis e, portanto, após a conversa inicial, se esconde atrás dos ouvintes ao redor. Sócrates propõe quatro possíveis noções sobre a verdadeira natureza da amizade amorosa como: # Amizade entre pessoas que são semelhantes, interpretada por Sócrates como amizade entre homens bons. # Amizade entre homens que são diferentes. # Amizade entre homens que não são nem bons nem maus e bons homens. # Emergindo gradualmente: amizade entre aqueles que são parentes (é \"não parentes\") pela natureza de suas almas.",
+   "depois": "Os personagens principais são Sócrates, os rapazes Lísis e Menexeno, que são amigos, e Hipótales, que ama Lísis sem ser correspondido e, por isso, depois da conversa inicial, se esconde atrás dos ouvintes. Sócrates propõe quatro noções possíveis sobre a verdadeira natureza da amizade: a amizade entre semelhantes, que ele interpreta como amizade entre homens bons; a amizade entre homens diferentes; a amizade entre homens que não são nem bons nem maus e homens bons; e, surgindo aos poucos, a amizade entre aqueles que são aparentados pela natureza de suas almas.",
+   "motivo": "lista despejada; lixo \"(é \"não parentes\")\"; nomes em forma portuguesa"
+  },
+  {
+   "id": "lysis-dialogue",
+   "onde": "l/3",
+   "antes": "essas idéias",
+   "depois": "essas ideias",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "m-night-shyamalan",
+   "onde": "l/1",
+   "antes": "Rezando com Raiva (1992) e Despertai! (1998). Seu filme inovador, The Sixth Sense",
+   "depois": "*Praying with Anger* (1992) e *Wide Awake* (1998). O filme que o consagrou, The Sixth Sense",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "m-night-shyamalan",
+   "onde": "l/2",
+   "antes": "da 20a série de ficção científica da TV Wayward Pines (2015-2016) e da série de terror psicológico da Apple TV + Servant",
+   "depois": "da série de ficção científica Wayward Pines (2015–2016) e da série de terror psicológico Servant, da Apple TV+",
+   "motivo": "lixo \"20a\"; redação"
+  },
+  {
+   "id": "m-night-shyamalan",
+   "onde": "x/0/0",
+   "antes": "é um neurologista malaio de Mahé e um graduado JIPMER; sua mãe, Jayalakshmi Shyamalan, um tâmil de Chennai, é um ginecologista.",
+   "depois": "é um neurologista malaiali de Mahé formado pelo JIPMER; sua mãe, Jayalakshmi Shyamalan, tâmil de Chennai, é ginecologista.",
+   "motivo": "\"malaio\" por Malayali; gênero"
+  },
+  {
+   "id": "ma-yuan",
+   "onde": "l/0",
+   "antes": "Ma Yuan (65-1225)",
+   "depois": "Ma Yuan (c. 1160–1225)",
+   "motivo": "data truncada (ficha)"
+  },
+  {
+   "id": "ma-yuan",
+   "onde": "l/0",
+   "antes": "juntamente com a de Xia Gui",
+   "depois": "juntamente com as de Xia Gui",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ma-yuan",
+   "onde": "x/0/0",
+   "antes": "que subiu ao posto de pintor-em-espera,",
+   "depois": "que chegou ao posto de pintor em serviço na corte,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ma-yuan",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "ficha"
+  },
+  {
+   "id": "ma-yuan",
+   "onde": "f/Obras notáveis",
+   "antes": "Dançando e cantando Caminhando em um caminho de montanha na primavera",
+   "depois": "Dançando e cantando; Caminhando num caminho de montanha na primavera",
+   "motivo": "títulos grudados"
+  },
+  {
+   "id": "macabre",
+   "onde": "l/0",
+   "antes": "e tocou em algumas áreas em uma conta dupla com",
+   "depois": "e em algumas regiões foi exibido em sessão dupla com",
+   "motivo": "\"double bill\" traduzido literalmente"
+  },
+  {
+   "id": "macabre",
+   "onde": "l/1",
+   "antes": "Envolveu uma das primeiras incursões de Castle em usar os truques promocionais que mais tarde o tornaram famoso. Um certificado de seguro de vida de US$ 1.000 do Lloyd's de Londres foi dado a cada cliente",
+   "depois": "Foi uma das primeiras experiências de Castle com os truques promocionais que mais tarde o tornariam famoso: cada espectador recebia um certificado de seguro de vida de US$ 1.000 do Lloyd's de Londres,",
+   "motivo": "redação"
+  },
+  {
+   "id": "macabre",
+   "onde": "l/1",
+   "antes": "caso morressem de medo durante o filme.",
+   "depois": "para o caso de morrer de medo durante o filme.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "macabre",
+   "onde": "x/0/0",
+   "antes": "O enredo consiste em uma história de quadro no presente (c. 1958), um flashback estendido para 1955, e um flashback estendido definido meses antes da história presente. Abaixo os eventos são dados em ordem cronológica.",
+   "depois": "O enredo consiste numa história-moldura no presente (c. 1958), num longo flashback em 1955 e noutro ambientado meses antes da história principal.",
+   "motivo": "\"frame story\"; frase que anuncia trecho inexistente"
+  },
+  {
+   "id": "macabre",
+   "onde": "f/Elenco",
+   "antes": "William Prince Jim Backus",
+   "depois": "William Prince, Jim Backus",
+   "motivo": "nomes grudados"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "lilli-palmer",
+  "limes-germanicus",
+  "limitanei",
+  "little-annie-rooney",
+  "lloyd-whitlock",
+  "lois-collier",
+  "lois-hall",
+  "lois-january",
+  "lois-moran",
+  "lon-mccallister",
+  "lonely-wives",
+  "loophole",
+  "lou-tellegen",
+  "louise-allbritton",
+  "louise-bourgeois",
+  "louise-huff",
+  "louise-lorraine",
+  "love-in-the-afternoon",
+  "luca-della-robbia",
+  "lucky-boy",
+  "lynne-overman",
+  "lysis-dialogue",
+  "m-night-shyamalan",
+  "ma-yuan",
+  "macabre"
+ ]
+}
