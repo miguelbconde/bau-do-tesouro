@@ -1,0 +1,931 @@
+{
+ "edicoes": [
+  {
+   "id": "oscar-micheaux",
+   "onde": "l/0",
+   "antes": "um proeminente produtor de filmes de corrida,",
+   "depois": "um proeminente produtor de race films (filmes feitos para o público negro),",
+   "motivo": "race films ≠ filmes de corrida"
+  },
+  {
+   "id": "oscar-micheaux",
+   "onde": "x/0/0",
+   "antes": "Calvin S. e Belle Michaux, que tinha um total de 13 filhos.",
+   "depois": "Calvin S. e Belle Michaux, que tiveram 13 filhos no total.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "oscar-micheaux",
+   "onde": "f/Local de nascimento",
+   "antes": "Metrópolis, Illinois, EUA",
+   "depois": "Metropolis, Illinois, EUA",
+   "motivo": "grafia coerente com o texto"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "l/0",
+   "antes": "foi um austríaco (embora, às vezes durante sua vida, ele também tivesse cidadania checa e britânica), artista, poeta, dramaturgo e professor, mais conhecido por seus retratos expressionistas intensos e paisagens, bem como suas teorias sobre a visão que influenciaram o movimento expressionista vienense.",
+   "depois": "foi um artista, poeta, dramaturgo e professor austríaco (embora, em certos períodos da vida, também tivesse cidadania tcheca e britânica), mais conhecido por seus intensos retratos e paisagens expressionistas e por suas teorias sobre a visão, que influenciaram o movimento expressionista vienense.",
+   "motivo": "ordem sem sentido; tcheca"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "x/0/0",
+   "antes": "estimulado por uma história de um incêndio em Pöchlarn pouco depois de sua mãe dar à luz a ele.",
+   "depois": "estimulada pela história de um incêndio em Pöchlarn pouco depois de seu nascimento.",
+   "motivo": "redação"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "x/0/1",
+   "antes": "Eles constantemente se mudaram para apartamentos menores",
+   "depois": "Mudavam-se constantemente para apartamentos menores",
+   "motivo": "redação"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "x/0/1",
+   "antes": "Concluindo que seu pai era inadequado, Kokoschka se aproximou de sua mãe",
+   "depois": "Julgando o pai incapaz, Kokoschka se aproximou da mãe",
+   "motivo": "redação"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "x/1/0",
+   "antes": "era uma escola progressiva de artes aplicadas",
+   "depois": "era uma escola progressista de artes aplicadas",
+   "motivo": "progressive = progressista"
+  },
+  {
+   "id": "oskar-kokoschka",
+   "onde": "x/1/0",
+   "antes": "era dominada por instrutores da Secessão de Viena",
+   "depois": "era dominada por professores da Secessão de Viena",
+   "motivo": "redação"
+  },
+  {
+   "id": "otis-turner",
+   "onde": "l/0",
+   "antes": "escreveu 40 cenários",
+   "depois": "escreveu 40 roteiros",
+   "motivo": "scenarios = roteiros"
+  },
+  {
+   "id": "otis-turner",
+   "onde": "l/1",
+   "antes": "O produtor/diretor Otis Werner em Nieces Out West da tia Jane de L. Frank Baum é um envio de Turner, que tinha adaptado os trabalhos de Baum em filmes, primeiro em colaboração com Baum, depois legalmente, mas sem a aprovação de Baum.",
+   "depois": "O produtor e diretor Otis Werner, personagem de *Aunt Jane's Nieces Out West*, de L. Frank Baum, é uma sátira de Turner, que havia adaptado obras de Baum para o cinema, primeiro em colaboração com o autor e depois legalmente, mas sem a aprovação dele.",
+   "motivo": "send-up = sátira; título"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "l/0",
+   "antes": "foi um pintor e impressor alemão, conhecido por suas representações cruéis e duramente realistas",
+   "depois": "foi um pintor e gravurista alemão, conhecido por suas representações impiedosas e cruamente realistas",
+   "motivo": "printmaker = gravurista"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "l/0",
+   "antes": "dos artistas mais importantes da Neue Sachlichkeit.",
+   "depois": "dos artistas mais importantes da Nova Objetividade (Neue Sachlichkeit).",
+   "motivo": "explicitar"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "x/0/0",
+   "antes": "agora uma parte da cidade de Gera",
+   "depois": "hoje parte da cidade de Gera",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "x/0/0",
+   "antes": "Franz Dix, um trabalhador de fundição de ferro,",
+   "depois": "Franz Dix, operário de uma fundição de ferro,",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "x/0/0",
+   "antes": "a escola não era uma escola para artes plásticas, mas uma academia",
+   "depois": "a escola não era de belas-artes, mas uma academia",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "x/0/1",
+   "antes": "em paisagens e retratos que foram feitos em um realismo estilizado que mais tarde mudou para o expressionismo.",
+   "depois": "em paisagens e retratos feitos num realismo estilizado, que mais tarde deu lugar ao expressionismo.",
+   "motivo": "redação"
+  },
+  {
+   "id": "otto-dix",
+   "onde": "f/Movimento",
+   "antes": "Expressionismo, nova objetividade, Dada",
+   "depois": "Expressionismo, Nova Objetividade, Dadaísmo",
+   "motivo": "nomes de movimentos"
+  },
+  {
+   "id": "otto-hoffman",
+   "onde": "l/1",
+   "antes": "A Mulher Estranha (1913), A Maid Primavera (1910) e Um Idol Quebrado (1909)",
+   "depois": "*The Strange Woman* (1913), *The Spring Maid* (1910) e *A Broken Idol* (1909)",
+   "motivo": "títulos traduzidos literalmente; original"
+  },
+  {
+   "id": "otto-hoffman",
+   "onde": "l/1",
+   "antes": "Ele também era ativo em produções de cinema.",
+   "depois": "Também atuou no cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "l/0",
+   "antes": "Os Ouroboros entraram na tradição ocidental",
+   "depois": "O ouroboros entrou na tradição ocidental",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/0/0",
+   "antes": "O termo deriva de \"covarde\" mais \"comer\" de boros.",
+   "depois": "O termo vem do grego antigo *ouroboros*, de *oura*, \"cauda\", mais *-boros*, \"que come\".",
+   "motivo": "etimologia absurda (base: oura + boros)"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/0/1",
+   "antes": "a pele da cobra que despedaça simboliza a transmigração de almas.",
+   "depois": "a cobra que troca de pele simboliza a transmigração das almas.",
+   "motivo": "skin-sloughing = que troca de pele"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/1/0",
+   "antes": "no século XIV aC.",
+   "depois": "no século 14 a.C.",
+   "motivo": "século; a.C."
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/1/0",
+   "antes": "uma cercando a cabeça e o peito superior,",
+   "depois": "uma cercando a cabeça e a parte superior do peito,",
+   "motivo": "redação"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/1/0",
+   "antes": "que pode representar o Ra-Osiris unificado (Osiris nascido de novo como Ra).",
+   "depois": "que pode representar Rá-Osíris unificado (Osíris renascido como Rá).",
+   "motivo": "grafia"
+  },
+  {
+   "id": "ouroboros",
+   "onde": "x/2/0",
+   "antes": "descreve os ouroboros como",
+   "depois": "descreve o ouroboros como",
+   "motivo": "concordância"
+  },
+  {
+   "id": "oxford-classical-dictionary",
+   "onde": "l/0",
+   "antes": "Tem sido considerado \"o melhor dicionário de um volume sobre antiguidade,\"",
+   "depois": "Já foi considerado \"o melhor dicionário em um volume sobre a Antiguidade\".",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "oxford-classical-dictionary",
+   "onde": "l/1",
+   "antes": "lançada em 2003, o que é quase idêntico à terceira edição anterior.",
+   "depois": "lançada em 2003, quase idêntica à terceira edição.",
+   "motivo": "redação"
+  },
+  {
+   "id": "oxford-classical-dictionary",
+   "onde": "l/1",
+   "antes": "Continuamente atualizada mensalmente, esta edição incorpora todas as 6.300 entradas do OCD4 (que estão sendo atualizadas em uma base contínua), bem como entradas recém-comissionadas,",
+   "depois": "Atualizada todo mês, esta edição incorpora todos os 6.300 verbetes do OCD4 (que vêm sendo atualizados continuamente), além de verbetes novos encomendados,",
+   "motivo": "redação"
+  },
+  {
+   "id": "oxford-classical-dictionary",
+   "onde": "l/2",
+   "antes": "Os mais de 6.400 artigos do TOC",
+   "depois": "Os mais de 6.400 artigos do OCD",
+   "motivo": "sigla errada"
+  },
+  {
+   "id": "oxford-classical-dictionary",
+   "onde": "x/0/0",
+   "antes": "do TOC estão disponíveis on-line para membros de instituições subscritas e para indivíduos subscritos via Oxford Reference.",
+   "depois": "do OCD estão disponíveis on-line, pelo Oxford Reference, para membros de instituições assinantes e para assinantes individuais.",
+   "motivo": "sigla; subscribed = assinante"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "l/0",
+   "antes": "(é é, \"Paláion Faliron\")",
+   "depois": "(em grego, \"Paláion Faliron\")",
+   "motivo": "lixo"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/0/0",
+   "antes": "costa leste da Baía de Phalerum",
+   "depois": "costa leste da Baía de Falero",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/0/0",
+   "antes": "O fluxo de Pikrodafni flui para o mar",
+   "depois": "O riacho Pikrodafni deságua no mar",
+   "motivo": "stream = riacho"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/1/0",
+   "antes": "clima quente semi-árido",
+   "depois": "clima quente semiárido",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/1/0",
+   "antes": "clima mediterrânico de verão",
+   "depois": "clima mediterrâneo de verão",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/2/0",
+   "antes": "Assim, o nome grego é (Phaleron) pode aparecer",
+   "depois": "Assim, o nome grego (Phaleron) pode aparecer",
+   "motivo": "lixo"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "l/0",
+   "antes": "papéis em filmes e seriados ocidentais.",
+   "depois": "papéis em filmes e seriados de faroeste.",
+   "motivo": "western = faroeste"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/0/0",
+   "antes": "ela foi morar com um tio e tia,",
+   "depois": "ela foi morar com os tios",
+   "motivo": "redação"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/0/0",
+   "antes": "O ensino médio dela veio nas escolas de Petaluma e São Francisco.",
+   "depois": "Cursou o ensino médio em escolas de Petaluma e São Francisco.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/0",
+   "antes": "\"com um pescoço gravemente rasgado e olhos e bochechas mal mutilados.\"",
+   "depois": "\"com o pescoço gravemente cortado e os olhos e as bochechas seriamente mutilados\".",
+   "motivo": "badly = gravemente"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/1",
+   "antes": "Em 1936, ela fugiu para Yuma, Arizona, com o ator",
+   "depois": "Em 1936, ela fugiu para se casar em Yuma, Arizona, com o ator",
+   "motivo": "eloped"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/1",
+   "antes": "da 1a Divisão de Fuzileiros Navais durante a Guerra do Vietnã, e que então começou a trabalhar",
+   "depois": "da 1ª Divisão de Fuzileiros Navais durante a Guerra do Vietnã e depois passou a trabalhar",
+   "motivo": "redação"
+  },
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/2",
+   "antes": "em uma instalação de Las Vegas, Nevada,",
+   "depois": "em uma instituição de Las Vegas, Nevada,",
+   "motivo": "facility [conferente: ajustado]"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "l/0",
+   "antes": "Panther Girl of the Kongo é um filme da República de 1955 que contém uma grande quantidade de imagens da Selva Girl de 1941. Este foi o penúltimo filme da República 66.",
+   "depois": "*Panther Girl of the Kongo* é um seriado de cinema de 1955, da Republic Pictures, que aproveita muitas cenas do seriado *Jungle Girl*, de 1941. Foi o penúltimo dos 66 seriados da Republic.",
+   "motivo": "Republic = estúdio; Jungle Girl; frase cortada"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "x/0/0",
+   "antes": "minas secretas de diamantes na área local da África. Ele cria lagostas gigantes (\"Monstros Garra\") para assustar qualquer outro habitante. Jean Evans, a Pantera e o amigo Larry Sanders encontram o enredo",
+   "depois": "minas secretas de diamantes numa região da África. Ele cria lagostins gigantes (\"Monstros Garra\") para afugentar os outros moradores. Jean Evans, a Garota Pantera, e seu amigo Larry Sanders descobrem o plano",
+   "motivo": "plot = plano; crayfish"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "x/1/0",
+   "antes": "A Panther Girl of the Kongo foi orçada em US$ 172.793, embora o custo negativo final tenha sido de US$ 179.341 (um gasto excessivo de US$ 6.548, ou 3,8%). Era a série mais cara da República de 1955.",
+   "depois": "*Panther Girl of the Kongo* teve orçamento de US$ 172.793, mas o custo final do negativo foi de US$ 179.341 (estouro de US$ 6.548, ou 3,8%). Foi o seriado mais caro da Republic em 1955.",
+   "motivo": "redação; Republic"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "x/1/1",
+   "antes": "sob o título de \"Pantera do Kongo\". O número de produção da série foi 1939.",
+   "depois": "sob o título provisório de \"Pantera do Kongo\". O número de produção do seriado foi 1939.",
+   "motivo": "redação"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "x/1/2",
+   "antes": "Para usar imagens significativas da Garota da Selva e, mais barato, da Garota Pantera do Kongo, um traje duplicado foi usado. Como resultado, a última protagonista feminina da República usava o mesmo traje que a primeira.",
+   "depois": "Para aproveitar muitas cenas de *Jungle Girl* e baratear *Panther Girl of the Kongo*, fez-se uma cópia do figurino. Assim, a última heroína dos seriados da Republic usou o mesmo figurino que a primeira.",
+   "motivo": "sem sentido; Republic"
+  },
+  {
+   "id": "panther-girl-of-the-kongo",
+   "onde": "f/Duração",
+   "antes": "12 capítulos (167 minutos) 100 minutos (TV)",
+   "depois": "12 capítulos (167 minutos); 100 minutos (TV)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "pat-o-malley",
+   "onde": "l/0",
+   "antes": "foi um vaudeville americano e performer de palco antes",
+   "depois": "foi um artista americano de vaudeville e teatro antes",
+   "motivo": "redação"
+  },
+  {
+   "id": "pat-o-malley",
+   "onde": "x/0/0",
+   "antes": "Ele tinha experiência em circo quando descobriu interesse em filmes. Sua carreira na tela data dos dias de Kalem e Edison Studios. De 1918 a 1927, ele apareceu em dezenas de filmes mudos como um homem de liderança e um ator de personagem, ou seja: O Coração da Humanidade, Minha Rosa Irlandesa Selvagem, O Virginiano e na adaptação do best-seller Brothers Under the Skin.",
+   "depois": "Já tinha experiência no circo quando se interessou pelo cinema. Sua carreira nas telas remonta aos tempos dos estúdios Kalem e Edison. De 1918 a 1927, apareceu em dezenas de filmes mudos como galã e como ator coadjuvante, entre eles *The Heart of Humanity*, *My Wild Irish Rose*, *The Virginian* e a adaptação do best-seller *Brothers Under the Skin*.",
+   "motivo": "leading man = galã; títulos literais"
+  },
+  {
+   "id": "pat-o-malley",
+   "onde": "x/1/0",
+   "antes": "Lillian Wilkes (morreu em 15 de dezembro de 1976). O casal teve três filhos: Sheila, Eileen e Kathleen, uma atriz.",
+   "depois": "Lillian Wilkes (que morreu em 15 de dezembro de 1976). O casal teve três filhas: Sheila, Eileen e Kathleen, que foi atriz.",
+   "motivo": "redação; filhas"
+  },
+  {
+   "id": "pat-o-malley",
+   "onde": "x/2/0",
+   "antes": "e seu enterro foi no Cemitério",
+   "depois": "e foi enterrado no Cemitério",
+   "motivo": "redação"
+  },
+  {
+   "id": "paul-landres",
+   "onde": "x/0/0",
+   "antes": "Ao longo de mais de 20 anos, os Landres mais velhos acumularam milhares de filmes de dramaturgia e episódica, e ele disponibilizou seus clipes de filmes para produtores de filmes que precisavam de imagens históricas e fotos para suas novas fotos. Ele mantinha",
+   "depois": "Ao longo de mais de 20 anos, o pai acumulou milhares de cinejornais e filmes seriados e disponibilizava trechos deles a produtores que precisavam de imagens históricas e de arquivo para seus novos filmes. Mantinha",
+   "motivo": "base: newsreels, stock shots, pictures = filmes [conferente: ajustado]"
+  },
+  {
+   "id": "paul-landres",
+   "onde": "x/0/0",
+   "antes": "Ziv prontamente usou a riqueza de filmagens para sua nova série de TV de ontem.",
+   "depois": "Ziv logo usou esse acervo numa nova série de TV, *Yesterday's Newsreel*.",
+   "motivo": "título da série traduzido errado"
+  },
+  {
+   "id": "pauline-starke",
+   "onde": "x/0/0",
+   "antes": "depois de completar a 5a série. Ela acompanhou a mãe para Los Angeles",
+   "depois": "depois de completar a 5ª série. Acompanhou a mãe a Los Angeles",
+   "motivo": "redação"
+  },
+  {
+   "id": "pauline-starke",
+   "onde": "x/1/0",
+   "antes": "Selecionada como uma das estrelas do bebê WAMPAS em 1922, Starke estrelou uma série de filmes de 1916 a 1935.",
+   "depois": "Escolhida em 1922 como uma das WAMPAS Baby Stars (jovens promessas do cinema), Starke atuou em vários filmes de 1916 a 1935.",
+   "motivo": "baby stars"
+  },
+  {
+   "id": "pauline-starke",
+   "onde": "x/2/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal",
+   "motivo": "seção não trata da morte; ponto"
+  },
+  {
+   "id": "pauline-starke",
+   "onde": "x/3/0",
+   "antes": "por suas contribuições para a Motion Pictures.",
+   "depois": "por suas contribuições ao cinema.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "t",
+   "antes": "Pausanias, o Regente",
+   "depois": "Pausânias, o Regente",
+   "motivo": "grafia portuguesa"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "l/0",
+   "antes": "Pausanias era um regente espartano e um general.",
+   "depois": "Pausânias foi um regente e general espartano.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "l/0",
+   "antes": "na Batalha de Plataea.",
+   "depois": "na Batalha de Plateias.",
+   "motivo": "nome português"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "l/0",
+   "antes": "Depois de um intervalo de repetidas prisões e debates sobre sua culpa, ele foi morto de fome por seus companheiros espartanos. O que se sabe de sua vida é em grande parte de acordo com a História da Guerra do Peloponeso de Tucídides, a Bibliotheca historica de Diodoro e um punhado de outras fontes clássicas.",
+   "depois": "Depois de um período de repetidas prisões e debates sobre sua culpa, foi deixado morrer de fome por seus compatriotas espartanos. O que se sabe de sua vida vem em grande parte da *História da Guerra do Peloponeso*, de Tucídides, da *Biblioteca histórica*, de Diodoro, e de um punhado de outras fontes clássicas.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "x/0/0",
+   "antes": "Pausanias era da casa real dos Agiads. Cada cidadão espartano masculino ganhou sua cidadania dedicando suas vidas à sua polis e suas leis. Pausanias teria passado por intenso treinamento militar desde os sete anos de idade e era obrigado a ser um soldado regular até os trinta anos de idade.",
+   "depois": "Pausânias era da casa real dos Ágidas. Todo cidadão espartano do sexo masculino conquistava a cidadania dedicando a vida à sua pólis e às suas leis. Pausânias teria passado por intenso treinamento militar desde os sete anos de idade e teria sido obrigado a servir como soldado regular até os trinta.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "x/1/0",
+   "antes": "Como filho do regente Cleombrotus e sobrinho do rei guerreiro recentemente falecido, Leonidas I, Pausanias era um descendente da casa real espartano dos Agiads,",
+   "depois": "Como filho do regente Cleômbroto e sobrinho do rei guerreiro Leônidas I, morto pouco antes, Pausânias descendia da casa real espartana dos Ágidas,",
+   "motivo": "grafia; concordância"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "x/1/0",
+   "antes": "Após a morte de Leonidas, enquanto o filho do rei, Pleistarco, ainda era minoria, Pausânias serviu como regente de Esparta. Pausanias também foi pai de Pleistoanax, que mais tarde se tornou rei. Os outros filhos de Pausanias eram Cleomenes e Nasteria.",
+   "depois": "Após a morte de Leônidas, enquanto o filho do rei, Pleistarco, ainda era menor de idade, Pausânias serviu como regente de Esparta. Pausânias também foi pai de Plistoanax, que mais tarde se tornou rei. Os outros filhos de Pausânias eram Cleômenes e Nasteria.",
+   "motivo": "minority = menoridade; grafia"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "f/Nascimento",
+   "antes": "Unknown",
+   "depois": "Desconhecido",
+   "motivo": "inglês"
+  },
+  {
+   "id": "pausanias-the-regent",
+   "onde": "f/Morte",
+   "antes": "470–465 BC",
+   "depois": "470–465 a.C.",
+   "motivo": "inglês"
+  },
+  {
+   "id": "peace-of-antalcidas",
+   "onde": "t",
+   "antes": "Paz de Antalcidas",
+   "depois": "Paz de Antálcidas",
+   "motivo": "acento"
+  },
+  {
+   "id": "peace-of-antalcidas",
+   "onde": "l/0",
+   "antes": "que terminou a Guerra de Corinto na Grécia antiga. O tratado também é conhecido como a Paz de Antalcidas, depois de Antalcidas, o diplomata",
+   "depois": "que pôs fim à Guerra de Corinto na Grécia antiga. O tratado também é conhecido como Paz de Antálcidas, em referência a Antálcidas, o diplomata",
+   "motivo": "redação; grafia"
+  },
+  {
+   "id": "peace-of-antalcidas",
+   "onde": "l/0",
+   "antes": "O tratado era mais conhecido na antiguidade, no entanto, como a Paz do Rei, um nome que reflete a profundidade da influência persa no tratado, como o ouro persa tinha impulsionado a guerra anterior. O tratado era uma forma de paz comum, semelhante à Paz dos Trinta Anos que terminou a Primeira Guerra do Peloponeso.",
+   "depois": "Na Antiguidade, porém, era mais conhecido como Paz do Rei, nome que reflete a profunda influência persa no tratado, já que o ouro persa havia alimentado a guerra. O tratado era uma forma de paz comum, semelhante à Paz dos Trinta Anos, que encerrou a Primeira Guerra do Peloponeso.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peace-of-antalcidas",
+   "onde": "x/0/0",
+   "antes": "uma frota ateniense sob Thrasybulus havia colocado com sucesso várias cidades do outro lado do Egeu sob controle ateniense, e estava agindo em colaboração com Evagoras, o rei de Chipre. Como Evagoras era",
+   "depois": "uma frota ateniense sob o comando de Trasíbulo conseguira pôr várias cidades do Egeu sob controle ateniense e agia em colaboração com Evágoras, rei de Chipre. Como Evágoras era",
+   "motivo": "nomes portugueses; redação"
+  },
+  {
+   "id": "peace-of-antalcidas",
+   "onde": "x/0/0",
+   "antes": "Antálcidas, comandante de uma frota espartano, foi convocado para Susa, junto com o sátrapa Tiribazus. Lá, os espartanos e persas elaboraram a forma de um acordo",
+   "depois": "Antálcidas, comandante de uma frota espartana, foi convocado a Susa, junto com o sátrapa Tiribazo. Lá, espartanos e persas esboçaram um acordo",
+   "motivo": "concordância; nome"
+  },
+  {
+   "id": "pecorino-romano",
+   "onde": "l/0",
+   "antes": "usado frequentemente para ralar massas ou outros pratos. O nome Pecorino significa \"ovinos\" ou \"ovelhas\" em italiano; o nome do queijo, embora protegido, é uma descrição ao invés de uma marca: Pecorino Romano significa \"ovelhas de Roma\".",
+   "depois": "frequentemente ralado sobre massas e outros pratos. O nome pecorino significa \"ovino\", \"de ovelha\", em italiano; o nome do queijo, embora protegido, é uma descrição e não uma marca: Pecorino Romano significa \"queijo de ovelha romano\".",
+   "motivo": "redação; sentido [conferente: ajustado]"
+  },
+  {
+   "id": "pecorino-romano",
+   "onde": "l/1",
+   "antes": "quase toda a sua produção real se mudou para a ilha da Sardenha.",
+   "depois": "quase toda a sua produção atual passou para a ilha da Sardenha.",
+   "motivo": "actual = atual"
+  },
+  {
+   "id": "pecorino-romano",
+   "onde": "l/1",
+   "antes": "significando que todos os processos de fabricação devem ocorrer dentro da Sardenha, Lácio ou da província de Grosseto.",
+   "depois": "o que significa que toda a fabricação deve ocorrer na Sardenha, no Lácio ou na província de Grosseto.",
+   "motivo": "redação"
+  },
+  {
+   "id": "pecorino-romano",
+   "onde": "l/2",
+   "antes": "No dia 1o de maio,",
+   "depois": "No dia 1º de maio,",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "pecorino-romano",
+   "onde": "x/0/0",
+   "antes": "O leite é coagulado usando rennet a uma temperatura entre 38-40 C. Uma vez que a coalhada endureceu, é quebrado em coalhadas menores do tamanho de um grão de arroz e cozido a uma temperatura não superior a 48 C. Pecorino Romano deve ser feito com rennet de ovelhas",
+   "depois": "O leite é coagulado com coalho a uma temperatura entre 38 e 40 °C. Depois que a coalhada endurece, é quebrada em pedaços do tamanho de um grão de arroz e cozida a no máximo 48 °C. O Pecorino Romano deve ser feito com coalho de ovelhas",
+   "motivo": "rennet = coalho; unidades"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema mudo inglesa que, após um breve período no palco, teve uma carreira de sucesso como atriz de cinema mudo,",
+   "depois": "foi uma atriz inglesa que, após breve passagem pelo teatro, teve uma carreira de sucesso no cinema mudo,",
+   "motivo": "repetição"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "l/0",
+   "antes": "depois de fazer seu último filme, após o qual ela viveu uma vida de obscuridade.",
+   "depois": "depois de fazer seu último filme e passou a viver no anonimato.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "x/0/0",
+   "antes": "e uma meia irmã, Ethel.",
+   "depois": "e uma meia-irmã, Ethel.",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "x/0/0",
+   "antes": "O primeiro convento que ela frequentou foi Seroule em Verviers, na fronteira da Bélgica. Foi a primeira cidade",
+   "depois": "O primeiro convento que ela frequentou foi o de Seroule, em Verviers, cidade belga perto da fronteira. Verviers foi a primeira cidade",
+   "motivo": "redação; ambiguidade"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "x/1/0",
+   "antes": "quando ela também navegou para Liverpool, tendo anteriormente residido nos Estados Unidos.",
+   "depois": "ano em que voltou de navio para Liverpool, depois de ter morado nos Estados Unidos.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "x/1/1",
+   "antes": "e foi cremado lá",
+   "depois": "e foi cremada lá",
+   "motivo": "gênero"
+  },
+  {
+   "id": "peggy-hyland",
+   "onde": "f/Morte",
+   "antes": "19 de setembro de 1973 (aged 89)",
+   "depois": "19 de setembro de 1973 (89 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "peggy-moran",
+   "onde": "x/1/0",
+   "antes": "Koster e Moran tiveram dois filhos. Depois que Koster se aposentou em 1966, o casal viajou extensivamente até sua morte em 1988.",
+   "depois": "Moran foi casada com Henry Koster, com quem teve dois filhos. Depois que Koster se aposentou, em 1966, o casal viajou muito até a morte dele, em 1988.",
+   "motivo": "Koster não apresentado; ambiguidade"
+  },
+  {
+   "id": "peggy-moran",
+   "onde": "x/2/0",
+   "antes": "após seu 84o aniversário",
+   "depois": "após seu 84º aniversário",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "t",
+   "antes": "Comprimido de maldição de Pela",
+   "depois": "Tabuleta de maldição de Pela",
+   "motivo": "tablet = tabuleta"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "l/0",
+   "antes": "é um texto escrito em um idioma grego dórico distinto, encontrado em Pela, a antiga capital da Macedônia, em 1986. Ót contém uma maldição ou feitiço mágico (katadesmos) inscrito em um pergaminho de chumbo, datado da primeira metade do século IV aC (BC). Foi publicado no Hellenic Dialectologia Journal em 1993 e está atualmente realizada no Museu Arqueológico de Pella. A tabuleta de maldição de Pela exibe algumas das características típicas do noroeste grego, bem como um conjunto de características dóricas únicas que não aparecem em outros subdialetos desta família (por exemplo, Epirote, Locrian).",
+   "depois": "é um texto escrito numa forma característica do grego dórico, encontrado em 1986 em Pela, a antiga capital da Macedônia. Contém uma maldição ou feitiço mágico (katadesmos) inscrito numa lâmina de chumbo enrolada, datada da primeira metade do século 4 a.C. Foi publicada no *Hellenic Dialectology Journal* em 1993 e hoje está guardada no Museu Arqueológico de Pela. A tabuleta exibe algumas das características típicas do grego do noroeste, além de um conjunto de características dóricas únicas, que não aparecem em outros subdialetos dessa família (por exemplo, o epirota e o lócrio).",
+   "motivo": "lixo; held = guardada; grafia"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "l/0",
+   "antes": "Isso indica que um dialeto grego dórico não foi importado, mas próprio da Macedônia. Como resultado, a tabuleta de maldição de Pella foi encaminhada como um argumento de que a antiga Macedônia era uma variedade de grego do noroeste, e um dos dialetos dóricos.",
+   "depois": "Isso indica que o dialeto grego dórico não foi importado, mas era próprio da Macedônia. Por isso, a tabuleta tem sido apresentada como argumento de que o antigo macedônio era uma variedade do grego do noroeste e um dos dialetos dóricos.",
+   "motivo": "sentido (a língua, não o país)"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "l/1",
+   "antes": "Ela pretendia impedir o casamento de seu interesse amoroso, Dionísio, com Thetima,",
+   "depois": "Ela queria impedir o casamento de seu amado, Dionísio, com Thetima,",
+   "motivo": "redação"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "l/1",
+   "antes": "O feitiço foi confiado ao cadáver de um homem falecido, chamado Macron.",
+   "depois": "O feitiço foi confiado ao cadáver de um morto chamado Macron.",
+   "motivo": "redundância"
+  },
+  {
+   "id": "pella-curse-tablet",
+   "onde": "f/Local",
+   "antes": "Museu Arqueológico de Pella",
+   "depois": "Museu Arqueológico de Pela",
+   "motivo": "grafia"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/0",
+   "antes": "três Goya Awards",
+   "depois": "três prêmios Goya",
+   "motivo": "inglês"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/1",
+   "antes": "Cruz fez sua estréia na televisão aos 16 anos, e sua estréia no cinema",
+   "depois": "Cruz estreou na televisão aos 16 anos e no cinema",
+   "motivo": "ortografia; redação"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/1",
+   "antes": "Ela também produziu vários filmes que ela realizou, incluindo Ma Ma Ma (2015)",
+   "depois": "Ela também produziu vários filmes em que atuou, incluindo Ma Ma (2015)",
+   "motivo": "realizar; título duplicado"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/2",
+   "antes": "Ela também foi indicada para os prêmios da Academia por Volver (2006), Nove (2009) e Parallel Mothers (2021).",
+   "depois": "Ela também foi indicada ao Oscar por Volver (2006), Nine (2009) e Mães Paralelas (2021).",
+   "motivo": "título Nine; coerência"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/2",
+   "antes": "Piratas do Caribe: On Stranger Tides (2011)",
+   "depois": "Piratas do Caribe: Navegando em Águas Misteriosas (2011)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/2",
+   "antes": "na minissérie de FX",
+   "depois": "na minissérie do canal FX",
+   "motivo": "redação"
+  },
+  {
+   "id": "penrhyn-stanlaws",
+   "onde": "l/0",
+   "antes": "foi um cover artist e diretor de cinema. Sydney Adamson, que também se tornou ilustradora,",
+   "depois": "foi um ilustrador de capas de revista e diretor de cinema. Sydney Adamson, que também se tornou ilustrador,",
+   "motivo": "inglês; gênero"
+  },
+  {
+   "id": "penrhyn-stanlaws",
+   "onde": "x/0/0",
+   "antes": "Um artista de capa bem sucedido, ele escolheu Anna Q. Nilsson para se tornar uma de suas modelos. Ele selecionou modelos femininas que fizeram turnês de automóvel para promover empréstimos da liberdade.",
+   "depois": "Ilustrador de capas bem-sucedido, escolheu Anna Q. Nilsson como uma de suas modelos. Selecionou modelos que viajaram de automóvel para promover os Liberty Loans, empréstimos de guerra do governo americano.",
+   "motivo": "Liberty Loans; redação [conferente: ajustado]"
+  },
+  {
+   "id": "penrhyn-stanlaws",
+   "onde": "x/0/1",
+   "antes": "Stanlaws organizou um sindicato para construir o Hotel des Artistes no 1 West 67th com um grande estúdio de cobertura.",
+   "depois": "Stanlaws organizou um consórcio para construir o Hotel des Artistes, no número 1 da West 67th Street, com um grande estúdio na cobertura.",
+   "motivo": "syndicate = consórcio"
+  },
+  {
+   "id": "penrhyn-stanlaws",
+   "onde": "x/0/2",
+   "antes": "Ele era um fã da aparência de Madge Bellamy.",
+   "depois": "Era admirador da beleza de Madge Bellamy.",
+   "motivo": "redação"
+  },
+  {
+   "id": "percy-marmont",
+   "onde": "x/0/0",
+   "antes": "como ídolo matinê em Hollywood durante a era silenciosa. Ele marcou um grande sucesso com If Winter Comes (mais tarde refeito pela MGM em 1947)",
+   "depois": "como galã das matinês em Hollywood na era do cinema mudo. Fez grande sucesso com *If Winter Comes* (refilmado pela MGM em 1947)",
+   "motivo": "silent era = cinema mudo"
+  },
+  {
+   "id": "percy-marmont",
+   "onde": "x/0/0",
+   "antes": "bem como interpretar um dos interesses amorosos de Clara Bow no filme Mantrap (1926)",
+   "depois": "além de interpretar um dos pretendentes de Clara Bow no filme *Mantrap* (1926)",
+   "motivo": "redação"
+  },
+  {
+   "id": "peregrinus-roman",
+   "onde": "t",
+   "antes": "Peregrinus (romano)",
+   "depois": "Peregrino (Roma Antiga)",
+   "motivo": "título em português"
+  },
+  {
+   "id": "peregrinus-roman",
+   "onde": "l/0",
+   "antes": "um peregrino era um sujeito provincial livre do Império que não era um cidadão romano. Peregrini constituiu a grande maioria dos habitantes do Império nos séculos I e II dC. Em 212, todos os habitantes livres do Império receberam a cidadania do Constitutio Antoniniana, com exceção dos dediticii, pessoas que se tornaram sujeitas a Roma através da rendição na guerra, e escravos libertados.",
+   "depois": "um peregrino (em latim, peregrinus) era um súdito livre das províncias do Império que não tinha cidadania romana. Os peregrini constituíam a grande maioria dos habitantes do Império nos séculos 1 e 2 d.C. Em 212, todos os habitantes livres do Império receberam a cidadania pela Constituição Antoniniana (Constitutio Antoniniana), com exceção dos dediticii, povos que se submeteram a Roma por rendição na guerra, e dos escravos libertos.",
+   "motivo": "subject = súdito; redação"
+  },
+  {
+   "id": "peregrinus-roman",
+   "onde": "l/1",
+   "antes": "O latim peregrino \"estrangeiro, um estrangeiro\" está relacionado com o latim advérbio peregre \"exterior\", composto de per- \"através\" e uma forma assimilada de ager \"campo, país\", ou seja, \"sobre as terras\"; o -e é um sufixo adverbial. Durante a República Romana, o termo peregrino simplesmente denotava qualquer pessoa que não possuía cidadania romana, total ou parcial, se essa pessoa estava sob o domínio romano ou não. Tecnicamente, isso permaneceu o caso durante a era imperial, mas na prática o termo se limitou a assuntos do Império, com habitantes de regiões fora das fronteiras do Império denotados bárbaros (bárbaros).",
+   "depois": "O latim *peregrinus*, \"estrangeiro, forasteiro\", está relacionado com o advérbio latino *peregre*, \"no exterior\", composto de *per-*, \"através\", e de uma forma assimilada de *ager*, \"campo, terra\", ou seja, \"através das terras\"; o -e é um sufixo adverbial. Durante a República Romana, o termo designava qualquer pessoa que não tivesse cidadania romana, plena ou parcial, estivesse ou não sob domínio romano. Tecnicamente, isso continuou valendo na era imperial, mas na prática o termo passou a designar só os súditos do Império, e os habitantes de regiões fora de suas fronteiras eram chamados *barbari* (bárbaros).",
+   "motivo": "subjects = súditos; redação"
+  },
+  {
+   "id": "peregrinus-roman",
+   "onde": "x/0/0",
+   "antes": "Nos séculos I e 2, a grande maioria (80-90%) dos habitantes do império eram peregrinos.",
+   "depois": "Nos séculos 1 e 2, a grande maioria (80-90%) dos habitantes do Império era de peregrinos.",
+   "motivo": "século; concordância"
+  },
+  {
+   "id": "peregrinus-roman",
+   "onde": "x/0/0",
+   "antes": "Gallia Narbonensis (sul da França), Hispania Baética (Andalusia, Espanha) e África procônsulis (Tunísia). Isso poderia explicar a semelhança do léxico das línguas ibérica, italiana e occitana em comparação com o francês e outras línguas.",
+   "depois": "Gália Narbonense (sul da França), Hispânia Bética (Andaluzia, Espanha) e África Proconsular (Tunísia). Isso poderia explicar a semelhança de vocabulário entre as línguas ibéricas, o italiano e o occitano, em comparação com o francês e outras línguas.",
+   "motivo": "nomes portugueses; redação"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "t",
+   "antes": "Pescennius Niger",
+   "depois": "Pescênio Níger",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "l/0",
+   "antes": "Gaius Pescennius Níger (c. 135-194) foi um usurpador romano de 193-194",
+   "depois": "Caio Pescênio Níger (c. 135-194) foi um usurpador romano de 193 a 194",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "l/0",
+   "antes": "à elevação de Didius Julianus,",
+   "depois": "à ascensão de Dídio Juliano,",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "x/0/0",
+   "antes": "os pais do Níger eram Annius Fuscus e Lamprídio. Também afirma que seu avô era um supervisor de Aquinum. Ele pode ter tido um irmão chamado Públio Pescennius Níger que está registrado em uma inscrição como membro dos Irmãos Arval",
+   "depois": "os pais de Níger eram Ânio Fusco e Lamprídia. A obra também afirma que seu avô era curador de Aquino. Ele pode ter tido um irmão chamado Públio Pescênio Níger, registrado numa inscrição como membro dos Irmãos Arvais",
+   "motivo": "Lampridia (mãe); curator; grafia"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "x/1/0",
+   "antes": "Embora o Níger tenha nascido",
+   "depois": "Embora Níger tenha nascido",
+   "motivo": "artigo"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "x/1/0",
+   "antes": "e que ele serviu em uma campanha militar na Dácia no início do reinado de Commodus. Durante o final dos anos 180, Níger foi eleito como cônsul sufetista, após o que Commodus fez dele legado imperial da Síria em 191.",
+   "depois": "e que tenha servido numa campanha militar na Dácia no início do reinado de Cômodo. No fim da década de 180, Níger foi eleito cônsul sufecto, e depois Cômodo o fez legado imperial da Síria, em 191.",
+   "motivo": "suffect = sufecto; grafia"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "x/2/0",
+   "antes": "O nome Pescennius Niger significa literalmente \"pescennius preto\", que contrasta com um de seus rivais para o trono em 194, Clodius Albinus, cujo nome significa \"Clodius branco\".",
+   "depois": "O nome Pescênio Níger significa literalmente \"Pescênio, o Negro\", o que contrasta com um de seus rivais ao trono em 194, Clódio Albino, cujo nome significa \"Clódio, o Branco\".",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "x/2/0",
+   "antes": "um \"homem escuro\" (é é é ) invadiu o acampamento do imperador, que foi interpretado como referindo-se a Pescennius Níger.",
+   "depois": "um \"homem escuro\" invadiu o acampamento do imperador, sonho que foi interpretado como referência a Pescênio Níger.",
+   "motivo": "lixo; grafia"
+  },
+  {
+   "id": "pescennius-niger",
+   "onde": "f/Morte",
+   "antes": "194 (aged 53–59)",
+   "depois": "194 (53–59 anos)",
+   "motivo": "inglês"
+  },
+  {
+   "id": "peyo",
+   "onde": "x/0/0",
+   "antes": "Era filho de um pai inglês e de uma mãe belga.",
+   "depois": "Era filho de pai inglês e mãe belga.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peyo",
+   "onde": "x/1/0",
+   "antes": "baseado na pronúncia errada de Pierrot (uma forma diminuta de Pierre) de um primo inglês.",
+   "depois": "tirado da pronúncia errada de Pierrot (diminutivo de Pierre) por um primo inglês.",
+   "motivo": "redação"
+  },
+  {
+   "id": "peyo",
+   "onde": "x/1/1",
+   "antes": "um pequeno e de curta duração estúdio de animação belga,",
+   "depois": "um pequeno estúdio de animação belga de vida curta,",
+   "motivo": "redação"
+  },
+  {
+   "id": "peyo",
+   "onde": "x/1/1",
+   "antes": "ele trouxe seu personagem Johan para a revista Spirou, a quem ele logo deu um companheiro, o pequeno Peewit; a tira logo se tornou um grampo dos semanários. Peyo introduziu os Smurfs no enredo de Johan e Peewit A Flauta Mágica em 1958; os personagens rapidamente suplantaram Johan e Peewit em popularidade e os deixaram para trás para sua própria série.",
+   "depois": "ele levou seu personagem Johan para a revista Spirou e logo lhe deu um companheiro, o pequeno Peewit; a série logo se tornou presença constante na revista semanal. Peyo introduziu os Smurfs na história *A Flauta Mágica*, de Johan e Peewit, em 1958; os personagens rapidamente superaram Johan e Peewit em popularidade e ganharam série própria.",
+   "motivo": "staple ≠ grampo; redação"
+  },
+  {
+   "id": "peyo",
+   "onde": "x/2/0",
+   "antes": "La Flûte à Six Schtroumpfs (The Six Smurfed Flute). Como os Smurfs se tornaram cada vez mais populares, Peyo começou um estúdio no início dos anos 1960, onde um número de talentosos artistas",
+   "depois": "*La Flûte à six schtroumpfs* (A flauta de seis smurfs). Como os Smurfs se tornavam cada vez mais populares, Peyo fundou um estúdio no início dos anos 1960, onde vários talentosos artistas",
+   "motivo": "inglês; redação"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "pamela-blake",
+   "onde": "x/1/1",
+   "problema": "sobrenome do primeiro marido 'Taggert' no texto diverge da ficha ('McTaggart')"
+  },
+  {
+   "id": "paul-landres",
+   "onde": "f/Nascimento",
+   "problema": "ficha diz 21 de agosto de 1912; o texto (l/0) diz 12 de agosto"
+  },
+  {
+   "id": "paul-landres",
+   "onde": "x/0/0",
+   "problema": "nome da empresa incoerente: 'Biblioteca Geral de Cinema' e depois 'o General Film'"
+  },
+  {
+   "id": "peggy-moran",
+   "onde": "x/0/0",
+   "problema": "nome de nascimento 'Marie Jeanette' diverge de l/0 ('Mary Jeanette')"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/1",
+   "problema": "títulos de filmes em inglês (Open Your Eyes, Live Flesh, All About My Mother, Broken Embraces etc.) misturados com títulos brasileiros (Dor e Glória, Mães Paralelas)"
+  },
+  {
+   "id": "penelope-cruz",
+   "onde": "l/2",
+   "problema": "títulos em inglês misturados com brasileiros (Vanilla Sky, Murder on the Orient Express, Everybody Knows ao lado de Competição Oficial)"
+  },
+  {
+   "id": "palaio-faliro",
+   "onde": "x/0/0",
+   "problema": "'km2' em vez de 'km²'"
+  }
+ ]
+}

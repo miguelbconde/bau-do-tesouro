@@ -1,0 +1,850 @@
+{
+ "edicoes": [
+  {
+   "id": "virginia-bruce",
+   "onde": "x/0/0",
+   "antes": "O diretório da cidade de Fargo documenta que a família Briggs morava lá na Rua 421 14th South.",
+   "depois": "O catálogo de endereços de Fargo registra que a família Briggs morava no número 421 da 14th Street South.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "virginia-bruce",
+   "onde": "x/0/0",
+   "antes": "com a intenção de se matricular na Universidade da Califórnia, Los Angeles, quando uma aposta amigável a enviou em busca de trabalho no cinema.",
+   "depois": "com a intenção de se matricular na Universidade da Califórnia em Los Angeles, quando uma aposta entre amigos a levou a procurar trabalho no cinema.",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-bruce",
+   "onde": "x/1/0",
+   "antes": "foi em 1929 como um extra para a Paramount em Why Bring That Up? Em 1930, ela apareceu na Broadway no musical Smiles at the Ziegfeld Theatre, seguido pela produção da Broadway America's Sweetheart em 1931.",
+   "depois": "foi em 1929, como figurante da Paramount em *Why Bring That Up?*. Em 1930, apareceu na Broadway no musical *Smiles*, no Ziegfeld Theatre, e em 1931 na montagem da Broadway de *America's Sweetheart*.",
+   "motivo": "falso cognato (extra); nome do teatro grudado no título"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "l/0",
+   "antes": "4 de novembro de 1917 2 de janeiro de 1992",
+   "depois": "4 de novembro de 1917 – 2 de janeiro de 1992",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "x/0/0",
+   "antes": "Virginia era uma criança única, nascida em Londres. O pai dela era Sir John Field, o juiz do Circuito do Tribunal do Condado de Leicester.",
+   "depois": "Virginia era filha única e nasceu em Londres. Seu pai era Sir John Field, juiz de circuito do tribunal de condado de Leicester.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "x/0/0",
+   "antes": "e sua tia era atriz britânica e diretora Auriol Lee.",
+   "depois": "e sua tia era a atriz e diretora britânica Auriol Lee.",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "x/1/0",
+   "antes": "Field tem uma estrela em 1751 Vine Street, Los Angeles na Calçada da Fama de Hollywood, dedicada em 8 de fevereiro de 1960.",
+   "depois": "Field tem uma estrela na Calçada da Fama de Hollywood, no número 1751 da Vine Street, em Los Angeles, inaugurada em 8 de fevereiro de 1960.",
+   "motivo": "ordem, tradução literal"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "x/2/0",
+   "antes": "Field casou três vezes. Seus cônjuges incluíam atores como Paul Douglas e Willard Parker.",
+   "depois": "Field casou-se três vezes. Entre seus maridos estavam os atores Paul Douglas e Willard Parker.",
+   "motivo": "redação"
+  },
+  {
+   "id": "virginia-field",
+   "onde": "x/3/0",
+   "antes": "e suas cinzas espalhadas no mar.",
+   "depois": "e suas cinzas foram espalhadas no mar.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "virginia-vale",
+   "onde": "l/0",
+   "antes": "20 de maio de 1920 14 de setembro de 2006",
+   "depois": "20 de maio de 1920 – 14 de setembro de 2006",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "virginia-vale",
+   "onde": "l/0",
+   "antes": "Ela estrelou em vários filmes B westerns, mas também teve uma variedade de outros papéis, notavelmente em Blonde Comet (1941), no qual ela interpretou um piloto de corrida.",
+   "depois": "Estrelou vários faroestes B, mas também teve papéis variados, sobretudo em *Blonde Comet* (1941), no qual interpretou uma piloto de corrida.",
+   "motivo": "inglês solto, gênero"
+  },
+  {
+   "id": "virginia-vale",
+   "onde": "x/0/0",
+   "antes": "ela era uma operadora de switchboards em Dallas, Texas, e aperfeiçoou suas habilidades de atuação em produções em um pequeno teatro em Dallas. Depois que um representante da Paramount Pictures a viu em um papel de liderança, ele a convidou para fazer um teste de tela, o que levou a um contrato. Outra fonte diz que Howe trabalhava no quadro de controle no escritório da Metro-Goldwyn-Mayer em Dallas, onde um olheiro de talentos da Paramount a encontrou e assinou um contrato.",
+   "depois": "ela era telefonista em Dallas, no Texas, e aperfeiçoou a atuação em montagens de um pequeno teatro da cidade. Depois que um representante da Paramount Pictures a viu num papel principal, convidou-a para um teste de câmera, que lhe valeu um contrato. Outra fonte diz que Howe era telefonista no escritório da Metro-Goldwyn-Mayer em Dallas, onde um caça-talentos da Paramount a descobriu e a contratou.",
+   "motivo": "inglês solto, tradução literal"
+  },
+  {
+   "id": "virginia-vale",
+   "onde": "f/Ocupação",
+   "antes": "Atriz EUA Figura Skating Juiz Secretário Executivo",
+   "depois": "Atriz, juíza de patinação artística, secretária executiva",
+   "motivo": "inglês solto, gênero"
+  },
+  {
+   "id": "vivian-martin",
+   "onde": "l/0",
+   "antes": "foi uma atriz de cinema mudo e de teatro americana.",
+   "depois": "foi uma atriz americana de teatro e de cinema mudo.",
+   "motivo": "ordem"
+  },
+  {
+   "id": "vivian-martin",
+   "onde": "x/0/0",
+   "antes": "Nascido e criado em Grand Rapids",
+   "depois": "Nascida e criada em Grand Rapids",
+   "motivo": "gênero"
+  },
+  {
+   "id": "vivian-martin",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "vivian-martin",
+   "onde": "x/1/0",
+   "antes": "De 28 de fevereiro de 1926 até sua morte em março de 1938, o marido de Martin foi escritor publicitário, editor de revistas, executivo de rádio e antigo compositor Arthur Hiram Samuels.",
+   "depois": "De 28 de fevereiro de 1926 até a morte dele, em março de 1938, Martin foi casada com o publicitário, editor de revistas, executivo de rádio e ex-compositor Arthur Hiram Samuels.",
+   "motivo": "ambiguidade (morte de quem)"
+  },
+  {
+   "id": "vivian-martin",
+   "onde": "x/1/1",
+   "antes": "Um atestado de morte pago no New York Times reconheceu sua associação de longa data com a Escola Infantil Profissional em Nova York, tanto como modelo de espírito/papel de parentesco quanto generoso doador financeiro.",
+   "depois": "Um obituário pago no New York Times destacou seu longo vínculo com a Professional Children's School, de Nova York, tanto como alma afim e exemplo quanto como generosa doadora.",
+   "motivo": "frase sem sentido (kindred spirit/role model), gênero; ajustado: kindred spirit = alma afim"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "t",
+   "antes": "Von Ryan's Express",
+   "depois": "O Expresso de Von Ryan",
+   "motivo": "título brasileiro confirmado na pt.wikipedia (bra: O Expresso de Von Ryan)"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "l/0",
+   "antes": "Von Ryan's Express é um filme de aventura",
+   "depois": "*O Expresso de Von Ryan* (*Von Ryan's Express*) é um filme de aventura",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "l/0",
+   "antes": "um grupo de prisioneiros de guerra aliados (POWs) que tentam uma fuga ousada seq estrando um trem de carga carregando prisioneiros aliados, e depois pegando o trem através da Itália",
+   "depois": "um grupo de prisioneiros de guerra aliados que tentam uma fuga ousada sequestrando um trem de carga que transporta prisioneiros aliados e conduzindo-o através da Itália",
+   "motivo": "palavra partida, inglês solto"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "l/0",
+   "antes": "mais notavelmente o final",
+   "depois": "sobretudo o final",
+   "motivo": "redação"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "x/0/0",
+   "antes": "e seu simpático segundo em comando, o capitão Vittorio Oriani. A maioria dos prisioneiros são dos Fusiliers britânicos cujo comandante morreu recentemente depois de ser colocado em uma \"caixa de suor\" como punição por bater Battaglia.",
+   "depois": "e por seu simpático subcomandante, o capitão Vittorio Oriani. A maioria dos prisioneiros é de fuzileiros britânicos, cujo comandante morreu pouco antes, depois de ser posto numa \"caixa de suor\" como castigo por ter batido em Battaglia.",
+   "motivo": "tradução literal, inglês solto"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "f/Roteiro",
+   "antes": "Wendell Mayes Joseph Landon",
+   "depois": "Wendell Mayes, Joseph Landon",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "f/Elenco",
+   "antes": "Frank Sinatra Trevor Howard Raffaella Carrà Brad Dexter Sergio Fantoni John Leyton Edward Mulhare Wolfgang Preiss",
+   "depois": "Frank Sinatra, Trevor Howard, Raffaella Carrà, Brad Dexter, Sergio Fantoni, John Leyton, Edward Mulhare, Wolfgang Preiss",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "von-ryan-s-express",
+   "onde": "f/Idioma",
+   "antes": "Inglês/italiano/alemão",
+   "depois": "Inglês, italiano, alemão",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "votum",
+   "onde": "l/0",
+   "antes": "um votum (plural vota;) é um voto",
+   "depois": "um votum (plural vota) é um voto",
+   "motivo": "parênteses com lixo"
+  },
+  {
+   "id": "votum",
+   "onde": "l/0",
+   "antes": "Como resultado dessa ação verbal, a é também aquela que cumpre um voto, isto é, a coisa prometida, como oferendas, uma estátua, ou mesmo um edifício do templo. É, portanto, um aspecto da natureza contratual da religião romana, uma negociação expressa por: \"Eu dou que você pode dar.\"",
+   "depois": "Por extensão, votum é também aquilo com que se cumpre o voto, isto é, a coisa prometida, como oferendas, uma estátua ou mesmo um templo. É, portanto, um aspecto da natureza contratual da religião romana, uma barganha expressa pela fórmula \"dou para que dês\".",
+   "motivo": "palavra sumida, frase sem sentido"
+  },
+  {
+   "id": "votum",
+   "onde": "x/0/h",
+   "antes": "Vota privada.",
+   "depois": "Vota privata",
+   "motivo": "latim traduzido pela metade, ponto no título"
+  },
+  {
+   "id": "votum",
+   "onde": "x/0/0",
+   "antes": "Estes são regularmente marcados com as letras V.S.L.M., votum solvit libers merito,",
+   "depois": "Esses votos trazem com frequência as letras V.S.L.M., votum solvit libens merito,",
+   "motivo": "erro no latim, redação; ajustado: concordância com 'Vota privata são atestados'"
+  },
+  {
+   "id": "votum",
+   "onde": "x/1/h",
+   "antes": "Vota pública.",
+   "depois": "Vota publica",
+   "motivo": "latim traduzido pela metade, ponto no título"
+  },
+  {
+   "id": "votum",
+   "onde": "x/1/0",
+   "antes": "vota pública ou vota pro saúda rei publicae",
+   "depois": "vota publica ou vota pro salute rei publicae",
+   "motivo": "latim traduzido por engano"
+  },
+  {
+   "id": "votum",
+   "onde": "x/1/0",
+   "antes": "eventualmente fixada em 1 de janeiro (Kal. Ian.). Estes foram acompanhados por vota para César (vota pro Caesare ou pro saúda Caesaris) em 44 a.C..",
+   "depois": "data que acabou fixada em 1º de janeiro (Kal. Ian.). Em 44 a.C., foram acompanhados de vota em favor de César (vota pro Caesare ou pro salute Caesaris).",
+   "motivo": "falso cognato (eventualmente), latim traduzido por engano, pontuação; ajustado: 'vota por César' ambíguo"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/0",
+   "antes": "Vyjayanthimala Bali (Raman, 13 de agosto de 1933), conhecida mononimamente como Vyjayanthimala,",
+   "depois": "Vyjayanthimala Bali (nascida Raman; 13 de agosto de 1933), conhecida apenas como Vyjayanthimala,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/0",
+   "antes": "uma das atrizes mais bem pagas e líderes dos anos 1950 e 1960",
+   "depois": "uma das atrizes mais bem pagas e mais destacadas dos anos 1950 e 1960",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/0",
+   "antes": "ela foi premiada com o Padma Shri do Governo da Índia em 1968 e depois com Padma Vibhushan em 2024.",
+   "depois": "recebeu do governo da Índia o Padma Shri, em 1968, e o Padma Vibhushan, em 2024.",
+   "motivo": "redação"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/1",
+   "antes": "Ela fez sua estréia na tela com a idade de dezesseis anos com o filme Tamil Vaazhkai (1949), e seguiu isso com um papel no filme Telugu Jeevitham (1950). Seu primeiro trabalho no cinema hindi foi o filme de orientação social Bahar (1951), que ela encabeçou, e alcançou seu avanço com o romance Nagin (1954).",
+   "depois": "Estreou no cinema aos 16 anos, com o filme tâmil Vaazhkai (1949), e em seguida fez um papel no filme telugo Jeevitham (1950). Seu primeiro trabalho no cinema hindi foi o drama social Bahar (1951), em que foi a protagonista, e firmou-se com o romance Nagin (1954).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/1",
+   "antes": "Chandramukhi, um tawaif com um coração de ouro. O filme e sua atuação foram muito elogiados, mais tarde considerado como sua magnum opus. Para Devdas, ela ganhou o prêmio Filmfare de Melhor Atriz Coadjuvante que ela recusou, afirmando que ela desempenhou um papel de liderança igual ao de Suchitra Sen, sua co-estrela, e assim ela não poderia aceitar o prêmio por um papel coadjuvante. Ela passou a estrelar em uma série de sucessos comerciais, que incluem",
+   "depois": "Chandramukhi, uma tawaif (cortesã) de bom coração. O filme e sua atuação foram muito elogiados, e o papel passou a ser considerado sua obra-prima. Por Devdas, ganhou o prêmio Filmfare de Melhor Atriz Coadjuvante, mas o recusou, alegando que seu papel era tão principal quanto o de Suchitra Sen, sua colega de elenco, e que por isso não podia aceitar um prêmio de coadjuvante. Estrelou em seguida uma série de sucessos comerciais, entre eles",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/1",
+   "antes": "Seus papéis no drama social Sadhna (1958) e no romance paranormal Madhumati (1958), cada um lhe rendeu uma indicação para o Filmfare Awards de Melhor Atriz, vencendo pela primeira vez, o que faz dela a primeira atriz a receber duas indicações em uma categoria de atuação no mesmo ano. As indicações também fazem dela a primeira multi-nomeada em todas as categorias. Essa vitória faz dela a primeira artista na história da Filmfare a vencer em ambas as categorias principais e de apoio.",
+   "depois": "Seus papéis no drama social Sadhna (1958) e no romance paranormal Madhumati (1958) renderam-lhe, cada um, uma indicação ao Filmfare de Melhor Atriz, e ela venceu por Sadhna; foi a primeira intérprete a receber duas indicações numa mesma categoria de atuação no mesmo ano. Essas indicações também fizeram dela a primeira pessoa com mais de uma indicação no mesmo ano, considerando todas as categorias. Com essa vitória, tornou-se a primeira artista na história do Filmfare a vencer tanto na categoria principal quanto na de coadjuvante.",
+   "motivo": "frases truncadas, tradução literal; ajustado: base diz 'winning for the former' (venceu por Sadhna), conferido na en.wikipedia"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/2",
+   "antes": "o drama policial Gunga Jumna (1961) viu Vyjayanthimala interpretando uma bela aldeia rústica, Dhanno,",
+   "depois": "no drama policial Gunga Jumna (1961), Vyjayanthimala interpretou Dhanno, uma bela moça da roça,",
+   "motivo": "tradução literal (aldeia por aldeã)"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/2",
+   "antes": "Ela continuou reinventando sua imagem, ganhando uma recepção mista depois de aparecer em um maiô de uma peça em um papel de filme.",
+   "depois": "Continuou a renovar sua imagem e teve recepção dividida ao aparecer de maiô num filme.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/2",
+   "antes": "que foi baseado na vida de Nagarvadhu, cortesã real de Vaishali, Amrapali.",
+   "depois": "baseado na vida de Amrapali, a nagarvadhu (cortesã real) de Vaishali.",
+   "motivo": "ordem trocada"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/2",
+   "antes": "o filme de swashbuckler Suraj (1966)",
+   "depois": "o filme de capa e espada Suraj (1966)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "l/3",
+   "antes": "Vyjayanthimala se aposentou da indústria de atuação.",
+   "depois": "Vyjayanthimala deixou a carreira de atriz.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "x/0/0",
+   "antes": "foi escolhida para realizar uma dança clássica indiana para o Papa Pio XII, enquanto sua mãe estava em audiência em 1940 na Cidade do Vaticano. Vyjayanthimala frequentou a Escola Secundária do Sagrado Coração, Convento de Apresentação, Parque da Igreja, Chennai.",
+   "depois": "foi escolhida para apresentar uma dança clássica indiana ao papa Pio XII, numa audiência de que sua mãe participava, em 1940, na Cidade do Vaticano. Vyjayanthimala estudou na Sacred Heart Higher Secondary School, do Presentation Convent, em Church Park, Chennai.",
+   "motivo": "tradução literal de nomes próprios, redação"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "x/0/0",
+   "antes": "K. P. Kittappa Pillai e Thanjavur K. P. Sivanandam, e Manakkal",
+   "depois": "K. P. Kittappa Pillai, Thanjavur K. P. Sivanandam e Manakkal",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "x/0/0",
+   "antes": "na estrada Narayan Shastri, Mysore.",
+   "depois": "na Narayan Shastri Road, em Mysore.",
+   "motivo": "tradução de nome de rua"
+  },
+  {
+   "id": "w-lee-wilder",
+   "onde": "x/0/0",
+   "antes": "Filho de pais judeus Maximillian Wilder e sua esposa Eugenia Wilder,",
+   "depois": "Filho do casal judeu Maximillian e Eugenia Wilder,",
+   "motivo": "redação"
+  },
+  {
+   "id": "w-lee-wilder",
+   "onde": "x/0/0",
+   "antes": "era dono de uma cadeia de restaurantes ferroviários.",
+   "depois": "era dono de uma rede de restaurantes em estações ferroviárias.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "waheeda-rehman",
+   "onde": "l/0",
+   "antes": "Seus elogios incluem um prêmio nacional de cinema e três prêmios Filmfare. Ela foi homenageada com os prêmios civis da Índia, o Padma Shri em 1972 e o Padma Bhushan em 2011.",
+   "depois": "Entre seus prêmios estão um National Film Award e três prêmios Filmfare. Recebeu as honrarias civis indianas Padma Shri, em 1972, e Padma Bhushan, em 2011.",
+   "motivo": "falso cognato (accolades)"
+  },
+  {
+   "id": "waheeda-rehman",
+   "onde": "l/1",
+   "antes": "Rehman fez sua estréia como atriz",
+   "depois": "Rehman estreou como atriz",
+   "motivo": "redação"
+  },
+  {
+   "id": "waheeda-rehman",
+   "onde": "l/1",
+   "antes": "com o cineasta hindu Guru Dutt",
+   "depois": "com o cineasta Guru Dutt, do cinema hindi,",
+   "motivo": "erro de tradução (Hindi, não hindu); ajustado: 'cineasta do cinema' redundante"
+  },
+  {
+   "id": "waheeda-rehman",
+   "onde": "l/1",
+   "antes": "Por interpretar uma mulher de clã no drama criminal Reshma Aur Shera (1971), ela ganhou o prêmio nacional de cinema de melhor atriz.",
+   "depois": "Por interpretar uma mulher de um clã no drama policial Reshma Aur Shera (1971), ganhou o National Film Award de Melhor Atriz.",
+   "motivo": "nome do prêmio, redação"
+  },
+  {
+   "id": "wallace-worsley",
+   "onde": "l/0",
+   "antes": "durante a era silenciosa",
+   "depois": "na era do cinema mudo",
+   "motivo": "tradução literal (silent era)"
+  },
+  {
+   "id": "wallace-worsley",
+   "onde": "l/0",
+   "antes": "e sua relação profissional com o ator foi a melhor que Chaney teve, perdendo para sua parceria com Tod Browning.",
+   "depois": "e sua parceria profissional com o ator foi a mais importante da carreira de Chaney depois da que ele teve com Tod Browning.",
+   "motivo": "frase contraditória"
+  },
+  {
+   "id": "wallace-worsley",
+   "onde": "l/1",
+   "antes": "junto com A Pena (1920). O filme de terror de Worsley, A Blind Bargain with Chaney, é um dos filmes perdidos mais procurados.",
+   "depois": "junto com *The Penalty* (1920). O filme de terror de Worsley *A Blind Bargain*, com Chaney, é um dos filmes perdidos mais procurados.",
+   "motivo": "título inventado; 'with Chaney' grudado no título"
+  },
+  {
+   "id": "wallace-worsley",
+   "onde": "x/0/0",
+   "antes": "Entre os créditos do filme de Julia está o papel-título de Juliet no curta Romeu e Julieta de 1911,",
+   "depois": "Entre os trabalhos de Julia no cinema está o papel de Julieta no curta *Romeu e Julieta* (1911),",
+   "motivo": "inglês solto, tradução literal"
+  },
+  {
+   "id": "wallace-worsley",
+   "onde": "x/0/0",
+   "antes": "E.T. o Extraterrestre",
+   "depois": "E.T. – O Extraterrestre",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "walter-hiers",
+   "onde": "x/0/0",
+   "antes": "Nascido em 1893, durante sua carreira de ator de duas décadas, de 1912 a 1932, Hiers atuou em 101 filmes.",
+   "depois": "Em duas décadas de carreira, de 1912 a 1932, Hiers atuou em 101 filmes.",
+   "motivo": "redação"
+  },
+  {
+   "id": "walter-hiers",
+   "onde": "f/Cônjuge",
+   "antes": "Adah McWilliams (married 1923)",
+   "depois": "Adah McWilliams (casados em 1923)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "war-of-the-satellites",
+   "onde": "l/0",
+   "antes": "Foi distribuído nos EUA e no Reino Unido por artistas aliados. Nos EUA, foi lançado em 18 de maio de 1958 como uma dupla característica com Attack of the 50 Foot Woman.",
+   "depois": "Foi distribuído nos EUA e no Reino Unido pela Allied Artists. Nos EUA, foi lançado em 18 de maio de 1958, em sessão dupla com *Attack of the 50 Foot Woman*.",
+   "motivo": "nome da distribuidora traduzido; double feature"
+  },
+  {
+   "id": "war-of-the-satellites",
+   "onde": "l/1",
+   "antes": "O recurso de baixo orçamento",
+   "depois": "O filme de baixo orçamento",
+   "motivo": "falso cognato (feature)"
+  },
+  {
+   "id": "war-of-the-satellites",
+   "onde": "l/2",
+   "antes": "quando as Nações Unidas desobedecem seus avisos",
+   "depois": "quando as Nações Unidas ignoram seus avisos",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "war-of-the-satellites",
+   "onde": "x/0/0",
+   "antes": "os alienígenas declaram que vão montar uma quarentena",
+   "depois": "os alienígenas declaram que vão impor uma quarentena",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "war-of-the-satellites",
+   "onde": "f/Elenco",
+   "antes": "Dick Miller Susan Cabot Richard Devon",
+   "depois": "Dick Miller, Susan Cabot, Richard Devon",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "l/0",
+   "antes": "bem como um ás condecorado lutador da Segunda Guerra Mundial.",
+   "depois": "e também um ás da aviação de caça condecorado na Segunda Guerra Mundial.",
+   "motivo": "tradução literal (fighter ace)"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "l/0",
+   "antes": "Os Bushwackers (1952)",
+   "depois": "*The Bushwhackers* (1952)",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "x/0/0",
+   "antes": "Ele frequentou a faculdade de Los Angeles e foi um fullback no time de futebol da escola.",
+   "depois": "Estudou numa faculdade de Los Angeles e jogou como fullback no time de futebol americano da escola.",
+   "motivo": "futebol americano"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "x/1/0",
+   "antes": "Com a guerra ao vento,",
+   "depois": "Com a guerra se aproximando,",
+   "motivo": "tradução literal (war in the wind)"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "x/3/0",
+   "antes": "a bordo do porta-aviões de ataque.",
+   "depois": "a bordo de um porta-aviões de ataque.",
+   "motivo": "frase truncada (nome do navio sumido)"
+  },
+  {
+   "id": "wayne-morris-2",
+   "onde": "f/Local da morte",
+   "antes": "A bordo",
+   "depois": "A bordo de um porta-aviões",
+   "motivo": "truncado"
+  },
+  {
+   "id": "wendy-barrie",
+   "onde": "l/0",
+   "antes": "18 de abril de 1912 2 de fevereiro de 1978",
+   "depois": "18 de abril de 1912 – 2 de fevereiro de 1978",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "wendy-barrie",
+   "onde": "x/0/0",
+   "antes": "Embora às vezes afirmasse ter nascido em Londres,",
+   "depois": "Embora às vezes se afirme que nasceu em Londres,",
+   "motivo": "sujeito trocado (contradição)"
+  },
+  {
+   "id": "wendy-barrie",
+   "onde": "x/0/0",
+   "antes": "era um funcionário da Great Western Railway (de acordo com o censo de 1901), que então se juntou aos Fusiliers reais em 1902. A mãe dela era Ellen McDonagh. Hollywood deu a ela uma paternidade mais exótica com seu pai sendo um conselheiro do rei. Ela recebeu sua educação em uma escola de convento na Inglaterra e uma escola de acabamento na Suíça.",
+   "depois": "era funcionário da Great Western Railway (segundo o censo de 1901) e entrou para os Royal Fusiliers em 1902. Sua mãe era Ellen McDonagh. Hollywood deu-lhe uma origem mais exótica, apresentando o pai como conselheiro do rei (King's Counsel). Ela estudou num colégio de freiras na Inglaterra e num colégio de aperfeiçoamento para moças na Suíça.",
+   "motivo": "tradução literal (finishing school)"
+  },
+  {
+   "id": "wesley-barry",
+   "onde": "x/0/0",
+   "antes": "atraído por suas características faciais, notou Barry e o colocou para trabalhar no velho Kalem Studios. Ele não era conhecido por suas sardas até Marshall Neilan o lançar em Rebecca de Sunnybrook Farm, com suas sardas descobertas (os produtores anteriores insistiram que todos os assuntos cobrissem manchas faciais com tinta graxa).",
+   "depois": "atraído por seu rosto, notou Barry e o pôs para trabalhar nos antigos Kalem Studios. Suas sardas só ficaram famosas quando Marshall Neilan o escalou em *Rebecca of Sunnybrook Farm* com elas à mostra (os produtores anteriores exigiam que todos os atores cobrissem as manchas do rosto com maquiagem).",
+   "motivo": "tradução literal (subjects, greasepaint)"
+  },
+  {
+   "id": "wesley-barry",
+   "onde": "x/1/0",
+   "antes": "Barry fez algumas pequenas aparições em filmes de som através dos anos 1930, e sua última aparição no cinema foi no Dia das Senhoras em 1943.",
+   "depois": "Barry fez algumas pequenas aparições em filmes sonoros ao longo dos anos 1930, e sua última aparição no cinema foi em *Ladies' Day* (1943).",
+   "motivo": "título traduzido como expressão"
+  },
+  {
+   "id": "wesley-barry",
+   "onde": "x/1/0",
+   "antes": "o filme de Roger Corman, O Massacre do Dia de São Valentim.",
+   "depois": "o filme de Roger Corman *The St. Valentine's Day Massacre*.",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "wesley-barry",
+   "onde": "x/1/1",
+   "antes": "A Criação dos Humanoides,",
+   "depois": "*The Creation of the Humanoids*,",
+   "motivo": "título traduzido sem confirmação"
+  },
+  {
+   "id": "what-a-way-to-go",
+   "onde": "t",
+   "antes": "What a Way to Go!",
+   "depois": "A Senhora e Seus Maridos",
+   "motivo": "título brasileiro confirmado na pt.wikipedia (bra: A Senhora e Seus Maridos)"
+  },
+  {
+   "id": "what-a-way-to-go",
+   "onde": "l/0",
+   "antes": "What a Way to Go! é um filme",
+   "depois": "*A Senhora e Seus Maridos* (*What a Way to Go!*) é um filme",
+   "motivo": "título brasileiro (pt.wikipedia)"
+  },
+  {
+   "id": "what-a-way-to-go",
+   "onde": "l/1",
+   "antes": "para o Internal Revenue Service. Ela narra a história de vida para o psiquiatra. Cada um de seus maridos encontrou riqueza e sucesso, mas teve mortes trágicas.",
+   "depois": "para o fisco americano (Internal Revenue Service). Ela conta a história de sua vida a um psiquiatra. Cada um de seus maridos enriqueceu e fez sucesso, mas todos tiveram morte trágica.",
+   "motivo": "redação"
+  },
+  {
+   "id": "what-a-way-to-go",
+   "onde": "x/0/0",
+   "antes": "Ela é seguida por porta-palls carregando um caixão rosa. Os porta-palls escorregam",
+   "depois": "Ela é seguida por carregadores com um caixão rosa. Os carregadores escorregam",
+   "motivo": "inglês solto (pallbearers)"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "l/0",
+   "antes": "O que há, Tiger Lily? é um filme de comédia americano de 1966 dirigido por Woody Allen em sua estréia na direção.",
+   "depois": "*What's Up, Tiger Lily?* é um filme de comédia americano de 1966, estreia de Woody Allen na direção.",
+   "motivo": "título meio traduzido, grafia"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "l/1",
+   "antes": "Allen tirou as imagens de um filme de espionagem japonês, International Secret Police: Key of Keys (1965), e overdubbed com diálogo completamente original que não tinha nada a ver com o enredo do filme original. Ele colocou novas cenas e rearranjou a ordem das cenas existentes, produzindo um filme de uma hora dos 93 minutos do filme original.",
+   "depois": "Allen pegou as imagens de um filme de espionagem japonês, International Secret Police: Key of Keys (1965), e as redublou com diálogos totalmente novos, que nada tinham a ver com o enredo original. Inseriu cenas novas e reordenou as existentes, transformando os 93 minutos do original num filme de uma hora.",
+   "motivo": "inglês solto (overdubbed)"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "l/2",
+   "antes": "serviu como uma das dubladoras da trilha sonora do diálogo,",
+   "depois": "foi uma das vozes da dublagem,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "l/2",
+   "antes": "Em 2003, Image lançou o filme em DVD, com as trilhas sonoras teatrais e televisivas (chamadas de \"alternativas\").",
+   "depois": "Em 2003, a Image Entertainment lançou o filme em DVD, com as faixas de áudio da versão de cinema e da versão de TV (chamada de \"alternativa\").",
+   "motivo": "falso cognato (theatrical)"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "f/Direção",
+   "antes": "Woody Allen Senkichi Taniguchi",
+   "depois": "Woody Allen, Senkichi Taniguchi",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "f/Produção",
+   "antes": "Henry G. Saperstein Reuben Bercovitch Tomoyuki Tanaka Shin Mortia",
+   "depois": "Henry G. Saperstein, Reuben Bercovitch, Tomoyuki Tanaka, Shin Mortia",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "f/Estúdio",
+   "antes": "Benedict Pictures Corporation Toho",
+   "depois": "Benedict Pictures Corporation, Toho",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "f/País",
+   "antes": "Estados Unidos Japão",
+   "depois": "Estados Unidos, Japão",
+   "motivo": "nomes sem separação"
+  },
+  {
+   "id": "wheatfield-with-crows",
+   "onde": "l/0",
+   "antes": "Tem sido citado por vários críticos",
+   "depois": "Tem sido citada por vários críticos",
+   "motivo": "gênero"
+  },
+  {
+   "id": "wheatfield-with-crows",
+   "onde": "l/1",
+   "antes": "Esta associação foi popularizada pela biografia de 1956 de Vincente Minnelli Lust for Life,",
+   "depois": "Essa associação foi popularizada pela cinebiografia *Lust for Life* (1956), de Vincente Minnelli,",
+   "motivo": "redação"
+  },
+  {
+   "id": "wheatfield-with-crows",
+   "onde": "l/1",
+   "antes": "Sua pintura final na realidade foi Raízes de Árvores. A evidência de suas cartas sugere que Wheatfield com Corvos foi concluído por volta de 10 de julho e antecede pinturas como Auvers Town Hall em 14 de julho de 1890 e Daubigny's Garden.",
+   "depois": "Na realidade, sua última pintura foi *Raízes de Árvores*. As cartas do pintor indicam que *Campo de Trigo com Corvos* foi concluída por volta de 10 de julho e é anterior a pinturas como *Auvers Town Hall* (14 de julho de 1890) e *Daubigny's Garden*.",
+   "motivo": "título meio em inglês, gênero"
+  },
+  {
+   "id": "wheatfield-with-crows",
+   "onde": "x/0/0",
+   "antes": "O Campo de Trigo do Museu Van Gogh com Corvos foi pintado em julho de 1890, nas últimas semanas da vida de Van Gogh. Muitos têm reivindicado como sua última pintura, enquanto é provável que Tree Roots foi sua última pintura.",
+   "depois": "*Campo de Trigo com Corvos*, do Museu Van Gogh, foi pintada em julho de 1890, nas últimas semanas da vida de Van Gogh. Muitos a apontam como sua última pintura, mas é provável que a última tenha sido *Raízes de Árvores*.",
+   "motivo": "título partido, inglês solto"
+  },
+  {
+   "id": "wheatfield-with-crows",
+   "onde": "f/Cidade",
+   "antes": "Amesterdão",
+   "depois": "Amsterdã",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "t",
+   "antes": "De onde viemos, o que estamos indo?",
+   "depois": "De onde viemos? O que somos? Para onde vamos?",
+   "motivo": "título sem sentido; o próprio texto traz o título correto"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "l/0",
+   "antes": "Considerada uma obra-prima de Gauguin, a pintura é considerada",
+   "depois": "Tida como obra-prima de Gauguin, a pintura é considerada",
+   "motivo": "repetição"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "l/1",
+   "antes": "É uma acentuação do estilo pós-impressionista pioneiro de Gauguin.",
+   "depois": "A obra acentua o estilo pós-impressionista pioneiro de Gauguin.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "l/2",
+   "antes": "para o proprietário do navio norueguês e colecionador de arte. Ele vendeu a pintura via Alfred Gold em 1935, e foi comprada pela Marie Harriman Gallery em Nova York em 1936. O Museu de Belas Artes de Boston, adquiriu-o",
+   "depois": "a um armador e colecionador de arte norueguês. Este a vendeu por intermédio de Alfred Gold em 1935, e ela foi comprada pela Marie Harriman Gallery, de Nova York, em 1936. O Museu de Belas Artes de Boston a adquiriu",
+   "motivo": "frase truncada (nome sumido), tradução literal"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "falso cognato (background)"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "x/0/0",
+   "antes": "o bispo de Orleães, Félix-Antoine-Philibert Dupanloup. Dupanloup havia inventado seu próprio catecismo para que os estudantes os levassem a reflexões espirituais adequadas sobre a natureza da vida.",
+   "depois": "o bispo de Orléans, Félix-Antoine-Philibert Dupanloup. Dupanloup criou seu próprio catecismo para levar os alunos a refletir espiritualmente sobre a natureza da vida.",
+   "motivo": "frase sem sentido, grafia"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "x/0/0",
+   "antes": "\"Para onde vai?\" E \"Como a humanidade vai?\" Embora Gauguin fosse vociferantemente anticlerical,",
+   "depois": "\"Para onde vai?\" e \"Como a humanidade prossegue?\". Embora Gauguin fosse ferrenhamente anticlerical,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "f/Movimento",
+   "antes": "Pós Impressionismo",
+   "depois": "Pós-impressionismo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "whistler-s-mother",
+   "onde": "l/0",
+   "antes": "Arranjo em Cinza e Preto No. 1, mais conhecido sob seu nome coloquial",
+   "depois": "Arranjo em Cinza e Preto nº 1, mais conhecida pelo nome popular",
+   "motivo": "gênero, redação"
+  },
+  {
+   "id": "whistler-s-mother",
+   "onde": "l/0",
+   "antes": "A pintura é, exibida em um quadro do próprio Whistler. Está agora no Museu d'Orsay, em Paris, tendo sido comprado",
+   "depois": "A pintura é exibida numa moldura desenhada pelo próprio Whistler. Está hoje no Museu d'Orsay, em Paris, comprada",
+   "motivo": "falso cognato (frame), gênero"
+  },
+  {
+   "id": "whistler-s-mother",
+   "onde": "x/0/1",
+   "antes": "Várias histórias não verificáveis se relacionam com a pintura do trabalho, uma é que Anna Whistler agiu como um substituto para outro modelo que não poderia fazer a nomeação. Whistler originalmente imaginou pintar a modelo em pé.",
+   "depois": "Há várias histórias não comprovadas sobre a feitura do quadro; segundo uma delas, Anna Whistler substituiu outra modelo, que não pôde comparecer. Whistler pensou originalmente em pintá-la de pé.",
+   "motivo": "falso cognato (appointment), tradução literal"
+  },
+  {
+   "id": "whistler-s-mother",
+   "onde": "x/1/0",
+   "antes": "A mãe de Whistler foi exibida várias vezes nos Estados Unidos, notavelmente na feira mundial Century of Progress em Chicago, em 1933-1934. Foi exibido na Associação de Arte de Atlanta no outono de 1962, na Galeria Nacional de Arte em 1994 e no Instituto de Artes de Detroit em 2004. Foi exibido",
+   "depois": "*A Mãe de Whistler* foi exibida várias vezes nos Estados Unidos, sobretudo na exposição mundial Century of Progress, em Chicago, em 1933-1934. Foi exibida na Associação de Arte de Atlanta no outono de 1962, na National Gallery of Art em 1994 e no Instituto de Artes de Detroit em 2004. Foi exibida",
+   "motivo": "gênero, redação"
+  },
+  {
+   "id": "william-b-davidson",
+   "onde": "x/0/0",
+   "antes": "onde jogou futebol. Ele se tornou uma estrela do futebol popular. Essa fama acabou levando à sua incursão em filmes depois que ele passou algum tempo como advogado.",
+   "depois": "onde jogou futebol americano e se tornou um astro popular do esporte. Essa fama acabou por levá-lo ao cinema, depois de um período como advogado.",
+   "motivo": "futebol americano, tradução literal"
+  },
+  {
+   "id": "william-b-davidson",
+   "onde": "x/1/0",
+   "antes": "Davidson começou em filmes em 1914 com Vitagraph. Seu primeiro filme de Hollywood foi \"Pela Honra da Tripulação\". Depois, ele apareceu em muitos filmes, seu papel mais conhecido foi talvez o capitão do navio em O Jogo Mais Perigoso (1932). Ele apoiou atrizes",
+   "depois": "Davidson começou no cinema em 1914, na Vitagraph. Seu primeiro filme em Hollywood foi *For the Honor of the Crew*. Depois apareceu em muitos filmes; seu papel mais conhecido talvez seja o do capitão do navio em *The Most Dangerous Game* (1932). Atuou como coadjuvante de atrizes",
+   "motivo": "títulos traduzidos sem confirmação, tradução literal (supported)"
+  },
+  {
+   "id": "william-collier-jr",
+   "onde": "l/0",
+   "antes": "que nas eras silenciosa e sonora foi escalado em nada menos que 89 filmes.",
+   "depois": "que, no cinema mudo e no falado, foi escalado em nada menos que 89 filmes.",
+   "motivo": "tradução literal (silent era)"
+  },
+  {
+   "id": "william-collier-jr",
+   "onde": "f/Anos de atividade",
+   "antes": "Actor: 1916–1935 producer: 1946–1956",
+   "depois": "Ator: 1916–1935; produtor: 1946–1956",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "william-collier-jr",
+   "onde": "f/Cônjuge",
+   "antes": "Marie Stevens (1934–1981) (her death)",
+   "depois": "Marie Stevens (1934–1981, até a morte dela)",
+   "motivo": "inglês solto"
+  }
+ ],
+ "rejeitadas": [],
+ "faltou": [
+  {
+   "id": "what-s-up-tiger-lily",
+   "onde": "f/Produção",
+   "problema": "'Shin Mortia' parece erro de grafia de 'Shin Morita' (conferir)"
+  },
+  {
+   "id": "wilfred-lytell",
+   "onde": "f/Cônjuge",
+   "problema": "nomes grudados sem separação: 'Jessie Mueller Elizabeth McClellan Dustin'"
+  },
+  {
+   "id": "whistler-s-mother",
+   "onde": "x/1/0",
+   "problema": "exposição 'Masterpieces of American Painting 1760-1810' não comporta obra de 1871; provavelmente 1760-1910 (conferir na base)"
+  },
+  {
+   "id": "vyjayanthimala",
+   "onde": "x/0/0",
+   "problema": "'começou um lar de idosos' (fundou um asilo); 'começou a se apresentar em todo Tamil Nadu mais tarde' com redação truncada"
+  },
+  {
+   "id": "where-do-we-come-from-what-are-we-where-are-we-going",
+   "onde": "l/2",
+   "problema": "'Frizeau vendeu a pintura' sem apresentar quem é Frizeau (trecho anterior sumido)"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "wayne-morris-2",
+   "tipo": "duplicado",
+   "motivo": "mesma base que wayne-morris (Wayne Morris); decidir qual fica"
+  }
+ ],
+ "lidos": [
+  "virginia-bruce",
+  "virginia-field",
+  "virginia-vale",
+  "vivian-martin",
+  "von-ryan-s-express",
+  "votum",
+  "vyjayanthimala",
+  "w-lee-wilder",
+  "waheeda-rehman",
+  "wallace-worsley",
+  "walter-hiers",
+  "walter-mcgrail",
+  "war-of-the-satellites",
+  "wayne-morris-2",
+  "wendy-barrie",
+  "wesley-barry",
+  "what-a-way-to-go",
+  "what-s-up-tiger-lily",
+  "wheatfield-with-crows",
+  "where-do-we-come-from-what-are-we-where-are-we-going",
+  "whistler-s-mother",
+  "wilfred-lytell",
+  "wilhelm-thiele",
+  "william-b-davidson",
+  "william-collier-jr"
+ ]
+}
