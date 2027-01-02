@@ -1,0 +1,899 @@
+{
+ "edicoes": [
+  {
+   "id": "alan-hale",
+   "onde": "l/0",
+   "antes": "Ele é mais conhecido por seus muitos papéis de personagem durante a Era de Ouro de Hollywood, em particular como um ajudante frequente de Errol Flynn. Ele também atuou em filmes que apoiam Lon Chaney",
+   "depois": "É mais conhecido por seus muitos papéis de coadjuvante durante a Era de Ouro de Hollywood, em particular como parceiro frequente de Errol Flynn. Também atuou como coadjuvante em filmes de Lon Chaney",
+   "motivo": "tradução literal (character roles, sidekick, supporting)"
+  },
+  {
+   "id": "alan-hale",
+   "onde": "l/1",
+   "antes": "continua sendo o mais famoso por interpretar",
+   "depois": "é mais lembrado por interpretar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alan-hale",
+   "onde": "x/1/0",
+   "antes": "uma ex-atriz infantil e ator de cinema mudo",
+   "depois": "ex-atriz infantil e atriz do cinema mudo",
+   "motivo": "gênero"
+  },
+  {
+   "id": "alan-hale",
+   "onde": "x/1/1",
+   "antes": "Pai e filho se assemelhavam um ao outro, levando a confusão ocasional após a morte de Hale Sr. quando Hale Jr. deixou o Jr. de seu nome.",
+   "depois": "Pai e filho eram parecidos, o que causou confusões ocasionais depois da morte de Hale Sr., quando Hale Jr. tirou o \"Jr.\" do nome.",
+   "motivo": "frase truncada/literal"
+  },
+  {
+   "id": "alan-hale",
+   "onde": "x/1/1",
+   "antes": "no filme Man in the Iron Mask de 1939, enquanto Alan Hale Jr. interpretou ele em The Fifth Musketeer em 1979.",
+   "depois": "no filme *The Man in the Iron Mask*, de 1939, e Alan Hale Jr. o interpretou em *The Fifth Musketeer*, de 1979.",
+   "motivo": "título e sintaxe"
+  },
+  {
+   "id": "alcaeus",
+   "onde": "t",
+   "antes": "Alcaeus",
+   "depois": "Alceu",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "alcaeus",
+   "onde": "l/0",
+   "antes": "Alcaeus de Mytilene (Alcaios ho Mutilēnaios; - BC) foi um poeta lírico da ilha grega de Lesbos que é creditado com a invenção da estrofe Alcaica. Ele foi incluído na lista canônica de nove poetas líricos pelos estudiosos da Alexandria Helenística.",
+   "depois": "Alceu de Mitilene (em grego, Alkaios ho Mytilēnaios) foi um poeta lírico da ilha grega de Lesbos a quem se atribui a invenção da estrofe alcaica. Foi incluído na lista canônica dos nove poetas líricos pelos estudiosos da Alexandria helenística.",
+   "motivo": "lixo nos parênteses, nome português"
+  },
+  {
+   "id": "alcaeus",
+   "onde": "l/0",
+   "antes": "aristocrática de Mytilene, a principal cidade de Lesbos, onde ele estava envolvido em disputas políticas e feudos.",
+   "depois": "aristocrática de Mitilene, a principal cidade de Lesbos, onde se envolveu em disputas políticas e rixas.",
+   "motivo": "nome português; feuds = rixas"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "t",
+   "antes": "Alcamenes",
+   "depois": "Alcâmenes",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "l/0",
+   "antes": "Alcamenes foi um escultor grego antigo de Lemnos e Atenas, que floresceu na segunda metade do século V aC. Era um contemporâneo mais jovem de Fídias e conhecido pela delicadeza e acabamento de suas obras, entre as quais um Hefesto e um Afrodite dos Jardins eram notáveis.",
+   "depois": "Alcâmenes foi um escultor grego antigo de Lemnos e Atenas, que floresceu na segunda metade do século 5 a.C. Era um contemporâneo mais jovem de Fídias, conhecido pela delicadeza e pelo acabamento de suas obras, entre as quais se destacavam um Hefesto e uma Afrodite dos Jardins.",
+   "motivo": "nome, século, gênero, sintaxe"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "l/1",
+   "antes": "Pausanias diz que ele foi o autor de um dos pedimentos do templo de Zeus em Olympia,",
+   "depois": "Pausânias diz que ele foi o autor de um dos frontões do templo de Zeus em Olímpia,",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "l/1",
+   "antes": "uma estátua de Ares de Alcamenes que foi erguida na ágora ateniense, que alguns relacionaram com os Ares Borghese. No entanto, o templo de Ares, a que ele se refere, só tinha sido transferido de Acharnes e re-localizado na Ágora no tempo de Augusto, e estátuas conhecidas por derivar da estátua de Alcamenes mostram o deus em um peitoral, então a identificação de Ares de Alcamenes com o Ares Borghese não é segura.",
+   "depois": "uma estátua de Ares de Alcâmenes erguida na ágora ateniense, que alguns relacionaram com o Ares Borghese. No entanto, o templo de Ares a que ele se refere só foi transferido de Acarnas e reinstalado na Ágora no tempo de Augusto, e as estátuas que sabidamente derivam da de Alcâmenes mostram o deus com couraça; por isso, a identificação do Ares de Alcâmenes com o Ares Borghese não é segura.",
+   "motivo": "tradução literal (breastplate), nomes"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "l/2",
+   "antes": "Em Pérgamo, foi descoberta em 1903, uma cópia helenística da cabeça do Hermes \"Propylaeus\" de Alcamenes. Como, no entanto, a divindade é representada em um caráter neo-ático, arcaico e convencional, esta cópia não pode ser invocada como nos dando muita informação quanto ao estilo usual de Alcamenes,",
+   "depois": "Em Pérgamo foi descoberta, em 1903, uma cópia helenística da cabeça do Hermes \"Propileu\" de Alcâmenes. Como, no entanto, a divindade aparece num estilo arcaizante e convencional, esta cópia não informa muito sobre o estilo habitual de Alcâmenes,",
+   "motivo": "sintaxe e tradução literal"
+  },
+  {
+   "id": "alcamenes",
+   "onde": "l/3",
+   "antes": "na qual ele deve quase certamente ter tomado uma parte sob a direção de Phidias. Diz-se que ele é o escultor mais eminente de Atenas após a partida de Phidias para Olympia, mas enigmático em que nenhuma das esculturas associadas ao seu nome na literatura clássica pode ser seguramente conectada com cópias existentes.",
+   "depois": "da qual quase certamente participou, sob a direção de Fídias. Diz-se que foi o escultor mais eminente de Atenas depois da partida de Fídias para Olímpia; é, porém, uma figura enigmática, pois nenhuma das esculturas associadas a seu nome na literatura clássica pode ser ligada com segurança a cópias conservadas.",
+   "motivo": "frase sem sentido, nomes"
+  },
+  {
+   "id": "alec-b-francis",
+   "onde": "l/0",
+   "antes": "foi um ator inglês, em grande parte da era silenciosa.",
+   "depois": "foi um ator inglês, sobretudo da era do cinema mudo.",
+   "motivo": "tradução literal (silent era)"
+  },
+  {
+   "id": "alec-b-francis",
+   "onde": "x/0/1",
+   "antes": "Desagradável ao trabalho legal, Francis se juntou a uma companhia de teatro de ações para o qual ele desempenhou pequenos papéis, e era o mestre da bagagem e o homem da propriedade. Ele acabou por ser contratado por uma empresa de turismo liderada pelo Sr. e Sra. W. H. Kendall,",
+   "depois": "Sem gosto pelo trabalho jurídico, Francis entrou para uma companhia teatral de repertório, na qual fazia pequenos papéis e cuidava da bagagem e dos objetos de cena. Acabou contratado por uma companhia itinerante dirigida pelo casal W. H. Kendall,",
+   "motivo": "tradução literal (stock company, touring company, property man)"
+  },
+  {
+   "id": "alexander-the-great-2",
+   "onde": "l/0",
+   "antes": "estrelado por Richard Burton como Alexander, juntamente",
+   "depois": "estrelado por Richard Burton como Alexandre, juntamente",
+   "motivo": "nome português"
+  },
+  {
+   "id": "alexander-the-great-2",
+   "onde": "x/0/0",
+   "antes": "sua planejada invasão e aquisição de todas as cidades-estados",
+   "depois": "sua planejada invasão e conquista de todas as cidades-estados",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alexander-the-great-2",
+   "onde": "x/0/1",
+   "antes": "Enquanto Philip II lidera uma campanha para assumir Olynthus, ele é informado que sua esposa Olympia lhe deu um filho que, ela afirma, é \"um deus nascido de um deus\". Philip está zangado porque suspeita que Olímpia cometeu adultério e que ela não foi impregnada por um deus. No entanto, o General Parmenio aconselha o rei a deixar Alexander crescer e sucedê-lo.",
+   "depois": "Enquanto Filipe II lidera uma campanha para tomar Olinto, é informado de que sua esposa Olímpia lhe deu um filho que, segundo ela, é \"um deus nascido de um deus\". Filipe fica furioso porque suspeita que Olímpia cometeu adultério e que não foi engravidada por um deus. No entanto, o general Parmênio aconselha o rei a deixar Alexandre crescer e sucedê-lo.",
+   "motivo": "nomes portugueses, tradução literal"
+  },
+  {
+   "id": "alexander-the-great-2",
+   "onde": "x/1/0",
+   "antes": "Charlton Heston foi oferecido o papel de Alexander, mas recusou, dizendo: \"Alexander é o tipo mais fácil de fazer mal\". Richard Burton já havia tentado interpretar Hephaestion na história de aventura de Terence Rattigan, mas foi demitido. Mais tarde, ele interpretou Marco Antônio no épico histórico Cleópatra. Barry Jones inicialmente recusou o papel de Aristóteles quatro vezes, mas aceitou a quinta vez depois de sugerir seu próprio salário.",
+   "depois": "O papel de Alexandre foi oferecido a Charlton Heston, que recusou, dizendo: \"Alexandre é o tipo de papel mais fácil de fazer mal\". Richard Burton já havia tentado interpretar Heféstion na peça *Adventure Story*, de Terence Rattigan, mas foi demitido. Mais tarde, interpretou Marco Antônio no épico histórico *Cleópatra*. Barry Jones recusou quatro vezes o papel de Aristóteles, mas aceitou na quinta, depois de propor ele mesmo seu cachê.",
+   "motivo": "sintaxe, nomes, título da peça"
+  },
+  {
+   "id": "alexander-the-great-2",
+   "onde": "f/Lançamento",
+   "antes": "(Royal World Premiere, London)",
+   "depois": "(pré-estreia mundial de gala, Londres)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "alfred-j-goulding",
+   "onde": "l/0",
+   "antes": "foi um australiano nascido vaudevillian, que se tornou um diretor de cinema americano e roteirista. Dirigiu mais de 180 filmes entre 1917 e 1959 e é creditado por ter Harold Lloyd usando seus óculos de marca registrada.",
+   "depois": "foi um artista de vaudeville nascido na Austrália que se tornou diretor e roteirista de cinema nos Estados Unidos. Dirigiu mais de 180 filmes entre 1917 e 1959, e a ele se atribui a ideia de Harold Lloyd usar os óculos que se tornaram sua marca registrada.",
+   "motivo": "frase sem sentido, inglês solto"
+  },
+  {
+   "id": "alfred-j-goulding",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema roteirista",
+   "depois": "Diretor de cinema, roteirista",
+   "motivo": "vírgula faltando"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/0",
+   "antes": "Seus prêmios incluem um Oscar e um Ator, além de indicações para três BAFTA e dois Globos de Ouro.",
+   "depois": "Seus prêmios incluem um Oscar e um Actor Award (prêmio do sindicato dos atores dos EUA), além de indicações a três BAFTA e dois Globos de Ouro.",
+   "motivo": "termo cortado"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/1",
+   "antes": "Nascido e criado em Gotemburgo, Vikander começou a atuar como uma criança em produções menores no palco na ópera de Gotemburgo e treinado como bailarino no Royal Swedish Ballet em Estocolmo.",
+   "depois": "Nascida e criada em Gotemburgo, Vikander começou a atuar ainda criança, em pequenas produções no palco da Ópera de Gotemburgo, e estudou balé no Balé Real Sueco, em Estocolmo.",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/1",
+   "antes": "Ela fez sua estréia no cinema",
+   "depois": "Ela fez sua estreia no cinema",
+   "motivo": "grafia"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/1",
+   "antes": "o drama de Joe Wright, Anna Karenina e a rainha Caroline Mathilde no filme dinamarquês A Royal Affair.",
+   "depois": "o drama *Anna Karenina*, de Joe Wright, e a rainha Carolina Matilde no filme dinamarquês *A Royal Affair*.",
+   "motivo": "pontuação, nome português"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/2",
+   "antes": "pelo qual foi nomeada para o Prêmio BAFTA",
+   "depois": "pelo qual foi indicada ao Prêmio BAFTA",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "alicia-vikander",
+   "onde": "l/2",
+   "antes": "Em 2016, Vikander foi listado pela Forbes em sua lista de 30 menores de 30 anos. Ela já estrelou o filme",
+   "depois": "Em 2016, Vikander foi incluída pela Forbes em sua lista 30 Under 30. Também estrelou o filme",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "allan-forrest",
+   "onde": "x/0/0",
+   "antes": "principalmente em silêncio,",
+   "depois": "principalmente mudos,",
+   "motivo": "tradução literal (silent)"
+  },
+  {
+   "id": "allan-forrest",
+   "onde": "x/0/1",
+   "antes": "casou-se com a atriz Ann Little, divorciados em 1918.",
+   "depois": "casou-se com a atriz Ann Little, de quem se divorciou em 1918.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "allen-holubar",
+   "onde": "x/0/0",
+   "antes": "na produção de Chicago de Every Woman. Enquanto ela se virava para a tela e continuava a atuar, ele se tornou diretor e até produziu.",
+   "depois": "na montagem de Chicago de *Every Woman*. Quando ela passou para o cinema e continuou atuando, ele se tornou diretor e também produtor.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "allen-holubar",
+   "onde": "x/0/0",
+   "antes": "Seu filme de 1918, O Coração da Humanidade,",
+   "depois": "Seu filme de 1918, *The Heart of Humanity*,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "t",
+   "antes": "Altar de Domitius Ahenobarbus",
+   "depois": "Altar de Domício Enobarbo",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "l/0",
+   "antes": "O Altar de Domitius Ahenobarbus (mais propriamente chamado de base do grupo Estatuário de Domitius Ahenobarbus)",
+   "depois": "O Altar de Domício Enobarbo (mais propriamente chamado de base do grupo estatuário de Domício Enobarbo)",
+   "motivo": "nome português, maiúscula"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "l/1",
+   "antes": "O friso é datado do final do segundo século aC, o que o torna o segundo mais antigo baixo-relevo romano conhecido atualmente. No entanto, há também um alívio contemporâneo",
+   "depois": "O friso é datado do final do século 2 a.C., o que o torna o segundo mais antigo baixo-relevo romano conhecido atualmente. Há também um relevo contemporâneo",
+   "motivo": "relief = relevo; século"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "l/1",
+   "antes": "construído em 120 a.C..",
+   "depois": "construído em 120 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "l/2",
+   "antes": "outra no Glyptothek em Munique",
+   "depois": "outra na Gliptoteca de Munique",
+   "motivo": "nome português"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "x/0/0",
+   "antes": "Santa Maria em Publicolis",
+   "depois": "Santa Maria in Publicolis",
+   "motivo": "nome próprio"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "x/1/0",
+   "antes": "pela família romana de Santacroce",
+   "depois": "pela família romana Santacroce",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "altar-of-domitius-ahenobarbus",
+   "onde": "f/Construção",
+   "antes": "Entre 122 e 115 a.C",
+   "depois": "Entre 122 e 115 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "l/1",
+   "antes": "após uma guerra Melíaca em meados do século VII aC já eram de considerável antiguidade quando",
+   "depois": "após a guerra Melíaca, em meados do século 7 a.C., já eram bastante antigas quando",
+   "motivo": "tradução literal, século"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/0/h",
+   "antes": "A Primeira Amphictiony",
+   "depois": "A primeira anfictonia",
+   "motivo": "inglês no título"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/0/0",
+   "antes": "A mais antiga Liga Anfíctônica religiosa era conhecida como Antheliana porque estava centrada no culto da deusa ctônica Deméter em Anthela. Os doze delegados foram intitulados Pylagorai (porta-assembleres),",
+   "depois": "A mais antiga liga anfictiônica religiosa era conhecida como anteliana porque estava centrada no culto da deusa ctônica Deméter em Antela. Os doze delegados eram chamados pylagorai (\"os que se reúnem junto às portas\"),",
+   "motivo": "grafia, tradução literal"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/0/0",
+   "antes": "Os habitantes imediatos eram alguns pequenos estados, incluindo Acaia-Phthiotis, que abriram o caminho para a entrada do corpo das tribos da Boeotian restantes que viviam em torno de Tessália (perioikoi).",
+   "depois": "Entre os vizinhos imediatos havia alguns pequenos Estados, como a Acaia Ftiótida, que abriram caminho para a entrada das demais tribos beócias que viviam em torno da Tessália (os periecos).",
+   "motivo": "inglês solto, sintaxe"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/0/0",
+   "antes": "o que levou à derrota do antigo sacerdócio e a um novo controle da prosperidade do oráculo em Delfos.",
+   "depois": "o que levou à derrota do antigo sacerdócio e a um novo controle sobre a riqueza do oráculo de Delfos.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/1/h",
+   "antes": "Amphictyony Delphic",
+   "depois": "A anfictonia de Delfos",
+   "motivo": "inglês no título"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/1/0",
+   "antes": "A anfictonia menos obscura e duradoura foi a anfictonia Delphic que foi organizada para apoiar os templos maiores de Apollo e Demeter.",
+   "depois": "A anfictonia mais conhecida e duradoura foi a de Delfos, organizada para sustentar os grandes templos de Apolo e Deméter.",
+   "motivo": "inglês solto, sentido invertido"
+  },
+  {
+   "id": "amphictyonic-league",
+   "onde": "x/1/0",
+   "antes": "A Liga Anfíctonista também estabeleceu as regras da batalha para proteger santuários e impor sentenças àqueles que molestaram santuários. Todos os membros foram obrigados a se comprometer por um juramento, como relatado por Aeschines.",
+   "depois": "A liga também estabeleceu regras de guerra para proteger os santuários e punir quem os profanasse. Todos os membros eram obrigados a se comprometer por juramento, como relata Ésquines.",
+   "motivo": "grafia, nomes, tradução literal"
+  },
+  {
+   "id": "ancient-roman-engineering",
+   "onde": "x/0/1",
+   "antes": "A camada inferior, chamada de pavimento,",
+   "depois": "A camada inferior, chamada pavimentum,",
+   "motivo": "termo latino"
+  },
+  {
+   "id": "ancient-roman-engineering",
+   "onde": "x/0/1",
+   "antes": "era chamada de estatumeno.",
+   "depois": "era chamada statumen.",
+   "motivo": "termo latino"
+  },
+  {
+   "id": "ancient-roman-engineering",
+   "onde": "x/0/2",
+   "antes": "Acima disso, havia os rudens, que eram feitos de 10 polegadas de concreto amassado. A camada seguinte, o núcleo, foi feita de doze a dezoito polegadas de camadas sucessivamente colocadas e enroladas de concreto. A crosta de Suma de silex ou lajes poligonais de lava, um a três pés de diâmetro e oito a doze polegadas de espessura, foram colocadas em cima dos rudens.",
+   "depois": "Acima dela ficava o rudus, feito de 10 polegadas de concreto socado. A camada seguinte, o nucleus, tinha de doze a dezoito polegadas de camadas sucessivas de concreto, assentadas e compactadas com rolo. A summa crusta, de sílex ou de lajes poligonais de lava, com um a três pés de diâmetro e oito a doze polegadas de espessura, era colocada por cima.",
+   "motivo": "termos latinos deturpados, tradução literal"
+  },
+  {
+   "id": "ancient-roman-engineering",
+   "onde": "x/1/0",
+   "antes": "Eles foram construídos com pedra,",
+   "depois": "Eram construídas com pedra,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/0",
+   "antes": "que foi desembarcado nas proximidades, e foi o principal combustível para a iluminação, bem como seu uso na cozinha e lavagem nos banhos.",
+   "depois": "que era desembarcado nas proximidades e servia de principal combustível para a iluminação, além de ser usado na cozinha e na higiene nos banhos.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/1",
+   "antes": "É comum dividir cerâmica doméstica romana amplamente em mercadorias grosseiras e finas, sendo as primeiras as jarras de cerâmica diárias,",
+   "depois": "É comum dividir a cerâmica doméstica romana em cerâmica comum e cerâmica fina, sendo a primeira formada pelas jarras de uso diário,",
+   "motivo": "tradução literal (coarse/fine wares)"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/1",
+   "antes": "Produtos finos serviam vasos ou utensílios de mesa usados para refeições mais formais,",
+   "depois": "A cerâmica fina compreende vasos de servir e louça de mesa usados em refeições mais formais,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/1",
+   "antes": "Por exemplo, dezenas de tipos diferentes de mercadorias britânicas grossas e finas foram produzidas localmente,",
+   "depois": "Na Britânia romana, por exemplo, dezenas de tipos de cerâmica comum e fina foram produzidos localmente,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/1",
+   "antes": "A fabricação de produtos finos como a terra sigillata",
+   "depois": "A fabricação de cerâmica fina como a terra sigillata",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/2",
+   "antes": "Não há nenhum romano direto equivalente à pintura artística central da Grécia antiga,",
+   "depois": "Não há equivalente romano direto da pintura de vasos, arte central da Grécia antiga,",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/2",
+   "antes": "então os vasos depositados como bens graves,",
+   "depois": "por isso os vasos depositados como oferendas funerárias,",
+   "motivo": "falso sentido (grave goods)"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/2",
+   "antes": "\"Fino\" em vez de cerâmica de luxo é a principal força da cerâmica romana,",
+   "depois": "A principal força da cerâmica romana é a louça \"fina\", mais do que a de luxo,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/2",
+   "antes": "A cerâmica mais cara tendiam a usar decoração de relevo, geralmente moldada, ao invés de cor, e muitas vezes copiavam formas e decoração da metalurgia mais prestigiada.",
+   "depois": "A cerâmica mais cara tendia a usar decoração em relevo, geralmente moldada, em vez de cor, e muitas vezes copiava formas e decoração dos objetos de metal, mais prestigiados.",
+   "motivo": "concordância, tradução literal"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/2",
+   "antes": "A partir do século III, a qualidade da cerâmica fina diminuiu constantemente, em parte por causa de distúrbios econômicos e políticos, e porque a cerâmica estava substituindo a cerâmica por copos de bebida",
+   "depois": "A partir do século 3, a qualidade da cerâmica fina diminuiu constantemente, em parte por causa de distúrbios econômicos e políticos, e porque o vidro estava substituindo a cerâmica nos copos",
+   "motivo": "frase absurda (glass), século"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/3",
+   "antes": "Estes não são normalmente classificados sob o título de \"poteria\" por arqueólogos, mas as terracotas e lâmpadas serão incluídas neste artigo.",
+   "depois": "Esses objetos não costumam ser classificados como \"cerâmica\" pelos arqueólogos, mas as terracotas e as lâmpadas são tratadas neste verbete.",
+   "motivo": "termo inexistente, referência ao artigo"
+  },
+  {
+   "id": "ancient-roman-pottery",
+   "onde": "l/4",
+   "antes": "para a introdução do tomo e, mais tarde, o uso de moldes. As decorações, bem como as técnicas de apoio também foram alteradas ao longo dos séculos, tornando possível usar a cerâmica para datar a idade de uma área arqueológica.",
+   "depois": "para a introdução do torno e, mais tarde, o uso de moldes. As decorações e as técnicas também mudaram ao longo dos séculos, o que torna possível usar a cerâmica para datar um sítio arqueológico.",
+   "motivo": "erro de digitação, redundância"
+  },
+  {
+   "id": "andrea-king",
+   "onde": "x/0/0",
+   "antes": "Seu pai inglês-francês era Andre Barry.",
+   "depois": "Seu pai, anglo-francês, era Andre Barry.",
+   "motivo": "redação"
+  },
+  {
+   "id": "andrea-king",
+   "onde": "x/0/0",
+   "antes": "A verdade permanece desconhecida.\")",
+   "depois": "A verdade permanece desconhecida.\"",
+   "motivo": "parêntese solto"
+  },
+  {
+   "id": "andrea-king",
+   "onde": "x/0/0",
+   "antes": "e foi uma treinadora de teatro.",
+   "depois": "e foi preparadora de atores.",
+   "motivo": "tradução literal (drama coach)"
+  },
+  {
+   "id": "andrea-king",
+   "onde": "x/1/0",
+   "antes": "King foi casado com o advogado Nat Willis de 1940 até sua morte em 1970. Eles tiveram uma filha. Mais tarde na vida, após sua releitura de atuar, ela se concentrou na escrita criativa, na criação de vários livros infantis e contos.",
+   "depois": "King foi casada com o advogado Nat Willis de 1940 até a morte dele, em 1970. Tiveram uma filha. Mais tarde, depois de deixar a atuação, dedicou-se à escrita, produzindo vários livros infantis e contos.",
+   "motivo": "gênero, frase sem sentido"
+  },
+  {
+   "id": "andreas-gursky",
+   "onde": "l/0",
+   "antes": "Ele é um ex-professor na Kunstakademie",
+   "depois": "Foi professor na Kunstakademie",
+   "motivo": "redação"
+  },
+  {
+   "id": "andreas-gursky",
+   "onde": "l/1",
+   "antes": "a fotografia mais cara por um fotógrafo vivo.",
+   "depois": "a fotografia mais cara de um fotógrafo vivo.",
+   "motivo": "preposição"
+  },
+  {
+   "id": "andreas-gursky",
+   "onde": "x/0/0",
+   "antes": "Sua família se mudou para a Alemanha Ocidental, mudando-se para Essen e depois Düsseldorf até o final de 1957. Entre 1981 e 1987, estudou na Kunstakademie Düsseldorf, onde era estudante de Bernd Becher. Mais cedo, de 1978 a 1981,",
+   "depois": "Até o fim de 1957, sua família se mudou para a Alemanha Ocidental, instalando-se em Essen e depois em Düsseldorf. Entre 1981 e 1987, estudou na Kunstakademie Düsseldorf, onde foi aluno de Bernd Becher. Antes, de 1978 a 1981,",
+   "motivo": "redação, repetição"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "x/0/0",
+   "antes": "Nascido em Nova York, filho de pais imigrantes austríacos,",
+   "depois": "Nascida em Nova York, filha dos imigrantes austríacos",
+   "motivo": "gênero"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "x/0/0",
+   "antes": "um filme de Triangle-Kay Bee.",
+   "depois": "uma produção da Triangle-Kay Bee.",
+   "motivo": "redação"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "x/0/0",
+   "antes": "Há uma cena em que a cavalaria russa a acusa enquanto ela se prostra no chão. O medo de Lehr foi abalado pela crença de que cavalos não pisarão nas pessoas, exceto por acidente.",
+   "depois": "Há uma cena em que a cavalaria russa investe contra ela enquanto ela está caída no chão. O medo de Lehr foi amenizado pela crença de que cavalos não pisam em pessoas, a não ser por acidente.",
+   "motivo": "falso sentido (charges)"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "x/1/0",
+   "antes": "Ela era casada com Edwin McKim, sua filha era a atriz Ann Dvorak. O casal se divorciou quando Dvorak tinha nove ou dez anos, e ela e seu pai não tiveram contato um com o outro por quase 14 anos. Ela finalmente se reconectou com ele",
+   "depois": "Foi casada com Edwin McKim; a filha do casal foi a atriz Ann Dvorak. Os dois se divorciaram quando Dvorak tinha nove ou dez anos, e ela e o pai ficaram quase 14 anos sem contato. Ela só voltou a encontrá-lo",
+   "motivo": "sintaxe, falso cognato"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "x/2/0",
+   "antes": "antediminuindo sua filha, Ann Dvorak, por apenas cinco anos.",
+   "depois": "apenas cinco anos antes da filha, Ann Dvorak.",
+   "motivo": "palavra inexistente"
+  },
+  {
+   "id": "anna-lehr",
+   "onde": "f/Cônjuge",
+   "antes": "(divorced)",
+   "depois": "(divorciados)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "l/1",
+   "antes": "O filho do rei Antíoco III, o Grande, a ascensão de Antíoco IV ao trono foi controverso, visto como um usurpador por alguns.",
+   "depois": "Filho do rei Antíoco III, o Grande, Antíoco IV teve uma ascensão controversa ao trono, e alguns o viam como usurpador.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "l/1",
+   "antes": "o filho de Seleuco Demétrio I.",
+   "depois": "o filho de Seleuco, Demétrio I.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "l/1",
+   "antes": "reunindo com sucesso o suficiente da classe dominante grega em Antioquia para apoiar sua reivindicação. Isso ajudou a estabelecer uma tendência desestabilizadora no Império Selêucida nas gerações seguintes, como um número crescente de reclamantes tentou usurpar o trono. Após sua própria morte, o poder luta entre as linhas concorrentes da dinastia dominante, contribuindo fortemente para o colapso do império.",
+   "depois": "obtendo apoio suficiente da classe dominante grega de Antioquia para sua reivindicação. Isso ajudou a criar uma tendência desestabilizadora no Império Selêucida nas gerações seguintes, à medida que um número crescente de pretendentes tentava usurpar o trono. Depois de sua morte, as lutas pelo poder entre os ramos rivais da dinastia contribuíram fortemente para o colapso do império.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "x/0/0",
+   "antes": "talvez inspirado pelos reis helenistas Báctrios que o haviam feito anteriormente, ou então construindo o culto governante que seu pai Antíoco, o Grande, havia codificado",
+   "depois": "talvez inspirado pelos reis greco-bactrianos que o haviam feito antes, ou então dando continuidade ao culto ao soberano que seu pai, Antíoco, o Grande, havia codificado",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "x/0/0",
+   "antes": "\"brilhador da vitória\"",
+   "depois": "\"portador da vitória\"",
+   "motivo": "palavra inexistente"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "f/Nascimento",
+   "antes": "c. 215 BC",
+   "depois": "c. 215 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "antiochus-iv-epiphanes",
+   "onde": "f/Morte",
+   "antes": "November/December 164 BC (aged 50–51)",
+   "depois": "novembro/dezembro de 164 a.C. (50–51 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "apocolocyntosis",
+   "onde": "t",
+   "antes": "Apocolocyntosis",
+   "depois": "Apocoloquintose",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "apocolocyntosis",
+   "onde": "l/0",
+   "antes": "A Apocolocyntosis (divi) Claudii, literalmente Pumpkinification / Gordificação de (o Divino) Claudius, é uma sátira sobre o imperador romano Claudius, que, de acordo com Cassius Dio, foi escrito por Seneca, o Jovem. Uma sátira menipeia, parcialmente existente, uma obra anônima chamada Ludus de morte Divi Claudii (\"Jogar na Morte do Divino Claudius\") em seus manuscritos sobreviventes, pode ou não ser idêntica ao texto mencionado por Cassius Dio. \"Apocolocitose\" é uma palavra que se refere à \"apoteose\", o processo pelo qual imperadores romanos mortos eram reconhecidos como deuses.",
+   "depois": "A *Apocolocyntosis (divi) Claudii*, literalmente \"aboborificação do (divino) Cláudio\", é uma sátira sobre o imperador romano Cláudio que, segundo Cássio Dião, foi escrita por Sêneca, o Jovem. Uma sátira menipeia conservada em parte, obra anônima chamada nos manuscritos *Ludus de morte Divi Claudii* (\"Brincadeira sobre a morte do divino Cláudio\"), pode ou não ser o texto mencionado por Cássio Dião. \"Apocoloquintose\" é um jogo de palavras com \"apoteose\", o processo pelo qual imperadores romanos mortos eram reconhecidos como deuses.",
+   "motivo": "inglês solto, nomes portugueses, tradução literal"
+  },
+  {
+   "id": "apocolocyntosis",
+   "onde": "x/0/0",
+   "antes": "de uma sátira menipeana da era clássica que sobreviveu, sendo o outro o Satyricon, que provavelmente foi escrito por Petronius. Gilbert Bagnani está entre os estudiosos que também atribuem o texto de Ludus a Petronius.",
+   "depois": "de sátira menipeia da era clássica que sobreviveram, sendo o outro o *Satíricon*, provavelmente escrito por Petrônio. Gilbert Bagnani está entre os estudiosos que atribuem também o *Ludus* a Petrônio.",
+   "motivo": "nomes portugueses, concordância"
+  },
+  {
+   "id": "apocolocyntosis",
+   "onde": "x/1/0",
+   "antes": "O trabalho traça a morte de Cláudio, sua ascensão ao céu, julgamento pelos deuses, e eventual descida ao Hades. A cada turno, o autor zomba das falhas pessoais do falecido imperador, principalmente sua crueldade arrogante e sua inarticulação.",
+   "depois": "A obra narra a morte de Cláudio, sua subida ao céu, seu julgamento pelos deuses e, por fim, sua descida ao Hades. A cada passo, o autor zomba dos defeitos pessoais do falecido imperador, principalmente sua crueldade arrogante e sua dificuldade de falar.",
+   "motivo": "falso cognato (eventual), tradução literal"
+  },
+  {
+   "id": "applause",
+   "onde": "l/0",
+   "antes": "Aplausos é um musical pré-Code americano de 1929, \"talkie\", dirigido por Rouben Mamoulian em sua estréia na direção",
+   "depois": "*Applause* é um musical americano de 1929, do período pré-Code e dos primeiros anos do cinema falado, dirigido por Rouben Mamoulian em sua estreia na direção",
+   "motivo": "título, inglês solto"
+  },
+  {
+   "id": "applause",
+   "onde": "l/1",
+   "antes": "Aplauso é adaptado do romance de 1928 por Beth Brown, uma ex-coroa, sobre uma rainha burlesca que",
+   "depois": "*Applause* é adaptado do romance de 1928 de Beth Brown, ex-corista, sobre uma estrela do burlesco já envelhecida que",
+   "motivo": "falso sentido (chorus girl)"
+  },
+  {
+   "id": "applause",
+   "onde": "l/3",
+   "antes": "Os direitos autorais do filme expiraram em 1o de janeiro de 2025, resultando no filme entrar no domínio público.",
+   "depois": "Os direitos autorais do filme expiraram em 1º de janeiro de 2025, e ele entrou em domínio público.",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "applause",
+   "onde": "x/0/0",
+   "antes": "A primeira cena tem uma banda tocando",
+   "depois": "A primeira cena mostra uma banda marcial tocando",
+   "motivo": "tradução"
+  },
+  {
+   "id": "applause",
+   "onde": "x/1/0",
+   "antes": "O produtor de teatro da Broadway, Rouben Mamoulian, estava noivo de Jesse Lasky e Walter Wanger, dos estúdios Paramount, para dirigir um filme baseado no romance de Beth Brown Aplausos (1928).",
+   "depois": "O produtor de teatro da Broadway Rouben Mamoulian foi contratado por Jesse Lasky e Walter Wanger, dos estúdios Paramount, para dirigir um filme baseado no romance *Applause* (1928), de Beth Brown.",
+   "motivo": "falso sentido (engaged = contratado)"
+  },
+  {
+   "id": "applause",
+   "onde": "f/Produção",
+   "antes": "(uncredited)",
+   "depois": "(sem crédito)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "l/0",
+   "antes": "O Aqua Traiana (mais tarde reconstruído e chamado de Acqua Paola) foi um aqueduto romano do século I",
+   "depois": "A Aqua Traiana (mais tarde reconstruída e chamada Acqua Paola) foi um aqueduto romano do século 1",
+   "motivo": "gênero, século"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "l/0",
+   "antes": "Ele se juntou ao Aqua Alsietina para dividir uma rota inferior comum em Roma.",
+   "depois": "Unia-se à Aqua Alsietina, com a qual compartilhava o trecho final do percurso até Roma.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "l/1",
+   "antes": "século XVII",
+   "depois": "século 17",
+   "motivo": "século em algarismos arábicos"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/0/0",
+   "antes": "O autor Frontinus",
+   "depois": "O autor Frontino",
+   "motivo": "nome português"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/0/0",
+   "antes": "(emissão em toda a cidade)",
+   "depois": "(\"jorrando por toda a cidade\")",
+   "motivo": "tradução"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/0/1",
+   "antes": "estando apenas alguns meses antes do Naumachia Traiani,",
+   "depois": "apenas alguns meses antes da inauguração da Naumachia Traiani,",
+   "motivo": "sintaxe"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/0/1",
+   "antes": "(e apenas dois dias após as Termas de Trajano no Monte Oppian,",
+   "depois": "(e apenas dois dias depois da inauguração das Termas de Trajano no monte Ópio,",
+   "motivo": "sintaxe, nome"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/1/0",
+   "antes": "O Aqua Traiana foi alimentado",
+   "depois": "A Aqua Traiana era alimentada",
+   "motivo": "gênero"
+  },
+  {
+   "id": "aqua-traiana",
+   "onde": "x/2/0",
+   "antes": "e curvou-se ao redor da Aventina antes de ir para o norte até o Oppio.",
+   "depois": "e contornava o Aventino antes de seguir para o norte até o Ópio.",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "arch-oboler",
+   "onde": "l/0",
+   "antes": "seu trabalho no rádio continua sendo o período excepcional de sua carreira.",
+   "depois": "seu trabalho no rádio continua sendo o ponto alto de sua carreira.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arch-oboler",
+   "onde": "l/1",
+   "antes": "Elogiado como um dos maiores talentos da transmissão,",
+   "depois": "Elogiado como um dos maiores talentos do rádio,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arch-oboler",
+   "onde": "l/1",
+   "antes": "A personalidade e o ego de Oboler eram maiores que a vida.",
+   "depois": "A personalidade e o ego de Oboler eram descomunais.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arch-oboler",
+   "onde": "l/1",
+   "antes": "que são amadas e não gostam com igual fogo.\"",
+   "depois": "que são amadas e detestadas com igual ardor.\"",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "arleen-whelan",
+   "onde": "x/0/0",
+   "antes": "Whelan era um nativo de Salt Lake City",
+   "depois": "Whelan era natural de Salt Lake City",
+   "motivo": "gênero, tradução literal"
+  },
+  {
+   "id": "arleen-whelan",
+   "onde": "x/1/0",
+   "antes": "Após o teste, o estúdio lançou Whelan como protagonista feminina em uma versão cinematográfica de Robert Louis Stevenson's Kidnapped (1938).",
+   "depois": "Depois de um teste, o estúdio escalou Whelan como protagonista feminina de uma versão cinematográfica de *Kidnapped* (1938), de Robert Louis Stevenson.",
+   "motivo": "falso cognato (cast), inglês solto"
+  },
+  {
+   "id": "arleen-whelan",
+   "onde": "x/1/1",
+   "antes": "Os créditos da Broadway de Whelan incluem Oh, irmão! (1945) e As Garotas Dough (1942).",
+   "depois": "Na Broadway, atuou em *Oh, Brother!* (1945) e *The Doughgirls* (1942).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "arson-inc",
+   "onde": "l/0",
+   "antes": "Também é conhecido como Esquadrão de Insetos e Três Alarmes.",
+   "depois": "Também é conhecido como *Firebug Squad* e *Three Alarm Fire*.",
+   "motivo": "títulos traduzidos errado (base)"
+  },
+  {
+   "id": "arson-inc",
+   "onde": "x/0/0",
+   "antes": "que é designado para o Detalhe Arson. Sua primeira tarefa é investigar um incêndio suspeito que parece ter sido incendiado pelo dono da loja, Thomas Peyson. O antecessor de Joe no Detalhe de Arson foi morto quando investigava o mesmo incêndio e seu arquivo com suas descobertas não foi recuperado de seu corpo. Este é apenas um dos muitos incêndios suspeitos nos últimos anos, onde as reivindicações de seguro foram apresentadas pelo mesmo agente,",
+   "depois": "designado para a divisão de incêndios criminosos. Sua primeira tarefa é investigar um incêndio suspeito numa loja de peles, que parece ter sido provocado pelo próprio dono, Thomas Peyson. O antecessor de Joe na divisão foi morto quando investigava o mesmo incêndio, e a pasta com suas descobertas não foi encontrada com o corpo. Esse é apenas um dos muitos incêndios suspeitos dos últimos anos em que os pedidos de indenização foram apresentados pelo mesmo corretor de seguros,",
+   "motivo": "inglês solto, tradução literal"
+  },
+  {
+   "id": "arson-inc",
+   "onde": "x/1/0",
+   "antes": "Imagens de localização foram filmadas em São Francisco.",
+   "depois": "Cenas externas foram filmadas em São Francisco.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arson-inc",
+   "onde": "x/2/0",
+   "antes": "chamou o filme de \"vivo\".",
+   "depois": "chamou o filme de \"animado\".",
+   "motivo": "tradução (lively)"
+  },
+  {
+   "id": "artaphernes",
+   "onde": "l/0",
+   "antes": "Artafarna, de Median Rtafarna, era irmão do rei aquemênida Dario I e detinha o poder por volta de 513-492 a.C. Ele foi nomeado sátrapa de Lydia, que governou de sua capital, Sardis.",
+   "depois": "Artafernes (em persa antigo, Artafarna; do medo Rtafarna) era irmão do rei aquemênida Dario I e esteve no poder de cerca de 513 a 492 a.C. Foi nomeado sátrapa da Lídia, que governou de sua capital, Sardes.",
+   "motivo": "inglês solto, nomes portugueses"
+  },
+  {
+   "id": "artaphernes",
+   "onde": "x/0/0",
+   "antes": "(dotado com a Glória da Direita)",
+   "depois": "(\"dotado da glória da Justiça\")",
+   "motivo": "tradução literal (Right)"
+  },
+  {
+   "id": "artaphernes",
+   "onde": "x/1/0",
+   "antes": "Artaphernes era filho de Hystaspes",
+   "depois": "Artafernes era filho de Histaspes",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "artaphernes",
+   "onde": "x/1/0",
+   "antes": "Oroetes assassinou Mitrobates, outro sátrapa em Dascylium, e seu filho Cranaspes em 522 a.C.. Bagaeus, que pode ter se tornado sátrapa depois, foi nomeado para matar os oreotes. Darius nomeou",
+   "depois": "Oretes assassinou Mitrobates, sátrapa em Dascílio, e o filho dele, Cranaspes, em 522 a.C. Bagaeus, que talvez tenha se tornado sátrapa depois, foi encarregado de matar Oretes. Dario nomeou",
+   "motivo": "frase absurda, nomes"
+  },
+  {
+   "id": "artaphernes",
+   "onde": "x/1/0",
+   "antes": "sátrapa em 513 a.C..",
+   "depois": "sátrapa em 513 a.C.",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "arthur-ashley",
+   "onde": "l/0",
+   "antes": "e também atuou em teatro legítimo. Ele estava envolvido com a World Pictures. Dirigiu e atuou em várias produções cinematográficas. Mais tarde em sua carreira, ele estabeleceu sua própria empresa de ações para produções teatrais.",
+   "depois": "e também atuou no teatro. Trabalhou para a World Pictures, dirigindo e atuando em várias produções. Mais tarde, fundou sua própria companhia teatral de repertório.",
+   "motivo": "tradução literal (legitimate theater, stock company)"
+  },
+  {
+   "id": "arthur-ashley",
+   "onde": "l/1",
+   "antes": "Seus papéis principais incluíam The Guardian.",
+   "depois": "Entre seus papéis principais está o de *The Guardian*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "arthur-ashley",
+   "onde": "l/3",
+   "antes": "Ele também era o gerente da casa dos atores de Percy Williams.",
+   "depois": "Foi também administrador do lar para atores fundado por Percy Williams.",
+   "motivo": "tradução literal"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "alan-hale",
+   "tipo": "duplicado",
+   "motivo": "Mesma base (Alan Hale Sr.) que alan-hale-sr; decidir qual fica."
+  }
+ ],
+ "lidos": [
+  "alan-hale",
+  "alcaeus",
+  "alcamenes",
+  "alec-b-francis",
+  "alexander-the-great-2",
+  "alfred-j-goulding",
+  "alicia-vikander",
+  "allan-forrest",
+  "allen-holubar",
+  "altar-of-domitius-ahenobarbus",
+  "amphictyonic-league",
+  "ancient-roman-engineering",
+  "ancient-roman-pottery",
+  "andrea-king",
+  "andreas-gursky",
+  "anna-lehr",
+  "antiochus-iv-epiphanes",
+  "apocolocyntosis",
+  "applause",
+  "aqua-traiana",
+  "arch-oboler",
+  "arleen-whelan",
+  "arson-inc",
+  "artaphernes",
+  "arthur-ashley"
+ ]
+}

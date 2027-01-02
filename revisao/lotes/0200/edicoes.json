@@ -1,0 +1,977 @@
+{
+ "edicoes": [
+  {
+   "id": "roy-rowland",
+   "onde": "l/0",
+   "antes": "Nossos Vines Tem Doces",
+   "depois": "*Our Vines Have Tender Grapes*",
+   "motivo": "título traduzido literalmente e errado"
+  },
+  {
+   "id": "roy-rowland",
+   "onde": "f/Local da morte",
+   "antes": "Laranja, Califórnia",
+   "depois": "Orange, Califórnia",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "roy-william-neill",
+   "onde": "l/0",
+   "antes": "Roland de Góstrie",
+   "depois": "Roland de Gostrie",
+   "motivo": "acento indevido no nome"
+  },
+  {
+   "id": "roy-william-neill",
+   "onde": "l/0",
+   "antes": "uma entrada na popular franquia",
+   "depois": "parte da popular franquia",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "roy-william-neill",
+   "onde": "x/0/0",
+   "antes": "Com o pai dele como capitão, Roy William Neill nasceu em um navio na costa da Irlanda.",
+   "depois": "Roy William Neill nasceu num navio comandado pelo pai, na costa da Irlanda.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "roy-william-neill",
+   "onde": "x/0/0",
+   "antes": "55 deles em silêncio",
+   "depois": "55 deles mudos",
+   "motivo": "silent = mudo"
+  },
+  {
+   "id": "rudolph-schildkraut",
+   "onde": "x/0/0",
+   "antes": "em Sopron, seu primeiro papel sólido veio em 1885 em Krems.",
+   "depois": "em Sopron; o primeiro trabalho fixo veio em 1885, em Krems.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/1",
+   "antes": "teve seu papel inovador em",
+   "depois": "teve o papel que o revelou em",
+   "motivo": "breakthrough role"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/1",
+   "antes": "Crowe ganhou um estrelato mais amplo por interpretar",
+   "depois": "Crowe alcançou o estrelato ao interpretar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/1",
+   "antes": "que o viu nomeado para outro Oscar",
+   "depois": "que lhe valeu outra indicação ao Oscar",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/2",
+   "antes": "Mestre e Comandante: O Lado Útil do Mundo (2003), Homem Cinderela (2005), 3:10 para Yuma (2007), Gangster Americano (2007), Robin Hood (2010), Os Miseráveis (2012), Homem de Aço (2013), Noah (2014), Os Caras Bons (2016)",
+   "depois": "*Master and Commander: The Far Side of the World* (2003), *Cinderella Man* (2005), *3:10 to Yuma* (2007), *American Gangster* (2007), Robin Hood (2010), Os Miseráveis (2012), *Man of Steel* (2013), *Noah* (2014), *The Nice Guys* (2016)",
+   "motivo": "títulos traduzidos literalmente (não são os brasileiros)"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/2",
+   "antes": "ele fez sua estréia na direção",
+   "depois": "ele estreou na direção",
+   "motivo": "grafia e fluência"
+  },
+  {
+   "id": "russell-crowe",
+   "onde": "l/3",
+   "antes": "é co-proprietário da equipe da National Rugby League (NRL) South Sydney Rabbitohs",
+   "depois": "é coproprietário do South Sydney Rabbitohs, time da National Rugby League (NRL),",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "russell-hopton",
+   "onde": "x/0/0",
+   "antes": "muitas vezes interpretando personagens da cidade",
+   "depois": "muitas vezes em papéis de tipos da cidade grande",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "russell-hopton",
+   "onde": "x/0/0",
+   "antes": "\"Canção da Trilha\" (1936)",
+   "depois": "*Song of the Trail* (1936)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "russell-hopton",
+   "onde": "x/0/0",
+   "antes": "Cemitério da Santa Cruz",
+   "depois": "Cemitério Holy Cross",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "russell-mack",
+   "onde": "l/0",
+   "antes": "artista vaudeville americano na década de 1910 e um ator de teatro, diretor de cinema e produtor na década de 1920 e 1930",
+   "depois": "artista de vaudeville americano na década de 1910 e ator de teatro, diretor de cinema e produtor nas décadas de 1920 e 1930",
+   "motivo": "concordância"
+  },
+  {
+   "id": "russell-mack",
+   "onde": "x/0/0",
+   "antes": "gerenciavam o Teatro da Mesquita em Newark",
+   "depois": "administraram o Mosque Theater, em Newark",
+   "motivo": "nome próprio traduzido"
+  },
+  {
+   "id": "russell-mack",
+   "onde": "x/0/0",
+   "antes": "O casal teve uma filha, Mack também teve uma filha por um casamento anterior. Mack permaneceu no Oriente na aposentadoria e morreu",
+   "depois": "O casal teve uma filha; Mack tinha também uma filha de um casamento anterior. Depois de se aposentar, continuou na Costa Leste e morreu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/0",
+   "antes": "foi nomeado pelo público holandês como o Melhor Ator Holandês do Século",
+   "depois": "foi eleito pelo público holandês o melhor ator holandês do século",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/1",
+   "antes": "e subiu com seu papel de liderança em Turkish Delight (1973), que em 1999 foi nomeado o Melhor Filme Holandês do Século",
+   "depois": "e ganhou impulso com o papel principal em Turkish Delight (1973), eleito em 1999 o melhor filme holandês do século",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/1",
+   "antes": "Soldado de Orange (1977)",
+   "depois": "*Soldier of Orange* (1977)",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/1",
+   "antes": "ele se mudou para filmes americanos como Nighthawks (1981) e Blade Runner (1982), estrelando no último como auto-consciente replicante Roy Batty",
+   "depois": "passou a atuar em filmes americanos como Nighthawks (1981) e Blade Runner (1982), neste último no papel do replicante Roy Batty, dotado de consciência de si",
+   "motivo": "frase sem artigo, tradução literal"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/2",
+   "antes": "Hauer se mudou para filmes de baixo orçamento, e papéis coadjuvantes em grandes filmes como Buffy, o Caçador de Vampiros (1992)",
+   "depois": "Hauer passou a fazer filmes de baixo orçamento e papéis coadjuvantes em grandes filmes como *Buffy the Vampire Slayer* (1992)",
+   "motivo": "tradução literal; título inventado"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/2",
+   "antes": "e O Rito (2011)",
+   "depois": "e *The Rite* (2011)",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/3",
+   "antes": "Associação de Starfish Rutger Hauer",
+   "depois": "Rutger Hauer Starfish Association",
+   "motivo": "nome meio traduzido"
+  },
+  {
+   "id": "rutger-hauer",
+   "onde": "l/3",
+   "antes": "Ordem do Leão da Holanda",
+   "depois": "Ordem do Leão Neerlandês",
+   "motivo": "nome usual da ordem"
+  },
+  {
+   "id": "sadie-thompson",
+   "onde": "l/0",
+   "antes": "encontra uma missionária zelosa que quer forçá-la",
+   "depois": "encontra um missionário fanático que quer forçá-la",
+   "motivo": "gênero trocado (o missionário é homem)"
+  },
+  {
+   "id": "sadie-thompson",
+   "onde": "l/0",
+   "antes": "Devido à apatia do público em relação aos filmes mudos, uma versão sonora foi preparada na segunda metade de 1928. Enquanto a versão de som não tem diálogo audível, apresenta uma partitura musical sincronizada com efeitos sonoros, juntamente com uma música tema.",
+   "depois": "Por causa do desinteresse do público pelos filmes mudos, preparou-se uma versão sonora na segunda metade de 1928. Essa versão não tem diálogos audíveis, mas traz trilha musical sincronizada com efeitos sonoros, além de uma canção-tema.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sadie-thompson",
+   "onde": "l/1",
+   "antes": "e na peça de 1922, baseada na história, de John Colton e Clemence Randolph, estrelado por Jeanne Eagels.",
+   "depois": "e na peça de 1922 que John Colton e Clemence Randolph tiraram do conto, estrelada por Jeanne Eagels.",
+   "motivo": "sintaxe confusa"
+  },
+  {
+   "id": "sadie-thompson",
+   "onde": "f/Idioma",
+   "antes": "Intertítulos em inglês silenciosos",
+   "depois": "Mudo, com intertítulos em inglês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sally-o-neil",
+   "onde": "x/0/0",
+   "antes": "uma das 11 crianças nascidas do juiz Thomas Francis Patrick Noonan e sua esposa, Hannah Kelly, uma cantora da Metropolitan Opera, em Bayonne, Nova Jersey. Uma de suas irmãs era a atriz Suzanne Dobson Noonan, uma atriz conhecida profissionalmente como Molly O'Day.",
+   "depois": "em Bayonne, Nova Jersey, uma dos 11 filhos do juiz Thomas Francis Patrick Noonan e de sua mulher, Hannah Kelly, cantora da Metropolitan Opera. Uma de suas irmãs, Suzanne Dobson Noonan, foi atriz com o nome artístico de Molly O'Day.",
+   "motivo": "repetição e ordem confusa"
+  },
+  {
+   "id": "sally-o-neil",
+   "onde": "x/2/0",
+   "antes": "mas logo se casaram.",
+   "depois": "mas logo voltaram a se casar.",
+   "motivo": "remarried"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "l/0",
+   "antes": "vedette e atriz, famosa por sua dança de fã e balão de balão.",
+   "depois": "vedete e atriz, famosa por sua dança com leques de plumas de avestruz e sua dança com um grande balão.",
+   "motivo": "tradução absurda (fan dance, bubble dance)"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "l/1",
+   "antes": "Rand começou como uma garota de coro",
+   "depois": "Rand começou como corista",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "x/0/0",
+   "antes": "era um graduado e coronel aposentado do Exército dos EUA",
+   "depois": "era formado em West Point e coronel reformado do Exército dos EUA",
+   "motivo": "frase truncada (base: West Point graduate)"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "x/1/0",
+   "antes": "Ela estava profundamente endividada com a morte. O filho adotivo de Rand disse a um entrevistador que Sammy Davis Jr. entrou e fez um cheque de US$ 10.000, que cuidava das despesas de Rand.",
+   "depois": "Ao morrer, estava profundamente endividada. Seu filho adotivo contou a um entrevistador que Sammy Davis Jr. fez um cheque de 10 mil dólares, que cobriu as despesas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "f/Ocupação",
+   "antes": "Dançarina burlesca Stripper Vedette Atriz",
+   "depois": "Dançarina burlesca, stripper, vedete, atriz",
+   "motivo": "lista sem vírgulas"
+  },
+  {
+   "id": "sally-rand",
+   "onde": "f/Cônjuge",
+   "antes": "Thurkel Greenough (1941–1945) Harry Finkelstein (1949–1950) Fred Lalla (1954–1960)",
+   "depois": "Thurkel Greenough (1941–1945), Harry Finkelstein (1949–1950), Fred Lalla (1954–1960)",
+   "motivo": "lista sem vírgulas"
+  },
+  {
+   "id": "sam-mendes",
+   "onde": "l/1",
+   "antes": "Nascido em Reading para um pai católico de Trinidad e uma mãe judia inglesa, Mendes cresceu no norte de Londres. Ele leu inglês na Peterhouse na Universidade de Cambridge, e começou a dirigir peças lá antes de entrar no Donmar Warehouse",
+   "depois": "Filho de pai católico de Trinidad e de mãe judia inglesa, Mendes nasceu em Reading e cresceu no norte de Londres. Estudou inglês no Peterhouse, da Universidade de Cambridge, onde começou a dirigir peças, antes de ir para o Donmar Warehouse",
+   "motivo": "tradução literal (read English)"
+  },
+  {
+   "id": "sam-mendes",
+   "onde": "l/1",
+   "antes": "por suas re-invenções escuras dos musicais de palco Cabaret (1993), Oliver! (1994), Companhia (1995) e Cigano (2003)",
+   "depois": "por suas releituras sombrias dos musicais Cabaret (1993), Oliver! (1994), Company (1995) e Gypsy (2003)",
+   "motivo": "tradução literal; títulos traduzidos"
+  },
+  {
+   "id": "sam-mendes",
+   "onde": "l/2",
+   "antes": "Pelo seu trabalho no palco de Londres, Mendes recebeu cinco Laurence Olivier Awards pela Companhia, Décima Segunda Noite e O Barqueiro e pelo seu trabalho na Broadway, ele ganhou dois Tony Awards de Melhor Direção de uma Peça pelo seu trabalho em The Ferryman em 2019 e The Lehman Trilogy em 2022.",
+   "depois": "Por seus trabalhos nos palcos de Londres, Mendes recebeu cinco prêmios Laurence Olivier, por Company, Noite de Reis e The Ferryman; na Broadway, ganhou dois prêmios Tony de melhor direção de peça, por The Ferryman, em 2019, e The Lehman Trilogy, em 2022.",
+   "motivo": "títulos traduzidos literalmente; frase confusa"
+  },
+  {
+   "id": "sam-mendes",
+   "onde": "l/3",
+   "antes": "ele fez sua estréia na direção",
+   "depois": "ele estreou na direção",
+   "motivo": "grafia e fluência"
+  },
+  {
+   "id": "sam-mendes",
+   "onde": "l/3",
+   "antes": "bem como suas segundas indicações ao Oscar de Melhor Diretor, Melhor Filme e Melhor Roteiro Original",
+   "depois": "além de indicações ao Oscar de Melhor Diretor (sua segunda), Melhor Filme e Melhor Roteiro Original",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sam-taylor",
+   "onde": "l/1",
+   "antes": "a adaptação de 1929 de The Taming of the Shrew, de Shakespeare,",
+   "depois": "a adaptação de 1929 de A Megera Domada, de Shakespeare,",
+   "motivo": "inglês solto; título usual da peça"
+  },
+  {
+   "id": "sam-taylor",
+   "onde": "l/2",
+   "antes": "com vários deles sendo co-dirigidos com Fred C. Newmeyer. Taylor também dirigiu Pickford em seu primeiro filme \"talkie\" com Coquette (1929), que rendeu a este último um Oscar.",
+   "depois": "vários deles em codireção com Fred C. Newmeyer. Também dirigiu Pickford em seu primeiro filme falado, Coquette (1929), que valeu a ela um Oscar.",
+   "motivo": "tradução literal; \"este último\" errado"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "l/0",
+   "antes": "é uma \"Três Mesquiteiros\" americana de 1938. Dirigido por George Sherman e estrelado por John Wayne, Ray Corrigan e Max Terhune. Wayne fez a liderança em oito dos 51 filmes da série popular.",
+   "depois": "é um faroeste americano de 1938 da série \"Três Mesquiteiros\", dirigido por George Sherman e estrelado por John Wayne, Ray Corrigan e Max Terhune. Wayne foi o protagonista de oito dos 51 filmes da popular série.",
+   "motivo": "frase truncada; tradução literal"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "x/0/0",
+   "antes": "Stony Brook, Tucson Smith",
+   "depois": "Stony Brooke, Tucson Smith",
+   "motivo": "grafia do nome"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "x/0/0",
+   "antes": "Billy e JulieJane. Julie Jane está imediatamente apaixonada por Stony Brooke.",
+   "depois": "Billy e Julie Jane. Julie Jane logo se apaixona por Stony Brooke.",
+   "motivo": "palavras grudadas; tradução literal"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "x/0/0",
+   "antes": "que cresceu e se tornou uma mulher muito jovem",
+   "depois": "que cresceu e já é uma moça",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "x/0/0",
+   "antes": "mas ele está relutante em apresentar uma reclamação sobre isso, porque informaria o prefeito da cidade",
+   "depois": "mas reluta em registrar a concessão da lavra, porque isso alertaria o prefeito da cidade",
+   "motivo": "claim = concessão"
+  },
+  {
+   "id": "santa-fe-stampede",
+   "onde": "x/1/0",
+   "antes": "emboscar-los com uma arma Flit",
+   "depois": "emboscá-los com uma bomba de inseticida Flit",
+   "motivo": "Flit gun; ênclise errada"
+  },
+  {
+   "id": "satires-horace",
+   "onde": "l/0",
+   "antes": "As Sátiras (ou sátiras) é uma coleção de poemas satíricos escritos em latim e xáxímetros dactilicos pelo poeta romano Horace. Publicado provavelmente em 35 a.C. e, no máximo, em 33 a.C., o primeiro livro de Sátiras representa o primeiro trabalho publicado de Horace. Ele o estabeleceu como um dos grandes talentos poéticos da Era Augustana.",
+   "depois": "As Sátiras são uma coleção de poemas satíricos escritos em latim, em hexâmetros datílicos, pelo poeta romano Horácio. Publicado provavelmente em 35 a.C. e no máximo em 33 a.C., o primeiro livro das Sátiras é a primeira obra publicada de Horácio e o firmou como um dos grandes talentos poéticos da Era de Augusto.",
+   "motivo": "termos deformados; nome português"
+  },
+  {
+   "id": "satires-horace",
+   "onde": "l/1",
+   "antes": "No primeiro livro dele (latim para \"conversas\") ou (latim para \"poemas diversos\"), Horace combina",
+   "depois": "No primeiro livro, Horácio combina",
+   "motivo": "parênteses órfãos sem os termos latinos"
+  },
+  {
+   "id": "satires-horace",
+   "onde": "l/1",
+   "antes": "autarkeia (em grego, para \"auto-suficiência interior\") e metriotes (em grego, para \"moderação\" ou aderindo ao Justo Meio). Em 1.6.11031, Horace ilustra",
+   "depois": "autarkeia (em grego, \"autossuficiência interior\") e metriotes (em grego, \"moderação\", a adesão ao justo meio). Na sátira 1.6, Horácio ilustra",
+   "motivo": "números grudados; nome português"
+  },
+  {
+   "id": "satires-horace",
+   "onde": "l/2",
+   "antes": "em que o poeta permite que uma série de pseudo-filósofos, como o falido art-dealer virou filósofo estóico Damasipus, o camponês Ofellus, o mítico vidente Teiresias, e o próprio escravo do poeta, Davus, para defender sua filosofia de vida, em contraste satírico com o do narrador.",
+   "depois": "em que o poeta dá a palavra a uma série de pseudofilósofos, como Damasipo, negociante de arte falido que virou filósofo estoico, o camponês Ofelo, o adivinho mítico Tirésias e Davo, o próprio escravo do poeta, que defendem sua filosofia de vida em contraste satírico com a do narrador.",
+   "motivo": "sintaxe quebrada; inglês solto; nomes portugueses"
+  },
+  {
+   "id": "satires-horace",
+   "onde": "l/3",
+   "antes": "sejam consideradas inferiores às Odes, elas foram recebidas positivamente nas últimas décadas. Na Idade Média, eram muito populares e citados com mais frequência do que os Odes.",
+   "depois": "tenham sido consideradas inferiores às Odes, vêm sendo mais bem recebidas nas últimas décadas. Na Idade Média, eram muito populares e citadas com mais frequência do que as Odes.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "l/0",
+   "antes": "uma das 14 pinturas negras",
+   "depois": "uma das 14 Pinturas Negras",
+   "motivo": "nome da série"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "l/0",
+   "antes": "Foi transferido para a tela",
+   "depois": "Foi transferida para tela",
+   "motivo": "concordância"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "l/1",
+   "antes": "Como todas as pinturas negras, não foi originalmente destinado ao consumo público e Goya não forneceu um título ou notas. Assim, sua interpretação é contestada.",
+   "depois": "Como todas as Pinturas Negras, não se destinava ao público, e Goya não lhe deu título nem deixou notas. Por isso, sua interpretação é controversa.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "background = contexto"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "x/0/0",
+   "antes": "nas margens de Manzanares, perto de Madrid, chamada Quinta del Sordo (Villa do Homem Surdo)",
+   "depois": "às margens do Manzanares, perto de Madri, chamada Quinta del Sordo (Casa de Campo do Surdo)",
+   "motivo": "tradução literal; grafia"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "x/0/0",
+   "antes": "que havia sido deixado surdo depois de contrair uma febre em 1792",
+   "depois": "que ficara surdo depois de uma febre em 1792",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "f/Técnica",
+   "antes": "Mural de mídia mista",
+   "depois": "Mural em técnica mista",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "saturn-devouring-his-son",
+   "onde": "f/Cidade",
+   "antes": "Madrid",
+   "depois": "Madri",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "sejanus",
+   "onde": "t",
+   "antes": "Sejanus",
+   "depois": "Sejano",
+   "motivo": "forma portuguesa usual"
+  },
+  {
+   "id": "sejanus",
+   "onde": "l/0",
+   "antes": "Lucius Aelius Sejanus (é 18 de outubro de 31 d.C.) foi um soldado romano e confidente do imperador romano Tibério. Da classe Equites por nascimento, Sejanus subiu",
+   "depois": "Lúcio Élio Sejano (c. 20 a.C. – 18 de outubro de 31 d.C.) foi um soldado romano e confidente do imperador Tibério. Nascido na ordem equestre, Sejano subiu",
+   "motivo": "lixo \"é\"; nome português"
+  },
+  {
+   "id": "sejanus",
+   "onde": "l/1",
+   "antes": "Sejanus introduziu uma série de reformas que viram a unidade evoluir além de um mero guarda-costas em um poderoso e influente ramo do governo envolvido na segurança pública, administração civil e, finalmente, intercessão política",
+   "depois": "Sejano introduziu uma série de reformas que transformaram a unidade, de simples guarda-costas, num ramo poderoso e influente do governo, envolvido na segurança pública, na administração civil e, por fim, na interferência política",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sejanus",
+   "onde": "l/2",
+   "antes": "Por um tempo, o cidadão mais influente e temido de Roma, Sejanus de repente",
+   "depois": "Depois de ser por algum tempo o cidadão mais influente e temido de Roma, Sejano de repente",
+   "motivo": "nome português; sintaxe"
+  },
+  {
+   "id": "sejanus",
+   "onde": "x/0/0",
+   "antes": "Sejanus nasceu por volta de 20 a.C. em Volsinii, Etrúria, na Gênese de Seia. Seu pai era Lucius Seius Strabo. Os Seii eram romanos da classe Equites (ou cavaleiros)",
+   "depois": "Sejano nasceu por volta de 20 a.C. em Volsinii, na Etrúria, na gens Seia. Seu pai era Lúcio Seio Estrabão. Os Seios pertenciam à ordem equestre (os cavaleiros)",
+   "motivo": "\"Gênese\" por gens; nomes portugueses"
+  },
+  {
+   "id": "sejanus",
+   "onde": "x/0/0",
+   "antes": "O avô de Sejanus manteve relações com famílias senatoriais através de seu casamento com Terentia, uma irmã da esposa de Gaius Maecenas",
+   "depois": "O avô de Sejano tinha ligações com famílias senatoriais por seu casamento com Terência, irmã da mulher de Caio Mecenas",
+   "motivo": "nomes portugueses"
+  },
+  {
+   "id": "sejanus",
+   "onde": "f/Nascimento",
+   "antes": "c. 20 BC",
+   "depois": "c. 20 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "sejanus",
+   "onde": "f/Local de nascimento",
+   "antes": "Volsinii, Etruria",
+   "depois": "Volsinii, Etrúria",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "sejanus",
+   "onde": "f/Morte",
+   "antes": "18 October AD 31 (aged 50)",
+   "depois": "18 de outubro de 31 d.C. (cerca de 50 anos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "seleucid-dynasty",
+   "onde": "l/0",
+   "antes": "A dinastia selêucida ou Seleucida (Seleukídai, \"descendentes de Seleuco\")",
+   "depois": "A dinastia selêucida, ou os Selêucidas (em grego, Seleukídai, \"descendentes de Seleuco\"),",
+   "motivo": "forma truncada"
+  },
+  {
+   "id": "seleucid-dynasty",
+   "onde": "l/1",
+   "antes": "Através de sua história",
+   "depois": "Ao longo de sua história",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seleucid-dynasty",
+   "onde": "l/1",
+   "antes": "estabelecendo-o como um poder grego na Ásia Ocidental; o império atingiu seu auge sob o imperador Antíoco III. A partir de meados do segundo século aC, após sua derrota nas mãos do Império Parta ressurgente, a política entrou em um estado de instabilidade",
+   "depois": "firmando-o como uma potência grega na Ásia Ocidental; o império atingiu seu auge sob Antíoco III. A partir de meados do século 2 a.C., depois de ser derrotado pelo Império Parta em ascensão, o Estado selêucida entrou em instabilidade",
+   "motivo": "polity ≠ política; aC; tradução literal"
+  },
+  {
+   "id": "seleucid-dynasty",
+   "onde": "l/1",
+   "antes": "Os selêucidas, agora reduzidos a um estado de amputação ocupando uma pequena parte da Síria sucumbiram à anexação da República Romana de seu território em 64 a.C. sob Pompeu, o Grande.",
+   "depois": "Os selêucidas, reduzidos então a um Estado residual que ocupava uma pequena parte da Síria, sucumbiram quando a República Romana anexou seu território, em 64 a.C., sob Pompeu, o Grande.",
+   "motivo": "rump state = Estado residual"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "t",
+   "antes": "Auto-retratos de Rembrandt",
+   "depois": "Autorretratos de Rembrandt",
+   "motivo": "ortografia atual"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/0",
+   "antes": "As dezenas de auto-retratos de Rembrandt foram uma parte importante de sua obra. Rembrandt criou cerca de cem auto-retratos, incluindo mais de quarenta pinturas, trinta e um gravuras e cerca de sete desenhos; alguns permanecem incertos quanto à identidade do sujeito (principalmente gravuras) ou do artista (principalmente pinturas), ou a definição de um retrato.",
+   "depois": "As dezenas de autorretratos de Rembrandt foram uma parte importante de sua obra. Rembrandt criou cerca de cem autorretratos, incluindo mais de quarenta pinturas, trinta e uma gravuras e cerca de sete desenhos; em alguns casos há dúvida quanto à identidade do retratado (sobretudo nas gravuras), quanto ao autor (sobretudo nas pinturas) ou quanto a serem de fato retratos.",
+   "motivo": "ortografia; concordância; tradução literal"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/1",
+   "antes": "o altamente prolífico Rubens só produziu sete pinturas de autorretrato. Os auto-retratos criam",
+   "depois": "o prolífico Rubens pintou apenas sete autorretratos. Os autorretratos formam",
+   "motivo": "tradução literal; ortografia"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/1",
+   "antes": "há uma mudança gradual entre gravuras",
+   "depois": "há uma mudança gradual das gravuras",
+   "motivo": "regência"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/1",
+   "antes": "enquanto ele ainda pintava retratos em 1669",
+   "depois": "e ele ainda pintava autorretratos em 1669",
+   "motivo": "sentido (autorretratos)"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/2",
+   "antes": "cerca de noventa pinturas eram contadas como auto-retratos de Rembrandt, mas agora é sabido que ele tinha seus alunos copiando seus próprios auto-retratos como parte de seu treinamento. A bolsa de estudos moderna, especialmente o Projeto de Pesquisa Rembrandt, reduziu a contagem de autógrafos para mais de quarenta pinturas, bem como alguns desenhos e trinta e um gravuras",
+   "depois": "cerca de noventa pinturas eram contadas como autorretratos de Rembrandt, mas hoje se sabe que ele mandava os alunos copiarem seus autorretratos como parte da formação. Os estudos modernos, especialmente o Rembrandt Research Project, reduziram o número de obras de sua própria mão para pouco mais de quarenta pinturas, além de alguns desenhos e trinta e uma gravuras",
+   "motivo": "scholarship ≠ bolsa de estudos; tradução literal"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/2",
+   "antes": "As gravuras são principalmente tronias informais, muitas vezes brincalhonas, estudos de expressões faciais extremas ou retratos em que equivale a fantasia; em várias roupas são as modas de um século ou mais antes. Em outros ele está puxando rostos para si mesmo. Suas pinturas a óleo traçam o progresso de um jovem incerto, através do retrato-pintura de 1630, para os retratos problemáticos, mas maciçamente poderosos de sua velhice. Juntos, eles dão uma imagem notavelmente clara do homem, sua aparência e sua maquiagem psicológica, como revelado por seu rosto ricamente resistido.",
+   "depois": "As gravuras são sobretudo tronies informais, muitas vezes brincalhonas (estudos de expressões faciais extremas), ou retratos em que ele aparece praticamente fantasiado; em várias, as roupas seguem a moda de um século antes ou mais. Em outras, ele faz caretas para si mesmo. As pinturas a óleo acompanham o percurso de um jovem inseguro, passando pelo retratista de sucesso dos anos 1630, até os retratos atormentados, mas de enorme força, da velhice. Juntos, dão uma imagem notavelmente clara do homem, de sua aparência e de sua constituição psicológica, reveladas por seu rosto profundamente marcado pelo tempo.",
+   "motivo": "tradução literal absurda (maquiagem, puxando rostos)"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/2",
+   "antes": "meio de auto-expressão artística, e ele é absolutamente aquele que transformou o autorretrato em uma autobiografia.",
+   "depois": "meio de autoexpressão artística, e ele é, de longe, aquele que transformou o autorretrato em autobiografia.",
+   "motivo": "ortografia; tradução literal"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/4",
+   "antes": "Os auto-retratos de Rembrandt foram criados pelo artista olhando para si mesmo em um espelho, e as pinturas e desenhos, portanto, invertem suas características reais.",
+   "depois": "Rembrandt fez os autorretratos olhando-se num espelho; por isso, as pinturas e os desenhos invertem seus traços reais.",
+   "motivo": "ortografia; tradução literal"
+  },
+  {
+   "id": "self-portraits-by-rembrandt",
+   "onde": "l/4",
+   "antes": "os retratos posteriores incluem vários mostrando-o em um comprimento mais longo do que antes; cerca de 80 cm era a altura máxima para uma folha de espelho de vidro tecnicamente possível na vida de Rembrandt. Um pode ter sido comprado por volta de 1652 e depois vendido em 1656 quando faliu.",
+   "depois": "entre os retratos posteriores há vários que o mostram de corpo mais inteiro do que antes; cerca de 80 cm era a altura máxima tecnicamente possível para uma folha de vidro de espelho na época de Rembrandt. Ele pode ter comprado um por volta de 1652 e vendido em 1656, quando faliu.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "selinunte",
+   "onde": "l/0",
+   "antes": "Selinunte () foi uma rica e extensa cidade grega antiga de Magna Grécia",
+   "depois": "Selinunte foi uma rica e extensa cidade grega antiga da Magna Grécia",
+   "motivo": "parênteses vazios; contração"
+  },
+  {
+   "id": "selinunte",
+   "onde": "l/0",
+   "antes": "Estava situado entre os vales dos rios Cottone e Modione. Está agora no Castelvetrano, entre o Triscina di Selinunte",
+   "depois": "Situava-se entre os vales dos rios Cottone e Modione. Hoje fica no município de Castelvetrano, entre Triscina di Selinunte",
+   "motivo": "concordância; tradução literal"
+  },
+  {
+   "id": "selinunte",
+   "onde": "l/2",
+   "antes": "Foi destruído e abandonado em 250 a.C. e nunca mais foi reocupado.",
+   "depois": "Foi destruída e abandonada em 250 a.C. e nunca mais foi reocupada.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "selinunte",
+   "onde": "f/Tipo",
+   "antes": "Liquidação",
+   "depois": "Povoado",
+   "motivo": "settlement ≠ liquidação"
+  },
+  {
+   "id": "selinunte",
+   "onde": "f/Construção",
+   "antes": "628 a.C",
+   "depois": "628 a.C.",
+   "motivo": "ponto de abreviatura"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "t",
+   "antes": "Senatus consultum ultimom",
+   "depois": "Senatus consultum ultimum",
+   "motivo": "grafia do latim"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "l/0",
+   "antes": "\"Decreto final do Senado\", muitas vezes abreviado para SCU) é o termo moderno dado às resoluções do Senado Romano dando seu apoio moral para os magistrados usarem toda a extensão de seus poderes e ignorarem as leis para salvaguardar o Estado.",
+   "depois": "O senatus consultum ultimum (\"decreto final do Senado\", muitas vezes abreviado como SCU) é o nome moderno das resoluções do Senado romano que davam apoio moral aos magistrados para usar toda a extensão de seus poderes e passar por cima das leis a fim de proteger o Estado.",
+   "motivo": "início cortado"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "l/1",
+   "antes": "não tinha poder para fazer ou fornecer exceções às leis",
+   "depois": "não tinha poder para criar leis nem abrir exceções a elas",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "l/2",
+   "antes": "Usado pela primeira vez contra Gaius Gracchus em 121 a.C. para suprimir um protesto violento contra a revogação de uma lei de colonização e aceito depois, o recurso ao decreto acelerou ao longo do último século da república.",
+   "depois": "Usado pela primeira vez contra Caio Graco em 121 a.C., para reprimir um protesto violento contra a revogação de uma lei de colonização, e aceito a partir daí, o recurso ao decreto tornou-se cada vez mais frequente no último século da República.",
+   "motivo": "nome português; tradução literal"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "l/2",
+   "antes": "e não em termos de sua legalidade abrangente",
+   "depois": "e não de sua legalidade em geral",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "x/0/0",
+   "antes": "onde é geralmente mencionado \"citando o que foi obviamente suas declarações consultivas de abertura para o magistrado que o fez passar\".",
+   "depois": "que costumam referir-se a ele citando o que obviamente eram suas palavras iniciais de aconselhamento ao magistrado que o propôs.",
+   "motivo": "tradução literal incompreensível"
+  },
+  {
+   "id": "senatus-consultum-ultimum",
+   "onde": "x/1/0",
+   "antes": "aconselhando os magistrados (geralmente os cônsules e pretores) para defender o estado.",
+   "depois": "que aconselhava os magistrados (geralmente os cônsules e pretores) a defender o Estado.",
+   "motivo": "regência"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "l/0",
+   "antes": "Sargento Rutledge é um filme americano de 1960",
+   "depois": "Sergeant Rutledge é um faroeste americano de 1960",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "l/0",
+   "antes": "O título também foi usado para a romantização publicada no mesmo ano. O filme continua a atrair a atenção porque foi um dos primeiros filmes americanos a tratar o racismo francamente e apresentar um ator negro.",
+   "depois": "Uma novelização com o mesmo título saiu no mesmo ano. O filme continua a chamar a atenção por ter sido um dos primeiros filmes americanos de grande circulação a tratar o racismo com franqueza e a dar a um ator negro o papel principal.",
+   "motivo": "romantização ≠ novelização; frase truncada (base: papel principal)"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "l/1",
+   "antes": "um sargento negro de primeira patente em um regimento colorido da Cavalaria dos Estados Unidos conhecido como os Soldados de Buffalo",
+   "depois": "um primeiro-sargento negro de um dos regimentos de cavalaria formados só por soldados negros, conhecidos como Buffalo Soldiers",
+   "motivo": "tradução literal absurda"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "l/1",
+   "antes": "ele é julgado por um tribunal marcial",
+   "depois": "ele vai à corte marcial",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "x/0/0",
+   "antes": "O roteiro do Sargento Rutledge foi escrito",
+   "depois": "O roteiro de Sergeant Rutledge foi escrito",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "x/0/0",
+   "antes": "O roteiro do Sargento Rutledge foi adaptado",
+   "depois": "O roteiro de Sergeant Rutledge foi adaptado",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "sergeant-rutledge",
+   "onde": "f/Produção",
+   "antes": "Willis Goldbeck Patrick Ford",
+   "depois": "Willis Goldbeck, Patrick Ford",
+   "motivo": "lista sem vírgula"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/0",
+   "antes": "estrela da série de televisão Family Guy e The Orville, e co-criador da série de televisão American Dad!",
+   "depois": "estrela das séries de televisão Family Guy e The Orville, e cocriador das séries American Dad!",
+   "motivo": "concordância"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/1",
+   "antes": "Ele foi recrutado como animador e escritor para a série de televisão de Hanna-Barbera Johnny Bravo, Cow and Chicken e Dexter's Laboratory.",
+   "depois": "Foi contratado pela Hanna-Barbera como animador e roteirista das séries Johnny Bravo, Cow and Chicken e Dexter's Laboratory.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/1",
+   "antes": "um precursor solto de Family Guy",
+   "depois": "um precursor informal de Family Guy",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/1",
+   "antes": "Cavalcada dos Desenhos Animados de Seth MacFarlane",
+   "depois": "*Seth MacFarlane's Cavalcade of Cartoon Comedy*",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/1",
+   "antes": "em shows de ação ao vivo",
+   "depois": "em séries com atores",
+   "motivo": "live-action"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/2",
+   "antes": "na veia de Frank Sinatra, com influências de orquestrações de jazz, e musicais de Hollywood",
+   "depois": "no estilo de Frank Sinatra, com influência de orquestrações de jazz e de musicais de Hollywood",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/2",
+   "antes": "Ele sediou o 85o Oscar em 2013",
+   "depois": "Apresentou a 85ª cerimônia do Oscar, em 2013,",
+   "motivo": "hosted ≠ sediou"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "l/3",
+   "antes": "MacFarlane foi produtor executivo do apresentador de Neil deGrasse Tyson, Cosmos: A Spacetime Odyssey, uma atualização da série Cosmos dos anos 80, apresentada por Carl Sagan. Ele recebeu uma estrela na Calçada da Fama de Hollywood em 2019 e foi introduzido no Hall da Fama da Televisão em 2020.",
+   "depois": "MacFarlane foi produtor executivo de Cosmos: A Spacetime Odyssey, apresentada por Neil deGrasse Tyson, atualização da série Cosmos dos anos 1980, apresentada por Carl Sagan. Recebeu uma estrela na Calçada da Fama de Hollywood em 2019 e entrou para o Hall da Fama da Televisão em 2020.",
+   "motivo": "frase sem sentido; tradução literal"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "x/0/h",
+   "antes": "Família Guy",
+   "depois": "Family Guy",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "x/0/0",
+   "antes": "Ele primeiro atirou Family Guy para Fox durante seu mandato em Hanna-Barbera. Um executivo de desenvolvimento lá,",
+   "depois": "Apresentou pela primeira vez o projeto de Family Guy à Fox quando ainda trabalhava na Hanna-Barbera. Um executivo de desenvolvimento da emissora,",
+   "motivo": "pitch ≠ atirou"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "x/0/0",
+   "antes": "Após o sucesso do Rei da Colina em 1997, MacFarlane ligou para Kolins mais uma vez para perguntar sobre um possível segundo passo para a série.",
+   "depois": "Após o sucesso de King of the Hill em 1997, MacFarlane ligou de novo para Kolins para tentar apresentar a série uma segunda vez.",
+   "motivo": "título traduzido; tradução literal"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "x/0/0",
+   "antes": "US $ 50.000 para produzir",
+   "depois": "US$ 50.000 para produzir",
+   "motivo": "formato de moeda"
+  },
+  {
+   "id": "seth-macfarlane",
+   "onde": "x/0/0",
+   "antes": "(a maioria dos episódios de produções animadas no horário nobre custam pelo menos US $ 1 milhão)",
+   "depois": "(a maioria dos episódios de animações do horário nobre custa pelo menos US$ 1 milhão)",
+   "motivo": "concordância; moeda"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "l/0",
+   "antes": "Baseado na obra de ficção curta \"A Friend of Napoleon\", que foi publicada em 30 de junho de 1923, edição da revista The Saturday Evening Post pelo popular escritor Richard Connell (cujo trabalho mais conhecido, The Most Dangerous Game, foi filmado três anos depois), foi dirigido por Berthold Viertel e estrelas Paul Muni em sua segunda aparição na tela. Sete Faces é um filme perdido, sem trechos de suas filmagens que se sabe existirem.",
+   "depois": "Baseado no conto \"A Friend of Napoleon\", do popular escritor Richard Connell (cuja obra mais conhecida, The Most Dangerous Game, foi filmada três anos depois), publicado na edição de 30 de junho de 1923 da revista The Saturday Evening Post, o filme foi dirigido por Berthold Viertel e traz Paul Muni em sua segunda aparição no cinema. Seven Faces é um filme perdido: não se conhece nenhum trecho preservado.",
+   "motivo": "sintaxe quebrada; \"estrelas\"; título traduzido"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "x/0/0",
+   "antes": "Uma convenção comum nas primeiras décadas de revistas e revistas de cinema era descrever na redação toda a história incluindo, em um número substancial de casos, o final, permitindo assim involuntariamente que as gerações subsequentes de leitores reconstruíssem o conteúdo de um filme perdido. Fiel à forma, aqueles que avaliaram Sete Faces, como Mordaunt Hall do The New York Times, entraram em detalhes consideráveis sobre reviravoltas, como aqui relacionado.",
+   "depois": "Nas primeiras décadas do cinema, era comum que as críticas de jornais e revistas descrevessem a história inteira, em muitos casos incluindo o final, o que, sem querer, permitiu às gerações seguintes reconstituir o enredo de filmes perdidos. Seguindo esse costume, os críticos de Seven Faces, como Mordaunt Hall, do The New York Times, descreveram em detalhe as reviravoltas da trama.",
+   "motivo": "tradução literal; remissão a resumo inexistente"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "f/Direção",
+   "antes": "Berthold Viertel Lester Lonergan (dialogue director)",
+   "depois": "Berthold Viertel, Lester Lonergan (diretor de diálogos)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "f/Produção",
+   "antes": "William Fox (president) George E. Middleton (associate producer)",
+   "depois": "William Fox (presidente), George E. Middleton (produtor associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "f/Elenco",
+   "antes": "Paul Muni Marguerite Churchill",
+   "depois": "Paul Muni, Marguerite Churchill",
+   "motivo": "lista sem vírgula"
+  },
+  {
+   "id": "seven-faces",
+   "onde": "f/Fotografia",
+   "antes": "Joseph H. August Al Brick",
+   "depois": "Joseph H. August, Al Brick",
+   "motivo": "lista sem vírgula"
+  },
+  {
+   "id": "sex-kittens-go-to-college",
+   "onde": "l/0",
+   "antes": "Sex Kittens Ir para a faculdade (também conhecido como. The Beauty and the Robot é",
+   "depois": "Sex Kittens Go to College (também conhecido como The Beauty and the Robot) é",
+   "motivo": "título meio traduzido; parêntese aberto"
+  },
+  {
+   "id": "sex-kittens-go-to-college",
+   "onde": "l/0",
+   "antes": "versão européia",
+   "depois": "versão europeia",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "sex-kittens-go-to-college",
+   "onde": "x/0/1",
+   "antes": "Dr. West, uma loira buxom, tem um efeito sobre todos, desde o diretor de relações públicas George Barton, que é o namorado do ciumento reitor Myrtle Carter, até a estrela de futebol Woo Woo Grabowski, que fica nervosa com mulheres bonitas, incluindo a estudante Jody, que o ama.",
+   "depois": "A Dra. West, uma loira curvilínea, mexe com todos: do diretor de relações públicas George Barton, namorado da ciumenta reitora Myrtle Carter, ao astro do futebol americano Woo Woo Grabowski, que fica nervoso perto de mulheres bonitas, e à estudante Jody, apaixonada por ele.",
+   "motivo": "inglês solto; gênero trocado (base)"
+  },
+  {
+   "id": "sex-kittens-go-to-college",
+   "onde": "x/0/2",
+   "antes": "tem jeito para conhecer o futuro, incluindo números de loteria e cavalos de corrida. Um bandido, Legs Rafertino, vem à procura de Thinko, pensando que é um apostador, enquanto a estudante de câmbio Suzanne",
+   "depois": "parece prever o futuro, inclusive números de loteria e vencedores de corridas de cavalos. Um bandido, Legs Rafertino, vem à procura de Thinko, pensando que se trata de um agenciador de apostas, enquanto a estudante de intercâmbio Suzanne",
+   "motivo": "bookie; exchange student"
+  },
+  {
+   "id": "sex-kittens-go-to-college",
+   "onde": "f/Elenco",
+   "antes": "Mamie Van Doren Tuesday Weld Mijanou Bardot Mickey Shaughnessy Louis Nye",
+   "depois": "Mamie Van Doren, Tuesday Weld, Mijanou Bardot, Mickey Shaughnessy, Louis Nye",
+   "motivo": "lista sem vírgulas"
+  },
+  {
+   "id": "shadows-over-chinatown",
+   "onde": "x/0/0",
+   "antes": "Enquanto em um caso de pessoas desaparecidas, ele investiga uma série de assassinatos sensacionais - publicados como \"assassinatos de torso\", em que apenas o torso da vítima permanece na cena do crime. Chan é assistido oficialmente pelo detetive Jeff Hay e pelo capitão da polícia Allen, e não oficialmente por seu filho Jimmy e motorista Birmingham Brown.",
+   "depois": "Enquanto trabalha num caso de desaparecimento, ele investiga uma série de assassinatos sensacionais, apelidados pela imprensa de \"assassinatos do torso\", em que só o torso da vítima fica na cena do crime. Chan tem a ajuda oficial do detetive Jeff Hay e do capitão de polícia Allen, e a ajuda extraoficial do filho Jimmy e do motorista Birmingham Brown.",
+   "motivo": "frase truncada; tradução literal"
+  },
+  {
+   "id": "shadows-over-chinatown",
+   "onde": "x/1/0",
+   "antes": "O título de trabalho era O Segredo do Mandarim.",
+   "depois": "O título provisório era, em tradução livre, \"O Segredo do Mandarim\".",
+   "motivo": "título traduzido apresentado como original"
+  },
+  {
+   "id": "shadows-over-chinatown",
+   "onde": "x/1/0",
+   "antes": "um dos mistérios do Sr. Wong",
+   "depois": "um dos filmes de mistério da série Mr. Wong",
+   "motivo": "nome da série"
+  },
+  {
+   "id": "shadows-over-chinatown",
+   "onde": "x/1/0",
+   "antes": "O tema do Mistério do Assassinato de Torso é reutilizado em Sombras sobre Chinatown",
+   "depois": "O tema de The Torso Murder Mystery é reaproveitado em Shadows Over Chinatown",
+   "motivo": "títulos traduzidos literalmente"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "roy-rowland",
+  "roy-william-neill",
+  "rudolph-schildkraut",
+  "russell-crowe",
+  "russell-hopton",
+  "russell-mack",
+  "rutger-hauer",
+  "sadie-thompson",
+  "sally-o-neil",
+  "sally-rand",
+  "sam-mendes",
+  "sam-taylor",
+  "santa-fe-stampede",
+  "satires-horace",
+  "saturn-devouring-his-son",
+  "sejanus",
+  "seleucid-dynasty",
+  "self-portraits-by-rembrandt",
+  "selinunte",
+  "senatus-consultum-ultimum",
+  "sergeant-rutledge",
+  "seth-macfarlane",
+  "seven-faces",
+  "sex-kittens-go-to-college",
+  "shadows-over-chinatown"
+ ]
+}

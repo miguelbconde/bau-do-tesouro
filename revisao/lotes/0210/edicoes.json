@@ -1,0 +1,1047 @@
+{
+ "edicoes": [
+  {
+   "id": "arthur-berthelet",
+   "onde": "l/0",
+   "antes": "com seus inúmeros retratos \"definitivos\" do grande detetive",
+   "depois": "com suas inúmeras interpretações \"definitivas\" do grande detetive",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "l/0",
+   "antes": "em Homens que Me Amaram, uma produção",
+   "depois": "em *Men Who Have Made Love to Me*, uma produção",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "l/0",
+   "antes": "uma mulher como autora publicada, \"scenarist\", ator e narrador através do uso de intertítulos.",
+   "depois": "uma mulher como autora publicada, roteirista, atriz e narradora, por meio de intertítulos.",
+   "motivo": "inglês solto e gênero"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de palco e cinema, roteirista, diretório de diálogo",
+   "depois": "Diretor de teatro e cinema, roteirista, diretor de diálogo",
+   "motivo": "erro"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "f/Cônjuge",
+   "antes": "(1910–1949; his death)",
+   "depois": "(1910–1949; morte dele)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "f/Local de nascimento",
+   "antes": "Milwaukee, Wisconsin Estados Unidos",
+   "depois": "Milwaukee, Wisconsin, Estados Unidos",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "arthur-berthelet",
+   "onde": "f/Local da morte",
+   "antes": "Vista, Califórnia Estados Unidos",
+   "depois": "Vista, Califórnia, Estados Unidos",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "arthur-greville-collins",
+   "onde": "x/0/2",
+   "antes": "depois se mudou para a produção de filmes como diretor de diálogo para a Warner Bros. Ele trabalhou nessa capacidade por dois anos, depois se tornou diretor, fazendo várias fotos B.",
+   "depois": "depois passou ao cinema como diretor de diálogo da Warner Bros. Exerceu essa função por dois anos e então se tornou diretor, fazendo vários filmes B.",
+   "motivo": "tradução literal (B pictures)"
+  },
+  {
+   "id": "arthur-housman",
+   "onde": "x/0/0",
+   "antes": "Ele era um comediante e líder de luz para o estúdio pioneiro Edison em Nova York. Em 1913-1914, a empresa Edison lançou Housman",
+   "depois": "Foi comediante e galã de papéis leves do pioneiro estúdio Edison, em Nova York. Em 1913-1914, a empresa Edison escalou Housman",
+   "motivo": "tradução literal (light leading man)"
+  },
+  {
+   "id": "arthur-housman",
+   "onde": "x/1/0",
+   "antes": "Ele foi deixado por sua esposa, Florence (1893-1971).",
+   "depois": "Deixou a esposa, Florence (1893-1971).",
+   "motivo": "sentido invertido (survived by)"
+  },
+  {
+   "id": "arthur-housman",
+   "onde": "f/Cônjuge",
+   "antes": "(née Banta, formerly Morse)",
+   "depois": "(nascida Banta, antes Morse)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "l/0",
+   "antes": "ASCII art é uma técnica de design gráfico que usa computadores para apresentação e consiste em imagens reunidas a partir",
+   "depois": "A arte ASCII é uma técnica de design gráfico que usa computadores para apresentação e consiste em imagens compostas a partir",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "l/1",
+   "antes": "\"Estudos em Percepção I\" de Knowlton",
+   "depois": "*Studies in Perception I*, de Knowlton",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "l/2",
+   "antes": "impressoras em massa geralmente usavam arte ASCII para imprimir grandes páginas de banner",
+   "depois": "impressoras de grande porte geralmente usavam arte ASCII para imprimir grandes páginas de separação (banners)",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/0/0",
+   "antes": "é Arte de escreverá Desde 1867, máquinas de escrever têm sido usadas para criar arte visual. Os tipistas poderiam encontrar guias",
+   "depois": "Desde 1867, máquinas de escrever têm sido usadas para criar arte visual. Os datilógrafos podiam encontrar guias",
+   "motivo": "lixo e tradução"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/1/0",
+   "antes": "No entanto, nenhum dos \"velhos\" A arte da RTTY foi descoberta ainda.",
+   "depois": "No entanto, nenhuma dessas \"antigas\" artes de RTTY foi encontrada até hoje.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/2/0",
+   "antes": "também em impressoras on-line, sobreimprimindo vários personagens em cima um do outro. Note que não era arte ASCII no sentido de que o 1403 foi conduzido por uma plataforma codificada EBCDIC e os conjuntos de caracteres e trens disponíveis",
+   "depois": "também em impressoras de linha, sobrepondo vários caracteres uns aos outros. Note-se que não era arte ASCII, no sentido de que o 1403 era operado por uma plataforma com codificação EBCDIC e os conjuntos de caracteres e cadeias de impressão disponíveis",
+   "motivo": "tradução literal (characters, print trains)"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/3/0",
+   "antes": "pode ser rastreado para os sistemas de placa de boletim de computador do final dos anos 1970",
+   "depois": "remonta aos BBS (sistemas de quadro de avisos eletrônicos) do final dos anos 1970",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/3/0",
+   "antes": "Junto com o uso da ASCII na comunicação, no entanto, também começou a aparecer nos grupos de arte on-line subterrâneos do período.",
+   "depois": "Além do uso na comunicação, a arte ASCII também começou a aparecer nos grupos artísticos clandestinos (underground) on-line da época.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/3/3",
+   "antes": "aplicativo CLI Neofetch",
+   "depois": "programa de linha de comando Neofetch",
+   "motivo": "sigla em inglês"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/3/4",
+   "antes": "Joan Stark é uma artista americana prolífica ASCII que foi ativa na alt.ascii.art da Usenet",
+   "depois": "Joan Stark é uma prolífica artista ASCII americana que atuou no grupo alt.ascii.art da Usenet",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/4/0",
+   "antes": "eram grampos da era tecnológica inicial",
+   "depois": "eram elementos básicos dos primórdios da era tecnológica",
+   "motivo": "falso cognato (staples)"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/4/1",
+   "antes": "cena artística da ASCII. Grupos Warez geralmente liberam arquivos. nfo com seus softwares, cracks ou outros lançamentos gerais de engenharia reversa. A arte do ASCII geralmente inclui o nome do grupo Warez e talvez algumas fronteiras do ASCII no lado de fora das notas de lançamento, etc.",
+   "depois": "cena da arte ASCII. Esses grupos costumam distribuir arquivos .nfo com seus programas, cracks e outros lançamentos de engenharia reversa. A arte ASCII desses arquivos geralmente traz o nome do grupo e, às vezes, molduras ASCII em volta das notas de lançamento.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/5/0",
+   "antes": "uma entrada para um dos anteriores Concurso Internacional de Código C Ofuscado é um programa que adiciona números, mas visualmente parece um adder binário desenhado em portas lógicas.",
+   "depois": "um dos trabalhos inscritos numa edição antiga do Concurso Internacional de Código C Ofuscado é um programa que soma números, mas visualmente parece um somador binário desenhado com portas lógicas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/5/3",
+   "antes": "projetado inteiramente em cores arte ASCII.",
+   "depois": "feito inteiramente em arte ASCII colorida.",
+   "motivo": "ordem das palavras"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/5/5",
+   "antes": "Muitos guias de passo a passo vêm como parte de um arquivo basic.txt; este arquivo geralmente contém o nome do jogo na arte ASCII.",
+   "depois": "Muitos guias de jogos (detonados) vêm num simples arquivo .txt, que geralmente traz o nome do jogo em arte ASCII.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/6/1",
+   "antes": "Letra \"estilo de máquina de escrever\", feita de caracteres de letras individuais: natã",
+   "depois": "Letras \"estilo máquina de escrever\", feitas de caracteres de letras individuais.",
+   "motivo": "lixo"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/6/2",
+   "antes": "H H H EEEE L L OOO W W OOO RRRR L DDDD!! H H E L L O O W W W O R R L D D!! HHHHHEEE L L O O W W W O O RRRR L D D!! H E L L L O,, W W O O R R R D D H H EEEEE LLL LLL OOO, W W W OOO R LLL DDDD!! é Arte de linha, para criar formas:.--. /é ____'- /_ (é._.é)é",
+   "depois": "Arte de linha, para criar formas.",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/6/3",
+   "antes": "Arte sólida, para criar objetos preenchidos:.g8g. db 'Y8P' d88b",
+   "depois": "Arte sólida, para criar objetos preenchidos.",
+   "motivo": "lixo de código"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/6/4",
+   "antes": "Shading, usando símbolos com várias intensidades para criar gradientes ou contrastes::$$$: \"4b. ':.:$$$: \"4b. ':.",
+   "depois": "Sombreamento, usando símbolos de várias intensidades para criar gradientes ou contrastes.",
+   "motivo": "inglês e lixo"
+  },
+  {
+   "id": "ascii-art",
+   "onde": "x/7/0",
+   "antes": "kaomoji (literalmente \"caracteres\")",
+   "depois": "kaomoji (literalmente \"caracteres de rosto\")",
+   "motivo": "tradução incompleta"
+  },
+  {
+   "id": "asha-parekh",
+   "onde": "l/1",
+   "antes": "Parekh fez sua estréia como atriz quando criança em Maa (1952). Como adulta, ela apareceu",
+   "depois": "Parekh estreou como atriz mirim em Maa (1952). Adulta, apareceu",
+   "motivo": "redação"
+  },
+  {
+   "id": "asha-parekh",
+   "onde": "l/1",
+   "antes": "Sahara (1963), Sahara (1963), Sadha (1963), Sadha (1963), ",
+   "depois": "",
+   "motivo": "títulos repetidos e errados (ausentes da base)"
+  },
+  {
+   "id": "asha-parekh",
+   "onde": "x/0/h",
+   "antes": "1990: estréia na direção e outros esforços",
+   "depois": "Estreia na direção e outros trabalhos",
+   "motivo": "título incoerente com o texto"
+  },
+  {
+   "id": "asha-parekh",
+   "onde": "x/0/0",
+   "antes": "Ela começou Akruti,",
+   "depois": "Fundou a Akruti,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "at-gunpoint",
+   "onde": "l/0",
+   "antes": "Em Gunpoint é um filme",
+   "depois": "*At Gunpoint* é um filme",
+   "motivo": "título traduzido pela metade"
+  },
+  {
+   "id": "at-gunpoint",
+   "onde": "l/0",
+   "antes": "O filme apresenta um elenco de muitos atores de personagens frequentemente vistos.",
+   "depois": "O elenco reúne muitos atores coadjuvantes bastante conhecidos do público.",
+   "motivo": "tradução literal (character actors)"
+  },
+  {
+   "id": "at-gunpoint",
+   "onde": "x/0/0",
+   "antes": "os irmãos Alvin DennisJohn Pickard e Bob DennisSkip Homeier, juntamente com seus membros da gangue, planejam roubar o banco em Plainview. Eles acreditavam que seria um trabalho fácil, mas durante o assalto que se seguiu a gangue atira em um caixa e mata o velho Marechal MacKay. O dono da loja, Jack WrightFred MacMurray, agarra a arma do Marechal MacKay e dispara um tiro \"Lucky\" que mata Alvin Dennis. O dinheiro roubado está recuperado,",
+   "depois": "os irmãos Alvin Dennis (John Pickard) e Bob Dennis (Skip Homeier), com os demais membros do bando, planejam roubar o banco de Plainview. Acham que será um trabalho fácil, mas, durante o assalto, o bando atira num caixa e mata o velho delegado MacKay. O dono da loja, Jack Wright (Fred MacMurray), pega a arma do delegado e dispara um tiro de \"sorte\" que mata Alvin Dennis. O dinheiro roubado é recuperado,",
+   "motivo": "nomes grudados e tradução"
+  },
+  {
+   "id": "at-gunpoint",
+   "onde": "x/0/1",
+   "antes": "banqueiro LivingstoneJohn Qualen. O jornal Amarillo publica fotos dos heróis de Plainview, Jack Wright e George HendersonFrank Ferguson e Bob Dennis veem isso e prometem vingança.",
+   "depois": "banqueiro Livingstone (John Qualen). O jornal de Amarillo publica fotos dos heróis de Plainview, Jack Wright e George Henderson (Frank Ferguson); Bob Dennis vê a notícia e jura vingança.",
+   "motivo": "nomes grudados"
+  },
+  {
+   "id": "at-gunpoint",
+   "onde": "x/0/1",
+   "antes": "o novo marechal da cidade e Jack Wright",
+   "depois": "o novo delegado da cidade, e Jack Wright",
+   "motivo": "tradução literal (marshal)"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/0",
+   "antes": "No Moulin Rouge está uma pintura sobre lona do artista francês Henri de Toulouse-Lautrec. Foi pintado entre 1892 e 1895. Incluído no fundo está um auto-retrato do artista no perfil.",
+   "depois": "*No Moulin Rouge* é uma pintura a óleo sobre tela do artista francês Henri de Toulouse-Lautrec. Foi pintada entre 1892 e 1895. Ao fundo, aparece um autorretrato do artista, de perfil.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/1",
+   "antes": "situada no chão do cabaré",
+   "depois": "no salão do cabaré",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/1",
+   "antes": "escritor Édouard Dujardin, dançarino La Macarona, fotógrafo Paul Secau, fotógrafo Maurice Guibert, e, de frente, Jane Avril, sendo o ponto focal do grupo",
+   "depois": "o escritor Édouard Dujardin, a dançarina La Macarona, os fotógrafos Paul Secau e Maurice Guibert e, de costas, Jane Avril, ponto focal do grupo",
+   "motivo": "gênero e sentido (base: de costas)"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/1",
+   "antes": "No primeiro plano, aparentemente sentado em uma mesa diferente, é uma visão facial parcial da dançarina inglesa May Milton, com lábios vermelhos pintados, seu rosto brilha em uma luz e sombra esverdeadas distintas. No fundo, à direita, fixando o cabelo,",
+   "depois": "Em primeiro plano, aparentemente sentada a outra mesa, vê-se parte do rosto da dançarina inglesa May Milton, de lábios pintados de vermelho, iluminado por uma luz esverdeada, com sombras marcantes. Ao fundo, à direita, ajeitando o cabelo,",
+   "motivo": "frase truncada e tradução literal"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/2",
+   "antes": "freq entemente",
+   "depois": "frequentemente",
+   "motivo": "palavra partida"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/2",
+   "antes": "Essas experiências informaram trabalhos como No Moulin Rouge, refletindo aspectos da Belle Époque Paris",
+   "depois": "Essas experiências inspiraram obras como *No Moulin Rouge*, que refletem aspectos da Paris da Belle Époque",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "l/3",
+   "antes": "onde foi exibido pela primeira vez em 23 de dezembro de 1930. Foi exibido em Londres",
+   "depois": "onde foi exposta pela primeira vez em 23 de dezembro de 1930. Foi exposta em Londres",
+   "motivo": "gênero"
+  },
+  {
+   "id": "at-the-moulin-rouge",
+   "onde": "f/Movimento",
+   "antes": "Pós Impressionismo",
+   "depois": "Pós-impressionismo",
+   "motivo": "grafia"
+  },
+  {
+   "id": "athena-2",
+   "onde": "l/1",
+   "antes": "seu ex-amigo de aluguel",
+   "depois": "seu amigo cantor, ex-companheiro da Marinha,",
+   "motivo": "tradução sem sentido (base: crooning ex-navy buddy)"
+  },
+  {
+   "id": "athena-2",
+   "onde": "x/0/0",
+   "antes": "enquanto os fãs se alinham para encontrá-lo, uma jovem confirma sua identidade e lhe dá uma convocação.",
+   "depois": "enquanto os fãs fazem fila para encontrá-lo, uma jovem confirma sua identidade e lhe entrega uma intimação judicial.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "athena-2",
+   "onde": "x/0/1",
+   "antes": "o escritório legal de seu ex-tenente da Marinha",
+   "depois": "o escritório de advocacia de seu ex-tenente da Marinha",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "athena-2",
+   "onde": "x/0/1",
+   "antes": "diz que precisa de uma consulta para ver Adam, mas Johnny diz a ela para dar uma mensagem a Adam.",
+   "depois": "diz que é preciso marcar hora para ver Adam, e Johnny pede que ela lhe dê um recado.",
+   "motivo": "redação"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "l/0",
+   "antes": "(\"Athena que luta na linha de frente\") era uma estátua de bronze colossal de Athena esculpida por Phidias, que ficava entre o Propylaea e o Partenon",
+   "depois": "(\"Atena que combate na linha de frente\") era uma colossal estátua de bronze de Atena esculpida por Fídias, que ficava entre os Propileus e o Partenon",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "l/0",
+   "antes": "Pheidias também esculpiu",
+   "depois": "Fídias também esculpiu",
+   "motivo": "nome"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "l/0",
+   "antes": "de Atena Parthenos no Partenon e a Lemnia Atena.",
+   "depois": "da Atena Partenos, no Partenon, e a Atena Lêmnia.",
+   "motivo": "nomes em inglês"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "l/1",
+   "antes": "do início do século IV dC; Pausanias (1.28.2)",
+   "depois": "do início do século IV d.C.; Pausânias (1.28.2)",
+   "motivo": "sigla e nome"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "x/0/0",
+   "antes": "O Athena Promachos foi um dos primeiros trabalhos gravados por Phidias e foi originalmente um famoso marco ateniense. De acordo com o viajante e geógrafo grego Pausanias, o topo do capacete de Athena, bem como a ponta de sua lança, pode ser visto por marinheiros e qualquer um que se aproxime de Atenas, de Ática, em Sounion. Originalmente ficava entre o Erechtheion e o Propylaea.",
+   "depois": "A Athena Promachos foi uma das primeiras obras registradas de Fídias e um famoso marco de Atenas. Segundo o viajante e geógrafo grego Pausânias, o topo do capacete de Atena e a ponta de sua lança podiam ser avistados pelos marinheiros e por quem se aproximasse de Atenas vindo de Súnio, na Ática. Originalmente, ficava entre o Erecteion e os Propileus.",
+   "motivo": "tradução literal e nomes"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "x/1/0",
+   "antes": "Parrhasius de Éfeso",
+   "depois": "Parrásio de Éfeso",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "x/2/0",
+   "antes": "Moedas sótão do segundo e terceiro séculos CE mostram as únicas imagens conhecidas de Phidias 'Athena Promachos. De um lado está a representação da vista da Acrópole do norte. Entre a Propiléia e o Erechtheion",
+   "depois": "Moedas áticas dos séculos II e III d.C. mostram as únicas imagens conhecidas da Athena Promachos de Fídias. Num dos lados aparece a Acrópole vista do norte. Entre os Propileus e o Erecteion",
+   "motivo": "absurdo (Attic = sótão)"
+  },
+  {
+   "id": "athena-promachos",
+   "onde": "x/2/0",
+   "antes": "a estátua dos Athena Promachos neste local específico, não há dúvida de que ela existia.",
+   "depois": "a estátua da Athena Promachos nesse local, não há dúvida de que ela ficava ali.",
+   "motivo": "concordância"
+  },
+  {
+   "id": "atlantida-cinematografica",
+   "onde": "l/0",
+   "antes": "Ele produziu 66 filmes antes de 1962",
+   "depois": "O estúdio produziu 66 filmes até 1962",
+   "motivo": "redação"
+  },
+  {
+   "id": "atlantida-cinematografica",
+   "onde": "l/0",
+   "antes": "o poderoso expositor e distribuidor",
+   "depois": "o poderoso exibidor e distribuidor",
+   "motivo": "termo errado"
+  },
+  {
+   "id": "atlantida-cinematografica",
+   "onde": "l/1",
+   "antes": "Aviso aos naventes",
+   "depois": "Aviso aos Navegantes",
+   "motivo": "título errado"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "l/0",
+   "antes": "\"minha última tentativa de fazer uma grande foto com um orçamento baixo\". O escritor Charles B. Griffith disse que Atlas era uma bagunça. Foi um projeto condenado.\"",
+   "depois": "\"minha última tentativa de fazer um grande filme com orçamento baixo\". O roteirista Charles B. Griffith disse: \"Atlas foi uma bagunça. Foi um projeto condenado.\"",
+   "motivo": "tradução literal e aspas"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "x/0/0",
+   "antes": "Na era grega antiga",
+   "depois": "Na Grécia antiga",
+   "motivo": "redação"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "x/0/0",
+   "antes": "Os próximos concordam, exigindo dez dias",
+   "depois": "Proximates concorda, pedindo dez dias",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "x/0/1",
+   "antes": "Acompanhada pela sacerdotisa",
+   "depois": "Acompanhado pela sacerdotisa",
+   "motivo": "gênero"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "x/0/1",
+   "antes": "inveja de Garni,",
+   "depois": "inveja de Garnis,",
+   "motivo": "nome"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "x/1/h",
+   "antes": "Atirando",
+   "depois": "Filmagem",
+   "motivo": "tradução literal (shooting)"
+  },
+  {
+   "id": "atlas-2",
+   "onde": "f/País",
+   "antes": "Grécia dos Estados Unidos",
+   "depois": "Estados Unidos, Grécia",
+   "motivo": "sem sentido"
+  },
+  {
+   "id": "aubrey-scotto",
+   "onde": "l/0",
+   "antes": "editor de cinema",
+   "depois": "montador de cinema",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "aubrey-scotto",
+   "onde": "l/1",
+   "antes": "ativo em filmes de 1929, Scotto se formou em dirigir curtas para filmes da Republic Pictures em 1933.",
+   "depois": "ativo no cinema desde 1929, Scotto passou de diretor de curtas-metragens a diretor de longas da Republic Pictures em 1933.",
+   "motivo": "sem sentido (base conferida)"
+  },
+  {
+   "id": "aubrey-scotto",
+   "onde": "f/Ocupação",
+   "antes": "editor de filmes",
+   "depois": "montador",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/0/0",
+   "antes": "Long fez sua estréia na tela",
+   "depois": "Long estreou no cinema",
+   "motivo": "redação"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/0/0",
+   "antes": "ela foi escolhida como recepcionista no Yankee Doodle Dandy",
+   "depois": "foi escalada como recepcionista em Yankee Doodle Dandy",
+   "motivo": "redação"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/0/0",
+   "antes": "escalado como a protagonista",
+   "depois": "escalada como a protagonista",
+   "motivo": "gênero"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/1/0",
+   "antes": "Longo se casou",
+   "depois": "Long se casou",
+   "motivo": "nome traduzido"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/1/0",
+   "antes": "Leslie Charteris, uma romancista britânica",
+   "depois": "Leslie Charteris, um romancista britânico",
+   "motivo": "gênero"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "x/1/0",
+   "antes": "O casal viajou extensivamente durante o casamento, com Charteris usando seus locais de viagem como cenário para seus romances Saint, feitos na popular série de TV britânica dos anos 1960.",
+   "depois": "O casal viajou muito, e Charteris usava os lugares visitados como cenário dos romances do Santo, adaptados na popular série britânica de TV dos anos 1960.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "audrey-long",
+   "onde": "f/Local da morte",
+   "antes": "Surrey, Inglaterra, Inglaterra",
+   "depois": "Surrey, Inglaterra",
+   "motivo": "repetição"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "x/0/0",
+   "antes": "pobre ministro metodista",
+   "depois": "pobre pastor metodista",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "x/0/0",
+   "antes": "\"Meu pai me chutou quatro ou cinco vezes por semana,\" Savage uma vez lembrou, \"e quase me tirou toda a arte.\"",
+   "depois": "\"Meu pai me surrava quatro ou cinco vezes por semana\", lembrou Savage certa vez, \"e quase arrancou de mim toda a arte.\"",
+   "motivo": "tradução literal (licked)"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "x/0/0",
+   "antes": "da parte da Bíblia",
+   "depois": "de uma passagem da Bíblia",
+   "motivo": "redação"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "x/1/0",
+   "antes": "como parte de uma Associação Universal de Melhoria de Negros e da delegação da Liga das Comunidades Africanas em 1924.",
+   "depois": "como parte de uma delegação da Associação Universal para o Progresso Negro e Liga das Comunidades Africanas, em 1924.",
+   "motivo": "ordem truncada"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "f/Obras notáveis",
+   "antes": "Gamin W.E.B Dubois levanta cada voz e canta",
+   "depois": "*Gamin*; busto de W. E. B. Du Bois; *Lift Every Voice and Sing*",
+   "motivo": "título traduzido e nomes grudados"
+  },
+  {
+   "id": "augusta-savage",
+   "onde": "f/Movimento",
+   "antes": "Harlem Renaissance",
+   "depois": "Renascimento do Harlem",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "l/1",
+   "antes": "Abraham Lincoln: O Homem, e grandes monumentos equestres para generais da Guerra Civil: Memorial General John Logan em Grant Park de Chicago e William Tecumseh Sherman na esquina do Central Park de Nova York. Além disso, ele criou a representação historicista popular do Puritano.",
+   "depois": "*Abraham Lincoln: The Man* e grandes monumentos equestres a generais da Guerra Civil: o Memorial ao General John Logan, no Grant Park de Chicago, e o de William Tecumseh Sherman, numa esquina do Central Park de Nova York. Criou ainda *The Puritan*, popular representação historicista de um puritano.",
+   "motivo": "título inventado e redação"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "l/2",
+   "antes": "a moeda de ouro de $20 Saint Gaudens Double Eagle",
+   "depois": "a moeda de ouro de US$ 20 Saint-Gaudens Double Eagle",
+   "motivo": "moeda"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "l/2",
+   "antes": "e a águia-chefe indiana de $10;",
+   "depois": "e a moeda de US$ 10 Indian Head Eagle;",
+   "motivo": "tradução literal de nome"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "l/2",
+   "antes": "a Colônia Cornish",
+   "depois": "a Colônia de Cornish",
+   "motivo": "redação"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "x/0/h",
+   "antes": "Comissões comemorativas da Guerra Civil",
+   "depois": "Monumentos encomendados sobre a Guerra Civil",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "x/0/0",
+   "antes": "recebeu sua primeira grande comissão: um monumento ao Almirante de Guerra Civil David Farragut",
+   "depois": "recebeu sua primeira grande encomenda: um monumento ao almirante David Farragut, da Guerra Civil",
+   "motivo": "falso cognato"
+  },
+  {
+   "id": "augustus-saint-gaudens",
+   "onde": "x/0/0",
+   "antes": "e quando foi revelado em 1881, seu naturalismo, sua falta de bombardeio e sua localização combinados para torná-lo um tremendo sucesso",
+   "depois": "e, quando foi inaugurado em 1881, o naturalismo, a ausência de grandiloquência e a localização fizeram dele um enorme sucesso",
+   "motivo": "absurdo (bombast)"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "l/0",
+   "antes": "uma basílica do palácio romano",
+   "depois": "uma basílica palaciana romana",
+   "motivo": "redação"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "l/1",
+   "antes": " (ver Lista de telhados gregos e romanos antigos)",
+   "depois": "",
+   "motivo": "remissão interna da Wikipédia"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "x/0/h",
+   "antes": "Descrição e histórico",
+   "depois": "Descrição e história",
+   "motivo": "redação"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "x/0/0",
+   "antes": "com falta de colunas no interior e uma forma aberta, tipo caixa. É único na adição de um vestíbulo transversal que lembra um nartex.",
+   "depois": "sem colunas no interior e com uma forma aberta, de caixa. É singular por ter um vestíbulo transversal semelhante a um nártex.",
+   "motivo": "redação"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "x/0/0",
+   "antes": "(hipocaust)",
+   "depois": "(hipocausto)",
+   "motivo": "grafia"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "x/0/0",
+   "antes": "(como um prefácio, um vestíbulo",
+   "depois": "(como um átrio, um vestíbulo",
+   "motivo": "absurdo (forecourt)"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "x/0/0",
+   "antes": "O pátio externo e grades na primeira e segunda andares da basílica já não existem, mas no geral, é notavelmente bem preservado.",
+   "depois": "O pátio externo e as galerias do primeiro e do segundo andares já não existem, mas, no conjunto, a basílica está notavelmente bem preservada.",
+   "motivo": "tradução literal e concordância"
+  },
+  {
+   "id": "aula-palatina",
+   "onde": "f/Estilo",
+   "antes": "Cristianismo Primitivo",
+   "depois": "Paleocristão",
+   "motivo": "termo"
+  },
+  {
+   "id": "auntie-mame",
+   "onde": "l/0",
+   "antes": "Tia Mame é um filme",
+   "depois": "*Auntie Mame* é um filme",
+   "motivo": "título inventado"
+  },
+  {
+   "id": "auntie-mame",
+   "onde": "x/0/0",
+   "antes": "uma escola progressiva",
+   "depois": "uma escola progressista",
+   "motivo": "termo"
+  },
+  {
+   "id": "auntie-mame",
+   "onde": "x/0/0",
+   "antes": "Lindsay Woolsey, editora de livros",
+   "depois": "Lindsay Woolsey, editor de livros",
+   "motivo": "gênero"
+  },
+  {
+   "id": "auntie-mame",
+   "onde": "x/0/0",
+   "antes": "que foi nomeado na vontade de Edwin",
+   "depois": "nomeado no testamento de Edwin",
+   "motivo": "tradução literal (will)"
+  },
+  {
+   "id": "auntie-mame",
+   "onde": "x/0/0",
+   "antes": "Babcock recruta Patrick para o internato de sua alma mater,",
+   "depois": "Babcock matricula Patrick no internato onde ele próprio estudou,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "back-from-the-dead",
+   "onde": "l/0",
+   "antes": "sob a influência de um culto do diabo",
+   "depois": "sob a influência de um culto satânico",
+   "motivo": "redação"
+  },
+  {
+   "id": "back-from-the-dead",
+   "onde": "l/0",
+   "antes": "de seu romance The Other One",
+   "depois": "a partir de seu romance The Other One",
+   "motivo": "redação"
+  },
+  {
+   "id": "back-from-the-dead",
+   "onde": "l/0",
+   "antes": "em uma conta dupla com",
+   "depois": "em sessão dupla com",
+   "motivo": "tradução literal (double bill)"
+  },
+  {
+   "id": "back-from-the-dead",
+   "onde": "x/0/0",
+   "antes": "Umas férias felizes ao longo da costa rochosa da Califórnia para uma grávida Mandy Anthony, seu marido Dick e sua irmã Kate Hazelton está arruinada quando Mandy tem uma convulsão, perde a consciência e erros de parto. Pior, quando ela acorda, ela diz que é \"Felicia\" e chama Dick de \"Dicken\". Um Dick atordoado diz a uma Kate descompreensiva que Felicia era sua primeira esposa e Dicken era o nome de seu animal de estimação para ele",
+   "depois": "As férias felizes de Mandy Anthony, grávida, do marido, Dick, e da irmã dela, Kate Hazelton, na costa rochosa da Califórnia são arruinadas quando Mandy tem uma convulsão, perde a consciência e sofre um aborto espontâneo. Pior: ao acordar, ela diz que é \"Felicia\" e chama Dick de \"Dicken\". Atordoado, Dick conta a Kate, incrédula, que Felicia era sua primeira esposa e que \"Dicken\" era o apelido carinhoso que ela lhe dava",
+   "motivo": "frase sem sentido (miscarries, pet name)"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "l/0",
+   "antes": "(também escrito plu. bacaudae ou bacauda singular)",
+   "depois": "(também grafados bacaudae; no singular, bacauda)",
+   "motivo": "abreviação solta"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "l/0",
+   "antes": "de Gallia e Hispania",
+   "depois": "da Gália e da Hispânia",
+   "motivo": "nomes em latim"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "l/1",
+   "antes": "membros da subclasse",
+   "depois": "membros das camadas mais pobres",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "x/0/1",
+   "antes": "Na língua irmã de Brythons, que se diz ser semelhante ao gaulês pelos escritores romanos, Bacauda espelha aspectos do galês médio",
+   "depois": "Na língua irmã dos bretões insulares, que os escritores romanos diziam ser semelhante ao gaulês, bacauda espelha aspectos do médio galês",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "x/0/1",
+   "antes": "De Proto-Brythonic *bruɨdr, de Proto-Celtic *breitrā",
+   "depois": "Do protobritônico *bruɨdr, do protocéltico *breitrā",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "x/0/1",
+   "antes": "de Proto-Indo-Europeu *bherH- (\"atacar\"); compare o velho irlandês",
+   "depois": "do proto-indo-europeu *bherH- (\"atacar\"); compare o irlandês antigo",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bagaudae",
+   "onde": "x/1/0",
+   "antes": "o historiador Aurélio Victor é o único escritor a notar os ataques de bagauda",
+   "depois": "o historiador Aurélio Vítor é o único escritor a registrar os ataques dos bagaudas",
+   "motivo": "nome e redação"
+  },
+  {
+   "id": "bar-kokhba-revolt",
+   "onde": "l/1",
+   "antes": "se precedeu o motim",
+   "depois": "se ela precedeu a revolta",
+   "motivo": "termo"
+  },
+  {
+   "id": "bar-kokhba-revolt",
+   "onde": "l/2",
+   "antes": "Depois de uma tentativa inicial de suprimir a revolta do governador provincial, Quintus Tineius Rufus, falhou,",
+   "depois": "Depois que falhou a tentativa inicial do governador provincial, Quinto Tineio Rufo, de reprimir a revolta,",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "bar-kokhba-revolt",
+   "onde": "l/2",
+   "antes": "no deserto judaico, mas as tropas romanas cercaram esses esconderijos, morrendo de fome, matando ou capturando aqueles dentro.",
+   "depois": "no deserto da Judeia, mas as tropas romanas sitiaram esses esconderijos, matando pela fome, matando ou capturando quem estava dentro.",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "bar-kokhba-revolt",
+   "onde": "f/Data",
+   "antes": "132–136 AD (main phase: autumn 132 – summer 135)",
+   "depois": "132–136 d.C. (fase principal: do outono de 132 ao verão de 135)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "barbara-kent",
+   "onde": "l/0",
+   "antes": "proeminente desde a era do cinema mudo até os primeiros falantes dos anos 1920 e 1930",
+   "depois": "proeminente do cinema mudo aos primeiros filmes falados, nos anos 1920 e 1930",
+   "motivo": "tradução literal (talkies)"
+  },
+  {
+   "id": "barbara-kent",
+   "onde": "x/0/0",
+   "antes": "pesca de moscas",
+   "depois": "pesca com mosca",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "barbara-kent",
+   "onde": "x/0/0",
+   "antes": "dos Clubes de Marakkesh, Sunland e Thunderbird",
+   "depois": "dos clubes Marakkesh, Sunland e Thunderbird",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-kent",
+   "onde": "x/0/2",
+   "antes": "até seu 85o aniversário, e ainda estava jogando golfe bem em seus meados dos anos 90.",
+   "depois": "até os 85 anos, e ainda jogava bem golfe com mais de 90 anos.",
+   "motivo": "tradução literal (mid-nineties)"
+  },
+  {
+   "id": "barbara-tennant",
+   "onde": "f/Morte",
+   "antes": " (aged 89)",
+   "depois": "",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "barbara-worth",
+   "onde": "x/0/0",
+   "antes": "da Chesapeake e da Ohio Railway. Ela frequentou o estado de Ohio",
+   "depois": "da Chesapeake and Ohio Railway. Estudou na Universidade Estadual de Ohio",
+   "motivo": "nome da ferrovia e sentido"
+  },
+  {
+   "id": "barbara-worth",
+   "onde": "x/1/0",
+   "antes": "A entrada de Worth em filmes veio de um projeto da Universal Pictures Corporation.",
+   "depois": "A entrada de Worth no cinema veio de uma iniciativa da Universal Pictures Corporation.",
+   "motivo": "redação"
+  },
+  {
+   "id": "barbara-worth",
+   "onde": "x/1/0",
+   "antes": "que as treinava através de \"peças pequenas e pedaços\".",
+   "depois": "que as preparava com \"pequenos papéis e pontas\".",
+   "motivo": "tradução literal (bits)"
+  },
+  {
+   "id": "barbara-worth",
+   "onde": "x/2/0",
+   "antes": "Tamar Lane, que era editora e editora do Film Mercury.",
+   "depois": "Tamar Lane, que editava e publicava a revista Film Mercury.",
+   "motivo": "repetição"
+  },
+  {
+   "id": "barbara-worth",
+   "onde": "f/Anos de atividade",
+   "antes": "(film)",
+   "depois": "(cinema)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "l/0",
+   "antes": "é uma pintura de 1870-1973 óleo sobre lona pelo artista",
+   "depois": "é uma pintura a óleo sobre tela de 1870–1873 do artista",
+   "motivo": "data errada e tradução"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "l/1",
+   "antes": "Embora sejam apresentados como estoicos e receptivos, os homens são derrotados, só um se destaca",
+   "depois": "Apresentados como estoicos e resignados, os homens parecem vencidos; só um se destaca",
+   "motivo": "redação"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "l/1",
+   "antes": "luta contra seus laços de couro",
+   "depois": "se debate contra as correias de couro",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "l/2",
+   "antes": "Ele atraiu elogios internacionais por seu retrato realista",
+   "depois": "A pintura atraiu elogios internacionais pelo retrato realista",
+   "motivo": "sujeito errado"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "l/2",
+   "antes": "[para]... seu retrato inflexível de trabalho de demolição\".",
+   "depois": "[...] por seu retrato implacável do trabalho extenuante\".",
+   "motivo": "absurdo (backbreaking labour)"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "x/0/h",
+   "antes": "Fundo",
+   "depois": "Contexto",
+   "motivo": "tradução literal (background)"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "x/1/0",
+   "antes": "onze burlaks machos arrastando",
+   "depois": "onze burlaki arrastando",
+   "motivo": "redação"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "x/1/0",
+   "antes": "amarrados com chicotes de couro. Eles são feitos principalmente estoicos, embora em óbvio desconforto físico, com seus corpos curvados em trabalho. A cena é feita em uma luz",
+   "depois": "presos por correias de couro. São retratados, em sua maioria, como estoicos, embora em evidente sofrimento físico, com os corpos curvados pelo esforço. A cena é pintada numa luz",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "x/1/0",
+   "antes": "Em estudos anteriores, era dominado por tons azuis.",
+   "depois": "Nos estudos preparatórios, predominavam tons azuis.",
+   "motivo": "redação"
+  },
+  {
+   "id": "barge-haulers-on-the-volga",
+   "onde": "f/Técnica",
+   "antes": "Óleo sobre lonas",
+   "depois": "Óleo sobre tela",
+   "motivo": "termo"
+  },
+  {
+   "id": "barnyard-follies",
+   "onde": "x/0/0",
+   "antes": "Pappy emprestou US$ 5 mil de fundos fornecidos pela comunidade para os órfãos para seus novos projetos do 4-H Club,",
+   "depois": "Pappy tomou emprestados US$ 5 mil dos fundos que a comunidade destinara aos órfãos para os novos projetos do Clube 4-H,",
+   "motivo": "sentido invertido (borrowed)"
+  },
+  {
+   "id": "barnyard-follies",
+   "onde": "x/0/0",
+   "antes": "pressionam o Pappy",
+   "depois": "pressionam Pappy",
+   "motivo": "redação"
+  },
+  {
+   "id": "barnyard-follies",
+   "onde": "f/Produção",
+   "antes": "Armand Schaefer Al Wilson, production manager",
+   "depois": "Armand Schaefer; Al Wilson (gerente de produção)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "barnyard-follies",
+   "onde": "f/Música",
+   "antes": "Cy Feuer, music director William Lava (uncredited) Paul Sawtell (uncredited) Josephine Earl, choreographer",
+   "depois": "Cy Feuer (diretor musical); William Lava (não creditado); Paul Sawtell (não creditado); Josephine Earl (coreógrafa)",
+   "motivo": "inglês solto"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "arthur-berthelet",
+  "arthur-greville-collins",
+  "arthur-housman",
+  "ascii-art",
+  "asha-parekh",
+  "at-gunpoint",
+  "at-the-moulin-rouge",
+  "athena-2",
+  "athena-promachos",
+  "atlantida-cinematografica",
+  "atlas-2",
+  "aubrey-scotto",
+  "audrey-long",
+  "augusta-savage",
+  "augustus-saint-gaudens",
+  "aula-palatina",
+  "auntie-mame",
+  "back-from-the-dead",
+  "bagaudae",
+  "bar-kokhba-revolt",
+  "barbara-kent",
+  "barbara-tennant",
+  "barbara-worth",
+  "barge-haulers-on-the-volga",
+  "barnyard-follies"
+ ]
+}

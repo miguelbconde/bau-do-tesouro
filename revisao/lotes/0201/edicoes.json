@@ -1,0 +1,984 @@
+{
+ "edicoes": [
+  {
+   "id": "she",
+   "onde": "l/0",
+   "antes": "Ela é um filme de aventura americano de 1935, produzido por Merian C. Cooper. É baseado em H. Rider Haggard.",
+   "depois": "*She* é um filme de aventura americano de 1935, produzido por Merian C. Cooper. É baseado no romance homônimo de H. Rider Haggard.",
+   "motivo": "título confundido com pronome; frase incompleta"
+  },
+  {
+   "id": "she",
+   "onde": "l/0",
+   "antes": "uma mulher chamada She Who Must Be Obeyed - conhecida como \"She\" - governa",
+   "depois": "uma mulher chamada \"Aquela que Deve Ser Obedecida\" (She Who Must Be Obeyed), conhecida como \"She\", governa",
+   "motivo": "nome em inglês sem tradução"
+  },
+  {
+   "id": "she",
+   "onde": "l/1",
+   "antes": "Cooper originalmente queria filmar Ela na cor,",
+   "depois": "Cooper queria originalmente filmar *She* em cores,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "she",
+   "onde": "l/2",
+   "antes": "Efeitos especiais foram realizados através do uso de miniaturas e pinturas fosca, juntamente com outras técnicas.",
+   "depois": "Os efeitos especiais foram obtidos com miniaturas e cenários pintados em vidro (matte paintings), entre outras técnicas.",
+   "motivo": "tradução literal (matte paintings)"
+  },
+  {
+   "id": "she",
+   "onde": "l/3",
+   "antes": "Em sua liberação inicial em 1935, perdeu dinheiro, mas foi mais popular em 1949, quando foi cobrado com Os Últimos Dias de Pompeia.",
+   "depois": "No lançamento original, em 1935, deu prejuízo, mas fez mais sucesso em 1949, quando foi relançado em sessão dupla com *Os Últimos Dias de Pompeia*.",
+   "motivo": "tradução literal (release, billed with)"
+  },
+  {
+   "id": "she",
+   "onde": "l/3",
+   "antes": "Revisões do final do século XX concordaram que os cenários, figurinos e efeitos especiais eram impressionantes, mas acharam a atuação em falta.",
+   "depois": "Críticas do fim do século 20 concordaram que os cenários, os figurinos e os efeitos especiais eram impressionantes, mas consideraram fracas as atuações.",
+   "motivo": "tradução literal; século em arábico"
+  },
+  {
+   "id": "she",
+   "onde": "f/Produção",
+   "antes": "(associate)",
+   "depois": "(associado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "she",
+   "onde": "f/Duração",
+   "antes": "(1949 relançamento)",
+   "depois": "(relançamento de 1949)",
+   "motivo": "ordem"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "l/0",
+   "antes": "Ele viveu durante o período pós-transição da conquista Yuan pelos Ming. Sua família trabalhou em estreita colaboração com o governo e manteve seu status de rico.",
+   "depois": "Viveu no período que se seguiu à conquista da dinastia Yuan pelos Ming. Sua família trabalhava em estreita ligação com o governo e manteve sua riqueza.",
+   "motivo": "frases truncadas/literais"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "l/1",
+   "antes": "Ele foi um colaborador da Escola Wu de arte chinesa mais individualista. Além de pintar, ele também foi realizado na história e nos clássicos.",
+   "depois": "Foi um dos nomes da Escola Wu, de tendência mais individualista, na arte chinesa. Além de pintor, era versado em história e nos clássicos.",
+   "motivo": "tradução literal (accomplished)"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "x/0/1",
+   "antes": "e permitindo que eles vivessem a maior parte de suas vidas como artistas acadêmicos aposentados.",
+   "depois": "e permitia que eles vivessem a maior parte da vida como artistas letrados, afastados do serviço público.",
+   "motivo": "concordância; literal (retired scholar-artists)"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "x/0/1",
+   "antes": "renunciar aos exames oficiais",
+   "depois": "renunciar aos exames imperiais",
+   "motivo": "termo"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "f/Conhecido por",
+   "antes": "Shan Shui",
+   "depois": "Pintura de paisagem (shan shui)",
+   "motivo": "termo sem explicação"
+  },
+  {
+   "id": "shen-zhou",
+   "onde": "f/Movimento",
+   "antes": "Wu School",
+   "depois": "Escola Wu",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "l/0",
+   "antes": "Em 1989, ele projetou o \"Andre, o Gigante, tem uma posse\" Campanha de adesivos enquanto",
+   "depois": "Em 1989, criou a campanha de adesivos \"Andre the Giant Has a Posse\" enquanto",
+   "motivo": "frase truncada; título traduzido literalmente"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "l/1",
+   "antes": "O Instituto de Arte Contemporânea, Boston, o descreveu",
+   "depois": "O Instituto de Arte Contemporânea de Boston o descreveu",
+   "motivo": "nome"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "l/2",
+   "antes": "\"estilo icônico ousado que é baseado em estilo e idealização de imagens.\"",
+   "depois": "\"estilo icônico e ousado, baseado na estilização e na idealização de imagens\".",
+   "motivo": "tradução"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "x/0/0",
+   "antes": "sua mãe, Charlotte, é corretor de imóveis. Ele frequentou a Porter-Gaud School em Charleston e se transferiu para o ensino médio na Idyllwild Arts Academy em Idyllwild, Califórnia, da qual se formou em 1988.",
+   "depois": "sua mãe, Charlotte, é corretora de imóveis. Ele frequentou a Porter-Gaud School, em Charleston, e transferiu-se para a Idyllwild Arts Academy, em Idyllwild, Califórnia, onde concluiu o ensino médio em 1988.",
+   "motivo": "gênero; redação"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "f/Conhecido por",
+   "antes": "Arte pública, furando",
+   "depois": "Arte pública, estêncil",
+   "motivo": "tradução errada (stenciling)"
+  },
+  {
+   "id": "shepard-fairey",
+   "onde": "f/Obras notáveis",
+   "antes": "Andre, o Gigante, tem um Posse, Hope Rock, o voto, OBEY Clothing",
+   "depois": "Andre the Giant Has a Posse, Hope, Rock the Vote, OBEY Clothing",
+   "motivo": "títulos truncados/misturados"
+  },
+  {
+   "id": "sheree-north",
+   "onde": "f/Conhecido por",
+   "antes": "O tenente Wore Skirts",
+   "depois": "The Lieutenant Wore Skirts",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "t",
+   "antes": "Shigir Idol",
+   "depois": "Ídolo de Shigir",
+   "motivo": "título em inglês"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "l/0",
+   "antes": "A escultura Shigir, ou Shigir Idol, é a mais antiga escultura de madeira conhecida. Estima-se que tenha sido esculpida há 11.500 anos, ou durante o período do Holoceno, e é duas vezes mais velha",
+   "depois": "A escultura de Shigir, ou Ídolo de Shigir, é a mais antiga escultura de madeira conhecida. Estima-se que tenha sido esculpida há 11.500 anos, no Holoceno, e é duas vezes mais antiga",
+   "motivo": "inglês; redação"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "l/1",
+   "antes": "Foi descoberto em 1890 em um pântano de turfa russo, e é exibido no Museu Regional de Lore Local de Sverdlovsk em Yekaterinburg, Rússia.",
+   "depois": "Foi descoberta em 1890 numa turfeira da Rússia e está exposta no Museu Regional de História Local de Sverdlovsk, em Ecaterimburgo.",
+   "motivo": "gênero; lore = história local; grafia"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "x/0/0",
+   "antes": "aproximadamente 100 km de Yekaterinburg",
+   "depois": "a aproximadamente 100 km de Ecaterimburgo",
+   "motivo": "grafia; preposição"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "x/0/1",
+   "antes": "Foi extraído em dez partes.",
+   "depois": "Foi retirada em dez partes.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "x/1/h",
+   "antes": "Namoro",
+   "depois": "Datação",
+   "motivo": "falso sentido (dating)"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "x/1/0",
+   "antes": "Instituto Geológico da Academia Russa de Ciências da Academia Russa de Ciências em Moscou",
+   "depois": "Instituto Geológico da Academia Russa de Ciências, em Moscou",
+   "motivo": "repetição"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "f/Local",
+   "antes": "Museu Regional de Lore de Sverdlovsk (Yekaterinburg, Sverdlovsk, Rússia)",
+   "depois": "Museu Regional de História Local de Sverdlovsk (Ecaterimburgo, Sverdlovsk, Rússia)",
+   "motivo": "lore; grafia"
+  },
+  {
+   "id": "shigir-idol",
+   "onde": "f/Altura",
+   "antes": "2.8 m (possibly more than 5m originally)",
+   "depois": "2,8 m (possivelmente mais de 5 m originalmente)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "shirley-ross",
+   "onde": "l/0",
+   "antes": "(Bernice Maude Gaunt, 7 de janeiro de 1913 9 de março de 1975)",
+   "depois": "(nascida Bernice Maude Gaunt; 7 de janeiro de 1913 – 9 de março de 1975)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "shirley-ross",
+   "onde": "l/0",
+   "antes": "\"Thanks for the Memory\" da The Big Broadcast de 1938. Ela apareceu em 25 longas-metragens entre 1933 e 1945, incluindo cantar letras mais cedo e totalmente diferentes para a canção de Rodgers e Hart em Manhattan Melodrama (1934) que mais tarde se tornou \"Blue Moon\".",
+   "depois": "\"Thanks for the Memory\", do filme *The Big Broadcast of 1938*. Apareceu em 25 longas-metragens entre 1933 e 1945, entre eles *Manhattan Melodrama* (1934), em que cantou uma letra anterior, totalmente diferente, da canção de Rodgers e Hart que mais tarde se tornaria \"Blue Moon\".",
+   "motivo": "título truncado; frase sem sentido"
+  },
+  {
+   "id": "shirley-ross",
+   "onde": "x/0/0",
+   "antes": "o mais velho de duas filhas de Charles Burr Gaunt e Maude C. (née Ellis) Gaunt. Crescendo na Califórnia, ela frequentou a Hollywood High School e a UCLA, treinando como pianista clássica.",
+   "depois": "a mais velha das duas filhas de Charles Burr Gaunt e Maude C. (nascida Ellis) Gaunt. Criada na Califórnia, frequentou a Hollywood High School e a UCLA, onde estudou piano clássico.",
+   "motivo": "gênero; née"
+  },
+  {
+   "id": "shirley-ross",
+   "onde": "f/Altura",
+   "antes": "5 ft",
+   "depois": "1,52 m",
+   "motivo": "unidade inglesa"
+  },
+  {
+   "id": "shock",
+   "onde": "l/0",
+   "antes": "Choque é um filme americano de 1934 escrito por Madeleine Ruthven de uma história de Roy J. Pomeroy. Também é dirigido por Pomeroy e estrelado por Ralph Forbes, Gwenlian Gill e Monroe Owsley.",
+   "depois": "*Shock* é um filme americano de 1934, escrito por Madeleine Ruthven a partir de uma história de Roy J. Pomeroy. Dirigido também por Pomeroy, é estrelado por Ralph Forbes, Gwenllian Gill e Monroe Owsley.",
+   "motivo": "título; grafia do nome (ficha)"
+  },
+  {
+   "id": "shock",
+   "onde": "x/0/0",
+   "antes": "Enquanto em um passe de sua unidade, Derek Marbury, um tenente britânico durante a Primeira Guerra Mundial, se encontra e se apaixona por Lucy Neville, uma jovem senhora capitão de sua empresa, Bob Hayworth, tinha sido romanticamente interessado.",
+   "depois": "Durante uma licença, Derek Marbury, tenente britânico na Primeira Guerra Mundial, conhece e se apaixona por Lucy Neville, jovem por quem o capitão de sua companhia, Bob Hayworth, já se interessava.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "shock",
+   "onde": "x/0/0",
+   "antes": "Uma vez na frente, seu padrinho e irmão do capitão, Gilroy Hayworth, é selecionado",
+   "depois": "Já no front, seu padrinho de casamento, Gilroy Hayworth, irmão do capitão, é escolhido",
+   "motivo": "redação"
+  },
+  {
+   "id": "shock",
+   "onde": "x/0/0",
+   "antes": "Marbury é ferido por um projétil alemão e inconsciente.",
+   "depois": "Marbury é ferido por um projétil alemão e perde os sentidos.",
+   "motivo": "frase truncada"
+  },
+  {
+   "id": "shoes",
+   "onde": "l/1",
+   "antes": "O filme foi realizado e restaurado pelo Instituto de Cinema EYE Holanda entre 2008 e 2011.",
+   "depois": "O filme pertence ao acervo do EYE Film Institute, da Holanda, que o restaurou entre 2008 e 2011.",
+   "motivo": "falso cognato (held)"
+  },
+  {
+   "id": "shoes",
+   "onde": "l/1",
+   "antes": "pelo historiador de cinema Shelley Stamp",
+   "depois": "da historiadora de cinema Shelley Stamp",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "l/0",
+   "antes": "(nascido Sarah Liefer;",
+   "depois": "(nascida Sarah Liefer;",
+   "motivo": "gênero"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "l/0",
+   "antes": "no final dos anos 1920 e 1930. A estreia da Fox em Hollywood",
+   "depois": "do fim dos anos 1920 e dos anos 1930. A estreia de Fox em Hollywood",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/0",
+   "antes": "A relação de Fox com o executivo de estúdio Carl Laemmle Jr. como sua amante foi",
+   "depois": "A relação de Fox com o executivo de estúdio Carl Laemmle Jr., de quem era amante, foi",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/0",
+   "antes": "eles permaneceram casados até sua morte.",
+   "depois": "permaneceram casados até a morte dela.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/0",
+   "antes": "Fox está listado no censo como não tendo ocupação e \"não buscando emprego\" em 1940, e Beahan está documentado como sendo empregado como um \"Agente Literário / Estágio e Movimento Pic\".",
+   "depois": "Fox aparece no censo de 1940 como sem ocupação e \"sem buscar emprego\", e Beahan, como \"agente literário – teatro e cinema\".",
+   "motivo": "gênero; tradução literal (stage and motion pic)"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/1",
+   "antes": "No breve obituário do jornal, a idade dada à Fox, e a data de sua morte diferem daquelas documentadas nos registros oficiais do governo e em sua lápide em Nova York:",
+   "depois": "No breve obituário do jornal, a idade atribuída a Fox e a data de sua morte diferem das que constam nos registros oficiais e em sua lápide em Nova York.",
+   "motivo": "frase pendurada em dois-pontos"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "x/0/2",
+   "antes": "Quando Sidney morreu, Charles foi relatado para viver em 519 North Crescent Drive em Beverly Hills. Após a investigação do legista sobre sua morte, seu corpo foi devolvido à cidade de Nova York",
+   "depois": "Quando Sidney morreu, Charles morava, segundo relatos, no número 519 da North Crescent Drive, em Beverly Hills. Após a investigação do legista, o corpo dela foi levado de volta para a cidade de Nova York",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sidney-fox",
+   "onde": "f/Cônjuge",
+   "antes": "Charles Beahan (m.1932)",
+   "depois": "Charles Beahan (1932–1942)",
+   "motivo": "abreviação inglesa"
+  },
+  {
+   "id": "sidney-lanfield",
+   "onde": "l/0",
+   "antes": "conhecido por dirigir romances e filmes de comédia leve e programas de televisão posteriores.",
+   "depois": "conhecido por dirigir filmes românticos e comédias leves e, mais tarde, programas de televisão.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-lanfield",
+   "onde": "l/1",
+   "antes": "O músico de jazz e estrela vaudevillian começou seu primeiro trabalho de direção para a Fox Film Corporation em 1930; ele passou a dirigir",
+   "depois": "Ex-músico de jazz e astro do vaudeville, fez seu primeiro trabalho de direção para a Fox Film Corporation em 1930; depois dirigiu",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sidney-lanfield",
+   "onde": "l/1",
+   "antes": "o filme de Fred Astaire, Você Nunca Ficará Rico para a Columbia Pictures,",
+   "depois": "o filme de Fred Astaire *You'll Never Get Rich*, para a Columbia Pictures,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "sidney-lanfield",
+   "onde": "l/1",
+   "antes": "foi o primeiro em equipe de Basil Rathbone e Nigel Bruce como Sherlock Holmes e Dr. Watson em 1939, O Cão dos Baskervilles.",
+   "depois": "foi o primeiro a reunir Basil Rathbone e Nigel Bruce como Sherlock Holmes e Dr. Watson: *O Cão dos Baskervilles* (1939).",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sidney-lanfield",
+   "onde": "l/2",
+   "antes": "No início dos anos 1950, o diretor-tarefa supostamente rigoroso mudou-se para a televisão, onde seu passado vaudeville e quadrinhos em filmes foram colocados em uso em comédias de televisão, incluindo",
+   "depois": "No início dos anos 1950, o diretor, tido como muito exigente, passou para a televisão, onde sua experiência no vaudeville e em comédias de cinema foi aproveitada em séries cômicas, como",
+   "motivo": "tradução literal (taskmaster, comic films)"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "l/0",
+   "antes": "do século XX. Trabalhando em uma ampla variedade de meios de comunicação,",
+   "depois": "do século 20. Trabalhando com grande variedade de técnicas e suportes,",
+   "motivo": "século; falso sentido (media)"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "l/0",
+   "antes": "Ele é mais conhecido por sua série de pinturas sobre lendas da história australiana, mais famosa que a de Ned Kelly, o bandido e fora da lei. A estilizada representação da armadura de Kelly de Nolan tornou-se",
+   "depois": "Ele é mais conhecido por suas séries de pinturas sobre figuras lendárias da história australiana, sobretudo a dedicada ao salteador e fora da lei Ned Kelly. A representação estilizada que Nolan fez da armadura de Kelly tornou-se",
+   "motivo": "sentido invertido"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "x/0/0",
+   "antes": "produzindo propaganda e display stands com tintas e corantes por seis anos. Em 1934, ele freq entou aulas noturnas esporadicamente na Galeria Nacional da Victoria Art School.",
+   "depois": "produzindo anúncios e expositores com tintas e corantes por seis anos. Em 1934, frequentou esporadicamente aulas noturnas na escola de arte da National Gallery of Victoria.",
+   "motivo": "inglês; palavra partida; nome"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "x/1/0",
+   "antes": "Boyd e Perceval eram membros da família artística Boyd que estavam centrados em \"Open Country\", Murrumbeena.",
+   "depois": "Boyd e Perceval faziam parte da família de artistas Boyd, reunida em torno de \"Open Country\", em Murrumbeena.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "f/Conhecido por",
+   "antes": "Pintando",
+   "depois": "Pintura",
+   "motivo": "gerúndio errado"
+  },
+  {
+   "id": "sidney-nolan",
+   "onde": "f/Movimento",
+   "antes": "Pinguins irritados",
+   "depois": "Angry Penguins",
+   "motivo": "nome de movimento traduzido"
+  },
+  {
+   "id": "sidney-salkow",
+   "onde": "x/0/0",
+   "antes": "Mas logo, depois de alcançar as fileiras, ele se tornou um prolífico escritor / diretor de filmes como Sentado Bull, Contos de Duas Vezes (1963), e O Último Homem na Terra (1964), os dois últimos ambos estrela Vincent Price.",
+   "depois": "Logo subiu na carreira e tornou-se um prolífico roteirista e diretor de filmes como *Sitting Bull*, *Twice-Told Tales* (1963) e *The Last Man on Earth* (1964), os dois últimos estrelados por Vincent Price.",
+   "motivo": "títulos traduzidos literalmente; frase truncada"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "l/0",
+   "antes": "Cleópatra VII, Arsinoe IV e Ptolomeu XIII, entre 48 e 47 a.C..",
+   "depois": "Cleópatra VII, Arsínoe IV e Ptolomeu XIII, entre 48 e 47 a.C.",
+   "motivo": "grafia; ponto duplo"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "l/1",
+   "antes": "Depois de uma batalha que contestou a travessia dessas forças do delta do Nilo, as forças de Ptolomeu XIII e Arsinoe foram derrotadas.",
+   "depois": "Depois de uma batalha travada para impedir que essas forças atravessassem o delta do Nilo, as tropas de Ptolomeu XIII e Arsínoe foram derrotadas.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "x/0/0",
+   "antes": "Após a Batalha de Pharsalus, Pompeu abandonou seu exército derrotado e fugiu com seus conselheiros para o exterior para Mitilene e depois para a Cilícia, onde realizou um conselho de guerra. O Conselho de Guerra de Pompeu decidiu fugir para o Egito, que no ano anterior lhe forneceu ajuda militar.",
+   "depois": "Após a Batalha de Farsalos, Pompeu abandonou seu exército derrotado e fugiu por mar com seus conselheiros para Mitilene e depois para a Cilícia, onde reuniu um conselho de guerra. O conselho decidiu pela fuga para o Egito, que no ano anterior lhe fornecera ajuda militar.",
+   "motivo": "grafia; redação"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "x/0/1",
+   "antes": "Ptolomeu XIII Teos Philopator e sua irmã, a rainha Cleópatra. Após a morte de seu pai, Ptolomeu XII Auletes, os dois decidiram governar o Egito como foi declarado no testamento de Ptolomeu XII. Cleópatra, no entanto, foi acusada de querer remover seu irmão do poder pelos conselheiros de Ptolomeu XIII, o eunuco Potino, Teodoto de Chios e Achilas, que pediu a Ptolomeu para removê-la. Cleópatra foi exilado e Ptolomeu",
+   "depois": "Ptolomeu XIII Teos Filopátor e sua irmã, a rainha Cleópatra. Após a morte do pai, Ptolomeu XII Auletes, os dois haviam decidido governar juntos o Egito, como determinava o testamento de Ptolomeu XII. Os conselheiros de Ptolomeu XIII, porém — o eunuco Potino, Teodoto de Quios e Áquilas —, acusaram Cleópatra de querer afastar o irmão do poder e pediram a Ptolomeu que a afastasse. Cleópatra foi exilada e Ptolomeu",
+   "motivo": "grafia; concordância; redação"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "x/1/0",
+   "antes": "A alegação de César de resolver a disputa inicial parecia ser moderadamente aceita, mas logo se descobriria que houve alguma reação a essa decisão.",
+   "depois": "A pretensão de César de arbitrar a disputa pareceu, de início, razoavelmente aceita, mas logo ficaria claro que a decisão provocara reações contrárias.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "f/Local",
+   "antes": "Egito ptolemaico",
+   "depois": "Egito ptolomaico",
+   "motivo": "grafia do Brasil"
+  },
+  {
+   "id": "siege-of-alexandria-47-bc",
+   "onde": "f/Data",
+   "antes": "late 48 BC – early or mid 47 BC",
+   "depois": "fim de 48 a.C. – início ou meados de 47 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "sierra-sue",
+   "onde": "l/0",
+   "antes": "uma erva venenosa que está destruindo o território que sustenta o gado da área. O inspetor deve persuadir os fazendeiros a rejeitar um plano para queimar a terra e apoiar um novo processo de pulverização química de um avião.",
+   "depois": "uma erva venenosa que está destruindo as pastagens que sustentam o gado da região. O inspetor precisa convencer os fazendeiros a rejeitar um plano de queimar as terras e a apoiar um novo processo de pulverização química por avião.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sierra-sue",
+   "onde": "x/0/0",
+   "antes": "o presidente da Associação Ocidental de Stockman, ordena aos fazendeiros da área que queime suas terras",
+   "depois": "o presidente da Associação de Pecuaristas do Oeste, ordena aos fazendeiros da região que queimem suas terras",
+   "motivo": "tradução; concordância"
+  },
+  {
+   "id": "sierra-sue",
+   "onde": "x/0/0",
+   "antes": "acredita que a queima não conseguiu controlar a epidemia",
+   "depois": "acredita que as queimadas não conseguiram controlar a praga",
+   "motivo": "termo"
+  },
+  {
+   "id": "sierra-sue",
+   "onde": "x/0/0",
+   "antes": "Embora suspeitos de intervenção do governo,",
+   "depois": "Embora desconfiados da intervenção do governo,",
+   "motivo": "falso sentido"
+  },
+  {
+   "id": "sierra-sue",
+   "onde": "f/Música",
+   "antes": "(supervisor)",
+   "depois": "(supervisão)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "singing-guns",
+   "onde": "l/0",
+   "antes": "Cantando Armas é um filme",
+   "depois": "*Singing Guns* é um filme",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "singing-guns",
+   "onde": "l/1",
+   "antes": "uma das canções apresentadas nesta República Ocidental de 1950 e cantada por Vaughn Monroe, foi nomeada para o Oscar de Melhor Canção Original em 1950, mas perdeu para \"Mona Lisa\" de Captain Carey, EUA.",
+   "depois": "uma das canções apresentadas neste faroeste da Republic de 1950, cantada por Vaughn Monroe, foi indicada ao Oscar de Melhor Canção Original em 1950, mas perdeu para \"Mona Lisa\", de *Captain Carey, U.S.A.*",
+   "motivo": "tradução literal (Republic western); título"
+  },
+  {
+   "id": "singing-guns",
+   "onde": "x/0/0",
+   "antes": "esconde-se dentro de um ônibus que supostamente carrega mais ouro da empresa. Rhiannon segura uma diligência carregando a namorada de Caradac e Caradac, Nan Morgan.",
+   "depois": "esconde-se dentro de uma diligência que supostamente leva mais ouro da empresa. Rhiannon assalta a diligência, que transporta Caradac e a namorada dele, Nan Morgan.",
+   "motivo": "tradução literal (coach, hold up)"
+  },
+  {
+   "id": "singing-guns",
+   "onde": "x/0/0",
+   "antes": "Rhiannon decide ensinar uma lição ao caradac. Ele segue o palco até a periferia da cidade e força Caradac a andar pelo meio da rua vestido com um par de roupas íntimas femininas,",
+   "depois": "Rhiannon decide dar uma lição a Caradac. Ele acompanha a diligência até os arredores da cidade e obriga Caradac a andar pelo meio da rua vestido com roupas íntimas femininas,",
+   "motivo": "tradução literal (stage = diligência)"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "l/0",
+   "antes": "Um Pouco Perigoso é um filme",
+   "depois": "*Slightly Dangerous* é um filme",
+   "motivo": "título traduzido de várias formas"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "l/0",
+   "antes": "O roteiro foi escrito por Charles Lederer e George Oppenheimer de uma história de Aileen Hamilton.",
+   "depois": "O roteiro foi escrito por Charles Lederer e George Oppenheimer a partir de uma história de Aileen Hamilton.",
+   "motivo": "redação"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "l/1",
+   "antes": "A fotografia principal de Ligeiramente Perigosa ocorreu entre setembro e novembro de 1942. Buster Keaton serviu como um escritor de piadas não creditado no filme, e também é acusado de ter dirigido uma cena no filme em que o personagem de Turner serve sorvete sundaes enquanto vendado.",
+   "depois": "As filmagens principais ocorreram entre setembro e novembro de 1942. Buster Keaton trabalhou sem crédito como criador de gags e teria dirigido uma cena em que a personagem de Turner serve sundaes de olhos vendados.",
+   "motivo": "título; tradução literal (credited with)"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "l/2",
+   "antes": "Lançado em abril de 1943, Ligeiramente Perigoso recebeu críticas mistas dos críticos, com alguns achando o roteiro sem brilho, embora a performance de Turner tenha recebido elogios.",
+   "depois": "Lançado em abril de 1943, *Slightly Dangerous* recebeu críticas mistas: alguns acharam o roteiro sem brilho, mas a atuação de Turner foi elogiada.",
+   "motivo": "título; redundância"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "l/2",
+   "antes": "Uma adaptação do filme para a rádio Lux Radio Theatre foi ao ar",
+   "depois": "Uma adaptação radiofônica do filme, no programa Lux Radio Theatre, foi ao ar",
+   "motivo": "redação"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "x/0/h",
+   "antes": "Filmando",
+   "depois": "Filmagens",
+   "motivo": "gerúndio"
+  },
+  {
+   "id": "slightly-dangerous",
+   "onde": "x/0/0",
+   "antes": "A fotografia principal de Ligeiramente Perigosa ocorreu",
+   "depois": "As filmagens principais de *Slightly Dangerous* ocorreram",
+   "motivo": "título; termo"
+  },
+  {
+   "id": "something-wild",
+   "onde": "l/0",
+   "antes": "Segue-se uma jovem estudante universitária de Nova York que, depois de ser brutalmente estuprada em um parque do Bronx, é mantida em cativeiro por um mecânico que a salva de cometer suicídio na ponte de Manhattan. O filme é baseado no romance de 1958 Mary Ann de Alex Karmel, que co-escreveu o roteiro com Garfein.",
+   "depois": "O filme acompanha uma jovem universitária de Nova York que, depois de ser brutalmente estuprada num parque do Bronx, é mantida em cativeiro por um mecânico que a impede de se suicidar na ponte de Manhattan. Baseia-se no romance *Mary Ann* (1958), de Alex Karmel, que coescreveu o roteiro com Garfein.",
+   "motivo": "redação"
+  },
+  {
+   "id": "something-wild",
+   "onde": "l/1",
+   "antes": "Um filme americano independente, Something Wild foi produzido pela Prometheus Enterprises, uma produtora formada pelo então marido e esposa Garfein e Baker, e financiada por seu distribuidor, United Artists, com um orçamento de US $ 1 milhão. A filmagem principal ocorreu",
+   "depois": "Produção independente americana, *Something Wild* foi realizado pela Prometheus Enterprises, produtora criada por Garfein e Baker, então casados, e financiado pela distribuidora, a United Artists, com orçamento de US$ 1 milhão. As filmagens principais ocorreram",
+   "motivo": "redação; concordância"
+  },
+  {
+   "id": "something-wild",
+   "onde": "l/2",
+   "antes": "Algo Wild estreou",
+   "depois": "*Something Wild* estreou",
+   "motivo": "título meio traduzido"
+  },
+  {
+   "id": "something-wild",
+   "onde": "l/2",
+   "antes": "O filme recebeu críticas favoráveis dos críticos de cinema, mas foi uma decepção de bilheteria para a United Artists. Nas décadas seguintes ao seu lançamento, o filme estabeleceu uma reputação como um exemplo negligenciado de cinema independente e de arte americano.",
+   "depois": "O filme recebeu críticas favoráveis, mas foi uma decepção de bilheteria para a United Artists. Nas décadas seguintes, ganhou fama de exemplo esquecido do cinema independente e de arte americano.",
+   "motivo": "redundância; redação"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/0",
+   "antes": "Song Kang-ho (nascida em 17 de janeiro de 1967) é uma atriz sul-coreana.",
+   "depois": "Song Kang-ho (nascido em 17 de janeiro de 1967) é um ator sul-coreano.",
+   "motivo": "gênero trocado"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/0",
+   "antes": "Ele é o destinatário de inúmeros prêmios, incluindo um Festival de Cannes,",
+   "depois": "Recebeu inúmeros prêmios, entre eles um do Festival de Cannes,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/0",
+   "antes": "o nomeou um dos maiores atores do século XXI.",
+   "depois": "o incluiu entre os maiores atores do século 21.",
+   "motivo": "redação; século"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/1",
+   "antes": "A canção ganhou reconhecimento com o thriller criminal No. 3 (1997)",
+   "depois": "Song ganhou reconhecimento com o thriller policial *No. 3* (1997)",
+   "motivo": "sobrenome traduzido como canção"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/1",
+   "antes": "A música ganhou destaque internacional",
+   "depois": "Song ganhou destaque internacional",
+   "motivo": "sobrenome traduzido como música"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/1",
+   "antes": "estrelando em cinco de seus filmes: A Família Quieta (1998), O Rei Falta (2000), O Bom, o Mau, o Estranho (2008), A Era das Sombras (2016) e Cobweb (2023).",
+   "depois": "atuando em cinco de seus filmes: *The Quiet Family* (1998), *The Foul King* (2000), *The Good, the Bad, the Weird* (2008), *The Age of Shadows* (2016) e *Cobweb* (2023).",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "song-kang-ho",
+   "onde": "l/2",
+   "antes": "e Broker (2022), para o último dos quais ele ganhou o prêmio de Melhor Ator no Festival de Cannes. A canção foi nomeada Ator de Cinema do Ano",
+   "depois": "e Broker (2022), que lhe valeu o prêmio de Melhor Ator no Festival de Cannes. Song foi eleito Ator de Cinema do Ano",
+   "motivo": "sobrenome traduzido; redação"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "l/0",
+   "antes": "É Susan Cabot como Sabra, uma sociopata que desempenha um papel muito perturbador em uma irmandade, com Barboura Morris, Dick Miller e June Kenney. Foi lançado pela American International Pictures como um recurso duplo com Motos Gang.",
+   "depois": "É estrelado por Susan Cabot, no papel de Sabra, uma sociopata que causa grande perturbação numa irmandade universitária, ao lado de Barboura Morris, Dick Miller e June Kenney. Foi lançado pela American International Pictures em sessão dupla com *Motorcycle Gang*.",
+   "motivo": "frase truncada; título deturpado"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "l/1",
+   "antes": "Na Inglaterra, era conhecido como O Maligno. O filme foi refeito em 1994 como Confissões de uma Garota da Sororia.",
+   "depois": "Na Inglaterra, foi conhecido como *The Bad One*. O filme ganhou uma nova versão em 1994, *Confessions of a Sorority Girl*.",
+   "motivo": "títulos traduzidos literalmente"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "x/0/0",
+   "antes": "mesmo que ela não saiba por que quer machucar todas as pessoas ao seu redor. Suas palhaçadas sociopáticas trazem más consequências para ela quando suas ações levam um de seus colegas a tentar suicídio. Percebendo que ela está completamente ostracizada, Sabra entra no oceano para se afogar.",
+   "depois": "embora nem ela saiba por que quer machucar todos à sua volta. Suas maldades de sociopata se voltam contra ela quando levam uma colega a tentar o suicídio. Ao perceber que foi completamente isolada, Sabra entra no mar para se afogar.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "x/1/0",
+   "antes": "Ele não gostou e teve algumas reescritas, embora não tanto quanto ele queria.",
+   "depois": "Ele não gostou e mandou fazer algumas reescritas, embora não tantas quanto queria.",
+   "motivo": "redação"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "x/2/h",
+   "antes": "Solte",
+   "depois": "Lançamento",
+   "motivo": "tradução errada (release)"
+  },
+  {
+   "id": "sorority-girl",
+   "onde": "x/2/0",
+   "antes": "A Sorority Girl foi emitida com uma conta dupla com o Moto Gang.",
+   "depois": "*Sorority Girl* foi lançado em sessão dupla com *Motorcycle Gang*.",
+   "motivo": "tradução literal; título deturpado"
+  },
+  {
+   "id": "splendor-in-the-grass",
+   "onde": "t",
+   "antes": "Splendor in the Grass",
+   "depois": "Clamor do Sexo",
+   "motivo": "título brasileiro (pt.wikipedia [bra])"
+  },
+  {
+   "id": "splendor-in-the-grass",
+   "onde": "l/0",
+   "antes": "Splendor in the Grass é um filme de 1961,",
+   "depois": "*Clamor do Sexo* (*Splendor in the Grass*) é um filme de 1961,",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "splendor-in-the-grass",
+   "onde": "l/0",
+   "antes": "(em sua estréia no cinema) como duas namoradas do ensino médio, navegando sentimentos de repressão sexual, amor e desgosto. Pat Hingle, Audrey Christie, Barbara Loden, Zohra Lampert e Joanna Roos são destaques em papéis coadjuvantes.",
+   "depois": "(em sua estreia no cinema) como dois namorados do colégio às voltas com a repressão sexual, o amor e a desilusão. Pat Hingle, Audrey Christie, Barbara Loden, Zohra Lampert e Joanna Roos aparecem em papéis coadjuvantes.",
+   "motivo": "gênero; tradução literal"
+  },
+  {
+   "id": "splendor-in-the-grass",
+   "onde": "l/1",
+   "antes": "Splendor in the Grass foi lançado nos cinemas em 10 de outubro de 1961, pela Warner Bros. para o sucesso crítico e comercial. Ele arrecadou US$ 4 milhões, e recebeu duas indicações no 34o Oscar",
+   "depois": "*Clamor do Sexo* foi lançado nos cinemas em 10 de outubro de 1961, pela Warner Bros., com sucesso de crítica e de público. Arrecadou US$ 4 milhões e recebeu duas indicações no 34º Oscar",
+   "motivo": "título; redação; ordinal"
+  },
+  {
+   "id": "splendor-in-the-grass",
+   "onde": "x/0/0",
+   "antes": "Em 1928 Kansas, adolescentes Wilma Dean \"Deanie\" Loomis e seu namorado, Bud Stamper, querem um relacionamento mais íntimo fisicamente, mas acautelam o conselho de seus pais para não se envolverem mais em prol da reputação de Deanie e dos planos futuros de Bud para a faculdade. A irmã de Bud, Ginny, é mais mundana, depois de ter retornado de Chicago depois de uma anulação e rumores de um aborto para a decepção e vergonha de seus pais, Sr. e Sra. Ace Stamper.",
+   "depois": "No Kansas de 1928, a adolescente Wilma Dean \"Deanie\" Loomis e seu namorado, Bud Stamper, querem mais intimidade física, mas seguem o conselho dos pais de não irem além, em nome da reputação de Deanie e dos planos de Bud de entrar na faculdade. A irmã de Bud, Ginny, é mais vivida: voltou de Chicago depois de um casamento anulado e de boatos sobre um aborto, para decepção e vergonha dos pais, o sr. e a sra. Ace Stamper.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "l/0",
+   "antes": "(nascida Erzsébet Berindey, 8 de fevereiro de 1910 22 de abril de 1992)",
+   "depois": "(nascida Erzsébet Berindey; 8 de fevereiro de 1910 – 22 de abril de 1992)",
+   "motivo": "datas grudadas"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/0/h",
+   "antes": "Dançarina húngara.",
+   "depois": "Bailarina húngara",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/0/0",
+   "antes": "Nascida na ordem de nomes orientais em Budapeste, de extração checa e apelidada de Stefi (Stefânia) por seus amigos e familiares, Duna começou a dançar aos nove anos e primeiro atraiu a atenção como dançarina de balé de treze anos na Europa.",
+   "depois": "Nascida em Budapeste, de ascendência tcheca, e apelidada de Stefi (Stefânia) por amigos e familiares, Duna começou a dançar aos nove anos e chamou a atenção na Europa pela primeira vez como bailarina, aos 13 anos.",
+   "motivo": "resto sem sentido (ordem de nomes); redação"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/0/0",
+   "antes": "Inicialmente oposta à ideia, seu pai a enviou",
+   "depois": "O pai, de início contrário à ideia, mandou-a",
+   "motivo": "concordância (o pai era contrário)"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/1/h",
+   "antes": "Vida pessoal e morte.",
+   "depois": "Vida pessoal e morte",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/1/0",
+   "antes": "seu co-estrela na comédia de cinema Hi, Gaucho! Eles tiveram um filho, uma filha, e se divorciaram em 1938.",
+   "depois": "seu colega de elenco na comédia *Hi, Gaucho!*. Tiveram uma filha e se divorciaram em 1938.",
+   "motivo": "tradução literal (one child, a daughter)"
+  },
+  {
+   "id": "steffi-duna",
+   "onde": "x/1/1",
+   "antes": "Duna casou com",
+   "depois": "Duna casou-se com",
+   "motivo": "regência"
+  },
+  {
+   "id": "stephanie-bachelor",
+   "onde": "l/0",
+   "antes": "Bachelor brevemente alcançou o status de liderança em recursos de apoio, como Secrets of Scotland Yard da Republic Pictures. No entanto, a maioria de suas aparições eram partes de apoio.",
+   "depois": "Bachelor chegou brevemente a papéis principais em filmes de complemento, como *Secrets of Scotland Yard*, da Republic Pictures. A maioria de suas aparições, porém, foi em papéis coadjuvantes.",
+   "motivo": "tradução literal (supporting features)"
+  },
+  {
+   "id": "stephanie-bachelor",
+   "onde": "l/1",
+   "antes": "Quando Bachelor tinha 13 anos, ela estudou teatro em uma escola liderada por Jessie Bonstelle. E ela apareceu em um show profissional em Detroit.",
+   "depois": "Aos 13 anos, Bachelor estudou teatro numa escola dirigida por Jessie Bonstelle e apareceu num espetáculo profissional em Detroit.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stephanie-bachelor",
+   "onde": "l/2",
+   "antes": "Bacharelado modelado roupas para lojas de roupas e era um modelo de fotógrafo em Detroit.",
+   "depois": "Bachelor foi modelo de roupas para lojas e modelo fotográfica em Detroit.",
+   "motivo": "nome traduzido; frase sem sentido"
+  },
+  {
+   "id": "stephanie-bachelor",
+   "onde": "l/3",
+   "antes": "e isso a levou a fazer o papel dela em Lady of Burlesque.",
+   "depois": "e isso lhe rendeu o papel em *Lady of Burlesque*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "stephanie-bachelor",
+   "onde": "f/Ocupação",
+   "antes": "Ator",
+   "depois": "Atriz",
+   "motivo": "gênero"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "l/0",
+   "antes": "trabalhando como cowboy,",
+   "depois": "trabalhando como vaqueiro,",
+   "motivo": "inglês"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "x/0/0",
+   "antes": "Depois de passar por um vaqueiro e por uma estação de trem, ele estudou",
+   "depois": "Depois de trabalhar como vaqueiro e numa estação ferroviária, estudou",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "x/1/h",
+   "antes": "Teatro.",
+   "depois": "Teatro",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "x/1/0",
+   "antes": "em vários campos do Exército.",
+   "depois": "em várias bases do Exército.",
+   "motivo": "termo"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "x/2/h",
+   "antes": "Hollywood.",
+   "depois": "Hollywood",
+   "motivo": "ponto no título"
+  },
+  {
+   "id": "steve-cochran",
+   "onde": "x/2/0",
+   "antes": "um filme de Boston Blackie.",
+   "depois": "um filme da série Boston Blackie.",
+   "motivo": "redação"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "x/0/0",
+   "antes": "o 12o de 13 filhos de Annis (née Speed)",
+   "depois": "o 12º dos 13 filhos de Annis (nascida Speed)",
+   "motivo": "ordinal; née"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "x/0/0",
+   "antes": "Um de seus irmãos mais velhos era a estrela de cinema Dana Andrews.",
+   "depois": "Um de seus irmãos mais velhos era o astro de cinema Dana Andrews.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "x/1/0",
+   "antes": "o colocou na produção da Playhouse de Adeus de Novo,",
+   "depois": "o escalou na montagem de *Goodbye Again* pela Playhouse,",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "x/2/0",
+   "antes": "Forrest casou com",
+   "depois": "Forrest casou-se com",
+   "motivo": "regência"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "x/2/1",
+   "antes": "que foi realizado naquele ano na Escócia em Gleneagles.",
+   "depois": "realizado naquele ano em Gleneagles, na Escócia.",
+   "motivo": "redação"
+  },
+  {
+   "id": "steve-forrest",
+   "onde": "f/Local da morte",
+   "antes": "Mil Oaks",
+   "depois": "Thousand Oaks",
+   "motivo": "nome de cidade traduzido"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "t",
+   "antes": "Stoa de Attalos",
+   "depois": "Stoa de Átalo",
+   "motivo": "forma portuguesa"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "l/0",
+   "antes": "O Stoa de Átalos (também escrito Átalo) era um stoa (passeio coberto ou pórtico) na Agora de Atenas, Grécia. Foi construído pelo rei Átalos II de Pérgamo, que governou entre 159 e 138 a.C..",
+   "depois": "A Stoa de Átalo era uma stoa (passeio coberto ou pórtico) na Ágora de Atenas, na Grécia. Foi construída pelo rei Átalo II de Pérgamo, que governou entre 159 e 138 a.C.",
+   "motivo": "forma portuguesa; variante inglesa sem sentido; ponto duplo"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "l/0",
+   "antes": "O edifício foi reconstruído de 1952 a 1956",
+   "depois": "O edifício foi reconstruído entre 1952 e 1956",
+   "motivo": "redação"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "l/1",
+   "antes": "do século VII ao V a.C., bem como cerâmica do período bizantino e a conquista turca.",
+   "depois": "dos séculos 7 a 5 a.C., além de cerâmica dos períodos bizantino e da dominação turca.",
+   "motivo": "século; concordância"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "x/0/0",
+   "antes": "o stoa era mais elaborado e maior do que os edifícios anteriores da antiga Atenas e tinha dois andares ao invés do normal. As dimensões do stoa são 115 por e é feito de mármore pentélico e calcário.",
+   "depois": "a stoa era mais elaborada e maior do que os edifícios anteriores da antiga Atenas e tinha dois andares, em vez de um, como era normal. Mede 115 por 20 metros e é feita de mármore pentélico e calcário.",
+   "motivo": "frase truncada (base: en.wikipedia)"
+  },
+  {
+   "id": "stoa-of-attalos",
+   "onde": "x/0/0",
+   "antes": "A ordem dórica foi usada para a colunata exterior no piso térreo com Ionic para a colunata interior. Esta combinação tinha sido usada em stoas desde o período clássico e era por épocas helenísticas bastante comum. No andar superior do prédio, a colunata exterior era Iônica e o interior do Pergamene.",
+   "depois": "A ordem dórica foi usada na colunata exterior do térreo, e a jônica, na colunata interior. Essa combinação era usada em stoas desde o período clássico e, na época helenística, era bastante comum. No andar superior, a colunata exterior era jônica, e a interior, no estilo de Pérgamo.",
+   "motivo": "inglês no texto; redação"
+  }
+ ],
+ "propostas": [],
+ "lidos": [
+  "she",
+  "shen-zhou",
+  "shepard-fairey",
+  "sheree-north",
+  "shigir-idol",
+  "shirley-ross",
+  "shock",
+  "shoes",
+  "sidney-fox",
+  "sidney-lanfield",
+  "sidney-nolan",
+  "sidney-salkow",
+  "siege-of-alexandria-47-bc",
+  "sierra-sue",
+  "singing-guns",
+  "slightly-dangerous",
+  "something-wild",
+  "song-kang-ho",
+  "sorority-girl",
+  "splendor-in-the-grass",
+  "steffi-duna",
+  "stephanie-bachelor",
+  "steve-cochran",
+  "steve-forrest",
+  "stoa-of-attalos"
+ ]
+}

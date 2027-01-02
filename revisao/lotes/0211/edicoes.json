@@ -1,0 +1,969 @@
+{
+ "edicoes": [
+  {
+   "id": "bathing-beauty",
+   "onde": "l/1",
+   "antes": "Embora não tenha sido a estreia da Williams, foi o primeiro musical da Technicolor. O título do filme era o Sr. Co-Ed, com Skelton tendo o faturamento máximo. No entanto, uma vez que os executivos da MGM assistiram o primeiro corte do filme, eles perceberam que o papel de Williams deveria ser mais exibido, e mudaram o título para Beleza de Banho, dando-lhe um faturamento proeminente e apresentando sua figura vestida de terno de banho nos cartazes.",
+   "depois": "Embora não tenha sido a estreia de Williams, foi seu primeiro musical em Technicolor. O título original do filme era *Mr. Co-Ed*, com Skelton em primeiro lugar nos créditos. No entanto, quando os executivos da MGM assistiram à primeira montagem do filme, perceberam que o papel de Williams devia ter mais destaque e mudaram o título para *Bathing Beauty*, dando a ela lugar de destaque nos créditos e pondo sua figura em traje de banho nos cartazes.",
+   "motivo": "tradução (billing = créditos; título inventado)"
+  },
+  {
+   "id": "bathing-beauty",
+   "onde": "l/2",
+   "antes": "Depois Paige iria para a Warner Brothers para fazer filmes como A Bondade Humana, Cantina de Hollywood e Romance nos Altos Mares. No final dos anos 50,",
+   "depois": "Depois, Paige foi para a Warner Brothers, onde fez filmes como *Of Human Bondage*, *Hollywood Canteen* e *Romance on the High Seas*. No fim dos anos 1950,",
+   "motivo": "títulos traduzidos literalmente (bondage ≠ bondade)"
+  },
+  {
+   "id": "battle-of-magnesia",
+   "onde": "l/0",
+   "antes": "ocorreu em dezembro de 190 ou janeiro de 189 a.C.. Foi travada como parte da Guerra Romano-Selêucida, colocando forças da República Romana lideradas pelo cônsul Lúcio Cornélio Cipião Asiaticus e pelo Reino de Pérgamo sob Eumenes II contra um exército selêucida de Antíoco III, o Grande. Os dois exércitos inicialmente acamparam a nordeste de Magnésia ad Sipylum na Ásia Menor (atual Manisa, Turquia), tentando provocar um ao outro em uma batalha em terreno favorável por vários dias.",
+   "depois": "ocorreu em dezembro de 190 ou janeiro de 189 a.C. Foi travada durante a Guerra Romano-Selêucida e opôs as forças da República Romana, lideradas pelo cônsul Lúcio Cornélio Cipião Asiático, e do Reino de Pérgamo, sob Eumenes II, a um exército selêucida comandado por Antíoco III, o Grande. Os dois exércitos acamparam primeiro a nordeste de Magnésia do Sípilo, na Ásia Menor (atual Manisa, Turquia), e durante vários dias cada um tentou atrair o outro para a batalha em terreno que lhe fosse favorável.",
+   "motivo": "pontuação, nomes em português, tradução"
+  },
+  {
+   "id": "battle-of-magnesia",
+   "onde": "l/1",
+   "antes": "Eumenes conseguiu jogar o flanco esquerdo selêucida em desordem. Enquanto a cavalaria de Antíoco dominava seus adversários",
+   "depois": "Eumenes conseguiu desbaratar o flanco esquerdo selêucida. Enquanto a cavalaria de Antíoco derrotava seus adversários",
+   "motivo": "tradução"
+  },
+  {
+   "id": "battle-of-magnesia",
+   "onde": "l/1",
+   "antes": "uma vitória decisiva romano-pergamena, que levou ao Tratado de Apameia que terminou a dominação",
+   "depois": "uma vitória decisiva de romanos e pergamenos, que levou ao Tratado de Apameia, o qual pôs fim à dominação",
+   "motivo": "redação"
+  },
+  {
+   "id": "battle-of-magnesia",
+   "onde": "f/Local",
+   "antes": "Perto de Magnésia ad Sipylum",
+   "depois": "Perto de Magnésia do Sípilo",
+   "motivo": "nome em português"
+  },
+  {
+   "id": "battle-of-magnesia",
+   "onde": "f/Data",
+   "antes": "December 190 or January 189 BC",
+   "depois": "Dezembro de 190 ou janeiro de 189 a.C.",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "beau-brummell",
+   "onde": "x/0/0",
+   "antes": "Situado nos últimos anos do reinado do rei George III, George Bryan \"Beau\" Brummell, um capitão do Exército, está em um desfile militar inspecionado por George, o Príncipe de Gales, o futuro Rei George IV, e eles discutem sobre o uniforme ser impraticável para a vida militar ativa.",
+   "depois": "Nos últimos anos do reinado de Jorge III, George Bryan \"Beau\" Brummell, capitão do Exército, participa de um desfile militar passado em revista por Jorge, príncipe de Gales, futuro rei Jorge IV, e os dois discutem porque Brummell acha o uniforme impraticável para a vida militar ativa.",
+   "motivo": "nomes em português, redação"
+  },
+  {
+   "id": "beau-brummell",
+   "onde": "x/0/0",
+   "antes": "Como é o príncipe que desenhou o uniforme pessoalmente, o príncipe instrui Brummell a sair do desfile e, depois de mais uma discussão no jantar, Brummell é demitido do Exército em desgraça.",
+   "depois": "Como o uniforme foi desenhado pelo próprio príncipe, este manda Brummell deixar o desfile e, depois de nova discussão no jantar, Brummell é expulso do Exército em desgraça.",
+   "motivo": "redação"
+  },
+  {
+   "id": "beau-brummell",
+   "onde": "x/0/0",
+   "antes": "a amante do Príncipe.",
+   "depois": "a amante do príncipe.",
+   "motivo": "minúscula"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "l/0",
+   "antes": "Indiscutivelmente o artista africano mais influente do século XX, sua carreira pioneira abriu o caminho para a proliferação pós-colonial e maior visibilidade da arte africana moderna. Foi um dos primeiros artistas africanos a ganhar elogios da crítica, tendo exibido em espaços de exposição de agosto na Europa e nos Estados Unidos e listado em diretórios internacionais de arte contemporânea.",
+   "depois": "Considerado por muitos o artista africano mais influente do século 20, abriu com sua carreira pioneira o caminho para a difusão pós-colonial e a maior visibilidade da arte africana moderna. Foi um dos primeiros artistas africanos a receber elogios da crítica, tendo exposto em espaços de prestígio na Europa e nos Estados Unidos e figurado em catálogos internacionais de arte contemporânea.",
+   "motivo": "tradução (august = prestigioso)"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "l/0",
+   "antes": "sua fama foi usada para alistar apoio",
+   "depois": "sua fama foi usada para angariar apoio",
+   "motivo": "tradução"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "l/0",
+   "antes": "A cratera Enwonwu no planeta Mercúrio é nomeada em sua honra.",
+   "depois": "A cratera Enwonwu, no planeta Mercúrio, recebeu esse nome em sua homenagem.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "x/0/0",
+   "antes": "que criou equipes de escritório, bancos, portas decorativas",
+   "depois": "que criou bastões de comando, bancos, portas decorativas",
+   "motivo": "tradução (staffs of office)"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "x/0/0",
+   "antes": "era um comerciante de tecidos bem sucedido.",
+   "depois": "era uma comerciante de tecidos bem-sucedida.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "ben-enwonwu",
+   "onde": "x/0/1",
+   "antes": "no estilo da escultura indígena Igbo, iniciada mais cedo com seu pai, que primeiro alimentou seu talento precoce.",
+   "depois": "no estilo da escultura tradicional igbo, que começara a aprender com o pai, o primeiro a cultivar seu talento precoce.",
+   "motivo": "redação"
+  },
+  {
+   "id": "ben-holmes",
+   "onde": "l/0",
+   "antes": "Ele dirigiu 56 filmes e escreveu para 35.",
+   "depois": "Dirigiu 56 filmes e escreveu roteiros para 35.",
+   "motivo": "frase incompleta"
+  },
+  {
+   "id": "ben-holmes",
+   "onde": "f/Ocupação",
+   "antes": "Diretor de cinema roteirista",
+   "depois": "Diretor de cinema, roteirista",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "t",
+   "antes": "Bronzes Benin",
+   "depois": "Bronzes do Benin",
+   "motivo": "título"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/0",
+   "antes": "pela Guilda de Casters de Bronze Benin, agora localizada na Rua Igun, também conhecida como Bairros Igun-Eronmwon. Coletivamente, os objetos formam os melhores exemplos da arte Benin e foram criados a partir do século XIV",
+   "depois": "pela guilda dos fundidores de bronze do Benin, hoje situada na rua Igun, também conhecida como bairro Igun-Eronmwon. Em conjunto, os objetos são os melhores exemplos da arte do Benin e foram criados a partir do século 14",
+   "motivo": "tradução (casters = fundidores)"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/0",
+   "antes": "outras esculturas em bronze ou bronze incluem",
+   "depois": "outras esculturas em latão ou bronze incluem",
+   "motivo": "tradução (brass = latão)"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/1",
+   "antes": "Algumas das esculturas dramáticas datam do século XIV, mas a maior parte da coleção data dos séculos XV e XVI. Acredita-se que duas \"Idades de Ouro\" em Benin metal obra ocorreu durante os reinados de Esigie (1550) e de Eresoyen (1735-1750), quando sua obra alcançou a sua mais alta qualidade.",
+   "depois": "Algumas das esculturas datam do século 14, mas a maior parte da coleção é dos séculos 15 e 16. Acredita-se que a metalurgia do Benin teve duas \"idades de ouro\", nos reinados de Esigie (1550) e de Eresoyen (1735-1750), quando alcançou sua mais alta qualidade.",
+   "motivo": "frase sem sentido, séculos"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/2",
+   "antes": "foram tomadas pelas forças britânicas durante a Expedição Benin de 1897 como o controle do Império Britânico estava sendo consolidado no sul da Nigéria. Esta expedição foi posicionada por fontes britânicas como retaliação por um massacre de um partido desarmado de enviados britânicos e um grande número de seus portadores africanos em janeiro de 1897.",
+   "depois": "foram levados pelas forças britânicas durante a Expedição ao Benin de 1897, quando o Império Britânico consolidava seu controle sobre o sul da Nigéria. Fontes britânicas apresentaram essa expedição como retaliação pelo massacre de um grupo desarmado de enviados britânicos e de um grande número de seus carregadores africanos em janeiro de 1897.",
+   "motivo": "tradução (party = grupo; porters = carregadores)"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/2",
+   "antes": "duzentos pedaços foram levados",
+   "depois": "duzentas peças foram levadas",
+   "motivo": "tradução"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/3",
+   "antes": "Os estudiosos do final do século XIX O. M. Dalton",
+   "depois": "Os estudiosos do fim do século 19 O. M. Dalton",
+   "motivo": "século"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/3",
+   "antes": "que estavam em contato com Benin no início do período moderno.",
+   "depois": "que estavam em contato com o Benin no início da Idade Moderna.",
+   "motivo": "redação"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/4",
+   "antes": "Enquanto a coleção é conhecida como os Bronzes Benin, como a maioria dos \"bronze\" da África Ocidental, as peças são feitas principalmente de bronze de composição variável. Há também peças feitas de misturas de bronze e bronze,",
+   "depois": "Embora a coleção seja conhecida como Bronzes do Benin, as peças, como a maioria dos \"bronzes\" da África Ocidental, são feitas principalmente de latão de composição variável. Há também peças feitas de misturas de bronze e latão,",
+   "motivo": "tradução (brass = latão)"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/4",
+   "antes": "Benin começou a trocar marfim, pimenta e escravos com os portugueses no final do século XV e incorporou o uso de manillas (trass lingotes na forma de pulseiras, comprados dos portugueses) como uma fonte de metal em sua escultura. O bronze de manillas, previamente sugerido para vir da Holanda, é agora pensado para vir da região da Renânia da Alemanha.",
+   "depois": "O Benin começou a trocar marfim, pimenta e escravos com os portugueses no fim do século 15 e passou a usar manilhas (lingotes de latão em forma de pulseira, comprados dos portugueses) como fonte de metal para sua escultura. O latão das manilhas, que antes se supunha vir da Holanda, hoje se acredita ter vindo da Renânia, na Alemanha.",
+   "motivo": "lixo e tradução"
+  },
+  {
+   "id": "bernadene-hayes",
+   "onde": "x/2/0",
+   "antes": "Hayes morreu dormindo com problemas cardíacos aos 75 anos em sua casa",
+   "depois": "Hayes morreu dormindo, de problemas cardíacos, aos 75 anos, em sua casa",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "bernadene-hayes",
+   "onde": "x/2/0",
+   "antes": "Os serviços foram realizados na Igreja Católica de São Jerônimo",
+   "depois": "O funeral foi realizado na Igreja Católica de São Jerônimo",
+   "motivo": "tradução (services)"
+  },
+  {
+   "id": "bernadene-hayes",
+   "onde": "f/Conhecido por",
+   "antes": "Ao norte do Rio Grande",
+   "depois": "North of the Rio Grande",
+   "motivo": "título traduzido literalmente"
+  },
+  {
+   "id": "bertram-bracken",
+   "onde": "l/0",
+   "antes": "ator de cinema mudo americano, scenarista e diretor",
+   "depois": "ator de cinema mudo americano, roteirista e diretor",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bertram-bracken",
+   "onde": "x/0/0",
+   "antes": "trabalhou na banca e serviu por um ano e meio com a 15a Cavalaria dos EUA.",
+   "depois": "trabalhou em banco e serviu por um ano e meio no 15º Regimento de Cavalaria dos EUA.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bertram-bracken",
+   "onde": "x/0/0",
+   "antes": "e continuou na estrada com sua própria empresa de ações tocando a peça College Life que ele escreveu e produziu.",
+   "depois": "e continuou em turnê com sua própria companhia de repertório, encenando a peça *College Life*, que ele escreveu e produziu.",
+   "motivo": "tradução (stock company)"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "l/0",
+   "antes": "nos anos 70.",
+   "depois": "nos anos 1970.",
+   "motivo": "década"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/0/0",
+   "antes": "A atriz Wynne Gibson, que ela conhecia desde que trabalhou juntos no filme Flirting with Fate, de 1938, a seguiu até Nova York; as duas casas compartilhadas juntas nas duas costas",
+   "depois": "A atriz Wynne Gibson, que ela conhecia desde que trabalharam juntas no filme *Flirting with Fate*, de 1938, seguiu-a até Nova York; as duas dividiram casas nas duas costas",
+   "motivo": "frase sem sentido, gênero"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/0/1",
+   "antes": "com ex-atrizes e atores do dia.",
+   "depois": "com atrizes e atores da época.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/0/2",
+   "antes": "Roberts foi homenageado pelo",
+   "depois": "Roberts foi homenageada pelo",
+   "motivo": "gênero"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/0/3",
+   "antes": "no 84o aniversário",
+   "depois": "no 84º aniversário",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/0/3",
+   "antes": "perguntas da platéia após uma exibição de seu filme de estréia de 1936, The Singing Kid,",
+   "depois": "perguntas da plateia após uma exibição de seu filme de estreia, *The Singing Kid* (1936),",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "beverly-roberts",
+   "onde": "x/1/0",
+   "antes": "Companheiro de longa data da atriz Wynne Gibson, Roberts nunca se casou ou teve filhos.",
+   "depois": "Companheira de longa data da atriz Wynne Gibson, Roberts nunca se casou nem teve filhos.",
+   "motivo": "gênero"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "l/0",
+   "antes": "23 de novembro de 2005), foi uma atriz e cantora de cinema americana que foi uma mulher menor da MGM que apareceu em filmes principalmente B nos anos 1940 e 1950.",
+   "depois": "23 de novembro de 2005) foi uma atriz e cantora americana, estrela de segundo escalão da MGM, que atuou sobretudo em filmes B nos anos 1940 e 1950.",
+   "motivo": "tradução (minor leading lady)"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "x/0/0",
+   "antes": "Ela foi criada em Dunmore, Pensilvânia, frequentou a Central High School, seus pais e ela eram metodistas devotos que eram ativos na Igreja Metodista Dunmore, onde Beverly cantou no coro. Quando ela tinha 14 anos, Tyler passou em testes de tela e voz",
+   "depois": "Foi criada em Dunmore, Pensilvânia, e frequentou a Central High School; ela e os pais eram metodistas devotos, ativos na Igreja Metodista de Dunmore, onde Beverly cantava no coro. Aos 14 anos, Tyler passou em testes de câmera e de voz",
+   "motivo": "redação"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "x/1/0",
+   "antes": "Tyler era conhecida como uma \"garota da cidade\" sendo vista em algumas das casas noturnas mais populares de Tinsel Town com homens importantes",
+   "depois": "Tyler era conhecida como frequentadora da vida noturna, vista em algumas das casas noturnas mais populares de Hollywood com homens famosos",
+   "motivo": "tradução (girl about town, Tinsel Town)"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "x/1/1",
+   "antes": "Eles permaneceram casados até sua morte em dezembro de 1998.",
+   "depois": "Ficaram casados até a morte dele, em dezembro de 1998.",
+   "motivo": "ambiguidade"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "x/2/0",
+   "antes": "e foi colocada para descansar no Cemitério",
+   "depois": "e foi sepultada no Cemitério",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "beverly-tyler",
+   "onde": "f/Cônjuge",
+   "antes": "Jim Jordan Jr. (1962-1998), his death",
+   "depois": "Jim Jordan Jr. (1962–1998)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "beyond-a-reasonable-doubt",
+   "onde": "x/0/0",
+   "antes": "Ele convence o noivo de Susan, o romancista de sucesso e ex-funcionário Tom Garrett, a participar de uma farsa na tentativa de expor o advogado da cidade Roy Thompson",
+   "depois": "Ele convence o noivo de sua filha Susan, o romancista de sucesso e seu ex-funcionário Tom Garrett, a participar de uma farsa para desmascarar o promotor público Roy Thompson",
+   "motivo": "tradução (district attorney); Susan sem apresentação"
+  },
+  {
+   "id": "beyond-a-reasonable-doubt",
+   "onde": "x/0/0",
+   "antes": "Uma vez que Tom é considerado culpado, Spencer deve revelar publicamente a configuração para libertar Tom e, assim, entregar sua mensagem política.",
+   "depois": "Quando Tom for condenado, Spencer revelará publicamente a armação para libertá-lo e, assim, transmitir sua mensagem política.",
+   "motivo": "tradução (setup = armação)"
+  },
+  {
+   "id": "beyond-a-reasonable-doubt",
+   "onde": "f/Elenco",
+   "antes": "Dana Andrews Joan Fontaine",
+   "depois": "Dana Andrews, Joan Fontaine",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "t",
+   "antes": "Bhimbetka abrigos de rocha",
+   "depois": "Abrigos rochosos de Bhimbetka",
+   "motivo": "título"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "l/0",
+   "antes": "Os abrigos de rochas Bhimbetka são",
+   "depois": "Os abrigos rochosos de Bhimbetka são",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "l/0",
+   "antes": "evidências da Idade da Pedra começando no local nos tempos Acheulean. Está localizado no distrito de Raisen, no estado indiano de Madhya Pradesh, no sudeste de Bhopal. É um Patrimônio Mundial da UNESCO que consiste em sete colinas e mais de 750 abrigos de rocha distribuídos.",
+   "depois": "indícios de ocupação na Idade da Pedra desde o período acheulense. Fica no distrito de Raisen, no estado indiano de Madhya Pradesh, a sudeste de Bhopal. É Patrimônio Mundial da UNESCO e compreende sete colinas e mais de 750 abrigos rochosos.",
+   "motivo": "inglês solto, frase cortada"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "l/2",
+   "antes": "Alguns dos abrigos de rochas Bhimbetka apresentam pinturas rupestres pré-históricas e os primeiros são datados de 10.000 a.C.,",
+   "depois": "Alguns dos abrigos rochosos de Bhimbetka têm pinturas rupestres pré-históricas, e as mais antigas são datadas de 10.000 a.C.,",
+   "motivo": "concordância"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "l/2",
+   "antes": "assim como é um dos maiores complexos pré-históricos.",
+   "depois": "e é um dos maiores complexos pré-históricos do país.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bhimbetka-rock-shelters",
+   "onde": "x/0/0",
+   "antes": "Os abrigos de rochas de Bhimbetka estão a 45 quilômetros a sudeste de Bhopal e a 9 km da cidade de Obedullangj,",
+   "depois": "Os abrigos rochosos de Bhimbetka ficam a 45 quilômetros a sudeste de Bhopal e a 9 km da cidade de Obedullaganj,",
+   "motivo": "tradução, grafia"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/0",
+   "antes": "(26 de fevereiro de 1846, 10 de janeiro de 1917)",
+   "depois": "(26 de fevereiro de 1846 – 10 de janeiro de 1917)",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/0",
+   "antes": "caçador de bisontes e showman",
+   "depois": "caçador de bisões e showman",
+   "motivo": "redação"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/0",
+   "antes": "Ele se apresentou em shows que exibiam temas de cowboys e episódios da fronteira e das guerras indígenas. Ele fundou o Buffalo Bill's Wild West em 1883, levando sua grande empresa em turnês",
+   "depois": "Seus espetáculos mostravam temas de caubóis e episódios da fronteira e das guerras contra os indígenas. Em 1883 fundou o *Buffalo Bill's Wild West*, levando sua grande companhia em turnês",
+   "motivo": "tradução (company = companhia)"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/1",
+   "antes": "Le Claire, Iowa Territory (agora o estado americano de Iowa)",
+   "depois": "Le Claire, no Território de Iowa (hoje o estado americano de Iowa)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/1",
+   "antes": "se tornou piloto do Pony Express",
+   "depois": "se tornou cavaleiro do Pony Express",
+   "motivo": "tradução (rider)"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "l/1",
+   "antes": "Mais tarde, ele serviu como um escoteiro civil para o Exército dos EUA durante as Guerras Indígenas. Enquanto ele foi inicialmente premiado com a Medalha de Honra em 1872 por suas ações nas Guerras Indígenas, ele estava entre os 911 destinatários para ter o prêmio rescindido em 1917. O Congresso reinstalou as medalhas para Cody e outros quatro batedores civis em 1989.",
+   "depois": "Mais tarde, serviu como batedor civil do Exército dos EUA durante as Guerras Indígenas. Embora tenha recebido a Medalha de Honra em 1872 por suas ações nessas guerras, esteve entre os 911 agraciados que tiveram a condecoração cancelada em 1917. O Congresso restabeleceu as medalhas de Cody e de outros quatro batedores civis em 1989.",
+   "motivo": "tradução (scout = batedor; recipients)"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "f/Ocupação",
+   "antes": "Escoteiro do exército, cavaleiro do Pony Express, mão de rancho, motorista de trem de carroça, desenvolvedor da cidade,",
+   "depois": "Batedor do Exército, cavaleiro do Pony Express, peão de rancho, condutor de caravanas de carroças, fundador de cidade,",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bill-cody",
+   "onde": "f/Conhecido por",
+   "antes": "O Velho Oeste de Buffalo Bill",
+   "depois": "Buffalo Bill's Wild West",
+   "motivo": "nome do espetáculo"
+  },
+  {
+   "id": "billie-seward",
+   "onde": "x/0/1",
+   "antes": "Seward estrelou com Richard Cromwell na produção de 1934 Columbia de Entre os Desaparecidos. Wallace Ford juntou-se a Seward e Cromwell em Hot News, que foi finalmente intitulado Homens da Hora (1935).",
+   "depois": "Seward contracenou com Richard Cromwell em *Among the Missing*, produção da Columbia de 1934. Wallace Ford juntou-se a Seward e Cromwell em *Hot News*, que acabou recebendo o título *Men of the Hour* (1935).",
+   "motivo": "títulos traduzidos literalmente, falso cognato"
+  },
+  {
+   "id": "billie-seward",
+   "onde": "x/1/0",
+   "antes": "Seward foi ligado romanticamente ao ator",
+   "depois": "Seward foi ligada romanticamente ao ator",
+   "motivo": "gênero"
+  },
+  {
+   "id": "billie-seward",
+   "onde": "x/2/0",
+   "antes": "Ela foi socorrida por quatro irmãos e duas irmãs. Sua missa fúnebre foi celebrada em São Cirilo de Jerusalém, Igreja Católica Romana em Encino, Califórnia,",
+   "depois": "Deixou quatro irmãos e duas irmãs. Sua missa fúnebre foi celebrada na Igreja Católica de São Cirilo de Jerusalém, em Encino, Califórnia,",
+   "motivo": "tradução (survived by)"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "t",
+   "antes": "Pintura de pássaro e flor",
+   "depois": "Pintura de pássaros e flores",
+   "motivo": "título"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "l/0",
+   "antes": "A pintura de pássaros e flores, chamada em chinês, é uma espécie de pintura chinesa",
+   "depois": "A pintura de pássaros e flores, chamada em chinês *huaniaohua*, é um gênero de pintura chinesa",
+   "motivo": "termo faltando"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "l/0",
+   "antes": "O nome foi dado após o assunto. Originou-se na dinastia Tang, onde ganhou popularidade, amadurecido até o final desse período",
+   "depois": "O nome vem do tema retratado. Surgiu na dinastia Tang, quando ganhou popularidade, amadureceu no fim desse período",
+   "motivo": "tradução (named after)"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "x/0/h",
+   "antes": "Propósito pretendido e significado cultural",
+   "depois": "Propósito e significado cultural",
+   "motivo": "título de seção"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "x/0/0",
+   "antes": "De acordo com a tradição chinesa, as capas \"flores, pássaros, peixes e insetos\"; Assim, pode lidar",
+   "depois": "De acordo com a tradição chinesa, o gênero abrange \"flores, pássaros, peixes e insetos\"; assim, pode tratar",
+   "motivo": "tradução (covers = abrange)"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "x/0/1",
+   "antes": "O propósito do projeto não era",
+   "depois": "O propósito desse tipo de pintura não era",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "x/0/1",
+   "antes": "com alguns deles até mesmo mantendo significados auspiciosos, virtudes acadêmicas e humanas, bem como princípios.",
+   "depois": "alguns deles chegam a ter sentidos auspiciosos ou a representar virtudes dos letrados, virtudes humanas e princípios morais.",
+   "motivo": "tradução (scholarly)"
+  },
+  {
+   "id": "bird-and-flower-painting",
+   "onde": "x/1/0",
+   "antes": "O estilo de pintura de Huang Quan foi aclamado como.",
+   "depois": "O estilo de Huang Quan foi aclamado como \"Huangjiafugui\", a magnificência característica da escola Huang.",
+   "motivo": "frase cortada"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "l/0",
+   "antes": "do escultor romeno Constantin Brâncu Ói. O trabalho original foi criado em 1923 e feito de mármore. Esta escultura também é conhecida por conter sete figuras de mármore e nove moldes de bronze.",
+   "depois": "do escultor romeno Constantin Brâncuși. A obra original foi criada em 1923, em mármore. A série inclui sete figuras de mármore e nove moldagens em bronze.",
+   "motivo": "lixo de codificação, tradução"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "l/0",
+   "antes": "O título original em romeno é Pasărea Ín văzduh.",
+   "depois": "O título original em romeno é *Pasărea în văzduh*.",
+   "motivo": "lixo de codificação"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "x/0/0",
+   "antes": "Nas obras do Bird in Space, Brâncu Ói não se concentrou",
+   "depois": "Nas obras da série *Bird in Space*, Brâncuși não se concentrou",
+   "motivo": "lixo de codificação"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "x/0/0",
+   "antes": "A descrição do Met mostra a arte como apresentando um",
+   "depois": "A descrição do Metropolitan Museum apresenta a obra como tendo um",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "x/1/0",
+   "antes": "juntamente com outras 19 esculturas de Brâncu Ói, chegaram",
+   "depois": "juntamente com outras 19 esculturas de Brâncuși, chegou",
+   "motivo": "lixo de codificação, concordância"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "x/1/0",
+   "antes": "Enquanto as obras de arte não estão sujeitas a deveres aduaneiros,",
+   "depois": "Embora obras de arte fossem isentas de impostos alfandegários,",
+   "motivo": "falso cognato (duties)"
+  },
+  {
+   "id": "bird-in-space",
+   "onde": "x/1/0",
+   "antes": "cerca de US $ 230 (mais de US $ 3130 em dólares americanos de 2016).",
+   "depois": "cerca de US$ 230 (mais de US$ 3.130 em dólares de 2016).",
+   "motivo": "formatação"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "x/0/0",
+   "antes": "As finanças vieram de artistas aliados.",
+   "depois": "O financiamento veio da Allied Artists.",
+   "motivo": "nome de estúdio traduzido"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "x/0/1",
+   "antes": "Ele foi trazido para os EUA para o papel. Gough disse mais tarde que este filme era o favorito dos que o ator fez para Cohen por causa do envolvimento dos animais.",
+   "depois": "Gough foi trazido aos EUA para o papel. Mais tarde, disse que, dos filmes que fez para Cohen, este era seu favorito, por causa dos animais.",
+   "motivo": "ambiguidade, redação"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "x/1/0",
+   "antes": "principalmente as cenas mostrando a selvageria envolta em torno dos móveis da sala de estar; mas como um todo, sofre de um script extravagante",
+   "depois": "principalmente as cenas que mostram as feras espalhadas pelos móveis da sala de estar; mas, no todo, sofre de um roteiro extravagante",
+   "motivo": "tradução"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "x/2/h",
+   "antes": "Home media",
+   "depois": "Vídeo doméstico",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "x/2/0",
+   "antes": "O zoológico negro foi lançado em um VHS pelo Fang",
+   "depois": "*Black Zoo* foi lançado em VHS pela Fang",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "black-zoo",
+   "onde": "f/Elenco",
+   "antes": "Michael Gough Jeanne Cooper Rod Lauren Virginia Grey",
+   "depois": "Michael Gough, Jeanne Cooper, Rod Lauren, Virginia Grey",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "blood-bath",
+   "onde": "l/0",
+   "antes": "e acredita que ele encontrou sua amante reencarnada",
+   "depois": "e acredita ter encontrado sua amante reencarnada",
+   "motivo": "redação"
+  },
+  {
+   "id": "blood-bath",
+   "onde": "l/1",
+   "antes": "Banho de Sangue tinha um histórico de produção complexo e problemático, marcado por vários cortes e refilmagens. Em 1963, Roger Corman co-produziu um thriller de espionagem da Iugoslávia chamado Operação Titian, mas o filme foi considerado irrevogável.",
+   "depois": "*Blood Bath* teve uma produção complexa e problemática, marcada por várias remontagens e refilmagens. Em 1963, Roger Corman coproduziu na Iugoslávia um thriller de espionagem chamado *Operation Titian*, mas o filme foi considerado impróprio para lançamento.",
+   "motivo": "tradução (unreleasable)"
+  },
+  {
+   "id": "blood-bath",
+   "onde": "l/1",
+   "antes": "que incorporou as imagens anteriores da Operação Titian.",
+   "depois": "que incorporava imagens de *Operation Titian*.",
+   "motivo": "título"
+  },
+  {
+   "id": "blood-bath",
+   "onde": "l/1",
+   "antes": "e foi re-intitulado Retrato no Terror. Ainda insatisfeito com o produto concluído,",
+   "depois": "e o filme passou a se chamar *Portrait in Terror*. Ainda insatisfeito com o resultado,",
+   "motivo": "título traduzido"
+  },
+  {
+   "id": "blood-bath",
+   "onde": "l/1",
+   "antes": "Esta peça foi lançada pela American International Pictures sob o título Blood Bath, com roteiro e crédito de direção compartilhado por Hill e Rothman. Uma versão adicional do filme foi feita para a televisão e re-intitulada Track of the Vampire.",
+   "depois": "Esta versão foi lançada pela American International Pictures com o título *Blood Bath*, com os créditos de roteiro e direção divididos entre Hill e Rothman. Outra versão foi feita para a televisão, com o título *Track of the Vampire*.",
+   "motivo": "redação"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/0",
+   "antes": "co-escrito por Antonioni",
+   "depois": "coescrito por Antonioni",
+   "motivo": "ortografia"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/0",
+   "antes": "A música não-diegetic do filme",
+   "depois": "A música não diegética do filme",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/1",
+   "antes": "Situado dentro da subcultura mod contemporânea de Swiming London, o filme segue um fotógrafo de moda (Hemmings) que acredita ter capturado um assassinato em filme.",
+   "depois": "Ambientado na subcultura mod da Swinging London da época, o filme acompanha um fotógrafo de moda (Hemmings) que acredita ter registrado um assassinato em suas fotos.",
+   "motivo": "grafia, tradução"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/2",
+   "antes": "sucesso crítico e comercial subseq ente",
+   "depois": "sucesso de crítica e de público",
+   "motivo": "lixo"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/2",
+   "antes": "No 39o Oscar, o filme foi indicado para Melhor Diretor e Melhor Roteiro Original.",
+   "depois": "Na 39ª cerimônia do Oscar, o filme foi indicado aos prêmios de Melhor Diretor e Melhor Roteiro Original.",
+   "motivo": "ordinal"
+  },
+  {
+   "id": "blowup",
+   "onde": "l/3",
+   "antes": "Em 2012, foi classificado como o número 144 na votação da Sight and Sound crítica dos melhores filmes de todos os tempos e o número 59 na votação dos diretores.",
+   "depois": "Em 2012, ficou em 144º lugar na votação dos críticos da revista *Sight & Sound* sobre os melhores filmes de todos os tempos e em 59º na votação dos diretores.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "blowup",
+   "onde": "f/Música",
+   "antes": "Herbie Hancock The Yardbirds",
+   "depois": "Herbie Hancock, The Yardbirds",
+   "motivo": "pontuação"
+  },
+  {
+   "id": "blue-denim",
+   "onde": "l/0",
+   "antes": "que navegam na gravidez adolescente.",
+   "depois": "que enfrentam uma gravidez na adolescência.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "blue-denim",
+   "onde": "l/1",
+   "antes": "foi recebido com alguma controvérsia no momento de sua libertação. Devido aos mandatos de código de produção na época,",
+   "depois": "causou alguma controvérsia na época de seu lançamento. Por causa das exigências do Código de Produção então vigente,",
+   "motivo": "tradução (release)"
+  },
+  {
+   "id": "blue-denim",
+   "onde": "x/0/0",
+   "antes": "vive em uma casa disfuncional sob a supervisão do pai Malcolm, um ex-major do Exército, e sua mãe, Jessie, que ignoram seu filho, em vez disso focando no casamento iminente da irmã mais velha de Arthur, Lillian. Arthur observa sua colega de escola de 15 anos Janet, filha de um professor erudito, pedindo a Ernie para forjar a assinatura do pai dela em uma desculpa ausente da escola. Depois que Ernie sai, Janet lisonjeia Arthur e os dois beijos.",
+   "depois": "vive numa família desestruturada com o pai, Malcolm, ex-major do Exército, e a mãe, Jessie, que ignoram o filho, ocupados com o casamento iminente da filha mais velha, Lillian. Arthur vê a colega de escola Janet, de 15 anos, filha de um professor erudito, pedir a Ernie que falsifique a assinatura do pai dela numa justificativa de falta escolar. Depois que Ernie sai, Janet elogia Arthur e os dois se beijam.",
+   "motivo": "frase sem sentido"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "l/0",
+   "antes": "as tentativas de uma esposa para evitar o destino de seus antecessores. O filme está registrado em domínio público.",
+   "depois": "as tentativas de uma esposa de escapar ao destino das antecessoras. O filme está em domínio público.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "x/0/0",
+   "antes": "Modiste Lucille é apresentada",
+   "depois": "A modista Lucille é apresentada",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "x/0/0",
+   "antes": "ela aceita uma comissão para projetar alguns trajes para seus fantoches.",
+   "depois": "ela aceita a encomenda de desenhar figurinos para os fantoches dele.",
+   "motivo": "falso cognato (commission)"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "x/0/1",
+   "antes": "Morrell é confrontado por uma invejosa Renee, que se apresenta no show de marionetes de Morrell e é sua amante. Quando ela se pergunta o que aconteceu com as modelos que posaram para ele, ele a estrangula, e então despeja seu corpo no rio Sena.",
+   "depois": "Morrell é confrontado por Renee, enciumada, que se apresenta em seu teatro de marionetes e é sua amante. Quando ela pergunta o que aconteceu com as modelos que posaram para ele, Morrell a estrangula e joga o corpo dela no rio Sena.",
+   "motivo": "redação"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "x/1/0",
+   "antes": "Eugen Schufftan não foi creditado",
+   "depois": "Eugen Schüfftan não foi creditado",
+   "motivo": "grafia"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "x/1/0",
+   "antes": "Em vez disso, ele está listado em algumas gravuras como \"designer de produção\". O diretor de arte Paul Palmentola, veterano de filmes de baixo orçamento, projetou os sets.",
+   "depois": "Em vez disso, aparece em algumas cópias como \"designer de produção\". O diretor de arte Paul Palmentola, veterano de filmes de baixo orçamento, projetou os cenários.",
+   "motivo": "tradução (prints = cópias)"
+  },
+  {
+   "id": "bluebeard-2",
+   "onde": "f/Fotografia",
+   "antes": "Jockey Arthur Feindel (front for) Eugen Schüfftan",
+   "depois": "Jockey Arthur Feindel (creditado), Eugen Schüfftan (não creditado)",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "l/0",
+   "antes": "de personagens \"cara duro\", ele começou sua carreira no palco antes de fazer sua descoberta na tela interpretando Arthur Parker em 1978 na série da BBC Television, Pennies from Heaven. Ele posteriormente desempenhou papéis principais aclamados nos filmes A Longa Sexta-Feira Santa (1980), Mona Lisa (1986), Quem Enquadrou Roger Rabbit (1988), Sereias (1990), TwentyFourSeven (1997), Viagem de Felicia (1999), Noriega: Deus Favorito (2000), Últimas Ordens (2001), O Bom Papa: Papa João XXIII (2003) e Ruby Blue (2008).",
+   "depois": "de personagens durões, começou a carreira no teatro antes de se destacar na tela como Arthur Parker na série *Pennies from Heaven*, da BBC, em 1978. Depois, teve papéis principais aclamados nos filmes *The Long Good Friday* (1980), *Mona Lisa* (1986), *Uma Cilada para Roger Rabbit* (1988), *Mermaids* (1990), *TwentyFourSeven* (1997), *Felicia's Journey* (1999), *Noriega: God's Favorite* (2000), *Last Orders* (2001), *The Good Pope: Pope John XXIII* (2003) e *Ruby Blue* (2008).",
+   "motivo": "títulos traduzidos literalmente (Roger Rabbit: título br na pt.wikipedia)"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "l/1",
+   "antes": "Brasil (1985), Hook (1991)",
+   "depois": "*Brazil* (1985), *Hook – A Volta do Capitão Gancho* (1991)",
+   "motivo": "título traduzido (Hook: título br na pt.wikipedia)"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "l/1",
+   "antes": "Hoskins também dirigiu um par de filmes:",
+   "depois": "Hoskins também dirigiu dois filmes:",
+   "motivo": "redação"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "l/2",
+   "antes": "Hoskins recebeu o BAFTA, Globo de Ouro e Cannes Film Festival Award de Melhor Ator, bem como uma indicação para o Oscar de Melhor Ator por seu papel em Mona Lisa. Ele ganhou um prêmio de melhor ator em um papel principal pela jornada de Felicia. Em 2009, ele ganhou um Emmy Award Internacional de Melhor Ator por sua aparição no drama da BBC One The Street.",
+   "depois": "Por seu papel em *Mona Lisa*, Hoskins recebeu o BAFTA, o Globo de Ouro e o prêmio do Festival de Cannes de melhor ator, além de uma indicação ao Oscar de Melhor Ator. Ganhou também um prêmio de melhor ator principal por *Felicia's Journey*. Em 2009, ganhou o Emmy Internacional de Melhor Ator por sua atuação na série dramática *The Street*, da BBC One.",
+   "motivo": "inglês solto, título traduzido"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "x/0/0",
+   "antes": "Sarah (b. 1972)",
+   "depois": "Sarah (n. 1972)",
+   "motivo": "inglês solto"
+  },
+  {
+   "id": "bob-hoskins",
+   "onde": "x/1/0",
+   "antes": "Ele foi socorrido por sua esposa Linda e seus quatro filhos.",
+   "depois": "Deixou a esposa, Linda, e os quatro filhos.",
+   "motivo": "tradução (survived by)"
+  },
+  {
+   "id": "bon-voyage",
+   "onde": "l/0",
+   "antes": "como a família Willard em um feriado europeu. O ator James Millhollin aparece no filme como bibliotecário da nave.",
+   "depois": "como a família Willard em férias na Europa. O ator James Millhollin aparece no filme como bibliotecário do navio.",
+   "motivo": "tradução"
+  },
+  {
+   "id": "bon-voyage",
+   "onde": "x/0/0",
+   "antes": "DesenvolvimentoãO filme foi baseado em um romance de 1956 de Joseph e Merrijane Hayes. Joseph Hayes escreveu As Horas Desesperadas e Bon Voyage foi seu segundo livro, ele e sua esposa escreveram depois de fazer uma viagem pelo Atlântico.",
+   "depois": "O filme foi baseado em um romance de 1956 de Joseph e Merrijane Hayes. Joseph Hayes tinha escrito *The Desperate Hours*; *Bon Voyage* foi seu segundo livro, escrito com a esposa depois de uma viagem pelo Atlântico.",
+   "motivo": "lixo, título traduzido, redação"
+  },
+  {
+   "id": "bon-voyage",
+   "onde": "x/0/1",
+   "antes": "Os direitos do filme foram comprados pela Universal antes mesmo do livro ter sido publicado por US$ 125 mil e que o filme deveria ser produzido por Ross Hunter e escrito pelos Hayes. Esther Williams foi originalmente anunciada como estrela. Então, James Cagney ia jogar como o protagonista. Datas de filmagem foram adiadas quando Bing Crosby estava ligado ao projeto.",
+   "depois": "Os direitos de filmagem foram comprados pela Universal por US$ 125 mil antes mesmo da publicação do livro, e o filme seria produzido por Ross Hunter e escrito pelo casal Hayes. Esther Williams foi anunciada de início como estrela. Depois, James Cagney faria o papel principal. As datas de filmagem foram adiadas quando Bing Crosby se ligou ao projeto.",
+   "motivo": "tradução (play = atuar)"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/0",
+   "antes": "Bona Dea ('Good Goddess') era uma deusa associada à castidade e fertilidade entre as mulheres romanas casadas, cura, e a proteção do estado e do povo de Roma. De acordo com fontes literárias romanas, ela foi trazida da Magna Grécia em algum momento durante a República primitiva ou média,",
+   "depois": "Bona Dea ('Boa Deusa') era uma deusa associada à castidade e à fertilidade das mulheres romanas casadas, à cura e à proteção do Estado e do povo de Roma. Segundo fontes literárias romanas, foi trazida da Magna Grécia em algum momento do início ou de meados da República,",
+   "motivo": "inglês solto, redação"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/1",
+   "antes": "Os homens foram impedidos de alguns de seus mistérios e só os iniciados receberam a posse de seu verdadeiro nome. Dado que os autores masculinos tinham conhecimento limitado de seus ritos e atributos, especulações antigas sobre sua identidade abundam, entre eles que ela era um aspecto da Terra, Ops, Cybele, ou Ceres,",
+   "depois": "Os homens eram excluídos de alguns de seus mistérios, e só os iniciados conheciam seu verdadeiro nome. Como os autores homens tinham conhecimento limitado de seus ritos e atributos, abundam especulações antigas sobre sua identidade: entre elas, a de que ela era um aspecto de Terra, Ops, Cibele ou Ceres,",
+   "motivo": "redação, nome em português"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/1",
+   "antes": "do deus Faunus, portanto, um equivalente ou aspecto da deusa da natureza da fertilidade Fauna,",
+   "depois": "do deus Fauno e, portanto, um equivalente ou aspecto de Fauna, deusa da natureza e da fertilidade,",
+   "motivo": "nome em português, redação"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/2",
+   "antes": "Um foi mantido em seu templo de Aventino, para o benefício do povo romano; o outro foi hospedado pela esposa de um magistrado romano sênior anual para um grupo convidado de matronas de elite e atendentes femininos.",
+   "depois": "Um era celebrado em seu templo no Aventino, em benefício do povo romano; o outro era oferecido pela esposa do principal magistrado romano do ano a um grupo de convidadas, matronas da elite e servidoras.",
+   "motivo": "tradução literal"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/2",
+   "antes": "o político Públio Clodius Pulcher foi julgado por sua intrusão sacrílega nos ritos, supostamente inclinado à sedução da esposa de Júlio César, Pompeia. Clódio foi considerado inocente, mas César se divorciou de Pompéia",
+   "depois": "o político Públio Clódio Pulcro foi julgado por sua intrusão sacrílega nos ritos, supostamente com o intuito de seduzir Pompeia, esposa de Júlio César. Clódio foi absolvido, mas César se divorciou de Pompeia",
+   "motivo": "nome em português, redação"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/2",
+   "antes": "tanto religiosa quanto puritana.",
+   "depois": "tanto religiosa quanto lasciva.",
+   "motivo": "tradução (prurient = lasciva)"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "l/3",
+   "antes": "mostra-a como uma matrona romana sedada com uma cornucópia e uma cobra. Dedicações pessoais a ela são atestadas entre todas as classes, especialmente plebeus, libertos e mulheres, e escravos. Aproximadamente um terço de suas dedicações são de homens,",
+   "depois": "mostra-a como uma matrona romana sentada, com uma cornucópia e uma serpente. Dedicatórias pessoais a ela são atestadas em todas as classes, sobretudo entre plebeus, libertos, mulheres e escravos. Cerca de um terço das dedicatórias é de homens,",
+   "motivo": "tradução (seated = sentada)"
+  },
+  {
+   "id": "bona-dea",
+   "onde": "f/Tipo",
+   "antes": "Roman",
+   "depois": "Romana",
+   "motivo": "inglês na ficha"
+  },
+  {
+   "id": "bong-joon-ho",
+   "onde": "l/0",
+   "antes": "mistura de gênero, comédia sombria",
+   "depois": "mistura de gêneros, comédia sombria",
+   "motivo": "concordância"
+  },
+  {
+   "id": "bong-joon-ho",
+   "onde": "l/0",
+   "antes": "Ele é o destinatário de inúmeros prêmios, incluindo três Oscars, dois British Academy Film Awards, e cinco Asian Film Awards, bem como indicações para dois Globo de Ouro. Em 2017, ele foi incluído na lista de Metacritic dos 25 melhores diretores de cinema do século XXI,",
+   "depois": "Recebeu inúmeros prêmios, entre eles três Oscars, dois BAFTAs e cinco Asian Film Awards, além de duas indicações ao Globo de Ouro. Em 2017, foi incluído na lista do Metacritic dos 25 melhores diretores de cinema do século 21,",
+   "motivo": "tradução (recipient)"
+  },
+  {
+   "id": "bong-joon-ho",
+   "onde": "l/1",
+   "antes": "Bong se tornou conhecido do público e ganhou um culto seguindo com sua estréia na direção, o filme de comédia sombria Barking Dogs Never Bite (2000). Mais tarde, ele alcançou sucesso na crítica com seus filmes seguintes: o thriller policial Memories of Murder (2003), o filme monstro The Host (2006), o filme de ação de ficção científica Snowpiercer (2013), que serviu como estréia em inglês de Bong, e o thriller de comédia sombria Parasite (2019). Os três últimos também estão entre os filmes de maior bilheteria da Coréia do Sul, com Parasite sendo o filme sul-coreano de maior bilheteria da história.",
+   "depois": "Bong ficou conhecido do público e conquistou admiradores fiéis com sua estreia na direção, a comédia sombria *Cão que Ladra Não Morde* (2000). Depois, fez sucesso de crítica com os filmes seguintes: o thriller policial *Memórias de um Assassino* (2003), o filme de monstro *O Hospedeiro* (2006), a ficção científica de ação *Expresso do Amanhã* (2013), sua estreia em língua inglesa, e o thriller de comédia sombria *Parasita* (2019). Os três últimos também estão entre as maiores bilheterias da Coreia do Sul, e *Parasita* é o filme sul-coreano de maior bilheteria da história.",
+   "motivo": "tradução (cult following), títulos brasileiros (pt.wikipedia)"
+  },
+  {
+   "id": "bong-joon-ho",
+   "onde": "l/2",
+   "antes": "embora Snowpiercer, Okja (2017)",
+   "depois": "embora *Expresso do Amanhã*, *Okja* (2017)",
+   "motivo": "título brasileiro"
+  },
+  {
+   "id": "bong-joon-ho",
+   "onde": "l/2",
+   "antes": "Festival de Cannes - Okja em 2017 e Parasite em 2019; este último ganhou a Palma de Ouro, que foi a primeira para um filme sul-coreano. Bong ganhou o Oscar de Melhor Filme, Melhor Diretor e Melhor Roteiro Original, fazendo Parasite o primeiro filme de língua não inglesa a ganhar Melhor Filme.",
+   "depois": "Festival de Cannes: *Okja*, em 2017, e *Parasita*, em 2019; este último ganhou a Palma de Ouro, a primeira de um filme sul-coreano. Com ele, Bong ganhou os Oscars de Melhor Filme, Melhor Diretor e Melhor Roteiro Original, e *Parasita* se tornou o primeiro filme falado em língua não inglesa a ganhar o Oscar de Melhor Filme.",
+   "motivo": "redação, título brasileiro"
+  },
+  {
+   "id": "benin-bronzes",
+   "onde": "l/0",
+   "antes": "cabeças de retrato, jóias e peças menores",
+   "depois": "cabeças-retrato, joias e peças menores",
+   "motivo": "ortografia"
+  }
+ ],
+ "propostas": [
+  {
+   "id": "bill-cody",
+   "tipo": "assunto errado",
+   "motivo": "Título e id 'Bill Cody' (provavelmente o ator de faroestes Bill Cody, 1891–1948, como os demais atores do lote), mas o texto é sobre Buffalo Bill (William Frederick Cody). Se o verbete ficar como está, o título deveria ser 'Buffalo Bill'. Texto corrigido mesmo assim."
+  }
+ ],
+ "lidos": [
+  "bathing-beauty",
+  "battle-of-magnesia",
+  "beau-brummell",
+  "ben-enwonwu",
+  "ben-holmes",
+  "benin-bronzes",
+  "bernadene-hayes",
+  "bertram-bracken",
+  "beverly-roberts",
+  "beverly-tyler",
+  "beyond-a-reasonable-doubt",
+  "bhimbetka-rock-shelters",
+  "bill-cody",
+  "billie-seward",
+  "bird-and-flower-painting",
+  "bird-in-space",
+  "black-zoo",
+  "blood-bath",
+  "blowup",
+  "blue-denim",
+  "bluebeard-2",
+  "bob-hoskins",
+  "bon-voyage",
+  "bona-dea",
+  "bong-joon-ho"
+ ]
+}
